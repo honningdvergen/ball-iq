@@ -256,6 +256,7 @@ describe('the words', () => {
       'sp.reqWaiting_one': ['{n} request waiting', '{n} solicitud'],
       'sp.reqWaiting_other': ['{n} requests waiting', '{n} solicitudes'],
       'sp.matesFail': ['Could not load', 'Sin cargar'],
+      'sp.matesOffline': ['Back when you’re online', 'Vuelve cuando tengas conexión'],
       'sp.findMate': ['Find a mate by username…', 'Busca a un colega por su nombre…'],
       'sp.yourMates': ['Your mates', 'Tus colegas'],
       'sp.topRank': ['Top rank reached', 'Nivel máximo alcanzado'],

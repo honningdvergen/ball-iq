@@ -86,3 +86,10 @@ describe('offers that need a network wait for one', () => {
     expect(app).toMatch(/photoNudge=\{\(user\?\.id && !isAnonUser && !authProfile\?\.avatar_url && !photoNudgeDismissed && !\(typeof navigator !== "undefined" && navigator\.onLine === false\)\)/);
   });
 });
+
+describe('Profile offline', () => {
+  const profile = readFileSync('src/screens/ProfileScreen.jsx', 'utf8');
+  it('the mates seat says when it will be back, not that it failed', () => {
+    expect(profile).toContain('t(offlineNow ? "sp.matesOffline" : "sp.matesFail")');
+  });
+});

@@ -1149,4 +1149,5 @@ export const STEP7_EN = {
   'bp.day.bands.3': 'well off',
   'bp.day.bands.4': 'miles off',
   'bp.shareHead': 'Ballpark #{n} · {count}/{m}',
+  'sp.matesOffline': 'Back when you’re online',
 };

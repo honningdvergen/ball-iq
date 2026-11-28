@@ -2411,4 +2411,6 @@ export default {
   'top10.hintLeft': 'Pista · quedan {n}',
   'top10.noHints': 'No quedan pistas',
   'top10.showList': 'Enséñame la lista',
+  // Not yet read by a native reviewer.
+  'sp.matesOffline': 'Vuelve cuando tengas conexión',
 };

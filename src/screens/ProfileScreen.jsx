@@ -2046,7 +2046,11 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
     // A load that failed is not "no mates": the seat says so in grey, and the
     // screen behind it has the whole sentence and a way to try again.
     const loadFailed = !fr.loaded && fr.loadError;
-    const seatNote = loadFailed ? t("sp.matesFail") : waiting > 0 ? t("sp.reqWaiting", { count: waiting, n: waiting }) : null;
+    // Offline it is not a failure (28 Nov 2026): "Could not load" under "Add
+    // a mate" read as something broken, on a flight. The seat says when it
+    // will be back instead.
+    const offlineNow = typeof navigator !== "undefined" && navigator.onLine === false;
+    const seatNote = loadFailed ? t(offlineNow ? "sp.matesOffline" : "sp.matesFail") : waiting > 0 ? t("sp.reqWaiting", { count: waiting, n: waiting }) : null;
     // NEXT UP. Three things worth a tap, each from the player's own numbers:
     // the next rank and what is left to it, the badge nearest to being won,
     // and the weakest rated area with a quiz in it. A row with nothing true

@@ -2530,4 +2530,6 @@ export default registerEnglish({
   'bp.day.bands.3': 'well off',
   'bp.day.bands.4': 'miles off',
   'bp.shareHead': 'Ballpark #{n} · {count}/{m}',
+  // Profile's mates seat while the phone is offline (28 Nov 2026): the list is not broken, it is waiting.
+  'sp.matesOffline': 'Back when you’re online',
 });
