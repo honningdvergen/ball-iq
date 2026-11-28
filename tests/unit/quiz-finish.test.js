@@ -129,9 +129,9 @@ describe('under the card: one caption line', () => {
   });
   it('answers left to be rated', async () => {
     const one = await render({ cardDelta: { ratedAfter: false, toRated: 1 } });
-    expect(text(one)).toContain('1 more answer to get rated');
+    expect(text(one)).toContain('1 more answer to get your Ball IQ rating');
     const three = await render({ cardDelta: { ratedAfter: false, toRated: 3 } });
-    expect(text(three)).toContain('3 more answers to get rated');
+    expect(text(three)).toContain('3 more answers to get your Ball IQ rating');
   });
   it('a rating that moved: "Ball IQ" in plain words, the numbers, then the faces that moved on the same line', async () => {
     const html = await render({ cardDelta: { ratedAfter: true, ratedBefore: true, before: 58, after: 62, faces: [{ abbr: 'EPL', color: '#3D195B', before: 56, after: 68 }, { abbr: 'UCL', color: '#0E1E5B', before: 60, after: 61 }, { abbr: 'WC', color: '#111', before: 1, after: 2 }] } });

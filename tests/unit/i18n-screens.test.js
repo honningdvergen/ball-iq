@@ -277,6 +277,10 @@ const { comparisonLine } = await import('../../src/lib/dailyResults.js');
 const { scoreLabel, challengeLine } = await import('../../src/lib/gameChallenge.js');
 const { reportLabel } = await import('../../src/components/ResultFoot.jsx');
 const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/App.jsx');
+// 28 Nov 2026: 'rs.toRated' says what the rating is ("N more answers to get your Ball IQ rating";
+// it read "to get rated": rated as what, the sweep of end screens asked). Two results entries moved
+// (classic 7/10 and classic 3/10), by those words and nothing else, proven by replacing that one
+// string in the old golden: the file then equals the new one byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
@@ -461,9 +465,9 @@ describe('Spanish (biq_lang=es)', () => {
     const c = unq(now['results: classic 7/10, new best over 5, footle open']);
     // 25 Nov 2026: the quiz ends on the result card. "Resultado final" over the number is gone (the
     // card's top line names the game); the other dailies are a list row ("Footle de hoy") with "Jugar".
-    for (const s of ['>Quiz<', '>Buena actuación.<', '>Récord personal (antes 5)<', 'Te faltan 3 respuestas para tener media', '>Footle de hoy<', '>Juega al Footle de hoy<', '>Jugar otra vez<', '>Otras 10 preguntas<', '>Compartir mi 7/10<', '>Repasa tus fallos (2)<', '>Ronda completada<', '>Clásico<', '>XP ganados<']) expect(c, s).toContain(s);
+    for (const s of ['>Quiz<', '>Buena actuación.<', '>Récord personal (antes 5)<', 'Te faltan 3 respuestas para tener tu media Ball IQ', '>Footle de hoy<', '>Juega al Footle de hoy<', '>Jugar otra vez<', '>Otras 10 preguntas<', '>Compartir mi 7/10<', '>Repasa tus fallos (2)<', '>Ronda completada<', '>Clásico<', '>XP ganados<']) expect(c, s).toContain(s);
     expect(c).not.toContain('>Resultado final<');
-    expect(unq(now['results: classic 3/10, daily open (the daily is the primary), one more to rate'])).toContain('Te falta 1 respuesta para tener media');
+    expect(unq(now['results: classic 3/10, daily open (the daily is the primary), one more to rate'])).toContain('Te falta 1 respuesta para tener tu media Ball IQ');
     // A Survival run on the card: the number, "seguidas" beside it, the best as the gold line.
     for (const s of ['>A muerte<', '>seguidas<', '>Récord personal (antes 8)<', '>Un fallo y se acaba<', '>Compartir mi resultado<']) expect(unq(now['results: survival 12, new best over 8']), s).toContain(s);
     expect(unq(now['results: daily 7 on 5, the panel'])).toContain('>Hoy había alguna difícil.<');
