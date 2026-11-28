@@ -69,7 +69,8 @@ describe('the score is on the result card', () => {
     expect(strip).not.toMatch(/is-star|<em>/);                              // no rings and no labels on ten marks
     const css = read('src/components/resultCard.css');
     expect(rule(css, '.rc-kicks.is-many')).toBe('.rc-kicks.is-many{gap:4px;');
-    expect(rule(css, '.rc-kicks.is-many .rc-k')).toBe('.rc-kicks.is-many .rc-k{flex:1 1 0;width:auto;max-width:26px;');
+    // 24, the same as the seven-dot row since 28 Nov 2026 (it was 26 when that row was 34).
+    expect(rule(css, '.rc-kicks.is-many .rc-k')).toBe('.rc-kicks.is-many .rc-k{flex:1 1 0;width:auto;max-width:24px;');
     expect(rule(css, '.rc-kicks.is-many .rc-k i')).toBe('.rc-kicks.is-many .rc-k i{width:100%;height:auto;aspect-ratio:1;');
     // the colours are the card's own: green for right, the deeper red for wrong
     expect(rule(css, '.rc-k.is-in i')).toContain('background:#66E61A');
