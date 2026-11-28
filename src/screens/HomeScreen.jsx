@@ -9,6 +9,7 @@ import { readWordleTodayStatus, getWordleDateKey } from "../lib/wordleStatus.js"
 // lib/trailDay.js, never lib/trail.js: that one is every Trail career (Home's eager budget).
 import { hasTrailOn, loadTrailDay, getTrailNumber } from "../lib/trailDay.js";
 import { isTop10Live, getTop10Number, loadTop10Day } from "../lib/top10.js";
+import { localDayNow } from "../lib/streak.js";
 import { answerIdForDay, mysteryDayIndex, mysteryNumber, MYSTERY_ENABLED, loadMysteryResult } from "../lib/mysteryPlayer.js";
 import MYSTERY_SCHEDULE from "../data/mysterySchedule.json";
 import { dateToYMD, msToNextLocalMidnight } from "../lib/date.js";
@@ -225,6 +226,19 @@ function HomeScreenImpl({
   // signed-in player (a membership made on another device).
   // Drawn again when a league is made, joined or left in this session: the
   // member flag below is read from storage, which React does not watch.
+  // A STREAK ALIVE BUT NOT YET KEPT TODAY (28 Nov 2026): the last day on the
+  // stored record (the one the tick writes, App.jsx) is before today. The pill
+  // is drawn unlit and the first open daily says what playing it does. It
+  // flips when a daily is finished (loginStreak moves) or the day turns.
+  const todayNum = localDayNow();
+  const streakOpen = React.useMemo(() => {
+    if (!(loginStreak > 0)) return false;
+    try {
+      const rec = JSON.parse(localStorage.getItem("biq_login_streak") || "null");
+      const last = Number(rec?.lastDay);
+      return Number.isFinite(last) && last > 0 && last < todayNum;
+    } catch { return false; }
+  }, [loginStreak, todayNum]);
   const [, leaguesChanged] = React.useReducer((n) => n + 1, 0);
   React.useEffect(() => {
     window.addEventListener("biq:leagues-changed", leaguesChanged);
@@ -396,7 +410,7 @@ function HomeScreenImpl({
                 <HomeGreeting />
               </div>
               {loginStreak > 0 && (
-                <span className={`hst-streak${streakPulsing ? ' is-pulsing' : ''}`} aria-label={t("home.streak", { count: loginStreak })}>
+                <span className={`hst-streak${streakOpen ? ' is-open' : ''}${streakPulsing ? ' is-pulsing' : ''}`} aria-label={t(streakOpen ? "home.streakOpen" : "home.streak", { count: loginStreak })}>
                   <span className="hst-flame" aria-hidden="true"><Flame size={14} strokeWidth={2.4} /></span>
                   <span className="hst-num">{loginStreak}</span>
                 </span>
@@ -582,6 +596,13 @@ function HomeScreenImpl({
                     : t("home.row.ariaPlay", { mode: "Mystery Player" }),
                 }] : []),
               ];
+              // A streak to keep and nothing finished today: the first open
+              // daily says what playing it does, in the pill's yellow, in
+              // place of its usual line (both do not fit on one line).
+              if (streakOpen) {
+                const first = rows.find((r) => !r.done);
+                if (first) { first.sub = t("home.keepStreak", { count: loginStreak }); first.keep = true; }
+              }
               // ⚠️ ONCE ALL OF TODAY'S ARE DONE, THEY FOLD TO ONE STRIP. Four
               // grey "Review" rows used to hold the top of Home after the day
               // was finished, and everything still playable sat below the fold
@@ -620,7 +641,7 @@ function HomeScreenImpl({
                   <span className="t7s-icon" aria-hidden="true">{r.icon || <r.Icon size={22} strokeWidth={2} />}</span>
                   <span className="t7s-body">
                     <span className="t7s-title"><span className="t7s-name">{r.name}</span>{r.no ? <span className="t7s-no">{t("home.row.no", { n: r.no })}</span> : null}</span>
-                    <span className="t7s-sub">{r.sub}</span>
+                    <span className={`t7s-sub${r.keep ? " is-keep" : ""}`}>{r.sub}</span>
                   </span>
                   <span className="t7s-cta">{t(r.done ? "home.row.review" : r.open ? "home.row.continue" : "common.play")}</span>
                 </button>

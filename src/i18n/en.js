@@ -2532,4 +2532,10 @@ export default registerEnglish({
   'bp.shareHead': 'Ballpark #{n} · {count}/{m}',
   // Profile's mates seat while the phone is offline (28 Nov 2026): the list is not broken, it is waiting.
   'sp.matesOffline': 'Back when you’re online',
+  // Home, a streak alive but not yet kept today (28 Nov 2026): the unlit pill's spoken name, and the
+  // line on the first unplayed daily.
+  'home.streakOpen_one': '{count}-day streak, not yet kept today',
+  'home.streakOpen_other': '{count}-day streak, not yet kept today',
+  'home.keepStreak_one': 'Keeps your {count}-day streak',
+  'home.keepStreak_other': 'Keeps your {count}-day streak',
 });

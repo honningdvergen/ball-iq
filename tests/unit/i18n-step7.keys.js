@@ -1150,4 +1150,8 @@ export const STEP7_EN = {
   'bp.day.bands.4': 'miles off',
   'bp.shareHead': 'Ballpark #{n} · {count}/{m}',
   'sp.matesOffline': 'Back when you’re online',
+  'home.streakOpen_one': '{count}-day streak, not yet kept today',
+  'home.streakOpen_other': '{count}-day streak, not yet kept today',
+  'home.keepStreak_one': 'Keeps your {count}-day streak',
+  'home.keepStreak_other': 'Keeps your {count}-day streak',
 };

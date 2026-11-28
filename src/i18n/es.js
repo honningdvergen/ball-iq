@@ -2413,4 +2413,9 @@ export default {
   'top10.showList': 'Enséñame la lista',
   // Not yet read by a native reviewer.
   'sp.matesOffline': 'Vuelve cuando tengas conexión',
+  // Not yet read by a native reviewer.
+  'home.streakOpen_one': 'Racha de {count} día, aún sin mantener hoy',
+  'home.streakOpen_other': 'Racha de {count} días, aún sin mantener hoy',
+  'home.keepStreak_one': 'Mantiene tu racha de {count} día',
+  'home.keepStreak_other': 'Mantiene tu racha de {count} días',
 };
