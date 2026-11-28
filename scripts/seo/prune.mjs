@@ -25,6 +25,39 @@
 // To bring a page back: delete its line. Google re-indexes it on the next crawl.
 export const PRUNED_ON = '2026-10-26';
 
+
+// ⚠️ THE DEEP CUT (28 Nov 2026). Five weeks on, through a whole Google core
+// update (10 to 24 Nov), nothing moved: 57 to 182 impressions a day since
+// 20 Oct, against 2,800 to 4,500 before. Alex: "do the surgery it needs".
+// The first prune took 65 of 327 pages; this is the rest of that operation.
+//
+// What Search Console says about the 262 pages still in the sitemap, for the
+// three months before the drop (read 28 Nov, node scripts/gsc.mjs pages
+// --start 2026-07-20 --end 2026-10-19):
+//   - 75 pages earned ten or more clicks, and hold 91% of all clicks.
+//   - 187 pages earned fewer than ten clicks in three months. 29 earned none.
+//   - /lists/: 38 pages shown 68,933 times and chosen 151 times (0.22%), and
+//     not once in the five weeks since.
+// To Google that is a site where seven pages in ten are not chosen by anyone:
+// the shape a site-quality score punishes. So the rule is now ONE line:
+//
+//   A page stays in Google only if it earned ten or more clicks in the three
+//   months before the drop.
+//
+// Kept regardless: Home, /quiz/, /lists/ and the language hubs that still have
+// a kept page under them (they are the doors to kept pages), /football-games/
+// and /daily-football-quiz/ (what the product is), and /about/, /contact/,
+// /terms/, /privacy.html (who is behind it). 86 pages stay; 176 join the list.
+//
+// Nothing is deleted and nothing changes for a person: every page is still
+// built, linked and playable. It only stops asking Google for a place.
+// ⚠️ Bring pages back a FEW A WEEK and only once the kept pages are ranking
+// again, best first by their old clicks. Never in one burst: a burst of
+// templated pages in a day is what the 15-16 Oct week was.
+// The numbers behind every line: ~/ball-iq-audit/2026-11-28/google/ (outside
+// the repo) and the same gsc.mjs command reproduces them.
+export const PRUNED_DEEP_ON = '2026-11-28';
+
 export const PRUNED = new Set([
   // 1. the 16 Oct club waves and the 21 Oct calendar editions
   '/quiz/villarreal/', '/quiz/werder-bremen/', '/quiz/vfb-stuttgart/', '/quiz/borussia-monchengladbach/',
@@ -51,6 +84,61 @@ export const PRUNED = new Set([
   '/quiz/pumas-unam/', '/quiz/monterrey/', '/quiz/al-ahly/', '/quiz/olympiacos/',
   '/quiz/uruguay/', '/quiz/henry/', '/quiz/musiala/', '/quiz/legends/',
   '/quiz/football-trivia-questions/', '/study/football-trivia-memory/',
+
+  // 4. THE DEEP CUT, 28 Nov 2026: every page that earned under ten clicks in
+  //    the three months before the drop (20 Jul to 19 Oct 2026). See the note
+  //    above the Set. 118 English quiz pages:
+  '/quiz/ajax/', '/quiz/al-hilal/', '/quiz/al-nassr/', '/quiz/anderlecht/', '/quiz/argentina/',
+  '/quiz/atalanta/', '/quiz/athletic-bilbao/', '/quiz/atletico-madrid/', '/quiz/basel/',
+  '/quiz/bayer-leverkusen/', '/quiz/beckham/', '/quiz/benfica/', '/quiz/birmingham-city/',
+  '/quiz/blackburn-rovers/', '/quiz/boca-juniors/', '/quiz/bournemouth/', '/quiz/brazil/',
+  '/quiz/brentford/', '/quiz/brighton/', '/quiz/burnley/', '/quiz/cardiff-city/',
+  '/quiz/club-america/', '/quiz/club-brugge/', '/quiz/clubs/', '/quiz/corinthians/', '/quiz/coventry/',
+  '/quiz/cruyff/', '/quiz/cruz-azul/', '/quiz/cruzeiro/', '/quiz/crystal-palace/',
+  '/quiz/dinamo-zagreb/', '/quiz/drogba/', '/quiz/eintracht-frankfurt/', '/quiz/england/',
+  '/quiz/euros/', '/quiz/fenerbahce/', '/quiz/fiorentina/', '/quiz/flamengo/', '/quiz/foden/',
+  '/quiz/football-records/', '/quiz/france/', '/quiz/fulham/', '/quiz/germany/', '/quiz/gerrard/',
+  '/quiz/gremio/', '/quiz/haaland/', '/quiz/hajduk-split/', '/quiz/hamburger-sv/',
+  '/quiz/ibrahimovic/', '/quiz/independiente/', '/quiz/internacional/', '/quiz/italy/', '/quiz/lazio/',
+  '/quiz/leicester-city/', '/quiz/lewandowski/', '/quiz/ligue-1/', '/quiz/lyon/', '/quiz/managers/',
+  '/quiz/maradona/', '/quiz/marseille/', '/quiz/mbappe/', '/quiz/messi/', '/quiz/mexico/',
+  '/quiz/millwall/', '/quiz/modric/', '/quiz/monaco/', '/quiz/napoli/', '/quiz/netherlands/',
+  '/quiz/neymar/', '/quiz/norwich-city/', '/quiz/nottingham-forest/', '/quiz/palmeiras/',
+  '/quiz/panathinaikos/', '/quiz/parma/', '/quiz/pele/', '/quiz/porto/', '/quiz/portsmouth/',
+  '/quiz/portugal/', '/quiz/preston-north-end/', '/quiz/primeira-liga/', '/quiz/psv/',
+  '/quiz/queens-park-rangers/', '/quiz/racing-club/', '/quiz/rb-leipzig/', '/quiz/real-betis/',
+  '/quiz/real-sociedad/', '/quiz/river-plate/', '/quiz/roma/', '/quiz/ronaldinho/', '/quiz/ronaldo/',
+  '/quiz/rooney/', '/quiz/saint-etienne/', '/quiz/saka/', '/quiz/salah/', '/quiz/san-lorenzo/',
+  '/quiz/santos/', '/quiz/sao-paulo/', '/quiz/schalke-04/', '/quiz/sevilla/',
+  '/quiz/sheffield-wednesday/', '/quiz/southampton/', '/quiz/spain/', '/quiz/sporting-cp/',
+  '/quiz/stoke-city/', '/quiz/sunderland/', '/quiz/tigres-uanl/', '/quiz/torino/',
+  '/quiz/trabzonspor/', '/quiz/usa/', '/quiz/valencia/', '/quiz/vinicius/', '/quiz/watford/',
+  '/quiz/wolves/', '/quiz/world-cup-2026-quiz-questions/', '/quiz/world-cup/', '/quiz/wrexham/',
+  '/quiz/zamalek/', '/quiz/zidane/',
+  //    32 list pages (the family Google showed 68,933 times for 151 clicks):
+  '/lists/afcon-winners/', '/lists/asian-cup-winners/', '/lists/bundesliga-champions/',
+  '/lists/bundesliga-top-scorers/', '/lists/champions-league-top-scorers/',
+  '/lists/champions-league-winners/', '/lists/club-world-cup-winners/',
+  '/lists/concacaf-gold-cup-winners/', '/lists/copa-america-winners/', '/lists/copa-del-rey-winners/',
+  '/lists/copa-libertadores-winners/', '/lists/coppa-italia-winners/',
+  '/lists/coupe-de-france-winners/', '/lists/dfb-pokal-winners/', '/lists/efl-cup-winners/',
+  '/lists/eredivisie-champions/', '/lists/euro-winners/', '/lists/europa-league-winners/',
+  '/lists/fa-cup-winners/', '/lists/la-liga-champions/', '/lists/ligue-1-champions/',
+  '/lists/ligue-1-top-scorers/', '/lists/most-ballon-dors/', '/lists/most-coupe-de-france-titles/',
+  '/lists/premier-league-champions/', '/lists/premier-league-top-scorers/',
+  '/lists/primeira-liga-champions/', '/lists/primeira-liga-top-scorers/',
+  '/lists/scottish-premiership-champions/', '/lists/serie-a-champions/',
+  '/lists/super-lig-top-scorers/', '/lists/world-cup-winners/',
+  //    22 translated pages:
+  '/de/quiz/bayer-leverkusen/', '/de/quiz/borussia-dortmund/', '/es/quiz/athletic-bilbao/',
+  '/es/quiz/atletico-madrid/', '/es/quiz/monterrey/', '/es/quiz/pumas-unam/', '/es/quiz/racing-club/',
+  '/es/quiz/real-betis/', '/es/quiz/sevilla/', '/es/quiz/valencia/', '/fr/quiz/', '/fr/quiz/lyon/',
+  '/it/quiz/napoli/', '/nl/quiz/ajax/', '/nl/quiz/psv/', '/pt/quiz/atletico-mineiro/',
+  '/pt/quiz/cruzeiro/', '/pt/quiz/fluminense/', '/pt/quiz/gremio/', '/pt/quiz/palmeiras/',
+  '/pt/quiz/santos/', '/tr/quiz/besiktas/',
+  //    4 others (/daily-football-quiz/answers/ earned 2 clicks and would be here too, but it
+  //    is rendered per request by api/daily-answers.js, not built; its dated pages are noindex already):
+  '/club-nicknames/', '/football-quotes/', '/fun-facts/', '/xi/',
 ]);
 
 /** Mark one built page noindex: replace its robots meta, or add one. */
