@@ -213,9 +213,13 @@ describe('the marks and the XP (24 Nov 2026)', () => {
     // apart, or one of the pair missed: the row is as drawn
     expect(h(mixed)).toContain('<div class="rc-kicks" role="img"');
     expect(h({ score: 6, marks: [true, true, true, true, false, true, true], levels: ['easy', 'easy', 'easy', 'hard', 'hard', 'easy', 'easy'], xp: 60 })).toContain('<div class="rc-kicks" role="img"');
-    // 390px and wider have the room (the rings are 2px apart at 390): nothing changes there
-    expect(css).toContain('@media (max-width: 389px){.rc-kicks.is-close .rc-k{width:34px;}.rc-kicks.is-close .rc-k i{width:30px;height:30px;}}');
-    expect(css).toContain('.rc-kicks.is-close .rc-k{width:28px;}.rc-kicks.is-close .rc-k i{width:24px;height:24px;}}');
+    // 28 Nov 2026: the dots are 24 wide and spread, 20px or more apart on every
+    // phone, so the rings (5px out) cannot touch and the row no longer steps
+    // down for a close pair. The class stays on the row; no rule hangs on it.
+    expect(css).not.toContain('.rc-kicks.is-close');
+    expect(css).toContain('.rc-k{display:flex;flex-direction:column;align-items:center;gap:7px;width:28px;}');
+    expect(css).toContain('.rc-k i{display:block;width:24px;height:24px;border-radius:50%;background:#FF3232;}');
+    expect(css).toContain('.rc-kicks{display:flex;justify-content:space-between;margin-top:22px;}');
   });
   it('with the crowd\'s numbers the colours and the ring are the same', () => {
     const html = h({ score: 5, marks: marks5, shares: [88, 71, 34, 63, 52, 12, 41], xp: 50 });

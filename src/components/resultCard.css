@@ -32,9 +32,16 @@
    pair is the stronger one Alex picked on 28 Nov 2026 ("go strongest"), the
    same as the quiz's progress pills (screens/quizQuestion.css). */
 .rc-kicks{display:flex;justify-content:space-between;margin-top:22px;}
-.rc-k{display:flex;flex-direction:column;align-items:center;gap:7px;width:38px;}
-.rc-k i{display:block;width:34px;height:34px;border-radius:50%;background:#FF3232;}
-.rc-k.is-in i{background:#66E61A;box-shadow:0 6px 14px -6px rgba(0,0,0,0.6);}
+/* 24 wide and spread edge to edge (28 Nov 2026, Alex: "are the circles too big
+   here?"; of three drawn ways he narrowed it to spread or left, and HQ built
+   spread). At 34 and in the stronger red, six misses outweighed the score,
+   which is the one loud thing on this card. Spread, the row holds the same
+   two edges as the score and the share button, and reads as the ten-dot quiz
+   row below already does. No shadow under a green dot any more: at this size
+   it read as a smudge. */
+.rc-k{display:flex;flex-direction:column;align-items:center;gap:7px;width:28px;}
+.rc-k i{display:block;width:24px;height:24px;border-radius:50%;background:#FF3232;}
+.rc-k.is-in i{background:#66E61A;}
 /* A hard one the player got: the same green dot with a gold ring round it, a
    2.5px ring 2.5px clear of the dot. Drawn as a border with the fill clipped
    to the content box, not as an outline: Safari before 16.4 draws an outline
@@ -55,12 +62,11 @@
 .rc-act:active{background:rgba(255,255,255,0.22);}
 .rc-act:disabled{opacity:0.6;cursor:default;}
 .rc-act:focus-visible{outline:2px solid #fff;outline-offset:2px;}
-/* Two ringed marks side by side: below 390px their rings would touch (the
-   dots are 7 to 12px apart there and each ring reaches 5px out), so on such a
-   day the whole row is a size smaller and the rings keep their measure. */
-@media (max-width: 389px){.rc-kicks.is-close .rc-k{width:34px;}.rc-kicks.is-close .rc-k i{width:30px;height:30px;}}
+/* (Two ringed marks side by side used to need a smaller row below 390px, when
+   the dots were 34 wide and 7 to 12px apart. At 24 the dots are 20px or more
+   apart on every phone and the rings, 5px out, cannot touch.) */
 /* The smallest phones: the discs and the score step down so nothing wraps. */
-@media (max-width: 359px){.rc{padding:18px 16px 20px;}.rc-num b{font-size:60px;}.rc-num > span{font-size:23px;}.rc-v{font-size:18px;}.rc-hero{gap:12px;}.rc-k{width:32px;}.rc-k i{width:28px;height:28px;}.rc-k em{font-size:10.5px;}.rc-kicks.is-close .rc-k{width:28px;}.rc-kicks.is-close .rc-k i{width:24px;height:24px;}}
+@media (max-width: 359px){.rc{padding:18px 16px 20px;}.rc-num b{font-size:60px;}.rc-num > span{font-size:23px;}.rc-v{font-size:18px;}.rc-hero{gap:12px;}.rc-k{width:26px;}.rc-k i{width:22px;height:22px;}.rc-k em{font-size:10.5px;}}
 @media (prefers-reduced-motion: reduce){.rc,.rc-say{animation:none;}}
 /* ROUND TWO OF THE FINISH (24 Nov 2026, Footle and the Daily 7). The screen's
    header names the game, so the card has no top line (.is-bare) and starts at
