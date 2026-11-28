@@ -18,7 +18,8 @@ describe('the unlit streak pill', () => {
     expect(home).toContain('}, [loginStreak, todayNum]);');
   });
   it('is drawn as approved: dark fill, grey flame, light grey number', () => {
-    expect(css).toContain('.hst-streak.is-open, .home-col-main .hst-streak.is-open{background:#1B1E27;border-color:rgba(255,255,255,0.10);color:#C9CDD9;-webkit-text-fill-color:#C9CDD9;}');
+    // --s2 is #1B1E27, the drawn fill, by its token
+    expect(css).toContain('.hst-streak.is-open, .home-col-main .hst-streak.is-open{background:var(--s2);border-color:rgba(255,255,255,0.10);color:#C9CDD9;-webkit-text-fill-color:#C9CDD9;}');
     expect(css).toContain('.hst-streak.is-open .hst-flame{color:#8A90A3;}');
   });
 });
