@@ -69,15 +69,19 @@ function Tile({ label, value, state, pre = null, post = null, sr = '', t }) {
  * One guess: the face, the name ("Latest guess" under the newest only), the
  * rank with its band word, then four tiles two by two. `v` is tileVerdicts()
  * for this guess, or null while the rules data loads (the tiles wait).
+ * The Mystery Player race (screens/MysteryRace.jsx) passes `note`, the
+ * guesser's disc and name, drawn where the daily shows "Latest guess", and
+ * `className`/`vars` for its newest row's highlight. Unset, the row is the
+ * daily's exactly.
  */
-export function GuessRow({ g, v, photo, latest, t, num, bandWord }) {
+export function GuessRow({ g, v, photo, latest, t, num, bandWord, note = null, className = '', vars = null }) {
   return (
-    <li className="mq-g" style={{ '--c': BAND_COLOUR[g.band] || BAND_COLOUR.cold }}>
+    <li className={className ? `mq-g ${className}` : 'mq-g'} style={{ '--c': BAND_COLOUR[g.band] || BAND_COLOUR.cold, ...vars }}>
       <div className="mq-gh">
         <Face entry={photo} px={52} />
         <div className="mq-gn">
           <b>{g.name}</b>
-          {latest && <em>{t('mq.latest')}</em>}
+          {note || (latest && <em>{t('mq.latest')}</em>)}
         </div>
         <div className="mq-gr">
           <b>{num(g.rank)}</b>

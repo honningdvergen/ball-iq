@@ -1,0 +1,103 @@
+/* The Mystery Player race (screens/MysteryRace.jsx), 28 Nov 2026. Drawn in
+   ball-iq-audit/2026-11-28/mystery-race/mystery-race-1.png (measures in
+   race-draw.cjs in ball-iq-audit/2026-11-24/finish/). Built on three approved
+   kits, imported as they are: passPlay.css (the page, the discs, the end
+   card), top10Turns.css (the chips with the ring, the pinned top, the name
+   list) and mystery.css (the header tiles, the pitch card, the field, the
+   guess rows, the finish's reveal). Only what the race adds is here, under
+   .mpr, so nothing else in the app is touched. Loaded with the mode's own lazy
+   chunk. */
+
+.mpr .mpr-h1 { margin: 0; }
+.mpr .mpr-p { margin: 3px 0 0; }
+.mpr .mpr-rules { margin: 14px 4px 0; }
+.mpr .mpr-wait { min-height: 50vh; }
+
+/* The chips: the Top 10 in turns chip, with "Closest" under the name and the
+   player's best rank as a 20px number (the drawing's .rc-sc). */
+.mpr .mpr-pin { padding-bottom: 10px; }
+.mpr .mpr-scs { padding-top: 14px; }
+.mpr .mpr-scs.is-many { padding-top: 14px; }
+/* A rank runs to four figures ("4,710") and a name to sixteen letters: beside
+   each other they cut the name to "Pla…" (found in WebKit, 29 Nov). So the
+   name has the chip's whole width on the first line, and "Closest" and the
+   number share the second, the number still at the chip's right end. */
+.mpr .mpr-sc { grid-template-rows: auto auto; row-gap: 6px; align-items: center; }
+.mpr .mpr-sc > .pp-disc { grid-row: 1 / span 2; }
+.mpr .mpr-sc-t { display: contents; }
+.mpr .mpr-sc-t b { grid-column: 2 / span 2; grid-row: 1; }
+.mpr .mpr-sc-t i { grid-column: 2; grid-row: 2; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 500 12px/1 var(--font); font-style: normal; color: #9BA0B8; }
+/* The drawn-back chips (72%) keep "Closest" readable (WCAG AA). */
+.mpr .mpr-sc:not(.is-turn) .mpr-sc-t i { color: #B4B8C4; }
+.mpr .mpr-sc-n { grid-column: 3; grid-row: 2; font-size: 20px; }
+.mpr .mpr-sc-n.is-none { color: #5E6270; font-weight: 600; }
+
+/* The pitch card holds "Who am I?" and the field only. */
+.mpr .mpr-card { margin-top: 32px; } /* the drawing: 14 under the chips, then the card's own 18 */
+.mpr-entry { position: relative; }
+.mpr-search { position: relative; }
+.mpr-search > svg, .mpr-search input { transition: opacity .14s ease; }
+.mpr-search.is-fade > svg, .mpr-search.is-fade input,
+.mpr-search.is-note > svg, .mpr-search.is-note input { opacity: 0; }
+.mpr-search input::placeholder { text-overflow: ellipsis; }
+/* The field's own ring (.mq-search.is-on) is its focus mark, as on the daily. */
+.pp .mpr-search input:focus-visible { outline: none; }
+/* "Already guessed": one quiet line in the field, then the prompt again. */
+.mpr-say { position: absolute; inset: 0; display: flex; align-items: center; gap: 12px; padding: 0 22px; opacity: 0; pointer-events: none; }
+.mpr-search.is-note .mpr-say { opacity: 1; }
+.mpr-say b { flex: 0 1 auto; min-width: 0; font: 700 16px/1 var(--font); color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mpr-say i { flex: none; font: 500 13.5px/1 var(--font); font-style: normal; color: rgba(255,255,255,.72); }
+.mpr-drop { z-index: 30; }
+
+.mpr-first { margin-top: 16px; }
+
+/* The guesses: Mystery Player's rows, the guesser's disc and name where the
+   daily says "Latest guess"; the newest row lights for a moment. */
+.mpr .mpr-label { margin-top: 16px; }
+.mpr-by { display: flex; align-items: center; gap: 6px; min-width: 0; font: 500 12.5px/1 var(--font); color: #9BA0B8; }
+.mpr-by .pp-disc { flex: none; }
+.mpr .mq-g { border-radius: 14px; }
+.mpr .mq-g.is-new { animation: mprLit .9s ease-out; }
+@keyframes mprLit {
+  0%, 25% { background: rgba(var(--pr), .14); box-shadow: 0 0 0 8px rgba(var(--pr), .14); }
+  100% { background: rgba(var(--pr), 0); box-shadow: 0 0 0 8px rgba(var(--pr), 0); }
+}
+
+/* The keyboard is up (or the window is short): the card gets shorter, so the
+   guesses keep some room under the pinned top. */
+.mpr.is-kb .mpr-scs { padding-top: 10px; }
+.mpr.is-kb .mpr-card { margin-top: 12px; padding: 14px 16px 14px; border-radius: 24px; }
+.mpr.is-kb .mq-who { font-size: 24px; }
+.mpr.is-kb .mpr-search { margin-top: 10px; }
+@media (max-height: 480px) {
+  .mpr .mpr-scs { padding-top: 10px; }
+  .mpr .mpr-card { margin-top: 12px; padding: 14px 16px 14px; border-radius: 24px; }
+  .mpr .mq-who { font-size: 24px; }
+  .mpr .mpr-search { margin-top: 10px; }
+}
+
+/* The end: the winner card with the secret player revealed inside it. */
+.mpr-win .pp-hero { margin-bottom: 14px; }
+.mpr-reveal { margin-top: 20px; padding: 22px 14px 14px; border-radius: 22px; background: rgba(0,0,0,.22); }
+.mpr-reveal .mq-fin-face { margin-bottom: 14px; }
+.mpr-reveal .mpr-fin-name { font-size: 24px; }
+.mpr-reveal .mq-fin-career { margin-top: 16px; }
+.mpr.is-end .mpr-label { margin-top: 26px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mpr-search > svg, .mpr-search input { transition: none; }
+  .mpr .mq-g.is-new { animation: none; }
+}
+
+/* The smallest phones (under 360): the two-player chips as Top 10 in turns
+   draws them there, the number a step smaller. */
+@media (max-width: 359px) {
+  .mpr .mpr-scs:not(.is-many) .mpr-sc-n { font-size: 18px; }
+  /* Two chips of 135: the disc beside the name only, so "Closest" and a
+     four-figure rank have the chip's whole width on the second line. */
+  .mpr .mpr-scs:not(.is-many) .mpr-sc > .pp-disc { grid-row: 1; }
+  .mpr .mpr-scs:not(.is-many) .mpr-sc-t i { grid-column: 1 / span 2; }
+  /* The name wraps rather than being cut ("Mystery Player race" at 320). */
+  .mpr .mpr-h1 { white-space: normal; font-size: 18px; text-wrap: balance; }
+  .mpr-reveal { padding-left: 10px; padding-right: 10px; }
+}
