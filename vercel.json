@@ -124,32 +124,32 @@
     {
       "source": "/trail",
       "destination": "/transfer-trail/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/trail/",
       "destination": "/transfer-trail/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/mystery",
       "destination": "/mystery-player/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/top10",
       "destination": "/play?game=top10",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/draft",
       "destination": "/play?game=draft",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/mystery/",
       "destination": "/mystery-player/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/lists/most-premier-league-titles",
