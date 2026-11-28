@@ -424,3 +424,18 @@ describe('the typing screen: the number sits in the middle, above the keys', () 
     expect(rule('.bp-card')).not.toMatch(/text-align:center/);
   });
 });
+
+// 28 Nov 2026: the scale's red fails contrast as a headline on the pitch card.
+describe('the headline on the pitch card can be read', async () => {
+  const { ballparkTierInk, ballparkTierColour, BALLPARK_RED, BALLPARK_RED_ON_PITCH } = await import('../../src/lib/ballpark.js');
+  const lum = (h) => { const [r, g, b] = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4)); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
+  const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
+  it('every band clears 3:1 on both of the card\'s greens', () => {
+    for (let tier = 0; tier <= 4; tier++) for (const green of ['#0F4A2C', '#125231']) expect(ratio(ballparkTierInk(tier), green)).toBeGreaterThanOrEqual(3);
+  });
+  it('only the red band is lightened, and only as text on the card', () => {
+    for (let tier = 0; tier <= 3; tier++) expect(ballparkTierInk(tier)).toBe(ballparkTierColour(tier));
+    expect(ballparkTierColour(4)).toBe(BALLPARK_RED);
+    expect(ballparkTierInk(4)).toBe(BALLPARK_RED_ON_PITCH);
+  });
+});

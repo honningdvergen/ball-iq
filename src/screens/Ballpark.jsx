@@ -33,7 +33,7 @@ import { ChevronLeft, Delete, ArrowRight, Share, Check, ArrowUpRight, Users } fr
 import "./ballpark.css";
 import {
   BALLPARK_PER_DAY, BALLPARK_DAYS, BALLPARK_GREEN, BALLPARK_YELLOW, BALLPARK_ORANGE, BALLPARK_RED,
-  ballparkSlot, ballparkSaveKey, ballparkDay, ballparkTier, ballparkMiss, ballparkTierColour,
+  ballparkSlot, ballparkSaveKey, ballparkDay, ballparkTier, ballparkMiss, ballparkTierColour, ballparkTierInk,
   ballparkTrackX, trackReach, TRACK_HALF, ballparkCount, ballparkDaySentence, ballparkShareText,
   pressKey, keypadValue, keypadShown, fullNumber, roundedParts, loadBallpark, saveBallpark,
 } from "../lib/ballpark.js";
@@ -284,7 +284,7 @@ function Reveal({ q, guess, last, onNext }) {
         {/* The miss is the headline, in its band's colour; the band's word beside
             it drops under it when the two do not fit on one line. */}
         <div className="bp-verdict" aria-hidden="true">
-          <span className="bp-miss" style={{ color: ballparkTierColour(tier), WebkitTextFillColor: ballparkTierColour(tier) }}>{miss}</span>
+          <span className="bp-miss" style={{ color: ballparkTierInk(tier), WebkitTextFillColor: ballparkTierInk(tier) }}>{miss}</span>
           <span className="bp-band">{band}</span>
         </div>
         <p className="bp-said" aria-hidden="true">{said}</p>

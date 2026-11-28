@@ -119,6 +119,13 @@ export const BALLPARK_ORANGE = "#FF9B5A";
 export const BALLPARK_RED = "#FF3232";
 const TIER_COLOUR = [BALLPARK_GREEN, BALLPARK_GREEN, BALLPARK_YELLOW, BALLPARK_ORANGE, BALLPARK_RED];
 export const ballparkTierColour = (tier) => TIER_COLOUR[tier] ?? BALLPARK_RED;
+// The same colour as TEXT ON THE PITCH CARD. The scale's red measures 2.53 to
+// 2.83:1 on the card's two greens (#0F4A2C, #125231), under the 3:1 a large
+// headline needs; this lighter red measures 3.38 to 3.79. Only the headline on
+// the card uses it: the track, the dots and the rows on the dark page keep the
+// scale's own red. (HQ, 28 Nov 2026; the builder measured the failure.)
+export const BALLPARK_RED_ON_PITCH = "#FF6E6E";
+export const ballparkTierInk = (tier) => (ballparkTierColour(tier) === BALLPARK_RED ? BALLPARK_RED_ON_PITCH : ballparkTierColour(tier));
 
 // ── The track ──────────────────────────────────────────────────────────────
 // One horizontal bar in place of the goal (Alex, 28 Nov 2026: "i liked the
