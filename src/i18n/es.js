@@ -2387,4 +2387,11 @@ export default {
   'race.rules': 'Por turnos, un intento cada uno: cada intento recibe un puesto y sus cuatro casillas lo comparan con el jugador secreto. Gana quien lo nombre primero. Sin pistas.',
   'race.said': '{who}: {name}, puesto {r}.',
   'race.loadFail': 'No se pudieron cargar los jugadores.',
+  // Top 10 played alone, the play screen redrawn (28 Nov 2026). Not yet read by a native reviewer.
+  'top10.about': 'Sobre esta lista',
+  'top10.gotIt': 'Entendido',
+  'top10.count': '{n} de {total}',
+  'top10.hintLeft': 'Pista · quedan {n}',
+  'top10.noHints': 'No quedan pistas',
+  'top10.showList': 'Enséñame la lista',
 };
