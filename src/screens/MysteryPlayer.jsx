@@ -526,9 +526,13 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
                 // pill used to be: in two weeks 31 taps on the web page landed on
                 // a starter's name or its line and did nothing (Clarity, dead
                 // clicks). The pill stays as the row's visible cue.
-                <button key={p.id} type="button" className="mq-row is-start" onClick={() => submit(p)} aria-label={t('mq.guessAria', { name: p.name })}>
+                // No aria-label: the row is named by what it shows ("Gianluigi
+                // Buffon, 1978 · Juventus, Guess"), so the spoken name holds the
+                // visible words (WCAG 2.5.3; a label of "Guess Buffon" over a row
+                // that also prints his year and club failed that check).
+                <button key={p.id} type="button" className="mq-row is-start" onClick={() => submit(p)}>
                   <span className="mq-row-t"><b>{p.name}</b><i>{[line.born, line.club].filter(Boolean).join(' · ')}</i></span>
-                  <span className="mq-go" aria-hidden="true">{t('mq.guess')}</span>
+                  <span className="mq-go">{t('mq.guess')}</span>
                 </button>
               );
             })}

@@ -29,7 +29,7 @@ describe('Mystery Player first moves', () => {
     expect(SRC).toContain('{!done && rows.length === 0 && !q && starters.length > 0 && (');
     // The whole row since 28 Nov 2026 (it was the Guess pill alone, and taps on the name did nothing).
     expect(SRC).toMatch(/<button key=\{p\.id\} type="button" className="mq-row is-start" onClick=\{\(\) => submit\(p\)\}/);
-    expect(SRC).toContain('<span className="mq-go" aria-hidden="true">{t(\'mq.guess\')}</span>');
+    expect(SRC).toContain('<span className="mq-go">{t(\'mq.guess\')}</span>');
   });
   it('the curated list does not hold the politician the open pool does', () => {
     const orban = POOL.find((p) => /Viktor Orb/.test(p.name));
