@@ -27,7 +27,8 @@ describe('the first open daily says what playing it does', () => {
   it('only when a streak is open, on the first row not done, in the pill\'s yellow', () => {
     expect(home).toContain('const first = rows.find((r) => !r.done);');
     expect(home).toContain('first.sub = t("home.keepStreak", { count: loginStreak }); first.keep = true;');
-    expect(css).toContain('.t7s-sub.is-keep{color:#FFC107;-webkit-text-fill-color:#FFC107;font-weight:600;}');
+    // the pill's own yellow, by its token (tests/unit/no-inlined-palette-hex.test.js)
+    expect(css).toContain('.t7s-sub.is-keep{color:var(--gold);-webkit-text-fill-color:var(--gold);font-weight:600;}');
   });
   it('no shield is drawn on Home', () => {
     expect(home).not.toMatch(/<Shield\b/);
