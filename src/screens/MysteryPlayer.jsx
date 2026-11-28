@@ -522,10 +522,14 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
             {starters.map((p) => {
               const line = CAREERS ? starterLine(p, { careers: CAREERS, year }) : { born: p.born, club: null };
               return (
-                <div key={p.id} className="mq-row is-start">
+                // THE WHOLE ROW IS THE BUTTON (28 Nov 2026). Only the small Guess
+                // pill used to be: in two weeks 31 taps on the web page landed on
+                // a starter's name or its line and did nothing (Clarity, dead
+                // clicks). The pill stays as the row's visible cue.
+                <button key={p.id} type="button" className="mq-row is-start" onClick={() => submit(p)} aria-label={t('mq.guessAria', { name: p.name })}>
                   <span className="mq-row-t"><b>{p.name}</b><i>{[line.born, line.club].filter(Boolean).join(' · ')}</i></span>
-                  <button type="button" className="mq-go" onClick={() => submit(p)} aria-label={t('mq.guessAria', { name: p.name })}>{t('mq.guess')}</button>
-                </div>
+                  <span className="mq-go" aria-hidden="true">{t('mq.guess')}</span>
+                </button>
               );
             })}
           </div>

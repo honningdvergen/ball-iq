@@ -25,9 +25,11 @@ describe('Mystery Player first moves', () => {
     expect(block).not.toMatch(/answer\.slot|answer\.born/);
     expect(SRC).toContain('import ANSWER_IDS from "../data/mysteryAnswers.json";');
   });
-  it('show only before the first guess, and a tap on the Guess pill makes the guess', () => {
+  it('show only before the first guess, and a tap anywhere on the row makes the guess', () => {
     expect(SRC).toContain('{!done && rows.length === 0 && !q && starters.length > 0 && (');
-    expect(SRC).toMatch(/className="mq-go" onClick=\{\(\) => submit\(p\)\}/);
+    // The whole row since 28 Nov 2026 (it was the Guess pill alone, and taps on the name did nothing).
+    expect(SRC).toMatch(/<button key=\{p\.id\} type="button" className="mq-row is-start" onClick=\{\(\) => submit\(p\)\}/);
+    expect(SRC).toContain('<span className="mq-go" aria-hidden="true">{t(\'mq.guess\')}</span>');
   });
   it('the curated list does not hold the politician the open pool does', () => {
     const orban = POOL.find((p) => /Viktor Orb/.test(p.name));

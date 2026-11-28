@@ -217,6 +217,11 @@ const { footleClue } = await import('../../src/lib/wordle.js');
 const { wrongPathNote } = await import('../../src/lib/trail.js');
 const { reasonLine, topShare } = await import('../../src/lib/mysteryPlayer.js');
 const { formatAsOf } = await import('../../src/lib/top10.js');
+// 28 Nov 2026: Mystery Player's three starters are whole-row buttons (only the Guess pill was one,
+// and taps on a starter's name did nothing). Four fresh-board entries moved, twelve rows in all, by
+// that markup alone: each row's div became the button carrying the same aria-label, and the pill
+// became a span hidden from assistive tech. Rewritten by one pattern over the old golden; the
+// comparison below is the proof that the pattern matches what the screen now renders.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-games.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 const html2 = (node) => renderToStaticMarkup(React.createElement(React.Fragment, null, node));
