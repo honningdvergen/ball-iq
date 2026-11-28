@@ -65,10 +65,12 @@ describe('the card', () => {
     const levels = ['easy', 'medium', 'hard', 'medium', 'easy', 'hard', 'medium'];
     const html = h({ score: 5, marks: marks5, levels });
     const labels = [...html.matchAll(/<em>([^<]*)<\/em>/g)].map((m) => m[1].replace(/\u00a0/g, ''));
-    expect(labels).toEqual(['', '', 'Hard', '', '', 'Hard', '']);
-    // Number 6 was hard and right: gold. Number 3 was hard and wrong: marked, not gold.
+    // Since 28 Nov 2026 only a hard one the player GOT is labelled (a missed one carried a lone grey
+    // "Hard" that explained nothing). Number 6 was hard and right: gold. Number 3 was hard and wrong: a
+    // red dot like any miss, with no word under it.
+    expect(labels).toEqual(['', '', '', '', '', 'Hard', '']);
     expect(html).toContain('<span class="rc-k is-in is-star"><i></i><em>Hard</em></span>');
-    expect(html).toContain('<span class="rc-k"><i></i><em>Hard</em></span>');
+    expect(html).not.toContain('<span class="rc-k"><i></i><em>Hard</em></span>');
     expect(html.match(/is-star/g).length).toBe(1);
     expect(text(html)).toContain("You got number 6. One of today's hard ones.");
     expect(html).not.toContain('%');
@@ -80,7 +82,8 @@ describe('the card', () => {
     const none = h({ score: 1, marks: [false, false, false, true, false, false, false], levels });
     expect(none).not.toContain('rc-note');
     expect(none).not.toContain('is-star');
-    expect(none).toContain('<em>Hard</em>');
+    // none got: no label at all, and no empty label row either
+    expect(none).not.toContain('<em>');
   });
   it('a day with no hard question has no labels and no line; a list of the wrong length is no list', () => {
     const plain = h({ score: 5, marks: marks5, levels: Array(7).fill('medium') });
@@ -155,9 +158,9 @@ describe('the marks and the XP (24 Nov 2026)', () => {
     // An outline is square in Safari before 16.4 whatever the radius.
     expect(star).not.toContain('outline');
   });
-  it('a hard one missed is red like any miss, with the quiet label under it', () => {
+  it('a hard one missed is red like any miss, with no label under it', () => {
     const html = h(mixed);
-    expect(html).toContain('<span class="rc-k"><i></i><em>Hard</em></span>');
+    expect(html).not.toContain('<span class="rc-k"><i></i><em>Hard</em></span>');
     expect(rule('.rc-k em')).toContain('color:rgba(255,255,255,0.5)');
     // the gold label and the gold words in the line are as they were
     expect(rule('.rc-k.is-star em')).toContain('color:#FFD34D');
@@ -193,7 +196,8 @@ describe('the marks and the XP (24 Nov 2026)', () => {
     expect(h(mixed)).not.toContain('Some tough ones');
     // a hard one missed and none got: no hard line, so the sentence again
     const missed = h({ score: 1, marks: [true, false, false, false, false, false, false], levels, sub: "Tomorrow's seven are brand new.", xp: 10 });
-    expect(text(missed)).toContain("+10 XP Hard Hard Tomorrow's seven are brand new.");
+    // (no grey "Hard" under the two missed hard ones since 28 Nov 2026)
+    expect(text(missed)).toContain("+10 XP Tomorrow's seven are brand new.");
     // and a card with no XP never moves its sentence
     const plain = h({ score: 5, marks: marks5, levels: Array(7).fill('medium'), sub: 'Some tough ones in there today.' });
     expect(plain).toContain('<div class="rc-sub">Some tough ones in there today.</div>');

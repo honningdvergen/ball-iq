@@ -121,7 +121,13 @@ export function ResultCard({ title, tag = null, score, scoreNode = null, outOf, 
   const withShares = Array.isArray(shares) && Array.isArray(marks) && shares.length === marks.length && shares.every((p) => Number.isFinite(p));
   const star = withShares ? starIndex(marks, shares) : -1;
   const story = withShares ? null : hardStory(t, marks, levels);
-  const anyHard = !!story && story.hard.some(Boolean);
+  // THE LABEL IS ONLY FOR A HARD ONE THE PLAYER GOT (28 Nov 2026). A missed
+  // hard one used to carry a grey "Hard" too: on a 1/7 day that was one lone
+  // grey word under one red dot, with no line to explain it (the line is only
+  // written when a hard one was got). Alex, on "remove it. One label under
+  // one dot out of seven explains nothing": "yeah go ahead now". The gold
+  // label stays, under the ringed dot the line above the button talks about.
+  const anyHard = !!story && story.got.some(Boolean);
   // Nothing earned is not announced: there is no "+0 XP".
   const xpOn = Number.isFinite(xp) && xp > 0;
   // A game with no strip (its board is the picture) may hand over its own line.
@@ -168,7 +174,7 @@ export function ResultCard({ title, tag = null, score, scoreNode = null, outOf, 
               <i />
               {withShares ? <em>{Math.round(shares[i])}%</em>
                 // Every column keeps the label's line once one has it, so the discs stay level.
-                : anyHard ? <em>{story.hard[i] ? t("rc.hard") : "\u00a0"}</em> : null}
+                : anyHard ? <em>{story.got[i] ? t("rc.hard") : "\u00a0"}</em> : null}
             </span>
           ))}
         </div>
