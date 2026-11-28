@@ -116,7 +116,7 @@ export function hardStory(t, marks, levels) {
   return { hard, got, note };
 }
 
-export function ResultCard({ title, tag = null, score, scoreNode = null, outOf, verdict, sub = null, xp = null, marks = null, shares = null, levels = null, note: hostNote = null, picture = null, action = null, head = true, badge = null }) {
+export function ResultCard({ title, tag = null, score, scoreNode = null, outOf, verdict, sub = null, xp = null, marks = null, shares = null, levels = null, note: hostNote = null, picture = null, action = null, head = true, badge = null, xpLine = true }) {
   const t = useT();
   const withShares = Array.isArray(shares) && Array.isArray(marks) && shares.length === marks.length && shares.every((p) => Number.isFinite(p));
   const star = withShares ? starIndex(marks, shares) : -1;
@@ -154,7 +154,11 @@ export function ResultCard({ title, tag = null, score, scoreNode = null, outOf, 
         <div className="rc-say" key={xpOn ? `${verdict}|xp` : `${verdict}|${sub ?? ""}`}>
           <div className="rc-v">{verdict}</div>
           {(!xpOn || subStays) && sub && <div className="rc-sub">{sub}</div>}
-          {xpOn && <div className="rc-xp">{rich(t("rs.xp"), { n: xp })}</div>}
+          {/* The dailies' finish says the XP in its own card under the list
+              (DailyDone.jsx, 28 Nov 2026) and asks for no line here
+              (xpLine={false}); the card keeps the layout the XP gives it, so
+              only the line's space closes up. The quiz and Survival keep it. */}
+          {xpOn && xpLine && <div className="rc-xp">{rich(t("rs.xp"), { n: xp })}</div>}
         </div>
       </div>
       {Array.isArray(marks) && marks.length > 0 && (
