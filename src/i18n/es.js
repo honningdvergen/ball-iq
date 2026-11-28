@@ -2365,4 +2365,26 @@ export default {
   'mq.hints_other': '{count} pistas',
   'mq.revealed_one': 'Revelado tras {count} intento',
   'mq.revealed_other': 'Revelado tras {count} intentos',
+  // The Mystery Player race, pass and play's fifth mode (28 Nov 2026; drawing
+  // ball-iq-audit/2026-11-28/mystery-race/mystery-race-1.png, "Yes, build it").
+  // Not yet read by a native reviewer.
+  'race.name': 'Carrera de Mystery Player',
+  'race.desc': 'Por turnos: gana quien lo nombre primero',
+  'race.sub': 'Gana quien nombre primero al jugador',
+  'race.player': 'Jugador',
+  'race.random': 'Un jugador misterioso al azar',
+  'race.never': 'Nunca el del día',
+  'race.closest': 'Más cerca',
+  'race.closestAria': 'Más cerca: puesto {r}',
+  'race.noGuess': 'Aún sin intento',
+  'race.closestSoFar': 'Más cerca hasta ahora',
+  'race.yourGuess': '{name}, tu intento',
+  'race.guesses': 'Intentos · {n}',
+  'race.already': 'Ya probado',
+  'race.namedOn': 'Acertado en el intento {n}',
+  'race.nobody': 'Nadie lo acertó',
+  'race.another': 'Jugar otra',
+  'race.rules': 'Por turnos, un intento cada uno: cada intento recibe un puesto y sus cuatro casillas lo comparan con el jugador secreto. Gana quien lo nombre primero. Sin pistas.',
+  'race.said': '{who}: {name}, puesto {r}.',
+  'race.loadFail': 'No se pudieron cargar los jugadores.',
 };

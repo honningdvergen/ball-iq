@@ -2483,4 +2483,25 @@ export default registerEnglish({
   't10t.pick': 'Pick a name from the list',
   // The pass and play row on a quiz's results (27 Nov 2026).
   'rs.passSub': 'Play a mate on this phone',
+  // The Mystery Player race, pass and play's fifth mode (28 Nov 2026; drawing
+  // ball-iq-audit/2026-11-28/mystery-race/mystery-race-1.png, "Yes, build it").
+  'race.name': 'Mystery Player race',
+  'race.desc': 'Take turns, first to name them wins',
+  'race.sub': 'First to name the player wins',
+  'race.player': 'Player',
+  'race.random': 'A mystery player at random',
+  'race.never': 'Never today\'s daily',
+  'race.closest': 'Closest',
+  'race.closestAria': 'Closest: rank {r}',
+  'race.noGuess': 'No guess yet',
+  'race.closestSoFar': 'Closest so far',
+  'race.yourGuess': '{name}, your guess',
+  'race.guesses': 'Guesses · {n}',
+  'race.already': 'Already guessed',
+  'race.namedOn': 'Named on guess {n}',
+  'race.nobody': 'Nobody got it',
+  'race.another': 'Play another',
+  'race.rules': 'Take turns, one guess each: every guess is ranked, and its four tiles compare it with the secret player. The first to name the player wins. No hints.',
+  'race.said': '{who}: {name}, rank {r}.',
+  'race.loadFail': 'Couldn\'t load the players.',
 });
