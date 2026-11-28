@@ -149,3 +149,23 @@ describe('the screen holds to the rules', () => {
     expect(lp).not.toMatch(/^import .*MysteryRace/m);
   });
 });
+
+// 28 Nov 2026: the first race played from the build had Sven-Göran Eriksson as
+// its secret (a manager; four Swedish lower-division clubs as a player). The
+// answers file holds people the daily refuses; the schedule holds only those
+// who passed the fame bar.
+describe('the race draws its secret from the daily schedule', () => {
+  const screen = read('src/screens/MysteryRace.jsx');
+  const SCHEDULE = JSON.parse(read('src/data/mysterySchedule.json'));
+  it('the screen hands raceBank the schedule, not the whole answers file', () => {
+    expect(screen).toContain('raceBank(DAILY_SCHEDULE,');
+    expect(screen).not.toContain('raceBank(ANSWER_IDS,');
+  });
+  it('the schedule leaves plenty to race after the month is barred, and no one twice', () => {
+    expect(new Set(SCHEDULE).size).toBe(SCHEDULE.length);
+    expect(SCHEDULE.length - 32).toBeGreaterThan(300);
+  });
+  it('the manager who started this is not a secret', () => {
+    expect(SCHEDULE).not.toContain('Q218369');
+  });
+});

@@ -39,6 +39,7 @@ import {
   barredDailyIds, raceBank, pickSecret, newRace, playGuess, giveUpRace, closestBy, raceResult,
 } from "../lib/mysteryRace.js";
 import ANSWER_IDS from "../data/mysteryAnswers.json";
+import DAILY_SCHEDULE from "../data/mysterySchedule.json";
 import { PlayerDisc, playerVars } from "./passPlayParts.jsx";
 import { GuessRow, Face, FlagImg, CreditsSheet } from "./mysteryParts.jsx";
 import "./passPlay.css";
@@ -92,7 +93,14 @@ export default function MysteryRace({ players, onExit, onChange }) {
   const bank = useMemo(() => {
     if (!ready || !pool.length) return [];
     const held = new Set(pool.map((p) => p.id));
-    return raceBank(ANSWER_IDS, barredDailyIds(dayIndex, (d) => mysteryAnswerIds(d)), (id) => held.has(id));
+    // ⚠️ THE SECRETS ARE THE DAILY'S OWN PLAYERS, NOT THE WHOLE ANSWERS FILE
+    // (28 Nov 2026, HQ's first play of the build). mysteryAnswers.json is the
+    // list the ranking reads, 648 names; it still holds people the daily
+    // itself refuses because nobody knows them as players. The first race
+    // played was Sven-Göran Eriksson: four Swedish lower-division clubs, and
+    // no hints to help. The schedule is the answers that passed the fame bar
+    // (scripts/mystery-answer-bar.mjs): 400 players, past days and future.
+    return raceBank(DAILY_SCHEDULE, barredDailyIds(dayIndex, (d) => mysteryAnswerIds(d)), (id) => held.has(id));
   }, [ready, pool, dayIndex]);
 
   const [round, setRound] = useState(null); // { secret, n }

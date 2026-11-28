@@ -11,7 +11,8 @@
 //
 // What HQ settled where the drawing is silent (each is one constant or one
 // function here, for Alex to overrule):
-//   - the secret is one of the curated answers (mysteryAnswers.json), at
+//   - the secret is one of the daily's own answers (mysterySchedule.json:
+//     the players who passed the fame bar, past days and future), at
 //     random, never the daily's answer for yesterday, today or the next
 //     RACE_AHEAD_DAYS days, and not one already raced this sitting;
 //   - a player anyone has already guessed is refused and the turn is kept;
