@@ -611,7 +611,7 @@ export default {
   'ts.resetFail': 'Couldn\'t reset stats — try again when online',
   'ts.roomInviting': 'Room ready — inviting {name}',
   'ts.roomReady': 'Room ready — share the invite link',
-  'ts.shield': '🛡️ Streak shield used — your {n}-day streak is safe!',
+  'ts.shield': 'A shield covered the day you missed. Your {n}-day streak is safe.',
   'ts.statsCleared': '✓ Stats cleared',
   'ts.storage': '⚠️ Storage full — clear browser data to continue saving progress',
   'ts.streak100': '100-day streak — you are a legend',

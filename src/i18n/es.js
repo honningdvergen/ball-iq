@@ -2147,7 +2147,7 @@ export default {
   'rp.title': '¿Qué le pasa?',
   'rp.sub': 'Un toque y sabremos exactamente qué arreglar.',
   'rp.flag': 'Solo marcarla',
-  'ts.shield': '🛡️ Has usado un escudo: ¡tu racha de {n} días está a salvo!',
+  'ts.shield': 'Un escudo ha cubierto el día que faltaste. Tu racha de {n} días está a salvo.',
   'ts.reset': '💔 Racha reiniciada: día {n} de la reconstrucción. Tu mejor marca: {best} 🔥',
   'ts.streak3': '3 días seguidos: así empieza una racha',
   'ts.streak7': 'Racha de 7 días: ya es un hábito',

@@ -716,7 +716,7 @@ export const STEP7_EN = {
   'rp.title': 'What’s wrong with it?',
   'rp.sub': 'One tap — it tells us exactly what to fix.',
   'rp.flag': 'Just flag it',
-  'ts.shield': '🛡️ Streak shield used — your {n}-day streak is safe!',
+  'ts.shield': 'A shield covered the day you missed. Your {n}-day streak is safe.',
   'ts.reset': '💔 Streak reset — day {n} of the rebuild. Your best: {best} 🔥',
   'ts.streak3': '3 days in a row — that\'s how a streak starts',
   'ts.streak7': '7-day streak — you\'re building a habit',
