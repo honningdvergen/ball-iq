@@ -1,11 +1,11 @@
 // Ballpark (prototype, web only, 20 Nov 2026): three football numbers a day,
-// one guess each, scored on how close you got.
+// one guess each, told how close you got.
 //
 // Alex, 20 Nov 2026: "maybe fermi gg for example into a gamemode". The mechanic
 // (estimate a number, see the truth and how far off you were) is the genre's;
-// the name, the look, the scoring scale and every question are ours.
+// the name, the look, the bands and every question are ours.
 //
-// Pure logic only: nothing here touches the DOM, so the scoring is testable and
+// Pure logic only: nothing here touches the DOM, so the judging is testable and
 // the screen (screens/Ballpark.jsx) stays a thin view over it.
 //
 // ⚠️ ZERO ERROR applies to the DATA, not just this code. Every number in
@@ -16,7 +16,6 @@
 import DATA from "../data/ballparkQuestions.json";
 
 export const BALLPARK_PER_DAY = 3;
-export const BALLPARK_MAX = 100 * BALLPARK_PER_DAY;
 // The largest value the keypad will build: twelve whole digits. Football's
 // biggest honest numbers are television audiences in the billions.
 export const BALLPARK_VALUE_CAP = 1e12;
@@ -56,7 +55,7 @@ export function ballparkDay(slot, days = BALLPARK_DAYS) {
   return ids.map(ballparkQuestion).filter(Boolean);
 }
 
-// ── Scoring ────────────────────────────────────────────────────────────────
+// ── How far out ───────────────────────────────────────────────────────────
 // How many times out you were, always >= 1: 2 means double or half.
 export function ballparkFactor(guess, answer) {
   const g = Number(guess), a = Number(answer);
@@ -73,17 +72,10 @@ export function ballparkExact(guess, answer) {
   return g > 0 && a > 0 && Math.abs(g - a) <= a * 1e-9;
 }
 
-// 100 for exact and only for exact, 99 at best otherwise, 70 for a factor of
-// two, 0 from a factor of ten. A log scale, because being 3 goals out on 30 and
-// 300,000 people out on 3 million are the same size of miss.
-export function ballparkPoints(guess, answer) {
-  const f = ballparkFactor(guess, answer);
-  if (!Number.isFinite(f)) return 0;
-  if (ballparkExact(guess, answer)) return 100;
-  return Math.min(99, Math.max(0, Math.round(100 * (1 - Math.log10(f)))));
-}
-
-// 0 Top corner · 1 On target · 2 Off the post · 3 Wide · 4 Row Z
+// The band a guess falls in, by how many times out it was (28 Nov 2026: the
+// goal's words went with the goal and the points):
+// 0 Spot on · 1 Very close · 2 In the ballpark · 3 Well off · 4 Miles off.
+// Each edge belongs to the better band: a factor of exactly 2 is in the ballpark.
 export const BALLPARK_TIER_AT = [1.05, 1.25, 2, 5];
 export function ballparkTier(guess, answer) {
   const f = ballparkFactor(guess, answer);
@@ -116,50 +108,73 @@ export function ballparkMiss(guess, answer, locale) {
   return { side, x: factorLabel(f, locale) };
 }
 
-// Where the guess sits on the reveal's scale: -1 is a tenth of the answer (or
-// worse), 0 is exact, 1 is ten times it (or worse).
-export function ballparkOffset(guess, answer) {
-  const g = Number(guess), a = Number(answer);
-  if (!(g > 0) || !(a > 0)) return -1;
-  return Math.max(-1, Math.min(1, Math.log10(g / a)));
+// ── The colour scale ───────────────────────────────────────────────────────
+// One scale, used everywhere in the mode (the headline, the track, the dots,
+// the rows, the share squares): green to 25% out, yellow to double or half,
+// orange to five times, red beyond. Five words, four colours: Spot on is green,
+// like Very close (Alex's to overrule, 28 Nov 2026).
+export const BALLPARK_GREEN = "#66E61A";
+export const BALLPARK_YELLOW = "#FFC107";
+export const BALLPARK_ORANGE = "#FF9B5A";
+export const BALLPARK_RED = "#FF3232";
+const TIER_COLOUR = [BALLPARK_GREEN, BALLPARK_GREEN, BALLPARK_YELLOW, BALLPARK_ORANGE, BALLPARK_RED];
+export const ballparkTierColour = (tier) => TIER_COLOUR[tier] ?? BALLPARK_RED;
+
+// ── The track ──────────────────────────────────────────────────────────────
+// One horizontal bar in place of the goal (Alex, 28 Nov 2026: "i liked the
+// colored horiziontal bar thing you did though"). The answer is its middle;
+// too low runs left, too high right, painted in the zones of the scale above,
+// mirrored. Each band is given room rather than drawn to scale: from the middle
+// green runs 0 to 40 units, yellow to 86, orange to 128, red the last 8, to 136.
+// Inside its own band a guess is placed by its factor on a log scale
+// (~/ball-iq-audit/2026-11-24/finish/bp-draw4.cjs, the drawing Alex approved).
+// Anything past five times out sits in the middle of the red end cap (132),
+// however far out it was, so a dot never leaves the track. Exactly five times
+// is still Well off, and lands on its edge, 128.
+export const TRACK_HALF = 136;
+export const TRACK_EDGES = [[1, 0], [1.25, 40], [2, 86], [5, 128]];
+export const TRACK_CAP = 132;
+export function trackReach(factor) {
+  const f = Number(factor);
+  if (!(f >= 1)) return 0;
+  if (f > 5) return TRACK_CAP;
+  let k = 1;
+  while (f > TRACK_EDGES[k][0]) k++;
+  const [f0, d0] = TRACK_EDGES[k - 1], [f1, d1] = TRACK_EDGES[k];
+  return d0 + (Math.log(f / f0) / Math.log(f1 / f0)) * (d1 - d0);
+}
+// Where a guess sits, in track units from the middle: negative too low,
+// positive too high, 0 exact. Between -132 and 132.
+export function ballparkTrackX(guess, answer) {
+  const side = ballparkSide(guess, answer);
+  return side === 0 ? 0 : side * trackReach(ballparkFactor(guess, answer));
 }
 
-// ── The shot map ───────────────────────────────────────────────────────────
-// Every guess is a shot at goal, and the picture says what the tier's name
-// says: a ball in the top corner, on target, on the post, wide of it, or up in
-// Row Z. Left of the goal is too low, right is too high. Alex, 20 Nov 2026, on
-// the first results screen (a list of text): "this looks bad though does it
-// not?" It did: there was nothing to look at. The goal is ours; no other
-// estimation game draws its result this way.
-//
-// Drawn in a 320 x 150 box, of which the top 12 are cropped away (screens/
-// Ballpark.jsx ShotMap): ground at y 128, the posts at x 96 and 224, the bar at
-// y 50. The goal is most of the picture; only Row Z uses the corners above it.
-export const SHOT_BOX = { w: 320, h: 150, top: 12, ground: 128, left: 96, right: 224, bar: 50, spot: { x: 160, y: 143 } };
-const TIER_LOG = [0, Math.log10(1.05), Math.log10(1.25), Math.log10(2), Math.log10(5), 1];
-// Where shot `i` (0, 1, 2) lands. `i` only nudges the height, so three shots of
-// the same kind on the same side do not sit on top of each other.
-export function shotSpot(guess, answer, i = 0) {
-  const tier = ballparkTier(guess, answer);
-  const o = Math.abs(ballparkOffset(guess, answer));
-  const side = Number(guess) < Number(answer) ? -1 : 1;
-  // How far through its own tier the miss is, 0 to 1.
-  const u = Math.max(0, Math.min(1, (o - TIER_LOG[tier]) / ((TIER_LOG[tier + 1] - TIER_LOG[tier]) || 1)));
-  const nudge = [0, 14, -14][i] || 0;
-  const cx = 160;
-  if (tier === 0) return { tier, x: cx + side * 50, y: 63 + Math.abs(nudge) * 0.5 };  // tucked under the bar, inside the post
-  if (tier === 1) return { tier, x: cx + side * (8 + 26 * u), y: 102 + nudge * 0.7 };  // inside the frame, drifting to the post
-  if (tier === 2) return { tier, x: cx + side * 64, y: 96 + nudge };                 // on the post itself
-  if (tier === 3) return { tier, x: cx + side * (86 + 34 * u), y: 119 - Math.abs(nudge) * 0.4 }; // rolling past it
-  return { tier, x: cx + side * (132 + 14 * u), y: 32 + Math.abs(nudge) };           // high and far: Row Z
+// ── The day ────────────────────────────────────────────────────────────────
+// The day is a COUNT, like every other daily: how many of the three guesses
+// were in the ballpark, within double or half (a factor of exactly 2 counts).
+// Higher is better. Alex, 28 Nov 2026, on an average: "it should instantly make
+// sense you know, how good you did today"; on the count: "Yes, that works".
+// If a later job ranks Ballpark between players, ties on the count need a
+// second key nobody sees (the average miss, as a log of the factor).
+export function ballparkCount(guesses, questions) {
+  return questions.reduce((n, q, i) => n + (guesses[i] > 0 && ballparkFactor(guesses[i], q.answer) <= 2 ? 1 : 0), 0);
 }
 
-// 0 poor · 1 fair · 2 good · 3 excellent, for the one line under the total.
-export function ballparkVerdict(total) {
-  if (total >= 270) return 3;
-  if (total >= 210) return 2;
-  if (total >= 130) return 1;
-  return 0;
+// The day's one sentence, built from the bands, best first: "One spot on, one
+// very close and one in the ballpark." / "Two very close and one miles off." /
+// "All three spot on." Counts are words, never digits beside the 3/3.
+// `words` carries the language: count(n) gives "one", "two", "all three";
+// band(tier, n) the band's word for n guesses (Spanish agrees: "clavados");
+// and is the joiner before the last part.
+export function ballparkDaySentence(tiers, words) {
+  const counts = [0, 0, 0, 0, 0];
+  for (const tr of tiers) counts[tr] += 1;
+  const parts = [];
+  counts.forEach((n, tier) => { if (n) parts.push(`${words.count(n)} ${words.band(tier, n)}`); });
+  if (!parts.length) return "";
+  const body = parts.length > 1 ? `${parts.slice(0, -1).join(", ")} ${words.and} ${parts[parts.length - 1]}` : parts[0];
+  return `${body.charAt(0).toLocaleUpperCase()}${body.slice(1)}.`;
 }
 
 // ── The keypad's number ────────────────────────────────────────────────────
@@ -274,14 +289,18 @@ export function saveBallpark(key, guesses, seen, storage) {
   } catch { return false; }
 }
 
-export function ballparkTotal(guesses, questions) {
-  return questions.reduce((sum, q, i) => sum + (guesses[i] > 0 ? ballparkPoints(guesses[i], q.answer) : 0), 0);
-}
-
 // ── Share ──────────────────────────────────────────────────────────────────
-// One square a question, coloured by how close. Squares are content here (the
-// share text), never an icon in the interface.
-const SQUARES = ["🎯", "🟩", "🟨", "🟧", "⬜"];
+// One square a question in the scale's colours, then an arrow for which way
+// the guess missed (down too low, up too high, nothing for exact). Squares and
+// arrows are content here (the share text), never an icon in the interface.
+const SQUARES = ["🟩", "🟩", "🟨", "🟧", "🟥"];
 export function ballparkSquares(guesses, questions) {
-  return questions.map((q, i) => SQUARES[ballparkTier(guesses[i], q.answer)]).join("");
+  return questions.map((q, i) => {
+    const side = ballparkSide(guesses[i], q.answer);
+    return `${SQUARES[ballparkTier(guesses[i], q.answer)]}${side < 0 ? "⬇️" : side > 0 ? "⬆️" : ""}`;
+  }).join(" ");
+}
+// "Ballpark #3 · 3/3", the squares, the link: no points line, no "Out by".
+export function ballparkShareText(head, guesses, questions, url) {
+  return `${head}\n${ballparkSquares(guesses, questions)}\n${url}`;
 }

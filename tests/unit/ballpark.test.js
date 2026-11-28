@@ -1,14 +1,19 @@
-// Ballpark (prototype, 20 Nov 2026): the scoring, the keypad's number and the
-// save. The view is thin; these pin what a player is told about their guess.
+// Ballpark (prototype, 20 Nov 2026): the bands, the track, the day's count and
+// sentence, the keypad's number, the save and the share. The view is thin;
+// these pin what a player is told about their guess. No points since 28 Nov.
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import {
-  ballparkFactor, ballparkPoints, ballparkTier, ballparkSide, ballparkOffset, ballparkVerdict, ballparkMiss,
+  ballparkFactor, ballparkTier, ballparkSide, ballparkMiss, BALLPARK_TIER_AT,
   factorLabel, pressKey, keypadValue, keypadShown, fullNumber, roundedParts,
-  ballparkSlot, ballparkDay, localDayIndex, loadBallpark, saveBallpark, ballparkSaveKey, ballparkExact, ballparkTotal, ballparkSquares,
-  shotSpot, SHOT_BOX, BALLPARK_DAYS, BALLPARK_ANCHOR_DAY, BALLPARK_PER_DAY, BALLPARK_VALUE_CAP, ballparkQuestion,
+  ballparkSlot, ballparkDay, localDayIndex, loadBallpark, saveBallpark, ballparkSaveKey, ballparkExact, ballparkSquares,
+  BALLPARK_DAYS, BALLPARK_ANCHOR_DAY, BALLPARK_PER_DAY, BALLPARK_VALUE_CAP, ballparkQuestion,
+  ballparkTierColour, BALLPARK_GREEN, BALLPARK_YELLOW, BALLPARK_ORANGE, BALLPARK_RED,
+  trackReach, ballparkTrackX, TRACK_HALF, TRACK_CAP, ballparkCount, ballparkDaySentence, ballparkShareText,
 } from '../../src/lib/ballpark.js';
 import DATA from '../../src/data/ballparkQuestions.json';
+import en from '../../src/i18n/en.js';
+import es from '../../src/i18n/es.js';
 
 const mem = () => { const m = new Map(); return { getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => { m.set(k, String(v)); } }; };
 
@@ -21,21 +26,14 @@ describe('how far out a guess was', () => {
   it('nothing, zero or a negative is no guess at all', () => {
     for (const g of [0, -5, NaN, undefined, null, '']) {
       expect(ballparkFactor(g, 100)).toBe(Infinity);
-      expect(ballparkPoints(g, 100)).toBe(0);
+      expect(ballparkTier(g, 100)).toBe(4);
     }
   });
-  it('100 for exact, 70 for a factor of two, 0 from a factor of ten, never negative', () => {
-    expect(ballparkPoints(2720, 2720)).toBe(100);
-    expect(ballparkPoints(5440, 2720)).toBe(70);
-    expect(ballparkPoints(1360, 2720)).toBe(70);
-    expect(ballparkPoints(27200, 2720)).toBe(0);
-    expect(ballparkPoints(1, 2720)).toBe(0);
-    expect(ballparkPoints(1e12, 6.175)).toBe(0);
-  });
   it('the scale does not care how big the number is', () => {
-    expect(ballparkPoints(7, 6.175)).toBe(ballparkPoints(7e6, 6.175e6));
+    expect(ballparkTier(7, 6.175)).toBe(ballparkTier(7e6, 6.175e6));
+    expect(ballparkTrackX(7, 6.175)).toBeCloseTo(ballparkTrackX(7e6, 6.175e6), 9);
   });
-  it('tiers: within 5 percent, 25 percent, double, five times, then Row Z', () => {
+  it('bands: within 5 percent, 25 percent, double, five times, then miles off', () => {
     expect(ballparkTier(104, 100)).toBe(0);
     expect(ballparkTier(96, 100)).toBe(0);
     expect(ballparkTier(120, 100)).toBe(1);
@@ -59,24 +57,15 @@ describe('how far out a guess was', () => {
     expect(ballparkExact(100.4, 100)).toBe(false);
     expect(ballparkExact(0, 100)).toBe(false);
   });
-  it('100 points is for the exact answer and nothing else: a near miss tops out at 99', () => {
-    expect(ballparkPoints(1500, 1500)).toBe(100);
-    expect(ballparkPoints(1501, 1500)).toBe(99);
-    expect(ballparkPoints(1515, 1500)).toBe(99);
-    expect(ballparkPoints(212, 211)).toBe(99);
-    expect(ballparkPoints(3600000, 3587538)).toBe(99);
-    for (const g of [1, 7, 1499, 1500, 1501, 3000, 15000, 1e9]) {
-      const p = ballparkPoints(g, 1500);
-      expect(p >= 0 && p <= 100, String(g)).toBe(true);
+  it('each band edge belongs to the better band, on both sides', () => {
+    // [factor, band at the edge, band just past it]
+    for (const [i, f] of BALLPARK_TIER_AT.entries()) {
+      expect(ballparkTier(100 * f, 100), `high ${f}`).toBe(i);
+      expect(ballparkTier(100 / f, 100), `low ${f}`).toBe(i);
+      expect(ballparkTier(100 * f * 1.001, 100), `past high ${f}`).toBe(i + 1);
+      expect(ballparkTier(100 / f / 1.001, 100), `past low ${f}`).toBe(i + 1);
     }
-  });
-  it('the dot: 0 on the answer, -1 and 1 at a tenth and ten times, and no further', () => {
-    expect(ballparkOffset(100, 100)).toBe(0);
-    expect(ballparkOffset(10, 100)).toBe(-1);
-    expect(ballparkOffset(1000, 100)).toBe(1);
-    expect(ballparkOffset(1, 100)).toBe(-1);
-    expect(ballparkOffset(1e9, 100)).toBe(1);
-    expect(ballparkOffset(0, 100)).toBe(-1);
+    expect(BALLPARK_TIER_AT).toEqual([1.05, 1.25, 2, 5]);
   });
   it('the factor as it is read: two decimals when close, none when far', () => {
     expect(factorLabel(1.4234, 'en-GB')).toBe('1.42');
@@ -95,56 +84,112 @@ describe('how far out a guess was', () => {
     expect(ballparkMiss(100000, 2720, 'en-GB')).toEqual({ side: 1, x: '37' });
     expect(ballparkMiss(2735, 2720, 'en-GB')).toEqual({ side: 1, pct: 1 });
   });
-  it('the line under the total', () => {
-    expect(ballparkVerdict(300)).toBe(3);
-    expect(ballparkVerdict(270)).toBe(3);
-    expect(ballparkVerdict(269)).toBe(2);
-    expect(ballparkVerdict(210)).toBe(2);
-    expect(ballparkVerdict(130)).toBe(1);
-    expect(ballparkVerdict(129)).toBe(0);
-    expect(ballparkVerdict(0)).toBe(0);
+  it('a factor of a thousand or more reads as 1,000+', () => {
+    expect(ballparkMiss(5000000, 2720, 'en-GB')).toEqual({ side: 1, x: '1,000+' });
   });
 });
 
-describe('the shot map: every guess is a shot at goal', () => {
-  const B = SHOT_BOX;
-  it('low guesses land left of centre, high guesses right', () => {
-    for (const g of [1, 50, 80, 97]) expect(shotSpot(g, 100).x).toBeLessThan(160);
-    for (const g of [103, 120, 190, 400, 5000]) expect(shotSpot(g, 100).x).toBeGreaterThan(160);
+describe('one colour scale: green, yellow, orange, red', () => {
+  it('spot on and very close are green, in the ballpark yellow, well off orange, miles off red', () => {
+    expect([0, 1, 2, 3, 4].map(ballparkTierColour)).toEqual([BALLPARK_GREEN, BALLPARK_GREEN, BALLPARK_YELLOW, BALLPARK_ORANGE, BALLPARK_RED]);
+    expect([BALLPARK_GREEN, BALLPARK_YELLOW, BALLPARK_ORANGE, BALLPARK_RED]).toEqual(['#66E61A', '#FFC107', '#FF9B5A', '#FF3232']);
   });
-  it('top corner and on target are inside the frame; off the post is on the post', () => {
-    for (const g of [96, 100, 104, 82, 120]) {
-      const p = shotSpot(g, 100);
-      expect(p.x > B.left && p.x < B.right && p.y > B.bar && p.y < B.ground, String(g)).toBe(true);
+});
+
+describe('the track: where a guess sits', () => {
+  it('the band edges land on 40, 86 and 128 of 136, and the answer on 0', () => {
+    expect(TRACK_HALF).toBe(136);
+    expect(trackReach(1)).toBe(0);
+    expect(trackReach(1.25)).toBeCloseTo(40, 9);
+    expect(trackReach(2)).toBeCloseTo(86, 9);
+    expect(trackReach(5)).toBeCloseTo(128, 9);
+  });
+  it('inside a band a guess is placed on a log scale (the drawing\'s own function)', () => {
+    expect(trackReach(Math.sqrt(1.25))).toBeCloseTo(20, 9);
+    expect(trackReach(Math.sqrt(2.5))).toBeCloseTo(63, 9);
+    expect(trackReach(Math.sqrt(10))).toBeCloseTo(107, 9);
+  });
+  it('further out is never nearer the middle', () => {
+    let last = -1;
+    for (let f = 1; f < 2000; f *= 1.01) { const r = trackReach(f); expect(r >= last, String(f)).toBe(true); last = r; }
+  });
+  it('mirrored: too low left of the middle, too high right, the same distance for the same factor', () => {
+    for (const f of [1.02, 1.1, 1.25, 1.6, 2, 3.3, 5, 9, 1e6]) {
+      expect(ballparkTrackX(100 / f, 100)).toBeCloseTo(-ballparkTrackX(100 * f, 100), 9);
+      expect(ballparkTrackX(100 / f, 100)).toBeLessThan(0);
     }
-    expect(shotSpot(104, 100).y).toBeLessThan(shotSpot(120, 100).y); // the top corner is higher than a plain shot on target
-    expect(shotSpot(60, 100).x).toBe(B.left);
-    expect(shotSpot(180, 100).x).toBe(B.right);
+    expect(ballparkTrackX(100, 100)).toBe(0);
+    expect(ballparkTrackX(1400, 1500)).toBeLessThan(0);
   });
-  it('wide is outside the post on the ground, Row Z is far out and high, and nothing leaves the picture', () => {
-    const wide = shotSpot(300, 100); const z = shotSpot(100000, 100); const zLow = shotSpot(0.001, 100);
-    expect(wide.x).toBeGreaterThan(B.right + 9);
-    expect(wide.y).toBeGreaterThan(B.bar);
-    expect(z.y).toBeLessThan(B.bar);
-    expect(z.x).toBeGreaterThan(wide.x);
-    for (const p of [wide, z, zLow, shotSpot(450, 100), shotSpot(21, 100)]) {
-      expect(p.x >= 10 && p.x <= B.w - 10 && p.y >= B.top + 10 && p.y <= B.h - 10).toBe(true);
-    }
+  it('past five times out it sits in the red end cap and never leaves the track, however far', () => {
+    for (const g of [5.01, 9, 1e3, 1e9, 1e12]) expect(ballparkTrackX(100 * g, 100)).toBe(TRACK_CAP);
+    for (const g of [5.01, 1e3, 1e9]) expect(ballparkTrackX(100 / g, 100)).toBe(-TRACK_CAP);
+    expect(ballparkTrackX(0, 100)).toBe(-TRACK_CAP);
+    expect(TRACK_CAP > 128 && TRACK_CAP < TRACK_HALF).toBe(true);
   });
-  it('a worse miss in the same tier never sits nearer the middle', () => {
-    expect(shotSpot(120, 100).x).toBeGreaterThan(shotSpot(110, 100).x);
-    expect(shotSpot(450, 100).x).toBeGreaterThan(shotSpot(250, 100).x);
+});
+
+describe('the day: a count out of three', () => {
+  const qs = [{ answer: 100 }, { answer: 100 }, { answer: 100 }];
+  it('counts the guesses within double or half, a factor of exactly two included', () => {
+    expect(ballparkCount([100, 200, 50], qs)).toBe(3);
+    expect(ballparkCount([100, 201, 49], qs)).toBe(1);
+    expect(ballparkCount([1000, 201, 49], qs)).toBe(0);
+    expect(ballparkCount([100, 120, 1000], qs)).toBe(2);
+    expect(ballparkCount([100], qs)).toBe(1);
+    expect(ballparkCount([], qs)).toBe(0);
   });
-  it('a top-corner ball and a ball on the same post are a clear ball apart', () => {
-    for (const [i, j] of [[0, 1], [1, 0], [0, 2], [2, 1]]) {
-      const a = shotSpot(96, 100, i); const b = shotSpot(60, 100, j);
-      expect(Math.hypot(a.x - b.x, a.y - b.y), `${i},${j}`).toBeGreaterThan(19);
-    }
+});
+
+describe('the day\'s sentence', () => {
+  const words = (tab) => ({
+    count: (n) => tab[n === 1 ? 'bp.day.one' : n === 2 ? 'bp.day.two' : 'bp.day.three'],
+    band: (tier, n) => tab[`bp.day.${n === 1 ? 'band' : 'bands'}.${tier}`],
+    and: tab['bp.day.and'],
   });
-  it('three shots of the same kind on the same side do not sit on top of each other', () => {
-    const [a, b, c] = [0, 1, 2].map((i) => shotSpot(150, 100, i));
-    expect(new Set([a.y, b.y, c.y]).size).toBe(3);
+  // Every combination of three bands, order not mattering: 35 of them.
+  const combos = [];
+  for (let a = 0; a < 5; a++) for (let b = a; b < 5; b++) for (let c = b; c < 5; c++) combos.push([a, b, c]);
+  it('there are 35 days to say', () => expect(combos.length).toBe(35));
+  it('the examples read as drawn', () => {
+    const w = words(en);
+    expect(ballparkDaySentence([0, 1, 2], w)).toBe('One spot on, one very close and one in the ballpark.');
+    expect(ballparkDaySentence([2, 0, 1], w)).toBe('One spot on, one very close and one in the ballpark.');
+    expect(ballparkDaySentence([1, 4, 1], w)).toBe('Two very close and one miles off.');
+    expect(ballparkDaySentence([0, 0, 0], w)).toBe('All three spot on.');
+    expect(ballparkDaySentence([4, 4, 4], w)).toBe('All three miles off.');
+    expect(ballparkDaySentence([3, 3, 4], w)).toBe('Two well off and one miles off.');
   });
+  it('Spanish is built the same way from its own words', () => {
+    const w = words(es);
+    expect(ballparkDaySentence([0, 1, 2], w)).toBe('Uno clavado, uno muy cerca y uno en la zona.');
+    expect(ballparkDaySentence([0, 0, 0], w)).toBe('Los tres clavados.');
+    expect(ballparkDaySentence([0, 0, 4], w)).toBe('Dos clavados y uno lejísimos.');
+  });
+  for (const [lang, tab] of [['English', en], ['Spanish', es]]) {
+    it(`all 35 in ${lang}: a capital, a full stop, every band present named once, no digits`, () => {
+      const w = words(tab);
+      const bandWord = (tier, n) => w.band(tier, n);
+      for (const c of combos) {
+        const out = ballparkDaySentence(c, w);
+        expect(out.charAt(0), out).toBe(out.charAt(0).toLocaleUpperCase());
+        expect(/^\p{Lu}/u.test(out), out).toBe(true);
+        expect(out.endsWith('.'), out).toBe(true);
+        expect(out.slice(0, -1).includes('.'), out).toBe(false);
+        expect(/\d/.test(out), out).toBe(false);
+        expect(/\s{2}|\s[,.]/.test(out), out).toBe(false);
+        const present = [...new Set(c)];
+        // Cut the sentence into its parts and check each names one band, best first.
+        const parts = out.slice(0, -1).split(new RegExp(`, | ${w.and} `));
+        expect(parts.length, out).toBe(present.length);
+        present.forEach((tier, j) => {
+          const n = c.filter((x) => x === tier).length;
+          expect(parts[j].toLocaleLowerCase(), out).toBe(`${w.count(n)} ${bandWord(tier, n)}`.toLocaleLowerCase());
+        });
+        if (present.length > 1) expect(out.includes(` ${w.and} `), out).toBe(true);
+      }
+    });
+  }
 });
 
 describe('the keypad builds a number', () => {
@@ -322,14 +367,40 @@ describe('the save', () => {
   });
 });
 
-describe('the total and the share line', () => {
+describe('a day saved before the points went still opens', () => {
+  it('the old shape held only guesses (and how many were seen): the day reads, counts and shares from it', () => {
+    const s = mem();
+    // Exactly what the points version wrote: { key: { g: [...], s } }, no points anywhere.
+    s.setItem('biq_ballpark', JSON.stringify({ p3: { g: [96.01, 1400, 2000000], s: 3 }, d20790: { g: [7], s: 0 } }));
+    const day = loadBallpark('p3', s);
+    expect(day).toEqual({ g: [96.01, 1400, 2000000], seen: 3 });
+    const qs = ballparkDay(3);
+    expect(qs.length).toBe(3);
+    expect(ballparkCount(day.g, qs)).toBe(qs.filter((q, i) => ballparkFactor(day.g[i], q.answer) <= 2).length);
+    expect(loadBallpark('d20790', s)).toEqual({ g: [7], seen: 0 });
+  });
+});
+
+describe('the share text', () => {
   const qs = [{ answer: 100 }, { answer: 1000 }, { answer: 5 }];
-  it('adds the three scores; an unanswered question scores nothing', () => {
-    expect(ballparkTotal([100, 2000, 50], qs)).toBe(100 + 70 + 0);
-    expect(ballparkTotal([100], qs)).toBe(100);
+  const URL = 'https://balliq.app/play?ballpark=1';
+  const head = (n, count) => en['bp.shareHead'].replace('{n}', n).replace('{count}', count).replace('{m}', 3);
+  it('a mixed day: the count, a square in each band\'s colour with its arrow, the link; no points, no "Out by"', () => {
+    const g = [100, 1100, 50];
+    const text = ballparkShareText(head(3, ballparkCount(g, qs)), g, qs, URL);
+    expect(text).toBe(`Ballpark #3 · 2/3\n🟩 🟩⬆️ 🟥⬆️\n${URL}`);
+    expect(text).not.toMatch(/out by|points|\/300|of 100/i);
+  });
+  it('3/3', () => {
+    const g = [70, 1000, 9];
+    expect(ballparkShareText(head(5, ballparkCount(g, qs)), g, qs, URL)).toBe(`Ballpark #5 · 3/3\n🟨⬇️ 🟩 🟨⬆️\n${URL}`);
+  });
+  it('0/3', () => {
+    const g = [400, 100, 0.5];
+    expect(ballparkShareText(head(1, ballparkCount(g, qs)), g, qs, URL)).toBe(`Ballpark #1 · 0/3\n🟧⬆️ 🟥⬇️ 🟥⬇️\n${URL}`);
   });
   it('one square a question', () => {
-    expect([...ballparkSquares([100, 2000, 50], qs)].length).toBe(3);
+    expect(ballparkSquares([100, 2000, 50], qs).split(' ').length).toBe(3);
   });
 });
 
