@@ -4,11 +4,18 @@
 //
 // Three states of one screen, no routes inside it:
 //   ask      the question, the figure being typed, our own keypad, "Lock it in"
-//   reveal   a pitch-green card: the true number counting up, the goal with the
-//            guess as a shot at it, what kind of shot it was; under the card,
-//            how you could have got near it, the source, "Next number"
-//   done     the same card with the total and all three shots; the three rows;
-//            Share
+//   reveal   a pitch-green card: the true number counting up, the track with
+//            the guess on it, the miss in the band's colour ("7% too low") and
+//            the band's word; under the card, how you could have got near it,
+//            the source, "Next number"
+//   done     the same card with the day as a count ("3/3 in the ballpark"),
+//            one sentence from the bands, the three guesses on the track; the
+//            three rows; Share
+//
+// No points anywhere (Alex, 28 Nov 2026: "i guess we scrap the points? the
+// percentage you are is good"). The drawings this follows are
+// ~/ball-iq-audit/2026-11-28/ballpark/ballpark-colour-1-results.png (a reveal)
+// and ballpark-day-count-1.png, the right phone (the day).
 //
 // Our own keypad, not the phone's: the system number pad covers the lower half
 // of the screen and pushes the question out of sight. The number is typed in
@@ -25,9 +32,9 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from "react"
 import { ChevronLeft, Delete, ArrowRight, Share, Check, ArrowUpRight, Users } from "lucide-react";
 import "./ballpark.css";
 import {
-  BALLPARK_PER_DAY, BALLPARK_MAX, BALLPARK_DAYS,
-  ballparkSlot, ballparkSaveKey, ballparkDay, ballparkPoints, ballparkTier, ballparkMiss,
-  ballparkVerdict, ballparkTotal, ballparkSquares, shotSpot, SHOT_BOX,
+  BALLPARK_PER_DAY, BALLPARK_DAYS, BALLPARK_GREEN, BALLPARK_YELLOW, BALLPARK_ORANGE, BALLPARK_RED,
+  ballparkSlot, ballparkSaveKey, ballparkDay, ballparkTier, ballparkMiss, ballparkTierColour,
+  ballparkTrackX, trackReach, TRACK_HALF, ballparkCount, ballparkDaySentence, ballparkShareText,
   pressKey, keypadValue, keypadShown, fullNumber, roundedParts, loadBallpark, saveBallpark,
 } from "../lib/ballpark.js";
 import { crowdStanding, crowdLine } from "../lib/ballparkCrowd.js";
@@ -146,38 +153,75 @@ function Ask({ q, first, onLock }) {
   );
 }
 
-// ── THE SHOT MAP ───────────────────────────────────────────────────────────
-// The goal, and where each guess went (lib/ballpark.js shotSpot). One ball on a
-// reveal, flying in from the penalty spot: that flight is the reveal's one
-// moment, with the count beside it. Three numbered balls on the score.
-function ShotMap({ shots, fly = false, label }) {
-  const B = SHOT_BOX;
-  const [placed, setPlaced] = useState(!fly || reducedMotion());
+// The miss in words, long ("7% too low") for the reveal's headline and the
+// track's text alternative, short ("7% low") for the day's rows.
+function missText(guess, answer, locale, short = false) {
+  const m = ballparkMiss(guess, answer, locale);
+  if (m.side === 0) return t("bp.missExact");
+  const k = m.pct ? (m.side < 0 ? "bp.lowPct" : "bp.highPct") : (m.side < 0 ? "bp.low" : "bp.high");
+  return t(short ? `${k}Short` : k, m.pct ? { p: m.pct } : { x: m.x });
+}
+
+// ── THE TRACK ──────────────────────────────────────────────────────────────
+// One horizontal bar in place of the goal, painted in the bands' colours and
+// mirrored about the answer (lib/ballpark.js ballparkTrackX places a guess on
+// it). Drawn in the approved drawing's own box: 292 units wide with the track
+// 272 of them (14 tall, rounded ends), the answer at x 160. The box is one unit
+// wider each side than the drawing's, so a dot in the red end cap stays whole.
+// One dot with "You" over it on a reveal, sliding out from the middle; three
+// numbered dots on the day, which do not move. A dot that would sit on an
+// earlier one is lifted above the track on a short stem.
+const MID = 160, TRACK_Y = 34, TRACK_H = 14, DOT_Y = TRACK_Y + TRACK_H / 2, DOT_R = 14.5, LIFT = 30;
+const ZONES = [
+  [trackReach(5), TRACK_HALF, BALLPARK_RED], [trackReach(2), trackReach(5), BALLPARK_ORANGE],
+  [trackReach(1.25), trackReach(2), BALLPARK_YELLOW], [0, trackReach(1.25), BALLPARK_GREEN],
+];
+function Track({ dots, slide = false, label }) {
+  const [placed, setPlaced] = useState(!slide || reducedMotion());
   useEffect(() => {
     if (placed) return undefined;
-    const id = requestAnimationFrame(() => setPlaced(true));
+    // Two frames: the first paints the dot in the middle, the second sends it.
+    let id = requestAnimationFrame(() => { id = requestAnimationFrame(() => setPlaced(true)); });
     return () => cancelAnimationFrame(id);
   }, [placed]);
-  const net = [];
-  for (let x = B.left + 12.8; x < B.right - 1; x += 12.8) net.push(<line key={`v${x}`} x1={x} y1={B.bar} x2={x} y2={B.ground} />);
-  for (let y = B.bar + 13; y < B.ground - 1; y += 13) net.push(<line key={`h${y}`} x1={B.left} y1={y} x2={B.right} y2={y} />);
+  const at = [];
+  for (const d of dots) {
+    const x = MID + ballparkTrackX(d.guess, d.answer);
+    let y = DOT_Y;
+    while (at.some((u) => Math.abs(u.x - x) < LIFT && u.y === y)) y -= LIFT;
+    at.push({ x, y, tier: ballparkTier(d.guess, d.answer) });
+  }
+  const top = Math.min(-6, ...at.map((u) => u.y - DOT_R - (dots.length === 1 ? 26 : 3)));
   return (
-    <svg className="bp-map" viewBox={`0 ${B.top} ${B.w} ${B.h - B.top}`} role={label ? "img" : undefined} aria-label={label || undefined} aria-hidden={label ? undefined : "true"}>
-      <g className="bp-map-net">{net}</g>
-      <line className="bp-map-ground" x1="6" y1={B.ground} x2={B.w - 6} y2={B.ground} />
-      <path className="bp-map-frame" d={`M${B.left} ${B.ground}V${B.bar}H${B.right}V${B.ground}`} />
-      {shots.map((sh, i) => {
-        const at = shotSpot(sh.guess, sh.answer, shots.length > 1 ? i : 0);
-        const x = placed ? at.x : B.spot.x; const y = placed ? at.y : B.spot.y;
+    <svg className="bp-track" viewBox={`13 ${top} 294 ${84 - top}`} role="img" aria-label={label}>
+      <defs><clipPath id="bp-trk"><rect x={MID - TRACK_HALF} y={TRACK_Y} width={TRACK_HALF * 2} height={TRACK_H} rx={TRACK_H / 2} /></clipPath></defs>
+      <g clipPath="url(#bp-trk)" className="bp-track-zones">
+        {ZONES.flatMap(([a, b, c]) => [
+          <rect key={`l${a}`} x={MID - b} y={TRACK_Y} width={b - a} height={TRACK_H} fill={c} />,
+          <rect key={`r${a}`} x={MID + a} y={TRACK_Y} width={b - a} height={TRACK_H} fill={c} />,
+        ])}
+      </g>
+      <path d={`M${MID} 52l-6 9h12z`} className="bp-track-mark" />
+      <text x={MID} y="78" textAnchor="middle" className="bp-track-answer">{t("bp.trackAnswer")}</text>
+      <text x={MID - TRACK_HALF} y="78" className="bp-track-side">{t("bp.mapLow")}</text>
+      <text x={MID + TRACK_HALF} y="78" textAnchor="end" className="bp-track-side">{t("bp.mapHigh")}</text>
+      {at.map((u, i) => {
+        const x = placed ? u.x : MID;
         return (
-          <g key={i} className={`bp-ball${fly ? " is-fly" : ""}`} style={{ transform: `translate(${x}px, ${y}px)` }}>
-            <circle r="9.5" />
-            {shots.length > 1 ? <text y="3.6" textAnchor="middle">{i + 1}</text> : null}
+          <g key={i}>
+            {u.y !== DOT_Y ? <line x1={u.x} y1={u.y + DOT_R} x2={u.x} y2={TRACK_Y} className="bp-track-stem" /> : null}
+            <g className={`bp-dot${slide ? " is-slide" : ""}`} style={{ transform: `translate(${x}px, ${u.y}px)` }}>
+              <circle r={DOT_R} className="bp-dot-edge" />
+              <circle r="12.5" fill={ballparkTierColour(u.tier)} />
+              <circle r="8.5" className="bp-dot-in" />
+              {dots.length > 1 ? <text y="4" textAnchor="middle" className="bp-dot-n">{i + 1}</text> : null}
+              {dots.length === 1
+                ? <text x={Math.max(36, Math.min(284, u.x)) - u.x} y="-20" textAnchor="middle" className="bp-dot-you">{t("bp.trackYou")}</text>
+                : null}
+            </g>
           </g>
         );
       })}
-      <text className="bp-map-side" x="8" y={B.h - 4}>{t("bp.mapLow")}</text>
-      <text className="bp-map-side" x={B.w - 8} y={B.h - 4} textAnchor="end">{t("bp.mapHigh")}</text>
     </svg>
   );
 }
@@ -188,11 +232,9 @@ function Reveal({ q, guess, last, onNext }) {
   const dec = decimalsOf(q.answer);
   const counted = useCountUp(q.answer, dec);
   const tier = ballparkTier(guess, q.answer);
-  const miss = ballparkMiss(guess, q.answer, locale);
-  const pts = ballparkPoints(guess, q.answer);
-  const said = `${t("bp.you", { n: money(q, fullNumber(guess, locale)) })} · ${miss.side === 0 ? t("bp.exact")
-    : miss.pct ? t(miss.side < 0 ? "bp.lowPct" : "bp.highPct", { p: miss.pct })
-      : t(miss.side < 0 ? "bp.low" : "bp.high", { x: miss.x })}`;
+  const band = t(`bp.band.${tier}`);
+  const miss = missText(guess, q.answer, locale);
+  const said = t("bp.you", { n: money(q, fullNumber(guess, locale)) });
   // Under the figure: the same number in words, with "about" only when the
   // words round something away. A money answer carries its sign, not "pounds".
   const parts = roundedParts(q.answer, locale);
@@ -202,7 +244,7 @@ function Reveal({ q, guess, last, onNext }) {
   // Sized on the finished figure, so the line does not change size mid-count.
   const chars = money(q, fullNumber(q.answer, locale)).length;
   const size = chars >= 12 ? " is-long" : chars >= 9 ? " is-mid" : "";
-  const shots = useMemo(() => [{ guess, answer: q.answer }], [guess, q.answer]);
+  const dots = useMemo(() => [{ guess, answer: q.answer }], [guess, q.answer]);
   // How the guess stands against everyone else's. It arrives a moment after
   // the reveal; its line is held open on the card so nothing below it moves,
   // and stays empty if there is nothing true to say (offline, a test browser).
@@ -231,19 +273,21 @@ function Reveal({ q, guess, last, onNext }) {
       <h1 className="bp-q is-asked">{q.q}</h1>
       {/* Read out once, finished: the counting figure and the picture are for the eye. */}
       <p className="sr-only" role="status">
-        {t("bp.spoken", { answer: `${money(q, fullNumber(q.answer, locale))}${q.prefix ? "" : ` ${q.unit}`}`, tier: t(`bp.tier.${tier}`), pts, said })}
+        {t("bp.spokenMiss", { answer: `${money(q, fullNumber(q.answer, locale))}${q.prefix ? "" : ` ${q.unit}`}`, miss, band, said })}
       </p>
       <div className="bp-card">
         <div className="bp-truth" aria-hidden="true">
           <span className={`bp-truth-n${size}`}>{money(q, counted.toLocaleString(locale, { minimumFractionDigits: dec, maximumFractionDigits: dec }))}</span>
           {truthUnder ? <span className="bp-truth-u">{truthUnder}</span> : null}
         </div>
-        <ShotMap shots={shots} fly />
-        <div className="bp-verdict">
-          <span className="bp-tier">{t(`bp.tier.${tier}`)}</span>
-          <span className="bp-pts"><strong>{pts}</strong> {t("bp.ofHundred")}</span>
+        <Track dots={dots} slide label={t("bp.trackAria", { miss, band })} />
+        {/* The miss is the headline, in its band's colour; the band's word beside
+            it drops under it when the two do not fit on one line. */}
+        <div className="bp-verdict" aria-hidden="true">
+          <span className="bp-miss" style={{ color: ballparkTierColour(tier), WebkitTextFillColor: ballparkTierColour(tier) }}>{miss}</span>
+          <span className="bp-band">{band}</span>
         </div>
-        <p className="bp-said">{said}</p>
+        <p className="bp-said" aria-hidden="true">{said}</p>
         <p className={`bp-crowd${crowd ? " is-in" : ""}`} aria-live="polite">
           {crowd ? <><Users size={15} strokeWidth={2.4} aria-hidden="true" />{t(crowd.key, { ...crowd.vars, n: (crowd.vars.n ?? 0).toLocaleString(locale) })}</> : "\u00a0"}
         </p>
@@ -268,27 +312,34 @@ function Reveal({ q, guess, last, onNext }) {
 // ── DONE ───────────────────────────────────────────────────────────────────
 function Done({ slot, questions, guesses, track, onDay }) {
   const locale = fmtLocale();
-  const total = ballparkTotal(guesses, questions);
+  const count = ballparkCount(guesses, questions);
+  const tiers = questions.map((q, i) => ballparkTier(guesses[i], q.answer));
+  const sentence = ballparkDaySentence(tiers, {
+    count: (n) => t(n === 1 ? "bp.day.one" : n === 2 ? "bp.day.two" : "bp.day.three"),
+    band: (tier, n) => t(`bp.day.${n === 1 ? "band" : "bands"}.${tier}`),
+    and: t("bp.day.and"),
+  });
   const [said, setSaid] = useState(null);
   const share = async () => {
-    const text = `${t("bp.shareText", { n: slot, score: total, max: BALLPARK_MAX, squares: ballparkSquares(guesses, questions) })}\n${BALLPARK_URL}`;
+    const text = ballparkShareText(t("bp.shareHead", { n: slot, count, m: BALLPARK_PER_DAY }), guesses, questions, BALLPARK_URL);
     const how = await shareOrCopy(text);
     if (how) { track?.("bp-share", { how }); setSaid(how); }
   };
   const others = BALLPARK_DAYS.map((_, i) => i + 1).filter((n) => n !== slot);
-  const shots = useMemo(() => questions.map((q, i) => ({ guess: guesses[i], answer: q.answer })), [questions, guesses]);
+  const dots = useMemo(() => questions.map((q, i) => ({ guess: guesses[i], answer: q.answer })), [questions, guesses]);
+  const dayLabel = questions.map((q, i) => t("bp.trackDayItem", { n: i + 1, miss: missText(guesses[i], q.answer, locale), band: t(`bp.band.${tiers[i]}`) })).join(" ");
 
   return (
     <>
-      {/* The card is the thing a player would screenshot: the score, the line
-          under it and the three shots, with nothing else on it. */}
+      {/* The card is the thing a player would screenshot: the count, the line
+          under it and the three guesses on the track, with nothing else on it. */}
       <div className="bp-card is-score">
         <h1 className="bp-total">
-          <span className="bp-total-n">{total}</span>
-          <span className="bp-total-of">{t("bp.outOf", { max: BALLPARK_MAX })}</span>
+          <span className="bp-total-n">{count}/{BALLPARK_PER_DAY}</span>
+          <span className="bp-total-of">{t("bp.inPark")}</span>
         </h1>
-        <p className="bp-total-v">{t(`bp.verdict.${ballparkVerdict(total)}`)}</p>
-        <ShotMap shots={shots} label={t("bp.mapAria")} />
+        <p className="bp-total-v">{sentence}</p>
+        <Track dots={dots} label={dayLabel} />
       </div>
 
       <ol className="bp-rows">
@@ -302,9 +353,9 @@ function Done({ slot, questions, guesses, track, onDay }) {
                 <span>{t("bp.rowAnswer", { n: money(q, fullNumber(q.answer, locale)) })}</span>
               </span>
             </span>
-            <span className="bp-row-pts">
-              <strong>{ballparkPoints(guesses[i], q.answer)}</strong>
-              <span>{t(`bp.tier.${ballparkTier(guesses[i], q.answer)}`)}</span>
+            <span className="bp-row-miss">
+              <strong style={{ color: ballparkTierColour(tiers[i]), WebkitTextFillColor: ballparkTierColour(tiers[i]) }}>{missText(guesses[i], q.answer, locale, true)}</strong>
+              <span>{t(`bp.band.${tiers[i]}`)}</span>
             </span>
           </li>
         ))}
@@ -362,7 +413,7 @@ function BallparkDay({ slot, saveKey, onBack, track, onDay }) {
     const next = [...guesses.slice(0, at), value];
     saveBallpark(saveKey, next, at);
     setGuesses(next);
-    track?.("bp-lock", { day: slot, q: at + 1, pts: ballparkPoints(value, q.answer) });
+    track?.("bp-lock", { day: slot, q: at + 1, tier: ballparkTier(value, q.answer) });
     try { window.scrollTo?.(0, 0); } catch { /* fine */ }
   }, [at, slot, saveKey, q, guesses, track]);
 
@@ -371,7 +422,7 @@ function BallparkDay({ slot, saveKey, onBack, track, onDay }) {
     moved.current = at + 1;
     saveBallpark(saveKey, guesses, at + 1);
     if (at >= BALLPARK_PER_DAY - 1) {
-      track?.("bp-finish", { day: slot, total: ballparkTotal(guesses, questions) });
+      track?.("bp-finish", { day: slot, count: ballparkCount(guesses, questions) });
       setDone(true);
     } else setAt(at + 1);
     try { window.scrollTo?.(0, 0); } catch { /* fine */ }

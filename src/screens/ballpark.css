@@ -62,22 +62,31 @@
 .bp-truth-n.is-long{font-size:clamp(25px,7.4vw,36px);letter-spacing:-0.025em;}
 .bp-truth-u{font-size:14.5px;font-weight:600;color:rgba(255,255,255,0.74);-webkit-text-fill-color:rgba(255,255,255,0.74);}
 
-/* The goal, and where the guesses went. Chalk-white lines, white balls. */
-.bp-map{display:block;width:100%;height:auto;margin-top:6px;overflow:visible;}
-.bp-map-net line{stroke:rgba(255,255,255,0.13);stroke-width:1;}
-.bp-map-ground{stroke:rgba(255,255,255,0.5);stroke-width:1.5;stroke-linecap:round;}
-.bp-map-frame{fill:none;stroke:#fff;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;}
-.bp-ball circle{fill:#fff;stroke:rgba(4,30,17,0.55);stroke-width:1.5;}
-.bp-ball text{fill:#0B3B22;-webkit-text-fill-color:#0B3B22;font-size:10.5px;font-weight:900;font-variant-numeric:tabular-nums;}
-/* The reveal's one moment: the shot leaves the penalty spot as the number counts. */
-.bp-ball.is-fly{transition:transform .85s cubic-bezier(.16,1,.3,1);}
-.bp-map-side{fill:rgba(255,255,255,0.62);-webkit-text-fill-color:rgba(255,255,255,0.62);font-size:9.5px;font-weight:700;}
+/* The track (28 Nov 2026, in place of the goal): one bar painted in the bands'
+   colours, mirrored about the answer, and the guess as a white dot ringed in
+   its band's colour. Sizes are the approved drawing's, in its own units; the
+   picture scales with the card. */
+.bp-track{display:block;width:100%;height:auto;margin:16px 0 12px;overflow:visible;font-family:inherit;}
+.bp-track-zones{opacity:0.92;}
+.bp-track-mark{fill:#fff;}
+.bp-track-answer{fill:#fff;-webkit-text-fill-color:#fff;font-size:12px;font-weight:700;}
+.bp-track-side{fill:rgba(255,255,255,0.7);-webkit-text-fill-color:rgba(255,255,255,0.7);font-size:11.5px;font-weight:600;}
+.bp-track-stem{stroke:#fff;stroke-width:2;}
+.bp-dot-edge{fill:#0B1206;}
+.bp-dot-in{fill:#fff;}
+.bp-dot-n{fill:#0B1206;-webkit-text-fill-color:#0B1206;font-size:11px;font-weight:800;font-variant-numeric:tabular-nums;}
+.bp-dot-you{fill:#fff;-webkit-text-fill-color:#fff;font-size:12px;font-weight:700;}
+/* The reveal's one moment: the dot slides out from the answer to its place,
+   and the headline fades in as it lands. */
+.bp-dot.is-slide{transition:transform .5s cubic-bezier(.16,1,.3,1);}
 
-.bp-verdict{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:16px;}
-.bp-tier{font-size:26px;line-height:1.1;font-weight:900;letter-spacing:-0.5px;}
-.bp-pts{flex-shrink:0;font-size:14.5px;font-weight:700;color:rgba(255,255,255,0.74);-webkit-text-fill-color:rgba(255,255,255,0.74);font-variant-numeric:tabular-nums;}
-.bp-pts strong{font-size:21px;font-weight:900;color:#fff;-webkit-text-fill-color:#fff;}
-.bp-said{margin:7px 0 0;font-size:14.5px;line-height:1.4;font-weight:500;color:rgba(255,255,255,0.82);-webkit-text-fill-color:rgba(255,255,255,0.82);font-variant-numeric:tabular-nums;}
+/* The miss is the headline, in its band's colour (set on the element); the
+   band's word sits at its right and drops under it when both do not fit. */
+.bp-verdict{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;column-gap:12px;row-gap:4px;margin-top:4px;animation:bp-land .3s ease-out .5s both;}
+.bp-miss{font-size:27px;line-height:1.1;font-weight:800;letter-spacing:-0.4px;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.bp-band{font-size:15px;line-height:1.2;font-weight:700;color:rgba(255,255,255,0.8);-webkit-text-fill-color:rgba(255,255,255,0.8);white-space:nowrap;}
+@keyframes bp-land{from{opacity:0;}to{opacity:1;}}
+.bp-said{margin:8px 0 0;font-size:15px;line-height:1.4;font-weight:500;color:rgba(255,255,255,0.85);-webkit-text-fill-color:rgba(255,255,255,0.85);font-variant-numeric:tabular-nums;}
 
 /* Against everyone else: one line, held open so the card does not grow when
    the answer comes back, fading in when it does. */
@@ -93,13 +102,16 @@
 .bp-src{display:inline-flex;align-items:center;gap:4px;min-height:44px;font-size:13px;font-weight:700;color:var(--bp);-webkit-text-fill-color:var(--bp);text-decoration:none;border-radius:8px;}
 .bp-screen.is-reveal .bp-actions{margin-top:auto;padding-top:16px;}
 
-/* ── Done ── the score on the same card, then the three rows on the page. */
-.bp-total{margin:0;display:flex;align-items:baseline;gap:12px;font-weight:inherit;}
+/* ── Done ── the day as a count on the same card ("3/3", in white, with "in
+   the ballpark" under it), one sentence from the bands, the three guesses on
+   the track; then the three rows on the page. */
+.bp-total{margin:0;display:flex;flex-direction:column;align-items:flex-start;gap:10px;font-weight:inherit;}
 .bp-total-n{font-size:clamp(76px,23vw,96px);line-height:0.9;font-weight:900;letter-spacing:-0.05em;font-variant-numeric:tabular-nums;}
-.bp-total-of{font-size:16px;font-weight:600;color:rgba(255,255,255,0.74);-webkit-text-fill-color:rgba(255,255,255,0.74);}
-.bp-total-v{margin:12px 0 0;font-size:20px;line-height:1.25;font-weight:800;letter-spacing:-0.3px;}
+.bp-total-of{font-size:15px;font-weight:600;color:rgba(255,255,255,0.74);-webkit-text-fill-color:rgba(255,255,255,0.74);}
+.bp-total-v{margin:14px 0 0;font-size:17px;line-height:1.3;font-weight:800;letter-spacing:-0.2px;text-wrap:pretty;}
+.bp-card.is-score .bp-track{margin-top:10px;margin-bottom:0;}
 /* Three rows on hairlines, not in a box. The number on each row is the number
-   on its ball. */
+   on its dot. */
 .bp-rows{list-style:none;margin:22px 0 0;padding:0;}
 .bp-row{display:flex;align-items:flex-start;gap:14px;padding:15px 2px;border-bottom:1px solid var(--border);}
 .bp-row:last-child{border-bottom:0;}
@@ -108,9 +120,11 @@
 .bp-row-q{font-size:14px;line-height:1.4;font-weight:600;color:var(--t1);-webkit-text-fill-color:var(--t1);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
 .bp-row-nums{display:flex;flex-wrap:wrap;column-gap:12px;row-gap:2px;font-size:12.5px;font-weight:600;color:var(--t3);-webkit-text-fill-color:var(--t3);font-variant-numeric:tabular-nums;}
 .bp-row-nums span{white-space:nowrap;}
-.bp-row-pts{flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:3px;}
-.bp-row-pts strong{font-size:19px;line-height:1.1;font-weight:900;color:var(--t1);-webkit-text-fill-color:var(--t1);font-variant-numeric:tabular-nums;}
-.bp-row-pts span{font-size:11.5px;font-weight:700;color:var(--t3);-webkit-text-fill-color:var(--t3);white-space:nowrap;}
+/* The miss in the short form, in its band's colour (set on the element), the
+   band's word small under it. */
+.bp-row-miss{flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:3px;}
+.bp-row-miss strong{font-size:17px;line-height:1.1;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.bp-row-miss span{font-size:11.5px;font-weight:700;color:var(--t3);-webkit-text-fill-color:var(--t3);white-space:nowrap;}
 .bp-screen.is-done .bp-actions{margin-top:18px;}
 
 .bp-proto{margin-top:auto;padding-top:30px;display:flex;flex-direction:column;gap:12px;}
@@ -118,4 +132,4 @@
 .bp-proto-days{display:flex;flex-wrap:wrap;gap:8px;}
 .bp-link{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--border);background:transparent;font-family:inherit;font-size:13px;font-weight:700;color:var(--t2);-webkit-text-fill-color:var(--t2);cursor:pointer;-webkit-tap-highlight-color:transparent;}
 
-@media (prefers-reduced-motion:reduce){.bp-ball.is-fly{transition:none;}.bp-crowd{transition:none;}.bp-key:active,.bp-solid:active:not(:disabled){transform:none;}}
+@media (prefers-reduced-motion:reduce){.bp-dot.is-slide{transition:none;}.bp-verdict{animation:none;}.bp-crowd{transition:none;}.bp-key:active,.bp-solid:active:not(:disabled){transform:none;}}
