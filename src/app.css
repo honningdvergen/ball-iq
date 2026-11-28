@@ -334,13 +334,13 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
 .hst-streak{display:inline-flex;align-items:center;gap:7px;padding:9px 15px;background:rgba(255,193,7,0.1);border:1px solid rgba(255,193,7,0.28);border-radius:999px;font-family:var(--font);font-size:12px;font-weight:800;color:var(--gold);-webkit-text-fill-color:var(--gold);letter-spacing:0;text-transform:none;box-shadow:none;will-change:transform;}
 /* ALIVE BUT NOT YET KEPT TODAY (28 Nov 2026, Alex: "Yes, build it" on
    streak-3.png). The same pill, unlit: it lights when a daily is finished.
-   Nothing is added to Home; the first unplayed daily's line says the rest
-   (.t7s-sub.is-keep). No shields here, by his ruling the same day. The
+   Nothing is added to Home; the day line under the pill says the rest
+   (.daily-zone-status.is-keep). No shields here, by his ruling the same day. The
    desktop column restyles the pill further down, so both selectors are named. */
 .hst-streak.is-open, .home-col-main .hst-streak.is-open{background:var(--s2);border-color:rgba(255,255,255,0.10);color:#C9CDD9;-webkit-text-fill-color:#C9CDD9;}
 .hst-streak.is-open .hst-flame{color:#8A90A3;}
 .hst-streak.is-open .hst-num{color:#C9CDD9;-webkit-text-fill-color:#C9CDD9;}
-.t7s-sub.is-keep{color:var(--gold);-webkit-text-fill-color:var(--gold);font-weight:600;}
+.daily-zone-status.is-keep, .home-screen .daily-zone-status.is-keep{color:var(--gold) !important;-webkit-text-fill-color:var(--gold);}
 /* Pulse fires once per session when loginStreak exceeds the value
    captured at AppInner mount (i.e. user just earned today's streak day).
    Subtle by design — celebrating the moment, not demanding attention. */

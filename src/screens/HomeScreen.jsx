@@ -228,7 +228,7 @@ function HomeScreenImpl({
   // member flag below is read from storage, which React does not watch.
   // A STREAK ALIVE BUT NOT YET KEPT TODAY (28 Nov 2026): the last day on the
   // stored record (the one the tick writes, App.jsx) is before today. The pill
-  // is drawn unlit and the first open daily says what playing it does. It
+  // is drawn unlit and the day line under it says what playing does. It
   // flips when a daily is finished (loginStreak moves) or the day turns.
   const todayNum = localDayNow();
   const streakOpen = React.useMemo(() => {
@@ -504,10 +504,22 @@ function HomeScreenImpl({
           <div className="daily-zone" role="group" aria-label={t("home.today.label")}>
             <div className="daily-zone-head">
               <span className="hg-dateline">{new Date().toLocaleDateString(fmtLocale(), { weekday: "long", day: "numeric", month: "long" })}</span>
-              <button type="button" className={`daily-zone-status hit44${allDone ? " is-done" : ""}`}
+              {/* A STREAK NOT YET KEPT TODAY SAYS SO HERE (28 Nov 2026). This line
+                  is about today's dailies as a group, and any one of them keeps
+                  the streak, so the reminder is theirs together: "Make it 13
+                  today", in the pill's yellow, right under the unlit pill. It
+                  was first built on the Footle row, as drawn; Alex: "is it not
+                  weird to have it on the footle card that reminder?" (it read
+                  as Footle's job, and was cut off at 320). Once a daily is
+                  finished the line is the count again. */}
+              <button type="button" className={`daily-zone-status hit44${allDone ? " is-done" : ""}${streakOpen && !allDone ? " is-keep" : ""}`}
                 onClick={() => setTab("daily")}
-                aria-label={allDone ? t("home.today.allDoneAria", { total }) : t("home.today.progressAria", { done: doneCount, total })}>
-                {allDone ? t("home.today.allDone", { total }) : t("home.today.progress", { done: doneCount, total })}
+                aria-label={allDone ? t("home.today.allDoneAria", { total })
+                  : streakOpen ? t("home.makeItAria", { n: loginStreak + 1 })
+                  : t("home.today.progressAria", { done: doneCount, total })}>
+                {allDone ? t("home.today.allDone", { total })
+                  : streakOpen ? t("home.makeIt", { n: loginStreak + 1 })
+                  : t("home.today.progress", { done: doneCount, total })}
                 <span aria-hidden="true" style={{ marginLeft: 5, opacity: 0.7 }}>›</span>
               </button>
             </div>
@@ -596,13 +608,6 @@ function HomeScreenImpl({
                     : t("home.row.ariaPlay", { mode: "Mystery Player" }),
                 }] : []),
               ];
-              // A streak to keep and nothing finished today: the first open
-              // daily says what playing it does, in the pill's yellow, in
-              // place of its usual line (both do not fit on one line).
-              if (streakOpen) {
-                const first = rows.find((r) => !r.done);
-                if (first) { first.sub = t("home.keepStreak", { count: loginStreak }); first.keep = true; }
-              }
               // ⚠️ ONCE ALL OF TODAY'S ARE DONE, THEY FOLD TO ONE STRIP. Four
               // grey "Review" rows used to hold the top of Home after the day
               // was finished, and everything still playable sat below the fold
@@ -641,7 +646,7 @@ function HomeScreenImpl({
                   <span className="t7s-icon" aria-hidden="true">{r.icon || <r.Icon size={22} strokeWidth={2} />}</span>
                   <span className="t7s-body">
                     <span className="t7s-title"><span className="t7s-name">{r.name}</span>{r.no ? <span className="t7s-no">{t("home.row.no", { n: r.no })}</span> : null}</span>
-                    <span className={`t7s-sub${r.keep ? " is-keep" : ""}`}>{r.sub}</span>
+                    <span className="t7s-sub">{r.sub}</span>
                   </span>
                   <span className="t7s-cta">{t(r.done ? "home.row.review" : r.open ? "home.row.continue" : "common.play")}</span>
                 </button>

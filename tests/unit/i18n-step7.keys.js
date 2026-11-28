@@ -1152,6 +1152,6 @@ export const STEP7_EN = {
   'sp.matesOffline': 'Back when you’re online',
   'home.streakOpen_one': '{count}-day streak, not yet kept today',
   'home.streakOpen_other': '{count}-day streak, not yet kept today',
-  'home.keepStreak_one': 'Keeps your {count}-day streak',
-  'home.keepStreak_other': 'Keeps your {count}-day streak',
+  'home.makeIt': 'Make it {n} today',
+  'home.makeItAria': 'Make it {n} today. Play one of today\'s puzzles to keep your streak. Opens History.',
 };

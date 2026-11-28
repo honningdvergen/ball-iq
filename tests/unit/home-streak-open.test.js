@@ -27,12 +27,23 @@ describe('the unlit streak pill', () => {
   });
 });
 
-describe('the first open daily says what playing it does', () => {
-  it('only when a streak is open, on the first row not done, in the pill\'s yellow', () => {
-    expect(home).toContain('const first = rows.find((r) => !r.done);');
-    expect(home).toContain('first.sub = t("home.keepStreak", { count: loginStreak }); first.keep = true;');
-    // the pill's own yellow, by its token (tests/unit/no-inlined-palette-hex.test.js)
-    expect(css).toContain('.t7s-sub.is-keep{color:var(--gold);-webkit-text-fill-color:var(--gold);font-weight:600;}');
+describe('the day line says what playing does', () => {
+  // First built on the Footle row, as drawn. Alex, the same evening: "is it not weird to have it on
+  // the footle card that reminder?" Any daily keeps the streak, and at 320 the row cut the line off.
+  it('in place of the count, only while a streak is open and the day is not done, in the pill\'s yellow', () => {
+    expect(home).toContain('${streakOpen && !allDone ? " is-keep" : ""}');
+    expect(home).toContain(': streakOpen ? t("home.makeIt", { n: loginStreak + 1 })');
+    expect(home).toContain(': streakOpen ? t("home.makeItAria", { n: loginStreak + 1 })');
+    expect(css).toContain('.daily-zone-status.is-keep, .home-screen .daily-zone-status.is-keep{color:var(--gold) !important;-webkit-text-fill-color:var(--gold);}');
+  });
+  it('no daily row is rewritten for it', () => {
+    expect(home).not.toContain('first.keep');
+    expect(home).toContain('<span className="t7s-sub">{r.sub}</span>');
+  });
+  it('the spoken name starts with the words on screen', () => {
+    const en = readFileSync('src/i18n/en.home.js', 'utf8');
+    expect(en).toContain("'home.makeIt': 'Make it {n} today',");
+    expect(en).toContain("'home.makeItAria': 'Make it {n} today. ");
   });
   it('no shield is drawn on Home', () => {
     expect(home).not.toMatch(/<Shield\b/);

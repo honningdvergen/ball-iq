@@ -2533,9 +2533,9 @@ export default registerEnglish({
   // Profile's mates seat while the phone is offline (28 Nov 2026): the list is not broken, it is waiting.
   'sp.matesOffline': 'Back when you’re online',
   // Home, a streak alive but not yet kept today (28 Nov 2026): the unlit pill's spoken name, and the
-  // line on the first unplayed daily.
+  // day line under it ({n} is the day the next game makes it).
   'home.streakOpen_one': '{count}-day streak, not yet kept today',
   'home.streakOpen_other': '{count}-day streak, not yet kept today',
-  'home.keepStreak_one': 'Keeps your {count}-day streak',
-  'home.keepStreak_other': 'Keeps your {count}-day streak',
+  'home.makeIt': 'Make it {n} today',
+  'home.makeItAria': 'Make it {n} today. Play one of today\'s puzzles to keep your streak. Opens History.',
 });
