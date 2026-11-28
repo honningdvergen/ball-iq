@@ -21,6 +21,9 @@ describe('the unlit streak pill', () => {
     // --s2 is #1B1E27, the drawn fill, by its token
     expect(css).toContain('.hst-streak.is-open, .home-col-main .hst-streak.is-open{background:var(--s2);border-color:rgba(255,255,255,0.10);color:#C9CDD9;-webkit-text-fill-color:#C9CDD9;}');
     expect(css).toContain('.hst-streak.is-open .hst-flame{color:#8A90A3;}');
+    // the number has its own gold rule, so it is named too (HQ's first build left it yellow)
+    expect(css).toContain('.hst-streak.is-open .hst-num{color:#C9CDD9;-webkit-text-fill-color:#C9CDD9;}');
+    expect(css.indexOf('.hst-streak.is-open .hst-num{')).toBeLessThan(css.indexOf('\n.hst-num{'));
   });
 });
 

@@ -339,6 +339,7 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
    desktop column restyles the pill further down, so both selectors are named. */
 .hst-streak.is-open, .home-col-main .hst-streak.is-open{background:var(--s2);border-color:rgba(255,255,255,0.10);color:#C9CDD9;-webkit-text-fill-color:#C9CDD9;}
 .hst-streak.is-open .hst-flame{color:#8A90A3;}
+.hst-streak.is-open .hst-num{color:#C9CDD9;-webkit-text-fill-color:#C9CDD9;}
 .t7s-sub.is-keep{color:var(--gold);-webkit-text-fill-color:var(--gold);font-weight:600;}
 /* Pulse fires once per session when loginStreak exceeds the value
    captured at AppInner mount (i.e. user just earned today's streak day).
