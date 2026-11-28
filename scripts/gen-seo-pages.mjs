@@ -4177,12 +4177,22 @@ function islandAssets(entryKey) {
     if (key !== entryKey) chunks.push(e.file);
   };
   walk(entryKey);
-  const css = [...(entry.css || []), ...[...seen].flatMap((k) => manifest[k].css || [])];
+  const css = [...new Set([...(entry.css || []), ...[...seen].flatMap((k) => manifest[k].css || [])])];
+  // ⚠️ THE STYLESHEETS SIT AT THE MOUNT POINT, NOT IN <head> (28 Nov 2026).
+  // In <head> they blocked the whole page's first paint: the phone lab put
+  // /football-wordle/ at 2.7 s to first paint against about 1 s for every
+  // other page, for 41 KB of game styles the hero does not use. A stylesheet
+  // link in the body blocks only what comes AFTER it, so the header and the
+  // hero paint as soon as the HTML arrives. The board still cannot paint
+  // unstyled: the module script is deferred, and deferred scripts wait for
+  // every stylesheet the parser has met. <head> keeps a preload for each, so
+  // the fetch starts as early as it did.
   const head = [
-    ...[...new Set(css)].map((f) => `<link rel="stylesheet" href="/${f}">`),
+    ...css.map((f) => `<link rel="preload" as="style" href="/${f}">`),
     ...chunks.map((f) => `<link rel="modulepreload" href="/${f}">`),
   ].join('\n');
-  return { head, script: `<script type="module" src="/${entry.file}"></script>` };
+  const styles = css.map((f) => `<link rel="stylesheet" href="/${f}">`).join('\n');
+  return { head, styles, script: `<script type="module" src="/${entry.file}"></script>` };
 }
 
 // ── Footle landing page (/football-wordle/) ──────────────────────────────────
@@ -4652,7 +4662,7 @@ ${heroSection({
 ${FW_TODAY_CSS}
 ${GAMES_CSS}
 </style>
-<section class="sec fw-today" id="today" aria-label="Today's Footle">
+${island.styles}\n<section class="sec fw-today" id="today" aria-label="Today's Footle">
 <p class="fw-mast" id="footle-masthead" hidden></p>
 <div class="fw-host" id="footle-today"><noscript><p class="fw-ns">Today's Footle needs JavaScript. <a href="${SITE.base}/football-wordle/">Open the Footle page</a>.</p></noscript></div>
 <p class="fw-toast" id="footle-toast" role="status" aria-live="polite" hidden></p>
@@ -5270,7 +5280,19 @@ const FW_TODAY_CSS = `
   /* No negative margin here: the first cut kept one from the practice
      section's trick and the masthead overprinted the lead's second line. */
   .fw-today{padding:0 0 8px;margin-top:0}
-  .fw-mast{margin:0 0 10px;font-size:13.5px;color:var(--tx3);font-variant-numeric:tabular-nums}
+  /* The line is written by the island (the puzzle number must never be stale),
+     so until then it holds its one line of height instead of arriving and
+     pushing the board down. */
+  .fw-mast{margin:0 0 10px;min-height:20px;font-size:13.5px;color:var(--tx3);font-variant-numeric:tabular-nums}
+  .fw-mast[hidden]{display:block;visibility:hidden}
+  /* ⚠️ THE BOARD'S SPACE IS HELD BEFORE IT MOUNTS (28 Nov 2026). The host was
+     empty until the island ran, so on a slow phone "Practise" and "How to play"
+     painted first and then leapt off the screen when the board arrived: layout
+     shift 0.65 in the phone lab against a pass mark of 0.1. The board is about
+     the height of the screen less 78px, so this keeps everything under it
+     below the fold from the first paint. The island takes the hold off once
+     it has mounted (src/islands/footle.jsx), so a short board leaves no gap. */
+  #footle-today{min-height:min(calc(100dvh - 120px),740px)}
   .fw-mast b{color:var(--tx);font-weight:800}
   /* The app's token names (--s1, --accent, --gold …) come from rootCss() in
      the head since 2026-09-05 — tokens.js aliases them onto the web palette —
@@ -5655,7 +5677,7 @@ ${heroSection({
 ${FW_CSS}
 ${FW_TODAY_CSS}
 </style>
-<section class="sec fw-today" aria-label="Today's Footle">
+${island.styles}\n<section class="sec fw-today" aria-label="Today's Footle">
 <p class="fw-mast" id="footle-masthead" hidden></p>
 <div class="fw-host" id="footle-today"><noscript><p class="fw-ns">Today's Footle needs JavaScript. <a href="${SITE.base}/football-wordle/answer/">Read today's hints</a> instead.</p></noscript></div>
 <p class="fw-toast" id="footle-toast" role="status" aria-live="polite" hidden></p>
@@ -5916,7 +5938,7 @@ ${heroSection(heroProps)}
 ${FW_TODAY_CSS}
 ${DAILY_ISLAND_CSS}
 </style>
-<section class="sec fw-today" id="today" aria-label="Today's ${esc(cfg.game)}">
+${island.styles}\n<section class="sec fw-today" id="today" aria-label="Today's ${esc(cfg.game)}">
 <div class="fw-host" id="${cfg.gameParam}-today"><noscript><p class="fw-ns">Today's ${esc(cfg.game)} needs JavaScript.</p></noscript></div>
 <p class="fw-toast" id="${cfg.gameParam}-toast" role="status" aria-live="polite" hidden></p>
 </section>

@@ -72,4 +72,8 @@ if (host) {
       />
     </React.StrictMode>,
   );
+  // The page holds the board's space until it mounts (gen-seo-pages.mjs,
+  // #footle-today min-height) so nothing under it jumps. Mounted, the board
+  // sets its own height; two frames on, the hold comes off.
+  requestAnimationFrame(() => requestAnimationFrame(() => { try { host.style.minHeight = '0'; } catch { /* leave the hold */ } }));
 }
