@@ -36,6 +36,11 @@ describe('the day line says what playing does', () => {
     expect(home).toContain(': streakOpen ? t("home.makeItAria", { n: loginStreak + 1 })');
     expect(css).toContain('.daily-zone-status.is-keep, .home-screen .daily-zone-status.is-keep{color:var(--gold) !important;-webkit-text-fill-color:var(--gold);}');
   });
+  it('under 360px the date falls back to its short form while the line is up', () => {
+    expect(home).toContain('<span className="hg-d-full">');
+    expect(home).toContain('<span className="hg-d-short">{new Date().toLocaleDateString(fmtLocale(), { weekday: "short", day: "numeric", month: "short" })}</span>');
+    expect(css).toContain('.hg-d-short{display:none;}\n@media (max-width:359px){.hg-d-full{display:none;}.hg-d-short{display:inline;}}');
+  });
   it('no daily row is rewritten for it', () => {
     expect(home).not.toContain('first.keep');
     expect(home).toContain('<span className="t7s-sub">{r.sub}</span>');

@@ -503,7 +503,13 @@ function HomeScreenImpl({
         return (
           <div className="daily-zone" role="group" aria-label={t("home.today.label")}>
             <div className="daily-zone-head">
-              <span className="hg-dateline">{new Date().toLocaleDateString(fmtLocale(), { weekday: "long", day: "numeric", month: "long" })}</span>
+              {/* On the narrowest phones the streak line beside it leaves no room
+                  for the long date ("SATURDAY, NOVEMB…"), so while that line is
+                  up the date has a short form to fall back to (app.css,
+                  .hg-d-short under 360px). */}
+              <span className="hg-dateline">{streakOpen && !allDone
+                ? <><span className="hg-d-full">{new Date().toLocaleDateString(fmtLocale(), { weekday: "long", day: "numeric", month: "long" })}</span><span className="hg-d-short">{new Date().toLocaleDateString(fmtLocale(), { weekday: "short", day: "numeric", month: "short" })}</span></>
+                : new Date().toLocaleDateString(fmtLocale(), { weekday: "long", day: "numeric", month: "long" })}</span>
               {/* A STREAK NOT YET KEPT TODAY SAYS SO HERE (28 Nov 2026). This line
                   is about today's dailies as a group, and any one of them keeps
                   the streak, so the reminder is theirs together: "Make it 13
