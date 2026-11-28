@@ -130,3 +130,22 @@ describe('the end', () => {
     expect(playGuess(g, { id: 'S', rank: 1 }).kind).toBe('over');
   });
 });
+describe('the screen holds to the rules', () => {
+  const src = read('src/screens/MysteryRace.jsx');
+  it('the name search asks for SUGGEST_MAX, as every guess box does', () => {
+    const calls = src.match(/rank(Player|List)Suggestions\([^)]*\)/g) || [];
+    expect(calls.length).toBeGreaterThan(0);
+    for (const c of calls) expect(c).toContain('SUGGEST_MAX');
+  });
+  it('never touches a daily: no save, no streak, no XP, no daily event, not the daily screen', () => {
+    for (const bad of ['saveMysteryResult', 'loadMysteryResult', 'computeMysteryStreak', 'mysteryXp', 'biq:daily-completed', 'biq:archive-completed', 'localStorage', './MysteryPlayer.jsx']) {
+      expect(src, bad).not.toContain(bad);
+    }
+    expect(src).toContain('barredDailyIds');
+  });
+  it('is its own lazy chunk, opened from LocalGameScreen', () => {
+    const lp = read('src/screens/LocalPlay.jsx');
+    expect(lp).toMatch(/lazy\(\(\) => import\("\.\/MysteryRace\.jsx"\)\)/);
+    expect(lp).not.toMatch(/^import .*MysteryRace/m);
+  });
+});

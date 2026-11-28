@@ -17,7 +17,7 @@
 // .qq classes, shared, not copied). The players, Steal and the end's maths are
 // pure functions in lib/passPlay.js (tests/unit/pass-play.test.js).
 import { useState, useEffect, lazy, Suspense } from "react";
-import { ArrowLeft, ArrowRight, Check, X, Pencil, ChevronRight, Shuffle, Timer, Zap, Flame, Shield, Lightbulb, Flag, Skull, CircleAlert, Loader, Share, ListOrdered } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, X, Pencil, ChevronRight, Shuffle, Timer, Zap, Flame, Shield, Lightbulb, Flag, Skull, CircleAlert, Loader, Share, ListOrdered, Search } from "lucide-react";
 import { chipLabel, applySeenFilter, getQs, qbHistKey, recordSeenQuestions, shuffle } from "../App.jsx";
 import { haptic, playSound } from "../lib/feedback.js";
 import "../i18n/en.js";
@@ -50,8 +50,12 @@ const MODES = [
   // Top 10 in turns (26 Nov 2026): its own screen, Top10Turns.jsx, in its own
   // lazy chunk. A list at random, never a daily still to come; no topic.
   { id: "top10", Icon: ListOrdered, name: "lp.top10", desc: "lp.top10Desc" },
+  // The Mystery Player race (28 Nov 2026): its own screen, MysteryRace.jsx, in
+  // its own lazy chunk. A mystery player at random, never a daily; no topic.
+  { id: "race", Icon: Search, name: "race.name", desc: "race.desc" },
 ];
 const Top10Turns = lazy(() => import("./Top10Turns.jsx"));
+const MysteryRace = lazy(() => import("./MysteryRace.jsx"));
 const modeName = (t, mode) => t((MODES.find((m) => m.id === mode) || MODES[0]).name);
 
 // The topic's name and mark on the quiet row and in the end's grey line:
@@ -124,14 +128,15 @@ export function LocalSetup({ onStart, onBack, initial }) {
         })}
       </section>
 
-      {lmode === "top10" ? (
+      {lmode === "top10" || lmode === "race" ? (
         <>
-          {/* Top 10 in turns plays a list, not a topic: which one is a surprise. */}
-          <h2 className="pp-label">{t("t10t.list")}</h2>
+          {/* Top 10 in turns plays a list and the race a player, not a topic:
+              which one is a surprise. */}
+          <h2 className="pp-label">{t(lmode === "race" ? "race.player" : "t10t.list")}</h2>
           <section className="pp-card">
-            <div className="pp-row is-tall is-still">
+            <div className={`pp-row is-tall is-still${lmode === "race" ? " is-wrap" : ""}`}>
               <span className="pp-ic g"><Shuffle size={20} strokeWidth={2.1} aria-hidden="true" /></span>
-              <span className="pp-rt"><b>{t("t10t.listRandom")}</b><i>{t("t10t.listNever")}</i></span>
+              <span className="pp-rt"><b>{t(lmode === "race" ? "race.random" : "t10t.listRandom")}</b><i>{t(lmode === "race" ? "race.never" : "t10t.listNever")}</i></span>
             </div>
           </section>
         </>
@@ -195,17 +200,47 @@ export function LocalSetup({ onStart, onBack, initial }) {
 // Hidden-answer rule (Survival): nothing is revealed after a single pick; the
 // reveal shows all the picks and the right answer in one go, so a later player
 // can't read the answer off an earlier player's screen.
+const modeWait = <div className="screen" style={{ display: "flex", alignItems: "center", justifyContent: "center", minHeight: "60vh" }}><Loader size={36} strokeWidth={1.8} color="var(--t3)" aria-hidden="true" /></div>;
+
 export function LocalGameScreen(props) {
-  // Top 10 in turns is its own screen (Top10Turns.jsx); the quiz modes below
-  // are exactly as they were.
-  if (props.config?.mode === "top10") {
+  // The race's "Change topic or mode" opens the setup here, in this lazy
+  // chunk, so App.jsx (Home's eager JavaScript) gains nothing. The game it
+  // starts plays here too. App keeps the config object it handed in as "the
+  // last game" (the setup's starting point, the results' replay), so it
+  // is brought up to date in place.
+  const [own, setOwn] = useState(null); // { config, n } once the setup here has started a game
+  const [setup, setSetup] = useState(false);
+  const config = own ? own.config : props.config;
+  const n = own ? own.n : 0;
+  const toTop = () => { try { window.scrollTo({ top: 0, left: 0, behavior: "instant" }); } catch { /* old engines */ } };
+  if (setup) {
     return (
-      <Suspense fallback={<div className="screen" style={{ display: "flex", alignItems: "center", justifyContent: "center", minHeight: "60vh" }}><Loader size={36} strokeWidth={1.8} color="var(--t3)" aria-hidden="true" /></div>}>
-        <Top10Turns players={props.config.players} onExit={props.onExit} />
+      <LocalSetup initial={config} onBack={props.onExit} onStart={(next) => {
+        if (props.config && typeof props.config === "object") Object.assign(props.config, next);
+        setOwn({ config: next, n: n + 1 });
+        setSetup(false);
+        toTop();
+      }} />
+    );
+  }
+  // Top 10 in turns (Top10Turns.jsx) and the Mystery Player race
+  // (MysteryRace.jsx) are their own screens; the quiz modes below are exactly
+  // as they were.
+  if (config?.mode === "top10") {
+    return (
+      <Suspense fallback={modeWait}>
+        <Top10Turns key={n} players={config.players} onExit={props.onExit} />
       </Suspense>
     );
   }
-  return <LocalQuizGame {...props} />;
+  if (config?.mode === "race") {
+    return (
+      <Suspense fallback={modeWait}>
+        <MysteryRace key={n} players={config.players} onExit={props.onExit} onChange={() => { setSetup(true); toTop(); }} />
+      </Suspense>
+    );
+  }
+  return <LocalQuizGame key={n} {...props} config={config} />;
 }
 
 function LocalQuizGame({ config, onComplete, onExit, onReport }) {
