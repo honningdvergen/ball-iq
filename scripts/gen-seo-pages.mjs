@@ -5293,6 +5293,11 @@ const FW_TODAY_CSS = `
      below the fold from the first paint. The island takes the hold off once
      it has mounted (src/islands/footle.jsx), so a short board leaves no gap. */
   #footle-today{min-height:min(calc(100dvh - 120px),740px)}
+  /* The same hold for the other two daily islands, at the height each opens
+     at (measured 28 Nov 2026 at 320, 393 and 1280 wide: Transfer Trail 309,
+     Mystery Player 341 and 320). Their pages shifted 0.26 and 0.29. */
+  #trail-today{min-height:309px}
+  #mystery-today{min-height:340px}
   .fw-mast b{color:var(--tx);font-weight:800}
   /* The app's token names (--s1, --accent, --gold …) come from rootCss() in
      the head since 2026-09-05 — tokens.js aliases them onto the web palette —

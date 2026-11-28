@@ -89,4 +89,8 @@ export function mountDaily({ hostId, game, funnel, element }) {
   if (!host) return;
   funnel(`${game}-web-view`, {});
   createRoot(host).render(<React.StrictMode>{element}</React.StrictMode>);
+  // The page holds the game's space until it mounts (gen-seo-pages.mjs, the
+  // #trail-today and #mystery-today min-heights) so nothing under it jumps.
+  // Mounted, the game sets its own height; two frames on, the hold comes off.
+  requestAnimationFrame(() => requestAnimationFrame(() => { try { host.style.minHeight = '0'; } catch { /* leave the hold */ } }));
 }
