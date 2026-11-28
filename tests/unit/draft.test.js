@@ -543,3 +543,13 @@ describe('where a man stands on the pitch', async () => {
     expect(lineUp('DF', p).every(Boolean)).toBe(true);
   });
 });
+
+// 28 Nov 2026, the sweep of end screens: "On course for 34 points" stood over
+// eleven empty places before anything was picked.
+describe('the projection waits for a first pick', async () => {
+  const { readFileSync } = await import('node:fs');
+  const src = readFileSync('src/screens/Draft.jsx', 'utf8');
+  it('is printed only once a player is in the eleven', () => {
+    expect(src).toContain('{!done && onCourse != null && picks.length > 0 && (');
+  });
+});

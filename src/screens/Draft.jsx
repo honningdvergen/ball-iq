@@ -267,7 +267,10 @@ function DraftGame({ D, day, isPractice, onBack, services, onAnother }) {
       {info && <DraftInfo onClose={() => setInfo(false)} />}
 
       <Pitch picks={picks} chosen={chosen} />
-      {!done && onCourse != null && (
+      {/* Not before the first pick (28 Nov 2026): "On course for 34 points" over
+          eleven empty places is what a relegated side's stand-ins would score,
+          and read as a verdict on a team nobody had picked yet. */}
+      {!done && onCourse != null && picks.length > 0 && (
         <div className="dr-course" aria-live="polite">{rich(t("dr.onCourse"), { n: <b>{onCourse}</b> })}</div>
       )}
 
