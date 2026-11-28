@@ -262,3 +262,21 @@
 .dd-hd{display:flex;align-items:center;gap:12px;margin:0 0 14px;}
 .dd-hd-t{flex:0 1 auto;min-width:0;}
 .dd-hd-sub{margin-top:2px;font-size:12.5px;line-height:1.2;font-weight:400;color:var(--t2);-webkit-text-fill-color:var(--t2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* ── THE XP CARD (28 Nov 2026, DailyDone.jsx layout "one") ── under the Today
+   list, the list's own surface and radius: what this finish earned in yellow,
+   the XP to the next level on the right, a bar, and for a guest one 48-tall
+   row under a hairline that opens the account prompt. Measures are the agreed
+   drawing's (ball-iq-audit 2026-11-24/finish/xp-draw2.cjs). The two halves of
+   the top row wrap, so on a narrow phone the level line drops under the XP. */
+.dd-xpc{display:flex;flex-direction:column;margin-top:14px;padding:16px 18px;border-radius:20px;background:var(--s1);font-family:var(--font);}
+.dd-xpc.is-guest{padding-bottom:6px;}
+.dd-xpc-top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;}
+.dd-xpc-n{font-size:17px;line-height:1.1;font-weight:700;color:var(--gold);-webkit-text-fill-color:var(--gold);font-variant-numeric:tabular-nums;white-space:nowrap;}
+.dd-xpc-to{font-size:14px;line-height:1.1;font-weight:500;color:#9AA0B4;-webkit-text-fill-color:#9AA0B4;white-space:nowrap;}
+.dd-xpc-bar{display:block;height:8px;margin:12px 0 4px;border-radius:4px;background:#262A36;overflow:hidden;}
+.dd-xpc-bar i{display:block;height:100%;border-radius:4px;background:var(--gold);}
+.dd-xpc-go{display:flex;align-items:center;justify-content:space-between;gap:12px;box-sizing:content-box;width:100%;height:48px;margin-top:12px;padding:0;border:0;border-top:1px solid rgba(255,255,255,0.07);border-radius:0;background:none;color:var(--t1);-webkit-text-fill-color:var(--t1);font-family:inherit;font-size:14px;font-weight:700;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
+.dd-xpc-go svg{flex:none;}
+.dd-xpc-go:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:6px;}
+.dd-xpc-go:active{opacity:0.85;}

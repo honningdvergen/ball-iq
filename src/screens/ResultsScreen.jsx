@@ -334,7 +334,7 @@ export function Results({ result, mode, onHome, onRetry, onShare, onPlayFootle, 
       {cardFinish && (
         <DailyDone game="daily7" edition={result.dailyEdition ?? dayIndexForDate(new Date())} isArchive={!!result.dailyArchive} won bucket={result.score}
           streak={dailyDone.streak} onShare={onShare} remind={dailyDone.remind} nextUp={dailyDone.nextUp} day={dailyDone.day}
-          save={dailyDone.save} track={dailyDone.track} promoted={dailyDone.promoted} card={dailyCard} layout="one" />
+          save={dailyDone.save} track={dailyDone.track} promoted={dailyDone.promoted} card={dailyCard} layout="one" xpTotal={dailyDone.xpTotal} />
       )}
       {/* The profile-picture nudge sat between the back arrow and the card.
           It is after the finish now, with the other quiet asks. */}

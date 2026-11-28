@@ -222,6 +222,13 @@ const { formatAsOf } = await import('../../src/lib/top10.js');
 // that markup alone: each row's div became the button and the pill a span inside it. The button
 // has no aria-label: it is named by the words it shows (name, year and club, Guess). Rewritten by one pattern over the old golden; the
 // comparison below is the proof that the pattern matches what the screen now renders.
+// INTENDED CHANGE, 28 Nov 2026 (the XP card on the daily end screens; Alex, on its drawing: "build
+// the card"). Four entries were replaced, and only those: "footle: won in 1", "footle: won in 3",
+// "footle: won in 6, hard, clued" and "footle: lost". Each loses the result card's "+N XP" line (the
+// XP is a card under the list now, which these scenarios do not draw: they pass no XP total). The new
+// render was dumped with a temporary copy of this test; 68 of 72 entries were byte-identical, and for
+// each of the four a script (ball-iq-audit/2026-11-28/xp-card/built/how/golden.py) deleted exactly
+// that one line from the old entry and asserted the result equals the new entry byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-games.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 const html2 = (node) => renderToStaticMarkup(React.createElement(React.Fragment, null, node));

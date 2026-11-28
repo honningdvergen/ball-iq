@@ -809,6 +809,7 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
             track={dailyDone?.track}
             card={footleCard}
             layout="one"
+            xpTotal={dailyDone?.xpTotal}
           />
           {/* Sprint #64 FF1: post-Footle install nudge (web only; the hook gates
               on installed / standalone / affordance / 30-day cooldown). */}

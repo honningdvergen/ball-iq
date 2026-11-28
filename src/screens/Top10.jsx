@@ -659,6 +659,7 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
             game="top10"
             card={top10Card}
             layout="one"
+            xpTotal={dailyDone?.xpTotal}
             shareDetail={top10Detail(g.found)}
             edition={number}
             won

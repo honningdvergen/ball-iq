@@ -194,21 +194,26 @@ describe('the finish panel in the "one" layout', () => {
     expect(html).toContain('<section class="dd-one"');
     expect((html.match(/<button/g) || []).length).toBe(1 + NEXT.length);     // Share, and the list's rows
   });
-  it('a loss: "Share my result", the name as the headline, "Out of guesses" and then the XP under it', async () => {
-    const html = render(await load(), { won: false, bucket: 0, card: lost });
+  it('a loss: "Share my result", the name as the headline, "Out of guesses"; the XP is the card under the list (28 Nov 2026)', async () => {
+    const html = render(await load(), { won: false, bucket: 0, card: lost, xpTotal: 10 });
     expect(html).toContain('Share my result</button>');
-    expect(html).toContain('<div class="rc-hero is-name"><div class="rc-say"><div class="rc-v">Wesley Sneijder</div><div class="rc-sub">Out of guesses</div><div class="rc-xp">+10 XP</div></div></div>');
+    expect(html).toContain('<div class="rc-hero is-name"><div class="rc-say"><div class="rc-v">Wesley Sneijder</div><div class="rc-sub">Out of guesses</div></div></div>');
+    expect(html).not.toContain('rc-xp');
+    expect(html).toContain('<span class="dd-xpc-n">+10 XP</span><span class="dd-xpc-to"><span class="dd-num">90</span> to Non-League</span>');
     expect(html).not.toContain('rc-note');
     expect(text(html)).not.toContain('Win the day back');                    // Alex, 24 Nov: "just scrap win today back so it is one line"
   });
-  it('round two: the card has no top line here (the header names the game), and carries the XP', async () => {
-    const html = render(await load());
-    expect(html.startsWith('<section class="rc is-bare" aria-label="Footle: 3 out of 6"><div class="rc-hero is-foot"><div class="rc-num"><b>3</b><span>/6</span></div><div class="rc-say"><div class="rc-v">Brilliant</div><div class="rc-xp">+48 XP</div></div></div>')).toBe(true);
+  it('round two: the card has no top line here (the header names the game); since 28 Nov 2026 it is the result only, the XP its own card under the list', async () => {
+    const html = render(await load(), { xpTotal: 48 });
+    expect(html.startsWith('<section class="rc is-bare" aria-label="Footle: 3 out of 6"><div class="rc-hero is-foot"><div class="rc-num"><b>3</b><span>/6</span></div><div class="rc-say"><div class="rc-v">Brilliant</div></div></div>')).toBe(true);
+    // the card keeps the layout the XP gave it (is-foot, the answer as the line under the rows): only the line's space closes up
+    expect(read('src/components/DailyDone.jsx')).toContain('xp={card.xp} xpLine={false}');
     expect(html).not.toContain('rc-eye');
     expect(html).not.toContain('balliq.app');
-    // the XP is said once on the screen: on the card, and not in the caption
+    // the XP is said once on the screen: on the XP card, and not on the result card or in the caption
     expect(html.match(/\+48 XP/g).length).toBe(1);
-    expect(html).not.toMatch(/dd-cap-xp|dd-xp/);
+    expect(html.indexOf('+48 XP')).toBeGreaterThan(html.indexOf('<div class="dd-list">'));
+    expect(html).not.toMatch(/dd-cap-xp|dd-xp[^c]|rc-xp/);
     // a card with nothing earned says nothing
     expect(render(await load(), { card: { ...card, xp: 0 } })).not.toContain('XP');
   });
@@ -247,7 +252,11 @@ describe('the finish panel in the "one" layout', () => {
     // a link on the static pages stays a link
     const web = render(D, { nextUp: [{ key: 'trail', name: 'Transfer Trail', href: '/transfer-trail/' }] });
     expect(web).toMatch(/<a class="dd-li"[^>]*href="\/transfer-trail\/"/);
-    expect(read('src/components/DailyDone.jsx')).not.toMatch(/ChevronRight|dd-li-chev/);
+    // the list's rows carry no chevron; the one chevron on the panel is the XP card's account row (28 Nov 2026)
+    const src = read('src/components/DailyDone.jsx');
+    expect(src).not.toMatch(/dd-li-chev/);
+    expect(src.match(/<ChevronRight /g).length).toBe(1);
+    expect(src).toMatch(/className="dd-xpc-go"[\s\S]{0,200}<ChevronRight /);
   });
   it('the reminder has one place, under the list: in words at first, then words with the bell, then the hour it is set for', async () => {
     // 25 Nov 2026: the ask in words is a quiet line, the save line's twin (the words at the left, a
@@ -287,21 +296,24 @@ describe('the finish panel in the "one" layout', () => {
   });
   it('nothing under the card is a solid green button', async () => {
     const D = await load();
-    for (const p of [{}, { won: false, bucket: 0, card: lost }, { remind: { state: 'off', onRemind() {} }, save: { onSave() {}, line: '48 XP' }, promoted: { game: 'footle', name: 'Non-League' } }, { nextUp: [] }]) {
+    for (const p of [{}, { won: false, bucket: 0, card: lost }, { remind: { state: 'off', onRemind() {} }, save: { onSave() {} }, xpTotal: 148, promoted: { game: 'footle', name: 'Non-League' } }, { nextUp: [] }]) {
       const html = render(D, p);
       const under = html.slice(html.indexOf('<section class="dd-one"'));
       expect(under).not.toMatch(/class="dd-share"|btn-3d|dd-up-go|dd-next-go|t7s-cta/);
-      // every button under the card is a list row, the reminder (a small pill, or the bell), or the small Save
-      for (const b of under.match(/<button[^>]*class="([^"]+)"/g) || []) expect(b).toMatch(/class="(dd-li|dd-bell|dd-pill|dd-league is-flat|dd-share-alt)"/);
+      // every button under the card is a list row, the reminder (a small pill, or the bell), or the XP card's account row
+      for (const b of under.match(/<button[^>]*class="([^"]+)"/g) || []) expect(b).toMatch(/class="(dd-li|dd-bell|dd-pill|dd-league is-flat|dd-share-alt|dd-xpc-go)"/);
     }
   });
-  it('a promotion, a guest, the app badge: each keeps its line', async () => {
-    const html = render(await load(), { promoted: { game: 'footle', name: 'Non-League' }, save: { onSave() {}, line: '48 XP' }, GetAppCTA: () => el('b', null, 'badge') });
+  it('a promotion, a guest, the app badge: each keeps its place (the guest\'s is the XP card\'s account row since 28 Nov 2026)', async () => {
+    const html = render(await load(), { promoted: { game: 'footle', name: 'Non-League' }, save: { onSave() {} }, xpTotal: 148, GetAppCTA: () => el('b', null, 'badge') });
     expect(html).toMatch(/<div class="dd-cap">.*?<\/div><div class="dd-promo" role="status"><span>Promoted to <strong>Non-League<\/strong><\/span><\/div><div class="dd-list">/);
     expect(html).toContain('<div class="dd-getapp"><b>badge</b></div>');
-    expect(html).toMatch(/<div class="dd-line"><span>Your <strong class="dd-num">48 XP<\/strong> live on this phone only\.<\/span><button type="button" class="dd-pill">Save<\/button><\/div><\/div><\/section>$/);
-    // a signed-in player has no save line
-    expect(render(await load())).not.toContain('dd-pill');
+    expect(html).toMatch(/<\/div><div class="dd-xpc is-guest" role="group" aria-label="[^"]+">[\s\S]*?<button type="button" class="dd-xpc-go"><span>Keep it with a free account<\/span><svg[^>]*lucide-chevron-right[\s\S]*?<\/button><\/div><\/div><div class="dd-g"/);
+    expect(text(html)).not.toMatch(/this phone only|Save\b/);
+    // a signed-in player has the card without the row
+    const signed = render(await load(), { xpTotal: 148 });
+    expect(signed).toContain('<div class="dd-xpc" role="group"');
+    expect(signed).not.toMatch(/dd-pill|dd-xpc-go|free account/);
   });
   it('all four done: the sweep, in the same filled block, with no row to tap', async () => {
     const html = render(await load(), { nextUp: [], streak: { count: 12, label: 'daily streak' } });
@@ -340,10 +352,12 @@ describe('the finish panel in the "one" layout', () => {
     // The app says it pays; the static page passes no such thing, so its card claims no XP.
     expect(read('src/App.jsx')).toMatch(/const FOOTLE_SERVICES = \{\n[^\n]*\n\s*paysXp: true,/);
     expect(read('src/islands/footle.jsx')).not.toContain('paysXp');
-    const html = render(await load(), { isArchive: true, card: { ...card, xp: 0 } });
+    const html = render(await load(), { isArchive: true, card: { ...card, xp: 0 }, xpTotal: 30 });
     expect(html).toMatch(/<button type="button" class="rc-act"><svg/);       // no sheet: there is no link to send
     expect(html).not.toContain('dd-list');
     expect(html).not.toContain('XP');
+    // the XP card stays, with no figure: the level line takes the left (28 Nov 2026)
+    expect(html).toContain('<div class="dd-xpc-top" aria-hidden="true"><span class="dd-xpc-to"><span class="dd-num">70</span> to Non-League</span></div>');
     expect(html).not.toContain('<b>Today</b>');
     expect(html).toContain('<div class="dd-cap"><span class="dd-cap-r">An old puzzle — it doesn’t count toward tomorrow.</span></div>');
     // the card of an old puzzle: no XP, the verdict beside the score as it was, the answer under the rows
@@ -359,6 +373,88 @@ describe('the finish panel in the "one" layout', () => {
     expect(classic).not.toMatch(/lucide-swords|dd-share-note|dd-share-alt/);
     expect(classic).not.toMatch(/dd-one|rc-act|rc-pic|dd-list/);
     expect(renderToStaticMarkup(el(D, { ...props, layout: 'one', card: null }))).toMatch(/^<section class="dd"/);
+  });
+});
+
+// THE XP CARD (28 Nov 2026). Alex approved the second drawing
+// (ball-iq-audit 2026-11-29/xp-line/xp-line-2.png): "build the card". "+10 XP"
+// stood alone in yellow on the result card with nothing saying what XP is, and a
+// guest read "Your 10 XP live on this phone only." beside a "Save" that did not
+// say it meant an account. One card under the list now says all of it.
+describe('the XP card under the list', () => {
+  afterEach(() => { vi.unstubAllGlobals(); vi.resetModules(); });
+  const mem = () => { const m = new Map(); return { getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => { m.set(k, String(v)); }, removeItem: (k) => { m.delete(k); } }; };
+  const load = async () => { vi.resetModules(); vi.stubGlobal('localStorage', mem()); return (await import('../../src/components/DailyDone.jsx')).default; };
+  const card = { title: 'Footle', tag: 'No. 209', score: null, outOf: 6, verdict: 'Lev Yashin', sub: 'Out of guesses', note: null, pinSub: true, xp: 10, picture: el('div', { className: 'wd-cg' }) };
+  const props = { game: 'footle', edition: 209, won: false, bucket: 0, streak: { count: 1, label: 'daily streak', keepsOnLoss: true }, nextUp: [{ key: 'daily7', name: "Today's Daily 7" }], day: { keys: ['footle', 'daily7', 'trail', 'top10'] }, card, layout: 'one', onShare: async () => {} };
+  const render = (D, p) => renderToStaticMarkup(el(D, { ...props, ...p }));
+  const xpc = (html) => (html.match(/<div class="dd-xpc[\s\S]*?<\/i><\/span>(?:<button[\s\S]*?<\/button>)?<\/div>/) || [''])[0];
+
+  it('the drawing: "+10 XP", "90 to Non-League", a bar at 10%, and for a guest the one row', async () => {
+    const html = render(await load(), { xpTotal: 10, save: { onSave() {} } });
+    expect(xpc(html)).toBe('<div class="dd-xpc is-guest" role="group" aria-label="Plus 10 XP. 90 to Non-League."><div class="dd-xpc-top" aria-hidden="true"><span class="dd-xpc-n">+10 XP</span><span class="dd-xpc-to"><span class="dd-num">90</span> to Non-League</span></div><span class="dd-xpc-bar" aria-hidden="true"><i style="width:10%"></i></span>' + xpc(html).slice(xpc(html).indexOf('<button')));
+    expect(xpc(html)).toMatch(/<button type="button" class="dd-xpc-go"><span>Keep it with a free account<\/span><svg[^>]*lucide-chevron-right[^>]*aria-hidden="true"/);
+    // it sits under the list, inside the list's group
+    expect(html.indexOf('<div class="dd-xpc')).toBeGreaterThan(html.indexOf('<div class="dd-list">'));
+  });
+  it('the row does what Save did: the same event, then the same prompt', async () => {
+    const src = read('src/components/DailyDone.jsx');
+    expect(src).toContain('<button type="button" className="dd-xpc-go" onClick={() => { track?.("dd-save", { game }); save.onSave(); }}>');
+    expect(read('src/App.jsx')).toContain('onSave: () => { loopEvent("dd-save-tap"); openAuthPrompt?.("save"); },');
+    // the dd-shown count says whether the row was drawn
+    expect(src).toContain('save: (save && save.onSave && layout === "one" && card && typeof xpTotal === "number") ? 1 : 0,');
+  });
+  it('signed in: the card without the hairline row', async () => {
+    const html = render(await load(), { xpTotal: 10 });
+    expect(xpc(html)).toMatch(/^<div class="dd-xpc" role="group"/);
+    expect(html).not.toMatch(/dd-xpc-go|free account/);
+  });
+  it('no XP paid: no figure, the level line takes the left; no total known (the static pages): no card', async () => {
+    const D = await load();
+    expect(render(D, { xpTotal: 30, card: { ...card, xp: 0 } })).toContain('<div class="dd-xpc-top" aria-hidden="true"><span class="dd-xpc-to"><span class="dd-num">70</span> to Non-League</span></div>');
+    expect(render(D, { xpTotal: 30, card: { ...card, xp: 0 } })).toContain('aria-label="70 to Non-League."');
+    expect(render(D, {})).not.toContain('dd-xpc');
+    expect(render(D, { save: { onSave() {} } })).not.toMatch(/dd-xpc|free account|Save/);
+  });
+  it('a level this finish reached: the new level\'s line, the bar from where it puts the player', async () => {
+    const html = render(await load(), { xpTotal: 110 });
+    expect(html).toContain('<span class="dd-xpc-to"><span class="dd-num">190</span> to Championship</span>');
+    expect(html).toContain('<i style="width:5%"></i>');
+  });
+  it('the top level: its own name, a full bar, no "to"', async () => {
+    const html = render(await load(), { xpTotal: 25000 });
+    expect(html).toContain('<span class="dd-xpc-to">Immortal</span>');
+    expect(html).toContain('<i style="width:100%"></i>');
+    expect(html).toContain('aria-label="Plus 10 XP. Immortal."');
+  });
+  it('the bar is never empty-looking: under 4% it is drawn at 4%', async () => {
+    expect(render(await load(), { xpTotal: 101 })).toContain('<i style="width:4%"></i>');
+    expect(render(await load(), { xpTotal: 0, card: { ...card, xp: 0 } })).toContain('<i style="width:4%"></i>');
+  });
+  it('the drawing\'s measures, by token where the colour is one', () => {
+    const dd = read('src/components/dailyDone.css');
+    expect(rule(dd, '.dd-xpc')).toContain('margin-top:14px;padding:16px 18px;border-radius:20px;background:var(--s1)');
+    expect(rule(dd, '.dd-list')).toContain('border-radius:20px;background:var(--s1)');
+    expect(rule(dd, '.dd-xpc.is-guest')).toContain('padding-bottom:6px');
+    expect(rule(dd, '.dd-xpc-n')).toContain('font-size:17px;line-height:1.1;font-weight:700;color:var(--gold)');
+    expect(rule(dd, '.dd-xpc-n')).toContain('font-variant-numeric:tabular-nums');
+    expect(rule(dd, '.dd-xpc-to')).toContain('font-size:14px;line-height:1.1;font-weight:500;color:#9AA0B4');
+    expect(rule(dd, '.dd-xpc-top')).toContain('flex-wrap:wrap;align-items:baseline;justify-content:space-between');
+    expect(rule(dd, '.dd-xpc-bar')).toContain('height:8px;margin:12px 0 4px;border-radius:4px;background:#262A36');
+    expect(rule(dd, '.dd-xpc-bar i')).toContain('background:var(--gold)');
+    expect(rule(dd, '.dd-xpc-go')).toContain('height:48px;margin-top:12px;padding:0;border:0;border-top:1px solid rgba(255,255,255,0.07)');
+    expect(rule(dd, '.dd-xpc-go')).toContain('color:var(--t1);-webkit-text-fill-color:var(--t1);font-family:inherit;font-size:14px;font-weight:700');
+  });
+  it('the words are in both tables; the old line\'s words and "Save" are gone from both', () => {
+    for (const k of ['dd.xpTo', 'dd.xpSpoken', 'dd.keepIt']) { expect(en[k], k).toBeTruthy(); expect(es[k], k).toBeTruthy(); }
+    expect(en['dd.keepIt']).toBe('Keep it with a free account');
+    for (const k of ['dd.save', 'dd.saveStreak', 'dd.saveDays', 'dd.saveAnd', 'dd.saveLine']) { expect(en[k], k).toBeUndefined(); expect(es[k], k).toBeUndefined(); }
+  });
+  it('every daily host hands over the total; the static pages do not', () => {
+    for (const f of ['src/games/FootballWordle.jsx', 'src/screens/TransferTrail.jsx', 'src/screens/Top10.jsx', 'src/screens/MysteryPlayer.jsx']) expect(read(f), f).toContain('xpTotal={dailyDone?.xpTotal}');
+    expect(read('src/screens/ResultsScreen.jsx')).toContain('layout="one" xpTotal={dailyDone.xpTotal} />');
+    expect(read('src/App.jsx')).toContain('xpTotal: xp || 0,');
+    expect(read('src/islands/dailyIsland.jsx')).not.toContain('xpTotal');
   });
 });
 

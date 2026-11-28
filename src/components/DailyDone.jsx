@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { Flame, ShieldCheck, Bell, Share, Check, ChevronDown, ClipboardList, Route, UserRoundSearch, ListOrdered, Swords, Users } from "lucide-react";
+import { Flame, ShieldCheck, Bell, Share, Check, ChevronDown, ChevronRight, ClipboardList, Route, UserRoundSearch, ListOrdered, Swords, Users } from "lucide-react";
 import { msToNextLocalMidnight } from "../lib/date.js";
 import { MODE_ACCENT, MODE_RGB } from "../lib/accents.js";
 import { recordDailyResult, fetchDistribution, summariseDistribution, MIN_N, SCORE_GAMES } from "../lib/dailyResults.js";
@@ -18,6 +18,7 @@ const LEAGUE_GAMES = ["footle", "daily7", "trail", "top10"];
 const SHOW_COUNTS_FROM = 300;
 import { reminderHourLabel } from "../lib/playHour.js";
 import { levelName, countdownText } from "../i18n/names.js";
+import { getLevelInfo } from "../lib/scoring.js";
 import { useT, useLang, isLangLoaded, fmtLocale, fmtFixed } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { rich } from "../i18n/rich.jsx";
@@ -53,7 +54,7 @@ import "./dailyDone.css";
 //   challengeGrid  the result as coloured squares, one row per line (Footle); goes in the one share message
 //   remind      { state: 'off'|'on'|'blocked'|'unsupported', onRemind } | undefined
 //   nextUp      [{ key, name, onTap? , href?, open? }] — today's other unplayed dailies (open: started, so the button says Continue)
-//   save        { onSave, line? } | null — guest; shows at a 2+ streak or when `line` names what is on this phone
+//   save        { onSave } | null — a guest: the XP card's account row (layout "one" with xpTotal) opens it
 //   stitch      () => void | null — "Stitch up a mate" under Share (Trail, web only)
 //   GetAppCTA   component | null (islands pass the store badges)
 //   track       (name, meta) => void — optional analytics
@@ -71,6 +72,11 @@ import "./dailyDone.css";
 //               leaves it out and keeps the panel it has. The branch is just above the classic
 //               return. In this layout `card.plainShare` makes the button say "Share my result"
 //               where it would print the score (the Daily 7 asks for it on a 0 or a 1).
+//   xpTotal     the player's XP with this finish counted (the app's hosts only) | null. With it,
+//               layout "one" draws the XP card under the list (28 Nov 2026): what this finish
+//               earned (`card.xp`), the XP to the next level and a bar, and for a guest
+//               (`save`) one row that opens the account prompt. Without it (the static
+//               pages, which pay no XP) there is no card.
 // Default glyph per daily for the "still open today" rows, so a host that passes
 // only names + links (the static islands) still draws a well with something in
 // it — an empty tinted square read as a bug on the first web play-through.
@@ -206,7 +212,7 @@ const dayDashes = (total, doneN, lostHere) => Array.from({ length: total }, (_, 
   <i key={i} className={i < doneN ? (lostHere && i === doneN - 1 ? "is-lost" : "is-done") : ""} />
 ));
 
-export function DailyDone({ game, edition, won, bucket, isArchive = false, streak, onShare, challengeGrid = "", shareDetail = "", remind, nextUp = [], day = null, save, stitch = null, GetAppCTA = null, track, bucketMax = null, promoted = null, card = null, layout = null }) {
+export function DailyDone({ game, edition, won, bucket, isArchive = false, streak, onShare, challengeGrid = "", shareDetail = "", remind, nextUp = [], day = null, save, stitch = null, GetAppCTA = null, track, bucketMax = null, promoted = null, card = null, layout = null, xpTotal = null }) {
   const t = useT();
   const [now, setNow] = useState(() => new Date());
   const [dist, setDist] = useState(null);
@@ -272,9 +278,11 @@ export function DailyDone({ game, edition, won, bucket, isArchive = false, strea
       // between "declined" and "never offered", which is the whole point of
       // the line above. Computed from the props, not from `streakN`, which is
       // declared below this effect.
-      save: (save && save.onSave && ((streak?.count || 0) >= 2 || save.line)) ? 1 : 0,
+      // Since 28 Nov 2026 the ask is the XP card's account row, drawn for
+      // every guest on a panel with the card (layout "one" and xpTotal).
+      save: (save && save.onSave && layout === "one" && card && typeof xpTotal === "number") ? 1 : 0,
     });
-  }, [game, edition, remind?.state, isArchive, track, save, streak?.count]);
+  }, [game, edition, remind?.state, isArchive, track, save, layout, card, xpTotal]);
 
   // Record once (the lib dedupes per visitor per edition), then read the room.
   useEffect(() => {
@@ -459,7 +467,6 @@ export function DailyDone({ game, edition, won, bucket, isArchive = false, strea
   // marks, a verdict for when there is no crowd yet); the standing against
   // everyone else is this panel's, because it holds the day's distribution.
   // Only today's numbers go on the card: yesterday's are about another set.
-  const saveShown = !!(save && save.onSave && (streakN >= 2 || save.line));
   const words = card ? cardWords(today, card, t, isArchive) : null;
 
   // ── THE FINISH AS ONE OBJECT (24 Nov 2026, Footle first) ─────────────────────
@@ -537,6 +544,48 @@ export function DailyDone({ game, edition, won, bucket, isArchive = false, strea
       </span>
     );
 
+    // THE XP CARD (28 Nov 2026; drawing ball-iq-audit 2026-11-29/xp-line/xp-line-2.png,
+    // Alex: "build the card"). "+10 XP" stood alone in yellow on the result card
+    // with nothing saying what XP is, and a guest read "Your 10 XP live on this
+    // phone only." beside a "Save" that did not say it meant an account. Now
+    // the card is the result only, and under the list one card says what was
+    // earned, how far the next level is (getLevelInfo with this finish counted:
+    // a level this finish reached shows the one after it) and, for a guest, one
+    // row that does what Save did. An old puzzle or a replay paid nothing, so
+    // it has no "+N XP" and the level line takes the left. The top level has no
+    // "to": its own name and a full bar. The bar never starts under 4%.
+    const xpCard = (() => {
+      if (typeof xpTotal !== "number") return null;
+      const { level, nextLevel, progress } = getLevelInfo(Math.max(0, xpTotal));
+      const earned = card.xp > 0 ? card.xp : 0;
+      const nf = (n) => n.toLocaleString(fmtLocale());
+      const toTxt = nextLevel
+        ? t("dd.xpTo", { n: nf(nextLevel.xpNeeded - xpTotal), name: levelName(nextLevel.name) })
+        : levelName(level.name);
+      // Tabular figures on the number only: on the whole line they widen Inter's hyphen ("Non - League").
+      const toEl = nextLevel
+        ? rich(t("dd.xpTo"), { n: <span className="dd-num">{nf(nextLevel.xpNeeded - xpTotal)}</span>, name: levelName(nextLevel.name) })
+        : toTxt;
+      const fill = Math.max(4, Math.min(100, progress));
+      const guest = !!(save && save.onSave);
+      const spoken = `${earned ? `${t("dd.xpSpoken", { n: nf(earned) })} ` : ""}${toTxt}.`;
+      return (
+        <div className={`dd-xpc${guest ? " is-guest" : ""}`} role="group" aria-label={spoken}>
+          <div className="dd-xpc-top" aria-hidden="true">
+            {earned > 0 && <span className="dd-xpc-n">{t("rs.xp", { n: nf(earned) })}</span>}
+            <span className="dd-xpc-to">{toEl}</span>
+          </div>
+          <span className="dd-xpc-bar" aria-hidden="true"><i style={{ width: `${fill}%` }} /></span>
+          {guest && (
+            <button type="button" className="dd-xpc-go" onClick={() => { track?.("dd-save", { game }); save.onSave(); }}>
+              <span>{t("dd.keepIt")}</span>
+              <ChevronRight size={18} strokeWidth={2.4} aria-hidden="true" />
+            </button>
+          )}
+        </div>
+      );
+    })();
+
     const row = (n, i) => {
       const T = n.href ? "a" : "button";
       const m = modeOf(n.key);
@@ -561,7 +610,7 @@ export function DailyDone({ game, edition, won, bucket, isArchive = false, strea
           other host gets the result card as before. */}
       {typeof card.render === "function" ? card.render(action) : (
       <ResultCard title={card.title} tag={card.tag} score={card.score} scoreNode={card.scoreNode} outOf={card.outOf} marks={card.marks} shares={card.shares} levels={card.levels}
-        verdict={words.verdict} sub={words.sub} xp={card.xp} note={card.note} picture={card.picture} action={action} head={false} />
+        verdict={words.verdict} sub={words.sub} xp={card.xp} xpLine={false} note={card.note} picture={card.picture} action={action} head={false} />
       )}
       <section className="dd-one" aria-label={t("dd.aria")}>
         {/* A mate sent this puzzle: who won, the name ask, and the league offer that only a rival earns. */}
@@ -609,6 +658,7 @@ export function DailyDone({ game, edition, won, bucket, isArchive = false, strea
               </div>
             </div>
           ) : null}
+          {xpCard}
         </div>
 
         <div {...g()}>
@@ -647,16 +697,6 @@ export function DailyDone({ game, edition, won, bucket, isArchive = false, strea
             <button type="button" className="dd-share-alt" onClick={() => { track?.("dd-stitch", { game }); stitch(); }}>{t("dd.stitch")}</button>
           )}
           {GetAppCTA && <div className="dd-getapp"><GetAppCTA /></div>}
-          {saveShown && (
-            <div className="dd-line">
-              <span>
-                {streakN >= 2
-                  ? rich(t("dd.saveStreak"), { days: <strong className="dd-num">{rich(t("dd.saveDays"), { n: streakN })}</strong>, and: null, s: "s" })
-                  : rich(t("dd.saveLine"), { line: <strong className="dd-num">{save.line}</strong> })}
-              </span>
-              <button type="button" className="dd-pill" onClick={() => { track?.("dd-save", { game }); save.onSave(); }}>{t("dd.save")}</button>
-            </div>
-          )}
         </div>
       </section>
       </>
@@ -880,7 +920,7 @@ export function DailyDone({ game, edition, won, bucket, isArchive = false, strea
       {/* With the result card above, the crowd's row is not drawn at all (the
           card carries the standing), so the footer can be empty: then neither
           the hairline nor the group is. */}
-      {(!card || GetAppCTA || saveShown) && <>
+      {(!card || GetAppCTA) && <>
       <div className="dd-hr" aria-hidden="true" />
       <div {...g()}>
       {/* THE QUIET FOOTER: reminder, the crowd, the app and the save, below a
@@ -891,22 +931,6 @@ export function DailyDone({ game, edition, won, bucket, isArchive = false, strea
 
 
 
-      {saveShown && (
-        <div className="dd-row">
-          <div className="dd-body">
-            {streakN >= 2
-              ? <div className="dd-sub">{rich(t("dd.saveStreak"), {
-                  days: <strong className="dd-num">{rich(t("dd.saveDays"), { n: streakN })}</strong>,
-                  // The streak alone (11 Nov 2026): with the XP joined on, the
-                  // line ran to three. English "lives"; Spanish has no {s}.
-                  and: null,
-                  s: "s",
-                })}</div>
-              : <div className="dd-sub">{rich(t("dd.saveLine"), { line: <strong className="dd-num">{save.line}</strong> })}</div>}
-          </div>
-          <button type="button" className="dd-pill" onClick={() => { track?.("dd-save", { game }); save.onSave(); }}>{t("dd.save")}</button>
-        </div>
-      )}
 
       {/* LAST IN THE PANEL (16 Oct 2026): the crowd's numbers are the one
           thing here that arrives late, about a second after the rest. Above

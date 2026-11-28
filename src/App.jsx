@@ -5662,19 +5662,15 @@ function AppInner() {
       // The guest save line used to be its own card above this panel (Alex,
       // 2026-09-06: "does this look good?" — no). It is a row of the panel now:
       // what lives on this phone only, and the one tap that makes it follow them.
+      // Since 28 Nov 2026 it is the account row of the XP card under the list
+      // ("Keep it with a free account"), which replaced the line "Your 10 XP
+      // live on this phone only." and its "Save" pill.
       save: (!user || isGuest) ? {
         onSave: () => { loopEvent("dd-save-tap"); openAuthPrompt?.("save"); },
-        // The next rung is the one long-horizon come-back-tomorrow hook a guest
-        // already has, and it lived three screens away on Profile ("192 XP to
-        // go"). It now rides the line the player reads for a minute (critique
-        // 2026-09-08, F1). getLevelInfo already computes it — no new data.
-        // SHORT SINCE 11 Nov 2026. The line carried the level, the XP and the
-        // next rung ("Sunday League · 20 XP · 80 to Non-League") on top of the
-        // streak: three lines of dots and bold in the quiet footer, and the
-        // Save beside it had not been tapped once in 208 views. One thing a
-        // guest would lose, in one line; the rung lives on Profile.
-        line: xp > 0 ? `${xp} XP` : null,
       } : null,
+      // The player's XP with the finish counted: the XP card's level line and
+      // bar (DailyDone `xpTotal`). The static pages pass none and get no card.
+      xpTotal: xp || 0,
       nextUp,
       // A promotion this daily finish earned; DailyDone shows it only under
       // the game that earned it ({ game, name, Icon } or null).

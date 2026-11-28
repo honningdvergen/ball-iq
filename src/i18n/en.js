@@ -541,7 +541,7 @@ export default registerEnglish({
   // ── Step 4: the finish panels, results, review, History, Profile,
   // Settings and Onboarding. Share texts that go to someone else stay English
   // in their own files. A leading space in a value is the space the old JSX
-  // had before it. {s} in dd.saveStreak is English grammar only.
+  // had before it.
   // The finish panel under every daily (components/DailyDone.jsx).
   'dd.aria': 'After today\'s puzzle',
   'dd.streakN': '{n}-day {label}',
@@ -621,13 +621,8 @@ export default registerEnglish({
   // The rows of "Next up" (App.jsx): {g} is a product name.
   'dd.today': 'Today\'s {g}',
   'dd.contToday': 'Continue today\'s {g}',
-  'dd.saveStreak': 'Your {days} streak{and} live{s} on this phone only.',
-  'dd.saveDays': '{n}-day',
-  'dd.saveAnd': ' and ',
-  'dd.saveLine': 'Your {line} live on this phone only.',
   // App.jsx's save line: "Non-League · 120 XP · 180 to Championship".
   'dd.toNext': ' · {n} to {name}',
-  'dd.save': 'Save',
   'dd.dist': 'How everyone did',
   'dd.distLoading': 'How everyone did, loading',
   'dd.distN': 'How everyone did, {n} results',
@@ -2538,4 +2533,8 @@ export default registerEnglish({
   'home.streakOpen_other': '{count}-day streak, not yet kept today',
   'home.makeIt': 'Make it {n} today',
   'home.makeItAria': 'Make it {n} today. Play one of today\'s puzzles to keep your streak. Opens History.',
+  // The XP card under the daily finish's list (DailyDone.jsx, 28 Nov 2026): the XP to the next level, the spoken start of the card's name, the guest's account row.
+  'dd.xpTo': '{n} to {name}',
+  'dd.xpSpoken': 'Plus {n} XP.',
+  'dd.keepIt': 'Keep it with a free account',
 });

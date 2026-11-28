@@ -365,7 +365,9 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
   const finishStreak = won ? (dailyDone?.streak || { count: streak, label: t('dd.l.mystery') }) : (dailyDone?.streak || { count: 0, label: t('dd.l.mystery') });
   const xp = won && paysXp && !isArchive ? mysteryXp(true, n) : 0;
   const nation = answer && rulesData ? primaryNation(answer, rulesData.nations) : null;
+  // The XP is the panel's XP card under the list (28 Nov 2026), not a part of this card's line.
   const finishCard = answer ? {
+    xp,
     render: (action) => (
       <section className="mq-card mq-fin" aria-label={t('mp.answer')}>
         <div className="mq-fin-face"><Face entry={photos?.[answer.id]} px={104} ring /></div>
@@ -379,7 +381,6 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
         </p>
         <p className="mq-fin-res">
           {won ? `${t('mp.solved', { count: n })} · ${hintWords}` : t('mq.revealed', { count: n })}
-          {xp > 0 && <> · <b>{t('rs.xp', { n: xp })}</b></>}
         </p>
         {career.length > 0 && (
           <ol className="mq-fin-career" aria-label={t('mp.career')}>
@@ -450,7 +451,7 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
         <div className="mq-fin-wrap">
           <DailyDone game="mystery" edition={mysteryNumber(date)} won={won} bucket={won ? n : 0} isArchive={isArchive}
             layout="one" card={finishCard} streak={finishStreak} onShare={() => shareResult(won)}
-            remind={dailyDone?.remind} nextUp={dailyDone?.nextUp || []} day={dailyDone?.day} save={dailyDone?.save} GetAppCTA={GetAppCTA} track={dailyDone?.track} promoted={dailyDone?.promoted} />
+            remind={dailyDone?.remind} nextUp={dailyDone?.nextUp || []} day={dailyDone?.day} save={dailyDone?.save} GetAppCTA={GetAppCTA} track={dailyDone?.track} promoted={dailyDone?.promoted} xpTotal={dailyDone?.xpTotal} />
           <ResultFoot onHome={onExit} pill />
         </div>
       )}

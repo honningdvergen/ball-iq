@@ -520,12 +520,7 @@ export default {
   'dd.nOf': '{n} de {total}',
   'dd.today': '{g} de hoy',
   'dd.contToday': 'Sigue con el {g} de hoy',
-  'dd.saveStreak': 'Tu racha de {days}{and}: solo en este móvil.',
-  'dd.saveDays': '{n} días',
-  'dd.saveAnd': ' y ',
-  'dd.saveLine': 'Tus {line}: solo en este móvil.',
   'dd.toNext': ' · {n} para {name}',
-  'dd.save': 'Guardar',
   'dd.dist': 'Cómo le fue a todos',
   'dd.distLoading': 'Cómo le fue a todos, cargando',
   'dd.distN': 'Cómo le fue a todos, {n} resultados',
@@ -2418,4 +2413,8 @@ export default {
   'home.streakOpen_other': 'Racha de {count} días, aún sin mantener hoy',
   'home.makeIt': 'Que sean {n} hoy',
   'home.makeItAria': 'Que sean {n} hoy. Juega uno de los retos de hoy para mantener tu racha. Abre el historial.',
+  // The XP card under the daily finish's list (28 Nov 2026). Not yet read by a native reviewer.
+  'dd.xpTo': '{n} para {name}',
+  'dd.xpSpoken': 'Más {n} XP.',
+  'dd.keepIt': 'Guárdalo con una cuenta gratis',
 };

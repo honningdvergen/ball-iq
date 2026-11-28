@@ -637,6 +637,7 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
             game="trail"
             card={trailCard}
             layout="one"
+            xpTotal={dailyDone?.xpTotal}
             shareDetail={trailDetail(career.length)}
             edition={number}
             won={won}

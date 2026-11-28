@@ -26,7 +26,7 @@ const mem = (init = {}) => { const m = new Map(Object.entries(init)); return { g
 const load = async (store) => { vi.resetModules(); vi.stubGlobal('localStorage', mem(store)); return (await import('../../src/screens/ResultsScreen.jsx')).Results; };
 
 const NEXT = [{ key: 'footle', name: "Today's Footle", short: 'Footle' }, { key: 'trail', name: "Today's Transfer Trail", short: 'Transfer Trail' }, { key: 'top10', name: "Today's Top 10", short: 'Top 10', open: true }];
-const SERVICES = { streak: { count: 1, label: 'daily streak', keepsOnLoss: true }, nextUp: NEXT, day: { keys: ['footle', 'daily7', 'trail', 'top10'] }, save: { onSave() {}, line: '50 XP' }, track() {}, promoted: null };
+const SERVICES = { streak: { count: 1, label: 'daily streak', keepsOnLoss: true }, nextUp: NEXT, day: { keys: ['footle', 'daily7', 'trail', 'top10'] }, save: { onSave() {} }, xpTotal: 50, track() {}, promoted: null };
 const WRONG = [
   { id: 'q1', q: 'AC Milan and Inter Milan share which famous stadium?', user: 'Stadio Olimpico', correct: 'San Siro' },
   { id: 'q2', q: 'Who scored the 2014 World Cup final winner?', user: null, correct: 'Götze' },
@@ -41,9 +41,10 @@ const render = async (score, extra, store) => phone(renderToStaticMarkup(el(awai
 describe('the Daily 7 finish is the layout Footle has', () => {
   it('asks the finish panel for the "one" layout, and no third layout exists', () => {
     const src = read('src/screens/ResultsScreen.jsx');
-    expect(src).toMatch(/<DailyDone game="daily7"[^>]*\n[^>]*\n[^>]*card=\{dailyCard\} layout="one" \/>/);
+    expect(src).toMatch(/<DailyDone game="daily7"[^>]*\n[^>]*\n[^>]*card=\{dailyCard\} layout="one" xpTotal=\{dailyDone\.xpTotal\} \/>/);
     const dd = read('src/components/DailyDone.jsx');
-    expect((dd.match(/layout === "/g) || []).length).toBe(1);
+    // one layout name in the file (since 28 Nov 2026 the dd-shown count also asks whether the panel is "one")
+    expect(new Set(dd.match(/layout === "\w+"/g)).size).toBe(1);
     expect(dd).toContain('if (layout === "one" && card) {');
   });
   it('the header: the back arrow, the game named ONCE with its day, "7 questions" under it, the streak chip on the right', async () => {
@@ -67,9 +68,11 @@ describe('the Daily 7 finish is the layout Footle has', () => {
     expect(html).not.toContain('dd-stk');
     expect(html).toContain('<div class="dd-hd-sub">7 questions</div></div></div>');
   });
-  it('the card: the XP in yellow under the verdict, the seven marks, and Share as one quiet button ON the card', async () => {
+  it('the card: the verdict, the seven marks, and Share as one quiet button ON the card; the XP is the card under the list (28 Nov 2026)', async () => {
     const html = await render(5);
-    expect(html).toMatch(/<div class="rc-hero is-foot"><div class="rc-num"><b>.*?<\/b><span>\/7<\/span><\/div><div class="rc-say"><div class="rc-v">Solid challenge\.<\/div><div class="rc-xp">\+50 XP<\/div><\/div><\/div>/);
+    expect(html).toMatch(/<div class="rc-hero is-foot"><div class="rc-num"><b>.*?<\/b><span>\/7<\/span><\/div><div class="rc-say"><div class="rc-v">Solid challenge\.<\/div><\/div><\/div>/);
+    expect(html).not.toContain('rc-xp');
+    expect(html).toContain('<span class="dd-xpc-n">+50 XP</span><span class="dd-xpc-to"><span class="dd-num">50</span> to Non-League</span>');
     expect((html.match(/class="rc-k[ "]/g) || []).length).toBe(7);
     expect(text(html)).toContain("You got number 3. One of today's hard ones.");
     // one tap shares (the Daily 7 has no puzzle link to send, so no sheet)
@@ -80,9 +83,9 @@ describe('the Daily 7 finish is the layout Footle has', () => {
     const html = await render(5);
     expect(html).not.toMatch(/class="dd-share"|Share result|<section class="dd"|class="dd-up[ "]|dd-chip|dd-hr|dd-well|dd-row|lucide-swords/);
     expect(html).toContain('<section class="dd-one"');
-    // nothing under the card is a solid green button: every button there is a list row or the small Save
+    // nothing under the card is a solid green button: every button there is a list row or the XP card's account row
     const under = html.slice(html.indexOf('<section class="dd-one"'), html.indexOf('wr-head'));
-    for (const b of under.match(/<button[^>]*>/g) || []) expect(b).toMatch(/class="(dd-li|dd-pill)"|style="height:40px;padding:0 22px;border-radius:999px;border:0;background:var\(--s2\)/);
+    for (const b of under.match(/<button[^>]*>/g) || []) expect(b).toMatch(/class="(dd-li|dd-pill|dd-xpc-go)"|style="height:40px;padding:0 22px;border-radius:999px;border:0;background:var\(--s2\)/);
     expect(under).not.toMatch(/var\(--accent\)|btn-3d/);
   });
   it('one caption line: "Today 1 of 4" on the left, the countdown on the right; no streak and no XP there', async () => {
@@ -97,13 +100,14 @@ describe('the Daily 7 finish is the layout Footle has', () => {
     for (const r of rows) { expect(r).toContain('class="dd-li-ic"'); expect((r.match(/class="dd-li-go"/g) || []).length).toBe(1); expect(r).not.toMatch(/chevron|min\b/); }
     expect(rows[0]).toContain('--dd-rgb:88,204,2;--dd-c:#8AE042');           // each pill in its game's own colour
   });
-  it('then the guest\'s save line, Back to Home as the quiet filled pill, and the missed list after it', async () => {
+  it('then the XP card with the guest\'s account row, Back to Home as the quiet filled pill, and the missed list after it', async () => {
     const html = await render(5);
     const at = (x) => { const i = html.indexOf(x); expect(i, x).toBeGreaterThan(-1); return i; };
-    expect(at('class="dd-list"')).toBeLessThan(at('live on this phone only.'));
-    expect(at('live on this phone only.')).toBeLessThan(at('>Back to Home</button>'));
+    expect(at('class="dd-list"')).toBeLessThan(at('Keep it with a free account'));
+    expect(at('Keep it with a free account')).toBeLessThan(at('>Back to Home</button>'));
     expect(at('>Back to Home</button>')).toBeLessThan(at('class="wr-head"'));
-    expect(html).toMatch(/<div class="dd-line"><span>Your <strong class="dd-num">50 XP<\/strong> live on this phone only\.<\/span><button type="button" class="dd-pill">Save<\/button><\/div><\/div><\/section><div style="margin-top:18px;display:flex;justify-content:center"><button type="button" style="height:40px;padding:0 22px;border-radius:999px;border:0;background:var\(--s2\);[^"]*">Back to Home<\/button><\/div>/);
+    expect(html).not.toMatch(/live on this phone only|>Save</);
+    expect(html).toMatch(/<button type="button" class="dd-xpc-go"><span>Keep it with a free account<\/span><svg[^>]*lucide-chevron-right[\s\S]*?<\/button><\/div><\/div><div class="dd-g" style="--i:1"><\/div><\/section><div style="margin-top:18px;display:flex;justify-content:center"><button type="button" style="height:40px;padding:0 22px;border-radius:999px;border:0;background:var\(--s2\);[^"]*">Back to Home<\/button><\/div>/);
     expect(text(html)).toContain('2 you missed');
     // 25 Nov 2026: with a missed list the page ends on the same pill again, so the bottom of a long
     // list has a way out. Two pills, the same markup, the list between them, and nothing after the second.
@@ -117,8 +121,10 @@ describe('the Daily 7 finish is the layout Footle has', () => {
     expect(read('src/screens/ResultsScreen.jsx')).toContain('{wrongAnswers?.length > 0 && <ResultFoot onHome={onHome} pill />}');
     // (four in the file since 25 Nov 2026: the ordinary quiz's finish asks for the same two)
     expect(read('src/screens/ResultsScreen.jsx').match(/<ResultFoot onHome=\{onHome\} pill \/>/g).length).toBe(4);
-    // a signed-in player has no save line
-    expect(await render(5, { dailyDone: { ...SERVICES, save: null } })).not.toContain('dd-pill');
+    // a signed-in player has the XP card without the account row
+    const signed = await render(5, { dailyDone: { ...SERVICES, save: null } });
+    expect(signed).not.toMatch(/dd-pill|dd-xpc-go/);
+    expect(signed).toContain('<div class="dd-xpc" role="group" aria-label="Plus 50 XP. 50 to Non-League.">');
     // seven of seven: nothing missed, so there is no list and the one pill is the last thing
     const all = await render(7);
     expect(all).not.toContain('wr-head');
@@ -152,8 +158,8 @@ describe('what the drawing does not show, and still has a place', () => {
     expect(later).toMatch(/<div class="dd-line"><span>Remind me each day at [^<]+<\/span><button type="button" class="dd-bell"/);
     const on = await render(5, { dailyDone: { ...SERVICES, remind: { state: 'on', onRemind() {} } } });
     expect(on).toMatch(/<div class="dd-line is-set"><span><svg[^>]*lucide-bell[^>]*>.*?<\/svg>Reminder set for [^<]+<\/span><\/div>/);
-    // all three sit between the list and the save line
-    for (const h of [first, later, on]) { expect(h.search(/is-ask|dd-bell|is-set/)).toBeGreaterThan(-1); expect(h.indexOf('class="dd-list"')).toBeLessThan(h.search(/is-ask|dd-bell|is-set/)); expect(h.search(/is-ask|dd-bell|is-set/)).toBeLessThan(h.indexOf('live on this phone only.')); }
+    // all three sit under the list and the XP card (the card is the list's group since 28 Nov 2026)
+    for (const h of [first, later, on]) { expect(h.search(/is-ask|dd-bell|is-set/)).toBeGreaterThan(-1); expect(h.indexOf('class="dd-list"')).toBeLessThan(h.search(/is-ask|dd-bell|is-set/)); expect(h.indexOf('class="dd-xpc')).toBeLessThan(h.search(/is-ask|dd-bell|is-set/)); }
   });
   it('"Promoted to …" keeps its line, between the caption and the list', async () => {
     const html = await render(5, { dailyDone: { ...SERVICES, promoted: { game: 'daily7', name: 'Non-League' } } });
@@ -175,8 +181,9 @@ describe('what the drawing does not show, and still has a place', () => {
   it('an old day from the archive: its own date in the header, no list, and it says it does not count', async () => {
     const html = await render(5, { result: { dailyEdition: 20779, dailyArchive: true } });
     expect(html).toMatch(/<span style="[^"]*">(22 Nov|Nov 22)<\/span>/);
-    // An old Daily 7 still pays its XP (App.jsx awards it for any day), and its card said so before this change too.
-    expect(html).toContain('<div class="rc-xp">+50 XP</div>');
+    // An old Daily 7 still pays its XP (App.jsx awards it for any day), so the XP card says so (28 Nov 2026: not the result card).
+    expect(html).not.toContain('rc-xp');
+    expect(html).toContain('<span class="dd-xpc-n">+50 XP</span>');
     expect(html).not.toContain('dd-list');
     expect(html).not.toContain('<b>Today</b>');
     expect(html).toContain('<div class="dd-cap"><span class="dd-cap-r">An old puzzle — it doesn’t count toward tomorrow.</span></div>');
@@ -187,7 +194,7 @@ describe('what the drawing does not show, and still has a place', () => {
   it('the crowd comparison is still the card\'s headline when the day has numbers (the panel holds them)', () => {
     const dd = read('src/components/DailyDone.jsx');
     const one = dd.slice(dd.indexOf('if (layout === "one" && card) {'), dd.indexOf('const cardEl = card ? ('));
-    expect(one).toContain('verdict={words.verdict} sub={words.sub} xp={card.xp}');
+    expect(one).toContain('verdict={words.verdict} sub={words.sub} xp={card.xp} xpLine={false}');
     expect(dd).toContain('const words = card ? cardWords(today, card, t, isArchive) : null;');
   });
   it('the profile-picture nudge comes after the finish, not between the header and the card', async () => {

@@ -54,6 +54,7 @@ const APP = (extra = {}) => ({
   paysXp: true,
   dailyDone: {
     streak: { count: 4, label: 'daily streak', keepsOnLoss: true },
+    xpTotal: 500,
     day: { keys: ['footle', 'daily7', 'trail', 'top10'] },
     nextUp: [{ key: 'footle', name: "Today's Footle", short: 'Footle', onTap: noop }, { key: 'daily7', name: "Today's Daily 7", short: 'Daily 7', onTap: noop }],
     ...extra,
@@ -77,7 +78,10 @@ describe('Transfer Trail: the career is on the card', () => {
     expect((html.match(/<section class="rc/g) || []).length).toBe(1);
     expect(html).toContain('<section class="rc is-bare" aria-label="Transfer Trail: 3 out of 4">');   // the header names the game
     expect(html).toContain('<div class="rc-hero is-foot"><div class="rc-num"><b>3</b><span>/4</span></div>');
-    expect(html).toContain('<div class="rc-v">World class</div><div class="rc-xp">+40 XP</div>');
+    expect(html).toContain('<div class="rc-v">World class</div>');
+    // the XP is the card under the list since 28 Nov 2026, not a line on the result card
+    expect(html).not.toContain('rc-xp');
+    expect(html).toContain('<span class="dd-xpc-n">+40 XP</span>');
     expect(html).not.toContain('rc-eye');
   });
   it('every club is a row: the one he was got on is green, the ones never needed are dimmed', () => {
@@ -143,7 +147,10 @@ describe('Transfer Trail: the career is on the card', () => {
     trailDay(NOW, LOST);
     const html = trail();
     expect(html).toContain('<section class="rc is-bare" aria-label="Transfer Trail">');
-    expect(html).toContain('<div class="rc-hero is-name"><div class="rc-say"><div class="rc-v">Zinedine Zidane</div><div class="rc-sub">Out of guesses</div><div class="rc-xp">+10 XP</div></div></div>');
+    expect(html).toContain('<div class="rc-hero is-name"><div class="rc-say"><div class="rc-v">Zinedine Zidane</div><div class="rc-sub">Out of guesses</div></div></div>');
+    // the XP is the card under the list since 28 Nov 2026, not a line on the result card
+    expect(html).not.toContain('rc-xp');
+    expect(html).toContain('<span class="dd-xpc-n">+10 XP</span>');
     expect(html).not.toContain('rc-num');
     expect((html.match(/<li>/g) || []).length).toBe(4);
     expect(html).not.toMatch(/is-got|is-off|Got him here|Not needed|rc-note/);
@@ -233,7 +240,10 @@ describe('Top 10: the ten are on the card, in one column', () => {
     expect((html.match(/<section class="rc/g) || []).length).toBe(1);
     expect(html).toContain('<section class="rc is-bare" aria-label="Top 10: 7 out of 10">');
     expect(html).toContain('<div class="rc-hero is-foot"><div class="rc-num"><b>7</b><span>/10</span></div>');
-    expect(html).toContain('<div class="rc-v">Past halfway</div><div class="rc-xp">+28 XP</div>');
+    expect(html).toContain('<div class="rc-v">Past halfway</div>');
+    // the XP is the card under the list since 28 Nov 2026, not a line on the result card
+    expect(html).not.toContain('rc-xp');
+    expect(html).toContain('<span class="dd-xpc-n">+28 XP</span>');
   });
   it('the list\'s title, then all ten: the rank green if named and dim if missed, the full name, the number at the right', () => {
     t10Day({ picks: FIRST(7), gaveUp: true, score: 7 });
@@ -256,7 +266,10 @@ describe('Top 10: the ten are on the card, in one column', () => {
     const one = top10();
     expect(one).toContain('<b>1</b><span>/10</span>');
     expect(one).toMatch(/<\/svg>Share my result<\/button>/);
-    expect(one).toContain('<div class="rc-xp">+4 XP</div>');
+    expect(one).toContain('');
+    // the XP is the card under the list since 28 Nov 2026, not a line on the result card
+    expect(one).not.toContain('rc-xp');
+    expect(one).toContain('<span class="dd-xpc-n">+4 XP</span>');
     expect((one.match(/class="is-miss"/g) || []).length).toBe(9);
     t10Day({ picks: FIRST(2), gaveUp: true, score: 2 });
     expect(top10()).toMatch(/<\/svg>Share my 2\/10<\/button>/);
@@ -269,7 +282,10 @@ describe('Top 10: the ten are on the card, in one column', () => {
   it('a perfect ten: fifteen more XP, how clean it was as the line under the ten, and "Share my 10/10"', () => {
     t10Day({ picks: FIRST(10), score: 10 });
     const html = top10();
-    expect(html).toContain('<div class="rc-v">All ten</div><div class="rc-xp">+55 XP</div>');
+    expect(html).toContain('<div class="rc-v">All ten</div>');
+    // the XP is the card under the list since 28 Nov 2026, not a line on the result card
+    expect(html).not.toContain('rc-xp');
+    expect(html).toContain('<span class="dd-xpc-n">+55 XP</span>');
     expect(html).not.toContain('is-miss');
     expect(html).toMatch(/<\/ol><\/div><p class="rc-note">Without a single miss<\/p><button type="button" class="rc-act">/);
     expect(html).toContain('Share my 10/10');

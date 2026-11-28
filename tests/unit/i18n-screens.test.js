@@ -281,6 +281,17 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // it read "to get rated": rated as what, the sweep of end screens asked). Two results entries moved
 // (classic 7/10 and classic 3/10), by those words and nothing else, proven by replacing that one
 // string in the old golden: the file then equals the new one byte for byte.
+// INTENDED CHANGE, 28 Nov 2026 (the XP card on the daily end screens; Alex, on its drawing: "build
+// the card"). Seven entries were replaced, and only those: "dd: footle won in 3, everything on,
+// loading", "dd: daily 7 on 5, headcounts", "dd: guest save, no streak, line only", "dd: guest save,
+// 4-day streak, no line" (each loses the guest's "... live(s) on this phone only." row and its Save
+// pill: the old line is gone from the classic panel too, so the two scenarios named "guest save" now
+// draw no save row at all), and "results: daily 7 on 5, the panel", "results: daily 7 on 7",
+// "results: daily 7 on 1, archive" (each loses the result card's "+N XP" line; the XP is a card under
+// the list now, which these scenarios do not draw because they pass no XP total). The new render was
+// dumped with a temporary copy of this test; 94 of 101 entries were byte-identical, and for each of
+// the seven a script (ball-iq-audit/2026-11-28/xp-card/built/how/golden.py) deleted exactly that save
+// row or that XP line from the old entry and asserted the result equals the new entry byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
@@ -455,7 +466,8 @@ describe('Spanish (biq_lang=es)', () => {
     expect(unq(now['dd: top 10 on 7, a mate beat it'])).toContain('>Esta la gana Sam<');
     expect(unq(now['dd: trail missed, mate got it on 1'])).toContain('>fallado<');
     expect(unq(now['dd: mystery won, all done today (clean sweep)'])).toContain('>Pleno<');
-    expect(unq(now['dd: guest save, 4-day streak, no line'])).toContain('>Tu racha de <strong class="dd-num">4 días</strong>: solo en este móvil.<');
+    // 28 Nov 2026: the guest's save line is gone from every panel (the XP card's account row replaced it in the "one" layout).
+    expect(unq(now['dd: guest save, 4-day streak, no line'])).not.toContain('solo en este móvil');
     expect(unq(now['dd: shared, no label'])).toContain('>2 días de racha<');
     expect(unq(now['challenge banner: trail on 3 clubs'])).toContain('>3 clubes<');
     expect(unq(now['challenge banner: trail on 3 clubs'])).toContain('>¿Le ganas?<');

@@ -1154,4 +1154,7 @@ export const STEP7_EN = {
   'home.streakOpen_other': '{count}-day streak, not yet kept today',
   'home.makeIt': 'Make it {n} today',
   'home.makeItAria': 'Make it {n} today. Play one of today\'s puzzles to keep your streak. Opens History.',
+  'dd.xpTo': '{n} to {name}',
+  'dd.xpSpoken': 'Plus {n} XP.',
+  'dd.keepIt': 'Keep it with a free account',
 };

@@ -284,10 +284,13 @@ describe('the finish panel with the card', () => {
     const hairlines = (x) => (x.match(/class="dd-hr"/g) || []).length;
     expect(hairlines(html)).toBe(hairlines(plain) - 1);
     expect(html.endsWith('</div></section>')).toBe(true);
-    // With something to put in it (a save row), the footer is back.
-    const withSave = renderToStaticMarkup(React.createElement(DailyDone, { game: 'daily7', edition: 20779, won: true, bucket: 5, streak: { count: 4, label: 'daily streak' }, card, save: { onSave: () => {}, line: '50 XP' } }));
-    expect(hairlines(withSave)).toBe(hairlines(plain));
+    // A guest's save no longer has a row in this panel (28 Nov 2026: the old
+    // "live on this phone only" line and its Save pill are gone; the ask is the
+    // XP card's account row in the "one" layout), so the footer stays away.
+    const withSave = renderToStaticMarkup(React.createElement(DailyDone, { game: 'daily7', edition: 20779, won: true, bucket: 5, streak: { count: 4, label: 'daily streak' }, card, save: { onSave: () => {} } }));
+    expect(hairlines(withSave)).toBe(hairlines(plain) - 1);
     expect(withSave).not.toContain('dd-dist');
+    expect(withSave).not.toContain('this phone only');
     // Before any crowd is known the card says what the host gave it: the verdict
     // beside the score, and its sentence as the line under the marks.
     expect(html).toContain('<div class="rc-v">Solid challenge.</div><div class="rc-xp">+50 XP</div>');
