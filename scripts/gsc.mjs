@@ -30,6 +30,7 @@
  *   node scripts/gsc.mjs pages   [--days 28] [--query "quiz"] [--limit 50]
  *   node scripts/gsc.mjs countries [--days 28]
  *   node scripts/gsc.mjs daily   [--days 28] [--page /quiz/arsenal/]
+ *   node scripts/gsc.mjs sitemaps   (what Google holds for each submitted sitemap)
  *   add --json for raw rows. --start/--end YYYY-MM-DD override --days.
  */
 import { readFileSync } from 'node:fs';
@@ -50,7 +51,7 @@ const opt = (name, dflt) => {
 const flag = (name) => args.includes(`--${name}`);
 
 const DIMS = { queries: ['query'], pages: ['page'], countries: ['country'], daily: ['date'] };
-if (!DIMS[mode]) {
+if (!DIMS[mode] && mode !== 'sitemaps') {
   console.error(`Unknown mode "${mode}". Use: queries | pages | countries | daily`);
   process.exit(2);
 }
@@ -83,6 +84,24 @@ async function token() {
   const j = await r.json();
   if (!j.access_token) throw new Error(`token exchange failed: ${JSON.stringify(j)}`);
   return j.access_token;
+}
+
+// `sitemaps`: what Google holds for each sitemap we have submitted (when it
+// last downloaded it, how many URLs it found, any errors). Read-only, like
+// everything here. Added 28 Nov 2026 for the deep prune: sitemap.xml is the 86
+// pages that stay, sitemap-moved.xml is the door that gets the pruned and
+// redirected pages re-crawled so their noindex is seen.
+if (process.argv[2] === 'sitemaps') {
+  const r = await fetch(`https://searchconsole.googleapis.com/webmasters/v3/sites/${encodeURIComponent(SITE)}/sitemaps`, { headers: { authorization: `Bearer ${await token()}` } });
+  const j = await r.json();
+  if (!r.ok) { console.error(`sitemaps: ${r.status} ${JSON.stringify(j).slice(0, 300)}`); process.exit(1); }
+  if (process.argv.includes('--json')) { console.log(JSON.stringify(j, null, 1)); process.exit(0); }
+  for (const m of j.sitemap || []) {
+    const c = (m.contents || []).map((x) => `${x.type} submitted ${x.submitted}${x.indexed != null ? ` indexed ${x.indexed}` : ''}`).join('; ');
+    console.log(`${m.path}\n  submitted ${m.lastSubmitted || '?'} · last read ${m.lastDownloaded || 'never'} · pending ${m.isPending} · errors ${m.errors || 0} · warnings ${m.warnings || 0}\n  ${c}`);
+  }
+  if (!(j.sitemap || []).length) console.log('no sitemaps submitted for this property');
+  process.exit(0);
 }
 
 const day = (d) => d.toISOString().slice(0, 10);
