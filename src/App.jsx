@@ -8684,7 +8684,10 @@ function AppInner() {
             wrongAnswers={wrongAnswers}
             onReport={reportQuestion}
             dailyDone={dailyDoneServices}
-            photoNudge={(user?.id && !isAnonUser && !authProfile?.avatar_url && !photoNudgeDismissed) ? (
+            // Not while offline (28 Nov 2026): "Add" opens Profile, where a photo
+            // cannot be uploaded without a network. An offer that cannot be
+            // taken up is a dead end, so the card waits for the connection.
+            photoNudge={(user?.id && !isAnonUser && !authProfile?.avatar_url && !photoNudgeDismissed && !(typeof navigator !== "undefined" && navigator.onLine === false)) ? (
               <div style={{marginTop:16,padding:"14px 14px 12px",borderRadius:16,background:"var(--s1)",border:"1px solid var(--border)",display:"flex",alignItems:"center",gap:12}}>
                 <div style={{width:44,height:44,flexShrink:0}}>
                   <ProfilePic value={authProfile?.avatar_id} url={authProfile?.avatar_url} name={authProfile?.username} />

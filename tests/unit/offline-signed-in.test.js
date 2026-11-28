@@ -79,3 +79,10 @@ describe('the wiring', () => {
     expect(auth).toContain("'biq_sync_owed',");
   });
 });
+
+describe('offers that need a network wait for one', () => {
+  const app = readFileSync('src/App.jsx', 'utf8');
+  it('the photo prompt on a result is not shown while offline', () => {
+    expect(app).toMatch(/photoNudge=\{\(user\?\.id && !isAnonUser && !authProfile\?\.avatar_url && !photoNudgeDismissed && !\(typeof navigator !== "undefined" && navigator\.onLine === false\)\)/);
+  });
+});
