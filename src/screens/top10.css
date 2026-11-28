@@ -28,8 +28,10 @@
 .t10-mast { flex: 1; min-width: 0; font-size: 13.5px; color: var(--t2); font-variant-numeric: tabular-nums; }
 .t10-mast b { color: var(--t1); font-weight: 800; }
 
-/* Lives. A lost heart shrinks and dims in place, so the row never shifts. */
+/* Lives, on the status row over the field since the redraw (28 Nov 2026).
+   A lost heart shrinks and dims in place, so the row never shifts. */
 .t10-lives { display: flex; gap: 4px; flex-shrink: 0; }
+.t10-lives svg { display: block; }
 .t10-heart { color: var(--t10); transition: transform 180ms ease-out, opacity 180ms ease-out; }
 .t10-heart.is-lost { color: var(--t3); opacity: 0.45; transform: scale(0.8); }
 
@@ -42,30 +44,45 @@
    (keyboard up on a short phone) it stays at 2. */
 .t10-q { padding: 6px 4px 0; }
 .t10.is-tight .t10-q { padding-top: 2px; }
+/* THE REDRAW (28 Nov 2026, top10-solo-4, approved): the title with an (i)
+   beside it, then one status row (the hearts left, "2 of 10" right) over a
+   plain filled field. The note and the date are behind the (i). */
+.t10-q-row { display: flex; align-items: center; gap: 10px; }
 .t10-q-title {
-  margin: 0; font-size: 21px; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em;
+  margin: 0; min-width: 0; font-size: 24px; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em;
   color: var(--t1); text-wrap: balance;
 }
+/* A 26px disc, its tap area grown to 44 without moving anything. */
+.t10-info {
+  position: relative; flex: none; width: 26px; height: 26px; padding: 0; border: 0; border-radius: 50%;
+  background: #1B1E27; color: #9BA0B8; display: grid; place-items: center; cursor: pointer;
+}
+.t10-info::before { content: ''; position: absolute; inset: -9px; }
+/* The drawing's "i" is lucide Info's own two strokes; its ring is the disc. */
+.t10-info svg { display: block; }
+.t10-info svg circle { display: none; }
+.t10 .t10-info:focus-visible { outline: 2px solid rgba(var(--t10-rgb), 0.75); outline-offset: 2px; }
 .t10-q-meta {
-  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
-  margin-top: 5px; font-size: 12.5px; color: var(--t2);
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  margin-top: 12px;
 }
 .t10-q-count {
-  flex-shrink: 0; font-family: var(--font); font-weight: 700;
+  flex-shrink: 0; font-family: var(--font); font-size: 15px; line-height: 1; font-weight: 800;
   color: var(--t10); font-variant-numeric: tabular-nums;
 }
-.t10-q-note { margin: 4px 0 0; font-size: 12px; line-height: 1.35; color: var(--t3); text-wrap: pretty; }
 
-/* The guess box. */
+/* The guess box: a filled pill, no border, a grey search icon at the left
+   (the field Top 10 in turns has). */
 .t10-entry { position: relative; margin-top: 10px; }
 .t10-entry.is-shake { animation: t10Shake 260ms cubic-bezier(0.36, 0.07, 0.19, 0.97); }
+.t10-entry-icon { position: absolute; left: 20px; top: 18px; z-index: 1; color: #7E828C; pointer-events: none; display: block; }
 .t10-input {
-  width: 100%; box-sizing: border-box;
-  background: var(--s1); border: 1px solid var(--border); border-radius: 12px;
-  padding: 12px 15px; color: var(--t1); font-size: 16px; font-family: inherit; outline: none;
-  transition: border-color 180ms;
+  display: block; width: 100%; height: 56px; box-sizing: border-box;
+  background: #13151C; border: 0; border-radius: 999px;
+  padding: 0 20px 0 52px; color: var(--t1); font-size: 16px; font-weight: 600; font-family: var(--font); outline: none;
+  -webkit-appearance: none; appearance: none;
 }
-.t10-input:focus { border-color: rgba(var(--t10-rgb), 0.7); }
+.t10-input::placeholder { color: #C9CCD6; -webkit-text-fill-color: #C9CCD6; opacity: 1; font-weight: 500; }
 /* The app's focus ring is the brand green; inside this game it takes the
    game's own colour, so the box does not wear two rings at once. */
 .t10 .t10-input:focus-visible { outline: 2px solid rgba(var(--t10-rgb), 0.55); outline-offset: 2px; }
@@ -119,29 +136,31 @@
   gap: 5px 8px;
   margin-top: 4px;
 }
+/* EVERY TILE IS PLAIN (28 Nov 2026, the redraw): no border, no outline, no
+   shadow, one dark fill, radius 16. An open tile shows its figure in grey on
+   a dark chip; a found tile is one step lighter, its name white, its figure
+   and its chip in the mode's colour. The same for every found rank: no gold,
+   silver or bronze, no gradient, no glow. */
 .t10-cell {
   position: relative;
   display: flex; align-items: center; gap: 9px;
   min-height: 42px; padding: 4px 8px; box-sizing: border-box;
-  border-radius: 12px; background: var(--s1); border: 1px solid var(--border);
+  border-radius: 16px; background: #13151C; border: 0;
 }
 /* The rank is a chip, not a bare numeral: it is what lights up when the rank
-   is found, and the top three wear gold, silver and bronze. */
+   is found. Its grey number is #81858F, the nearest grey to the drawing's
+   #7E828C that passes 4.5:1 on the chip (#7E828C measures 4.33:1). */
 .t10-rank {
   flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 8px;
-  background: rgba(255, 255, 255, 0.05);
+  background: #1B1E27;
   font-family: var(--font); font-size: 12.5px; font-weight: 700;
-  color: var(--t3); font-variant-numeric: tabular-nums;
+  color: #81858F; font-variant-numeric: tabular-nums;
 }
-.t10-rank.is-p1 { --t10-medal: #F5C542; --t10-medal-ink: #2B1F00; }
-.t10-rank.is-p2 { --t10-medal: #C9CED9; --t10-medal-ink: #1A1D24; }
-.t10-rank.is-p3 { --t10-medal: #D08B5B; --t10-medal-ink: #27130A; }
-.t10-cell.is-open .t10-rank[class*="is-p"] { color: var(--t10-medal); }
 .t10-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0; }
-.t10-name { font-size: 13.5px; line-height: 1.15; font-weight: 800; color: var(--t1); overflow-wrap: anywhere; }
-.t10-clue { font-size: 11.5px; line-height: 1.25; font-weight: 700; color: var(--t3); font-variant-numeric: tabular-nums; }
+.t10-name { font-size: 13.5px; line-height: 1.15; font-weight: 700; color: #fff; overflow-wrap: anywhere; }
+.t10-clue { font-size: 11.5px; line-height: 1.25; font-weight: 600; color: #9BA0B8; font-variant-numeric: tabular-nums; }
 /* An open rank is quiet, so the found ones are what the eye lands on. */
-.t10-cell.is-open .t10-clue { font-size: 12.5px; font-weight: 600; color: var(--t3); }
+.t10-cell.is-open .t10-clue { font-size: 12.5px; font-weight: 600; color: #9BA0B8; }
 
 /* THE BOARD IS FITTED, NOT FIXED. The screen measures the room between the
    board and the keyboard and sets --t10-row (lib/top10.js, fitTop10Board):
@@ -177,7 +196,7 @@
 .t10-board.is-fit .t10-name.is-wide { font-size: 12px; letter-spacing: -0.015em; }
 .t10-board.is-fit.is-s .t10-name.is-wide { font-size: 11px; }
 .t10-board.is-l { gap: 8px 8px; }
-.t10-board.is-l .t10-cell { padding: 8px 9px; gap: 9px; border-radius: 14px; }
+.t10-board.is-l .t10-cell { padding: 8px 9px; gap: 9px; }
 .t10-board.is-l .t10-rank { width: 28px; height: 28px; border-radius: 9px; font-size: 13.5px; }
 .t10-board.is-l .t10-name { font-size: 14.5px; line-height: 1.2; }
 .t10-board.is-l .t10-clue { font-size: 12.5px; }
@@ -200,7 +219,7 @@
   .t10-board.is-l .t10-cell.is-open .t10-clue { font-size: 13.5px; }
 }
 .t10-board.is-s { gap: 4px 6px; }
-.t10-board.is-s .t10-cell { padding: 2px 6px; gap: 6px; border-radius: 9px; }
+.t10-board.is-s .t10-cell { padding: 2px 6px; gap: 6px; }
 .t10-board.is-s .t10-rank { width: 20px; height: 20px; border-radius: 6px; font-size: 11px; }
 .t10-board.is-s .t10-name { font-size: 12px; line-height: 1.1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .t10-board.is-s .t10-clue { font-size: 10.5px; line-height: 1.15; }
@@ -209,63 +228,54 @@
 /* A short phone with the keyboard up: the header gives its room to the board.
    The question stays; the lines that explain it go until the keyboard does. */
 .t10.is-tight .t10-head { padding-top: 2px; padding-bottom: 2px; }
-.t10.is-tight .t10-head-sub, .t10.is-tight .t10-q-note, .t10.is-tight .t10-q-meta { display: none; }
+/* The status row (lives and count) stays: it is what is being played for. */
+.t10.is-tight .t10-head-sub { display: none; }
 /* Except a mate's score to beat (ChallengeBanner): it is the reason this
    player is here, and it costs no room, since the 44px back button sets the
    header's height with or without a second line (18 Nov 2026). */
 .t10.is-tight .t10-head-sub:has(.ch-line) { display: block; }
 .t10.is-tight .t10-q-title { font-size: 17px; }
+.t10.is-tight .t10-info { width: 22px; height: 22px; }
+.t10.is-tight .t10-q-meta { margin-top: 6px; }
+.t10.is-tight .t10-lives svg { width: 20px; height: 20px; }
 .t10.is-tight .t10-entry { margin-top: 6px; }
-.t10.is-tight .t10-input { padding-top: 9px; padding-bottom: 9px; }
+.t10.is-tight .t10-input { height: 46px; }
+.t10.is-tight .t10-entry-icon { top: 13px; }
 .t10.is-tight .t10-say { margin-top: 3px; min-height: 16px; line-height: 16px; font-size: 12px; }
 
-/* A found rank is a lighter card with the game's colour on its edge and chip.
-   Tinting the dark surface with coral instead turns it brown (tried, looked at). */
-.t10-cell.is-found {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.055));
-  border-color: rgba(var(--t10-rgb), 0.6);
-}
-.t10-cell.is-found .t10-rank { background: var(--t10-medal, var(--t10)); color: var(--t10-medal-ink, #2A1009); }
-/* FOUND STANDS FORWARD, OPEN STEPS BACK (12 Nov 2026). Both kinds of cell sat
-   on the same grey card, so a board at six of ten read as ten grey tiles with
-   some orange edges. An open place is now a faint outline and a found one
-   carries a little of the game's light under it. (No coral fill: it turns the
-   dark surface brown, see above.) */
-.t10-cell.is-open { background: rgba(255, 255, 255, 0.02); border-color: rgba(255, 255, 255, 0.07); }
-.t10-cell.is-found { box-shadow: 0 8px 18px -12px rgba(var(--t10-rgb), 0.75); }
+/* A found rank: one step lighter, no gradient, no glow, no edge. Its chip is
+   solid in the mode's colour with a dark number, the same for every rank. */
+.t10-cell.is-found { background: #1E222C; }
+.t10-cell.is-found .t10-rank { background: var(--t10); color: #2A1208; }
 .t10-cell.is-found .t10-clue { color: var(--t10); }
 
 /* The reveal. While a pick is held the open ranks ripple in order, as if the
-   board were looking for it; then the one it belongs to turns over. */
+   board were looking for it; then the one it belongs to turns over (the
+   ring of light that used to fade off it is gone with the redraw: a plain
+   tile, no glow). */
 .t10-board.is-wait .t10-cell.is-open { animation: t10Wait 380ms ease-in-out both; animation-delay: calc(var(--t10-i, 0) * 20ms); }
 .t10-cell.is-new { animation: t10Flip 260ms cubic-bezier(0.2, 0.9, 0.3, 1.15) both; }
-.t10-cell.is-new::after {
-  content: ''; position: absolute; inset: -1px; border-radius: inherit; pointer-events: none;
-  box-shadow: 0 0 0 1.5px rgba(var(--t10-rgb), 0.95), 0 0 20px rgba(var(--t10-rgb), 0.55);
-  opacity: 0; animation: t10Glow 520ms ease-out both;
-}
 
-/* Wrong picks so far. */
-.t10-wrong { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
-.t10-chip {
-  font-size: 12.5px; color: var(--t3); background: var(--s2);
-  border-radius: 8px; padding: 4px 9px;
-}
-.t10-chip s { text-decoration-thickness: 1px; }
-.t10-chip em { font-style: normal; color: var(--gold); font-weight: 700; }
-.t10-chip.is-close { color: var(--t2); }
+/* Names tried that are not in the ten: one plain line, newest first (the
+   line Top 10 in turns has). The label grey, the names lighter; a near miss
+   keeps its place word in yellow. */
+.t10-wrong { margin: 12px 4px 0; font: 500 13.5px/1.45 var(--font); color: #C9CCD6; text-wrap: pretty; }
+.t10-wrong-l { color: #7E828C; }
+.t10-wrong em { font-style: normal; color: var(--gold); font-weight: 700; }
 
-/* Giving up is a way out, not the next step, so it is a quiet line of text
-   and not a button the width of the screen. Still a 44pt target. */
-.t10-ghost {
-  align-self: center; margin-top: 8px; min-height: 44px; padding: 10px 16px;
-  background: transparent; border: none; border-radius: 11px;
-  color: var(--t3); font-size: 13px; font-weight: 700; font-family: inherit; cursor: pointer;
-  text-decoration: underline; text-decoration-color: rgba(255, 255, 255, 0.2); text-underline-offset: 3px;
+/* Two equal quiet pills side by side: a hint, and the way out. "Show me the
+   list" is still armed by a first tap; its armed words are red and may take
+   two lines, and the pair grows together. */
+.t10-hint, .t10-ghost {
+  min-height: 46px; margin: 0; padding: 6px 12px; box-sizing: border-box;
+  border: 0; border-radius: 999px; background: #1B1E27; cursor: pointer;
+  color: #C9CCD6; font: 700 13.5px/1.2 var(--font); text-align: center;
   transition: transform 90ms ease-out, color 180ms;
 }
-.t10-ghost:active { transform: scale(0.985); }
-.t10-ghost.is-armed { color: var(--red); text-decoration-color: currentColor; }
+.t10-hint:active:not(:disabled), .t10-ghost:active { transform: scale(0.97); }
+.t10-hint:disabled { color: #7E828C; cursor: default; }
+.t10-ghost.is-armed { color: var(--red); }
+.t10 .t10-hint:focus-visible, .t10 .t10-ghost:focus-visible { outline: 2px solid rgba(var(--t10-rgb), 0.75); outline-offset: 2px; }
 
 /* The result. */
 /* 25 Nov 2026: the finish is the result card with the ten on it and the "one"
@@ -282,7 +292,6 @@
 .t10-cell.is-skeleton { opacity: 0.5; }
 
 @keyframes t10Flip { from { transform: perspective(520px) rotateX(-78deg); opacity: 0.25; } to { transform: none; opacity: 1; } }
-@keyframes t10Glow { 0% { opacity: 0; } 25% { opacity: 1; } 100% { opacity: 0; } }
 @keyframes t10Wait { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
 @keyframes t10Dot { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
 @keyframes t10Shake { 20%, 60% { transform: translateX(-4px); } 40%, 80% { transform: translateX(4px); } }
@@ -335,14 +344,26 @@
 .t10lib-list.is-locked .t10lib-list-title{color:var(--t2);-webkit-text-fill-color:var(--t2);}
 .t10lib-pill.is-locked{display:inline-flex;align-items:center;justify-content:center;gap:5px;background:var(--s2);color:var(--t3);-webkit-text-fill-color:var(--t3);border:1px solid var(--border);}
 
-/* Stuck: a hint first, giving up second (23 Oct 2026). */
-.t10-help { display: flex; flex-direction: column; align-items: center; gap: 4px; margin-top: 10px; }
-.t10-help .t10-ghost { margin-top: 0; }
-.t10-hint {
-  min-height: 44px; padding: 0 20px; border-radius: 999px; cursor: pointer;
-  border: 1px solid rgba(var(--t10-rgb), 0.5); background: rgba(var(--t10-rgb), 0.1);
-  color: var(--t10); font: inherit; font-size: 14px; font-weight: 800;
-  transition: transform 90ms ease-out;
-}
-.t10-hint:active { transform: scale(0.97); }
+/* Stuck: a hint first, giving up second (23 Oct 2026); side by side, equal,
+   since the redraw (28 Nov 2026). */
+.t10-help { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; margin-top: 14px; }
 .t10-name.is-hint { color: var(--t10); opacity: 0.85; letter-spacing: 0.02em; }
+
+/* The (i) sheet: the house bottom sheet (Mystery Player's), without its green
+   light. The list's title, its note, its date, one "Got it". */
+.t10-sheet-wrap { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; justify-content: flex-end; }
+.t10-dim { position: absolute; inset: 0; background: rgba(5, 6, 9, 0.62); }
+.t10-sheet {
+  position: relative; width: 100%; max-width: 560px; margin: 0 auto; max-height: 92vh; overflow-y: auto; box-sizing: border-box;
+  padding: 10px 20px calc(34px + env(safe-area-inset-bottom, 0px)); border-radius: 28px 28px 0 0;
+  background: linear-gradient(180deg, #171A22, #111318); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08); color: #fff;
+}
+.t10-grab { display: block; width: 36px; height: 4px; margin: 0 auto 18px; border-radius: 2px; background: #353A47; }
+.t10-sheet h2 { margin: 0 4px; font-size: 24px; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #fff; text-wrap: balance; }
+.t10-sheet-note { margin: 12px 4px 0; font-size: 16px; line-height: 1.4; color: #C9CCD6; text-wrap: pretty; }
+.t10-sheet-date { margin: 10px 4px 0; font-size: 13.5px; line-height: 1.35; color: #9BA0B8; font-variant-numeric: tabular-nums; }
+.t10-sheet-ok {
+  width: 100%; height: 52px; margin-top: 22px; border: 0; border-radius: 999px; cursor: pointer;
+  background: rgba(255, 255, 255, 0.09); color: #fff; font: 700 16px/1 var(--font);
+}
+.t10 .t10-sheet-ok:focus-visible { outline: 2px solid rgba(var(--t10-rgb), 0.75); outline-offset: 2px; }

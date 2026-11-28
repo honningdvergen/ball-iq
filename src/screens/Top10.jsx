@@ -14,7 +14,8 @@
 import GameTitle from "../components/GameTitle.jsx";
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import ChallengeBanner from "../components/ChallengeBanner.jsx";
-import { Heart } from "lucide-react";
+import { Heart, Info, Search } from "lucide-react";
+import { useModalA11y } from "../useModalA11y.js";
 import { dateToYMD } from "../lib/date.js";
 import {
   TOP10_LIVES, TOP10_HINTS,
@@ -100,10 +101,12 @@ export function useTop10Data(date, listId, { library = false } = {}) {
   return state;
 }
 
-// `chip`: once the result is up the streak has the corner the lives held
-// during play (25 Nov 2026, as on Footle and the Daily 7); the title then keeps
-// its own width and the chip takes what is left.
-function Head({ number, sub, lives, onBack, embedded, chip = null }) {
+// `chip`: once the result is up the streak has the corner (25 Nov 2026, as on
+// Footle and the Daily 7); the title then keeps its own width and the chip
+// takes what is left. During play the corner is EMPTY: the hearts moved down
+// to the status row over the field (the redraw Alex approved on 28 Nov 2026,
+// top10-solo-4), so lives and progress sit beside where the names are typed.
+function Head({ number, sub, onBack, embedded, chip = null }) {
   const t = useT();
   return (
     <div className={`t10-head${embedded ? " is-embedded" : ""}${chip ? " is-over" : ""}`}>
@@ -119,15 +122,47 @@ function Head({ number, sub, lives, onBack, embedded, chip = null }) {
         </div>
       )}
       {chip}
-      {lives != null && (
-        <div className="t10-lives" role="img" aria-label={t("top10.lives", { n: lives, max: TOP10_LIVES })}>
-          {Array.from({ length: TOP10_LIVES }, (_, i) => (
-            <Heart key={i} size={20} strokeWidth={2.4}
-              className={`t10-heart${i < lives ? "" : " is-lost"}`}
-              fill={i < lives ? "currentColor" : "none"} aria-hidden="true" />
-          ))}
-        </div>
-      )}
+    </div>
+  );
+}
+
+// The three hearts, as they were drawn in the header: filled in the mode's
+// colour for a life left, outlined grey for a life lost.
+function Lives({ lives }) {
+  const t = useT();
+  return (
+    <div className="t10-lives" role="img" aria-label={t("top10.lives", { n: lives, max: TOP10_LIVES })}>
+      {Array.from({ length: TOP10_LIVES }, (_, i) => (
+        <Heart key={i} size={24} strokeWidth={2.2}
+          className={`t10-heart${i < lives ? "" : " is-lost"}`}
+          fill={i < lives ? "currentColor" : "none"} aria-hidden="true" />
+      ))}
+    </div>
+  );
+}
+
+// What the list counts, how ties are ordered and when it was last checked:
+// behind the (i) beside the title since the redraw (28 Nov 2026), in the
+// house bottom sheet (Mystery Player's), with one "Got it". Focus goes in and
+// comes back to the (i) on close (useModalA11y); Escape closes it.
+function AboutSheet({ list, onClose }) {
+  const t = useT();
+  const ref = useRef(null);
+  useModalA11y({ isOpen: true, onClose, ref });
+  return (
+    <div className="t10-sheet-wrap">
+      <div className="t10-dim" onClick={onClose} aria-hidden="true" />
+      <section ref={ref} className="t10-sheet" role="dialog" aria-modal="true" aria-labelledby="t10-about-h">
+        <i className="t10-grab" aria-hidden="true" />
+        <h2 id="t10-about-h">{list.title}</h2>
+        {list.note ? <p className="t10-sheet-note">{list.note}</p> : null}
+        {list.asOf ? (
+          <p className="t10-sheet-date">
+            {t("top10.asOf", { d: formatAsOf(list.asOf) })}{list.clueLabel ? ` · ${t("top10.clue", { c: list.clueLabel.toLowerCase() })}` : ""}
+          </p>
+        ) : null}
+        <button type="button" className="t10-sheet-ok" onClick={onClose}>{t("top10.gotIt")}</button>
+      </section>
     </div>
   );
 }
@@ -195,6 +230,7 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
   const [fresh, setFresh] = useState(-1);     // the slot that was just filled
   const [armed, setArmed] = useState(false);  // "give up" needs a second tap
   const [judging, setJudging] = useState(null); // the pick being held for its beat: { name }
+  const [about, setAbout] = useState(false);    // the (i) sheet: the note and the date
   // Is the player typing on a touch screen, i.e. is a keyboard up? Then the
   // board is fitted to the room above the keyboard (fitTop10Board, which has
   // the why). Otherwise it takes the room it has: Alex, in the simulator on
@@ -213,6 +249,11 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
 
   const g = useMemo(() => gradeTop10(list, day), [list, day]);
   const total = list.slots.length;
+  // The misses and the near misses in the order they were tried, newest first.
+  const missed = useMemo(() => {
+    const at = new Map(day.picks.map((p, i) => [p?.k, i]));
+    return [...g.wrong, ...g.close].sort((a, b) => (at.get(b.key) ?? 0) - (at.get(a.key) ?? 0));
+  }, [g.wrong, g.close, day.picks]);
 
   useEffect(() => {
     saveTop10Day(ymd, {
@@ -476,7 +517,7 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
   return (
     <div className={`screen t10${fit.tight ? " is-tight" : ""}`} style={{ ...SKIN, paddingBottom: kbInset ? 20 + kbInset : "var(--foot-clear, 20px)" }}>
       {g.perfect && Confetti ? <Confetti /> : null}
-      <Head number={number} sub={isArchive || embedded ? sub : <ChallengeBanner game="top10" edition={number} finished={g.done}>{sub}</ChallengeBanner>} lives={g.done ? null : g.lives} onBack={onBack} embedded={embedded}
+      <Head number={number} sub={isArchive || embedded ? sub : <ChallengeBanner game="top10" edition={number} finished={g.done}>{sub}</ChallengeBanner>} onBack={onBack} embedded={embedded}
         chip={g.done ? <StreakChip streak={finishStreak} isArchive={isArchive} floor /> : null} />
 
       {/* ONCE THE RESULT IS UP THE BOARD IS NOT DRAWN (25 Nov 2026): the title
@@ -486,24 +527,35 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
           of the screen, beside the way to tell us the list is wrong. */}
       {!g.done && (
       <div className="t10-q">
-        <h2 className="t10-q-title">{list.title}</h2>
-        <div className="t10-q-meta">
-          <span>{t("top10.asOf", { d: formatAsOf(list.asOf) })}{list.clueLabel ? ` · ${t("top10.clue", { c: list.clueLabel.toLowerCase() })}` : ""}</span>
-          <span className="t10-q-count">{g.score}/{total}</span>
+        {/* THE REDRAW (28 Nov 2026, top10-solo-4, "Yes, build it"): the title
+            with an (i) beside it. What counts, how level entries are ordered
+            and the date the list was checked are behind the (i): a ranked
+            list is unfair without them ("since when?", "why is he above
+            him?"), but they no longer take three lines over the field. */}
+        <div className="t10-q-row">
+          <h2 className="t10-q-title">{list.title}</h2>
+          {(list.note || list.asOf) ? (
+            <button type="button" className="t10-info" onClick={() => setAbout(true)}
+              aria-label={t("top10.about")} aria-haspopup="dialog" aria-expanded={about}>
+              <Info size={16} strokeWidth={2.2} aria-hidden="true" />
+            </button>
+          ) : null}
         </div>
-        {/* What counts, and how level entries are ordered. A ranked list is
-            unfair without it: "since when?" and "why is he above him?" are
-            the two things a fan will ask of the answer. */}
-        {list.note ? <p className="t10-q-note">{list.note}</p> : null}
-        {/* No progress strip here (Alex, 13 Oct 2026): the board under it is the
-            progress, rank by rank, and the count sits beside the date. A strip
-            of ten dashes said the same thing a third time. */}
+        {/* ONE STATUS ROW over the field: the lives on the left, the count on
+            the right. No progress strip (Alex, 13 Oct 2026, and again on 28
+            Nov: "no row of ten pips"): the board is the progress. */}
+        <div className="t10-q-meta">
+          <Lives lives={g.lives} />
+          <span className="t10-q-count">{t("top10.count", { n: g.score, total })}</span>
+        </div>
       </div>
       )}
+      {about && !g.done && <AboutSheet list={list} onClose={() => setAbout(false)} />}
 
       {!g.done && (
         <>
           <div ref={entryRef} className={`t10-entry${shake ? " is-shake" : ""}`}>
+            <Search className="t10-entry-icon" size={20} strokeWidth={2.2} aria-hidden="true" />
             <input
               ref={inputRef}
               className="t10-input"
@@ -552,7 +604,8 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
             <div key={s.key} role="listitem"
               className={`t10-cell ${found ? "is-found" : "is-open"}${i === fresh && found ? " is-new" : ""}`}
               style={{ "--t10-i": i }}>
-              <span className={`t10-rank${i < 3 ? ` is-p${i + 1}` : ""}`}>{i + 1}</span>
+              {/* One look for every found rank (28 Nov 2026): no gold, silver or bronze. */}
+              <span className="t10-rank">{i + 1}</span>
               <span className="t10-body">
                 {found && <span className={`t10-name${hasLongWord(s.name) ? " is-long" : ""}${s.name.length >= 15 ? " is-wide" : ""}`}>{s.name}</span>}
                 {!found && hints.includes(i) && <span className="t10-name is-hint">{`${s.name.charAt(0)}…`}</span>}
@@ -564,26 +617,34 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
       </div>
       )}
 
-      {!g.done && (g.wrong.length > 0 || g.close.length > 0) && (
-        <div className="t10-wrong" aria-label={t("top10.notIn")}>
-          {g.wrong.map((w) => (
-            <span key={w.key} className="t10-chip"><s>{w.name}</s></span>
+      {/* The names tried that are not in the ten: one plain line, newest
+          first, as in Top 10 in turns (28 Nov 2026; no struck-through chips).
+          A near miss (11th, 12th…) keeps its place word in yellow. */}
+      {!g.done && missed.length > 0 && (
+        <p className="t10-wrong">
+          <span className="t10-wrong-l">{t("top10.notIn")}: </span>
+          {missed.map((w, j) => (
+            <span key={w.key} className="t10-wrong-n">
+              {w.name}{w.near ? <em>{` ${w.near.note.split(",")[0]}`}</em> : null}{j < missed.length - 1 ? ", " : ""}
+            </span>
           ))}
-          {g.close.map((w) => (
-            <span key={w.key} className="t10-chip is-close">{w.name}<em>{` ${w.near.note.split(",")[0]}`}</em></span>
-          ))}
-        </div>
+        </p>
       )}
 
+      {/* Two equal quiet pills (28 Nov 2026). A hint that has run out keeps
+          its place, disabled, so the pair stays balanced. "Show me the list"
+          still needs a second tap. */}
       {!g.done && (
         <div className="t10-help">
-          {hints.length < TOP10_HINTS && hintable >= 0 && (
+          {hints.length < TOP10_HINTS && hintable >= 0 ? (
             <button type="button" className="t10-hint" onClick={takeHint}>
-              {t("top10.hint", { n: TOP10_HINTS - hints.length })}
+              {t("top10.hintLeft", { n: TOP10_HINTS - hints.length })}
             </button>
+          ) : (
+            <button type="button" className="t10-hint" disabled>{t("top10.noHints")}</button>
           )}
           <button type="button" className={`t10-ghost${armed ? " is-armed" : ""}`} onClick={giveUp}>
-            {t(armed ? "top10.giveUpArmed" : "top10.giveUp")}
+            {t(armed ? "top10.giveUpArmed" : "top10.showList")}
           </button>
         </div>
       )}

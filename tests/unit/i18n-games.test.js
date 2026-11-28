@@ -8,6 +8,20 @@
 //     markup the same scenarios produced on main before step 3 (d5d4cbc7). Do
 //     not regenerate the golden to make this pass: a diff here IS an English
 //     regression.
+//     INTENDED CHANGE, 28 Nov 2026 (the solo Top 10's play screen redrawn, top10-solo-4; Alex:
+//     "Yes, build it"). The six "top10: ..." entries that draw a game still being played were
+//     replaced, and only those (fresh player list, fresh nation list, three found one miss one
+//     near, one life left, a list by name half found, embedded fresh): the new render was dumped
+//     with a temporary copy of this test, 66 of 72 entries were byte-identical, and a script that
+//     first proved it re-serialises the old file byte for byte rebuilt each of the six from its
+//     OLD entry with exactly these edits (each asserted to apply once) and matched the new render
+//     byte for byte: (1) the hearts leave the header, 24px with a 2.2 stroke; (2) the question is
+//     the title with an (i) button beside it ("About this list"), then one status row of the
+//     hearts and "N of 10"; the date line and the note are no longer printed (they are in the
+//     (i)'s sheet); (3) a lucide search icon opens the field; (4) the ranks lose is-p1..3;
+//     (5) the struck-through chips are one line, "Not in the ten: " and the names newest first;
+//     (6) the pills read "Hint · 3 left" and "Show me the list". Finished, loading and failed
+//     entries are unchanged.
 //     INTENDED CHANGE, 26 Nov 2026, latest (Mystery Player's new play screen, Job B of the
 //     Mystery rebuild; drawings mystery-guesses-11 and mystery-hint-7, approved). Only the
 //     "mystery: ..." entries moved: the new render was dumped with a temporary copy of this
@@ -449,7 +463,8 @@ describe('Spanish (biq_lang=es)', () => {
   });
   it('Top 10', () => {
     const fresh = unq(now['top10: fresh, a player list']);
-    for (const s of ['>Nombra los diez. Tres vidas.<', 'A 1 oct 2026 · pista: club', 'aria-label="Te quedan 3 de 3 vidas"', 'aria-label="Los diez"', '>¿No sale? Enséñame la lista<', 'placeholder="Escribe un jugador…"']) expect(fresh).toContain(s);
+    // The date and the clue are behind the (i) since the redraw (28 Nov 2026); the count, the pills.
+    for (const s of ['>Nombra los diez. Tres vidas.<', 'aria-label="Sobre esta lista"', '>0 de 10<', 'aria-label="Te quedan 3 de 3 vidas"', 'aria-label="Los diez"', '>Pista · quedan 3<', '>Enséñame la lista<', 'placeholder="Escribe un jugador…"']) expect(fresh).toContain(s);
     expect(unq(now['top10: fresh, a nation list with no clue label or note'])).toContain('placeholder="Escribe un país…"');
     expect(unq(now['top10: out of lives'])).toContain('>Sin vidas<');
     expect(unq(now['top10: out of lives'])).toContain('>La lista completa<');
@@ -458,7 +473,7 @@ describe('Spanish (biq_lang=es)', () => {
     expect(unq(now['top10: perfect, no miss'])).toContain('>Sin un solo fallo<');
     expect(unq(now['top10: perfect, one life spare'])).toContain('>Con 1 vida de sobra<');
     expect(unq(now['top10: perfect, two lives spare'])).toContain('>Con 2 vidas de sobra<');
-    expect(unq(now['top10: three found, one miss, one near'])).toContain('aria-label="No están entre los diez"');
+    expect(unq(now['top10: three found, one miss, one near'])).toContain('>No están entre los diez: <');
     expect(unq(now['top10: could not load'])).toContain('No se pudo cargar la lista de hoy');
   });
   it('plurals and lines built from parts, in Spanish word order', () => {
