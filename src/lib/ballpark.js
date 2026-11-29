@@ -14,6 +14,7 @@
 // A question whose figure is contested between reputable sources is cut, not
 // "picked". Do not add a number here on one source.
 import DATA from "../data/ballparkQuestions.json";
+import "../i18n/en.js"; // ballparkMissKey names bp.* keys: the full English table, not on Home's eager path (only screens/Ballpark.jsx, lazy, imports this file)
 // The day and the save live in lib/ballparkSave.js, which has no question
 // bank in it, so Home and History can read a day without loading this file.
 import { localDayIndex, BALLPARK_ANCHOR_DAY } from "./ballparkSave.js";
