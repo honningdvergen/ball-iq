@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useMemo, useCallback, useRef } from "react";
-import { ClipboardList, Route, UserRoundSearch, ListOrdered, Flame, X, Play, Check, HeartCrack, Shield, Bell, Settings } from "lucide-react";
+import { ClipboardList, Route, UserRoundSearch, ListOrdered, Flame, X, Play, Check, HeartCrack, Shield, Bell, Settings, Target } from "lucide-react";
 import { Confetti } from "../components/Confetti.jsx";
 import { haptic } from "../lib/feedback.js";
 import { dateToYMD, msToNextLocalMidnight } from '../lib/date.js';
@@ -13,6 +13,10 @@ import MYSTERY_SCHEDULE from "../data/mysterySchedule.json";
 import { isTop10Live } from "../lib/top10.js";
 import { FOOTLE_SHORT } from "../lib/modeCopy.js";
 import { MODE_ACCENT, MODE_RGB } from '../lib/accents.js';
+// Ballpark, a fifth column in a preview build only (BALLPARK_LIVE): its days
+// read from its save, without its question bank.
+import { BALLPARK_LIVE } from "../lib/ballparkPreview.js";
+import { ballparkHistory, BALLPARK_ANCHOR_DAY, BALLPARK_ACCENT, BALLPARK_RGB } from "../lib/ballparkSave.js";
 import { t, useT, useLang, isLangLoaded, fmtLocale, fmtFixed } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { rich } from "../i18n/rich.jsx";
@@ -79,6 +83,12 @@ function mysteryLiveOn(d) {
 function top10LiveOn(d) {
   try { return isTop10Live(d); } catch { return false; }
 }
+// Ballpark had numbers from its first day on (lib/ballparkSave.js), in a
+// preview build only. `d` is a local noon, as for the others.
+function BALLPARK_LIVEOn(d) {
+  if (!BALLPARK_LIVE) return false;
+  return Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 86400000) >= BALLPARK_ANCHOR_DAY;
+}
 function noon(t) {
   const d = new Date(t);
   return new Date(d.getFullYear(), d.getMonth(), d.getDate(), 12, 0, 0, 0);
@@ -93,6 +103,7 @@ function ModeGlyph({ mode, size = 22 }) {
   if (mode === "daily7") return <ClipboardList size={size} strokeWidth={2} />;
   if (mode === "trail") return <Route size={size} strokeWidth={2} />;
   if (mode === "top10") return <ListOrdered size={size} strokeWidth={2} />;
+  if (mode === "ballpark") return <Target size={size} strokeWidth={2} />;
   // ⚠️ Must match Home's More Modes grid. `Search` was both this glyph AND
   // the icon inside Mystery's own search field, so the mode was identified
   // by the same mark as one of its controls.
@@ -112,9 +123,12 @@ const COL_W = 54;
 
 // A game's colour for the kit's wells, pills and play buttons (app.css reads
 // --mode and --mode-rgb on a row; history.css on a play button).
-const modeVars = (key) => ({ "--mode": MODE_ACCENT[key], "--mode-rgb": MODE_RGB[key] });
+// Ballpark's colour is its own (lib/ballparkSave.js), not in lib/accents.js.
+const modeVars = (key) => (key === "ballpark"
+  ? { "--mode": BALLPARK_ACCENT, "--mode-rgb": BALLPARK_RGB }
+  : { "--mode": MODE_ACCENT[key], "--mode-rgb": MODE_RGB[key] });
 
-const MODE_LABEL = { footle: "Footle", daily7: "Daily 7", trail: "Transfer Trail", mystery: "Mystery Player", top10: "Top 10" };
+const MODE_LABEL = { footle: "Footle", daily7: "Daily 7", trail: "Transfer Trail", mystery: "Mystery Player", top10: "Top 10", ballpark: "Ballpark" };
 
 // Local yesterday, at NOON — the same guard the availability checks use, so a
 // UTC-offset device cannot land on the wrong side of a date boundary.
@@ -327,8 +341,20 @@ const MODE_THEME = {
   },
 };
 
+// Ballpark's, in the same shape, built only when a preview build asks for it.
+const ballparkTheme = () => ({
+  fg: BALLPARK_ACCENT, head: BALLPARK_ACCENT,
+  card: `linear-gradient(120deg,rgba(${BALLPARK_RGB},0.13),rgba(${BALLPARK_RGB},0.03) 55%,var(--s1))`,
+  bd: `1px solid rgba(${BALLPARK_RGB},0.24)`,
+  iconBg: `rgba(${BALLPARK_RGB},0.15)`, iconBd: `1px solid rgba(${BALLPARK_RGB},0.32)`,
+  btnBg: `rgba(${BALLPARK_RGB},0.16)`, btnBd: `1px solid rgba(${BALLPARK_RGB},0.44)`,
+  chipBg: `rgba(${BALLPARK_RGB},0.11)`, resBd: `1.5px solid rgba(${BALLPARK_RGB},0.5)`,
+});
+
 // Recent-days columns, left to right. Same order as the Today cards. The
-// fourth is headed by whichever game is the fourth daily TODAY.
+// fourth is headed by whichever game is the fourth daily TODAY. In a preview
+// build Ballpark is a fifth (29 Nov 2026, BALLPARK_LIVE), last as it is last
+// in Home's count.
 const modeCols = (top10Today) => [
   { key: "footle", label: "FOOTLE", theme: MODE_THEME.footle },
   { key: "daily7", label: "DAILY 7", theme: MODE_THEME.daily7 },
@@ -336,6 +362,7 @@ const modeCols = (top10Today) => [
   top10Today
     ? { key: "top10", label: "TOP 10", theme: MODE_THEME.top10 }
     : { key: "mystery", label: "MYSTERY", theme: MODE_THEME.mystery },
+  ...(BALLPARK_LIVE ? [{ key: "ballpark", label: "BALLPARK", theme: ballparkTheme() }] : []),
 ];
 
 // A matchday row → its four cells, plus the sentence a screen reader gets.
@@ -385,6 +412,12 @@ function rowCells(m) {
       : { key: "mystery", theme: MODE_THEME.mystery, text: String(m.myUsed),
           state: !m.myLive ? "off" : m.myWon ? "win" : m.myAttempt ? "open" : "none",
           aria: !m.myLive ? "" : m.myWon ? solved("Mystery Player", m.myUsed) : m.myAttempt ? t("hi.open", { g: "Mystery Player" }) : notPlayed("Mystery Player") },
+    // Ballpark, a preview build's fifth: its count like Top 10's score ("2/3"),
+    // never a miss. A day finished before the count was saved is a tick until
+    // it is opened again (lib/ballparkSave.js).
+    ...(BALLPARK_LIVE ? [{ key: "ballpark", theme: ballparkTheme(), text: m.bpCount == null ? "" : `${m.bpCount}/3`, score: m.bpCount == null ? null : [m.bpCount, 3],
+      state: !m.bpLive ? "off" : m.bpDone ? "win" : m.bpAttempt ? "open" : "none",
+      aria: !m.bpLive ? "" : m.bpDone ? (m.bpCount == null ? t("hi.bpDone") : t("hi.bp", { n: m.bpCount })) : m.bpAttempt ? t("hi.open", { g: "Ballpark" }) : notPlayed("Ballpark") }] : []),
   ];
 }
 // Which screen a given column replays into. Daily 7 keeps its own launcher
@@ -715,6 +748,11 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
     } catch {}
     return { trailHistory: trail, mysteryHistory: mystery, top10History: top10 };
   }, [todayYMD]);
+  // Ballpark's days (a preview build's fifth daily): { status, count } by day.
+  const ballparkDays = useMemo(() => {
+    if (!BALLPARK_LIVE) return new Map();
+    try { return ballparkHistory(); } catch { return new Map(); }
+  }, [todayYMD]);
 
   // ⭐ ONE STREAK, shown identically here and on Home.
   //
@@ -767,6 +805,7 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
     widenFirstTime(trailHistory, true);
     widenFirstTime(mysteryHistory, false);
     widenFirstTime(top10History, true);
+    widenFirstTime(ballparkDays, true);
     const totalMatchdays = Math.floor((todayMid - firstTime) / 86400000) + 1;
     const showCount = Math.min(30, totalMatchdays);
     const rows = [];
@@ -801,6 +840,11 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
       const t10Done = t10Info?.status === "done";
       const t10Attempt = !!t10Info;
       const t10Score = t10Info?.score || 0;
+      const bpLive = BALLPARK_LIVEOn(dNoon);
+      const bpInfo = bpLive ? ballparkDays.get(ymd) : null;
+      const bpDone = bpInfo?.status === "done";
+      const bpAttempt = !!bpInfo;
+      const bpCount = bpDone ? bpInfo.count : null;
       const isToday = i === 0;
       let dateLabel;
       if (isToday) dateLabel = t("site.today");
@@ -812,11 +856,11 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
         // Daily 7's catch-up launcher and the three archive modes alike.
         ymd, md, dateLabel, dateSub, isToday, isYesterday: i === 1, t7Score, t7Done, fAttempt, fWon, fUsed,
         trAttempt, trWon, trUsed, trLive, myAttempt, myWon, myUsed, myLive,
-        t10Live, t10Done, t10Attempt, t10Score,
+        t10Live, t10Done, t10Attempt, t10Score, bpLive, bpDone, bpAttempt, bpCount,
       });
     }
     return rows;
-  }, [today, dailyHistory, footleHistory, trailHistory, mysteryHistory, top10History, lang, uiReady]);
+  }, [today, dailyHistory, footleHistory, trailHistory, mysteryHistory, top10History, ballparkDays, lang, uiReady]);
 
   const form14 = useMemo(() => {
     const t7Set = new Set(Object.keys(dailyHistory || {}));
@@ -844,6 +888,7 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
     widenFirstTime(trailHistory, true);
     widenFirstTime(mysteryHistory, false);
     widenFirstTime(top10History, true);
+    widenFirstTime(ballparkDays, true);
     const out = [];
     for (let i = 13; i >= 0; i--) {
       const d = new Date(todayMid - i * 86400000);
@@ -860,11 +905,12 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
       const t10Info = t10Day ? top10History.get(ymd) : null;
       const t10Attempt = t10Info?.status === "done";
       const myAttempt = !t10Day && !!mysteryHistory.get(ymd);
+      const bpAttempt = ballparkDays.get(ymd)?.status === "done";
       // Four modes now, so W/D can't mean "both" any more: W = a properly
       // full day (2+ modes), D = exactly one. The squares themselves only
       // render played-vs-not, so this distinction is carried by the label.
       const done = [
-        t7 && "Daily 7", fAttempt && "Footle", trAttempt && "Trail", myAttempt && "Mystery", t10Attempt && "Top 10",
+        t7 && "Daily 7", fAttempt && "Footle", trAttempt && "Trail", myAttempt && "Mystery", t10Attempt && "Top 10", bpAttempt && "Ballpark",
       ].filter(Boolean);
       // A day whose every play carries the arc stamp was CAUGHT UP later, not
       // played on the day — it still fills the strip (a true record of the
@@ -878,6 +924,7 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
         trAttempt && !trInfo?.arc && "Trail",
         myAttempt && !mysteryHistory.get(ymd)?.arc && "Mystery",
         t10Attempt && !t10Info?.arc && "Top 10",
+        bpAttempt && "Ballpark",
       ].filter(Boolean);
       const arcOnly = done.length > 0 && liveDone.length === 0;
       let cls, label;
@@ -889,7 +936,7 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
       out.push({ ymd, cls, isToday, arcOnly, aria: `${ymd}: ${label}` });
     }
     return out;
-  }, [today, dailyHistory, footleHistory, trailHistory, mysteryHistory, top10History, uiLang, uiReady]);
+  }, [today, dailyHistory, footleHistory, trailHistory, mysteryHistory, top10History, ballparkDays, uiLang, uiReady]);
 
   // Has the player completed any of those 14 days? The wide window's streak
   // card is shown only when they have. Until 26 Nov 2026 the phone's strip was
@@ -992,8 +1039,20 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
         onTap: () => setScreen?.("mystery"),
       });
     }
+    if (BALLPARK_LIVEOn(nowNoon)) {
+      const bp = ballparkDays.get(todayYMD);
+      list.push({
+        // What the Today row reads (todayCells): no words of its own.
+        key: "ballpark", name: "Ballpark", theme: ballparkTheme(),
+        done: bp?.status === "done",
+        won: true,
+        started: !!bp && bp.status !== "done",
+        replay: true,
+        onTap: () => setScreen?.("ballpark"),
+      });
+    }
     return list;
-  }, [today, todayYMD, footleHistory, trailHistory, mysteryHistory, top10History, dailyDone, dailyScore, setScreen, startMode]);
+  }, [today, todayYMD, footleHistory, trailHistory, mysteryHistory, top10History, ballparkDays, dailyDone, dailyScore, setScreen, startMode]);
 
   // The Recent-days header: the fourth column is named for today's fourth daily.
   const cols = useMemo(() => modeCols(top10LiveOn(noon(today.getTime()))), [today]);

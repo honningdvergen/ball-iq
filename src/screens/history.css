@@ -133,6 +133,14 @@
 .hs .hs-gap{position:relative;display:grid;place-items:center;height:34px;font-size:11px;line-height:1;font-weight:500;font-variant-numeric:tabular-nums;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 .hs .hs-gap.hs-first{height:48px;font-size:13.5px;text-align:center;}
 
+/* FIVE COLUMNS, in a preview build with Ballpark as the fifth daily (29 Nov 2026, DailyScreen.jsx
+   modeCols). Told apart by the heads row holding six things (the day's blank and five tiles), so the
+   markup of the four is untouched. The same room is shared five ways, never under the 44 a thumb
+   needs: at 393 each is 46.4, and from 375 down 44, which leaves the day's name less room than
+   the four do. */
+.hs .hs-list:has(> .hs-heads > :nth-child(6)){--hs-col:clamp(44px,calc((min(100vw,420px) - 161px) / 5),var(--hs-colmax));}
+.hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-row,.hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-heads{grid-template-columns:minmax(0,1fr) repeat(5,var(--hs-col));}
+
 /* The smallest phones (under 360 wide): the page's gutter is 16 where it is 20, a card's side
    padding 12 where it was 16, the gap beside a well 10 where it was 12, and the four columns 44
    at 320. The type keeps its sizes: a day's name is 16 here too, set a hair closer.
