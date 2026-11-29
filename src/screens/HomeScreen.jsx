@@ -340,9 +340,6 @@ function HomeScreenImpl({
       : bp.state === "open" ? rowLine(t("home.ballpark.open"), { n: bp.guessed })
       : rowLine(t("home.ballpark.sub")),
     onTap: () => setScreen("ballpark"),
-    aria: bp.state === "done" ? t("home.row.ariaReview", { mode: "Ballpark" })
-      : bp.state === "open" ? t("home.ballpark.ariaOpen", { n: bp.guessed })
-      : t("home.row.ariaPlay", { mode: "Ballpark" }),
   } : null;
 
   // Same discipline as trailLive/mysteryLive: never advertise a mode that
@@ -540,7 +537,10 @@ function HomeScreenImpl({
                   was first built on the Footle row, as drawn; Alex: "is it not
                   weird to have it on the footle card that reminder?" (it read
                   as Footle's job, and was cut off at 320). Once a daily is
-                  finished the line is the count again. */}
+                  finished the line is the count again.
+                  Its spoken name STARTS with the printed words, then says
+                  where it goes ("0/5 today, open History"; 29 Nov 2026, WCAG
+                  2.5.3): the words alone do not say it opens History. */}
               <button type="button" className={`daily-zone-status hit44${allDone ? " is-done" : ""}${streakOpen && !allDone ? " is-keep" : ""}`}
                 onClick={() => setTab("daily")}
                 aria-label={allDone ? t("home.today.allDoneAria", { total })
@@ -587,7 +587,7 @@ function HomeScreenImpl({
                   // open dailies. The separate status screen stays for the Daily
                   // tab's archive rows (2026-09-06).
                   onTap: () => setScreen("wordle"),
-                  aria: t(footleDone ? "home.row.ariaReview" : "home.row.ariaPlay", { mode: "Footle" }),
+                  doneAria: t("home.row.ariaReview", { mode: "Footle" }),
                 },
                 {
                   key: "daily", name: "Daily 7", Icon: ClipboardList, accent: MODE_ACCENT.daily7, rgb: MODE_RGB.daily7,
@@ -596,16 +596,14 @@ function HomeScreenImpl({
                     : dailyAnswered > 0 ? rowLine(t("home.daily7.inProgress"), { n: dailyAnswered })
                     : rowLine(t("home.daily7.sub")),
                   onTap: () => (dailyDone ? viewDailyScore(new Date(), dailyScore) : startMode("daily")),
-                  aria: dailyDone ? t("home.daily7.ariaDone", { score: dailyScore })
-                    : dailyAnswered > 0 ? t("home.daily7.ariaOpen", { n: dailyAnswered })
-                    : t("home.daily7.ariaPlay"),
+                  doneAria: t("home.daily7.ariaDone", { score: dailyScore }),
                 },
                 ...(trailLive ? [{
                   key: "trail", name: "Transfer Trail", no: getTrailNumber(), Icon: Route, accent: MODE_ACCENT.trail, rgb: MODE_RGB.trail,
                   done: trailDone,
                   sub: rowLine(trailDone ? t("home.trail.doneSub") : t("home.trail.sub")),
                   onTap: () => setScreen("trail"),
-                  aria: t(trailDone ? "home.row.ariaReview" : "home.row.ariaPlay", { mode: "Transfer Trail" }),
+                  doneAria: t("home.row.ariaReview", { mode: "Transfer Trail" }),
                 }] : []),
                 ...(top10Live ? [{
                   key: "top10", name: "Top 10", no: getTop10Number(), Icon: ListOrdered, accent: MODE_ACCENT.top10, rgb: MODE_RGB.top10,
@@ -614,9 +612,7 @@ function HomeScreenImpl({
                     : top10Open ? rowLine(t("home.top10.found"), { n: top10Found })
                     : rowLine(t("home.top10.sub")),
                   onTap: () => setScreen("top10"),
-                  aria: top10Done ? t("home.top10.ariaDone", { n: top10Found })
-                    : top10Open ? t("home.top10.ariaOpen", { n: top10Found })
-                    : t("home.row.ariaPlay", { mode: "Top 10" }),
+                  doneAria: t("home.top10.ariaDone", { n: top10Found }),
                 }] : []),
                 ...(mysteryDaily ? [{
                   key:"mystery", Icon: UserRoundSearch, name: "Mystery Player", no: mysteryNumber(), accent: MODE_ACCENT.mystery, rgb: MODE_RGB.mystery,
@@ -632,9 +628,7 @@ function HomeScreenImpl({
                     : mysteryGuesses > 0 ? t("home.mystery.guessesIn", { count: mysteryGuesses })
                     : t("home.mystery.sub")),
                   onTap: () => setScreen("mystery"),
-                  aria: mysteryDone ? t("home.row.ariaReview", { mode: "Mystery Player" })
-                    : mysteryGuesses > 0 ? t("home.mystery.ariaOpen", { count: mysteryGuesses })
-                    : t("home.row.ariaPlay", { mode: "Mystery Player" }),
+                  doneAria: t("home.row.ariaReview", { mode: "Mystery Player" }),
                 }] : []),
               ];
               // ⚠️ ONCE ALL OF TODAY'S ARE DONE, THEY FOLD TO ONE STRIP. Four
@@ -653,7 +647,7 @@ function HomeScreenImpl({
                     </div>
                     <div className="dds-chips">
                       {rows.map((r) => (
-                        <button key={r.key} type="button" className="dds-chip" style={{ "--mode": r.accent, "--mode-rgb": r.rgb }} onClick={r.onTap} aria-label={r.aria}>
+                        <button key={r.key} type="button" className="dds-chip" style={{ "--mode": r.accent, "--mode-rgb": r.rgb }} onClick={r.onTap} aria-label={r.doneAria}>
                           <span className="dds-chip-icon" aria-hidden="true">{r.Icon ? <r.Icon size={15} strokeWidth={2} /> : <span className="dds-f">F</span>}</span>
                           {SHORT[r.key] || r.name}
                         </button>
@@ -663,6 +657,13 @@ function HomeScreenImpl({
                 );
               }
               // The next unplayed game is the one tinted Play (calmer Home, 28 Oct).
+              // ⚠️ NO aria-label ON A ROW (29 Nov 2026, WCAG 2.5.3). Each row's
+              // name is its printed words in reading order ("Footle No. 210
+              // Surname of a footballer Play"), so a voice-control user who says
+              // what they see can tap it. The labels these rows carried replaced
+              // those words ("Play today's Footle"). doneAria is only for the
+              // done strip's chips above, which print one short word and say
+              // "done" in their name.
               const nextKey = rows.find((x) => !x.done)?.key;
               return rows.map((r) => (
                 <button
@@ -670,7 +671,6 @@ function HomeScreenImpl({
                   className={`todays-seven-secondary is-mode ${r.key}-row${r.done ? " is-done" : ""}${r.key === nextKey ? " is-next" : ""}`}
                   style={{ "--mode": r.accent, "--mode-rgb": r.rgb }}
                   onClick={r.onTap}
-                  aria-label={r.aria}
                 >
                   <span className="t7s-icon" aria-hidden="true">{r.icon || <r.Icon size={22} strokeWidth={2} />}</span>
                   <span className="t7s-body">
@@ -881,7 +881,6 @@ function HomeScreenImpl({
         type="button"
         className="todays-seven-secondary mp-row quiz-entry"
         onClick={() => setScreen("quiz-topics")}
-        aria-label={t("home.quiz.aria")}
       >
         <span className="t7s-icon" aria-hidden="true"><CircleHelp size={22} strokeWidth={2} /></span>
         <span className="t7s-body">
@@ -926,7 +925,6 @@ function HomeScreenImpl({
         className="todays-seven-secondary mp-row"
         style={{ "--mode": MODE_ACCENT.top10, "--mode-rgb": MODE_RGB.top10 }}
         onClick={() => { markModeSeen("top10lists"); setScreen("top10lib"); }}
-        aria-label={t("home.top10lists.aria")}
       >
         <span className="t7s-icon" aria-hidden="true"><ListOrdered size={22} strokeWidth={2} /></span>
         <span className="t7s-body">
@@ -949,7 +947,6 @@ function HomeScreenImpl({
           data-preview="BALLPARK_PREVIEW_BUILD"
           style={{ "--mode": ballparkRow.accent, "--mode-rgb": ballparkRow.rgb }}
           onClick={ballparkRow.onTap}
-          aria-label={ballparkRow.aria}
         >
           <span className="t7s-icon" aria-hidden="true"><ballparkRow.Icon size={22} strokeWidth={2} /></span>
           <span className="t7s-body">
@@ -974,7 +971,6 @@ function HomeScreenImpl({
         className="todays-seven-secondary mp-row"
         style={{ "--mode": MODE_ACCENT.draft, "--mode-rgb": MODE_RGB.draft }}
         onClick={() => { markModeSeen("draft"); setScreen("draft"); }}
-        aria-label={t("home.draft.aria")}
       >
         <span className="t7s-icon" aria-hidden="true"><Dices size={22} strokeWidth={2} /></span>
         <span className="t7s-body">
@@ -997,9 +993,6 @@ function HomeScreenImpl({
             className={`todays-seven-secondary mp-row${done ? " is-done" : ""}`}
             style={{ "--mode": MODE_ACCENT.mystery, "--mode-rgb": MODE_RGB.mystery }}
             onClick={() => setScreen("mystery")}
-            aria-label={done ? t("home.row.ariaReview", { mode: "Mystery Player" })
-              : guesses > 0 ? t("home.mystery.ariaOpen", { count: guesses })
-              : t("home.row.ariaPlay", { mode: "Mystery Player" })}
           >
             <span className="t7s-icon" aria-hidden="true"><UserRoundSearch size={22} strokeWidth={2} /></span>
             <span className="t7s-body">

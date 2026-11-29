@@ -74,6 +74,8 @@ export default function LeagueHomeCard({ onOpen, onStart, wait = null, from = "h
   const todayAt = (l.today ?? 0) - (l.week_start ?? 0);
   const days = Array.from({ length: 7 }, (_, i) => l.my_days?.[i] != null);
   const line = homeCardLine(l);
+  // Neither button has an aria-label (29 Nov 2026, WCAG 2.5.3): the league's
+  // name and its grey line are what is printed, so they are what is read out.
   if (solo(l)) {
     const invite = async () => {
       const url = leagueInviteUrl(l.code, l.name, "");
@@ -87,7 +89,7 @@ export default function LeagueHomeCard({ onOpen, onStart, wait = null, from = "h
     };
     return (
       <div className="lg-solo" role="group" aria-label={l.name}>
-        <button type="button" className="lg-solo-open" onClick={() => onOpen?.(l.id)} aria-label={t("lg.cardAria", { name: l.name, line: t("lg.soloLine") })}>
+        <button type="button" className="lg-solo-open" onClick={() => onOpen?.(l.id)}>
           <span className="lg-home-ic" aria-hidden="true"><Trophy size={20} strokeWidth={2.2} /></span>
           <span className="lg-home-body">
             <span className="lg-home-name"><span className="t7s-name">{l.name}</span></span>
@@ -99,7 +101,7 @@ export default function LeagueHomeCard({ onOpen, onStart, wait = null, from = "h
     );
   }
   return (
-    <button type="button" className="lg-home" onClick={() => onOpen?.(l.id)} aria-label={t("lg.cardAria", { name: l.name, line })}>
+    <button type="button" className="lg-home" onClick={() => onOpen?.(l.id)}>
       <span className="lg-home-ic" aria-hidden="true"><Trophy size={20} strokeWidth={2.2} /></span>
       <span className="lg-home-body">
         {/* One line of name and one grey line, like every row on Home (25 Nov

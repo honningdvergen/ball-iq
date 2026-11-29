@@ -242,8 +242,10 @@ describe('the end of a day and its words', () => {
     expect(en['home.ballpark.open']).toBe('{n} of 3 guessed');
     expect(en['dd.hook.ballpark']).toBe('Three numbers · one guess each');
     expect(en['hi.bp']).toBe('Ballpark {n} of 3');
-    for (const k of ['home.ballpark.sub', 'home.ballpark.open', 'home.ballpark.ariaOpen']) expect(enHome[k], k).toBe(en[k]);
-    for (const k of ['home.ballpark.open', 'home.ballpark.ariaOpen', 'dd.hook.ballpark', 'hi.bp', 'hi.bpDone']) expect(es[k], k).toBeTruthy();
+    for (const k of ['home.ballpark.sub', 'home.ballpark.open']) expect(enHome[k], k).toBe(en[k]);
+    for (const k of ['home.ballpark.open', 'dd.hook.ballpark', 'hi.bp', 'hi.bpDone']) expect(es[k], k).toBeTruthy();
+    // 29 Nov 2026: the row's own spoken name went (WCAG 2.5.3, HomeScreen.jsx): its printed words name it.
+    for (const k of ['home.ballpark.ariaOpen']) { expect(k in en, k).toBe(false); expect(k in es, k).toBe(false); }
     const esSrc = read('src/i18n/es.js');
     expect(esSrc.slice(esSrc.indexOf("'home.ballpark.open'") - 200, esSrc.indexOf("'home.ballpark.open'"))).toContain('Not yet read by a native reviewer');
   });

@@ -12,12 +12,14 @@ import { rowLine } from "../lib/rowLine.jsx";
 // the row did; MultiplayerCard.jsx says why the pills left these two rows).
 // Eager and tiny, so Home does not jump when it appears; a member sees the
 // league card here instead (LeagueHomeCard).
+// The button has no aria-label (29 Nov 2026, WCAG 2.5.3): its printed name and
+// line are its name, so what is read out is what is seen.
 export function LeagueStartRow({ onStart }) {
   const t = useT();
   const start = (e) => { e?.stopPropagation(); onStart?.(); };
   return (
     <div className="todays-seven-secondary mp-row" role="group" aria-label={t("home.league.title")}>
-      <button type="button" className="mp-row-open" onClick={start} aria-label={t("home.league.startAria")}>
+      <button type="button" className="mp-row-open" onClick={start}>
         <span className="t7s-icon" aria-hidden="true" style={{ background: "rgba(255,170,0,0.10)", borderColor: "rgba(255,170,0,0.32)", color: "var(--gold)" }}><Trophy size={21} strokeWidth={2} /></span>
         <span className="t7s-body">
           <span className="t7s-title"><span className="t7s-name">{t("home.league.title")}</span></span>

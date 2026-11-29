@@ -62,8 +62,9 @@ export default {
   'home.today.label': 'Retos de hoy',
   'home.today.allDone': '{total}/{total} hechos',
   'home.today.progress': '{done}/{total} hoy',
-  'home.today.allDoneAria': 'Los {total} retos de hoy, hechos. Abrir Historial',
-  'home.today.progressAria': '{done} de {total} retos jugados hoy. Abrir Historial',
+  // The day line's spoken name starts with its printed words (29 Nov 2026). Not yet read by a native reviewer.
+  'home.today.allDoneAria': '{total}/{total} hechos, abrir Historial',
+  'home.today.progressAria': '{done}/{total} hoy, abrir Historial',
   'home.row.no': 'N.º {n}',
   'home.row.review': 'Revisar',
   'home.row.continue': 'Seguir',
@@ -78,27 +79,21 @@ export default {
   // Numbers before "preguntas" are spelt out: scripts/audit-no-question-count.mjs
   // bans a digit before the non-English noun (it cannot tell format from inventory).
   'home.daily7.sub': 'Siete preguntas · ~3 min',
-  'home.daily7.ariaPlay': 'Jugar al Daily 7',
   'home.daily7.inProgress': 'En juego · {n} de 7',
-  'home.daily7.ariaOpen': 'Daily 7 de hoy: {n} de 7 respondidas. Seguir',
   'home.daily7.ariaDone': 'Daily 7 completado: {score} de 7',
   'home.trail.sub': '¿Qué jugador es?',
   'home.trail.doneSub': 'Hecho · el jugador de hoy',
   'home.top10.sub': 'Nombra los diez · 3 vidas',
   'home.top10.found': '{n} de 10 encontrados',
   'home.top10.ariaDone': 'Top 10 de hoy: hecho, {n} de 10. Revisar',
-  'home.top10.ariaOpen': 'Top 10 de hoy: {n} de 10 encontrados. Seguir',
   'home.mystery.sub': 'Adivina con pistas',
   'home.mystery.doneSub': 'Hecho por hoy',
   'home.mystery.guessesIn_one': '{count} intento · sigue buscando',
   'home.mystery.guessesIn_other': '{count} intentos · sigue buscando',
-  'home.mystery.ariaOpen_one': 'Mystery Player de hoy: {count} intento. Seguir',
-  'home.mystery.ariaOpen_other': 'Mystery Player de hoy: {count} intentos. Seguir',
   // Shorter than "de hoy": at 320 px the title shares its line with the countdown.
   'home.done.titleFour': 'Los cuatro, listos',
   'home.done.title': 'Los {n}, listos',
   'home.done.next': 'Más en {time}',
-  'home.mp.openAria': 'Abrir la pestaña Multijugador',
   'home.mp.sub': 'En vivo contra tus amigos',
   'home.mp.invite': 'Invitar',
   'home.mp.inviteAria': 'Crear una sala e invitar a amigos',
@@ -109,7 +104,6 @@ export default {
   'home.league.title': 'Liga de amigos',
   'home.league.sub': 'Los 4 retos diarios · toda la semana',
   'home.league.start': 'Crear',
-  'home.league.startAria': 'Crear una liga con tus amigos',
   'home.rail.label': 'Tus estadísticas',
   'home.rail.anonName': 'Jugador de Ball IQ',
   // "Media": the word for a FIFA card's OVERALL in Spanish.
@@ -138,15 +132,12 @@ export default {
   'home.finder.all_other': 'Los {count} clubes →',
   'home.quiz.title': 'Quiz',
   'home.quiz.sub': 'Diez preguntas · liga o época',
-  'home.quiz.aria': 'Quiz: diez preguntas de cualquier liga, época o tema',
   'home.moreModes': 'Más modos',
   'home.draft.sub': 'Arma tu once · temporadas reales',
-  'home.draft.aria': 'Jugar al Draft: arma un once con temporadas reales',
   // Just "Listas": beside the NUEVO label anything longer (even "Los Top 10")
   // wraps at 320 px. The sub-line and the aria name the Top 10.
   'home.top10lists.title': 'Listas',
   'home.top10lists.sub': 'Tu club · los Top 10 pasados',
-  'home.top10lists.aria': 'Los Top 10: los de tu club y todos los pasados',
   'home.ballpark.sub': 'Tres números · un intento cada uno', // 29 Nov 2026: not yet read by a native reviewer
   'home.ballpark.tag': 'VISTA PREVIA',
   // Tile names are one ellipsised line: "Supervivencia" clipped at 320 px.
@@ -1538,7 +1529,6 @@ export default {
   'lg.yourName': 'Tu nombre en la clasificación',
   'lg.joining': 'Uniéndote…',
   'lg.join': 'Unirme a la liga',
-  'lg.cardAria': '{name}: {line}. Abrir la clasificación',
   'lg.more_one': '+{n} liga más',
   'lg.more_other': '+{n} ligas más',
   // Pestaña Multijugador
@@ -2417,7 +2407,6 @@ export default {
   'dd.keepIt': 'Guárdalo con una cuenta gratis',
   // Ballpark as a daily, preview builds only (29 Nov 2026). Not yet read by a native reviewer.
   'home.ballpark.open': '{n} de 3 respondidos',
-  'home.ballpark.ariaOpen': 'Ballpark de hoy: {n} de 3 respondidos, continuar',
   'dd.hook.ballpark': 'Tres números · un intento cada uno',
   'hi.bp': 'Ballpark: {n} de 3',
   'hi.bpDone': 'Ballpark: hecho',

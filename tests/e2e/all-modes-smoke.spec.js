@@ -136,7 +136,9 @@ test('Multiplayer Online entry (guest → auth prompt, no crash)', async ({ page
   await page.goto('/play?tab=home');
   await page.waitForLoadState('networkidle');
   await page.waitForTimeout(500);
-  await page.getByRole('button', { name: 'Open the Multiplayer tab' }).first().click();
+  // 29 Nov 2026: the row is named by its printed words ("Play online / Live
+  // against your mates"), as a person finds it; its old aria-label is gone.
+  await page.getByRole('button', { name: /^Play online\b/ }).first().click();
   await page.waitForTimeout(1500);
   await expectNoCrash(page, errs, 'Multiplayer Online');
 });

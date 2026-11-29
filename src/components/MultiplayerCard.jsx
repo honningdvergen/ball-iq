@@ -22,6 +22,9 @@ import { rowLine } from "../lib/rowLine.jsx";
 // this row and the whole row opens the Multiplayer tab, where creating a room
 // is the first button. The cost, known when it was drawn: inviting from Home is
 // one tap deeper.
+// The button has no aria-label (29 Nov 2026, WCAG 2.5.3): "Play online / Live
+// against your mates" is its name, as Pass and play's lines are its own. The
+// label it had ("Open the Multiplayer tab") was words nobody sees.
 export const MultiplayerCard = React.memo(function MultiplayerCardImpl({ onOpen }) {
   const t = useT();
   const handleOpen = useCallback((e) => {
@@ -31,7 +34,7 @@ export const MultiplayerCard = React.memo(function MultiplayerCardImpl({ onOpen 
 
   return (
     <div className="todays-seven-secondary mp-row" role="group" aria-label={t("home.mp.title")}>
-      <button type="button" className="mp-row-open" onClick={handleOpen} aria-label={t("home.mp.openAria")}>
+      <button type="button" className="mp-row-open" onClick={handleOpen}>
         <span className="t7s-icon" aria-hidden="true"><Globe size={22} strokeWidth={2} /></span>
         <span className="t7s-body">
           {/* ONE NAME (Alex, 2026-09-09: "should we call it online or

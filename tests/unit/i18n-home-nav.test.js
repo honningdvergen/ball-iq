@@ -48,6 +48,14 @@
 // test, 9 of 21 entries were byte-identical ("multiplayer card" among them this time), and each of
 // the twelve equals its old entry with exactly those edits made to it by rule, compared byte for
 // byte; run on the nine others the rules change nothing.
+// INTENDED CHANGE, 29 Nov 2026 (Home's spoken names, WCAG 2.5.3; axe label-content-name-mismatch):
+// a Home row's button carries no aria-label, so its printed words are its name, and the day line's
+// label starts with what it prints ("0/4 today, open History", "4/4 done, open History"). 13 of 21
+// entries moved (the twelve Home states and "multiplayer card"). The new render was dumped with a
+// temporary copy of this test; the golden was first proven to re-serialise byte for byte; each of
+// the 21 old entries, rewritten by one rule (drop aria-label from every <button> whose class holds
+// todays-seven-secondary or mp-row-open, and rewrite the day line's two labels as above), equals its
+// new render byte for byte, and on the other eight the rule changes nothing. Only the 13 were written.
 import { describe, it, expect, beforeAll, afterAll, beforeEach } from 'vitest';
 import { vi } from 'vitest';
 import { readFileSync } from 'node:fs';
@@ -158,8 +166,8 @@ const STEP2_EN = {
   'home.today.label': "Today's puzzles",
   'home.today.allDone': "{total}/{total} done",
   'home.today.progress': "{done}/{total} today",
-  'home.today.allDoneAria': "All {total} of today's puzzles done — open History",
-  'home.today.progressAria': "{done} of {total} puzzles played today — open History",
+  'home.today.allDoneAria': "{total}/{total} done, open History",
+  'home.today.progressAria': "{done}/{total} today, open History",
   'home.row.no': "No. {n}",
   'home.row.review': "Review",
   'home.row.continue': "Continue",
@@ -172,33 +180,26 @@ const STEP2_EN = {
   'home.footle.inProgress': "In progress · {n} of 6",
   'home.footle.start': "Start here · six guesses",
   'home.daily7.sub': "7 questions · ~3 min",
-  'home.daily7.ariaPlay': "Play Daily 7",
   'home.daily7.inProgress': "In progress · {n} of 7",
-  'home.daily7.ariaOpen': "Today's Daily 7: {n} of 7 answered — continue",
   'home.daily7.ariaDone': "Daily 7 complete: {score} out of 7",
   'home.trail.sub': "Whose career is this?",
   'home.trail.doneSub': "Done · today's player",
   'home.top10.sub': "Name all ten · 3 lives",
   'home.top10.found': "{n} of 10 found",
   'home.top10.ariaDone': "Today's Top 10: done, {n} out of 10 — review",
-  'home.top10.ariaOpen': "Today's Top 10: {n} of 10 found — continue",
   'home.mystery.sub': "Guess who from clues",
   'home.mystery.doneSub': "Done · guess who",
   'home.mystery.guessesIn_one': "{count} guess in · keep hunting",
   'home.mystery.guessesIn_other': "{count} guesses in · keep hunting",
-  'home.mystery.ariaOpen_one': "Today's Mystery Player: {count} guess in — continue",
-  'home.mystery.ariaOpen_other': "Today's Mystery Player: {count} guesses in — continue",
   'home.done.titleFour': "Today’s four, done",
   'home.done.title': "Today’s {n}, done",
   'home.done.next': "New in {time}",
-  'home.mp.openAria': "Open the Multiplayer tab",
   'home.mp.sub': "Live against your mates",
   'home.mp.invite': "Invite",
   'home.mp.inviteAria': "Create a room and invite friends",
   'home.league.title': "Mates’ league",
   'home.league.sub': "The four dailies · scored all week",
   'home.league.start': "Start",
-  'home.league.startAria': "Start a league with your mates",
   'home.rail.label': "Your stats",
   'home.rail.anonName': "Ball IQ Player",
   'home.rail.overall': "OVERALL",
@@ -226,13 +227,10 @@ const STEP2_EN = {
   'home.finder.all_other': "All {count} clubs →",
   'home.quiz.title': "Quiz",
   'home.quiz.sub': "10 questions · any league or era",
-  'home.quiz.aria': "Quiz: ten questions on any league, era or theme",
   'home.moreModes': "More modes",
   'home.draft.sub': "Build an XI · real seasons",
-  'home.draft.aria': "Play the Draft: build an eleven out of real seasons",
   'home.top10lists.title': "Top 10 lists",
   'home.top10lists.sub': "Club lists · every past daily",
-  'home.top10lists.aria': "Top 10 lists: your club's lists and every past daily",
   // Ballpark's row on Home, drawn in a test build only (lib/ballparkPreview.js, 24 Nov 2026).
   // 29 Nov 2026: the row's line when today's day is not played, as the Ballpark daily brief words it
   // (its other states are home.row.doneScore and home.ballpark.open, tests/unit/ballpark-daily.test.js).
@@ -333,14 +331,15 @@ describe('Spanish (biq_lang=es)', () => {
     const guest = html(now['home: guest, nothing played, Top 10 day (Mystery as a side row)']);
     expect(guest).toContain('aria-label="Retos de hoy"');
     expect(guest).toContain('>0/4 hoy<');
-    expect(guest).toContain('aria-label="0 de 4 retos jugados hoy. Abrir Historial"');
+    expect(guest).toContain('aria-label="0/4 hoy, abrir Historial"');
     expect(guest).toContain('<span class="t7s-sub"><span class="t7s-p">Apellido de futbolista</span></span>');
     expect(guest).toContain('<span class="t7s-title"><span class="t7s-name">Footle</span><span class="t7s-no">N.º 150</span></span>');
     // A line of two pieces: the separator rides with the second, which is the one that gives way.
     expect(guest).toContain('<span class="t7s-sub"><span class="t7s-p">Siete preguntas</span><span class="t7s-p"> · ~3 min</span></span>');
     expect(guest).toContain('<span class="t7s-no">N.º 150</span>');
     expect(guest).toContain('<span class="t7s-cta">Jugar</span>');
-    expect(guest).toContain('aria-label="Jugar al Footle de hoy"');
+    // 29 Nov 2026: no row carries an aria-label; its printed words name it.
+    expect(guest).not.toContain('aria-label="Jugar al Footle de hoy"');
     expect(guest).toContain('<div class="home-section-title">Busca un quiz</div>');
     expect(guest).toContain('placeholder="Busca tu club…"');
     const busy = html(now['home: everything in progress (Footle 3 of 6, Top 10 open, Mystery side row 1 guess)']);
