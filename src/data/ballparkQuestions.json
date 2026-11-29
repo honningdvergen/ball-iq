@@ -51,9 +51,19 @@
    "wenger-arsenal-games"
   ],
   [
+   "zoff-italy-minutes",
+   "wc18-volunteer-applicants",
+   "intl-transfer-fees-2024"
+  ],
+  [
    "liverpool-1819-points",
    "sinclair-intl-goals",
    "real-madrid-revenue-2324"
+  ],
+  [
+   "pl-trophy-kg",
+   "wwc19-final-crowd",
+   "higuain-juventus-fee"
   ],
   [
    "penalty-area-depth-m",
@@ -61,9 +71,19 @@
    "weuro22-final-crowd"
   ],
   [
+   "fifa-club-benefits-per-day",
+   "wc86-final-crowd",
+   "weuro25-winner-max-prize"
+  ],
+  [
    "lewandowski-bundesliga-season",
    "giggs-utd-apps",
    "pl-goals-9293"
+  ],
+  [
+   "wc18-volunteers",
+   "rush-liverpool-fee",
+   "wwc23-prize-money"
   ],
   [
    "nuremberg-yellow-cards",
@@ -71,9 +91,19 @@
    "wwc23-attendance"
   ],
   [
+   "weuro22-opening-crowd",
+   "messi-napkin-auction",
+   "bellingham-dortmund-fixed-fee"
+  ],
+  [
    "centre-circle-radius-m",
    "henry-arsenal-goals",
    "euro24-prize-money"
+  ],
+  [
+   "wwc15-quarter-final-crowd",
+   "ucl-2425-draw-bonus",
+   "wc2010-attendance"
   ],
   [
    "haaland-2223-goals",
@@ -81,9 +111,19 @@
    "spurs-arsenal-wembley-crowd"
   ],
   [
+   "coleman-everton-fee",
+   "atlanta-2018-home-total",
+   "felix-atletico-fee"
+  ],
+  [
    "klose-wc-goals",
    "juventus-1314-points",
    "cwc25-prize-pot"
+  ],
+  [
+   "arsenal-united-wsl-crowd",
+   "michigan-2014-crowd",
+   "fifa-club-benefits-2022-total"
   ],
   [
    "ball-circumference-max-cm",
@@ -91,9 +131,19 @@
    "wwc99-final-crowd"
   ],
   [
+   "sunderland-bradford-crowd",
+   "wwc23-champion-player-prize",
+   "enzo-chelsea-fee"
+  ],
+  [
    "goal-area-depth-m",
    "wc22-goals",
    "ramos-spain-caps"
+  ],
+  [
+   "women-pro-transfers-2024",
+   "charlotte-first-home-crowd",
+   "weuro25-prize-money"
   ],
   [
    "messi-2012-goals",
@@ -101,14 +151,29 @@
    "intl-pitch-max-length-m"
   ],
   [
+   "madagascar-own-goals",
+   "atletico-barcelona-women-crowd",
+   "wwc15-attendance"
+  ],
+  [
    "chelsea-home-unbeaten-run",
    "muller-bundesliga-goals",
    "wembley-arch-m"
   ],
   [
+   "intl-transfers-2024",
+   "wwc95-attendance",
+   "maradona-shirt-auction"
+  ],
+  [
    "ball-max-pressure-atm",
    "wambach-intl-goals",
    "messi-barca-apps"
+  ],
+  [
+   "wwc23-group-stage-player-prize",
+   "wcl-final-2024-crowd",
+   "schmeichel-united-fee"
   ],
   [
    "leverkusen-unbeaten-run",
@@ -919,6 +984,453 @@
     "name": "UEFA",
     "url": "https://www.uefa.com/uefaeuro/history/news/028f-1b576b28f7fa-cee972075ef0-1000--euro-2024-in-numbers/"
    }
+  },
+  {
+   "id": "zoff-italy-minutes",
+   "q": "How many minutes in a row did Dino Zoff go without conceding a goal for Italy between 1972 and 1974?",
+   "answer": 1142,
+   "unit": "minutes",
+   "how": "He was Italy's goalkeeper throughout, and UEFA calls it a world record.",
+   "source": {
+    "name": "FIGC",
+    "url": "https://www.figc.it/en/fans/news/best-birthday-wishes-to-dino-zoff-and-antonio-candreva/"
+   }
+  },
+  {
+   "id": "wc18-volunteer-applicants",
+   "q": "According to FIFA, how many people applied to be a volunteer at the 2018 World Cup in Russia?",
+   "answer": 176870,
+   "unit": "people",
+   "how": "About ten people applied for every place that was going.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/en/news/volunteering-at-the-fifa-world-cup-a-unique-experience"
+   }
+  },
+  {
+   "id": "intl-transfer-fees-2024",
+   "q": "According to FIFA's Global Transfer Report 2024, how much did clubs spend on international transfer fees in men's professional football in 2024, in US dollars?",
+   "answer": 8590000000,
+   "unit": "dollars",
+   "how": "It counts only fees paid between clubs in different countries, so deals inside one country are not in it.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/legal/news/international-transfers-reach-historic-high-in-2024"
+   },
+   "prefix": "$"
+  },
+  {
+   "id": "pl-trophy-kg",
+   "q": "How heavy is the Premier League trophy, base included, in kilograms?",
+   "answer": 25.4,
+   "unit": "kg",
+   "how": "It stands just over a metre tall, and the engraved base accounts for well over half of the weight.",
+   "source": {
+    "name": "Premier League",
+    "url": "https://www.premierleague.com/en/news/1608983"
+   }
+  },
+  {
+   "id": "wwc19-final-crowd",
+   "q": "How many people watched the United States beat the Netherlands in the 2019 Women's World Cup final in Lyon?",
+   "answer": 57900,
+   "unit": "people",
+   "how": "A capacity crowd at Lyon's club ground, which is a good deal smaller than the national stadium in Paris.",
+   "source": {
+    "name": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/48897032"
+   }
+  },
+  {
+   "id": "higuain-juventus-fee",
+   "q": "Juventus signed Gonzalo Higuaín from Napoli in July 2016 by meeting his buy-out clause. How much did Juventus say they paid, in euros?",
+   "answer": 90000000,
+   "unit": "euros",
+   "how": "He had just scored 36 league goals in a season, and until then no fee between two clubs in the same country had been as high.",
+   "source": {
+    "name": "Juventus",
+    "url": "https://www.juventus.com/en/news/articles/higuain-joins-juventus"
+   },
+   "prefix": "€"
+  },
+  {
+   "id": "fifa-club-benefits-per-day",
+   "q": "After the 2022 World Cup, FIFA paid clubs a fixed amount for every day one of their players spent at the tournament. How much per player per day, in US dollars?",
+   "answer": 10950,
+   "unit": "dollars",
+   "how": "837 players were away for three or four weeks each, and together their clubs were owed a nine-figure sum.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/advancing-football/fifa-club-benefit-programme/fifa-club-benefit-programme-faq"
+   },
+   "prefix": "$"
+  },
+  {
+   "id": "wc86-final-crowd",
+   "q": "How many spectators watched Argentina beat West Germany in the 1986 World Cup final at the Estadio Azteca in Mexico City?",
+   "answer": 114600,
+   "unit": "people",
+   "how": "The Azteca was then one of the biggest football grounds on earth, and it was full.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/484076-largest-attendance-at-a-fifa-world-cup-final"
+   }
+  },
+  {
+   "id": "weuro25-winner-max-prize",
+   "q": "What was the most prize money the winners of Women's Euro 2025 could earn from UEFA, if they also won all three of their group games, in euros?",
+   "answer": 5100000,
+   "unit": "euros",
+   "how": "A 1.8 million fee for qualifying, then a bonus for each group win and a bigger one for each knockout round.",
+   "source": {
+    "name": "FIFPRO",
+    "url": "https://www.fifpro.org/en/articles/2024/12/players-to-receive-record-breaking-uefa-women-s-euro-prize-money"
+   },
+   "prefix": "€"
+  },
+  {
+   "id": "wc18-volunteers",
+   "q": "According to FIFA, how many Local Organising Committee volunteers worked at the 2018 World Cup in Russia?",
+   "answer": 17040,
+   "unit": "volunteers",
+   "how": "Russia used twelve stadiums in eleven host cities, and these volunteers worked for the organisers across all of them.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/en/news/volunteering-at-the-fifa-world-cup-a-unique-experience"
+   }
+  },
+  {
+   "id": "rush-liverpool-fee",
+   "q": "How much did Liverpool pay Chester for the teenage striker Ian Rush in 1980, in pounds?",
+   "answer": 300000,
+   "unit": "pounds",
+   "how": "At the time it was the highest fee ever paid for a teenager.",
+   "source": {
+    "name": "Liverpool FC",
+    "url": "https://www.liverpoolfc.com/info/ian-rush"
+   },
+   "prefix": "£"
+  },
+  {
+   "id": "wwc23-prize-money",
+   "q": "How much performance-based prize money did FIFA share among the 32 teams at the 2023 Women's World Cup, in US dollars?",
+   "answer": 110000000,
+   "unit": "dollars",
+   "how": "A quarter of what the 32 men's teams had shared in Qatar eight months earlier.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/organisation/news/fifa-dfb-discuss-need-to-protect-and-enhance-commercial-value-of-womens-football"
+   },
+   "prefix": "$"
+  },
+  {
+   "id": "weuro22-opening-crowd",
+   "q": "How many people watched England beat Austria at Old Trafford in the opening match of Women's Euro 2022?",
+   "answer": 68871,
+   "unit": "people",
+   "how": "Old Trafford is the biggest club ground in England, and it was not far short of full.",
+   "source": {
+    "name": "BBC Sport",
+    "url": "https://www.bbc.com/sport/football/61970367"
+   }
+  },
+  {
+   "id": "messi-napkin-auction",
+   "q": "The paper napkin on which Barcelona first promised to sign a 13-year-old Lionel Messi was sold by Bonhams in May 2024. How much did it fetch with the buyer's premium, in pounds?",
+   "answer": 762400,
+   "unit": "pounds",
+   "how": "Bidding opened at 300,000 pounds and the price went on to more than double.",
+   "source": {
+    "name": "Bonhams",
+    "url": "https://www.bonhams.com/auction/30164/the-famous-napkin/"
+   },
+   "prefix": "£"
+  },
+  {
+   "id": "bellingham-dortmund-fixed-fee",
+   "q": "Borussia Dortmund told the stock exchange in June 2023 what fixed fee Real Madrid would pay for Jude Bellingham, before any add-ons. How much was it, in euros?",
+   "answer": 103000000,
+   "unit": "euros",
+   "how": "Dortmund had paid Birmingham City 25 million pounds for him three years earlier, and sold him for about three and a half times that.",
+   "source": {
+    "name": "BBC Sport",
+    "url": "https://www.bbc.com/sport/football/65836734"
+   },
+   "prefix": "€"
+  },
+  {
+   "id": "wwc15-quarter-final-crowd",
+   "q": "How many people watched the hosts Canada lose to England in the quarter-final of the 2015 Women's World Cup at BC Place in Vancouver?",
+   "answer": 54027,
+   "unit": "people",
+   "how": "BC Place in Vancouver also hosted the final of that tournament.",
+   "source": {
+    "name": "Canada Soccer",
+    "url": "https://news.canadasoccer.com/a-year-in-soccer-canadians-set-attendance-milestones-in-2015"
+   }
+  },
+  {
+   "id": "ucl-2425-draw-bonus",
+   "q": "According to UEFA, how much was a club paid for each draw in the league phase of the 2024-25 Champions League, in euros?",
+   "answer": 700000,
+   "unit": "euros",
+   "how": "A win paid three times as much, the same ratio as the points.",
+   "source": {
+    "name": "UEFA Financial Report 2024/25",
+    "url": "https://editorial.uefa.com/resources/02a1-1fcc539a26d9-78ac6793e755-1000/20260113_enclosure_04_financial_report_2024-25_en.pdf"
+   },
+   "prefix": "€"
+  },
+  {
+   "id": "wc2010-attendance",
+   "q": "How many spectators in total attended the 64 matches of the 2010 World Cup in South Africa?",
+   "answer": 3178856,
+   "unit": "people",
+   "how": "64 matches averaging a little under 50,000.",
+   "source": {
+    "name": "Sports Business Journal",
+    "url": "https://www.sportsbusinessjournal.com/Daily/Issues/2010/07/13/The-Back-Of-The-Book/South-Africa-Draws-32-Million-For-Third-Best-World-Cup-Total/"
+   }
+  },
+  {
+   "id": "coleman-everton-fee",
+   "q": "How much did Everton pay Sligo Rovers for the full-back Séamus Coleman in January 2009, in pounds?",
+   "answer": 60000,
+   "unit": "pounds",
+   "how": "A 20-year-old from the League of Ireland, who went on to play more than 400 games for Everton.",
+   "source": {
+    "name": "Premier League",
+    "url": "https://www.premierleague.com/news/662290"
+   },
+   "prefix": "£"
+  },
+  {
+   "id": "atlanta-2018-home-total",
+   "q": "Atlanta United drew huge crowds in 2018, only their second season. How many people in total attended their 17 home games in the MLS regular season?",
+   "answer": 901033,
+   "unit": "people",
+   "how": "17 games averaging about 53,000.",
+   "source": {
+    "name": "MLSsoccer.com",
+    "url": "https://www.mlssoccer.com/news/atlanta-united-set-mls-season-record-home-attendance"
+   }
+  },
+  {
+   "id": "felix-atletico-fee",
+   "q": "Benfica told the Portuguese market regulator in July 2019 how much Atlético Madrid had agreed to pay for João Félix. How much, in euros?",
+   "answer": 126000000,
+   "unit": "euros",
+   "how": "He was 19 with one full season behind him, and it was the biggest sale Portuguese football had ever seen.",
+   "source": {
+    "name": "Lusa via 24 Notícias",
+    "url": "https://24noticias.sapo.pt/desporto/artigos/oficial-benfica-confirma-proposta-de-126-milhoes-por-joao-felix"
+   },
+   "prefix": "€"
+  },
+  {
+   "id": "arsenal-united-wsl-crowd",
+   "q": "How many people watched Arsenal beat Manchester United in the Women's Super League at the Emirates Stadium in February 2024?",
+   "answer": 60160,
+   "unit": "people",
+   "how": "Arsenal's women were playing at the men's ground, one of the biggest club stadiums in England, and it was close to full.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/718202-highest-attendance-at-a-fa-womens-super-league-match"
+   }
+  },
+  {
+   "id": "michigan-2014-crowd",
+   "q": "How many people watched Manchester United play Real Madrid in a pre-season friendly at Michigan Stadium in August 2014?",
+   "answer": 109318,
+   "unit": "people",
+   "how": "The Big House is a college American football ground, one of the largest stadiums in the world, and it was full.",
+   "source": {
+    "name": "BBC Sport",
+    "url": "https://www.bbc.com/sport/football/28627701"
+   }
+  },
+  {
+   "id": "fifa-club-benefits-2022-total",
+   "q": "FIFA shares World Cup money with the clubs whose players take part. How much did its Club Benefits Programme pay out for the 2022 World Cup in Qatar, in US dollars?",
+   "answer": 209000000,
+   "unit": "dollars",
+   "how": "440 clubs shared it, at a little under half a million dollars each on average.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/advancing-football/fifa-club-benefit-programme/fifa-club-benefit-programme-faq"
+   },
+   "prefix": "$"
+  },
+  {
+   "id": "sunderland-bradford-crowd",
+   "q": "How many people watched Sunderland beat Bradford City at the Stadium of Light on Boxing Day 2018, in League One, the third tier of English football?",
+   "answer": 46039,
+   "unit": "people",
+   "how": "Only Liverpool and Manchester United drew bigger crowds anywhere in England that day, Premier League included.",
+   "source": {
+    "name": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/48206875"
+   }
+  },
+  {
+   "id": "wwc23-champion-player-prize",
+   "q": "At the 2023 Women's World Cup, FIFA earmarked prize money for every player. How much was allocated to each of the 23 players in the winning squad, in US dollars?",
+   "answer": 270000,
+   "unit": "dollars",
+   "how": "FIFA put the average paid woman footballer's salary at about 14,000 dollars a year, and this was nearly twenty years of it.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/tournaments/womens/womensworldcup/australia-new-zealand2023/media-releases/new-payment-model-guarantees-support-for-every-fifa-womens-world-cup-2023-tm"
+   },
+   "prefix": "$"
+  },
+  {
+   "id": "enzo-chelsea-fee",
+   "q": "Benfica told the Portuguese market regulator in February 2023 how much Chelsea had agreed to pay for Enzo Fernández. How much, in euros?",
+   "answer": 121000000,
+   "unit": "euros",
+   "how": "Benfica had bought him from River Plate only half a year earlier, and he had just been named best young player at the World Cup Argentina won.",
+   "source": {
+    "name": "BBC Sport",
+    "url": "https://www.bbc.com/sport/football/64463077"
+   },
+   "prefix": "€"
+  },
+  {
+   "id": "women-pro-transfers-2024",
+   "q": "According to FIFA's Global Transfer Report 2024, how many international transfers of professional women players were completed in 2024?",
+   "answer": 2284,
+   "unit": "transfers",
+   "how": "It had grown by more than a fifth every year for six years, and was still about a tenth of the men's professional figure.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/legal/news/international-transfers-reach-historic-high-in-2024"
+   }
+  },
+  {
+   "id": "charlotte-first-home-crowd",
+   "q": "Charlotte FC played their first ever home match in Major League Soccer against LA Galaxy in March 2022, in an American football stadium. How many people came?",
+   "answer": 74479,
+   "unit": "people",
+   "how": "They played at the home of the NFL's Carolina Panthers and set out to beat the league's biggest ever crowd.",
+   "source": {
+    "name": "MLSsoccer.com",
+    "url": "https://www.mlssoccer.com/news/charlotte-fc-set-mls-single-game-attendance-record"
+   }
+  },
+  {
+   "id": "weuro25-prize-money",
+   "q": "How much prize money did UEFA put up for the 16 teams at Women's Euro 2025, in euros?",
+   "answer": 41000000,
+   "unit": "euros",
+   "how": "Every team got 1.8 million just for qualifying, and those fees made up 70 per cent of the pot.",
+   "source": {
+    "name": "FIFPRO",
+    "url": "https://www.fifpro.org/en/articles/2024/12/players-to-receive-record-breaking-uefa-women-s-euro-prize-money"
+   },
+   "prefix": "€"
+  },
+  {
+   "id": "madagascar-own-goals",
+   "q": "In October 2002 the Madagascan club Stade Olympique de l'Emyrne deliberately scored own goals in protest at refereeing in the final game of the national championship. How many did they put into their own net in the 90 minutes?",
+   "answer": 149,
+   "unit": "own goals",
+   "how": "Their opponents, AS Adema, had just won the league and simply stood and watched.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/110280-most-own-goals-scored-in-a-football-soccer-match-by-a-team"
+   }
+  },
+  {
+   "id": "atletico-barcelona-women-crowd",
+   "q": "How many people watched Atlético Madrid play Barcelona in the Spanish women's league at the Wanda Metropolitano in March 2019?",
+   "answer": 60739,
+   "unit": "people",
+   "how": "It beat the best crowd on record for a women's club match, which had stood since Boxing Day 1920.",
+   "source": {
+    "name": "BBC Sport",
+    "url": "https://www.bbc.com/sport/football/47602885"
+   }
+  },
+  {
+   "id": "wwc15-attendance",
+   "q": "How many spectators in total attended the 52 matches of the 2015 Women's World Cup in Canada?",
+   "answer": 1353506,
+   "unit": "people",
+   "how": "52 matches averaging about 26,000.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/tournaments/womens/womensworldcup/france2019/news/the-1999-gamble-that-paid-off"
+   }
+  },
+  {
+   "id": "intl-transfers-2024",
+   "q": "According to FIFA's Global Transfer Report 2024, how many international transfers were completed worldwide in 2024, counting men and women, professionals and amateurs?",
+   "answer": 78742,
+   "unit": "transfers",
+   "how": "FIFA has 211 member associations, so that is a few hundred players crossing a border for each one.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/legal/news/international-transfers-reach-historic-high-in-2024"
+   }
+  },
+  {
+   "id": "wwc95-attendance",
+   "q": "How many spectators in total attended the 26 matches of the 1995 Women's World Cup in Sweden?",
+   "answer": 112213,
+   "unit": "people",
+   "how": "26 matches in small Swedish grounds, averaging a little over 4,000.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/tournaments/womens/womensworldcup/france2019/news/the-1999-gamble-that-paid-off"
+   }
+  },
+  {
+   "id": "maradona-shirt-auction",
+   "q": "The shirt Diego Maradona wore against England at the 1986 World Cup was sold at Sotheby's in London in May 2022. How much did it fetch, in pounds?",
+   "answer": 7142500,
+   "unit": "pounds",
+   "how": "Maradona scored both of his famous goals in that match, the 'Hand of God' and the 'Goal of the Century'.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/most-expensive-football-shirt-sold-at-auction"
+   },
+   "prefix": "£"
+  },
+  {
+   "id": "wwc23-group-stage-player-prize",
+   "q": "At the 2023 Women's World Cup, FIFA earmarked prize money for every player. How much was allocated to each player whose team went out in the group stage, in US dollars?",
+   "answer": 30000,
+   "unit": "dollars",
+   "how": "It was more than twice what the average paid woman footballer earned in a year, in FIFA's own 2022 benchmarking survey.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/tournaments/womens/womensworldcup/australia-new-zealand2023/media-releases/new-payment-model-guarantees-support-for-every-fifa-womens-world-cup-2023-tm"
+   },
+   "prefix": "$"
+  },
+  {
+   "id": "wcl-final-2024-crowd",
+   "q": "How many people watched Barcelona beat Lyon in the Women's Champions League final at San Mamés in Bilbao in May 2024?",
+   "answer": 50827,
+   "unit": "people",
+   "how": "San Mamés is Athletic Club's home, and around four in five of the crowd had come to support Barcelona.",
+   "source": {
+    "name": "BBC Sport",
+    "url": "https://www.bbc.com/sport/football/live/cz9951m47l7t"
+   }
+  },
+  {
+   "id": "schmeichel-united-fee",
+   "q": "How much did Manchester United pay Brøndby for the goalkeeper Peter Schmeichel in August 1991, in pounds?",
+   "answer": 505000,
+   "unit": "pounds",
+   "how": "He was 27 and little known outside Denmark, and Sir Alex Ferguson is said to have called it the buy of the century.",
+   "source": {
+    "name": "Sports Illustrated",
+    "url": "https://www.si.com/soccer/2019/08/06/peter-schmeichel-great-dane-who-redefined-modern-goalkeeping"
+   },
+   "prefix": "£"
   }
  ]
 }
