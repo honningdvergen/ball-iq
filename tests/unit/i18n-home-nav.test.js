@@ -56,6 +56,12 @@
 // the 21 old entries, rewritten by one rule (drop aria-label from every <button> whose class holds
 // todays-seven-secondary or mp-row-open, and rewrite the day line's two labels as above), equals its
 // new render byte for byte, and on the other eight the rule changes nothing. Only the 13 were written.
+// INTENDED CHANGE, 29 Nov 2026, second (Home's club chips, axe color-contrast): the Arsenal chip's
+// disc is painted #ee0107, not #EF0107, so "ARS" in white reaches 4.5 to 1 (lib/colourMath.js,
+// abbrDisc; tests/unit/club-chip-contrast.test.js). The other seven chips pass and are unchanged.
+// 11 of 21 entries moved (every Home state with club packs). Same method: dumped, the golden proven
+// to re-serialise, each old entry with 'background:#EF0107;color:#fff' replaced by
+// 'background:#ee0107;color:#fff' equal to its new render byte for byte, the ten others untouched.
 import { describe, it, expect, beforeAll, afterAll, beforeEach } from 'vitest';
 import { vi } from 'vitest';
 import { readFileSync } from 'node:fs';

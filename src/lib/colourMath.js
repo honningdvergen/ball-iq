@@ -108,6 +108,46 @@ export function crestPaint(hex, min = 4.5) {
   return { bg, ink };
 }
 
+// ── A badge's disc under letters whose colour is already chosen ──────────────
+// Home's club chips and finder rows pick their letters' colour by one rule of
+// their own (HomeScreen.jsx, abbrInk) and keep it. axe measured "ARS" in white
+// on Arsenal's #EF0107 at 4.48 to 1 (29 Nov 2026), and 24 of the 157 club
+// colours were under 4.5 to 1 with the letters they get. badgeDisc() moves the
+// DISC, never the letters: towards black under white letters, towards white
+// under dark ones, by the smallest amount that reaches `min`. A colour that
+// already reaches it comes back as it is. The club's colour in the data is
+// untouched; only what is painted moves. tests/unit/club-chip-contrast.test.js
+// runs it over every club colour.
+// Home's letters rule, moved here unchanged from HomeScreen.jsx (29 Nov 2026)
+// so the test reads the same rule the chips do: the letters' colour from the
+// club colour's luminance (Real Madrid's white and Tottenham's navy cannot
+// share one text colour).
+export const abbrInk = (hex) => {
+  const m = /^#?([0-9a-f]{6})$/i.exec(String(hex || ""));
+  if (!m) return "#fff";
+  const n = parseInt(m[1], 16), r = (n >> 16) & 255, g = (n >> 8) & 255, b = n & 255;
+  return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255 > 0.62 ? "#14171A" : "#fff";
+};
+// The disc a club badge on Home is painted with: the club colour, moved only
+// as far as its letters need.
+export const abbrDisc = (hex) => {
+  const ink = abbrInk(hex);
+  return badgeDisc(hex, ink === "#fff" ? "#FFFFFF" : ink);
+};
+
+export function badgeDisc(hex, ink, min = 4.5) {
+  if (!/^#[0-9a-f]{6}$/i.test(hex || '') || !/^#[0-9a-f]{6}$/i.test(ink || '')) return hex;
+  if (contrast(hex, ink) >= min) return hex;
+  const to = lum(ink) > 0.5 ? 0 : 255;
+  // The smallest mix that reaches min: a binary search, then one step on if
+  // rounding to whole channels left it a hair under.
+  let lo = 0, hi = 1;
+  for (let i = 0; i < 24; i++) { const k = (lo + hi) / 2; if (contrast(mixHex(hex, to, k), ink) >= min) hi = k; else lo = k; }
+  let k = hi, bg = mixHex(hex, to, k);
+  while (contrast(bg, ink) < min && k < 1) { k = Math.min(1, k + 1 / 512); bg = mixHex(hex, to, k); }
+  return bg;
+}
+
 export function inkOn(hex, bg = '#13151C', min = 4.5) {
   if (!/^#[0-9a-f]{6}$/i.test(hex || '')) return hex;
   if (contrast(hex, bg) >= min) return hex;

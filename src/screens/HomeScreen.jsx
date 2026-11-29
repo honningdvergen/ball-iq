@@ -1,5 +1,5 @@
 import React from "react";
-import { swatchEdge } from '../lib/colourMath.js';
+import { swatchEdge, abbrInk, abbrDisc } from '../lib/colourMath.js';
 import { currentAvatarId } from '../lib/currentAvatar.js';
 import { CircleCheck, CircleHelp, Flame, Zap, Trophy, Shield, ClipboardList, Route, ListOrdered, Heart, UserRoundSearch, Dices, Newspaper, Settings, Pencil, Search, Target, ChevronRight } from "lucide-react";
 import { useAuth } from "../useAuth.jsx";
@@ -54,14 +54,10 @@ const hasSentChallenge = () => { try { const v = localStorage.getItem("biq_sent_
 const FEATURED_CLUB_KEYS = [
   "Arsenal", "Liverpool", "Barcelona", "Chelsea", "ManCity", "RealMadrid", "Tottenham", "ManUtd",
 ];
-// Badge text colour from the club colour's luminance: Real Madrid's white and
-// Tottenham's navy cannot share one text colour.
-const abbrInk = (hex) => {
-  const m = /^#?([0-9a-f]{6})$/i.exec(String(hex || ""));
-  if (!m) return "#fff";
-  const n = parseInt(m[1], 16), r = (n >> 16) & 255, g = (n >> 8) & 255, b = n & 255;
-  return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255 > 0.62 ? "#14171A" : "#fff";
-};
+// Badge text colour from the club colour's luminance (abbrInk), and the disc
+// under it moved only as far as those letters need to reach 4.5 to 1
+// (abbrDisc; "ARS" in white on #EF0107 was 4.48, 29 Nov 2026). Both live in
+// lib/colourMath.js, where tests/unit/club-chip-contrast.test.js reads them.
 // withStrong (a value in <strong>) and rowLine (a row's grey line as pieces that
 // keep to one line) live in lib/rowLine.jsx: the two mates rows use them too.
 
@@ -109,7 +105,7 @@ function ClubFinder({ clubPacks, clubAbbr, onPickClub, onAllClubs }) {
           {matches.length === 0 && <div className="cf-empty">{t("home.finder.empty", { q: q.trim() })} <button type="button" className="cf-link" onClick={onAllClubs}>{t("home.finder.seeAll")}</button></div>}
           {matches.map(({ key, pack }) => (
             <button key={key} type="button" role="option" className="cf-row" onMouseDown={(e) => e.preventDefault()} onClick={() => pick(key)}>
-              <span className="cf-abbr" style={{ background: pack.color || "var(--s2)", color: abbrInk(pack.color), boxShadow: swatchEdge(pack.color) || undefined }}>{clubAbbr?.[key] || pack.name.slice(0, 3).toUpperCase()}</span>
+              <span className="cf-abbr" style={{ background: pack.color ? abbrDisc(pack.color) : "var(--s2)", color: abbrInk(pack.color), boxShadow: swatchEdge(pack.color) || undefined }}>{clubAbbr?.[key] || pack.name.slice(0, 3).toUpperCase()}</span>
               <span className="cf-name">{pack.name}</span>
               <span className="cf-go">{t("home.finder.play")}</span>
             </button>
@@ -123,7 +119,7 @@ function ClubFinder({ clubPacks, clubAbbr, onPickClub, onAllClubs }) {
             {/* Club colour on the badge (Alex, 2026-09-06: "should we not add
                 color to the clubs?") — the finder sits below Today now, so the
                 reds no longer compete with the first Play. */}
-            <span className="cf-abbr" style={{ background: clubPacks[k].color || "var(--s2)", color: abbrInk(clubPacks[k].color), boxShadow: swatchEdge(clubPacks[k].color) || undefined }}>{clubAbbr?.[k] || k.slice(0, 3).toUpperCase()}</span>
+            <span className="cf-abbr" style={{ background: clubPacks[k].color ? abbrDisc(clubPacks[k].color) : "var(--s2)", color: abbrInk(clubPacks[k].color), boxShadow: swatchEdge(clubPacks[k].color) || undefined }}>{clubAbbr?.[k] || k.slice(0, 3).toUpperCase()}</span>
             <span className="cf-chip-name">{clubPacks[k].name}</span>
           </button>
         ))}
