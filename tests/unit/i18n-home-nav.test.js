@@ -234,7 +234,9 @@ const STEP2_EN = {
   'home.top10lists.sub': "Club lists · every past daily",
   'home.top10lists.aria': "Top 10 lists: your club's lists and every past daily",
   // Ballpark's row on Home, drawn in a test build only (lib/ballparkPreview.js, 24 Nov 2026).
-  'home.ballpark.sub': "Three football numbers · how close can you get?",
+  // 29 Nov 2026: the row's line when today's day is not played, as the Ballpark daily brief words it
+  // (its other states are home.row.doneScore and home.ballpark.open, tests/unit/ballpark-daily.test.js).
+  'home.ballpark.sub': "Three numbers · one guess each",
   'home.ballpark.tag': "PREVIEW",
   'home.mode.survival': "Survival",
   'home.mode.survivalDesc': "One miss, out",

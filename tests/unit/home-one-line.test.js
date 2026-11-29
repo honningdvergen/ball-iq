@@ -39,7 +39,7 @@ describe('every grey line on Home goes through it, and every name has its own bo
   it('no row prints its grey line as bare text', () => {
     for (const f of FILES) {
       const code = read(f);
-      for (const m of code.matchAll(/className="(?:t7s-sub|lg-home-line)">\{([^\n]*)/g)) expect(m[1].startsWith('rowLine(') || m[1].startsWith('r.sub}'), `${f}: ${m[0]}`).toBe(true);
+      for (const m of code.matchAll(/className="(?:t7s-sub|lg-home-line)">\{([^\n]*)/g)) expect(m[1].startsWith('rowLine(') || m[1].startsWith('r.sub}') || m[1].startsWith('ballparkRow.sub}'), `${f}: ${m[0]}`).toBe(true);
       for (const m of code.matchAll(/className="(?:t7s-title|lg-home-name)">([^\n]{0,30})/g)) expect(m[1].startsWith('<span className="t7s-name">'), `${f}: ${m[0]}`).toBe(true);
     }
   });

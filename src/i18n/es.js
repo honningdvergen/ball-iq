@@ -147,7 +147,7 @@ export default {
   'home.top10lists.title': 'Listas',
   'home.top10lists.sub': 'Tu club · los Top 10 pasados',
   'home.top10lists.aria': 'Los Top 10: los de tu club y todos los pasados',
-  'home.ballpark.sub': 'Tres números de fútbol · ¿cuánto te acercas?',
+  'home.ballpark.sub': 'Tres números · un intento cada uno', // 29 Nov 2026: not yet read by a native reviewer
   'home.ballpark.tag': 'VISTA PREVIA',
   // Tile names are one ellipsised line: "Supervivencia" clipped at 320 px.
   'home.mode.survival': 'A muerte',
@@ -2022,8 +2022,6 @@ export default {
   'bp.share': 'Compartir tu puntuación',
   'bp.copied': 'Copiado',
   'bp.tomorrow': 'Tres números nuevos a medianoche.',
-  'bp.proto': 'Prototipo: este es el día {n} de {m}.',
-  'bp.otherDay': 'Jugar el día {n}',
   'bp.none': 'Aún no hay números para hoy.',
   // Ballpark without points (28 Nov 2026). Not yet read by a native reviewer.
   'bp.band.0': 'Clavado',
@@ -2417,4 +2415,10 @@ export default {
   'dd.xpTo': '{n} para {name}',
   'dd.xpSpoken': 'Más {n} XP.',
   'dd.keepIt': 'Guárdalo con una cuenta gratis',
+  // Ballpark as a daily, preview builds only (29 Nov 2026). Not yet read by a native reviewer.
+  'home.ballpark.open': '{n} de 3 respondidos',
+  'home.ballpark.ariaOpen': 'Ballpark de hoy: {n} de 3 respondidos, continuar',
+  'dd.hook.ballpark': 'Tres números · un intento cada uno',
+  'hi.bp': 'Ballpark: {n} de 3',
+  'hi.bpDone': 'Ballpark: hecho',
 };

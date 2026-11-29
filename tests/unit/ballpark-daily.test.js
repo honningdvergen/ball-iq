@@ -1,0 +1,250 @@
+// Ballpark as a real daily, behind the preview switch (29 Nov 2026).
+//
+// Ballpark looked finished and was still a prototype on the side: a finished day sent no
+// biq:daily-completed (no streak tick, no XP, no score row), it was in no Today list, not in
+// History, Home counted four without it, and its day ended on its own screen with "Prototype:
+// this is day N of M" and day-jump buttons. Now, where BALLPARK_LIVE says so (a test build made
+// with VITE_BALLPARK_PREVIEW=1), it is the fifth daily everywhere the others are, and with the
+// switch off nothing of it exists and every count is the four it was.
+//
+// What this pins:
+//   - the one event: once a day, on the move on from the third reveal, with { game, won, count,
+//     slot } for 0, 1, 2 and 3 in the ballpark; never earlier, never for ?day=N, never off;
+//   - a day finished before (guesses only, the old save) opens finished, gets its count saved,
+//     and sends nothing: no second XP;
+//   - the XP table (10 for finishing, 10 a guess in the ballpark) and the score row's shape;
+//   - the helper: off is four dailies everywhere, on is five (the Today list's count, History's
+//     cells, Home's day line, the app's Today list and day keys);
+//   - the prototype bits are gone, and their words with them.
+import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
+import { readFileSync } from 'node:fs';
+
+const S = vi.hoisted(() => ({ live: false }));
+// The switch, turned per test: a getter, so a module that imported BALLPARK_LIVE reads it live.
+vi.mock('../../src/lib/ballparkPreview.js', () => ({ BALLPARK_PREVIEW: false, get BALLPARK_LIVE() { return S.live; } }));
+
+const React = (await import('react')).default;
+const { renderToStaticMarkup } = await import('react-dom/server');
+const { ballparkMoveOn, ballparkBackfill, loadBallpark, saveBallpark, ballparkToday, ballparkHistory, localDayIndex, DAY_MS } = await import('../../src/lib/ballparkSave.js');
+const { ballparkCount, ballparkDay, BALLPARK_PER_DAY } = await import('../../src/lib/ballpark.js');
+const { getBallparkXP } = await import('../../src/lib/dailyXp.js');
+const { todayCells } = await import('../../src/screens/DailyScreen.jsx');
+const { DailyDone } = await import('../../src/components/DailyDone.jsx');
+const en = (await import('../../src/i18n/en.js')).default;
+const es = (await import('../../src/i18n/es.js')).default;
+const enHome = (await import('../../src/i18n/en.home.js')).default;
+
+const read = (p) => readFileSync(new URL(`../../${p}`, import.meta.url), 'utf8');
+const code = (p) => read(p).replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/.*$/gm, '$1');
+const text = (html) => html.replace(/<[^>]+>/g, ' ').replace(/&#x27;/g, "'").replace(/\s+/g, ' ').trim();
+const mem = () => { const m = new Map(); return { getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => { m.set(k, String(v)); } }; };
+
+let store;
+beforeEach(() => {
+  S.live = false;
+  store = mem();
+  vi.stubGlobal('localStorage', store);
+});
+afterEach(() => { vi.unstubAllGlobals(); });
+
+// Guesses for day 1 that land 0, 1, 2 or 3 in the ballpark: the answer itself, or 100 times it.
+const Q = ballparkDay(1);
+const guessesFor = (n) => Q.map((q, i) => (i < n ? q.answer : q.answer * 100));
+
+describe('the finish: one event, on the move on from the third reveal', () => {
+  it('the day has three questions to play with', () => {
+    expect(Q).toHaveLength(BALLPARK_PER_DAY);
+    for (let n = 0; n <= 3; n++) expect(ballparkCount(guessesFor(n), Q)).toBe(n);
+  });
+  it('carries { game, won, count, slot } for 0, 1, 2 and 3 in the ballpark; two or more is a good day', () => {
+    for (let n = 0; n <= 3; n++) {
+      const step = ballparkMoveOn({ at: 2, count: ballparkCount(guessesFor(n), Q), live: true, forced: false, slot: 4 });
+      expect(step).toEqual({ seen: 3, count: n, event: { positive: n >= 2, game: 'ballpark', won: n >= 2, count: n, slot: 4 } });
+    }
+  });
+  it('nothing on the first two reveals, nothing for a day opened with ?day=N, nothing with the switch off', () => {
+    expect(ballparkMoveOn({ at: 0, count: 3, live: true, forced: false, slot: 1 })).toEqual({ seen: 1, count: undefined, event: null });
+    expect(ballparkMoveOn({ at: 1, count: 3, live: true, forced: false, slot: 1 })).toEqual({ seen: 2, count: undefined, event: null });
+    expect(ballparkMoveOn({ at: 2, count: 3, live: true, forced: true, slot: 1 }).event).toBeNull();
+    expect(ballparkMoveOn({ at: 2, count: 3, live: false, forced: false, slot: 1 }).event).toBeNull();
+    // The day is still saved as finished, with its count, in all three.
+    expect(ballparkMoveOn({ at: 2, count: 2, live: false, forced: true, slot: 1 })).toMatchObject({ seen: 3, count: 2 });
+  });
+  it('the screen sends the event in one place, the move on, and never as it opens', () => {
+    const src = code('src/screens/Ballpark.jsx');
+    expect(src.match(/biq:daily-completed/g)).toHaveLength(1);
+    const next = src.slice(src.indexOf('const next = useCallback('), src.indexOf('if (questions.length < BALLPARK_PER_DAY)'));
+    expect(next).toContain('if (moved.current !== at || locked.current <= at) return;');
+    expect(next).toContain('const step = ballparkMoveOn({ at, count: ballparkCount(guesses, questions), live, forced, slot });');
+    expect(next).toContain('new CustomEvent("biq:daily-completed", { detail: step.event })');
+    const open = src.slice(src.indexOf('const started = useRef(false);'), src.indexOf('const q = questions[at];'));
+    expect(open).not.toContain('dispatchEvent');
+    // A finished day opens on its score: `done` from the save, so the move on is never reached.
+    expect(src).toContain('const [done, setDone] = useState(saved.seen >= BALLPARK_PER_DAY);');
+  });
+});
+
+describe('a day saved before this change (guesses only)', () => {
+  it('opens finished, gets its count saved, and sends nothing', () => {
+    const today = localDayIndex();
+    const g = guessesFor(2);
+    store.setItem('biq_ballpark', JSON.stringify({ [`d${today}`]: { g } }));
+    const saved = loadBallpark(`d${today}`);
+    expect(saved).toEqual({ g, seen: 3 }); // finished: every locked guess is taken as seen
+    expect(ballparkToday()).toEqual({ state: 'done', guessed: 3, count: null });
+    // The screen's one step on opening it: the count, and no event (there is none to send).
+    const backfill = ballparkBackfill(saved, ballparkCount(saved.g, Q));
+    expect(backfill).toBe(2);
+    saveBallpark(`d${today}`, saved.g, saved.seen, undefined, backfill);
+    expect(loadBallpark(`d${today}`)).toEqual({ g, seen: 3, c: 2 });
+    expect(ballparkToday()).toEqual({ state: 'done', guessed: 3, count: 2 });
+    // Opened again: nothing more to do.
+    expect(ballparkBackfill(loadBallpark(`d${today}`), 2)).toBeNull();
+  });
+  it('a day not finished gets no count', () => {
+    expect(ballparkBackfill({ g: [1, 2], seen: 2 }, 1)).toBeNull();
+    expect(ballparkBackfill({ g: [1, 2, 3], seen: 2 }, 1)).toBeNull();
+  });
+  it('a later save without a count keeps the one there', () => {
+    const k = `d${localDayIndex()}`;
+    saveBallpark(k, [1, 2, 3], 3, store, 1);
+    saveBallpark(k, [1, 2, 3], 3, store);
+    expect(loadBallpark(k, store).c).toBe(1);
+  });
+});
+
+describe('what the rest of the app reads from the save', () => {
+  it('today: none, open, done with its count', () => {
+    const k = `d${localDayIndex()}`;
+    expect(ballparkToday()).toEqual({ state: 'none', guessed: 0, count: null });
+    saveBallpark(k, [5], 0);
+    expect(ballparkToday()).toEqual({ state: 'open', guessed: 1, count: null });
+    saveBallpark(k, [5, 6, 7], 2);
+    expect(ballparkToday().state).toBe('open'); // the third reveal not moved on from
+    saveBallpark(k, [5, 6, 7], 3, undefined, 2);
+    expect(ballparkToday()).toEqual({ state: 'done', guessed: 3, count: 2 });
+  });
+  it('History: real days by their date, test days (?day=N) left out', () => {
+    const noon = new Date(); noon.setHours(12, 0, 0, 0);
+    const ymd = `${noon.getFullYear()}-${String(noon.getMonth() + 1).padStart(2, '0')}-${String(noon.getDate()).padStart(2, '0')}`;
+    store.setItem('biq_ballpark', JSON.stringify({ [`d${localDayIndex(noon)}`]: { g: [1, 2, 3], s: 3, c: 3 }, [`d${localDayIndex(noon) - 1}`]: { g: [1], s: 1 }, p2: { g: [1, 2, 3], s: 3, c: 1 } }));
+    const h = ballparkHistory();
+    expect(h.get(ymd)).toEqual({ status: 'done', count: 3 });
+    const y = new Date(localDayIndex(noon) * DAY_MS - DAY_MS).toISOString().slice(0, 10);
+    expect(h.get(y)).toEqual({ status: 'in-progress', count: null });
+    expect(h.size).toBe(2);
+  });
+});
+
+describe('XP and the score row', () => {
+  it('10 for finishing, 10 for each guess in the ballpark', () => {
+    expect([0, 1, 2, 3].map(getBallparkXP)).toEqual([10, 20, 30, 40]);
+    expect(getBallparkXP(9)).toBe(40);
+    expect(getBallparkXP(undefined)).toBe(10);
+  });
+  it("the app's handler: behind the helper, XP through awardXp as a daily, the play, and a quiz round's row", () => {
+    const app = code('src/App.jsx');
+    const at = app.indexOf("if (BALLPARK_LIVE && e.detail?.game === 'ballpark') {");
+    expect(at).toBeGreaterThan(-1);
+    const branch = app.slice(at, app.indexOf('};', at));
+    expect(branch).toContain("awardXp(getBallparkXP(count), { daily: 'ballpark' });");
+    expect(branch).toContain('recordPlay(e.detail.won === true);');
+    expect(branch.replace(/\s+/g, ' ')).toContain("saveScore(user?.id, { game_mode: 'ballpark', score: count, correct_answers: count, total_questions: 3, });");
+    expect(branch).toContain('if (user?.id) {');
+    // The streak ticks for every daily at the top of the same handler, Ballpark included.
+    const handler = app.slice(app.indexOf('const onDailyDone = (e) => {'), at);
+    expect(handler).toContain('tickLoginStreak({ onPanel: true });');
+    // The screen gets the app's services (the streak, the XP, the Today list).
+    expect(app).toMatch(/forceDay=\{ballparkDay\}\s*onBack=\{goHome\}\s*track=\{loopEvent\}\s*services=\{dailyScreenServices\}/);
+  });
+});
+
+describe('the helper: four dailies off, five on', () => {
+  const day = (over = {}) => ({
+    ymd: '2026-11-29', dateLabel: 'Today', dateSub: 'Nov 29', isToday: true, isYesterday: false,
+    t7Score: undefined, t7Done: false, fAttempt: false, fWon: false, fUsed: 0,
+    trAttempt: false, trWon: false, trUsed: 0, trLive: true, myAttempt: false, myWon: false, myUsed: 0, myLive: false,
+    t10Live: true, t10Done: false, t10Attempt: false, t10Score: 0, bpLive: true, bpDone: true, bpAttempt: true, bpCount: 2, ...over,
+  });
+  const games = (keys) => keys.map((key) => ({ key, done: key === 'ballpark', started: false, onTap: () => key }));
+  it("History's cells: four with the switch off, Ballpark's count as a fifth with it on", () => {
+    expect(todayCells(day(), games(['footle', 'daily7', 'trail', 'top10'])).map((c) => c.key)).toEqual(['footle', 'daily7', 'trail', 'top10']);
+    S.live = true;
+    const cells = todayCells(day(), games(['footle', 'daily7', 'trail', 'top10', 'ballpark']));
+    expect(cells.map((c) => c.key)).toEqual(['footle', 'daily7', 'trail', 'top10', 'ballpark']);
+    expect(cells[4]).toMatchObject({ state: 'win', score: [2, 3], aria: 'Ballpark 2 of 3', play: null });
+    // Finished before the count was saved: a tick. Not played today: its play button.
+    expect(todayCells(day({ bpCount: null }), games(['ballpark']))[4]).toMatchObject({ state: 'win', score: null, aria: 'Ballpark done' });
+    const open = todayCells(day({ bpDone: false, bpAttempt: false, bpCount: null }), [{ key: 'ballpark', done: false, started: false, onTap: () => 'bp' }]);
+    expect(open[4]).toMatchObject({ state: 'play' });
+    expect(open[4].play()).toBe('bp');
+  });
+  it('History has a fifth column only on the helper, and the phone list makes room for it', () => {
+    const src = code('src/screens/DailyScreen.jsx');
+    expect(src).toContain('...(BALLPARK_LIVE ? [{ key: "ballpark", label: "BALLPARK", theme: ballparkTheme() }] : []),');
+    // Five heads (six things in the row) make the five-column grid; the four's markup is untouched.
+    const css = read('src/screens/history.css');
+    expect(css).toContain('.hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-row,.hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-heads{grid-template-columns:minmax(0,1fr) repeat(5,var(--hs-col));}');
+  });
+  it("the Today list under every daily's finish: 'Ballpark · Three numbers · Play', and the day counts five", () => {
+    const html = renderToStaticMarkup(React.createElement(DailyDone, {
+      game: 'footle', edition: 210, won: true, bucket: 3, layout: 'one', xpTotal: 500,
+      card: { title: 'Footle', score: 3, outOf: 6, verdict: 'Nice', xp: 40 },
+      day: { keys: ['footle', 'daily7', 'trail', 'top10', 'ballpark'] },
+      nextUp: [
+        { key: 'daily7', name: "Today's Daily 7", short: 'Daily 7', onTap: () => {} },
+        { key: 'ballpark', name: "Today's Ballpark", short: 'Ballpark', accent: '#56DCC8', rgb: '86,220,200', onTap: () => {} },
+      ],
+    }));
+    const t = text(html);
+    expect(t).toContain('Today 3 of 5');
+    expect(t).toContain('Ballpark Three numbers Play');
+    expect(html).toContain('--dd-rgb:86,220,200;--dd-c:#56DCC8');
+    expect(html).toContain('lucide-target');
+  });
+  it("Home: Ballpark counts on the day line and in the fold only on the helper; its row says its state", () => {
+    const home = code('src/screens/HomeScreen.jsx');
+    expect(home).toContain('const total = 2 + (trailLive ? 1 : 0) + (top10Live ? 1 : 0) + (mysteryDaily ? 1 : 0) + (ballparkRow ? 1 : 0);');
+    expect(home).toContain('+ (ballparkRow?.done ? 1 : 0);');
+    expect(home).toContain('const bp = BALLPARK_LIVE ?');
+    expect(home).toContain('rowLine(t("home.row.doneScore"), { score: `${bp.count}/3` })');
+    expect(home).toContain('rowLine(t("home.ballpark.open"), { n: bp.guessed })');
+    expect(home).toContain('rowLine(t("home.ballpark.sub"))');
+  });
+  it("the app's Today list and day keys take Ballpark only on the helper", () => {
+    const app = code('src/App.jsx');
+    // The flag alone in the test, outside the try: a normal build drops the whole block.
+    expect(app).toContain('if (BALLPARK_LIVE) {\n      try {\n        const bpDay = ballparkToday();');
+    expect(app).toContain('if (bpDay.state !== "done") nextUp.push({ ...today("ballpark", "Ballpark"), open: bpDay.state === "open"');
+    expect(app).toContain('if (BALLPARK_LIVE) dayKeys = [...dayKeys, "ballpark"];');
+  });
+});
+
+describe('the end of a day and its words', () => {
+  it('the prototype bits are gone from the day screen, and their words from both languages', () => {
+    const src = code('src/screens/Ballpark.jsx');
+    for (const gone of ['bp.proto', 'bp.otherDay', 'bp-proto', 'bp-link', 'onDay']) expect(src, gone).not.toContain(gone);
+    expect(read('src/screens/ballpark.css')).not.toMatch(/bp-proto|bp-link/);
+    for (const k of ['bp.proto', 'bp.otherDay']) { expect(k in en, k).toBe(false); expect(k in es, k).toBe(false); }
+  });
+  it('a live day ends on the shared panel: its card handed in whole, the streak chip, Back to Home; "Three new numbers" only without the panel', () => {
+    const src = code('src/screens/Ballpark.jsx');
+    expect(src).toContain('<DailyDone');
+    expect(src).toContain('game="ballpark"');
+    expect(src).toContain('card={{ render: () => dayCard, xp: forced || !paysXp ? 0 : getBallparkXP(count) }}');
+    expect(src).toContain('layout="one"');
+    expect(src).toContain('<StreakChip streak={streak} isArchive={forced} floor />');
+    expect(src).toContain('<ResultFoot onHome={onBack} pill />');
+    expect(src).toContain('{panel ? null : <p className="bp-rule">{t("bp.tomorrow")}</p>}');
+  });
+  it('the new words, in English (and Home\'s in its eager table) and in Spanish marked for review', () => {
+    expect(en['home.ballpark.sub']).toBe('Three numbers · one guess each');
+    expect(en['home.ballpark.open']).toBe('{n} of 3 guessed');
+    expect(en['dd.hook.ballpark']).toBe('Three numbers · one guess each');
+    expect(en['hi.bp']).toBe('Ballpark {n} of 3');
+    for (const k of ['home.ballpark.sub', 'home.ballpark.open', 'home.ballpark.ariaOpen']) expect(enHome[k], k).toBe(en[k]);
+    for (const k of ['home.ballpark.open', 'home.ballpark.ariaOpen', 'dd.hook.ballpark', 'hi.bp', 'hi.bpDone']) expect(es[k], k).toBeTruthy();
+    const esSrc = read('src/i18n/es.js');
+    expect(esSrc.slice(esSrc.indexOf("'home.ballpark.open'") - 200, esSrc.indexOf("'home.ballpark.open'"))).toContain('Not yet read by a native reviewer');
+  });
+});

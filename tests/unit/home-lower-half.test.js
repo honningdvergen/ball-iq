@@ -76,13 +76,15 @@ describe('the lower half of Home is two plain cards of rows', () => {
     expect(HOME).toContain('onClick={() => { markModeSeen("draft"); setScreen("draft"); }}');
     expect(HOME).toContain('onClick={() => { markModeSeen("top10lists"); setScreen("top10lib"); }}');
     expect(HOME).toContain('onClick={() => setScreen("mystery")}');
-    expect(HOME).toContain('onClick={() => setScreen("ballpark")}');
+    // 29 Nov 2026: Ballpark's row draws an object built above it (ballparkRow), whose tap is the same.
+    expect(HOME).toContain('onClick={ballparkRow.onTap}');
+    expect(HOME).toContain('onTap: () => setScreen("ballpark"),');
     // Survival (and a topical pack, when there is one) starts as the tile did.
     expect(HOME).toContain('onClick={() => { markModeSeen(key); (onTap || (() => startMode(key)))(); }}');
     expect(HOME).toMatch(/\{ key:"survival",\s+Icon: Heart,\s+name:t\("home\.mode\.survival"\),\s+desc:t\("home\.mode\.survivalDesc"\) \},/);
   });
   it('in the source the preview row is second: Top 10 lists, Ballpark, Draft, Mystery Player, Survival', () => {
-    const at = ['setScreen("top10lib")', 'setScreen("ballpark")', 'setScreen("draft")', 'onClick={() => setScreen("mystery")}', 'key:"survival"'].map((x) => HOME.indexOf(x, HOME.indexOf('{t("home.moreModes")}</div>')));
+    const at = ['setScreen("top10lib")', 'onClick={ballparkRow.onTap}', 'setScreen("draft")', 'onClick={() => setScreen("mystery")}', 'key:"survival"'].map((x) => HOME.indexOf(x, HOME.indexOf('{t("home.moreModes")}</div>')));
     expect(at.every((i) => i > -1)).toBe(true);
     expect([...at].sort((x, y) => x - y)).toEqual(at);
   });

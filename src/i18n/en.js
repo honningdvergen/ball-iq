@@ -161,7 +161,7 @@ export default registerEnglish({
   'home.top10lists.sub': 'Club lists · every past daily',
   'home.top10lists.aria': 'Top 10 lists: your club\'s lists and every past daily',
   // Ballpark's row on Home, in a test build only (lib/ballparkPreview.js).
-  'home.ballpark.sub': 'Three football numbers · how close can you get?',
+  'home.ballpark.sub': 'Three numbers · one guess each',
   'home.ballpark.tag': 'PREVIEW',
   'home.mode.survival': 'Survival',
   'home.mode.survivalDesc': 'One miss, out',
@@ -2075,8 +2075,6 @@ export default registerEnglish({
   'bp.share': 'Share your score',
   'bp.copied': 'Copied',
   'bp.tomorrow': 'Three new numbers at midnight.',
-  'bp.proto': 'Prototype: this is day {n} of {m}.',
-  'bp.otherDay': 'Play day {n}',
   'bp.none': 'No numbers for today yet.',
   'ld.table': 'Loading the table',
   'ld.top10lib': 'Loading Top 10 lists',
@@ -2537,4 +2535,11 @@ export default registerEnglish({
   'dd.xpTo': '{n} to {name}',
   'dd.xpSpoken': 'Plus {n} XP.',
   'dd.keepIt': 'Keep it with a free account',
+  // Ballpark as a daily, preview builds only (29 Nov 2026): Home's row in progress (and its
+  // name for a screen reader), the hook on the Today list under every finish, History's cell.
+  'home.ballpark.open': '{n} of 3 guessed',
+  'home.ballpark.ariaOpen': 'Today\'s Ballpark: {n} of 3 guessed, continue',
+  'dd.hook.ballpark': 'Three numbers · one guess each',
+  'hi.bp': 'Ballpark {n} of 3',
+  'hi.bpDone': 'Ballpark done',
 });

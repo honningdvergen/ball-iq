@@ -56,9 +56,17 @@ describe('BALLPARK_PREVIEW, the build-time flag', () => {
 });
 
 describe('what the flag opens', () => {
-  it('only App.jsx and HomeScreen.jsx read the constant', () => {
+  // 29 Nov 2026: Ballpark became one of the day's dailies behind the switch, and one helper,
+  // BALLPARK_LIVE, answers for every screen. Only the route in App.jsx still reads the
+  // constant itself (it was the switch for the screen before there was a helper).
+  it('only App.jsx reads the constant; every screen asks BALLPARK_LIVE', () => {
     const users = srcFiles().filter((f) => /\bBALLPARK_PREVIEW\b/.test(code(f.slice(ROOT.length))) && !f.endsWith('ballparkPreview.js'));
-    expect(users.map((f) => f.slice(ROOT.length)).sort()).toEqual(['src/App.jsx', 'src/screens/HomeScreen.jsx']);
+    expect(users.map((f) => f.slice(ROOT.length)).sort()).toEqual(['src/App.jsx']);
+    // The flag's own binding under a second name, which the build folds as it folds the flag:
+    // a function returning it, and a const copied from it, were both kept by the build.
+    expect(code('src/lib/ballparkPreview.js')).toMatch(/export \{ BALLPARK_PREVIEW as BALLPARK_LIVE \};/);
+    const askers = srcFiles().filter((f) => /\bBALLPARK_LIVE\b/.test(code(f.slice(ROOT.length))) && !f.endsWith('ballparkPreview.js'));
+    expect(askers.map((f) => f.slice(ROOT.length)).sort()).toEqual(['src/App.jsx', 'src/screens/Ballpark.jsx', 'src/screens/DailyScreen.jsx', 'src/screens/HomeScreen.jsx']);
   });
   it('the route: the web as before, or a preview build; nothing else', () => {
     const app = code('src/App.jsx');
@@ -82,7 +90,7 @@ describe('what the flag opens', () => {
   });
   it('the Home row is drawn only under the flag, in More modes, and carries the marker', () => {
     const home = code('src/screens/HomeScreen.jsx');
-    const at = home.indexOf('{BALLPARK_PREVIEW && (');
+    const at = home.indexOf('{BALLPARK_LIVE && ballparkRow && (');
     expect(at).toBeGreaterThan(home.indexOf('{t("home.moreModes")}</div>'));
     // In the one card of More modes (25 Nov 2026), above the two modes that close it.
     const card = home.indexOf('<div className="home-list">', home.indexOf('{t("home.moreModes")}</div>'));
@@ -94,12 +102,17 @@ describe('what the flag opens', () => {
     const row = home.slice(at, end);
     expect(row).toContain(`data-preview="${PREVIEW_MARKER}"`);
     expect(row).toContain('className="todays-seven-secondary mp-row"');
-    expect(row).toContain('onClick={() => setScreen("ballpark")}');
+    // 29 Nov 2026: the row draws `ballparkRow`, built once above in the Today rows' shape,
+    // whose line is the day's state (not played, guessed so far, done with the count).
+    expect(row).toContain('onClick={ballparkRow.onTap}');
     expect(row).toContain('{t("home.ballpark.tag")}');
-    expect(row).toContain('{rowLine(t("home.ballpark.sub"))}');
+    expect(row).toContain('{ballparkRow.sub}');
+    expect(home).toContain('rowLine(t("home.ballpark.sub"))');
+    expect(home).toMatch(/const ballparkRow = bp \?/);
+    expect(home).toMatch(/const bp = BALLPARK_LIVE \?/);
     // The only way from Home to the screen is that row: with the flag off there is none.
     expect(home.match(/setScreen\("ballpark"\)/g)).toHaveLength(1);
-    expect(home.match(/\bBALLPARK_PREVIEW\b/g)).toHaveLength(2); // the import and the row's condition
+    expect(home.match(/\bBALLPARK_PREVIEW\b/g)).toBeNull(); // the screen asks the helper, never the constant
   });
   it('the marker is typed once in the shipped source', () => {
     const hits = srcFiles().filter((f) => code(f.slice(ROOT.length)).includes(PREVIEW_MARKER));

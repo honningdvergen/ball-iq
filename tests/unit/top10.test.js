@@ -776,7 +776,8 @@ describe('Top 10 takes Mystery Player\'s place as the fourth daily (Alex, 9 Oct 
     expect(HOME).toMatch(/const mysteryDaily = mysteryLive && !top10Live;/);
     // The Today row and the day's count both follow mysteryDaily...
     expect(HOME).toMatch(/\.\.\.\(mysteryDaily \? \[\{\s*key:"mystery"/);
-    expect(HOME).toMatch(/\+ \(mysteryDaily \? 1 : 0\);/);
+    // 29 Nov 2026: a preview build's Ballpark follows it on the count (tests/unit/ballpark-daily.test.js).
+    expect(HOME).toMatch(/\+ \(mysteryDaily \? 1 : 0\)( \+ \(ballparkRow \? 1 : 0\))?;/);
     expect(HOME).toMatch(/\(mysteryDaily && mysteryDone \? 1 : 0\)/);
     // ...and on a Top 10 day the game is still one tap away, under More modes.
     expect(HOME).toMatch(/\{mysteryLive && !mysteryDaily && \(\(\) => \{/);

@@ -568,7 +568,10 @@ describe('the kit\'s rules on this screen', () => {
     expect(rules).toMatch(/\.hs \.hs-play\{[^}]*width:100%;height:48px;/);
     expect(rules).toMatch(/\.hs \.hs-play span\{[^}]*width:36px;height:36px;border-radius:50%;/);
     for (const m of rules.matchAll(/--hs-col:clamp\((\d+)px,/g)) expect(Number(m[1])).toBeGreaterThanOrEqual(44);
-    expect((rules.match(/--hs-col:clamp\(/g) || []).length).toBe(2);
+    // 29 Nov 2026: a third, for five columns (Ballpark as the fifth daily in a preview build,
+    // tests/unit/ballpark-daily.test.js). Never under 44 either.
+    expect((rules.match(/--hs-col:clamp\(/g) || []).length).toBe(3);
+    expect(rules).toContain('--hs-col:clamp(44px,calc((min(100vw,420px) - 161px) / 5),var(--hs-colmax))');
     // The widths the two formulas give: 54 at 393, 53.5 at 375, 49.75 at 360; 44 at 320.
     const col = (vw) => Math.min(54, Math.max(44, vw < 360 ? (vw - 144) / 4 : (Math.min(vw, 420) - 161) / 4));
     expect([393, 375, 360, 359, 320].map(col)).toEqual([54, 53.5, 49.75, 53.75, 44]);

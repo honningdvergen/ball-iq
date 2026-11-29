@@ -144,7 +144,7 @@ export default {
   'home.top10lists.title': 'Top 10 lists',
   'home.top10lists.sub': 'Club lists · every past daily',
   'home.top10lists.aria': 'Top 10 lists: your club\'s lists and every past daily',
-  'home.ballpark.sub': 'Three football numbers · how close can you get?',
+  'home.ballpark.sub': 'Three numbers · one guess each',
   'home.ballpark.tag': 'PREVIEW',
   'home.mode.survival': 'Survival',
   'home.mode.survivalDesc': 'One miss, out',
@@ -653,4 +653,7 @@ export default {
   'vb.dismissAria': 'Dismiss for now',
   'vb.refresh': 'Refresh',
   'vb.text': '↻ A new version of Ball IQ is available.',
+  // Ballpark's Home row in progress, preview builds only (29 Nov 2026; en.js has the why).
+  'home.ballpark.open': '{n} of 3 guessed',
+  'home.ballpark.ariaOpen': 'Today\'s Ballpark: {n} of 3 guessed, continue',
 };

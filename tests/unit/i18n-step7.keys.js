@@ -978,8 +978,6 @@ export const STEP7_EN = {
   'bp.share': 'Share your score',
   'bp.copied': 'Copied',
   'bp.tomorrow': 'Three new numbers at midnight.',
-  'bp.proto': 'Prototype: this is day {n} of {m}.',
-  'bp.otherDay': 'Play day {n}',
   'bp.none': 'No numbers for today yet.',
   // Added by the Spanish leftovers audit (28 Oct 2026): the web app bar's landmark name.
   'nav.app': 'App',
@@ -1157,4 +1155,9 @@ export const STEP7_EN = {
   'dd.xpTo': '{n} to {name}',
   'dd.xpSpoken': 'Plus {n} XP.',
   'dd.keepIt': 'Keep it with a free account',
+  'home.ballpark.open': '{n} of 3 guessed',
+  'home.ballpark.ariaOpen': 'Today\'s Ballpark: {n} of 3 guessed, continue',
+  'dd.hook.ballpark': 'Three numbers · one guess each',
+  'hi.bp': 'Ballpark {n} of 3',
+  'hi.bpDone': 'Ballpark done',
 };

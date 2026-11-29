@@ -27,8 +27,9 @@ describe('every daily mode counts as a game played', () => {
     // Five dailies — footle, trail, mystery, top 10, stadiums — plus online
     // multiplayer, which was the fifth branch to be missing it. Top 10 was
     // wired on the day it was built (2026-10-09).
+    // 29 Nov 2026: and Ballpark, in a preview build (tests/unit/ballpark-daily.test.js).
     const calls = APP.match(/recordPlay\(/g) || [];
-    expect(calls.length).toBe(6);
+    expect(calls.length).toBe(7);
   });
 
   it('online multiplayer records a play, without inventing correct answers', () => {
