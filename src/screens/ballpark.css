@@ -84,36 +84,44 @@
    band's word sits under it (29 Nov 2026, the drawn fix: it used to sit at the
    right and drop under only when both did not fit). */
 .bp-verdict{display:flex;flex-direction:column;align-items:flex-start;row-gap:4px;margin-top:4px;animation:bp-land .3s ease-out .5s both;}
-.bp-miss{font-size:27px;line-height:1.1;font-weight:800;letter-spacing:-0.4px;white-space:nowrap;font-variant-numeric:tabular-nums;}
+/* One line for every miss but "Over 1,000 times too low", which is wider than
+   the card at any phone width and takes two lines, never past the edge. */
+.bp-miss{font-size:27px;line-height:1.1;font-weight:800;letter-spacing:-0.4px;text-wrap:balance;font-variant-numeric:tabular-nums;}
 .bp-band{font-size:15px;line-height:1.2;font-weight:700;color:rgba(255,255,255,0.8);-webkit-text-fill-color:rgba(255,255,255,0.8);white-space:nowrap;}
 @keyframes bp-land{from{opacity:0;}to{opacity:1;}}
 .bp-said{margin:8px 0 0;font-size:15px;line-height:1.4;font-weight:500;color:rgba(255,255,255,0.85);-webkit-text-fill-color:rgba(255,255,255,0.85);font-variant-numeric:tabular-nums;}
 
 /* Against everyone else: one line, held open so the card does not grow when
-   the answer comes back, fading in when it does. */
-.bp-crowd{display:flex;align-items:center;gap:7px;min-height:21px;margin:12px 0 0;padding-top:12px;border-top:1px solid rgba(255,255,255,0.14);font-size:14px;line-height:1.4;font-weight:700;color:#fff;-webkit-text-fill-color:#fff;font-variant-numeric:tabular-nums;opacity:0;transition:opacity .35s ease-out;}
+   the answer comes back, fading in when it does. 16/700 white since 29 Nov
+   2026 (the comparison is the mode's headline; the drawing has no icon). */
+.bp-crowd{min-height:22px;margin:14px 0 0;padding-top:12px;border-top:1px solid rgba(255,255,255,0.14);font-size:16px;line-height:1.4;font-weight:700;color:#fff;-webkit-text-fill-color:#fff;font-variant-numeric:tabular-nums;opacity:0;transition:opacity .35s ease-out;}
 .bp-crowd.is-in{opacity:1;}
 /* Under 390px the longer lines ("Closer than 3 of the 7 others so far.") wrap,
    so two lines are held open there instead of one. */
-@media (max-width:389px){.bp-crowd{min-height:40px;align-items:flex-start;}.bp-crowd svg{margin-top:2px;}}
-.bp-crowd svg{flex-shrink:0;opacity:0.8;}
+@media (max-width:389px){.bp-crowd{min-height:45px;}}
 .bp-why{margin-top:24px;display:flex;flex-direction:column;align-items:flex-start;gap:4px;}
 .bp-why-t{margin:0;font-size:14.5px;line-height:1.55;font-weight:500;color:var(--t2);-webkit-text-fill-color:var(--t2);text-wrap:pretty;}
 .bp-why-t strong{font-weight:800;color:var(--t1);-webkit-text-fill-color:var(--t1);}
 .bp-src{display:inline-flex;align-items:center;gap:4px;min-height:44px;font-size:13px;font-weight:700;color:var(--bp);-webkit-text-fill-color:var(--bp);text-decoration:none;border-radius:8px;}
 .bp-screen.is-reveal .bp-actions{margin-top:auto;padding-top:16px;}
 
-/* ── Done ── the day as a count on the same card ("3/3", in white, with "in
-   the ballpark" under it), one sentence from the bands, the three guesses on
-   the track; then the three rows on the page. */
-.bp-total{margin:0;display:flex;flex-direction:column;align-items:flex-start;gap:10px;font-weight:inherit;}
-.bp-total-n{font-size:clamp(76px,23vw,96px);line-height:0.9;font-weight:900;letter-spacing:-0.05em;font-variant-numeric:tabular-nums;}
-.bp-total-of{font-size:15px;font-weight:600;color:rgba(255,255,255,0.74);-webkit-text-fill-color:rgba(255,255,255,0.74);}
-.bp-total-v{margin:14px 0 0;font-size:17px;line-height:1.3;font-weight:800;letter-spacing:-0.2px;text-wrap:pretty;}
+/* ── Done ── the dailies' own hero on the pitch card (29 Nov 2026): .rc-hero,
+   .rc-num and .rc-v come from components/resultCard.css, so the number is 72
+   with "/3" at 27 and half white (60 and 23 under 360), the title 20/800 (18).
+   Only what is Ballpark's own is set here: no space above the hero (the card's
+   padding is it), the title's column and the day line under it, and the quiet
+   Share button's distance from the track. */
+.bp-card .bp-hero{margin-top:0;}
+.bp-say{display:flex;flex-direction:column;gap:4px;}
+.bp-total{margin:0;}
+.bp-day-line{margin:0;font-size:14px;line-height:1.3;font-weight:600;color:rgba(255,255,255,0.74);-webkit-text-fill-color:rgba(255,255,255,0.74);font-variant-numeric:tabular-nums;text-wrap:pretty;}
 .bp-card.is-score .bp-track{margin-top:10px;margin-bottom:0;}
+.bp-card .bp-share{margin-top:22px;}
+/* The review, last on the screen, under its heading (.wr-head, the Daily 7's). */
+.bp-review{margin-top:28px;}
 /* Three rows on hairlines, not in a box. The number on each row is the number
    on its dot. */
-.bp-rows{list-style:none;margin:22px 0 0;padding:0;}
+.bp-rows{list-style:none;margin:0;padding:0;}
 .bp-row{display:flex;align-items:flex-start;gap:14px;padding:15px 2px;border-bottom:1px solid var(--border);}
 .bp-row:last-child{border-bottom:0;}
 .bp-row-n{width:24px;height:24px;margin-top:1px;flex-shrink:0;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#fff;color:#0B3B22;-webkit-text-fill-color:#0B3B22;font-size:12.5px;font-weight:900;font-variant-numeric:tabular-nums;}

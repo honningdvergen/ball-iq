@@ -103,8 +103,26 @@ describe('RPC grants match what the code calls', () => {
     expect(calls.size).toBeGreaterThanOrEqual(40);
   });
 
+  // Written as a migration and called by the client, NOT YET APPLIED. The
+  // client treats the missing function as a failed call (no line), so the
+  // game works before and after. When the migration is applied: refresh the
+  // snapshot, take the name off this list, and add it to ANON_CALLABLE (the
+  // file grants it to anon, as ballpark_guess is).
+  //   ballpark_day: 29 Nov 2026, v3_9_ballpark_day_standing.sql, the day's
+  //   standing on Ballpark's end card (lib/ballparkCrowd.js dayStanding).
+  const PENDING = { ballpark_day: 'v3_9_ballpark_day_standing.sql' };
+  it('a pending function has its migration file, is called, and is not in prod yet', () => {
+    for (const [name, file] of Object.entries(PENDING)) {
+      const sql = readFileSync(join(ROOT, 'supabase/migrations', file), 'utf8');
+      expect(sql, file).toContain(`create or replace function public.${name}(`);
+      expect(sql.trim().split('\n').at(-1), `${file} ends with the revoke from public`).toMatch(new RegExp(`^revoke all on function public\\.${name}\\(.*\\) from public;$`));
+      expect(calls.has(name), `${name} is called`).toBe(true);
+      expect(FN.has(name), `${name} is in the snapshot now: take it off PENDING`).toBe(false);
+    }
+  });
+
   it('every RPC the code calls exists in prod', () => {
-    const missing = [...calls.keys()].filter((n) => !FN.has(n))
+    const missing = [...calls.keys()].filter((n) => !FN.has(n) && !Object.hasOwn(PENDING, n))
       .map((n) => `${n} (${[...calls.get(n)].join(', ')})`);
     expect(missing, 'called but not in supabase/prod-snapshot/rpc-grants.json').toEqual([]);
   });

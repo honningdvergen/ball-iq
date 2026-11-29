@@ -9,7 +9,7 @@ import {
   ballparkSlot, ballparkDay, localDayIndex, loadBallpark, saveBallpark, ballparkSaveKey, ballparkExact, ballparkSquares,
   BALLPARK_DAYS, BALLPARK_ANCHOR_DAY, BALLPARK_PER_DAY, BALLPARK_VALUE_CAP, ballparkQuestion,
   ballparkTierColour, BALLPARK_GREEN, BALLPARK_SOFT, BALLPARK_YELLOW, BALLPARK_RED, BALLPARK_BLEND, ballparkMissKey,
-  trackReach, ballparkTrackX, TRACK_HALF, TRACK_CAP, ballparkCount, ballparkDaySentence, ballparkShareText,
+  trackReach, ballparkTrackX, TRACK_HALF, TRACK_CAP, ballparkCount, ballparkShareText,
 } from '../../src/lib/ballpark.js';
 import DATA from '../../src/data/ballparkQuestions.json';
 import en from '../../src/i18n/en.js';
@@ -205,57 +205,6 @@ describe('the day: a count out of three', () => {
   });
 });
 
-describe('the day\'s sentence', () => {
-  const words = (tab) => ({
-    count: (n) => tab[n === 1 ? 'bp.day.one' : n === 2 ? 'bp.day.two' : 'bp.day.three'],
-    band: (tier, n) => tab[`bp.day.${n === 1 ? 'band' : 'bands'}.${tier}`],
-    and: tab['bp.day.and'],
-  });
-  // Every combination of three bands, order not mattering: 35 of them.
-  const combos = [];
-  for (let a = 0; a < 5; a++) for (let b = a; b < 5; b++) for (let c = b; c < 5; c++) combos.push([a, b, c]);
-  it('there are 35 days to say', () => expect(combos.length).toBe(35));
-  it('the examples read as drawn', () => {
-    const w = words(en);
-    expect(ballparkDaySentence([0, 1, 2], w)).toBe('One spot on, one very close and one in the ballpark.');
-    expect(ballparkDaySentence([2, 0, 1], w)).toBe('One spot on, one very close and one in the ballpark.');
-    expect(ballparkDaySentence([1, 4, 1], w)).toBe('Two very close and one miles off.');
-    expect(ballparkDaySentence([0, 0, 0], w)).toBe('All three spot on.');
-    expect(ballparkDaySentence([4, 4, 4], w)).toBe('All three miles off.');
-    expect(ballparkDaySentence([3, 3, 4], w)).toBe('Two well off and one miles off.');
-  });
-  it('Spanish is built the same way from its own words', () => {
-    const w = words(es);
-    expect(ballparkDaySentence([0, 1, 2], w)).toBe('Uno clavado, uno muy cerca y uno en la zona.');
-    expect(ballparkDaySentence([0, 0, 0], w)).toBe('Los tres clavados.');
-    expect(ballparkDaySentence([0, 0, 4], w)).toBe('Dos clavados y uno lejísimos.');
-  });
-  for (const [lang, tab] of [['English', en], ['Spanish', es]]) {
-    it(`all 35 in ${lang}: a capital, a full stop, every band present named once, no digits`, () => {
-      const w = words(tab);
-      const bandWord = (tier, n) => w.band(tier, n);
-      for (const c of combos) {
-        const out = ballparkDaySentence(c, w);
-        expect(out.charAt(0), out).toBe(out.charAt(0).toLocaleUpperCase());
-        expect(/^\p{Lu}/u.test(out), out).toBe(true);
-        expect(out.endsWith('.'), out).toBe(true);
-        expect(out.slice(0, -1).includes('.'), out).toBe(false);
-        expect(/\d/.test(out), out).toBe(false);
-        expect(/\s{2}|\s[,.]/.test(out), out).toBe(false);
-        const present = [...new Set(c)];
-        // Cut the sentence into its parts and check each names one band, best first.
-        const parts = out.slice(0, -1).split(new RegExp(`, | ${w.and} `));
-        expect(parts.length, out).toBe(present.length);
-        present.forEach((tier, j) => {
-          const n = c.filter((x) => x === tier).length;
-          expect(parts[j].toLocaleLowerCase(), out).toBe(`${w.count(n)} ${bandWord(tier, n)}`.toLocaleLowerCase());
-        });
-        if (present.length > 1) expect(out.includes(` ${w.and} `), out).toBe(true);
-      }
-    });
-  }
-});
-
 describe('the keypad builds a number', () => {
   const type = (keys, start = '') => keys.reduce((cur, k) => pressKey(cur, k), start);
   it('digits append, back removes one, and back on nothing stays nothing', () => {
@@ -443,6 +392,17 @@ describe('a day saved before the points went still opens', () => {
     expect(ballparkCount(day.g, qs)).toBe(qs.filter((q, i) => ballparkFactor(day.g[i], q.answer) <= 2).length);
     expect(loadBallpark('d20790', s)).toEqual({ g: [7], seen: 0 });
   });
+  // 29 Nov 2026: the colours changed, and nothing stored was ever a colour, so a
+  // day saved before paints in the new scale from its guesses alone.
+  it('a day saved before the new colours paints in them: the save holds guesses, never a colour', () => {
+    const s = mem();
+    s.setItem('biq_ballpark', JSON.stringify({ p3: { g: [96.01, 1400, 2000000], s: 3, c: 1 } }));
+    const day = loadBallpark('p3', s);
+    expect(JSON.stringify(day)).not.toMatch(/#|rgb/i);
+    const qs = ballparkDay(3);
+    const colours = qs.map((q, i) => ballparkTierColour(ballparkTier(day.g[i], q.answer)));
+    for (const c of colours) expect(['#66E61A', '#B4F08A', '#FFC107', '#FF3232']).toContain(c);
+  });
 });
 
 describe('the share text', () => {
@@ -482,6 +442,21 @@ describe('the share text', () => {
   });
   it('one square a question', () => {
     expect(ballparkSquares([100, 2000, 50], qs).split(' ').length).toBe(3);
+  });
+  // 29 Nov 2026: the day's standing, when it has arrived by the moment of sharing.
+  it('with the day\'s standing: one more line after the squares, the card\'s own words', () => {
+    const g = [100, 1100, 50];
+    const line = en['bp.dayCrowd.pct'].replace('{p}', 71);
+    expect(ballparkShareText(head(3, ballparkCount(g, qs)), g, qs, URL, line)).toBe(`Ballpark #3 · 2/3\n🟩 🟩⬆️ 🟥⬆️\nCloser than 71% of players today.\n${URL}`);
+  });
+  it('without one (not arrived, failed, a test play): no line at all, not an empty one', () => {
+    const g = [100, 1100, 50];
+    for (const none of [undefined, '', null]) expect(ballparkShareText(head(3, 2), g, qs, URL, none)).toBe(`Ballpark #3 · 2/3\n🟩 🟩⬆️ 🟥⬆️\n${URL}`);
+  });
+  it('the day\'s sentence has left the lib with the card (nothing prints it)', async () => {
+    const lib = await import('../../src/lib/ballpark.js');
+    expect('ballparkDaySentence' in lib).toBe(false);
+    for (const k of ['bp.inPark', 'bp.day.one', 'bp.day.and', 'bp.day.band.0', 'bp.day.bands.4', 'bp.share']) { expect(k in en, k).toBe(false); expect(k in es, k).toBe(false); }
   });
 });
 

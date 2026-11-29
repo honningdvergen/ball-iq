@@ -61,4 +61,54 @@ export function crowdLine(standing) {
   return { key: 'bp.crowd.pct', vars: { p, n: s.n } };
 }
 
-export function __resetCrowdForTests() { asked.clear(); }
+// ── THE WHOLE DAY (29 Nov 2026) ─────────────────────────────────────────────
+// Alex: "one thing fermi gg does that we are not doing yet is showing if you
+// are above or below average in your guesses, that is the most sharable thin
+// gabout the mode". The end card and the share text say how the day stands
+// against everyone who finished the same three questions. One read-only call,
+// ballpark_day (supabase/migrations/v3_9_ballpark_day_standing.sql): it stores
+// nothing, so it is sent once `after` (the third guess's own crowdStanding)
+// has gone, when this device's three guesses are stored. The same guards as a
+// guess: never from a test browser or localhost, never without a backend or a
+// device id. A function not yet in the database is a failed call like any
+// other: no line, and coming back tries again.
+const dayAsked = new Map();
+
+export function dayStanding({ questions, guesses, after = null }) {
+  if (!Array.isArray(questions) || !Array.isArray(guesses) || questions.length !== 3 || guesses.length < 3) return Promise.resolve(null);
+  const ids = questions.map((q) => q && q.id);
+  const answers = questions.map((q) => q && q.answer);
+  const gs = guesses.slice(0, 3);
+  if (ids.some((id) => typeof id !== 'string') || gs.some((g) => !(g > 0)) || answers.some((a) => !(a > 0))) return Promise.resolve(null);
+  if (synthetic() || !hasBackend()) return Promise.resolve(null);
+  const vid = visitorId();
+  if (!vid) return Promise.resolve(null);
+  const key = `${ids.join('|')}:${gs.join('|')}`;
+  if (!dayAsked.has(key)) {
+    dayAsked.set(key, Promise.resolve(after).catch(() => null)
+      .then(() => rpc('ballpark_day', { p_questions: ids, p_guesses: gs, p_answers: answers, p_visitor: vid }))
+      .then(cleanStanding)
+      .catch(() => { dayAsked.delete(key); return null; }));
+  }
+  return dayAsked.get(key);
+}
+
+// The day's line, as an i18n key and its numbers, or null for no line. The
+// same rules as a single guess (crowdLine), in the day's own words:
+//   nobody else yet      "You are the first to finish today."
+//   one other            "Closer than the one other player so far." /
+//                        "The one other player was closer."
+//   2 to 19 others       "Closer than 5 of the 7 others so far."
+//   20 or more           "Closer than 71% of players today."
+export function dayLine(standing) {
+  const s = cleanStanding(standing);
+  if (!s) return null;
+  if (s.n === 0) return { key: 'bp.dayCrowd.first', vars: {} };
+  if (s.n === 1) return { key: s.beat === 1 ? 'bp.crowd.oneWon' : 'bp.dayCrowd.oneLost', vars: {} };
+  if (s.n < CROWD_PCT_FROM) return { key: 'bp.crowd.count', vars: { beat: s.beat, n: s.n } };
+  // Rounded DOWN, and 100 only when it is every one of them.
+  const p = s.beat === s.n ? 100 : Math.min(99, Math.floor((s.beat / s.n) * 100));
+  return { key: 'bp.dayCrowd.pct', vars: { p } };
+}
+
+export function __resetCrowdForTests() { asked.clear(); dayAsked.clear(); }

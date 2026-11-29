@@ -248,8 +248,31 @@ describe('the end of a day and its words', () => {
     expect(src).toContain('card={{ render: () => dayCard, xp: forced || !paysXp ? 0 : getBallparkXP(count) }}');
     expect(src).toContain('layout="one"');
     expect(src).toContain('<StreakChip streak={streak} isArchive={forced} floor />');
-    expect(src).toContain('<ResultFoot onHome={onBack} pill />');
-    expect(src).toContain('{panel ? null : <p className="bp-rule">{t("bp.tomorrow")}</p>}');
+    // 29 Nov 2026: the review (the three rows) comes AFTER Back to Home, as on the other dailies.
+    expect(src).toContain('<ResultFoot onHome={onBack} pill />\n          {dayReview}');
+    // Without the panel: the card, the review, then when the next numbers come.
+    expect(src).toContain('{dayCard}\n            {dayReview}');
+    expect(src).toContain('<div className="bp-actions"><p className="bp-rule">{t("bp.tomorrow")}</p></div>');
+  });
+  it('the end card is the dailies\' own hero with the quiet Share inside it, and no sentence (29 Nov 2026)', () => {
+    const src = code('src/screens/Ballpark.jsx');
+    expect(src).toContain('import "../components/resultCard.css";');
+    expect(src).toContain('<span className="rc-num" aria-hidden="true"><b>{count}</b><span>/{BALLPARK_PER_DAY}</span></span>');
+    expect(src).toContain('<h1 className="rc-v bp-total"><span className="sr-only">{count}/{BALLPARK_PER_DAY} </span>{t("bp.dayTitle")}</h1>');
+    expect(src).toContain('{lineText ? <p className="bp-day-line">{lineText}</p> : null}');
+    expect(src).toContain('<button type="button" className="rc-act bp-share" onClick={share}>');
+    expect(src).toContain('t("dd.shareMine")');
+    expect(src).not.toMatch(/bp-solid" onClick=\{share\}|DaySentence|bp-total-v/);
+    // The share text carries the day line only when it has arrived.
+    expect(src).toContain('ballparkShareText(t("bp.shareHead", { n: slot, count, m: BALLPARK_PER_DAY }), guesses, questions, BALLPARK_URL, lineText)');
+    // A test play (?day=N) never asks.
+    expect(src).toContain('if (forced) return undefined;');
+    const css = read('src/screens/ballpark.css');
+    expect(css.replace(/\/\*[\s\S]*?\*\//g, '')).not.toMatch(/\.rc-num|\.rc-v\{|font-size:72px/); // the hero's numbers are resultCard.css's, not a copy
+    expect(css).toContain('.bp-day-line{margin:0;font-size:14px;line-height:1.3;font-weight:600;color:rgba(255,255,255,0.74)');
+    expect(css).toContain('.bp-card .bp-share{margin-top:22px;}');
+    expect(en['bp.dayTitle']).toBe('In the ballpark');
+    expect(en['bp.review']).toBe('The three numbers');
   });
   it('the new words, in English (and Home\'s in its eager table) and in Spanish marked for review', () => {
     expect(en['home.ballpark.sub']).toBe('Three numbers · one guess each');

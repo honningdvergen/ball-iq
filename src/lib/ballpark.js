@@ -196,22 +196,6 @@ export function ballparkCount(guesses, questions) {
   return questions.reduce((n, q, i) => n + (guesses[i] > 0 && ballparkFactor(guesses[i], q.answer) <= 2 ? 1 : 0), 0);
 }
 
-// The day's one sentence, built from the bands, best first: "One spot on, one
-// very close and one in the ballpark." / "Two very close and one miles off." /
-// "All three spot on." Counts are words, never digits beside the 3/3.
-// `words` carries the language: count(n) gives "one", "two", "all three";
-// band(tier, n) the band's word for n guesses (Spanish agrees: "clavados");
-// and is the joiner before the last part.
-export function ballparkDaySentence(tiers, words) {
-  const counts = [0, 0, 0, 0, 0];
-  for (const tr of tiers) counts[tr] += 1;
-  const parts = [];
-  counts.forEach((n, tier) => { if (n) parts.push(`${words.count(n)} ${words.band(tier, n)}`); });
-  if (!parts.length) return "";
-  const body = parts.length > 1 ? `${parts.slice(0, -1).join(", ")} ${words.and} ${parts[parts.length - 1]}` : parts[0];
-  return `${body.charAt(0).toLocaleUpperCase()}${body.slice(1)}.`;
-}
-
 // ── The keypad's number ────────────────────────────────────────────────────
 // The player types the whole number, blank, with no help. Alex, 20 Nov 2026, on
 // the first draft's "thousand / million / billion" buttons: "you go in totally

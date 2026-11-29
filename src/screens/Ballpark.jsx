@@ -8,9 +8,10 @@
 //            the guess on it, the miss in the band's colour ("7% too low") and
 //            the band's word; under the card, how you could have got near it,
 //            the source, "Next number"
-//   done     the same card with the day as a count ("3/3 in the ballpark"),
-//            one sentence from the bands, the three guesses on the track; the
-//            three rows; Share
+//   done     the same card in the dailies' shape (29 Nov 2026): the count
+//            ("3/3") beside "In the ballpark" and how the day stands against
+//            everyone else's, the three guesses on the track, a quiet Share;
+//            then the panel, Back to Home, and the three rows as the review
 //
 // No points anywhere (Alex, 28 Nov 2026: "i guess we scrap the points? the
 // percentage you are is good"). The drawings this follows are
@@ -39,7 +40,10 @@
 // did, on its card and Share. ?day=N (the web door) is a test play either way:
 // it is never announced, and its panel is the one an old puzzle gets.
 import React, { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
-import { ChevronLeft, Delete, ArrowRight, Share, Check, ArrowUpRight, Users } from "lucide-react";
+import { ChevronLeft, Delete, ArrowRight, Share, Check, ArrowUpRight } from "lucide-react";
+// The end card takes the dailies' own hero and quiet button (.rc-hero, .rc-num,
+// .rc-v, .rc-act): their numbers, not a copy of them.
+import "../components/resultCard.css";
 import "./ballpark.css";
 import { BALLPARK_LIVE } from "../lib/ballparkPreview.js";
 import { resolveDailyServices } from "../games/dailyServices.js";
@@ -51,10 +55,10 @@ import { ballparkMoveOn, ballparkBackfill } from "../lib/ballparkSave.js";
 import {
   BALLPARK_PER_DAY, BALLPARK_DAYS, BALLPARK_BLEND,
   ballparkSlot, ballparkSaveKey, ballparkDay, ballparkTier, ballparkMiss, ballparkMissKey, ballparkTierColour, ballparkTierInk,
-  ballparkTrackX, TRACK_HALF, ballparkCount, ballparkDaySentence, ballparkShareText,
+  ballparkTrackX, TRACK_HALF, ballparkCount, ballparkShareText,
   pressKey, keypadValue, keypadShown, fullNumber, roundedParts, loadBallpark, saveBallpark,
 } from "../lib/ballpark.js";
-import { crowdStanding, crowdLine } from "../lib/ballparkCrowd.js";
+import { crowdStanding, crowdLine, dayStanding, dayLine } from "../lib/ballparkCrowd.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { t, useT, fmtLocale } from "../i18n/index.js";
 
@@ -305,8 +309,10 @@ function Reveal({ q, guess, last, onNext }) {
           <span className="bp-band">{band}</span>
         </div>
         <p className="bp-said" aria-hidden="true">{said}</p>
+        {/* 16/700 white since 29 Nov 2026: the comparison is the mode's
+            headline (Alex: "that is the most sharable thin gabout the mode"). */}
         <p className={`bp-crowd${crowd ? " is-in" : ""}`} aria-live="polite">
-          {crowd ? <><Users size={15} strokeWidth={2.4} aria-hidden="true" />{t(crowd.key, { ...crowd.vars, n: (crowd.vars.n ?? 0).toLocaleString(locale) })}</> : "\u00a0"}
+          {crowd ? t(crowd.key, { ...crowd.vars, n: (crowd.vars.n ?? 0).toLocaleString(locale) }) : "\u00a0"}
         </p>
       </div>
 
@@ -327,19 +333,41 @@ function Reveal({ q, guess, last, onNext }) {
 }
 
 // ── DONE ───────────────────────────────────────────────────────────────────
-// `panel`: a live day, whose panel under this says when the next numbers come.
-function Done({ slot, questions, guesses, track, panel = false }) {
+// THE END CARD IN THE HOUSE SHAPE (29 Nov 2026; drawing ball-iq-audit
+// 2026-11-29/ballpark/fix/ballpark-card-1.png, the right phone). Alex: "Yes,
+// build it". The count is the dailies' own hero (components/resultCard.css):
+// "3" at 72 with "/3" at half white, and at its right "In the ballpark" with
+// the day line under it, how the whole day stands against everyone who
+// finished the same three questions (lib/ballparkCrowd.js dayStanding). The
+// sentence that repeated the score left the card. Then the three guesses on
+// the track, and the share button INSIDE the card in the dailies' quiet style:
+// on this screen the one loud thing is the Today list's first Play.
+// The title is "In the ballpark" for every count, 0/3 included: it is the
+// unit of the count (HQ, where the drawing is silent). No day line: the title
+// stands alone, centred against the number, and nothing holds its place.
+function DayCard({ slot, questions, guesses, track, forced = false }) {
   const locale = fmtLocale();
   const count = ballparkCount(guesses, questions);
   const tiers = questions.map((q, i) => ballparkTier(guesses[i], q.answer));
-  const sentence = ballparkDaySentence(tiers, {
-    count: (n) => t(n === 1 ? "bp.day.one" : n === 2 ? "bp.day.two" : "bp.day.three"),
-    band: (tier, n) => t(`bp.day.${n === 1 ? "band" : "bands"}.${tier}`),
-    and: t("bp.day.and"),
-  });
+  // Never a guess: a test play (?day=N), a test browser, no backend, offline
+  // or a function not yet in the database all leave the line out. Asked once,
+  // after the third guess's own call has gone, so this device's three guesses
+  // are stored first.
+  const [standing, setStanding] = useState(null);
+  useEffect(() => {
+    if (forced) return undefined;
+    let on = true;
+    const last = questions.length - 1;
+    const third = crowdStanding({ id: questions[last].id, guess: guesses[last], answer: questions[last].answer });
+    dayStanding({ questions, guesses, after: third }).then((st) => { if (on) setStanding(st); });
+    return () => { on = false; };
+  }, [forced, questions, guesses]);
+  const line = dayLine(standing);
+  const lineText = line ? t(line.key, Object.fromEntries(Object.entries(line.vars).map(([k, v]) => [k, v.toLocaleString(locale)]))) : "";
   const [said, setSaid] = useState(null);
+  // The share never waits for the line: what has arrived goes, else no line.
   const share = async () => {
-    const text = ballparkShareText(t("bp.shareHead", { n: slot, count, m: BALLPARK_PER_DAY }), guesses, questions, BALLPARK_URL);
+    const text = ballparkShareText(t("bp.shareHead", { n: slot, count, m: BALLPARK_PER_DAY }), guesses, questions, BALLPARK_URL, lineText);
     const how = await shareOrCopy(text);
     if (how) { track?.("bp-share", { how }); setSaid(how); }
   };
@@ -347,18 +375,33 @@ function Done({ slot, questions, guesses, track, panel = false }) {
   const dayLabel = questions.map((q, i) => t("bp.trackDayItem", { n: i + 1, miss: missText(guesses[i], q.answer, locale), band: t(`bp.band.${tiers[i]}`) })).join(" ");
 
   return (
-    <>
-      {/* The card is the thing a player would screenshot: the count, the line
-          under it and the three guesses on the track, with nothing else on it. */}
-      <div className="bp-card is-score">
-        <h1 className="bp-total">
-          <span className="bp-total-n">{count}/{BALLPARK_PER_DAY}</span>
-          <span className="bp-total-of">{t("bp.inPark")}</span>
-        </h1>
-        <p className="bp-total-v">{sentence}</p>
-        <Track dots={dots} label={dayLabel} />
+    <div className="bp-card is-score">
+      <div className="rc-hero bp-hero">
+        {/* Read out once, by the heading ("3/3 In the ballpark"). */}
+        <span className="rc-num" aria-hidden="true"><b>{count}</b><span>/{BALLPARK_PER_DAY}</span></span>
+        <div className="rc-say bp-say">
+          <h1 className="rc-v bp-total"><span className="sr-only">{count}/{BALLPARK_PER_DAY} </span>{t("bp.dayTitle")}</h1>
+          {lineText ? <p className="bp-day-line">{lineText}</p> : null}
+        </div>
       </div>
+      <Track dots={dots} label={dayLabel} />
+      <button type="button" className="rc-act bp-share" onClick={share}>
+        {said === "copied" ? <Check size={18} strokeWidth={2.6} aria-hidden="true" /> : <Share size={18} strokeWidth={2.4} aria-hidden="true" />}
+        {said === "copied" ? t("bp.copied") : t("dd.shareMine")}
+      </button>
+    </div>
+  );
+}
 
+// THE REVIEW: the three questions with their misses, at the foot of the end
+// screen as the other dailies end on theirs (the Daily 7's missed questions
+// come after Back to Home), under a small heading in the same style.
+function DayReview({ questions, guesses }) {
+  const locale = fmtLocale();
+  const tiers = questions.map((q, i) => ballparkTier(guesses[i], q.answer));
+  return (
+    <section className="bp-review">
+      <h2 className="wr-head bp-review-h">{t("bp.review")}</h2>
       <ol className="bp-rows">
         {questions.map((q, i) => (
           <li key={q.id} className="bp-row">
@@ -377,17 +420,7 @@ function Done({ slot, questions, guesses, track, panel = false }) {
           </li>
         ))}
       </ol>
-
-      <div className="bp-actions">
-        <button type="button" className="bp-solid" onClick={share}>
-          {said === "copied" ? <Check size={18} strokeWidth={2.6} aria-hidden="true" /> : <Share size={18} strokeWidth={2.4} aria-hidden="true" />}
-          {said === "copied" ? t("bp.copied") : t("bp.share")}
-        </button>
-        {/* When the next numbers come: the panel's caption says it under a
-            live day ("New puzzles in ..."), so it is said here only without one. */}
-        {panel ? null : <p className="bp-rule">{t("bp.tomorrow")}</p>}
-      </div>
-    </>
+    </section>
   );
 }
 
@@ -461,7 +494,8 @@ function BallparkDay({ slot, saveKey, forced, onBack, track, services }) {
   const count = done ? ballparkCount(guesses, questions) : 0;
   // The app's one streak, for the header's chip.
   const streak = dailyDone?.streak || { count: 0 };
-  const dayCard = <Done slot={slot} questions={questions} guesses={guesses} track={track} panel={live} />;
+  const dayCard = <DayCard slot={slot} questions={questions} guesses={guesses} track={track} forced={forced} />;
+  const dayReview = <DayReview questions={questions} guesses={guesses} />;
 
   return (
     <div className={`bp-screen${done ? " is-done" : answered ? " is-reveal" : " is-ask"}`}>
@@ -474,11 +508,12 @@ function BallparkDay({ slot, saveKey, forced, onBack, track, services }) {
       </div>
       {done && live ? (
         <>
-          {/* THE END OF A DAY IS THE SHARED PANEL (29 Nov 2026): the day's card,
-              its rows and its Share as approved on 28 Nov, handed to DailyDone
-              as the card it draws itself (`card.render`; the panel's own Share
-              button is not used, the day has one), then the Today list, the XP
-              card and Back to Home. */}
+          {/* THE END OF A DAY IS THE SHARED PANEL (29 Nov 2026): the day's card
+              with its own Share in it, handed to DailyDone as the card it draws
+              itself (`card.render`; the panel's own Share button is not used,
+              the day shares its squares), then the Today list, the XP card,
+              Back to Home, and THEN the three questions as the review, the
+              order every daily ends in. */}
           <DailyDone
             game="ballpark"
             card={{ render: () => dayCard, xp: forced || !paysXp ? 0 : getBallparkXP(count) }}
@@ -497,9 +532,18 @@ function BallparkDay({ slot, saveKey, forced, onBack, track, services }) {
             track={dailyDone?.track}
           />
           <ResultFoot onHome={onBack} pill />
+          {dayReview}
         </>
       ) : done
-        ? dayCard
+        ? (
+          <>
+            {dayCard}
+            {dayReview}
+            {/* When the next numbers come: the panel's caption says it under a
+                live day ("New puzzles in ..."), so it is said here only without one. */}
+            <div className="bp-actions"><p className="bp-rule">{t("bp.tomorrow")}</p></div>
+          </>
+        )
         : answered
           ? <Reveal key={`r${at}`} q={q} guess={guesses[at]} last={at >= BALLPARK_PER_DAY - 1} onNext={next} />
           : <Ask key={`a${at}`} q={q} first={at === 0} onLock={lock} />}
