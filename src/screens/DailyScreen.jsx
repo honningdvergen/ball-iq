@@ -268,7 +268,15 @@ function HeadTile({ mode }) {
 export function dayLabel(m) {
   return m.isToday || m.isYesterday ? [m.dateLabel] : [m.dateLabel, m.dateSub];
 }
-function DayName({ m }) {
+// FIVE COLUMNS (a preview build, Ballpark the fifth; 29 Nov 2026): the name has
+// less room, and under 360 wide "Yesterday" does not fit either. There it shows
+// its short date like the older days (history.css), so with five columns its
+// name carries the date as a second part, hidden until then. Four columns
+// render exactly as before: `five` is false and nothing here changes.
+function DayName({ m, five = false }) {
+  if (five && m.isYesterday) {
+    return <span className="hs-day"><span className="hs-yday">{m.dateLabel}</span><span className="hs-yday-date">{m.dateSub}</span></span>;
+  }
   return <span className="hs-day">{dayLabel(m).map((part, i) => <span key={i}>{part}</span>)}</span>;
 }
 // IS THIS PHONE'S OWN WAY OF WRITING A DAY LONG? In English the app prints dates
@@ -1190,7 +1198,7 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
         </div>
         {todayRow && (
           <div className="hs-row" role="group" aria-label={rowAria(todayRow)}>
-            <DayName m={todayRow} />
+            <DayName m={todayRow} five={cols.length > 4} />
             {todayCells(todayRow, todayModes).map(c => (
               <DayCell key={c.key} c={c} glyph={headKeys.has(c.key) ? null : c.key} onTap={c.play} label={c.play ? c.aria : ""} />
             ))}
@@ -1222,7 +1230,7 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
           const catchUp = m.isYesterday && !m.t7Done && playDailyForDate;
           return (
             <div key={m.ymd} className="hs-row" role="group" aria-label={rowAria(m)}>
-              <DayName m={m} />
+              <DayName m={m} five={cols.length > 4} />
               {cells.map(c => (
                 c.key === "daily7" && catchUp ? (
                   // Comeback hook (opportunity-scan #8): yesterday's missed

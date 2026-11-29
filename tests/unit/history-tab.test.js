@@ -294,7 +294,9 @@ describe('a day\'s name is one line', () => {
     expect(longDayNames(undefined)).toBe(false);
     expect(DAILY).toContain('<section className={longDayNames(pastDays) ? "gp-list hs-list is-long" : "gp-list hs-list"}>');
     const rules = CSS.replace(/\/\*[\s\S]*?\*\//g, '');
-    expect(rules).toMatch(/@media \(max-width: 389px\)\{\s*\.hs \.hs-list\.is-long \.hs-day span:first-child:not\(:only-child\)\{display:none;\}\s*\}/);
+    // 29 Nov 2026: ":not(.hs-yday)" added, so a five-column list's yesterday (two parts, DayName)
+    // keeps its word on a long-locale phone. A four-column list has no .hs-yday: the same rule there.
+    expect(rules).toMatch(/@media \(max-width: 389px\)\{\s*\.hs \.hs-list\.is-long \.hs-day span:first-child:not\(:only-child\):not\(\.hs-yday\)\{display:none;\}\s*\}/);
     // English and Spanish lists never carry the class.
     for (const [k, p] of Object.entries(ALL)) expect(p, k).not.toContain('is-long');
   });

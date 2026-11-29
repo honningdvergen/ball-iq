@@ -186,6 +186,20 @@ describe('the helper: four dailies off, five on', () => {
     const css = read('src/screens/history.css');
     expect(css).toContain('.hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-row,.hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-heads{grid-template-columns:minmax(0,1fr) repeat(5,var(--hs-col));}');
   });
+  it('beside five columns a day\'s name gives way: older days to their date under 390, yesterday too under 360', () => {
+    // 29 Nov 2026: "Yesterday" was cut to "Yesterc" at 320 with five columns (HQ, WebKit).
+    const src = code('src/screens/DailyScreen.jsx');
+    expect(src).toContain('if (five && m.isYesterday) {');
+    expect(src).toContain('<span className="hs-day"><span className="hs-yday">{m.dateLabel}</span><span className="hs-yday-date">{m.dateSub}</span></span>');
+    expect(src.match(/five=\{cols\.length > 4\}/g)).toHaveLength(2);
+    const css = read('src/screens/history.css').replace(/\/\*[\s\S]*?\*\//g, '');
+    const five = '.hs .hs-list:has(> .hs-heads > :nth-child(6))';
+    expect(css).toContain('.hs .hs-yday-date{display:none;}');
+    expect(css).toContain(`@media (max-width: 389px){\n  ${five} .hs-day span:first-child:not(:only-child):not(.hs-yday){display:none;}\n}`);
+    expect(css).toContain(`@media (max-width: 359px){\n  ${five} .hs-day .hs-yday{display:none;}\n  ${five} .hs-day .hs-yday-date{display:block;}\n}`);
+    // Under 330 a date alone needs more than the 52 left: set closer, reaching 12 into the first column.
+    expect(css).toContain(`@media (max-width: 329px){\n  ${five} .hs-day{margin-right:-12px;letter-spacing:-0.04em;}\n}`);
+  });
   it("the Today list under every daily's finish: 'Ballpark · Three numbers · Play', and the day counts five", () => {
     const html = renderToStaticMarkup(React.createElement(DailyDone, {
       game: 'footle', edition: 210, won: true, bucket: 3, layout: 'one', xpTotal: 500,

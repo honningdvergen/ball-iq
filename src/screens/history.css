@@ -116,7 +116,7 @@
    "man. 23. nov." where English has "Mon 23 Nov"): under 390 wide such a name does not fit, and
    some days would lose their weekday and some keep it. There every older day is its date alone. */
 @media (max-width: 389px){
-  .hs .hs-list.is-long .hs-day span:first-child:not(:only-child){display:none;}
+  .hs .hs-list.is-long .hs-day span:first-child:not(:only-child):not(.hs-yday){display:none;}
 }
 /* A game to play. The button is the whole column wide and 48 of the row's 52 high. On Today it
    carries a round well, 36 across, in a wash of the game's colour: the one loud thing in the list.
@@ -140,6 +140,27 @@
    the four do. */
 .hs .hs-list:has(> .hs-heads > :nth-child(6)){--hs-col:clamp(44px,calc((min(100vw,420px) - 161px) / 5),var(--hs-colmax));}
 .hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-row,.hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-heads{grid-template-columns:minmax(0,1fr) repeat(5,var(--hs-col));}
+/* The day's name beside five (29 Nov 2026): about 97 at 393, 83 at 375, 68 at 360 and 52 at 320,
+   where "Wed 13 May" needs 96.5 and "Yesterday" about 75. Under 390 every older day is its date
+   alone, as a long locale's are (.is-long above): one way down the whole list. Under 360
+   yesterday's row shows its short date too (DayName, DailyScreen.jsx, gives it the date as a
+   second part only when there are five columns); "Today" fits and stays. The row's spoken name
+   (rowAria) keeps the full words. With four columns none of this matches. */
+.hs .hs-yday-date{display:none;}
+@media (max-width: 389px){
+  .hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-day span:first-child:not(:only-child):not(.hs-yday){display:none;}
+}
+@media (max-width: 359px){
+  .hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-day .hs-yday{display:none;}
+  .hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-day .hs-yday-date{display:block;}
+}
+/* Under 330 even a date alone is wider than the 52 left (up to 58.4: "10 sept", measured in WebKit
+   at 16/500 set a hair closer), so there the name is set closer still and reaches 12 into the first
+   column, not 8: 56 of room for at most 55. The first column's tick stays 4 clear of it, the type
+   keeps its 16 and the columns their 44. */
+@media (max-width: 329px){
+  .hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-day{margin-right:-12px;letter-spacing:-0.04em;}
+}
 
 /* The smallest phones (under 360 wide): the page's gutter is 16 where it is 20, a card's side
    padding 12 where it was 16, the gap beside a well 10 where it was 12, and the four columns 44
