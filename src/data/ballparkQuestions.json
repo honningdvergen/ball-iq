@@ -24,6 +24,101 @@
    "ball-weight-g",
    "wc-goals-total",
    "wc18-final-viewers"
+  ],
+  [
+   "goal-width-m",
+   "shearer-pl-goals",
+   "wc22-final-crowd"
+  ],
+  [
+   "euro-fastest-goal-s",
+   "maldini-milan-apps",
+   "neymar-psg-fee"
+  ],
+  [
+   "chelsea-0405-conceded",
+   "messi-barca-goals",
+   "weuro25-attendance"
+  ],
+  [
+   "crossbar-height-m",
+   "klopp-liverpool-games",
+   "wc22-prize-money"
+  ],
+  [
+   "thompson-13-goals",
+   "wembley-trophy-steps",
+   "wenger-arsenal-games"
+  ],
+  [
+   "liverpool-1819-points",
+   "sinclair-intl-goals",
+   "real-madrid-revenue-2324"
+  ],
+  [
+   "penalty-area-depth-m",
+   "rooney-utd-goals",
+   "weuro22-final-crowd"
+  ],
+  [
+   "lewandowski-bundesliga-season",
+   "giggs-utd-apps",
+   "pl-goals-9293"
+  ],
+  [
+   "nuremberg-yellow-cards",
+   "messi-laliga-goals",
+   "wwc23-attendance"
+  ],
+  [
+   "centre-circle-radius-m",
+   "henry-arsenal-goals",
+   "euro24-prize-money"
+  ],
+  [
+   "haaland-2223-goals",
+   "totti-roma-goals",
+   "spurs-arsenal-wembley-crowd"
+  ],
+  [
+   "klose-wc-goals",
+   "juventus-1314-points",
+   "cwc25-prize-pot"
+  ],
+  [
+   "ball-circumference-max-cm",
+   "rush-liverpool-goals",
+   "wwc99-final-crowd"
+  ],
+  [
+   "goal-area-depth-m",
+   "wc22-goals",
+   "ramos-spain-caps"
+  ],
+  [
+   "messi-2012-goals",
+   "mane-hattrick-s",
+   "intl-pitch-max-length-m"
+  ],
+  [
+   "chelsea-home-unbeaten-run",
+   "muller-bundesliga-goals",
+   "wembley-arch-m"
+  ],
+  [
+   "ball-max-pressure-atm",
+   "wambach-intl-goals",
+   "messi-barca-apps"
+  ],
+  [
+   "leverkusen-unbeaten-run",
+   "salah-ucl-hattrick-s",
+   "euro2020-goals"
+  ],
+  [
+   "corner-flagpost-min-m",
+   "lampard-chelsea-goals",
+   "euro24-goals"
   ]
  ],
  "questions": [
@@ -191,6 +286,638 @@
    "source": {
     "name": "FIFA",
     "url": "https://inside.fifa.com/news/more-than-half-the-world-watched-record-breaking-2018-world-cup"
+   }
+  },
+  {
+   "id": "goal-width-m",
+   "q": "Under the Laws of the Game, how wide is a goal between the inside of the posts, in metres?",
+   "answer": 7.32,
+   "unit": "metres",
+   "how": "The old measure was eight yards, and a yard is a little under a metre.",
+   "source": {
+    "name": "IFAB Laws of the Game",
+    "url": "https://www.theifab.com/laws/latest/the-field-of-play/"
+   }
+  },
+  {
+   "id": "shearer-pl-goals",
+   "q": "How many Premier League goals did Alan Shearer score across his career with Blackburn and Newcastle?",
+   "answer": 260,
+   "unit": "goals",
+   "how": "Fourteen seasons, the best at Blackburn worth thirty or more.",
+   "source": {
+    "name": "Premier League",
+    "url": "https://www.premierleague.com/news/1251150"
+   }
+  },
+  {
+   "id": "wc22-final-crowd",
+   "q": "How many spectators were inside Lusail Stadium for the 2022 World Cup final between Argentina and France?",
+   "answer": 88966,
+   "unit": "people",
+   "how": "The biggest World Cup crowd since the 1994 final in Pasadena, which was just over 94,000.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/en/news/triumphant-argentina-conclude-unprecedented-fifa-world-cup"
+   }
+  },
+  {
+   "id": "euro-fastest-goal-s",
+   "q": "Nedim Bajrami scored the fastest goal in men's European Championship history, for Albania against Italy at Euro 2024. How many seconds after kick-off?",
+   "answer": 23,
+   "unit": "seconds",
+   "how": "The record he broke, from 2004, was a little over a minute.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/88669-fastest-goal-in-a-football-soccer-uefa-european-championships-match"
+   }
+  },
+  {
+   "id": "maldini-milan-apps",
+   "q": "How many official matches did Paolo Maldini play for AC Milan, from 1985 to 2009?",
+   "answer": 902,
+   "unit": "matches",
+   "how": "Twenty-five seasons at thirty-five or forty games each.",
+   "source": {
+    "name": "AC Milan",
+    "url": "https://www.acmilan.com/en/club/legends/players/paolo-maldini"
+   }
+  },
+  {
+   "id": "neymar-psg-fee",
+   "q": "Paris Saint-Germain signed Neymar from Barcelona in August 2017 by paying his release clause. How much was it, in euros?",
+   "answer": 222000000,
+   "unit": "euros",
+   "how": "More than double the world record Manchester United had paid for Paul Pogba a year earlier, 105 million.",
+   "source": {
+    "name": "Associated Press via Fox Sports",
+    "url": "https://foxsports.com/stories/other/spanish-soccer-club-barcelona-says-neymars-representatives-have-paid-222-million-euros-to-release-him-from-contract"
+   },
+   "prefix": "€"
+  },
+  {
+   "id": "chelsea-0405-conceded",
+   "q": "How many Premier League goals did Chelsea concede in 38 games in 2004-05, José Mourinho's first season?",
+   "answer": 15,
+   "unit": "goals",
+   "how": "They kept 25 clean sheets, so the goals came in just a handful of games.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/83299-fewest-goals-conceded-in-a-premier-league-season"
+   }
+  },
+  {
+   "id": "messi-barca-goals",
+   "q": "How many official goals did Lionel Messi score for Barcelona's first team, from his debut in 2004 to his departure in 2021?",
+   "answer": 672,
+   "unit": "goals",
+   "how": "Seventeen seasons, the best of them worth fifty or more.",
+   "source": {
+    "name": "FC Barcelona",
+    "url": "https://www.fcbarcelona.com/en/football/first-team/actualites/2070529/leo-messi-lhomme-qui-battait-des-records"
+   }
+  },
+  {
+   "id": "weuro25-attendance",
+   "q": "How many spectators in total attended the 31 matches of Women's Euro 2025 in Switzerland, a record for the tournament?",
+   "answer": 657291,
+   "unit": "people",
+   "how": "31 matches averaging about 21,000 in mostly small, sold-out grounds.",
+   "source": {
+    "name": "UEFA",
+    "url": "https://www.uefa.com/womenseuro/news/029b-1e3dbb1ab3fe-1fadb3a596e8-1000--women-s-euro-2025-all-the-records-set-in-switzerland"
+   }
+  },
+  {
+   "id": "crossbar-height-m",
+   "q": "Under the Laws of the Game, how high is the lower edge of the crossbar above the ground, in metres?",
+   "answer": 2.44,
+   "unit": "metres",
+   "how": "The old measure was eight feet, and a foot is about 30 centimetres.",
+   "source": {
+    "name": "IFAB Laws of the Game",
+    "url": "https://www.theifab.com/laws/latest/the-field-of-play/"
+   }
+  },
+  {
+   "id": "klopp-liverpool-games",
+   "q": "How many matches did Jürgen Klopp take charge of as Liverpool manager in all competitions, from October 2015 to May 2024?",
+   "answer": 491,
+   "unit": "matches",
+   "how": "Eight and a half seasons at about fifty-five games each.",
+   "source": {
+    "name": "Liverpool FC",
+    "url": "https://www.liverpoolfc.com/news/35-fascinating-stats-about-jurgen-klopps-liverpool-reign"
+   }
+  },
+  {
+   "id": "wc22-prize-money",
+   "q": "How much prize money did FIFA pay out to the 32 teams at the 2022 World Cup in Qatar, in US dollars?",
+   "answer": 440000000,
+   "unit": "dollars",
+   "how": "The champions alone took 42 million of it, and 32 teams shared the rest.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/en/news/fifa-president-welcomes-participants-to-team-seminar"
+   },
+   "prefix": "$"
+  },
+  {
+   "id": "thompson-13-goals",
+   "q": "Australia beat American Samoa 31-0 in a World Cup qualifier in April 2001. How many of those goals did Archie Thompson score?",
+   "answer": 13,
+   "unit": "goals",
+   "how": "A teammate scored eight, and Thompson had a good few more.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/en/news/the-story-behind-an-unlikely-world-record"
+   }
+  },
+  {
+   "id": "wembley-trophy-steps",
+   "q": "How many steps do winning captains climb on the trophy presentation route at the new Wembley?",
+   "answer": 107,
+   "unit": "steps",
+   "how": "The old stadium had a famous 39, and the new one has getting on for three times as many.",
+   "source": {
+    "name": "Wembley Stadium",
+    "url": "https://help.wembleystadium.com/support/solutions/articles/7000028145-stats-and-facts"
+   }
+  },
+  {
+   "id": "wenger-arsenal-games",
+   "q": "How many matches did Arsène Wenger take charge of as Arsenal manager, from 1996 to 2018?",
+   "answer": 1235,
+   "unit": "matches",
+   "how": "Twenty-two seasons at about fifty-five games each.",
+   "source": {
+    "name": "ESPN",
+    "url": "https://africa.espn.com/football/story/_/id/37554003/arsene-wenger-happy-end-human-adventure-final-arsenal-game"
+   }
+  },
+  {
+   "id": "liverpool-1819-points",
+   "q": "How many points did Liverpool finish with in the 2018-19 Premier League, when they still came second to Manchester City?",
+   "answer": 97,
+   "unit": "points",
+   "how": "Thirty-eight games at well over two and a half points each.",
+   "source": {
+    "name": "Premier League",
+    "url": "https://www.premierleague.com/en/news/4204873"
+   }
+  },
+  {
+   "id": "sinclair-intl-goals",
+   "q": "How many international goals did Christine Sinclair score for Canada before she retired from international football in December 2023?",
+   "answer": 190,
+   "unit": "goals",
+   "how": "331 games for her country at better than one goal every two games.",
+   "source": {
+    "name": "ESPN",
+    "url": "https://www.espn.com/soccer/report/_/gameId/689710"
+   }
+  },
+  {
+   "id": "real-madrid-revenue-2324",
+   "q": "According to Deloitte, how much revenue did Real Madrid generate in the 2023-24 season, in euros?",
+   "answer": 1045500000,
+   "unit": "euros",
+   "how": "Matchday income alone was 248 million, roughly a quarter of the total.",
+   "source": {
+    "name": "ESPN (Deloitte Football Money League 2025)",
+    "url": "https://global.espn.com/football/story/_/id/43516587/real-madrid-post-record-revenue-1-billion-deloitte"
+   },
+   "prefix": "€"
+  },
+  {
+   "id": "penalty-area-depth-m",
+   "q": "Under the Laws of the Game, how far does the penalty area reach out from the goal line, in metres?",
+   "answer": 16.5,
+   "unit": "metres",
+   "how": "It is the eighteen-yard box, and a yard is a little under a metre.",
+   "source": {
+    "name": "IFAB Laws of the Game",
+    "url": "https://www.theifab.com/laws/latest/the-field-of-play/"
+   }
+  },
+  {
+   "id": "rooney-utd-goals",
+   "q": "How many goals did Wayne Rooney score for Manchester United in all competitions, the club record?",
+   "answer": 253,
+   "unit": "goals",
+   "how": "Thirteen seasons at about twenty a season.",
+   "source": {
+    "name": "FourFourTwo",
+    "url": "https://www.fourfourtwo.com/features/how-many-goals-did-wayne-rooney-score-in-his-career"
+   }
+  },
+  {
+   "id": "weuro22-final-crowd",
+   "q": "How many spectators watched England beat Germany in the Women's Euro 2022 final at Wembley?",
+   "answer": 87192,
+   "unit": "people",
+   "how": "Wembley holds about 90,000 and it was all but full.",
+   "source": {
+    "name": "UEFA",
+    "url": "https://uefa.com/womenseuro/news/0276-15748cb0ba74-f342af5f57b8-1000--biggest-women-s-euro-crowds-attendance-record-smashed-in-2022"
+   }
+  },
+  {
+   "id": "lewandowski-bundesliga-season",
+   "q": "How many Bundesliga goals did Robert Lewandowski score for Bayern Munich in the 2020-21 season?",
+   "answer": 41,
+   "unit": "goals",
+   "how": "Thirty-four rounds, and he still averaged more than a goal a round.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/478177-most-goals-scored-by-a-player-in-a-single-bundesliga-season"
+   }
+  },
+  {
+   "id": "giggs-utd-apps",
+   "q": "How many appearances did Ryan Giggs make for Manchester United in all competitions, the club record?",
+   "answer": 963,
+   "unit": "matches",
+   "how": "Twenty-four seasons, most of them forty-odd games long.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/news/2014/5/ryan-giggs-retires-we-salute-record-breaking-manchester-united-legend-57533"
+   }
+  },
+  {
+   "id": "pl-goals-9293",
+   "q": "How many goals were scored in the first Premier League season, 1992-93, when 22 clubs played 42 games each?",
+   "answer": 1222,
+   "unit": "goals",
+   "how": "462 matches at a little over two and a half goals each.",
+   "source": {
+    "name": "Premier League",
+    "url": "https://premierleague.com/news/4029394"
+   }
+  },
+  {
+   "id": "nuremberg-yellow-cards",
+   "q": "In the 2006 World Cup match between Portugal and the Netherlands, the Battle of Nuremberg, how many yellow cards did referee Valentin Ivanov show, counting the second yellows that led to red cards?",
+   "answer": 16,
+   "unit": "yellow cards",
+   "how": "Four players were sent off, each for a second booking, on top of plenty of single ones.",
+   "source": {
+    "name": "NBC Sports",
+    "url": "https://www.nbcsports.com/soccer/news/revisiting-the-battle-of-nuremberg-portugal-and-netherlands"
+   }
+  },
+  {
+   "id": "messi-laliga-goals",
+   "q": "How many La Liga goals did Lionel Messi score for Barcelona, the competition's all-time record?",
+   "answer": 474,
+   "unit": "goals",
+   "how": "520 league games at a bit under a goal a game.",
+   "source": {
+    "name": "UEFA",
+    "url": "https://www.uefa.com/news-media/news/0242-0e97e0ac1cb3-eef786ff788c-1000--messi-all-his-records/"
+   }
+  },
+  {
+   "id": "wwc23-attendance",
+   "q": "How many spectators in total attended the 64 matches of the 2023 Women's World Cup in Australia and New Zealand?",
+   "answer": 1978274,
+   "unit": "people",
+   "how": "64 matches averaging about 31,000.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/en/tournament-organisation/fifa-womens-world-cup-2023-tournament-recap"
+   }
+  },
+  {
+   "id": "centre-circle-radius-m",
+   "q": "Under the Laws of the Game, what is the radius of the centre circle, in metres?",
+   "answer": 9.15,
+   "unit": "metres",
+   "how": "It is the same distance a wall must stand from a free kick: ten yards.",
+   "source": {
+    "name": "IFAB Laws of the Game",
+    "url": "https://www.theifab.com/laws/latest/the-field-of-play/"
+   }
+  },
+  {
+   "id": "henry-arsenal-goals",
+   "q": "How many goals did Thierry Henry score for Arsenal in all competitions, the club record?",
+   "answer": 228,
+   "unit": "goals",
+   "how": "377 games at well over one goal every two games.",
+   "source": {
+    "name": "Arsenal",
+    "url": "https://www.arsenal.com/news/news-archive/20141218/behind-the-numbers-henry-s-goals"
+   }
+  },
+  {
+   "id": "euro24-prize-money",
+   "q": "How much prize money did UEFA set aside for the 24 teams at Euro 2024, in euros?",
+   "answer": 331000000,
+   "unit": "euros",
+   "how": "Every team got 9.25 million just for turning up, before any bonuses for winning.",
+   "source": {
+    "name": "UEFA",
+    "url": "https://www.uefa.com/uefaeuro/history/news/028e-1b21849e93f4-be827f967791-1000--uefa-euro-2024-where-the-revenue-comes-from-and-where-it/"
+   },
+   "prefix": "€"
+  },
+  {
+   "id": "haaland-2223-goals",
+   "q": "How many Premier League goals did Erling Haaland score in 2022-23, his first season at Manchester City?",
+   "answer": 36,
+   "unit": "goals",
+   "how": "A little under one goal per round in a 38-game season.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/523344-most-goals-by-a-football-soccer-player-in-an-english-premier-league-season-38"
+   }
+  },
+  {
+   "id": "totti-roma-goals",
+   "q": "How many goals did Francesco Totti score for Roma in all competitions, from 1993 to 2017?",
+   "answer": 307,
+   "unit": "goals",
+   "how": "786 games for one club at a bit under one goal every two and a half games.",
+   "source": {
+    "name": "AS Roma",
+    "url": "https://www.asroma.com/en/club/history/hall-of-fame/15259/francesco-totti"
+   }
+  },
+  {
+   "id": "spurs-arsenal-wembley-crowd",
+   "q": "Tottenham beat Arsenal at Wembley in February 2018, while their new ground was being built, in front of a record Premier League crowd. How many people?",
+   "answer": 83222,
+   "unit": "people",
+   "how": "Wembley holds 90,000, and a few weeks earlier 81,978 had watched Spurs beat Manchester United there.",
+   "source": {
+    "name": "Premier League",
+    "url": "https://premierleague.com/news/605547"
+   }
+  },
+  {
+   "id": "klose-wc-goals",
+   "q": "How many World Cup finals goals did Miroslav Klose score for Germany across the 2002, 2006, 2010 and 2014 tournaments?",
+   "answer": 16,
+   "unit": "goals",
+   "how": "Four tournaments, and he scored five in each of the first two.",
+   "source": {
+    "name": "UEFA",
+    "url": "https://www.uefa.com/european-qualifiers/news/0252-0d0418c41a5b-4cbf2a6b6894-1000--master-predator-miroslav-klose-retires"
+   }
+  },
+  {
+   "id": "juventus-1314-points",
+   "q": "How many points did Juventus win in the 2013-14 Serie A season, the league's record?",
+   "answer": 102,
+   "unit": "points",
+   "how": "Thirty-eight games at about two and two-thirds points each.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/777977-most-points-by-a-team-in-a-football-soccer-serie-a-season"
+   }
+  },
+  {
+   "id": "cwc25-prize-pot",
+   "q": "What was the total prize money pot FIFA set for the 32-team Club World Cup in the USA in 2025, in US dollars?",
+   "answer": 1000000000,
+   "unit": "dollars",
+   "how": "The 2023 edition paid out about 16 million; this one was roughly sixty times that.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/en/news/club-world-cup-2025-record-prize-money-unprecedented-solidarity-benefit-club-football"
+   },
+   "prefix": "$"
+  },
+  {
+   "id": "ball-circumference-max-cm",
+   "q": "Under the Laws of the Game, what is the largest a match ball's circumference may be, in centimetres?",
+   "answer": 70,
+   "unit": "centimetres",
+   "how": "A size five ball is a bit over twenty centimetres across, and circumference is about three times that.",
+   "source": {
+    "name": "IFAB Laws of the Game",
+    "url": "https://www.theifab.com/laws/latest/the-ball/"
+   }
+  },
+  {
+   "id": "rush-liverpool-goals",
+   "q": "How many goals did Ian Rush score for Liverpool in all competitions across his two spells, between 1980 and 1996?",
+   "answer": 346,
+   "unit": "goals",
+   "how": "660 games at a bit better than one goal every two games.",
+   "source": {
+    "name": "Liverpool FC",
+    "url": "https://www.liverpoolfc.com/info/ian-rush"
+   }
+  },
+  {
+   "id": "wwc99-final-crowd",
+   "q": "How many people watched the United States beat China in the 1999 Women's World Cup final at the Rose Bowl in Pasadena?",
+   "answer": 90185,
+   "unit": "people",
+   "how": "A full Rose Bowl, the stadium that had staged the men's World Cup final five years earlier.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/en/news/mo-3003-usa-v-chn-1999-wwc-3069388"
+   }
+  },
+  {
+   "id": "goal-area-depth-m",
+   "q": "Under the Laws of the Game, how far does the goal area, the six-yard box, reach out from the goal line, in metres?",
+   "answer": 5.5,
+   "unit": "metres",
+   "how": "Six yards, and a yard is a little under a metre.",
+   "source": {
+    "name": "IFAB Laws of the Game",
+    "url": "https://www.theifab.com/laws/latest/the-field-of-play/"
+   }
+  },
+  {
+   "id": "wc22-goals",
+   "q": "How many goals were scored at the 2022 World Cup in Qatar, a record for a 32-team tournament?",
+   "answer": 172,
+   "unit": "goals",
+   "how": "64 matches at a little under three goals a game.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/en/news/triumphant-argentina-conclude-unprecedented-fifa-world-cup"
+   }
+  },
+  {
+   "id": "ramos-spain-caps",
+   "q": "How many caps did Sergio Ramos win for Spain before he retired from international football in 2023?",
+   "answer": 180,
+   "unit": "caps",
+   "how": "Sixteen years from his debut in 2005, at about eleven games a year.",
+   "source": {
+    "name": "Associated Press via Fox Sports",
+    "url": "https://www.foxsports.com/stories/soccer/spain-legend-sergio-ramos-retires-from-international-soccer"
+   }
+  },
+  {
+   "id": "messi-2012-goals",
+   "q": "How many goals did Lionel Messi score in official matches for Barcelona and Argentina in the calendar year 2012?",
+   "answer": 91,
+   "unit": "goals",
+   "how": "Nearly two a week for a whole year.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/106274-most-football-goals-scored-in-a-calendar-year"
+   }
+  },
+  {
+   "id": "mane-hattrick-s",
+   "q": "Sadio Mané scored the fastest hat-trick in Premier League history for Southampton against Aston Villa in May 2015. How many seconds passed between his first goal and his third?",
+   "answer": 176,
+   "unit": "seconds",
+   "how": "Under three minutes, so take three minutes and knock a few seconds off.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/385454-fastest-hat-trick-in-a-football-soccer-english-premier-league-match"
+   }
+  },
+  {
+   "id": "intl-pitch-max-length-m",
+   "q": "Under the Laws of the Game, what is the longest a pitch may be for an international match, in metres?",
+   "answer": 110,
+   "unit": "metres",
+   "how": "Big stadium pitches are a little over a hundred metres, and the cap sits just above them.",
+   "source": {
+    "name": "IFAB Laws of the Game",
+    "url": "https://www.theifab.com/laws/latest/the-field-of-play/"
+   }
+  },
+  {
+   "id": "chelsea-home-unbeaten-run",
+   "q": "Liverpool ended a long unbeaten run of Chelsea's home Premier League games at Stamford Bridge in October 2008. How many matches had it lasted?",
+   "answer": 86,
+   "unit": "matches",
+   "how": "Chelsea had not lost a league game at home since February 2004, and a season has nineteen.",
+   "source": {
+    "name": "UEFA",
+    "url": "https://uefa.com/news-media/news/01d2-0e70325d4c0a-094526dfd1e9-1000--alonso-and-liverpool-conquer-stamford-bridge"
+   }
+  },
+  {
+   "id": "muller-bundesliga-goals",
+   "q": "How many Bundesliga goals did Gerd Müller score for Bayern Munich in his career, which ended in 1979?",
+   "answer": 365,
+   "unit": "goals",
+   "how": "427 league games at well over three goals every four games.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/478174-most-bundesliga-goals-scored-by-a-player"
+   }
+  },
+  {
+   "id": "wembley-arch-m",
+   "q": "How tall is the arch over the new Wembley Stadium, which opened in 2007, in metres?",
+   "answer": 133,
+   "unit": "metres",
+   "how": "The roof itself is about 52 metres above the pitch, and the arch towers well over twice that.",
+   "source": {
+    "name": "Wembley Stadium",
+    "url": "https://help.wembleystadium.com/support/solutions/articles/7000028145-stats-and-facts"
+   }
+  },
+  {
+   "id": "ball-max-pressure-atm",
+   "q": "Under the Laws of the Game, what is the highest pressure a match ball may be pumped to at sea level, in atmospheres?",
+   "answer": 1.1,
+   "unit": "atmospheres",
+   "how": "The allowed range starts a little over half an atmosphere and ends a little over one.",
+   "source": {
+    "name": "IFAB Laws of the Game",
+    "url": "https://www.theifab.com/laws/latest/the-ball/"
+   }
+  },
+  {
+   "id": "wambach-intl-goals",
+   "q": "How many international goals did Abby Wambach score for the United States before she retired in December 2015?",
+   "answer": 184,
+   "unit": "goals",
+   "how": "255 games for her country at about seven goals in every ten.",
+   "source": {
+    "name": "U.S. Soccer",
+    "url": "https://www.ussoccer.com/stories/2015/12/wnt-sends-off-abby-wambach-in-front-of-record-crowd-in-new-orleans"
+   }
+  },
+  {
+   "id": "messi-barca-apps",
+   "q": "How many official matches did Lionel Messi play for Barcelona's first team, from 2004 to 2021?",
+   "answer": 778,
+   "unit": "matches",
+   "how": "Seventeen seasons, most of them around fifty games long, with a slow start.",
+   "source": {
+    "name": "FC Barcelona",
+    "url": "https://www.fcbarcelona.com/en/football/first-team/actualites/2070529/leo-messi-lhomme-qui-battait-des-records"
+   }
+  },
+  {
+   "id": "leverkusen-unbeaten-run",
+   "q": "Bayer Leverkusen lost the 2024 Europa League final to Atalanta in May 2024. How many matches in a row had they gone without defeat in all competitions before it?",
+   "answer": 51,
+   "unit": "matches",
+   "how": "A whole unbeaten Bundesliga season of 34, plus cup and European runs.",
+   "source": {
+    "name": "UEFA",
+    "url": "https://www.uefa.com/uefaeuropaleague/news/028d-1af3bf5e7e68-7d9202792002-1000--report-lookman-treble-wins-the-europa-league-for-atalanta/"
+   }
+  },
+  {
+   "id": "salah-ucl-hattrick-s",
+   "q": "Mohamed Salah came off the bench at Rangers in October 2022 and scored the fastest hat-trick in Champions League history. How many seconds passed between his first goal and his third?",
+   "answer": 372,
+   "unit": "seconds",
+   "how": "A bit over six minutes.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/101475-fastest-champions-league-hat-trick"
+   }
+  },
+  {
+   "id": "euro2020-goals",
+   "q": "How many goals were scored in the 51 matches at Euro 2020, played in the summer of 2021?",
+   "answer": 142,
+   "unit": "goals",
+   "how": "51 matches at almost three goals each.",
+   "source": {
+    "name": "UEFA",
+    "url": "https://www.uefa.com/uefaeuro/history/news/026a-12a12861a321-17e294c3aa1f-1000--euro-2020-smashes-finals-goal-records/"
+   }
+  },
+  {
+   "id": "corner-flagpost-min-m",
+   "q": "Under the Laws of the Game, what is the minimum height of a corner flagpost, in metres?",
+   "answer": 1.5,
+   "unit": "metres",
+   "how": "Five feet, and a foot is about 30 centimetres.",
+   "source": {
+    "name": "IFAB Laws of the Game",
+    "url": "https://www.theifab.com/laws/latest/the-field-of-play/"
+   }
+  },
+  {
+   "id": "lampard-chelsea-goals",
+   "q": "How many goals did Frank Lampard score for Chelsea in all competitions, the club record, from 2001 to 2014?",
+   "answer": 211,
+   "unit": "goals",
+   "how": "Thirteen seasons, and in his best years a midfielder getting twenty or more.",
+   "source": {
+    "name": "TNT Sports",
+    "url": "https://www.tntsports.co.uk/football/frank-lampards-career-in-statistics-record-chelsea-haul-and-england-centurion_sto6045529/story.shtml"
+   }
+  },
+  {
+   "id": "euro24-goals",
+   "q": "How many goals were scored in the 51 matches at Euro 2024 in Germany?",
+   "answer": 117,
+   "unit": "goals",
+   "how": "51 matches at a little over two goals each.",
+   "source": {
+    "name": "UEFA",
+    "url": "https://www.uefa.com/uefaeuro/history/news/028f-1b576b28f7fa-cee972075ef0-1000--euro-2024-in-numbers/"
    }
   }
  ]
