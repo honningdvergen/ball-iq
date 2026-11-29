@@ -104,6 +104,14 @@ button.mq-lk:focus-visible { outline: 2px solid #fff; outline-offset: 4px; borde
   font: 600 16px/1 var(--font, Inter, system-ui, sans-serif); color: #fff; caret-color: #8AE042;
 }
 .mq-search input::placeholder { color: rgba(255, 255, 255, 0.82); opacity: 1; }
+/* THE FOCUS RING IS THE PILL'S, NOT THE INPUT'S (29 Nov 2026). Alex, of the live page: "what is that
+   ugly green rectangle around the search bar here?" The app's own rule (app.css, input:focus-visible)
+   has the same weight as `.mq-search input` above, so wherever it loads after this file it drew its
+   2px outline on the bare input: a square ring inside a round field, poking past the curve at both
+   ends, for as long as anyone typed. This one outweighs it; the field's focus shows on the pill
+   itself (.is-on above), and :focus-within says the same for any focus the screen does not track. */
+.mq-search input:focus-visible { outline: none; }
+.mq-search:focus-within { box-shadow: inset 0 0 0 1.5px rgba(138, 224, 66, 0.7); }
 
 /* ── Rows in a filled card: suggestions and the starters ─────────────────── */
 .mq-list-card { margin-top: 10px; padding: 0 14px; border-radius: 20px; background: var(--s1); }
