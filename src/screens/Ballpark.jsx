@@ -28,9 +28,26 @@
 // /play?ballpark=1 on the web only (never inside the native shell), so Alex can
 // play it on his phone before anything is decided. The schedule is a short
 // frozen list that repeats (lib/ballpark.js says what it needs before launch).
+//
+// A DAILY, BEHIND THE PREVIEW SWITCH (29 Nov 2026). Where BALLPARK_LIVE says
+// so (lib/ballparkPreview.js: a test build only), a finished day is a daily
+// like the other four: moving on from the third reveal sends
+// biq:daily-completed once (App.jsx pays the XP, ticks the streak and writes
+// the score row), the header carries the streak chip, and under the day's card
+// comes the panel every daily ends on (components/DailyDone.jsx: the Today
+// list, the XP card) and Back to Home. With the switch off the day ends as it
+// did, on its card and Share. ?day=N (the web door) is a test play either way:
+// it is never announced, and its panel is the one an old puzzle gets.
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ChevronLeft, Delete, ArrowRight, Share, Check, ArrowUpRight, Users } from "lucide-react";
 import "./ballpark.css";
+import { BALLPARK_LIVE } from "../lib/ballparkPreview.js";
+import { resolveDailyServices } from "../games/dailyServices.js";
+import { DailyDone } from "../components/DailyDone.jsx";
+import { StreakChip } from "../components/StreakChip.jsx";
+import ResultFoot from "../components/ResultFoot.jsx";
+import { getBallparkXP } from "../lib/dailyXp.js";
+import { ballparkMoveOn, ballparkBackfill } from "../lib/ballparkSave.js";
 import {
   BALLPARK_PER_DAY, BALLPARK_DAYS, BALLPARK_GREEN, BALLPARK_YELLOW, BALLPARK_ORANGE, BALLPARK_RED,
   ballparkSlot, ballparkSaveKey, ballparkDay, ballparkTier, ballparkMiss, ballparkTierColour, ballparkTierInk,
@@ -310,7 +327,8 @@ function Reveal({ q, guess, last, onNext }) {
 }
 
 // ── DONE ───────────────────────────────────────────────────────────────────
-function Done({ slot, questions, guesses, track, onDay }) {
+// `panel`: a live day, whose panel under this says when the next numbers come.
+function Done({ slot, questions, guesses, track, panel = false }) {
   const locale = fmtLocale();
   const count = ballparkCount(guesses, questions);
   const tiers = questions.map((q, i) => ballparkTier(guesses[i], q.answer));
@@ -325,7 +343,6 @@ function Done({ slot, questions, guesses, track, onDay }) {
     const how = await shareOrCopy(text);
     if (how) { track?.("bp-share", { how }); setSaid(how); }
   };
-  const others = BALLPARK_DAYS.map((_, i) => i + 1).filter((n) => n !== slot);
   const dots = useMemo(() => questions.map((q, i) => ({ guess: guesses[i], answer: q.answer })), [questions, guesses]);
   const dayLabel = questions.map((q, i) => t("bp.trackDayItem", { n: i + 1, miss: missText(guesses[i], q.answer, locale), band: t(`bp.band.${tiers[i]}`) })).join(" ");
 
@@ -366,24 +383,20 @@ function Done({ slot, questions, guesses, track, onDay }) {
           {said === "copied" ? <Check size={18} strokeWidth={2.6} aria-hidden="true" /> : <Share size={18} strokeWidth={2.4} aria-hidden="true" />}
           {said === "copied" ? t("bp.copied") : t("bp.share")}
         </button>
-        <p className="bp-rule">{t("bp.tomorrow")}</p>
-      </div>
-
-      {/* Prototype only: the other frozen days, so the whole set can be played now. */}
-      <div className="bp-proto">
-        <p className="bp-proto-h">{t("bp.proto", { n: slot, m: BALLPARK_DAYS.length })}</p>
-        <div className="bp-proto-days">
-          {others.map((n) => (
-            <button key={n} type="button" className="bp-link" onClick={() => onDay(n)}>{t("bp.otherDay", { n })}</button>
-          ))}
-        </div>
+        {/* When the next numbers come: the panel's caption says it under a
+            live day ("New puzzles in ..."), so it is said here only without one. */}
+        {panel ? null : <p className="bp-rule">{t("bp.tomorrow")}</p>}
       </div>
     </>
   );
 }
 
 // ── THE SCREEN ─────────────────────────────────────────────────────────────
-function BallparkDay({ slot, saveKey, onBack, track, onDay }) {
+// `forced`: a day opened on purpose with ?day=N. A test play: never announced,
+// and its panel is the one an old puzzle gets (no XP, "doesn't count").
+function BallparkDay({ slot, saveKey, forced, onBack, track, services }) {
+  const live = BALLPARK_LIVE;
+  const { dailyDone, paysXp } = resolveDailyServices(services);
   const questions = useMemo(() => ballparkDay(slot), [slot]);
   // Read once. A day reopened part-way comes back where it was left: on the
   // reveal of a guess whose answer has not been moved on from, else on the first
@@ -397,7 +410,12 @@ function BallparkDay({ slot, saveKey, onBack, track, onDay }) {
     if (started.current) return;
     started.current = true;
     track?.("bp-open", { day: slot, at: saved.g.length });
-  }, [track, slot, saved]);
+    // A day finished before the count was saved (guesses only) gets its count
+    // now, for Home and History, and nothing else: it was finished before this
+    // screen opened, so it is not announced again and pays nothing again.
+    const backfill = questions.length >= BALLPARK_PER_DAY ? ballparkBackfill(saved, ballparkCount(saved.g, questions)) : null;
+    if (backfill !== null) saveBallpark(saveKey, saved.g, saved.seen, undefined, backfill);
+  }, [track, slot, saved, saveKey, questions]);
 
   const q = questions[at];
   const answered = guesses[at] > 0;
@@ -420,27 +438,68 @@ function BallparkDay({ slot, saveKey, onBack, track, onDay }) {
   const next = useCallback(() => {
     if (moved.current !== at || locked.current <= at) return;
     moved.current = at + 1;
-    saveBallpark(saveKey, guesses, at + 1);
-    if (at >= BALLPARK_PER_DAY - 1) {
-      track?.("bp-finish", { day: slot, count: ballparkCount(guesses, questions) });
+    // THE FINISH, ONCE A DAY (lib/ballparkSave.js ballparkMoveOn). Only on the
+    // move on from the third reveal: a day already finished opens on its score
+    // and never comes through here, and the refs above stop a double tap.
+    // App.jsx pays the XP, ticks the streak and writes the score row.
+    const step = ballparkMoveOn({ at, count: ballparkCount(guesses, questions), live, forced, slot });
+    saveBallpark(saveKey, guesses, step.seen, undefined, step.count);
+    if (step.count !== undefined) {
+      track?.("bp-finish", { day: slot, count: step.count });
       setDone(true);
+      if (step.event) {
+        try { window.dispatchEvent(new CustomEvent("biq:daily-completed", { detail: step.event })); } catch { /* best effort; never block the score */ }
+      }
     } else setAt(at + 1);
     try { window.scrollTo?.(0, 0); } catch { /* fine */ }
-  }, [at, slot, saveKey, guesses, questions, track]);
+  }, [at, slot, saveKey, guesses, questions, track, live, forced]);
 
   if (questions.length < BALLPARK_PER_DAY) {
     return <div className="bp-screen"><p className="bp-rule">{t("bp.none")}</p></div>;
   }
+
+  const count = done ? ballparkCount(guesses, questions) : 0;
+  // The app's one streak, for the header's chip.
+  const streak = dailyDone?.streak || { count: 0 };
+  const dayCard = <Done slot={slot} questions={questions} guesses={guesses} track={track} panel={live} />;
 
   return (
     <div className={`bp-screen${done ? " is-done" : answered ? " is-reveal" : " is-ask"}`}>
       <div className="bp-top">
         <button type="button" className="bp-back" onClick={onBack} aria-label={t("game.back")}><ChevronLeft size={22} strokeWidth={2.4} aria-hidden="true" /></button>
         <span className="bp-name">{t("bp.title")} <span className="bp-num">#{slot}</span></span>
-        <Pips at={done ? -1 : at} done={guesses.length} />
+        {/* A finished live day: the streak's chip where the pips were, as on
+            the other dailies (components/StreakChip.jsx). */}
+        {done && live ? <StreakChip streak={streak} isArchive={forced} floor /> : <Pips at={done ? -1 : at} done={guesses.length} />}
       </div>
-      {done
-        ? <Done slot={slot} questions={questions} guesses={guesses} track={track} onDay={onDay} />
+      {done && live ? (
+        <>
+          {/* THE END OF A DAY IS THE SHARED PANEL (29 Nov 2026): the day's card,
+              its rows and its Share as approved on 28 Nov, handed to DailyDone
+              as the card it draws itself (`card.render`; the panel's own Share
+              button is not used, the day has one), then the Today list, the XP
+              card and Back to Home. */}
+          <DailyDone
+            game="ballpark"
+            card={{ render: () => dayCard, xp: forced || !paysXp ? 0 : getBallparkXP(count) }}
+            layout="one"
+            xpTotal={dailyDone?.xpTotal}
+            edition={forced ? -slot : Number(saveKey.slice(1))}
+            won={count >= 2}
+            bucket={count}
+            isArchive={forced}
+            streak={streak}
+            promoted={dailyDone?.promoted}
+            remind={dailyDone?.remind}
+            nextUp={dailyDone?.nextUp || []}
+            day={dailyDone?.day}
+            save={dailyDone?.save}
+            track={dailyDone?.track}
+          />
+          <ResultFoot onHome={onBack} pill />
+        </>
+      ) : done
+        ? dayCard
         : answered
           ? <Reveal key={`r${at}`} q={q} guess={guesses[at]} last={at >= BALLPARK_PER_DAY - 1} onNext={next} />
           : <Ask key={`a${at}`} q={q} first={at === 0} onLock={lock} />}
@@ -448,18 +507,15 @@ function BallparkDay({ slot, saveKey, onBack, track, onDay }) {
   );
 }
 
-export default function Ballpark({ onBack, forceDay = null, track }) {
+export default function Ballpark({ onBack, forceDay = null, track, services }) {
   useT();
-  // A day opened on purpose (?day=N, or "Play day N") keeps its own save, apart
-  // from the real calendar day's: lib/ballpark.js ballparkSaveKey says why.
-  const [day, setDay] = useState(() => {
+  // A day opened on purpose (?day=N) keeps its own save, apart from the real
+  // calendar day's: lib/ballparkSave.js ballparkSaveKey says why.
+  const [day] = useState(() => {
     const f = Number(forceDay);
     return { slot: ballparkSlot(new Date(), forceDay), forced: Number.isInteger(f) && f >= 1 && f <= BALLPARK_DAYS.length };
   });
   const saveKey = ballparkSaveKey(day.slot, day.forced);
-  const openDay = useCallback((n) => {
-    setDay({ slot: n, forced: true });
-    try { window.scrollTo?.(0, 0); } catch { /* fine */ }
-  }, []);
-  return <BallparkDay key={saveKey} slot={day.slot} saveKey={saveKey} onBack={onBack} track={track} onDay={openDay} />;
+  return <BallparkDay key={saveKey} slot={day.slot} saveKey={saveKey} forced={day.forced} onBack={onBack} track={track} services={services} />;
 }
+

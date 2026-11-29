@@ -76,7 +76,7 @@ import {
 import { PlatformStoreBadge } from './components/StoreBadge.jsx';
 import { parseChallengeToken, storeChallenge, challengeFromUrl } from './lib/gameChallenge.js';
 import { getFootleXP } from './lib/footleXp.js';
-import { getTrailXP, getTop10XP } from './lib/dailyXp.js';
+import { getTrailXP, getTop10XP, getBallparkXP } from './lib/dailyXp.js';
 import { ErrorBoundary } from './components/ErrorBoundary.jsx';
 import { APP_STORE_ID, APP_STORE_URL, PLAY_STORE_URL, appStoreUrl } from './lib/links.js';
 import { captureFirstTouch } from './lib/firstTouch.js';
@@ -190,7 +190,10 @@ const Ballpark = React.lazy(() => import('./screens/Ballpark.jsx'));
 const LeagueCreateSheet = lazyNamed(() => import('./screens/LeagueScreen.jsx'), 'LeagueCreateSheet');
 const LeagueJoinSheet = lazyNamed(() => import('./screens/LeagueScreen.jsx'), 'LeagueJoinSheet');
 import { HomeScreen } from './screens/HomeScreen.jsx';
-import { BALLPARK_PREVIEW } from './lib/ballparkPreview.js';
+import { BALLPARK_PREVIEW, BALLPARK_LIVE } from './lib/ballparkPreview.js';
+// Today's Ballpark from its save alone (no question bank): for the Today list
+// under every daily's finish, behind BALLPARK_LIVE.
+import { ballparkToday, BALLPARK_ACCENT, BALLPARK_RGB } from './lib/ballparkSave.js';
 import { currentAvatarId } from './lib/currentAvatar.js';
 import { isIOSUA, isAndroidUA } from './components/StoreBadge.jsx';
 import { Capacitor, registerPlugin } from '@capacitor/core';
@@ -5645,9 +5648,19 @@ function AppInner() {
         if (!(m && (m.won || m.gaveUp))) nextUp.push({ ...today("mystery", "Mystery Player"), icon: <UserRoundSearch size={18} strokeWidth={2.2} />, onTap: () => setScreen("mystery") });
       }
     } catch {}
+    // Ballpark, in a preview build (BALLPARK_LIVE): the fifth daily, last in
+    // the list as it is last in the count.
+    // The flag alone in the test, so a normal build drops the whole block.
+    if (BALLPARK_LIVE) {
+      try {
+        const bpDay = ballparkToday();
+        if (bpDay.state !== "done") nextUp.push({ ...today("ballpark", "Ballpark"), open: bpDay.state === "open", accent: BALLPARK_ACCENT, rgb: BALLPARK_RGB, onTap: () => setScreen("ballpark") });
+      } catch {}
+    }
     // The day's dailies, for the Next up card's progress bar (16 Oct 2026).
     let dayKeys = ["footle", "daily7", "trail"];
     try { dayKeys = [...dayKeys, ...(isTop10Live() ? ["top10"] : MYSTERY_ENABLED ? ["mystery"] : [])]; } catch {}
+    if (BALLPARK_LIVE) dayKeys = [...dayKeys, "ballpark"];
     return {
       // `who`: the name a challenge link carries ('Alex solved it in 3').
       day: { keys: dayKeys, who: resolveChallengerName },
@@ -6077,6 +6090,26 @@ function AppInner() {
             score: found,
             correct_answers: found,
             total_questions: 10,
+          });
+        }
+      }
+      // Ballpark (29 Nov 2026), in a preview build only (BALLPARK_LIVE). The
+      // same three loops as the Trail: 10 XP for finishing and 10 for each of
+      // the three guesses in the ballpark (lib/dailyXp.js), the play, and a
+      // score row shaped like a quiz round's (in the ballpark out of three).
+      // The streak ticked above, as for every daily. The screen sends this
+      // once a day, on the move on from its third reveal, and never for a
+      // day opened with ?day=N (screens/Ballpark.jsx).
+      if (BALLPARK_LIVE && e.detail?.game === 'ballpark') {
+        const count = Math.max(0, Math.min(3, e.detail.count || 0));
+        awardXp(getBallparkXP(count), { daily: 'ballpark' });
+        recordPlay(e.detail.won === true);
+        if (user?.id) {
+          saveScore(user?.id, {
+            game_mode: 'ballpark',
+            score: count,
+            correct_answers: count,
+            total_questions: 3,
           });
         }
       }
@@ -8484,6 +8517,7 @@ function AppInner() {
             forceDay={ballparkDay}
             onBack={goHome}
             track={loopEvent}
+            services={dailyScreenServices}
           /></React.Suspense></TabErrorBoundary>
         )}
         {screen === "stitch" && LEAGUES_WEB && (

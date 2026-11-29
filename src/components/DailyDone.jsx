@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { Flame, ShieldCheck, Bell, Share, Check, ChevronDown, ChevronRight, ClipboardList, Route, UserRoundSearch, ListOrdered, Swords, Users } from "lucide-react";
+import { Flame, ShieldCheck, Bell, Share, Check, ChevronDown, ChevronRight, ClipboardList, Route, UserRoundSearch, ListOrdered, Swords, Users, Target } from "lucide-react";
 import { msToNextLocalMidnight } from "../lib/date.js";
 import { MODE_ACCENT, MODE_RGB } from "../lib/accents.js";
 import { recordDailyResult, fetchDistribution, summariseDistribution, MIN_N, SCORE_GAMES } from "../lib/dailyResults.js";
@@ -53,7 +53,8 @@ import "./dailyDone.css";
 //               Player, and an old puzzle from the archive
 //   challengeGrid  the result as coloured squares, one row per line (Footle); goes in the one share message
 //   remind      { state: 'off'|'on'|'blocked'|'unsupported', onRemind } | undefined
-//   nextUp      [{ key, name, onTap? , href?, open? }] — today's other unplayed dailies (open: started, so the button says Continue)
+//   nextUp      [{ key, name, onTap? , href?, open?, accent?, rgb? }] — today's other unplayed dailies (open: started, so the button says Continue;
+//               accent / rgb: a row's colour for a game lib/accents.js does not hold, which is Ballpark's in a preview build)
 //   save        { onSave } | null — a guest: the XP card's account row (layout "one" with xpTotal) opens it
 //   stitch      () => void | null — "Stitch up a mate" under Share (Trail, web only)
 //   GetAppCTA   component | null (islands pass the store badges)
@@ -86,12 +87,14 @@ export const DEFAULT_ICON = {
   trail: <Route size={18} strokeWidth={2.2} />,
   mystery: <UserRoundSearch size={18} strokeWidth={2.2} />,
   top10: <ListOrdered size={18} strokeWidth={2.2} />,
+  // Ballpark (preview builds only, 29 Nov 2026): Home's mark for it.
+  ballpark: <Target size={18} strokeWidth={2.2} />,
 };
 
 // What each daily costs, said on the Next up card: "3 min" answers the
 // question that stops a second game (daily design pass, 16 Oct 2026).
 // The lines themselves are the dd.hook.* keys in i18n/en.js.
-const HOOK = { footle: 1, daily7: 1, trail: 1, top10: 1, mystery: 1 };
+const HOOK = { footle: 1, daily7: 1, trail: 1, top10: 1, mystery: 1, ballpark: 1 };
 const modeOf = (k) => (k === "daily" ? "daily7" : k);
 
 // One "the panel was seen" event per result, claimed synchronously.
@@ -590,7 +593,7 @@ export function DailyDone({ game, edition, won, bucket, isArchive = false, strea
       const T = n.href ? "a" : "button";
       const m = modeOf(n.key);
       return (
-        <T key={n.key} className="dd-li" style={{ "--dd-rgb": MODE_RGB[m] || "88,204,2", "--dd-c": MODE_ACCENT[m] || "var(--accent)" }} href={n.href} onClick={() => go(n)} {...(n.href ? {} : { type: "button" })}>
+        <T key={n.key} className="dd-li" style={{ "--dd-rgb": n.rgb || MODE_RGB[m] || "88,204,2", "--dd-c": n.accent || MODE_ACCENT[m] || "var(--accent)" }} href={n.href} onClick={() => go(n)} {...(n.href ? {} : { type: "button" })}>
           <span className="dd-li-ic" aria-hidden="true">{n.icon || DEFAULT_ICON[m] || null}</span>
           <span className="dd-li-t">
             <span className="dd-li-n">{i === 0 ? n.name : (n.short ?? n.name.replace(/^Today's /, ""))}</span>
@@ -870,8 +873,8 @@ export function DailyDone({ game, edition, won, bucket, isArchive = false, strea
         const doneN = keys.filter(isDone).length;
         const card = (n, cls, inner) => {
           const T = n.href ? "a" : "button";
-          const rgb = MODE_RGB[modeOf(n.key)] || "88,204,2";
-          const c = MODE_ACCENT[modeOf(n.key)] || "var(--accent)";
+          const rgb = n.rgb || MODE_RGB[modeOf(n.key)] || "88,204,2";
+          const c = n.accent || MODE_ACCENT[modeOf(n.key)] || "var(--accent)";
           return <T key={n.key} className={cls} style={{ "--dd-rgb": rgb, "--dd-c": c }} href={n.href} onClick={() => go(n)} {...(n.href ? {} : { type: "button" })}>{inner}</T>;
         };
         // The day's progress rides on the card's top line (10 Nov 2026). It was
