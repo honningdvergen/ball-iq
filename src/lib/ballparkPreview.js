@@ -21,3 +21,16 @@
 // (a gate of `npm run build`) fails a build whose dist holds that string without
 // the flag, and a release script can refuse any bundle that holds it.
 export const BALLPARK_PREVIEW = import.meta.env.VITE_BALLPARK_PREVIEW === '1';
+
+// IS BALLPARK ONE OF TODAY'S DAILIES? (29 Nov 2026.) The one answer every
+// screen reads: Home's count and its row's state, the Today list under every
+// daily's finish, History's fifth column, the app's handler for a finished
+// day, and Ballpark's own end panel. No screen reads BALLPARK_PREVIEW for
+// this itself, so the day Ballpark launches is a change here, and with the
+// switch off every count is the four it was.
+// THE FLAG ITSELF UNDER A SECOND NAME, NOT A FUNCTION AND NOT A COPY. Written
+// first as ballparkLive() returning the flag, then as a const set from it, a
+// normal build kept both (measured 29 Nov 2026: `kc&&...` in GameRoot, with
+// Ballpark's save reader beside it on Home's eager path). The same binding
+// re-exported folds exactly as the flag does, and what it guards is dropped.
+export { BALLPARK_PREVIEW as BALLPARK_LIVE };

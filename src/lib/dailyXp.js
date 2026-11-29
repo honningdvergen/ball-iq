@@ -16,3 +16,10 @@ export function getTop10XP(found, perfect) {
   const n = Math.max(0, Math.min(10, Math.round(Number(found) || 0)));
   return n * 4 + (perfect ? 15 : 0);
 }
+
+// Ballpark (29 Nov 2026, preview builds only): 10 for finishing the day and
+// 10 for each of the three guesses in the ballpark, so 10, 20, 30 or 40.
+export function getBallparkXP(count) {
+  const n = Math.max(0, Math.min(3, Math.round(Number(count) || 0)));
+  return 10 + n * 10;
+}

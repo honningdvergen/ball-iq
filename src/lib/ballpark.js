@@ -14,13 +14,15 @@
 // A question whose figure is contested between reputable sources is cut, not
 // "picked". Do not add a number here on one source.
 import DATA from "../data/ballparkQuestions.json";
+// The day and the save live in lib/ballparkSave.js, which has no question
+// bank in it, so Home and History can read a day without loading this file.
+import { localDayIndex, BALLPARK_ANCHOR_DAY } from "./ballparkSave.js";
+export { DAY_MS, localDayIndex, ballparkSaveKey, loadBallpark, saveBallpark, BALLPARK_ANCHOR_DAY } from "./ballparkSave.js";
 
 export const BALLPARK_PER_DAY = 3;
 // The largest value the keypad will build: twelve whole digits. Football's
 // biggest honest numbers are television audiences in the billions.
 export const BALLPARK_VALUE_CAP = 1e12;
-const SAVE_KEY = "biq_ballpark";
-export const DAY_MS = 24 * 60 * 60 * 1000;
 
 // ── The schedule ───────────────────────────────────────────────────────────
 // PROTOTYPE: a short frozen list of days that repeats. Before this leaves the
@@ -29,16 +31,9 @@ export const DAY_MS = 24 * 60 * 60 * 1000;
 // "Ballpark #N" is a real edition number instead of a slot. Questions pinned to
 // a date ("As of November 2026") must not come round again once it has passed.
 export const BALLPARK_DAYS = DATA.days;
-export const BALLPARK_ANCHOR_DAY = 20778; // local days since epoch for 21 Nov 2026: Ballpark #1
 
 const byId = new Map(DATA.questions.map((q) => [q.id, q]));
 export const ballparkQuestion = (id) => byId.get(id) || null;
-
-// Local calendar day, as the other dailies count it: new numbers at the
-// player's own midnight.
-export function localDayIndex(date = new Date()) {
-  return Math.floor((date.getTime() - date.getTimezoneOffset() * 60000) / DAY_MS);
-}
 
 // 1-based slot in the frozen list. `force` (the prototype's ?day=N) wins when
 // it names a real day.
@@ -248,52 +243,6 @@ export function roundedParts(n, locale) {
   const shown = rounded.toLocaleString(locale, { maximumFractionDigits: digits });
   // `exact` when nothing was rounded away (265,000,000 is 265 million, not "about").
   return { n: shown, scale, exact: Math.abs(rounded * scale - v) < 0.0005 };
-}
-
-// ── The save ───────────────────────────────────────────────────────────────
-// { [key]: { g: [number, ...], s: seen } }. `g` holds one locked guess per
-// answered question: a guess is locked the moment it is made, so a reload
-// cannot buy a second go. `s` counts the reveals the player has moved on from,
-// so a reload in the middle of a reveal comes back to that reveal, not past it.
-//
-// The key is the CALENDAR day for a real day ("d20778") and the slot for a day
-// opened on purpose from the prototype's list ("p3"). Keyed by slot alone, the
-// short list coming round again would have found last week's guesses waiting
-// and left nothing to play.
-const KEEP_DAYS = 30;
-export function ballparkSaveKey(slot, forced, date = new Date()) {
-  return forced ? `p${slot}` : `d${localDayIndex(date)}`;
-}
-
-// Safari with cookies blocked and some in-app browsers throw on the very
-// mention of localStorage, so it is only ever touched inside a try.
-function readAll(storage) {
-  try {
-    const st = storage || globalThis.localStorage;
-    const raw = JSON.parse(st.getItem(SAVE_KEY) || "null");
-    return raw && typeof raw === "object" && !Array.isArray(raw) ? raw : {};
-  } catch { return {}; }
-}
-
-export function loadBallpark(key, storage) {
-  const row = readAll(storage)[key];
-  const g = Array.isArray(row?.g) ? row.g.filter((x) => Number.isFinite(x) && x > 0).slice(0, BALLPARK_PER_DAY) : [];
-  // An older row with no count: every locked guess is taken as seen.
-  const seen = Number.isInteger(row?.s) && row.s >= 0 ? Math.min(row.s, g.length) : g.length;
-  return { g, seen };
-}
-
-export function saveBallpark(key, guesses, seen, storage) {
-  try {
-    const st = storage || globalThis.localStorage;
-    const all = readAll(st);
-    const g = guesses.slice(0, BALLPARK_PER_DAY);
-    all[key] = { g, s: Math.max(0, Math.min(Number(seen) || 0, g.length)) };
-    const oldest = localDayIndex() - KEEP_DAYS;
-    for (const k of Object.keys(all)) { const m = /^d(\d+)$/.exec(k); if (m && Number(m[1]) < oldest) delete all[k]; }
-    st.setItem(SAVE_KEY, JSON.stringify(all));
-    return true;
-  } catch { return false; }
 }
 
 // ── Share ──────────────────────────────────────────────────────────────────
