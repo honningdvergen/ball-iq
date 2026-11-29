@@ -84,35 +84,56 @@ export function ballparkSide(guess, answer) {
   return Number(guess) < Number(answer) ? -1 : 1;
 }
 
-// "1.42", "3.6", "36", "1,000+": the factor as the player reads it.
+// "1.42", "2.6", "8", "36", "1,000": the factor as the player reads it. A
+// whole number loses its ".0" (29 Nov 2026: "8 times too low", never "8.0×");
+// from a thousand times it is "1,000" and the words say "Over" (ballparkMiss).
+export const BALLPARK_OVER = 1000;
+// A thousand times to float error (2.72 against 2,720 is 999.9999...): over.
+const isOver = (f) => !Number.isFinite(f) || f >= BALLPARK_OVER * (1 - 1e-9);
 export function factorLabel(f, locale) {
-  if (!Number.isFinite(f) || f >= 1000) return `${(1000).toLocaleString(locale)}+`;
+  if (isOver(f)) return BALLPARK_OVER.toLocaleString(locale);
   if (f >= 10) return Math.round(f).toLocaleString(locale);
-  if (f >= 2) return f.toLocaleString(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  if (f >= 2) return f.toLocaleString(locale, { minimumFractionDigits: 0, maximumFractionDigits: 1 });
   return f.toLocaleString(locale, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 }
 
 // The miss as a person would say it. Under a factor of two a percentage is the
-// natural way ("8% too low"); past it, the factor is ("3.6× too high").
-// { side: 0 } for spot on, else { side, pct } or { side, x }.
+// natural way ("8% too low"); past it, plain words ("2.6 times too high"; from
+// a thousand, "Over 1,000 times too low"). No "×" sign anywhere (29 Nov 2026).
+// { side: 0 } for spot on, else { side, pct } or { side, x } (with over: true
+// from a thousand times).
 export function ballparkMiss(guess, answer, locale) {
   const side = ballparkSide(guess, answer);
   if (side === 0) return { side };
   const f = ballparkFactor(guess, answer);
   if (f < 2) return { side, pct: Math.max(1, Math.round((Math.abs(Number(guess) - Number(answer)) / Number(answer)) * 100)) };
-  return { side, x: factorLabel(f, locale) };
+  return isOver(f) ? { side, x: factorLabel(f, locale), over: true } : { side, x: factorLabel(f, locale) };
+}
+
+// Which words print a miss: an i18n key and its numbers. `short` is the end
+// rows' form ("8 times low"), else the reveal's ("8 times too low"). The view
+// passes the result to t(); the tests read the same keys from en.js and es.js.
+export function ballparkMissKey(m, short = false) {
+  if (!m || m.side === 0) return { key: 'bp.missExact', vars: {} };
+  const end = short ? 'Short' : '';
+  if (m.pct) return { key: `bp.${m.side < 0 ? 'low' : 'high'}Pct${end}`, vars: { p: m.pct } };
+  return { key: `bp.${m.over ? 'over' : 'times'}${m.side < 0 ? 'Low' : 'High'}${end}`, vars: { x: m.x } };
 }
 
 // ── The colour scale ───────────────────────────────────────────────────────
-// One scale, used everywhere in the mode (the headline, the track, the dots,
-// the rows, the share squares): green to 25% out, yellow to double or half,
-// orange to five times, red beyond. Five words, four colours: Spot on is green,
-// like Very close (Alex's to overrule, 28 Nov 2026).
+// One scale of four steps, used everywhere in the mode (the reveal's headline,
+// the marker's ring, the end rows' miss, the numbered dots): green to 25% out,
+// soft green to double or half, yellow to five times, red beyond. Five words,
+// four colours: Spot on is green, like Very close (Alex's to overrule, 28 Nov
+// 2026). 29 Nov 2026 ("i trust you here", on the drawn fix): a guess that
+// scores looks like a win, so In the ballpark went from yellow to soft green
+// and Well off from orange to yellow; orange left the mode. The band edges
+// (BALLPARK_TIER_AT) did not move.
 export const BALLPARK_GREEN = "#66E61A";
+export const BALLPARK_SOFT = "#B4F08A";
 export const BALLPARK_YELLOW = "#FFC107";
-export const BALLPARK_ORANGE = "#FF9B5A";
 export const BALLPARK_RED = "#FF3232";
-const TIER_COLOUR = [BALLPARK_GREEN, BALLPARK_GREEN, BALLPARK_YELLOW, BALLPARK_ORANGE, BALLPARK_RED];
+const TIER_COLOUR = [BALLPARK_GREEN, BALLPARK_GREEN, BALLPARK_SOFT, BALLPARK_YELLOW, BALLPARK_RED];
 export const ballparkTierColour = (tier) => TIER_COLOUR[tier] ?? BALLPARK_RED;
 // The same colour as TEXT ON THE PITCH CARD. The scale's red measures 2.53 to
 // 2.83:1 on the card's two greens (#0F4A2C, #125231), under the 3:1 a large
@@ -125,9 +146,9 @@ export const ballparkTierInk = (tier) => (ballparkTierColour(tier) === BALLPARK_
 // ── The track ──────────────────────────────────────────────────────────────
 // One horizontal bar in place of the goal (Alex, 28 Nov 2026: "i liked the
 // colored horiziontal bar thing you did though"). The answer is its middle;
-// too low runs left, too high right, painted in the zones of the scale above,
-// mirrored. Each band is given room rather than drawn to scale: from the middle
-// green runs 0 to 40 units, yellow to 86, orange to 128, red the last 8, to 136.
+// too low runs left, too high right, painted in the scale above (one blend since
+// 29 Nov: BALLPARK_BLEND), mirrored. Each band is given room rather than drawn to scale: from the middle
+// Very close runs 0 to 40 units, In the ballpark to 86, Well off to 128, Miles off the last 8, to 136.
 // Inside its own band a guess is placed by its factor on a log scale
 // (~/ball-iq-audit/2026-11-24/finish/bp-draw4.cjs, the drawing Alex approved).
 // Anything past five times out sits in the middle of the red end cap (132),
@@ -151,6 +172,18 @@ export function ballparkTrackX(guess, answer) {
   const side = ballparkSide(guess, answer);
   return side === 0 ? 0 : side * trackReach(ballparkFactor(guess, answer));
 }
+
+// THE BAR IS ONE BLEND (29 Nov 2026). Alex: "the red, yellow and green looks
+// really sectioned off one another now, and the colors could blend in the
+// line instead"; shown the drawing, "Yes, blended", and for the day's end too.
+// Each colour sits at the middle of its old zone, in the drawing's own units
+// (the track runs x 24 to 296, the answer at 160), green held flat across the
+// centre. Only the bar blends: the dots, the headline and the rows keep their
+// band's flat colour. Where a guess sits (above) is unchanged.
+export const BALLPARK_BLEND = [
+  [24, BALLPARK_RED], [53, BALLPARK_YELLOW], [97, BALLPARK_SOFT], [140, BALLPARK_GREEN],
+  [180, BALLPARK_GREEN], [223, BALLPARK_SOFT], [267, BALLPARK_YELLOW], [296, BALLPARK_RED],
+];
 
 // ── The day ────────────────────────────────────────────────────────────────
 // The day is a COUNT, like every other daily: how many of the three guesses
@@ -246,10 +279,13 @@ export function roundedParts(n, locale) {
 }
 
 // ── Share ──────────────────────────────────────────────────────────────────
-// One square a question in the scale's colours, then an arrow for which way
-// the guess missed (down too low, up too high, nothing for exact). Squares and
-// arrows are content here (the share text), never an icon in the interface.
-const SQUARES = ["🟩", "🟩", "🟨", "🟧", "🟥"];
+// One square a question, then an arrow for which way the guess missed (down too
+// low, up too high, nothing for exact). Squares and arrows are content here
+// (the share text), never an icon in the interface. There is no soft-green
+// square in emoji, so every guess that scores is 🟩 and the green squares ARE
+// the day's count; Well off 🟨, Miles off 🟥 (HQ's choice, 29 Nov 2026, the
+// owner's to overrule). No 🟧 since orange left the mode.
+const SQUARES = ["🟩", "🟩", "🟩", "🟨", "🟥"];
 export function ballparkSquares(guesses, questions) {
   return questions.map((q, i) => {
     const side = ballparkSide(guesses[i], q.answer);
@@ -257,6 +293,9 @@ export function ballparkSquares(guesses, questions) {
   }).join(" ");
 }
 // "Ballpark #3 · 3/3", the squares, the link: no points line, no "Out by".
-export function ballparkShareText(head, guesses, questions, url) {
-  return `${head}\n${ballparkSquares(guesses, questions)}\n${url}`;
+// `standing` is the end card's day line ("Closer than 71% of players today.")
+// when it has arrived by the moment of sharing; it goes after the squares, and
+// without it there is no line. The share never waits for it.
+export function ballparkShareText(head, guesses, questions, url, standing = "") {
+  return `${head}\n${ballparkSquares(guesses, questions)}\n${standing ? `${standing}\n` : ""}${url}`;
 }

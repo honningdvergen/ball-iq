@@ -62,9 +62,9 @@
 .bp-truth-n.is-long{font-size:clamp(25px,7.4vw,36px);letter-spacing:-0.025em;}
 .bp-truth-u{font-size:14.5px;font-weight:600;color:rgba(255,255,255,0.74);-webkit-text-fill-color:rgba(255,255,255,0.74);}
 
-/* The track (28 Nov 2026, in place of the goal): one bar painted in the bands'
-   colours, mirrored about the answer, and the guess as a white dot ringed in
-   its band's colour. Sizes are the approved drawing's, in its own units; the
+/* The track (28 Nov 2026, in place of the goal): one bar in the bands' colours
+   blended into each other (29 Nov 2026), mirrored about the answer, and the
+   guess as a white dot ringed in its band's flat colour. Sizes are the approved drawing's, in its own units; the
    picture scales with the card. */
 .bp-track{display:block;width:100%;height:auto;margin:16px 0 12px;overflow:visible;font-family:inherit;}
 .bp-track-zones{opacity:0.92;}
@@ -81,8 +81,9 @@
 .bp-dot.is-slide{transition:transform .5s cubic-bezier(.16,1,.3,1);}
 
 /* The miss is the headline, in its band's colour (set on the element); the
-   band's word sits at its right and drops under it when both do not fit. */
-.bp-verdict{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;column-gap:12px;row-gap:4px;margin-top:4px;animation:bp-land .3s ease-out .5s both;}
+   band's word sits under it (29 Nov 2026, the drawn fix: it used to sit at the
+   right and drop under only when both did not fit). */
+.bp-verdict{display:flex;flex-direction:column;align-items:flex-start;row-gap:4px;margin-top:4px;animation:bp-land .3s ease-out .5s both;}
 .bp-miss{font-size:27px;line-height:1.1;font-weight:800;letter-spacing:-0.4px;white-space:nowrap;font-variant-numeric:tabular-nums;}
 .bp-band{font-size:15px;line-height:1.2;font-weight:700;color:rgba(255,255,255,0.8);-webkit-text-fill-color:rgba(255,255,255,0.8);white-space:nowrap;}
 @keyframes bp-land{from{opacity:0;}to{opacity:1;}}
@@ -122,8 +123,10 @@
 .bp-row-nums span{white-space:nowrap;}
 /* The miss in the short form, in its band's colour (set on the element), the
    band's word small under it. */
-.bp-row-miss{flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:3px;}
-.bp-row-miss strong{font-size:17px;line-height:1.1;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums;}
+/* At most 112 wide, so the question keeps its room: "Over 1,000 times low"
+   takes two lines, right aligned (29 Nov 2026, the drawn fix). */
+.bp-row-miss{flex:none;max-width:112px;display:flex;flex-direction:column;align-items:flex-end;gap:3px;}
+.bp-row-miss strong{font-size:17px;line-height:1.1;font-weight:800;text-align:right;font-variant-numeric:tabular-nums;}
 .bp-row-miss span{font-size:11.5px;font-weight:700;color:var(--t3);-webkit-text-fill-color:var(--t3);white-space:nowrap;}
 .bp-screen.is-done .bp-actions{margin-top:18px;}
 

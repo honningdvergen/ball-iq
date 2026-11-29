@@ -38,7 +38,7 @@
 // list, the XP card) and Back to Home. With the switch off the day ends as it
 // did, on its card and Share. ?day=N (the web door) is a test play either way:
 // it is never announced, and its panel is the one an old puzzle gets.
-import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import React, { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import { ChevronLeft, Delete, ArrowRight, Share, Check, ArrowUpRight, Users } from "lucide-react";
 import "./ballpark.css";
 import { BALLPARK_LIVE } from "../lib/ballparkPreview.js";
@@ -49,9 +49,9 @@ import ResultFoot from "../components/ResultFoot.jsx";
 import { getBallparkXP } from "../lib/dailyXp.js";
 import { ballparkMoveOn, ballparkBackfill } from "../lib/ballparkSave.js";
 import {
-  BALLPARK_PER_DAY, BALLPARK_DAYS, BALLPARK_GREEN, BALLPARK_YELLOW, BALLPARK_ORANGE, BALLPARK_RED,
-  ballparkSlot, ballparkSaveKey, ballparkDay, ballparkTier, ballparkMiss, ballparkTierColour, ballparkTierInk,
-  ballparkTrackX, trackReach, TRACK_HALF, ballparkCount, ballparkDaySentence, ballparkShareText,
+  BALLPARK_PER_DAY, BALLPARK_DAYS, BALLPARK_BLEND,
+  ballparkSlot, ballparkSaveKey, ballparkDay, ballparkTier, ballparkMiss, ballparkMissKey, ballparkTierColour, ballparkTierInk,
+  ballparkTrackX, TRACK_HALF, ballparkCount, ballparkDaySentence, ballparkShareText,
   pressKey, keypadValue, keypadShown, fullNumber, roundedParts, loadBallpark, saveBallpark,
 } from "../lib/ballpark.js";
 import { crowdStanding, crowdLine } from "../lib/ballparkCrowd.js";
@@ -170,29 +170,25 @@ function Ask({ q, first, onLock }) {
   );
 }
 
-// The miss in words, long ("7% too low") for the reveal's headline and the
-// track's text alternative, short ("7% low") for the day's rows.
+// The miss in words, long ("7% too low", "8 times too low") for the reveal's
+// headline and the track's text alternative, short ("7% low", "8 times low")
+// for the day's rows. lib/ballpark.js ballparkMissKey picks the words.
 function missText(guess, answer, locale, short = false) {
-  const m = ballparkMiss(guess, answer, locale);
-  if (m.side === 0) return t("bp.missExact");
-  const k = m.pct ? (m.side < 0 ? "bp.lowPct" : "bp.highPct") : (m.side < 0 ? "bp.low" : "bp.high");
-  return t(short ? `${k}Short` : k, m.pct ? { p: m.pct } : { x: m.x });
+  const { key, vars } = ballparkMissKey(ballparkMiss(guess, answer, locale), short);
+  return t(key, vars);
 }
 
 // ── THE TRACK ──────────────────────────────────────────────────────────────
-// One horizontal bar in place of the goal, painted in the bands' colours and
-// mirrored about the answer (lib/ballpark.js ballparkTrackX places a guess on
-// it). Drawn in the approved drawing's own box: 292 units wide with the track
-// 272 of them (14 tall, rounded ends), the answer at x 160. The box is one unit
-// wider each side than the drawing's, so a dot in the red end cap stays whole.
-// One dot with "You" over it on a reveal, sliding out from the middle; three
-// numbered dots on the day, which do not move. A dot that would sit on an
-// earlier one is lifted above the track on a short stem.
+// One horizontal bar in place of the goal, its colours blended (29 Nov 2026,
+// lib/ballpark.js BALLPARK_BLEND), mirrored about the answer (ballparkTrackX
+// places a guess on it). Drawn in the approved drawing's own box: 292 units
+// wide with the track 272 of them (14 tall, rounded ends), the answer at x 160.
+// The box is one unit wider each side than the drawing's, so a dot in the red
+// end cap stays whole. One dot with "You" over it on a reveal, sliding out from
+// the middle; three numbered dots on the day, which do not move. A dot that
+// would sit on an earlier one is lifted above the track on a short stem. The
+// dots keep their band's flat colour: only the bar blends.
 const MID = 160, TRACK_Y = 34, TRACK_H = 14, DOT_Y = TRACK_Y + TRACK_H / 2, DOT_R = 14.5, LIFT = 30;
-const ZONES = [
-  [trackReach(5), TRACK_HALF, BALLPARK_RED], [trackReach(2), trackReach(5), BALLPARK_ORANGE],
-  [trackReach(1.25), trackReach(2), BALLPARK_YELLOW], [0, trackReach(1.25), BALLPARK_GREEN],
-];
 function Track({ dots, slide = false, label }) {
   const [placed, setPlaced] = useState(!slide || reducedMotion());
   useEffect(() => {
@@ -209,14 +205,18 @@ function Track({ dots, slide = false, label }) {
     at.push({ x, y, tier: ballparkTier(d.guess, d.answer) });
   }
   const top = Math.min(-6, ...at.map((u) => u.y - DOT_R - (dots.length === 1 ? 26 : 3)));
+  // Two tracks can be on one page: the gradient's id is this track's own.
+  const blendId = `bp-blend-${useId().replace(/[^a-zA-Z0-9_-]/g, "")}`;
+  const x0 = MID - TRACK_HALF, span = TRACK_HALF * 2;
   return (
     <svg className="bp-track" viewBox={`13 ${top} 294 ${84 - top}`} role="img" aria-label={label}>
-      <defs><clipPath id="bp-trk"><rect x={MID - TRACK_HALF} y={TRACK_Y} width={TRACK_HALF * 2} height={TRACK_H} rx={TRACK_H / 2} /></clipPath></defs>
-      <g clipPath="url(#bp-trk)" className="bp-track-zones">
-        {ZONES.flatMap(([a, b, c]) => [
-          <rect key={`l${a}`} x={MID - b} y={TRACK_Y} width={b - a} height={TRACK_H} fill={c} />,
-          <rect key={`r${a}`} x={MID + a} y={TRACK_Y} width={b - a} height={TRACK_H} fill={c} />,
-        ])}
+      <defs>
+        <linearGradient id={blendId} gradientUnits="userSpaceOnUse" x1={x0} y1="0" x2={x0 + span} y2="0">
+          {BALLPARK_BLEND.map(([x, c]) => <stop key={x} offset={(x - x0) / span} stopColor={c} />)}
+        </linearGradient>
+      </defs>
+      <g className="bp-track-zones">
+        <rect x={x0} y={TRACK_Y} width={span} height={TRACK_H} rx={TRACK_H / 2} fill={`url(#${blendId})`} />
       </g>
       <path d={`M${MID} 52l-6 9h12z`} className="bp-track-mark" />
       <text x={MID} y="78" textAnchor="middle" className="bp-track-answer">{t("bp.trackAnswer")}</text>
@@ -298,8 +298,8 @@ function Reveal({ q, guess, last, onNext }) {
           {truthUnder ? <span className="bp-truth-u">{truthUnder}</span> : null}
         </div>
         <Track dots={dots} slide label={t("bp.trackAria", { miss, band })} />
-        {/* The miss is the headline, in its band's colour; the band's word beside
-            it drops under it when the two do not fit on one line. */}
+        {/* The miss is the headline, in its band's colour; the band's word
+            under it (29 Nov 2026, the drawn fix). */}
         <div className="bp-verdict" aria-hidden="true">
           <span className="bp-miss" style={{ color: ballparkTierInk(tier), WebkitTextFillColor: ballparkTierInk(tier) }}>{miss}</span>
           <span className="bp-band">{band}</span>

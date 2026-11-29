@@ -8,7 +8,7 @@ import {
   factorLabel, pressKey, keypadValue, keypadShown, fullNumber, roundedParts,
   ballparkSlot, ballparkDay, localDayIndex, loadBallpark, saveBallpark, ballparkSaveKey, ballparkExact, ballparkSquares,
   BALLPARK_DAYS, BALLPARK_ANCHOR_DAY, BALLPARK_PER_DAY, BALLPARK_VALUE_CAP, ballparkQuestion,
-  ballparkTierColour, BALLPARK_GREEN, BALLPARK_YELLOW, BALLPARK_ORANGE, BALLPARK_RED,
+  ballparkTierColour, BALLPARK_GREEN, BALLPARK_SOFT, BALLPARK_YELLOW, BALLPARK_RED, BALLPARK_BLEND, ballparkMissKey,
   trackReach, ballparkTrackX, TRACK_HALF, TRACK_CAP, ballparkCount, ballparkDaySentence, ballparkShareText,
 } from '../../src/lib/ballpark.js';
 import DATA from '../../src/data/ballparkQuestions.json';
@@ -67,12 +67,14 @@ describe('how far out a guess was', () => {
     }
     expect(BALLPARK_TIER_AT).toEqual([1.05, 1.25, 2, 5]);
   });
-  it('the factor as it is read: two decimals when close, none when far', () => {
+  it('the factor as it is read: two decimals when close, one past two times (a whole number loses its ".0"), none from ten', () => {
     expect(factorLabel(1.4234, 'en-GB')).toBe('1.42');
     expect(factorLabel(3.64, 'en-GB')).toBe('3.6');
+    expect(factorLabel(8.04, 'en-GB')).toBe('8');
+    expect(factorLabel(8, 'en-GB')).toBe('8');
     expect(factorLabel(36.4, 'en-GB')).toBe('36');
-    expect(factorLabel(5000, 'en-GB')).toBe('1,000+');
-    expect(factorLabel(Infinity, 'en-GB')).toBe('1,000+');
+    expect(factorLabel(5000, 'en-GB')).toBe('1,000');
+    expect(factorLabel(Infinity, 'en-GB')).toBe('1,000');
   });
   it('the miss as a person says it: a percentage when close, a factor when far', () => {
     expect(ballparkMiss(2720, 2720, 'en-GB')).toEqual({ side: 0 });
@@ -84,15 +86,77 @@ describe('how far out a guess was', () => {
     expect(ballparkMiss(100000, 2720, 'en-GB')).toEqual({ side: 1, x: '37' });
     expect(ballparkMiss(2735, 2720, 'en-GB')).toEqual({ side: 1, pct: 1 });
   });
-  it('a factor of a thousand or more reads as 1,000+', () => {
-    expect(ballparkMiss(5000000, 2720, 'en-GB')).toEqual({ side: 1, x: '1,000+' });
+  it('a factor of a thousand or more is "Over 1,000"', () => {
+    expect(ballparkMiss(5000000, 2720, 'en-GB')).toEqual({ side: 1, x: '1,000', over: true });
+    expect(ballparkMiss(2.72, 2720, 'en-GB')).toEqual({ side: -1, x: '1,000', over: true });
   });
 });
 
-describe('one colour scale: green, yellow, orange, red', () => {
-  it('spot on and very close are green, in the ballpark yellow, well off orange, miles off red', () => {
-    expect([0, 1, 2, 3, 4].map(ballparkTierColour)).toEqual([BALLPARK_GREEN, BALLPARK_GREEN, BALLPARK_YELLOW, BALLPARK_ORANGE, BALLPARK_RED]);
-    expect([BALLPARK_GREEN, BALLPARK_YELLOW, BALLPARK_ORANGE, BALLPARK_RED]).toEqual(['#66E61A', '#FFC107', '#FF9B5A', '#FF3232']);
+// 29 Nov 2026: plain words for a miss of two times or more, never "8.0×" and
+// never the × sign. Long on the reveal, short in the end rows; the spoken
+// alternatives use the long form.
+describe('the miss in words, English and Spanish', () => {
+  const say = (tab, guess, answer, short, locale) => {
+    const { key, vars } = ballparkMissKey(ballparkMiss(guess, answer, locale), short);
+    return Object.entries(vars).reduce((s, [k, v]) => s.replace(`{${k}}`, v), tab[key]);
+  };
+  // [factor, too low long, too high short] in English, then the same in Spanish.
+  const CASES = [
+    [1.99, '50% too low', '99% high', '50% por debajo', '99% más'],
+    [2, '2 times too low', '2 times high', '2 veces por debajo', '2 veces más'],
+    [2.6, '2.6 times too low', '2.6 times high', '2,6 veces por debajo', '2,6 veces más'],
+    [8, '8 times too low', '8 times high', '8 veces por debajo', '8 veces más'],
+    [8.04, '8 times too low', '8 times high', '8 veces por debajo', '8 veces más'],
+    [999, '999 times too low', '999 times high', '999 veces por debajo', '999 veces más'],
+    [1000, 'Over 1,000 times too low', 'Over 1,000 times high', 'Más de 1000 veces por debajo', 'Más de 1000 veces más'],
+    [250000, 'Over 1,000 times too low', 'Over 1,000 times high', 'Más de 1000 veces por debajo', 'Más de 1000 veces más'],
+  ];
+  for (const [f, enLow, enHighShort, esLow, esHighShort] of CASES) {
+    it(`${f} times out`, () => {
+      expect(say(en, 1000 / f, 1000, false, 'en-GB')).toBe(enLow);
+      expect(say(en, 1000 * f, 1000, true, 'en-GB')).toBe(enHighShort);
+      expect(say(es, 1000 / f, 1000, false, 'es-ES')).toBe(esLow);
+      expect(say(es, 1000 * f, 1000, true, 'es-ES')).toBe(esHighShort);
+    });
+  }
+  it('the other two forms of each, so every key is read', () => {
+    expect(say(en, 2600, 1000, false, 'en-GB')).toBe('2.6 times too high');
+    expect(say(en, 1000 / 2.6, 1000, true, 'en-GB')).toBe('2.6 times low');
+    expect(say(en, 1e7, 1000, false, 'en-GB')).toBe('Over 1,000 times too high');
+    expect(say(en, 0.001, 1000, true, 'en-GB')).toBe('Over 1,000 times low');
+    expect(say(es, 2600, 1000, false, 'es-ES')).toBe('2,6 veces por encima');
+    expect(say(es, 0.001, 1000, true, 'es-ES')).toBe('Más de 1000 veces menos');
+    expect(say(en, 1000, 1000, false, 'en-GB')).toBe('Exact');
+  });
+  it('no "×" is left in either language\'s Ballpark words, and the old keys are gone', () => {
+    for (const tab of [en, es]) for (const [k, v] of Object.entries(tab)) if (k.startsWith('bp.')) expect(v, k).not.toContain('×');
+    for (const k of ['bp.low', 'bp.high', 'bp.lowShort', 'bp.highShort']) { expect(k in en, k).toBe(false); expect(k in es, k).toBe(false); }
+  });
+});
+
+describe('one colour scale of four steps: green, soft green, yellow, red', () => {
+  it('spot on and very close are green, in the ballpark soft green, well off yellow, miles off red', () => {
+    expect([0, 1, 2, 3, 4].map(ballparkTierColour)).toEqual([BALLPARK_GREEN, BALLPARK_GREEN, BALLPARK_SOFT, BALLPARK_YELLOW, BALLPARK_RED]);
+    expect([BALLPARK_GREEN, BALLPARK_SOFT, BALLPARK_YELLOW, BALLPARK_RED]).toEqual(['#66E61A', '#B4F08A', '#FFC107', '#FF3232']);
+  });
+  it('orange has left the mode: #FF9B5A is nowhere in its code or styles, in any case', () => {
+    for (const f of ['src/lib/ballpark.js', 'src/lib/ballparkSave.js', 'src/lib/ballparkCrowd.js', 'src/screens/Ballpark.jsx', 'src/screens/ballpark.css']) {
+      expect(readFileSync(new URL(`../../${f}`, import.meta.url), 'utf8'), f).not.toMatch(/ff9b5a/i);
+    }
+  });
+  it('the bar is one blend: each colour at the middle of its old zone, green held flat across the centre', () => {
+    expect(BALLPARK_BLEND).toEqual([[24, '#FF3232'], [53, '#FFC107'], [97, '#B4F08A'], [140, '#66E61A'], [180, '#66E61A'], [223, '#B4F08A'], [267, '#FFC107'], [296, '#FF3232']]);
+    // Mirrored about the answer (x 160), and the ends are the track's own ends.
+    for (const [x, c] of BALLPARK_BLEND) expect(BALLPARK_BLEND.find(([y]) => y === 320 - x)?.[1], String(x)).toBe(c);
+    expect(BALLPARK_BLEND[0][0]).toBe(160 - TRACK_HALF);
+    expect(BALLPARK_BLEND.at(-1)[0]).toBe(160 + TRACK_HALF);
+  });
+  it('the view paints the bar with one gradient rect, an id of its own per track, and the dots in flat colours', () => {
+    const v = readFileSync(new URL('../../src/screens/Ballpark.jsx', import.meta.url), 'utf8');
+    expect(v).toContain('const blendId = `bp-blend-${useId().replace(/[^a-zA-Z0-9_-]/g, "")}`;');
+    expect(v).toContain('fill={`url(#${blendId})`}');
+    expect(v).toContain('<circle r="12.5" fill={ballparkTierColour(u.tier)} />');
+    expect(v).not.toMatch(/ZONES|clipPath/);
   });
 });
 
@@ -385,19 +449,36 @@ describe('the share text', () => {
   const qs = [{ answer: 100 }, { answer: 1000 }, { answer: 5 }];
   const URL = 'https://balliq.app/play?ballpark=1';
   const head = (n, count) => en['bp.shareHead'].replace('{n}', n).replace('{count}', count).replace('{m}', 3);
-  it('a mixed day: the count, a square in each band\'s colour with its arrow, the link; no points, no "Out by"', () => {
+  it('a mixed day: the count, a square for each guess with its arrow, the link; no points, no "Out by"', () => {
     const g = [100, 1100, 50];
     const text = ballparkShareText(head(3, ballparkCount(g, qs)), g, qs, URL);
     expect(text).toBe(`Ballpark #3 · 2/3\n🟩 🟩⬆️ 🟥⬆️\n${URL}`);
     expect(text).not.toMatch(/out by|points|\/300|of 100/i);
   });
-  it('3/3', () => {
-    const g = [70, 1000, 9];
-    expect(ballparkShareText(head(5, ballparkCount(g, qs)), g, qs, URL)).toBe(`Ballpark #5 · 3/3\n🟨⬇️ 🟩 🟨⬆️\n${URL}`);
+  // 29 Nov 2026 (HQ's choice): every guess that scores is 🟩, so the green squares are the count.
+  it('a square for each band: 🟩 for all three that score, 🟨 well off, 🟥 miles off, never 🟧', () => {
+    const one = (g) => ballparkSquares([g], [{ answer: 100 }]);
+    expect(one(100)).toBe('🟩');
+    expect(one(103)).toBe('🟩⬆️');
+    expect(one(120)).toBe('🟩⬆️');
+    expect(one(150)).toBe('🟩⬆️');
+    expect(one(300)).toBe('🟨⬆️');
+    expect(one(10)).toBe('🟥⬇️');
+    for (let g = 0.5; g < 1e6; g *= 1.7) expect(one(g)).not.toContain('🟧');
+  });
+  it('3/3 with one of each green band: three green squares', () => {
+    const g = [100, 1200, 8];
+    expect([0, 1, 2].map((i) => ballparkTier(g[i], qs[i].answer))).toEqual([0, 1, 2]);
+    expect(ballparkShareText(head(5, ballparkCount(g, qs)), g, qs, URL)).toBe(`Ballpark #5 · 3/3\n🟩 🟩⬆️ 🟩⬆️\n${URL}`);
+  });
+  it('the green squares are the count, on any day', () => {
+    for (const g of [[100, 1100, 50], [70, 1000, 9], [400, 100, 0.5], [1, 1, 1], [100, 1000, 5]]) {
+      expect((ballparkSquares(g, qs).match(/🟩/gu) || []).length, String(g)).toBe(ballparkCount(g, qs));
+    }
   });
   it('0/3', () => {
     const g = [400, 100, 0.5];
-    expect(ballparkShareText(head(1, ballparkCount(g, qs)), g, qs, URL)).toBe(`Ballpark #1 · 0/3\n🟧⬆️ 🟥⬇️ 🟥⬇️\n${URL}`);
+    expect(ballparkShareText(head(1, ballparkCount(g, qs)), g, qs, URL)).toBe(`Ballpark #1 · 0/3\n🟨⬆️ 🟥⬇️ 🟥⬇️\n${URL}`);
   });
   it('one square a question', () => {
     expect(ballparkSquares([100, 2000, 50], qs).split(' ').length).toBe(3);
