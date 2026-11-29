@@ -23,7 +23,9 @@ import { getFootleNumber } from "../lib/footleNumber.js";
 import { MODE_ACCENT, MODE_RGB } from "../lib/accents.js";
 import { playStoreUrl, appStoreUrl } from "../lib/links.js";
 import { MultiplayerCard, PassPlayRow } from "../components/MultiplayerCard.jsx";
-import { BALLPARK_PREVIEW } from "../lib/ballparkPreview.js";
+import { BALLPARK_LIVE } from "../lib/ballparkPreview.js";
+// Today's Ballpark from its save alone: lib/ballparkSave.js has no question bank.
+import { ballparkToday, BALLPARK_ACCENT, BALLPARK_RGB } from "../lib/ballparkSave.js";
 import { LeagueStartRow } from "../components/LeagueStartRow.jsx";
 import { HomeGreeting } from "../components/HomeGreeting.jsx";
 import { useT, useLang, fmtLocale } from "../i18n/index.js";
@@ -323,6 +325,26 @@ function HomeScreenImpl({
   // so the Today block never drops to three.
   const mysteryDaily = mysteryLive && !top10Live;
 
+  // BALLPARK, IN A PREVIEW BUILD (29 Nov 2026): one of the day's dailies
+  // (BALLPARK_LIVE, lib/ballparkPreview.js). It counts on the day line and in
+  // the fold to one strip, and its row stays under More modes for now: where
+  // it finally lives is the owner's call. The row is one object in the shape
+  // of the Today rows below, so moving it into that stack is a move (push it
+  // onto `rows`), not a rewrite. With the switch off it is null and nothing
+  // here counts it.
+  const bp = BALLPARK_LIVE ? (() => { try { return ballparkToday(); } catch { return { state: "none", guessed: 0, count: null }; } })() : null;
+  const ballparkRow = bp ? {
+    key: "ballpark", name: "Ballpark", Icon: Target, accent: BALLPARK_ACCENT, rgb: BALLPARK_RGB,
+    done: bp.state === "done", open: bp.state === "open",
+    sub: bp.state === "done" ? (bp.count == null ? rowLine(t("ch.done")) : rowLine(t("home.row.doneScore"), { score: `${bp.count}/3` }))
+      : bp.state === "open" ? rowLine(t("home.ballpark.open"), { n: bp.guessed })
+      : rowLine(t("home.ballpark.sub")),
+    onTap: () => setScreen("ballpark"),
+    aria: bp.state === "done" ? t("home.row.ariaReview", { mode: "Ballpark" })
+      : bp.state === "open" ? t("home.ballpark.ariaOpen", { n: bp.guessed })
+      : t("home.row.ariaPlay", { mode: "Ballpark" }),
+  } : null;
+
   // Same discipline as trailLive/mysteryLive: never advertise a mode that
   // cannot be played. Counted against the per-tag COUNTS (a few bytes), not the
   // index (562 KB) and never the bank (2.3 MB): Home decides, it does not play.
@@ -496,9 +518,10 @@ function HomeScreenImpl({
         const top10Done = top10Day?.status === "done";
         const top10Found = top10Day?.score || 0;
         const top10Open = !top10Done && (top10Day?.picks?.length || 0) > 0;
-        const total = 2 + (trailLive ? 1 : 0) + (top10Live ? 1 : 0) + (mysteryDaily ? 1 : 0);
+        const total = 2 + (trailLive ? 1 : 0) + (top10Live ? 1 : 0) + (mysteryDaily ? 1 : 0) + (ballparkRow ? 1 : 0);
         const doneCount = (footleDone ? 1 : 0) + (dailyDone ? 1 : 0)
-          + (trailLive && trailDone ? 1 : 0) + (top10Live && top10Done ? 1 : 0) + (mysteryDaily && mysteryDone ? 1 : 0);
+          + (trailLive && trailDone ? 1 : 0) + (top10Live && top10Done ? 1 : 0) + (mysteryDaily && mysteryDone ? 1 : 0)
+          + (ballparkRow?.done ? 1 : 0);
         const allDone = doneCount === total;
         return (
           <div className="daily-zone" role="group" aria-label={t("home.today.label")}>
@@ -912,27 +935,29 @@ function HomeScreenImpl({
         </span>
         {modeEnd(t("home.row.open"))}
       </button>
-      {/* Ballpark, in a TEST build only (lib/ballparkPreview.js). The flag is the
-          literal false in every normal build, so this row, its strings and the
-          marker are not in the bundle. Same row as the others in this card, the
+      {/* Ballpark, in a TEST build only (lib/ballparkPreview.js). BALLPARK_LIVE
+          folds to the literal false in every normal build, so this row, its
+          strings and the marker are not in the bundle. Since 29 Nov 2026 its
+          line says the day's state, as the Today rows do (ballparkRow above). Same row as the others in this card, the
           NEW label's own look reading PREVIEW, in Ballpark's own colour
           (ballpark.css --bp). The data attribute is what the build's gate
           (scripts/audit-preview-build.mjs) and a release script look for. */}
-      {BALLPARK_PREVIEW && (
+      {BALLPARK_LIVE && ballparkRow && (
         <button
           type="button"
           className="todays-seven-secondary mp-row"
           data-preview="BALLPARK_PREVIEW_BUILD"
-          style={{ "--mode": "#56DCC8", "--mode-rgb": "86,220,200" }}
-          onClick={() => setScreen("ballpark")}
-          aria-label={t("home.row.ariaPlay", { mode: "Ballpark" })}
+          style={{ "--mode": ballparkRow.accent, "--mode-rgb": ballparkRow.rgb }}
+          onClick={ballparkRow.onTap}
+          aria-label={ballparkRow.aria}
         >
-          <span className="t7s-icon" aria-hidden="true"><Target size={22} strokeWidth={2} /></span>
+          <span className="t7s-icon" aria-hidden="true"><ballparkRow.Icon size={22} strokeWidth={2} /></span>
           <span className="t7s-body">
-            <span className="t7s-title"><span className="t7s-name">Ballpark</span><span className="t7s-tag">{t("home.ballpark.tag")}</span></span>
-            <span className="t7s-sub">{rowLine(t("home.ballpark.sub"))}</span>
+            <span className="t7s-title"><span className="t7s-name">{ballparkRow.name}</span><span className="t7s-tag">{t("home.ballpark.tag")}</span></span>
+            {/* Its state, as the Today rows say theirs (29 Nov 2026). */}
+            <span className="t7s-sub">{ballparkRow.sub}</span>
           </span>
-          {modeEnd(t("common.play"))}
+          {modeEnd(t(ballparkRow.done ? "home.row.review" : ballparkRow.open ? "home.row.continue" : "common.play"))}
         </button>
       )}
       {/* The Draft. Above Mystery Player, with a NEW label that stays until
