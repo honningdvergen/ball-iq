@@ -15,8 +15,22 @@
 
 /* The header every game has (.gh, app.css) stands where it does in the others: 24 from the
    screen's top and 44 high. .quiz-wrap starts at 20, so .qq-top adds 4, and .gh's own room goes.
-   It holds the streak message (app.css, .streak-beat) on the header's middle. */
+   It holds the streak message (app.css, .streak-beat), which stands over the steps and never over
+   words, at any moment of its animation: on the middle of the 40 between the header and the card
+   (14 + 6 + 20). Its animation is app.css's own without the 6 it rises by while it is shown, which
+   took it into the tails of the header's letters. The wide window keeps both as they were. */
 .qq .qq-top{position:relative;margin-top:4px;}
+.qq .qq-top .streak-beat{top:calc(100% + 20px);animation-name:qqStreakBeat;}
+@keyframes qqStreakBeat{
+  0%{opacity:0;transform:translateX(-50%) translateY(8px) scale(.85);}
+  12%{opacity:1;transform:translateX(-50%) translateY(0) scale(1.06);}
+  22%{transform:translateX(-50%) scale(1);}
+  80%{opacity:1;}
+  100%{opacity:0;transform:translateX(-50%) scale(.96);}
+}
+/* app.css's reduced-motion rule (no animation at all), which the name above would not undo, said
+   here too so that it cannot. */
+@media (prefers-reduced-motion: reduce){.qq .qq-top .streak-beat{animation:none;}}
 .qq .qq-top .gh{padding:0;}
 /* The ring's place, kept for the whole of a round with a clock. It stands 8 from the words, not 12:
    at 320 that leaves them 178, where "Champions League · 10/10" is 175.7 wide and would be cut in

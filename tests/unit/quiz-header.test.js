@@ -61,6 +61,19 @@ describe('the quiz under the shared header', () => {
     expect(css).toContain('.qq .qq-steps.is-row ~ .qq-card{margin-top:20px;}');
     expect(css).toContain('.qq .qq-top ~ .qq-card{margin-top:14px;}');
   });
+  it('the streak message stands over the steps, not words, and its own animation does not rise', () => {
+    const css = read('screens/quizQuestion.css'), app = read('app.css');
+    expect(css).toContain('.qq .qq-top .streak-beat{top:calc(100% + 20px);animation-name:qqStreakBeat;}'); // half of 14 + 6 + 20
+    expect(css).toContain('@media (prefers-reduced-motion: reduce){.qq .qq-top .streak-beat{animation:none;}}');
+    // The same animation as app.css's, with one thing gone: the 6 it rose by.
+    const frames = (src, name) => src.slice(src.indexOf(`@keyframes ${name}{`) + `@keyframes ${name}{`.length).split('\n}')[0];
+    expect(frames(app, 'streakBeatPop')).toContain('translateY(-6px) ');
+    expect(frames(css, 'qqStreakBeat')).toBe(frames(app, 'streakBeatPop').replace('translateY(-6px) ', ''));
+    // app.css's own rule, which the wide window has alone, is as it was.
+    expect(app).toMatch(/\.streak-beat\{\s*display:inline-flex;align-items:center;gap:6px;\s*position:absolute; top:50%; margin-top:-17px; height:34px;/);
+    expect(app).toContain('animation:streakBeatPop 1.6s cubic-bezier(.2,.9,.3,1) both;');
+    expect(read('screens/QuizEngine.jsx').match(/className="streak-beat" role="status"/g)).toHaveLength(2);
+  });
   it('the room over the question goes with the line it belonged to, and pass and play keeps both', () => {
     const css = read('screens/quizQuestion.css');
     expect(css).toContain('.qq .qq-cat + .qq-q{margin-top:18px;}');
