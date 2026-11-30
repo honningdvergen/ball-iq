@@ -1,7 +1,6 @@
 -- v3_9_ballpark_day_standing — Ballpark's whole day against everyone else's
--- (29 Nov 2026). WRITTEN, NOT APPLIED: the main session applies it, after
--- review, and then refreshes supabase/prod-snapshot/rpc-grants.json (the
--- rpc-grants test lists ballpark_day as pending until it does).
+-- (29 Nov 2026). APPLIED 30 Nov 2026 on Alex's yes ("Yes, apply it"); what was
+-- checked afterwards is in supabase/prod-snapshot/migrations-ledger.md.
 --
 -- Alex, 29 Nov 2026: "one thing fermi gg does that we are not doing yet is
 -- showing if you are above or below average in your guesses, that is the most

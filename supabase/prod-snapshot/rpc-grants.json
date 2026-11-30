@@ -1,5 +1,5 @@
 {
-  "captured": "2026-11-12",
+  "captured": "2026-11-30",
   "project": "blcisypmngimqkwxrrdm",
   "source": "has_function_privilege(role, oid, EXECUTE) over pg_proc in schema public (prokind f), read-only via the Supabase MCP connector",
   "refresh": "Re-run the query in tests/unit/rpc-grants.test.js header and replace this file; the test then tells you what changed.",
@@ -79,6 +79,13 @@
       "args": "p_code text, p_expected_question integer",
       "security_definer": true,
       "anon": false,
+      "authenticated": true
+    },
+    {
+      "name": "ballpark_day",
+      "args": "p_questions text[], p_guesses double precision[], p_answers double precision[], p_visitor uuid",
+      "security_definer": true,
+      "anon": true,
       "authenticated": true
     },
     {

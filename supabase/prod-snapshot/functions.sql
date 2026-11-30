@@ -1851,3 +1851,68 @@ begin
   return jsonb_build_object('n', n_others, 'beat', n_beaten);
 end;
 $function$;
+
+-- ballpark_day (v3_9, applied 2026-11-30)
+create or replace function public.ballpark_day(
+  p_questions text[],
+  p_guesses   double precision[],
+  p_answers   double precision[],
+  p_visitor   uuid
+)
+returns jsonb
+language plpgsql
+security definer
+set search_path to 'public', 'pg_temp'
+as $function$
+declare
+  my_dist  double precision := 0;
+  n_others integer;
+  n_beaten integer;
+  i        integer;
+begin
+  if p_questions is null or p_guesses is null or p_answers is null or p_visitor is null then return null; end if;
+  -- Exactly three of each, as plain one-dimensional lists numbered from 1.
+  if array_ndims(p_questions) is distinct from 1 or array_ndims(p_guesses) is distinct from 1
+     or array_ndims(p_answers) is distinct from 1 then return null; end if;
+  if cardinality(p_questions) <> 3 or cardinality(p_guesses) <> 3 or cardinality(p_answers) <> 3 then return null; end if;
+  if array_lower(p_questions, 1) <> 1 or array_lower(p_guesses, 1) <> 1 or array_lower(p_answers, 1) <> 1 then return null; end if;
+
+  for i in 1..3 loop
+    if p_questions[i] is null or p_questions[i] !~ '^[a-z0-9][a-z0-9-]{1,62}$' then return null; end if;
+    -- NaN sorts above every number in Postgres, so "<= 1e12" turns it away too.
+    if p_guesses[i] is null or not (p_guesses[i] >= 0.001 and p_guesses[i] <= 1e12) then return null; end if;
+    if p_answers[i] is null or not (p_answers[i] >= 0.001 and p_answers[i] <= 1e12) then return null; end if;
+    my_dist := my_dist + abs(ln(p_guesses[i]) - ln(p_answers[i]));
+  end loop;
+  if (select count(distinct q) from unnest(p_questions) as q) <> 3 then return null; end if;
+
+  -- Each other device's distance on these three questions, counted only when
+  -- it has all three, each stored within the last 36 hours. A stored guess is
+  -- 0.001 to 1e12 (the table's CHECK since v3_6), so ln() is safe.
+  with mine as (
+    select m.question, m.answer
+      from unnest(p_questions, p_answers) as m(question, answer)
+  ), theirs as (
+    select g.visitor_id,
+           count(*) as k,
+           sum(abs(ln(g.guess) - ln(mine.answer))) as dist
+      from public.ballpark_guesses g
+      join mine on mine.question = g.question
+     where g.visitor_id <> p_visitor
+       and g.created_at > now() - interval '36 hours'
+     group by g.visitor_id
+  )
+  select count(*),
+         count(*) filter (where dist > my_dist + 1e-9)
+    into n_others, n_beaten
+    from theirs
+   where k = 3;
+
+  return jsonb_build_object('n', n_others, 'beat', n_beaten);
+end;
+$function$;
+
+-- Grants exactly as v3_5 and v3_6 give ballpark_guess, ending with the
+-- explicit revoke from public (standing rule).
+grant execute on function public.ballpark_day(text[], double precision[], double precision[], uuid) to anon, authenticated;
+revoke all on function public.ballpark_day(text[], double precision[], double precision[], uuid) from public;

@@ -268,3 +268,20 @@ per-question cap holds at 1,000 and the call past it is still answered. Verified
 grants as v3_5, anon table grants in public still 0. NOT closed, and required before the game is
 public: device ids are free, so made-up guesses can skew a question up to the caps; the fix is the
 question ids and answers in a table and a rate limit that sees more than a device id.
+
+## v3_9_ballpark_day_standing — APPLIED 2026-11-30 (Alex: "Yes, apply it", to "May I apply the read-only Ballpark day comparison to the live database?")
+
+ballpark_day(text[], double precision[], double precision[], uuid): how a player's whole Ballpark day
+stands against the other devices that stored all three of its guesses in the last 36 hours. Returns
+{ n, beat } or null. Reads ballpark_guesses, stores nothing. Same guards, search_path and grants as
+ballpark_guess (anon and authenticated; revoked from public). Before: no such function, and the CHECK
+on guess, the (question, visitor_id) index and ballpark_guess's grants were as v3_6 left them.
+Verified after, against the real function: eleven malformed calls each return null (two questions,
+four guesses, a repeated question, NaN, Infinity, 1e-310, a zero answer, a null in the list, a bad
+id, a two-dimensional list, no visitor); nobody else is n 0, beat 0; the keypad's extremes do not
+error. The rules, run on the deployed body pointed at a temporary table and rolled back: one closer
+1/0, one further 1/1, a tie 1/0, only two of the three 0/0, one guess 37 hours old 0/0 and 35 hours
+old counted, own rows ignored. Grants read back: anon and authenticated yes, public no; ballpark_guesses
+still 7 rows; anon table grants in public still 0. The security advisor lists it with ballpark_guess
+(callable signed out), which is intended. NOT closed, as for v3_6 and required before the game is
+public: device ids are free, so made-up guesses can skew the comparison up to ballpark_guess's caps.

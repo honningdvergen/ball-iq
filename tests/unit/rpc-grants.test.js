@@ -77,6 +77,9 @@ const ANON_CALLABLE = [
   // kept and compared with everyone else's. Counts only come back; the rows
   // themselves are closed to every client role.
   'ballpark_guess',
+  // 30 Nov 2026 (v3_9_ballpark_day_standing): how a signed-out player's whole
+  // day stands against the others who finished it. Reads only; two counts come back.
+  'ballpark_day',
   // 12 Nov 2026 (v3_3_challenge_replies): a signed-out mate reports a result,
   // a signed-out sender reads the replies to their own links, by the
   // unguessable id on the link.
@@ -108,9 +111,8 @@ describe('RPC grants match what the code calls', () => {
   // game works before and after. When the migration is applied: refresh the
   // snapshot, take the name off this list, and add it to ANON_CALLABLE (the
   // file grants it to anon, as ballpark_guess is).
-  //   ballpark_day: 29 Nov 2026, v3_9_ballpark_day_standing.sql, the day's
-  //   standing on Ballpark's end card (lib/ballparkCrowd.js dayStanding).
-  const PENDING = { ballpark_day: 'v3_9_ballpark_day_standing.sql' };
+  //   (Empty: ballpark_day, v3_9, was applied on 30 Nov 2026.)
+  const PENDING = {};
   it('a pending function has its migration file, is called, and is not in prod yet', () => {
     for (const [name, file] of Object.entries(PENDING)) {
       const sql = readFileSync(join(ROOT, 'supabase/migrations', file), 'utf8');
