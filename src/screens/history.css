@@ -35,7 +35,8 @@
    its tiles; the tiles reach 4 past the words' edge, to the cards' own edge. */
 .hs .hs-top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:12px 4px 0;}
 .hs .hs-id{flex:1;min-width:0;display:flex;flex-direction:column;gap:7px;}
-.hs .hs-title{font-size:24px;line-height:1;font-weight:800;letter-spacing:-0.02em;color:var(--t1);-webkit-text-fill-color:var(--t1);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+/* padding-bottom and its margin: the line is as tall as the letters, so the tail of the "y" was cut off (30 Nov 2026). Nothing moves. */
+.hs .hs-title{padding-bottom:5px;margin-bottom:-5px;font-size:24px;line-height:1;font-weight:800;letter-spacing:-0.02em;color:var(--t1);-webkit-text-fill-color:var(--t1);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 /* Grey words, the time lighter, in Inter with tabular figures. */
 .hs .hs-count{font-size:13.5px;line-height:1;font-weight:500;white-space:nowrap;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 .hs .hs-count b{font-weight:600;font-variant-numeric:tabular-nums;color:#C9CCD6;-webkit-text-fill-color:#C9CCD6;}

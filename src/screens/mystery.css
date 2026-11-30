@@ -209,7 +209,8 @@ span.mq-go { display: inline-flex; align-items: center; cursor: inherit; }
 .mq-t { position: relative; min-width: 0; height: 54px; padding: 0 14px; border-radius: 14px; display: flex; flex-direction: column; justify-content: center; gap: 7px; }
 .mq-t-l { font-size: 11px; line-height: 1; font-weight: 600; letter-spacing: 0.04em; }
 .mq-t-v { min-width: 0; display: flex; align-items: center; gap: 6px; font-size: 15px; line-height: 1.1; font-weight: 700; font-variant-numeric: tabular-nums; }
-.mq-t-x { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* The padding and its margin give the tail of a "y" or a "g" room ("Italy", "England") inside the hidden overflow; nothing moves (30 Nov 2026). */
+.mq-t-x { min-width: 0; padding-bottom: 3px; margin-bottom: -3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .mq-t-v svg { flex: none; margin-left: -2px; }
 .mq-t.is-m { background: linear-gradient(180deg, #3C9A1E, #2E7C15); }
 .mq-t.is-m .mq-t-l { color: rgba(255, 255, 255, 0.85); }

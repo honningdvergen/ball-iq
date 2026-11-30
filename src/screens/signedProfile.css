@@ -114,7 +114,7 @@ html.pf-sub .hdr:not(.sp-top){display:none !important;} /* !important: an instal
 .profile-screen .sp-rung.is-done .sp-dot{background:#8C6E10;box-shadow:none;}
 .profile-screen .sp-rung.is-cur .sp-dot{background:#FFC107;box-shadow:0 0 0 5px rgba(255,193,7,0.18);}
 .profile-screen .sp-rung-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px;}
-.profile-screen .sp-rung-body b{font-size:16px;line-height:1.1;font-weight:600;letter-spacing:-0.01em;color:var(--t2);-webkit-text-fill-color:var(--t2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.profile-screen .sp-rung-body b{padding-bottom:3px;margin-bottom:-3px;font-size:16px;line-height:1.1;font-weight:600;letter-spacing:-0.01em;color:var(--t2);-webkit-text-fill-color:var(--t2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 .profile-screen .sp-rung.is-cur .sp-rung-body b{font-weight:700;color:var(--t1);-webkit-text-fill-color:var(--t1);}
 .profile-screen .sp-rung.is-next .sp-rung-body b,.profile-screen .sp-rung.is-far .sp-rung-body b{color:#C9CCD6;-webkit-text-fill-color:#C9CCD6;}
 .profile-screen .sp-rung-body i{font-style:normal;font-size:13.5px;line-height:1.1;font-weight:500;font-variant-numeric:tabular-nums;color:var(--t2);-webkit-text-fill-color:var(--t2);}
