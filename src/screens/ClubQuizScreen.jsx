@@ -1,13 +1,13 @@
 // Club quiz picker — extracted from App.jsx on 2026-09-06 (review E16, brick 10).
 // The club maps stay in App (they are the bank wiring) and come along the seam.
-import { CLUB_COLOUR_ALIASES } from "../lib/clubColour.js";
+import { findClubs } from "../lib/clubSearch.js";
 import { prefetchQuestions } from "../questions-loader.js";
 import { useModalA11y } from "../useModalA11y.js";
 import React, { useRef } from "react";
-import { clubHexToRgba, clubInitials, clubReadableText, norm } from "../App.jsx";
+import { clubHexToRgba, clubInitials, clubReadableText } from "../App.jsx";
 import { haptic } from "../lib/feedback.js";
 import { swatchEdge } from "../lib/colourMath.js";
-import { CLUB_ABBR, CLUB_LEAGUES, CLUB_LEAGUE_SECTIONS, CLUB_ORDER, CLUB_PACKS, CLUB_SEARCH_NICKNAMES } from "../data/clubPacks.js";
+import { CLUB_ABBR, CLUB_LEAGUES, CLUB_LEAGUE_SECTIONS, CLUB_ORDER, CLUB_PACKS } from "../data/clubPacks.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { useT } from "../i18n/index.js";
 
@@ -63,24 +63,9 @@ export function ClubQuizScreen({ onStart, onBack }) {
       </p>
       {(() => {
         const q = clubQuery.trim().toLowerCase();
-        const norm = (x) => String(x || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-        // Match on the display name AND the 3-letter code, so "BVB", "psg" and
-        // "dortmund" all land. Prefix matches rank above substring ones, which is
-        // what makes a 2-3 character query feel immediate.
-        const matches = !q ? [] : Object.entries(CLUB_PACKS)
-          .map(([key, pack]) => {
-            const name = norm(pack.name), abbr = norm(CLUB_ABBR[key]);
-            const nq = norm(q);
-            // "spurs" found nothing before this: the pack is named "Tottenham"
-            // with abbr TOT, so the nickname a fan would type matched neither.
-            const aliasTarget = norm(CLUB_COLOUR_ALIASES[nq] || CLUB_SEARCH_NICKNAMES[nq] || "");
-            if (aliasTarget && aliasTarget === name) return { key, pack, rank: 0 };
-            if (name.startsWith(nq) || abbr === nq) return { key, pack, rank: 0 };
-            if (name.includes(nq) || abbr.startsWith(nq)) return { key, pack, rank: 1 };
-            return null;
-          })
-          .filter(Boolean)
-          .sort((a, b) => a.rank - b.rank || a.pack.name.localeCompare(b.pack.name));
+        // The Quiz picker's own rule (lib/clubSearch.js): the name, the short
+        // code or a nickname, so "BVB", "spurs" and "manchester" all land.
+        const matches = findClubs(CLUB_PACKS, CLUB_ABBR, clubQuery, Infinity).map((key) => ({ key, pack: CLUB_PACKS[key] }));
         return (
           <>
             <div style={{ position: "relative", marginBottom: 16 }}>

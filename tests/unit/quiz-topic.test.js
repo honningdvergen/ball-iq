@@ -36,8 +36,8 @@ vi.mock("react", async (orig) => {
 vi.mock("../../src/lib/feedback.js", async (orig) => ({ ...(await orig()), haptic: () => {} }));
 
 const { QuizScreen, normaliseQuizTopic, QUIZ_CAT_SECTIONS, QUIZ_LEAGUE_FLAGS, QUIZ_TOPIC_ICONS } = await import("../../src/screens/QuizScreen.jsx");
-const { CLUB_PACKS, CLUB_ABBR } = await import("../../src/data/clubPacks.js");
-const { findClubs, pickerClubs, PICKER_CLUBS } = await import("../../src/lib/clubSearch.js");
+const { CLUB_PACKS, CLUB_ABBR, CLUB_SEARCH_NICKNAMES } = await import("../../src/data/clubPacks.js");
+const { findClubs, pickerClubs, PICKER_CLUBS, CLUB_NICKNAMES } = await import("../../src/lib/clubSearch.js");
 const flags = JSON.parse(readFileSync(fileURLToPath(new URL("../../src/data/nationFlags.json", import.meta.url)), "utf8"));
 const CSS = readFileSync(fileURLToPath(new URL("../../src/screens/quiz.css", import.meta.url)), "utf8");
 
@@ -179,19 +179,48 @@ describe("the clubs in the picker", () => {
     for (const k of PICKER_CLUBS) expect(CLUB_PACKS[k], k).toBeTruthy();
   });
 
-  it("the search is the rule Home's finder had: any case or accent, the name or the code, the start of a name first", () => {
-    const find = (q, limit) => findClubs(CLUB_PACKS, CLUB_ABBR, q, limit).map((k) => CLUB_PACKS[k].name);
+  const find = (q, limit) => findClubs(CLUB_PACKS, CLUB_ABBR, q, limit).map((k) => CLUB_PACKS[k].name);
+
+  it("the search: any case or accent, the name or the code, the start of a name first", () => {
     expect(find("ARSENAL")).toEqual(["Arsenal"]);
     expect(find("atlético")).toEqual(find("ATLETICO"));
     expect(find("atletico")).toEqual(["Atletico Madrid", "Atlético Mineiro"]);
     expect(find("bvb")).toEqual(["Borussia Dortmund"]);
     expect(find("man")).toEqual(["Man City", "Man United"]);
-    expect(find("madrid")).toEqual(["Atletico Madrid", "Real Madrid"]);
     expect(find("a")).toHaveLength(6);
     expect(find("a", 99).length).toBeGreaterThan(6);
     expect(find("a")).toEqual(find("a", 99).slice(0, 6));
     expect(find("xyzzy")).toEqual([]);
     expect(find("   ")).toEqual([]);
+  });
+
+  // 30 Nov 2026: "Manchester United", "Man Utd", "Spurs" and "Barça" all found nothing here.
+  it("a club is found by what a fan calls it: the nickname or the long name, whole or from its third letter", () => {
+    for (const [typed, name] of [
+      ["Barça", "Barcelona"], ["barca", "Barcelona"], ["spurs", "Tottenham"], ["juve", "Juventus"], ["madrid", "Real Madrid"],
+      ["man utd", "Man United"], ["Manchester United", "Man United"], ["manchester city", "Man City"], ["nerazzurri", "Inter Milan"],
+      ["gunners", "Arsenal"], ["saints", "Southampton"], ["foxes", "Leicester City"], ["toon", "Newcastle"],
+    ]) expect(find(typed)[0], typed).toBe(name);
+    // While it is still being typed.
+    expect(find("manchester")).toEqual(["Man City", "Man United"]);
+    expect(find("manchester u")).toEqual(["Man United"]);
+    expect(find("spu")).toEqual(["Tottenham"]);
+    // A name's own match still comes before the start of a nickname.
+    expect(find("hamm").at(-1)).toBe("West Ham");
+    // One or two letters never reach the nicknames.
+    expect(find("gu", 99)).not.toContain("Arsenal");
+  });
+
+  it("every search nickname leads to a club with a quiz", () => {
+    const names = new Set(Object.values(CLUB_PACKS).map((p) => p.name));
+    for (const [typed, name] of Object.entries(CLUB_SEARCH_NICKNAMES)) expect(names.has(name), typed).toBe(true);
+    expect(CLUB_NICKNAMES.length).toBeGreaterThan(Object.keys(CLUB_SEARCH_NICKNAMES).length);
+  });
+
+  it("the all-clubs screen searches by the same rule, with no copy of its own", () => {
+    const all = readFileSync(fileURLToPath(new URL("../../src/screens/ClubQuizScreen.jsx", import.meta.url)), "utf8");
+    expect(all).toContain("findClubs(CLUB_PACKS, CLUB_ABBR, clubQuery, Infinity)");
+    expect(all).not.toMatch(/startsWith\(nq\)|CLUB_SEARCH_NICKNAMES|CLUB_COLOUR_ALIASES/);
   });
 
   it("a club is chosen by a tap (nothing starts), its row has the tick, and Start calls the club launcher with its key", () => {

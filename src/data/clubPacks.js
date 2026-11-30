@@ -944,8 +944,11 @@ export const CLUB_SEARCH_NICKNAMES = {
   gunners: "Arsenal", reds: "Liverpool", toffees: "Everton", citizens: "Man City",
   "red devils": "Man United", devils: "Man United", blues: "Chelsea",
   barca: "Barcelona", barça: "Barcelona", madrid: "Real Madrid", juve: "Juventus",
-  nerazzurri: "Inter", rossoneri: "AC Milan", gers: "Rangers", hoops: "Celtic",
+  nerazzurri: "Inter Milan", rossoneri: "AC Milan", gers: "Rangers", hoops: "Celtic",
   magpies: "Newcastle", hammers: "West Ham", villans: "Aston Villa",
   bianconeri: "Juventus", merengues: "Real Madrid", cityzens: "Man City",
   lilywhites: "Tottenham", potters: "Stoke City", baggies: "West Brom",
+  saints: "Southampton", foxes: "Leicester City", seagulls: "Brighton",
+  cherries: "Bournemouth", eagles: "Crystal Palace", cottagers: "Fulham",
+  bees: "Brentford", toon: "Newcastle", irons: "West Ham",
 };
