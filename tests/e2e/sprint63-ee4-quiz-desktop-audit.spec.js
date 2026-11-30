@@ -74,14 +74,15 @@ test("Today's 7 mid-quiz", async ({ page }, testInfo) => {
 })
 
 for (const [modeName, label, chip, url] of [
-  // Classic, Legends and Chaos are chips on the Quiz screen since 16 Oct 2026.
+  // Classic and Legends are chips on the Quiz screen since 16 Oct 2026.
   ['classic', 'Quiz', 'Everything'],
   ['survival', 'Survival'],
   // Hot Streak's row left Home on 25 Nov 2026: opened by its link.
   ['hotstreak', 'Hot Streak', undefined, '/play?game=hotstreak'],
   ['legends', 'Quiz', 'Legends'],
   // 'balliq' removed — the Ball IQ Test mode was killed 2026-08-10.
-  ['chaos', 'Quiz', 'Chaos'],
+  // Chaos left the Quiz screen on 30 Nov 2026: opened by its link.
+  ['chaos', 'Chaos', undefined, '/play?game=chaos'],
   // 'wc2026' removed: the World Cup 2026 tile left Home on 22 Jul 2026
   // (359f633b) and the mode is retired (0 plays since 5 Aug), so this case
   // looked for a .play-card that no longer exists.

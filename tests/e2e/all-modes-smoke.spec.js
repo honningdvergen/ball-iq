@@ -95,9 +95,21 @@ test('Hot Streak — by its link', async ({ page, context }) => {
   await expectNoCrash(page, errs, 'Hot Streak by link');
 });
 
-// Classic, Legends and Chaos left the grid on 16 Oct 2026: one Quiz row opens
-// the Quiz screen, where each is a chip ("Everything" is the old Classic).
-for (const [mode, chip] of [['Classic', 'Everything'], ['Legends', 'Legends'], ['Chaos', 'Chaos'], ['League', 'Premier League']]) {
+// Chaos has no row in the Quiz picker since 30 Nov 2026. The mode is still there:
+// this starts it the way the website's own card does, by its link.
+test('Chaos — by its link', async ({ page, context }) => {
+  await seedGuestMode(context);
+  const errs = await captureErrors(page);
+  await page.goto('/play?game=chaos');
+  await page.waitForLoadState('networkidle');
+  await expect(page.locator('button.qq-o').first()).toBeVisible(); // a question is on screen
+  await expectNoCrash(page, errs, 'Chaos by link');
+});
+
+// Classic and Legends left the grid on 16 Oct 2026: one Quiz row opens the Quiz
+// screen, where each is a row ("Everything" is the old Classic). The clubs came
+// in on 30 Nov 2026: a club quiz is chosen and started like any other topic.
+for (const [mode, chip] of [['Classic', 'Everything'], ['Legends', 'Legends'], ['League', 'Premier League'], ['Club', 'Arsenal']]) {
   test(`Quiz screen — ${mode}`, async ({ page, context }) => {
     await seedGuestMode(context);
     const errs = await captureErrors(page);
@@ -111,6 +123,22 @@ for (const [mode, chip] of [['Classic', 'Everything'], ['Legends', 'Legends'], [
     await expectNoCrash(page, errs, `Quiz screen ${mode}`);
   });
 }
+
+test('Quiz screen — a club found by its name is the quiz that starts', async ({ page, context }) => {
+  await seedGuestMode(context);
+  const errs = await captureErrors(page);
+  await page.goto('/play?tab=home');
+  await page.waitForLoadState('networkidle');
+  await page.waitForTimeout(500);
+  await page.locator('.quiz-entry').first().click();
+  await page.getByRole('searchbox', { name: 'Find your club' }).fill('wrex');
+  await page.getByRole('button', { name: 'Wrexham' }).click();
+  await expect(page.locator('.qz-sum')).toContainText('Wrexham');
+  await page.getByRole('button', { name: 'Start quiz' }).click();
+  await expect(page.locator('button.qq-o').first()).toBeVisible();
+  await expect(page.getByText('Wrexham', { exact: true }).first()).toBeVisible();
+  await expectNoCrash(page, errs, 'Quiz screen club search');
+});
 
 test('Ball IQ Test stays dead — no home entry to the killed mode', async ({ page, context }) => {
   // The mode was killed 2026-08-10 (commit 04303db). Its grid tile outlived
