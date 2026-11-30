@@ -1770,6 +1770,8 @@ export async function shareCard(type, data, opts = {}) {
     const deepPath = (data && typeof data.deepLink === "string" && data.deepLink.startsWith("/")) ? data.deepLink : "/play";
     const link = `⚽ https://balliq.app${deepPath}`;
     try {
+      // A game that words its own line (Mystery Player, 30 Nov 2026).
+      if (data?.line) return `${data.line} ${link}`;
       if (type === "wordle") {
         // "3/6" reads as "half right" to non-players — say attempts instead.
         // The PNG card keeps the emoji grid, which carries that context.

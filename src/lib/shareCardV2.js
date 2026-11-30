@@ -320,6 +320,9 @@ const disc = (ctx, x, y, r, color) => { ctx.beginPath(); ctx.arc(x, y, r, 0, Mat
 
 async function renderHunt(data) {
   const { rows = [], ordered = false, pool = 0, limits, won = false, streak = 0 } = data;
+  // No scale, no chart: better no picture than a wrong one. shareCard (App.jsx)
+  // catches this and sends the text.
+  if (!(pool > 1) || !limits) throw new Error('no player list');
   const n = rows.length, words = shareWords({ won, count: n, streak });
   const canvas = document.createElement('canvas');
   canvas.width = W; canvas.height = H;

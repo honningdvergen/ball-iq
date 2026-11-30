@@ -15,7 +15,7 @@ import {
   mysteryDayIndex, mysteryNumber, bandLimits,
   saveMysteryResult, loadMysteryResult, computeMysteryStreak, puzzleYear, mysteryXp,
 } from '../lib/mysteryPlayer.js';
-import { buildMysteryShareText, guessOrder } from '../lib/mysteryShare.js';
+import { buildMysteryShareText, guessOrder, mysteryShareLine } from '../lib/mysteryShare.js';
 import { careerOf, spellYears } from '../lib/mysteryCareer.js';
 import {
   tileVerdicts, hintCards, heldHints, openRounds, hintsFromSave, saveHintFields, startersForDay, starterLine,
@@ -362,8 +362,15 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
     if (shareCard) {
       const toast = (m) => window.dispatchEvent(new CustomEvent('biq:show-toast', { detail: m }));
       const order = guessOrder(rows);
+      // A finished game opened again may still be loading its players, and
+      // their number is the chart's scale. With none (offline) the picture
+      // refuses to draw, and shareCard sends the text.
+      const pool = POOL.length || (await ensurePool())?.pool?.length || 0;
       return shareCard('mystery', {
-        num: mysteryNumber(date), won: w, rows: order.rows, ordered: order.ordered, pool: POOL.length, limits: bandLimits(POOL.length),
+        num: mysteryNumber(date), won: w,
+        rows: order.rows.map(({ rank, band }) => ({ rank, band })), // no names: the picture needs none
+        ordered: order.ordered, pool, limits: bandLimits(pool),
+        line: mysteryShareLine({ won: w, count: rows.length }),
         streak: w ? streak : 0, deepLink: '/mystery',
       }, { textFallback: text, onToast: toast });
     }

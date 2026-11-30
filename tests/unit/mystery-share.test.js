@@ -7,7 +7,7 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import en from '../../src/i18n/en.js';
 import es from '../../src/i18n/es.js';
-import { guessOrder, buildMysteryShareText, shareWords, huntLayout } from '../../src/lib/mysteryShare.js';
+import { guessOrder, buildMysteryShareText, mysteryShareLine, shareWords, huntLayout } from '../../src/lib/mysteryShare.js';
 import { bandLimits, bandFor } from '../../src/lib/mysteryPlayer.js';
 
 const read = (f) => readFileSync(new URL(`../../${f}`, import.meta.url), 'utf8');
@@ -71,6 +71,20 @@ describe('the text', () => {
   });
 });
 
+describe('the line under the picture', () => {
+  it('is the text\'s own question, result and challenge, not "Can you beat it?"', () => {
+    expect(mysteryShareLine({ won: true, count: 8 })).toBe('Who am I? I got it in 8 guesses. Can you do it in fewer?');
+    expect(mysteryShareLine({ won: true, count: 1 })).toBe('Who am I? I got it first time. Can you match that?');
+    expect(mysteryShareLine({ won: false, count: 10 })).toBe('Who am I? I gave up after 10 guesses. Can you get it?');
+  });
+  it('is handed to shareCard, which adds the link; a card without one keeps the general line', () => {
+    expect(read('src/screens/MysteryPlayer.jsx')).toContain('line: mysteryShareLine({ won: w, count: rows.length }),');
+    const app = read('src/App.jsx');
+    expect(app).toContain('if (data?.line) return `${data.line} ${link}`;');
+    expect(app).toContain('return tl("share.lineAny", { link });');
+  });
+});
+
 describe('the picture', () => {
   const limits = bandLimits(POOL);
   const L = (ranks, over = {}) => huntLayout({ rows: g(ranks), pool: POOL, limits, won: true, ordered: true, box: { x0: 0, x1: 100, top: 0, foot: 100 }, ...over });
@@ -114,6 +128,16 @@ describe('where it lives', () => {
     const src = read('src/screens/MysteryPlayer.jsx');
     expect(src).toContain("from '../lib/mysteryShare.js'");
     expect(src).not.toContain('sort((a, b) => b.rank - a.rank).map((g) => g.band)');
-    expect(src).toMatch(/shareCard\('mystery', \{[^}]*rows: order\.rows[^}]*ordered: order\.ordered[^}]*pool: POOL\.length/);
+    expect(src).toMatch(/shareCard\('mystery', \{[\s\S]{0,220}ordered: order\.ordered, pool, limits: bandLimits\(pool\)/);
+  });
+  it('a finished game opened again waits for the player list before it draws', () => {
+    // Its list may still be loading: at a size of 0 every guess would sit on the foot of the chart.
+    const src = read('src/screens/MysteryPlayer.jsx');
+    expect(src).toContain('const pool = POOL.length || (await ensurePool())?.pool?.length || 0;');
+    // Offline with no list: the picture refuses, and shareCard (App.jsx) sends the text instead.
+    expect(read('src/lib/shareCardV2.js')).toContain("if (!(pool > 1) || !limits) throw new Error('no player list');");
+  });
+  it('hands the picture no names: only how close each guess was', () => {
+    expect(read('src/screens/MysteryPlayer.jsx')).toContain('rows: order.rows.map(({ rank, band }) => ({ rank, band })),');
   });
 });

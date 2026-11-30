@@ -30,17 +30,25 @@ export function guessOrder(rows) {
 // needed. The sun needs U+FE0F, or some phones draw it as a plain black sign.
 const SIGN = { win: '✅', hot: '🔥', warm: '🌤️', cold: '🥶' };
 
+const resultWords = (won, n) => (!won ? t('ms.gaveUp', { count: n }) : n === 1 ? t('ms.wonOne') : t('ms.won', { n }));
+const askWords = (won, n) => t(!won ? 'ms.askGet' : n === 1 ? 'ms.askMatch' : 'ms.askFewer');
+
+/** The line that goes under the picture, in the sharer's language; shareCard (App.jsx) adds the link. */
+export function mysteryShareLine({ won, count }) {
+  return `${resultWords(won, count)}. ${askWords(won, count)}`;
+}
+
 /** `hintWords`: the screen's words for the hints a solve took ("no hints"). */
 export function buildMysteryShareText({ number, guesses = [], won, streak = 0, hintWords = '' } = {}) {
   const { rows } = guessOrder(guesses);
   const n = rows.length;
-  const result = !won ? t('ms.gaveUp', { count: n }) : n === 1 ? t('ms.wonOne') : t('ms.won', { n });
+  const result = resultWords(won, n);
   return [
     `⚽ Ball IQ · Mystery Player${number > 0 ? ` #${number}` : ''}`,
     won && hintWords ? `${result} · ${hintWords}` : result,
     rows.map((r) => SIGN[r.band] || SIGN.cold).join('') + (won ? '' : '❓'),
     won && streak > 1 ? t('ms.streak', { n: streak }) : '',
-    t(!won ? 'ms.askGet' : n === 1 ? 'ms.askMatch' : 'ms.askFewer'),
+    askWords(won, n),
   ].filter(Boolean).join('\n') + '\n\nhttps://balliq.app/mystery';
 }
 
