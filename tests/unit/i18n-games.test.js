@@ -28,6 +28,12 @@
 //     the eighteen by one rule and matched the new render byte for byte: the filled pills under
 //     the panel ("Back to Home", "More Top 10 lists") have the class "rf-pill" (dailyDone.css
 //     lays an invisible 44 over the 40).
+//     INTENDED CHANGE, 30 Nov 2026 (the app's plain fixes, 4: nothing under 11). Five entries were
+//     replaced, and only those: every "trail: ..." entry that draws the ladder with a "loan" or
+//     "return" row. The new render was dumped with a temporary copy of this test, 67 of 72 entries
+//     were byte-identical, and a script that first proved it re-serialises the old file byte for
+//     byte rewrote each of the five by one rule and matched the new render byte for byte: the two
+//     labels are 11px in place of 10.5px.
 //     INTENDED CHANGE, 30 Nov 2026 (boiling is orange-red on Mystery Player's guess rows;
 //     ball-iq-audit 2026-11-30/boiling/boiling-1.png, the right phone). One entry was replaced,
 //     and only that one: "mystery: archive, two guesses", the only one with a boiling row. The new

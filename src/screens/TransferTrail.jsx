@@ -501,10 +501,10 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
                   was never the problem, the silence was. One word turns
                   "looks broken" into "learned something". */}
               {career.slice(0, i).includes(club) && (
-                <span style={{ fontSize: 10.5, color: "var(--t3)", fontWeight: 700, flexShrink: 0 }}>{t("trail.return")}</span>
+                <span style={{ fontSize: 11, color: "var(--t3)", fontWeight: 700, flexShrink: 0 }}>{t("trail.return")}</span>
               )}
               {player.loans?.[i] && (
-                <span style={{ fontSize: 10.5, color: "var(--gold)", fontWeight: 700, flexShrink: 0 }}>{t("trail.loan")}</span>
+                <span style={{ fontSize: 11, color: "var(--gold)", fontWeight: 700, flexShrink: 0 }}>{t("trail.loan")}</span>
               )}
             </div>
           );

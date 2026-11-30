@@ -3987,7 +3987,10 @@ html.biq-cb .fh-tile-yellow{background:#85C0F9;color:#04203A;-webkit-text-fill-c
    (HomeScreen.jsx, MORE_MODES_ARROWS). The pill rules below serve Quiz, and the modes if that
    switch is turned back: then a finished Mystery Player wears the quiet pill. Nothing is outlined.
    Phones only, like the two cards above it: at 1024 and wider the rows keep their own frames. */
-.t7s-tag{flex:none;margin-left:8px;padding:2px 7px;border-radius:6px;background:rgba(var(--mode-rgb),0.18);color:var(--mode);font-size:10.5px;font-weight:800;letter-spacing:0.08em;}
+.t7s-tag{flex:none;margin-left:8px;padding:2px 7px;border-radius:6px;background:rgba(var(--mode-rgb),0.18);color:var(--mode);font-size:11px;font-weight:800;letter-spacing:0.08em;}
+/* 11 since 30 Nov 2026 (it was 10.5), but for one that does not fit: "VISTA PREVIA" beside
+   "Ballpark" (a preview build, in Spanish) dropped off its line at 322 wide and under (measured). */
+@media (max-width:322px){[data-preview] .t7s-tag:lang(es){font-size:10.5px;}}
 .home-list{margin-bottom:12px;}
 .home-list > .todays-seven-secondary{margin-bottom:10px;cursor:pointer;}
 /* A row with no colour of its own (Quiz, Survival, Hot Streak) wears the soft green Footle's pill is
