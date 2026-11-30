@@ -16,7 +16,7 @@ import {
   mysteryDayIndex, mysteryNumber, bandLimits,
   saveMysteryResult, loadMysteryResult, computeMysteryStreak, puzzleYear, mysteryXp,
 } from '../lib/mysteryPlayer.js';
-import { buildMysteryShareText, guessOrder, mysteryShareLine } from '../lib/mysteryShare.js';
+import { buildMysteryShareText, guessOrder, mysteryShareLine, newestFirst } from '../lib/mysteryShare.js';
 import { careerOf, spellYears } from '../lib/mysteryCareer.js';
 import {
   tileVerdicts, hintCards, heldHints, openRounds, hintsFromSave, saveHintFields, startersForDay, starterLine,
@@ -55,7 +55,8 @@ import { HeatBar, GuessRow, HintStrip, HintSheet, CreditsSheet, Face, FlagImg } 
 //   · two rounds of hints (R1), each CHOSEN on a sheet, never shown unasked:
 //     after 4 guesses something sideways, after 8 a step closer. A card whose
 //     fact a green tile already gives is greyed (R4);
-//   · every guess open, closest first, no card round the list (B3);
+//   · every guess open, no card round the list (B3), the newest on top
+//     (30 Nov 2026; closest first until then);
 //   · three starters before the first guess, chosen without looking at the
 //     answer's position or era (R5, R7);
 //   · no "Yesterday it was" in any state.
@@ -582,9 +583,10 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
         </>
       )}
 
-      {/* EVERY GUESS OPEN, closest first (B3): no folding, no table, no card
-          round the list. One key line under the label says what the three
-          fills mean. */}
+      {/* EVERY GUESS OPEN (B3), the newest on top since 30 Nov 2026: no folding,
+          no table, no card round the list. Only what is listed is reordered:
+          `rows` stays closest first, for the heat bar and the save. One key
+          line under the label says what the three fills mean. */}
       {!done && rows.length > 0 && (
         <>
           <div className="mq-label">{t('mq.yourGuesses', { n })}</div>
@@ -594,7 +596,7 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
             <span><i className="is-n" />{t('mq.keyDiff')}</span>
           </div>
           <ol className="mq-list" aria-label={t('mq.yourGuesses', { n })}>
-            {rows.map((g) => {
+            {newestFirst(rows).map((g) => {
               const p = byId.get(g.id);
               return (
                 <GuessRow key={g.id} g={g} t={t} num={num} bandWord={(b) => bandWord(t, b)}

@@ -178,7 +178,7 @@ span.mq-go { display: inline-flex; align-items: center; cursor: inherit; }
 .mq-nf span { font-size: 13.5px; line-height: 1.3; font-weight: 500; color: var(--t2); }
 .mq-err { margin: 10px 4px 0; font-size: 13.5px; font-weight: 600; color: #FF8A8A; }
 
-/* ── The guesses: every one open, closest first ──────────────────────────── */
+/* ── The guesses: every one open, newest first ──────────────────────────── */
 .mq-label {
   margin: 24px 4px 10px; font-size: 11px; line-height: 1.2; font-weight: 700; letter-spacing: 0.12em;
   text-transform: uppercase; color: var(--t2); font-variant-numeric: tabular-nums;

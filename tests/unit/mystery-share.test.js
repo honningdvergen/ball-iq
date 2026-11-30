@@ -7,7 +7,7 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import en from '../../src/i18n/en.js';
 import es from '../../src/i18n/es.js';
-import { guessOrder, buildMysteryShareText, mysteryShareLine, shareWords, huntLayout } from '../../src/lib/mysteryShare.js';
+import { guessOrder, newestFirst, buildMysteryShareText, mysteryShareLine, shareWords, huntLayout } from '../../src/lib/mysteryShare.js';
 import { bandLimits, bandFor } from '../../src/lib/mysteryPlayer.js';
 
 const read = (f) => readFileSync(new URL(`../../${f}`, import.meta.url), 'utf8');
@@ -142,5 +142,31 @@ describe('where it lives', () => {
   });
   it('hands the picture no names: only how close each guess was', () => {
     expect(read('src/screens/MysteryPlayer.jsx')).toContain('rows: order.rows.map(({ rank, band }) => ({ rank, band })),');
+  });
+});
+
+// Alex, 30 Nov 2026, on a screenshot of their second guess: "Van Basten is
+// supposed to push Buffon down". The screen's rows come closest first.
+describe('the guess list on screen: newest first', () => {
+  const rows = [{ id: 'buffon', rank: 6490, at: 1 }, { id: 'vanbasten', rank: 7958, at: 2 }];
+  const ids = (r) => newestFirst(r).map((g) => g.id);
+
+  it('puts a newer, colder guess above an older, closer one', () => {
+    expect(ids(rows)).toEqual(['vanbasten', 'buffon']);
+  });
+  it('leaves the rows it was given alone: the first is still the closest', () => {
+    newestFirst(rows);
+    expect(rows[0].id).toBe('buffon');
+  });
+  it('never invents an order: guesses saved without a number keep theirs, under the numbered ones', () => {
+    expect(ids([{ id: 'a', rank: 10 }, { id: 'new', rank: 500, at: 1 }, { id: 'b', rank: 900 }, { id: 'newer', rank: 950, at: 2 }]))
+      .toEqual(['newer', 'new', 'a', 'b']);
+    expect(ids([{ id: 'a', rank: 10 }, { id: 'b', rank: 900 }])).toEqual(['a', 'b']);
+    expect(newestFirst([])).toEqual([]);
+  });
+  it('is what the screen lists, while the bar still reads the closest', () => {
+    const src = readFileSync(new URL('../../src/screens/MysteryPlayer.jsx', import.meta.url), 'utf8');
+    expect(src).toMatch(/\{newestFirst\(rows\)\.map\(\(g\) =>/);
+    expect(src).toContain('<HeatBar rank={rows[0].rank} band={rows[0].band}');
   });
 });

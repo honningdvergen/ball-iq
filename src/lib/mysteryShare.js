@@ -26,6 +26,16 @@ export function guessOrder(rows) {
   return { rows: [...rows].sort(ordered ? (a, b) => a.at - b.at : (a, b) => b.rank - a.rank), ordered };
 }
 
+/**
+ * The order the screen lists the guesses in: the newest on top (30 Nov 2026;
+ * Alex: "Van Basten is supposed to push Buffon down"). It was closest first.
+ * Here because it reads the same `at`. A guess saved without a number keeps
+ * its place under the numbered ones: its order is not known.
+ */
+export function newestFirst(rows) {
+  return [...rows].sort((a, b) => (b.at || 0) - (a.at || 0));
+}
+
 // A face for cold, the sun behind a cloud for warm, fire for boiling: no key
 // needed. The sun needs U+FE0F, or some phones draw it as a plain black sign.
 const SIGN = { win: '✅', hot: '🔥', warm: '🌤️', cold: '🥶' };
