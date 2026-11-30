@@ -82,6 +82,17 @@ describe('the quiz under the shared header', () => {
   });
 });
 
+describe('the foot after an answer', () => {
+  it('is solid from the end of its own top room, above "Report a problem", in the quiz alone', () => {
+    expect(read('screens/quizQuestion.css')).toContain('.quiz-wrap.qq:not(.pp) .qq-foot{background:linear-gradient(to bottom,rgba(11,12,16,0) 0,var(--bg) 22px);}');
+    // The room the fade must end in, and the old fade, which every other foot keeps.
+    const foot = read('app.css').split('\n').find((l) => l.startsWith('.q-sticky-foot{'));
+    expect(foot).toContain('padding:22px 4px max(14px, env(safe-area-inset-bottom,0px));');
+    expect(foot).toContain('background:linear-gradient(to bottom, rgba(11,12,16,0) 0%, var(--bg) 40%);');
+    expect(read('screens/LocalPlay.jsx')).toContain('className="quiz-wrap qq pp"');
+  });
+});
+
 describe('Survival under the shared header', () => {
   const line = (streak, best) => renderToStaticMarkup(React.createElement(SurvivalLine, { streak, best })).replace(/<svg.*?<\/svg>/g, '~');
   const words = (h) => h.replace(/<span class="sr-only">.*?<\/span>/g, '').replace(/<[^>]*>/g, '');

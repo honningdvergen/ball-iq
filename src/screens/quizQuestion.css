@@ -138,7 +138,10 @@
 .qq .qq-why p{margin:10px 0 0;font:500 15px/1.45 var(--font);color:#C9CCD6;}
 
 /* The foot: "Report a problem" quiet and grey, then the ONE solid green Next with
-   its arrow, 56 high, flat (no glow). */
+   its arrow, 56 high, flat (no glow). The foot is solid from the end of its own top room (22,
+   app.css), where its fade ran on to 40% of it and an answer's words showed through behind
+   "Report a problem" on a question with no "Why?" (30 Nov 2026). Not in pass and play. */
+.quiz-wrap.qq:not(.pp) .qq-foot{background:linear-gradient(to bottom,rgba(11,12,16,0) 0,var(--bg) 22px);}
 .quiz-wrap.qq .qq-next{min-height:56px;padding:16px;font-size:17px;gap:8px;box-shadow:none;}
 .qq .qq-next svg{display:block;flex:none;}
 
