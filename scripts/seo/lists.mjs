@@ -1268,13 +1268,13 @@ export const LISTS = [
       ],
       [
         "2013-14",
-        "Luis Suarez",
+        "Luis Suárez",
         "Liverpool",
         "31"
       ],
       [
         "2014-15",
-        "Sergio Aguero",
+        "Sergio Agüero",
         "Manchester City",
         "26"
       ],
@@ -1298,7 +1298,7 @@ export const LISTS = [
       ],
       [
         "2018-19",
-        "Mohamed Salah, Sadio Mane, Pierre-Emerick Aubameyang",
+        "Mohamed Salah, Sadio Mané, Pierre-Emerick Aubameyang",
         "Liverpool, Liverpool, Arsenal",
         "22"
       ],
@@ -14275,7 +14275,7 @@ export const LISTS = [
     "description": "Every Eredivisie top scorer from 1956–57 to 2025–26 with his club and goal tally — Dillen’s 43, Cruyff, Van Basten, Van Nistelrooy, Suárez — season by season.",
     "intro": [
       "Since the Dutch top flight turned fully professional in 1956, the Eredivisie has produced a golden boot winner every single season. The very first belonged to PSV's Coen Dillen, whose 43 goals in 1956-57 remain the highest single-season total the league has ever seen, a record that has stood untouched for seven decades.",
-      "The roll call reads like a history of Dutch football greatness. Johan Cruyff, Marco van Basten, Dennis Bergkamp, Ruud van Nistelrooy and Luis Suarez all topped the charts before moving on to conquer Europe, while imports like Romario, Ronaldo and Wilfried Bony announced themselves in the Netherlands. Ajax, PSV and Feyenoord players dominate the list, though provincial clubs such as Heerenveen, AZ and Vitesse have regularly gatecrashed the party. Since 2020-21 the award has carried the name of the Willy van der Kuijlen Trophy, honouring the Eredivisie's all-time leading scorer.",
+      "The roll call reads like a history of Dutch football greatness. Johan Cruyff, Marco van Basten, Dennis Bergkamp, Ruud van Nistelrooy and Luis Suárez all topped the charts before moving on to conquer Europe, while imports like Romario, Ronaldo and Wilfried Bony announced themselves in the Netherlands. Ajax, PSV and Feyenoord players dominate the list, though provincial clubs such as Heerenveen, AZ and Vitesse have regularly gatecrashed the party. Since 2020-21 the award has carried the name of the Willy van der Kuijlen Trophy, honouring the Eredivisie's all-time leading scorer.",
       "The table below lists the leading scorer for every season from 1956-57 through 2025-26. Where two players finished level on goals the season is shared, as happened most recently in 2023-24 when Luuk de Jong and Vangelis Pavlidis both reached 29."
     ],
     "columns": [
@@ -14605,7 +14605,7 @@ export const LISTS = [
       ],
       [
         "2009-10",
-        "Luis Suarez",
+        "Luis Suárez",
         "Ajax",
         "35"
       ],

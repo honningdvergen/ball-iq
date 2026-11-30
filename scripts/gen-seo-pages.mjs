@@ -3071,7 +3071,11 @@ function buildListPage(cfg, clubPages, playerPages, catPages, usedIds) {
       },
     ],
   });
-  const asOf = cfg.updated ? ` · verified ${cfg.updated}` : '';
+  // "20 July 2026", the way the rest of the site writes a date. It printed the
+  // raw 2026-07-20. The structured data keeps that form, as it should.
+  const asOf = cfg.updated
+    ? ` · verified ${new Date(`${cfg.updated}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}`
+    : '';
   // Long lists intersperse an in-table ad every AD_EVERY rows (dormant until an
   // AD_SLOTS.listInline id exists — adSlot returns '' otherwise, so nothing ships
   // until AdSense is approved). Kept modest + never above the first screen of data.
@@ -5898,7 +5902,9 @@ function buildDailyGamePage(cfg) {
   });
 
   const howHtml = cfg.how
-    .map(([t, d], i) => `<p><strong>${i + 1}. ${esc(t)}.</strong> ${esc(d)}</p>`)
+    // The last two words stay on one line: "The secret player is 1." left its
+    // "1." alone, where it read as a sentence cut off.
+    .map(([t, d], i) => `<p><strong>${i + 1}. ${esc(t)}.</strong> ${esc(d).replace(/ (\S+ \S+)$/, ' <span style="white-space:nowrap">$1</span>')}</p>`)
     .join('\n');
   const bodyHtml = cfg.body.map((pp) => `<p>${esc(pp)}</p>`).join('\n');
 
