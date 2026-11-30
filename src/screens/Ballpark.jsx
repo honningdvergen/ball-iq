@@ -40,7 +40,7 @@
 // did, on its card and Share. ?day=N (the web door) is a test play either way:
 // it is never announced, and its panel is the one an old puzzle gets.
 import React, { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
-import { ChevronLeft, Delete, ArrowRight, Share, Check, ArrowUpRight } from "lucide-react";
+import { Delete, ArrowRight, Share, Check, ArrowUpRight } from "lucide-react";
 // The end card takes the dailies' own hero and quiet button (.rc-hero, .rc-num,
 // .rc-v, .rc-act): their numbers, not a copy of them.
 import "../components/resultCard.css";
@@ -49,6 +49,7 @@ import { BALLPARK_LIVE } from "../lib/ballparkPreview.js";
 import { resolveDailyServices } from "../games/dailyServices.js";
 import { DailyDone } from "../components/DailyDone.jsx";
 import { StreakChip } from "../components/StreakChip.jsx";
+import GameHeader, { GameLine } from "../components/GameHeader.jsx";
 import ResultFoot from "../components/ResultFoot.jsx";
 import { getBallparkXP } from "../lib/dailyXp.js";
 import { ballparkMoveOn, ballparkBackfill } from "../lib/ballparkSave.js";
@@ -505,13 +506,15 @@ function BallparkDay({ slot, saveKey, forced, onBack, track, services }) {
 
   return (
     <div className={`bp-screen${done ? " is-done" : answered ? " is-reveal" : " is-ask"}`}>
-      <div className="bp-top">
-        <button type="button" className="bp-back" onClick={onBack} aria-label={t("game.back")}><ChevronLeft size={22} strokeWidth={2.4} aria-hidden="true" /></button>
-        <span className="bp-name">{t("bp.title")} <span className="bp-num">#{slot}</span></span>
-        {/* A finished live day: the streak's chip where the pips were, as on
-            the other dailies (components/StreakChip.jsx). */}
-        {done && live ? <StreakChip streak={streak} isArchive={forced} floor /> : <Pips at={done ? -1 : at} done={guesses.length} />}
-      </div>
+      {/* The header every game has (components/GameHeader.jsx, 30 Nov 2026):
+          "Ballpark" over "No. N". A finished live day: the streak's chip where
+          the pips were, as on the other dailies (components/StreakChip.jsx).
+          The name and the chip share the row evenly, as they did: beside so
+          short a name (`over`) the chip would grow into its long words. */}
+      <GameHeader title={t("bp.title")} onBack={onBack}
+        slot={done && live ? <StreakChip streak={streak} isArchive={forced} floor /> : <Pips at={done ? -1 : at} done={guesses.length} />}>
+        <GameLine no={slot} />
+      </GameHeader>
       {done && live ? (
         <>
           {/* THE END OF A DAY IS THE SHARED PANEL (29 Nov 2026): the day's card

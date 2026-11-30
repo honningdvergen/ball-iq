@@ -86,7 +86,8 @@ describe('what the flag opens', () => {
     const names = list[0].match(/"[a-z0-9-]+"/g).map((x) => x.slice(1, -1));
     expect(names).toContain('ballpark');
     for (const s of ['wordle', 'trail', 'top10', 'mystery', 'stadiums']) expect(names, s).toContain(s);
-    expect(code('src/screens/Ballpark.jsx')).toMatch(/className="bp-name">\{t\("bp\.title"\)\}/);
+    // Since 30 Nov 2026 its title is the shared game header's (components/GameHeader.jsx).
+    expect(code('src/screens/Ballpark.jsx')).toMatch(/<GameHeader title=\{t\("bp\.title"\)\} onBack=\{onBack\}/);
   });
   it('the Home row is drawn only under the flag, in More modes, and carries the marker', () => {
     const home = code('src/screens/HomeScreen.jsx');
