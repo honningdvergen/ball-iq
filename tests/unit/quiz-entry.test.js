@@ -19,6 +19,10 @@ import en from "../../src/i18n/en.js";
  *   3. Legends is one door, not two.
  *   4. The old deep links still start their modes directly.
  *   5. The screen stays off Home's eager bundle.
+ *
+ * 30 Nov 2026 (Alex: "Yes, build it"): the picker has no Mix group and does not
+ * offer Chaos, and the clubs are in it instead of in a finder on Home. Chaos the
+ * mode is untouched: its ?game= door is pinned below with the others.
  */
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../..");
 const read = (p) => readFileSync(join(ROOT, p), "utf8");
@@ -62,20 +66,22 @@ describe("Home: one Quiz row replaces five entries", () => {
 describe("Quiz screen: every old entry, through its old launcher", () => {
   // Since i18n step 3 the chip names live in src/i18n/en.js as qz.<key>, and
   // the screen prints t(`qz.${key}`): the key is the mode, the value the name.
-  it("Mix holds Classic (Everything), Chaos and Legends as their own modes", () => {
+  it("Classic (Everything) and Legends are their own modes; Chaos is not offered and nothing is called Mix", () => {
     expect(QUIZ_CODE).toMatch(/key: "classic",\s*Icon/);
-    expect(QUIZ_CODE).toMatch(/key: "chaos",\s*Icon/);
+    expect(QUIZ_CODE).not.toMatch(/chaos/i);
     expect(QUIZ_CODE).toMatch(/key: "legends",\s*short: "cat\.Legends",\s*Icon/);
-    expect(QUIZ_CODE).toContain('{t(`qz.${key}`)}');
+    expect(QUIZ_CODE).toContain('t(`qz.${key}`)');
+    // qz.chaos is still the mode's name over its own questions (QuizEngine.jsx).
     expect([en["qz.classic"], en["qz.chaos"], en["qz.legends"]]).toEqual(["Everything", "Chaos", "Legends · pre-2000"]);
-    // A Mix chip starts its mode through startMode, exactly as the tile did.
+    expect(en["qz.mix"]).toBeUndefined();
+    // Each starts its mode through startMode, exactly as the tile did.
     expect(APP_CODE).toMatch(/onStartMode=\{\(m, t\) => \{ setQuizTopic\(t\); startMode\(m\); \}\}/);
   });
 
   it("every League Quiz competition is a chip, started by launchLeagueQuiz", () => {
     const cats = pickerCats();
     expect(cats.length, "parser control").toBeGreaterThanOrEqual(12);
-    // The chips are LEAGUE_QUIZ_SECTIONS itself, minus Legends (which is in Mix).
+    // The chips are LEAGUE_QUIZ_SECTIONS itself, minus Legends (which starts its mode).
     expect(QUIZ_CODE).toMatch(/LEAGUE_QUIZ_SECTIONS\s*\n?\s*\.map\(\(s\) => \(\{ label: s\.label, items: s\.items\.filter\(\(it\) => it\.cat !== "Legends"\) \}\)\)/);
     expect(cats).toContain("Legends");
     expect(APP_CODE).toMatch(/onStartCat=\{\(c, t\) => \{ setQuizTopic\(t\); launchLeagueQuiz\(c\); \}\}/);
@@ -101,7 +107,7 @@ describe("Quiz screen: every old entry, through its old launcher", () => {
     expect((QUIZ_CODE.match(/next-btn-primary/g) || []).length).toBe(1);
     expect(QUIZ_CODE).toMatch(/>\{t\("qz\.start"\)\}</);
     expect(en["qz.start"]).toBe("Start quiz");
-    for (const [k, h] of [["qz.mix", "Mix"], ["qz.notTen", "Not ten questions"]]) {
+    for (const [k, h] of [["qz.Clubs", "Clubs"], ["qz.notTen", "Not ten questions"]]) {
       expect(QUIZ_CODE).toMatch(new RegExp(`>\\{t\\("${k.replace(".", "\\.")}"\\)\\}<`));
       expect(en[k]).toBe(h);
     }

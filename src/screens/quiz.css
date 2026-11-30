@@ -2,9 +2,11 @@
    of this is on Home's eager path. Under 1024 wide the screen is the phone list
    (.qz-screen.is-list, at the end of this file); the pills and the rules up to
    there are the wide window's, as they were (26 Nov 2026: the .cf-chip in the
-   chip selectors keeps them off the list's rows, which share the qz-chip class). The chips are the club finder's .cf-chip
-   (app.css) with wrapping turned on; the start button is the app's own
-   .next-btn-primary. The phone, the native shell and an installed PWA read the
+   chip selectors keeps them off the list's rows, which share the qz-chip class).
+   The chips and the club search are the pieces of Home's club finder, .cf-*,
+   below: Home's finder left on 30 Nov 2026 and this window is the one place
+   that still draws them, so their rules moved here out of app.css. The start
+   button is the app's own .next-btn-primary. The phone, the native shell and an installed PWA read the
    same rules; only a browser tab at desktop width (the rail) differs, below. */
 
 .qz-screen { display: flex; flex-direction: column; min-height: 100%; }
@@ -12,11 +14,22 @@
 .qz-screen .back-btn svg { display: block; }
 .qz-intro { font-size: 13px; color: var(--t2); line-height: 1.6; margin: 0 0 16px; }
 
+/* The finder's pieces, as they were at this width. */
+.cf-field { position: relative; display: flex; align-items: center; margin-bottom: 10px; }
+.cf-icon { position: absolute; left: 14px; top: 15px; color: var(--t3); pointer-events: none; }
+.cf-input { width: 100%; box-sizing: border-box; min-height: 48px; padding: 12px 48px 12px 42px; border-radius: 14px; background: var(--s1); border: 1px solid var(--border); color: var(--t1); font-family: inherit; font-size: 16px; font-weight: 600; outline: none; -webkit-appearance: none; appearance: none; transition: border-color .15s, box-shadow .15s; }
+.cf-input::placeholder { color: var(--t3); font-weight: 500; }
+.cf-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(88,204,2,0.18); }
+.cf-abbr { flex: 0 0 auto; display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; font-size: 10.5px; font-weight: 800; letter-spacing: .04em; color: #fff; }
+.cf-chips { display: flex; gap: 8px; }
+.cf-chip { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 6px; border-radius: 999px; background: var(--s1); border: 1px solid var(--border); color: var(--t1); font-family: inherit; font-weight: 700; cursor: pointer; white-space: nowrap; transition: border-color .15s, background .15s; }
+.cf-chip:hover, .cf-chip:focus-visible { border-color: var(--bd3, #3E4150); background: var(--s2); outline: none; }
+.cf-chip-all { min-height: 44px; gap: 4px; padding: 6px 14px; font-size: 13.5px; color: var(--t2); }
+
 .qz-group { margin: 0 0 16px; }
 .qz-h { font-size: 13px; font-weight: 700; color: var(--t2); letter-spacing: 0; margin: 0 0 8px 2px; }
-/* The finder's chip row scrolls sideways under a fade; here every topic must
-   be visible at once, so it wraps and the fade goes. */
-.qz-chips.cf-chips { margin-top: 0; flex-wrap: wrap; overflow: visible; mask-image: none; -webkit-mask-image: none; }
+/* Every topic must be visible at once, so the row wraps. */
+.qz-chips.cf-chips { flex-wrap: wrap; }
 .qz-chip.cf-chip { min-height: 44px; font-size: 13.5px; }
 .qz-well {
   flex: 0 0 auto; width: 32px; height: 32px; border-radius: 999px;
@@ -30,7 +43,16 @@
 }
 .qz-chip.cf-chip.is-on .qz-well { background: rgba(88,204,2,0.16); color: var(--grn-soft); }
 .qz-tick { color: var(--grn-soft); margin-left: -2px; flex: 0 0 auto; }
-.qz-chip.cf-chip:focus-visible { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--grn-soft); }
+.qz-chip.cf-chip:focus-visible, .cf-chip-all:focus-visible { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--grn-soft); }
+.cf-chips .qz-none { align-self: center; margin: 0 6px 0 2px; font-size: 13.5px; color: var(--t2); overflow-wrap: anywhere; }
+/* In a browser tab the site's two bars stick to the top and cover it: on focus the phone
+   list's field comes to rest under them and under its "Clubs" label. */
+body.biq-web .qz-screen.is-list .qz-in { scroll-margin-top: 147px; }
+/* Both layouts' club search: our own button clears it, not the browser's, and it
+   stands at the field's right end. */
+.qz-screen input[type="search"]::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
+.qz-clear { position: absolute; right: 0; top: 0; bottom: 0; width: 48px; padding: 0; border: 0; border-radius: 14px; background: none; color: var(--t2); display: grid; place-items: center; cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.qz-clear:focus-visible { outline: none; box-shadow: inset 0 0 0 2px var(--grn-soft); }
 
 .qz-run {
   display: flex; align-items: center; gap: 12px; width: 100%; min-height: 64px;
@@ -96,12 +118,13 @@ html.native-app .qz-screen { --qz-foot-pb: var(--foot-clear, 50px); }
 .qz-screen.is-list .back-btn svg{display:block;}
 .qz-screen.is-list .qz-id{flex:1;min-width:0;display:flex;flex-direction:column;gap:7px;}
 .qz-screen.is-list .qz-title{margin:0;font-size:24px;line-height:1;font-weight:800;letter-spacing:-0.02em;color:var(--t1);}
-/* "10 questions": Inter's tabular figures, as every number in the kit. */
-.qz-screen.is-list .qz-line{margin:0;font-size:13.5px;line-height:1;font-weight:500;color:var(--t2);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+/* 3 of padding, taken back as margin: the line is one line high, and "league" hangs below it. */
+.qz-screen.is-list .qz-line{margin:0 0 -3px;padding-bottom:3px;font-size:13.5px;line-height:1;font-weight:500;color:var(--t2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 
 /* A group's name: small grey capitals, 20 under what is above, 10 over its card. */
 .qz-screen.is-list .home-section-title{display:block;margin:20px 4px 10px;padding:0;font-size:11px;line-height:1;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--t3);-webkit-text-fill-color:var(--t3);}
-.qz-screen.is-list .qz-top + section .home-section-title{margin-top:22px;}
+/* Everything stands alone at the top, in a card of its own with no name over it. */
+.qz-screen.is-list .gp-list.qz-card.qz-every{margin-top:18px;}
 
 /* The card: its fill, nothing round it. The rows reach its edges so the chosen one's wash is
    the full row; the card's corners clip it. */
@@ -117,11 +140,30 @@ html.native-app .qz-screen { --qz-foot-pb: var(--foot-clear, 50px); }
 .qz-screen.is-list .qz-sub,.qz-screen.is-list .qz-era{font-size:13.5px;line-height:1.2;font-weight:500;color:var(--t2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 /* "pre-2000" is a word, not a figure: Inter's tabular hyphen would open a gap in it. The
    lighter grey of the drawing fell under 4.5:1 on the chosen row's wash; this one holds. */
-.qz-screen.is-list .qz-era{flex:none;}
+.qz-screen.is-list .qz-txt.is-line .qz-name{flex:none;}
+.qz-screen.is-list .qz-era{min-width:0;}
 /* The lead marks: a grey line icon, Everything's timer in green; a league's flag, 26 by 18. */
 .qz-screen.is-list .qz-lead{flex:none;display:grid;place-items:center;width:26px;color:var(--t2);}
 .qz-screen.is-list .qz-lead.is-go{color:var(--grn-soft);}
 .qz-screen.is-list .qz-flag{flex:none;display:block;width:26px;height:18px;border-radius:4px;object-fit:cover;box-shadow:0 0 0 1px rgba(255,255,255,0.1);}
+/* The clubs: the disc the club chips had, at the marks' width, its letters as drawn. "WHU",
+   "MUN" and the four-letter codes ran into the disc's edge (24 to 27 wide in 26), so a code with
+   a W or an M, or of four letters, is a size down (QuizScreen.jsx, is-tight). */
+.qz-screen.is-list .qz-disc{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;font-size:9.5px;line-height:1;font-weight:800;letter-spacing:0.02em;}
+.qz-screen.is-list .qz-disc.is-tight{font-size:8.5px;letter-spacing:-0.02em;}
+.qz-screen.is-list .qz-lead.is-quiet{color:var(--t3);}
+.qz-screen.is-list .qz-all .qz-name{font-variant-numeric:tabular-nums;}
+/* The search is a row like the others: the field IS the row, so a tap anywhere on it, the
+   magnifier included, puts the cursor there. While the cursor is in it the row is a shade
+   lighter, never green: green means chosen. On focus the screen brings the field to the top,
+   under the "Clubs" label (the margins: the phone's clock; the site's bars in a browser tab). */
+.qz-screen.is-list .qz-find{position:relative;padding:0;cursor:text;}
+.qz-screen.is-list .qz-find .qz-lead{position:absolute;left:16px;pointer-events:none;}
+.qz-screen.is-list .qz-in{flex:1;min-width:0;height:100%;margin:0;padding:0 48px 0 54px;border:0;border-radius:0;outline:none;background:none;color:var(--t1);font-family:inherit;font-size:16px;font-weight:500;-webkit-appearance:none;appearance:none;scroll-margin-top:calc(env(safe-area-inset-top,0px) + 44px);}
+.qz-screen.is-list .qz-in::placeholder{color:var(--t3);opacity:1;}
+.qz-screen.is-list .qz-find:focus-within{background:var(--s2);}
+/* "No club called …": a quiet line in a row's place. What was typed can be long, so it may grow. */
+.qz-screen.is-list .qz-none{display:block;height:auto;min-height:50px;padding-top:15px;padding-bottom:15px;padding-left:54px;font-size:16px;line-height:1.25;font-weight:500;color:var(--t2);cursor:default;overflow-wrap:anywhere;}
 /* The chosen row: a soft green wash over the whole row and the tick. Never a second solid
    fill: the one solid thing on the screen is "Start quiz". */
 .qz-screen.is-list .qz-row.is-on{background:rgba(88,204,2,0.14);}
@@ -146,8 +188,16 @@ html.native-app .qz-screen { --qz-foot-pb: var(--foot-clear, 50px); }
 .qz-screen.is-list .qz-start.next-btn-primary{min-height:56px;}
 .qz-screen.is-list .qz-pad{height:calc(128px + var(--qz-foot-pb));}
 
+/* With the keyboard up the bar steps aside: where the window shrinks to the keyboard's edge
+   (Android's app) it would stand on it, over the matches. Elsewhere the keyboard covers it. */
+.qz-screen.is-list.is-typing .qz-foot{display:none;}
+
 /* The smallest phones (under 360 wide): a card's side padding 12 where it was 16, the gap
    beside a mark 10 where it was 12. The type keeps its sizes. */
 @media (max-width: 359px){
   .qz-screen.is-list .qz-row{padding:0 12px;gap:10px;}
+  .qz-screen.is-list .qz-txt.is-line{gap:6px;}
+  .qz-screen.is-list .qz-find{padding:0;}
+  .qz-screen.is-list .qz-find .qz-lead{left:12px;}
+  .qz-screen.is-list .qz-in,.qz-screen.is-list .qz-none{padding-left:48px;}
 }

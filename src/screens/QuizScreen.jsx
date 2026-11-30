@@ -9,16 +9,29 @@
 // whatever they were.
 //
 //   Everything        -> startMode("classic")   (was the Classic tile)
-//   Chaos             -> startMode("chaos")     (was the Chaos tile)
-//   Legends · pre-2000-> startMode("legends")   (was the Legends tile)
-//   Leagues / Tournaments / Themes chips
+//   Clubs             -> launchClubQuiz(club)   (was Home's club finder)
+//   All N clubs       -> the all-clubs screen   (startMode("clubquiz"))
+//   Leagues / Tournaments / Themes
 //                     -> launchLeagueQuiz(cat)  (was the League Quiz picker)
+//   Legends · pre-2000, last in Themes
+//                     -> startMode("legends")   (was the Legends tile)
 //   Stadiums row      -> the Stadiums screen    (was the Stadiums tile)
+//
+// ONE PICKER FOR EVERY QUIZ (30 Nov 2026). Alex: "we do not really have a
+// general quiz picker so that will be it, quiz one. Pick your quiz, your club,
+// your league whatever you know?", "i enjoy that you can search for your club
+// inside the picker"; of the drawing (ball-iq-audit/2026-11-29/home-club/
+// home-club-5.png, the right phone): "Yes, build it". The clubs came in from
+// Home, whose finder went; Everything is a row as tall as the rest, with no
+// "Mix" over it; Legends closes the Themes; and Chaos is not offered here ("i
+// am not sure chaos and legends are good enough to be there as picking
+// options"). The Chaos MODE is untouched: ?game=chaos, its share text and its
+// scores are as they were.
 //
 // ⚠️ LEGENDS IS LISTED ONCE. It used to be two doors into one pool: the Legends
 // tile (mode "legends") and the Legends row under Themes in the League Quiz
-// picker (cat "Legends"). The chip in Mix keeps the mode; the Themes copy is
-// dropped here only. LEAGUE_QUIZ_SECTIONS still carries it, because the
+// picker (cat "Legends"). The row here starts the mode; the category's own row
+// is dropped here only. LEAGUE_QUIZ_SECTIONS still carries it, because the
 // /quiz/legends/ page's ?quiz=legends link and the card colours read it there.
 //
 // THE PHONE LIST (26 Nov 2026). Alex on the wrapping pills, then on a grid of
@@ -32,15 +45,20 @@
 // the leagues' trademarks, and the app has no licence); the rest with a grey
 // lucide icon. Colour comes only from the flags and the chosen row.
 // The wide window (1024 and up: the website's rail and the installed app's
-// sidebar) keeps the pills it had, unchanged; it was not part of the drawing.
+// sidebar) keeps its pills: it was not part of either drawing. Since 30 Nov
+// 2026 it offers the same groups in the same order, because Home's finder left
+// at every width and this screen is the clubs' way in there too.
 // The rows keep the class qz-chip and the button qz-start, which the e2e specs
 // tap by. Whatever starts a quiz is the same in both.
 //
 // Lazy on purpose: this file and quiz.css are off Home's eager budget
 // (scripts/audit-home-budget.mjs); Home only carries the row that opens it.
 import React from "react";
-import { swatchEdge } from '../lib/colourMath.js';
-import { ArrowLeft, ArrowRight, Check, ChevronRight, LandPlot, ScrollText, Sparkle, Sparkles, Timer } from "lucide-react";
+import { abbrDisc, abbrInk, swatchEdge } from '../lib/colourMath.js';
+import { ArrowLeft, ArrowRight, Check, ChevronRight, LandPlot, ScrollText, Search, Shield, Timer, X } from "lucide-react";
+import { CLUB_ABBR, CLUB_PACKS } from "../data/clubPacks.js";
+import { findClubs, pickerClubs } from "../lib/clubSearch.js";
+import { useKeyboardAwareInput } from "../lib/useKeyboardAwareInput.js";
 import { QUIZ_LEAGUE_FLAGS, QUIZ_TOPIC_ICONS } from "../lib/quizTopicMarks.js";
 import { prefetchQuestions } from "../questions-loader.js";
 import { faceAbbrForCat } from "../lib/ballIqCard.js";
@@ -50,32 +68,47 @@ import { useT } from "../i18n/index.js";
 import en from "../i18n/en.js";
 import "./quiz.css";
 
-// The Mix group: the three old tiles that were whole-bank draws, each still
-// started by its own mode so nothing downstream can tell the difference.
-// Names and summaries are qz.<key> / qz.<key>Sum in src/i18n/en.js; `short`
-// is the key of the name the footer uses when the chip's own is too long.
-export const QUIZ_MIX = [
+// The two topics that are modes, not categories: each is still started by its
+// own mode so nothing downstream can tell the difference. Names and summaries
+// are qz.<key> / qz.<key>Sum in src/i18n/en.js; `short` is the key of the name
+// the footer uses when the pill's own is too long.
+export const QUIZ_MODES = [
   { key: "classic", Icon: Timer },
-  { key: "chaos",   Icon: Sparkles },
   { key: "legends", short: "cat.Legends", Icon: ScrollText },
 ];
-// The phone list's marks for Mix, as drawn: Chaos is the plain four-point sparkle
-// there (the wide window's pill keeps Sparkles, the one with the small stars).
-const LIST_ICON = { chaos: Sparkle };
-export const QUIZ_MIX_KEYS = new Set(QUIZ_MIX.map((m) => m.key));
-// Legends lives in Mix (above), so it leaves the Themes group on this screen.
+const [EVERYTHING, LEGENDS] = QUIZ_MODES;
+const MODE_KEYS = new Set(QUIZ_MODES.map((m) => m.key));
+// Legends is a mode here (above), last in Themes, so the category's row goes.
 export const QUIZ_CAT_SECTIONS = LEAGUE_QUIZ_SECTIONS
   .map((s) => ({ label: s.label, items: s.items.filter((it) => it.cat !== "Legends") }))
   .filter((s) => s.items.length > 0);
 const CAT_KEYS = new Set(QUIZ_CAT_SECTIONS.flatMap((s) => s.items.map((it) => it.cat)));
+// The group the category's row was in (Themes): the Legends row closes it.
+const LEGENDS_GROUP = LEAGUE_QUIZ_SECTIONS.find((s) => s.items.some((it) => it.cat === "Legends"))?.label;
+const CLUB_KEYS = new Set(Object.keys(CLUB_PACKS));
 
-// Any id the app hands us lands on a real chip. "Legends" (the cat, from a
-// league-quiz Legends round) is the same pool as the Legends chip.
+// A club is the topic "club:<key>", the form scores.game_mode already uses.
+const clubTopic = (key) => `club:${key}`;
+const clubOf = (topic) => {
+  const key = String(topic || "").startsWith("club:") ? topic.slice(5) : "";
+  return CLUB_KEYS.has(key) ? key : null;
+};
+
+// Any id the app hands us lands on a real row. "Legends" (the cat, from a
+// league-quiz Legends round) is the same pool as the Legends row. "chaos", a
+// row here until 30 Nov 2026, is Everything, as any unknown id is.
 export function normaliseQuizTopic(t) {
-  if (QUIZ_MIX_KEYS.has(t) || CAT_KEYS.has(t)) return t;
+  if (MODE_KEYS.has(t) || CAT_KEYS.has(t) || clubOf(t)) return t;
   if (t === "Legends") return "legends";
   return "classic";
 }
+
+// A club's round disc, painted as Home's chips painted theirs: the club's own
+// colour, moved only as far as its letters need (lib/colourMath.js).
+const discStyle = (c) => ({ background: abbrDisc(c), color: abbrInk(c), boxShadow: swatchEdge(c) || undefined });
+const discLetters = (key) => CLUB_ABBR[key] || CLUB_PACKS[key].name.slice(0, 3).toUpperCase();
+// Too wide for the phone list's smaller disc at its usual size (quiz.css).
+const tightDisc = (letters) => letters.length > 3 || /[WM]/.test(letters);
 
 // A chip's name: Spanish renames a few categories (cat.* in en.js); the
 // competitions keep LEAGUE_QUIZ_SECTIONS' name, the same in both languages.
@@ -102,30 +135,51 @@ function useWide() {
   return wide;
 }
 
-export function QuizScreen({ initialTopic, onStartMode, onStartCat, onStadiums, onBack, catStats, cardLeague }) {
+export function QuizScreen({ initialTopic, onStartMode, onStartCat, onStartClub, onAllClubs, onStadiums, onBack, catStats, cardLeague }) {
   const t = useT();
   const [topic, setTopic] = React.useState(() => normaliseQuizTopic(initialTopic));
+  const clubKey = clubOf(topic);
+  // What is typed in the club search.
+  const [q, setQ] = React.useState("");
+  // The club that leads the three rows: the one this screen opened on, or the
+  // last one picked from the search, so a chosen club still has a row to wear
+  // the tick when the field is cleared. A tap on one of the three moves
+  // nothing. It lasts as long as the screen is open (lib/clubSearch.js says why
+  // there is no longer memory than that).
+  const [lead, setLead] = React.useState(clubKey);
+  // The keyboard's height on every platform, and "a drag puts it away".
+  const { inputRef, kbInset } = useKeyboardAwareInput();
   React.useEffect(() => {
     // Landing here is play intent: warm the bank so the parse overlaps the
     // choice instead of colliding with the Start tap (as the old picker did).
     prefetchQuestions();
   }, []);
   const pick = (key) => { if (key !== topic) haptic("select"); setTopic(key); };
-  const mix = QUIZ_MIX.find((m) => m.key === topic);
-  const catItem = !mix ? QUIZ_CAT_SECTIONS.flatMap((s) => s.items).find((it) => it.cat === topic) : null;
+  const query = q.trim();
+  const clubs = query ? findClubs(CLUB_PACKS, CLUB_ABBR, query) : pickerClubs(CLUB_PACKS, lead ? [lead] : []);
+  const pickClub = (key) => {
+    pick(clubTopic(key));
+    if (!query) return;
+    // Found by name: the keyboard goes, and "Start quiz" is in reach again.
+    setLead(key);
+    inputRef.current?.blur();
+  };
+  const mode = QUIZ_MODES.find((m) => m.key === topic);
+  const catItem = QUIZ_CAT_SECTIONS.flatMap((s) => s.items).find((it) => it.cat === topic);
   // The per-row "Builds your EPL rating" line of the old picker, kept for the
   // chip that is picked. Per player: slot 0 of the card is THEIR league.
   const catSum = catItem ? (() => {
     const ab = faceAbbrForCat(catItem.cat, catStats, cardLeague);
     return ab ? t("qz.catSum", { ab }) : t("qz.catSumAll");
   })() : "";
-  const label = mix ? t(mix.short || `qz.${mix.key}`) : catItem ? chipName(t, catItem) : "";
+  const label = mode ? t(mode.short || `qz.${mode.key}`) : clubKey ? CLUB_PACKS[clubKey].name : catItem ? chipName(t, catItem) : "";
   const start = () => {
-    if (mix) onStartMode(mix.key, topic);
+    if (mode) onStartMode(mode.key, topic);
+    else if (clubKey) onStartClub(clubKey, topic);
     else if (catItem) onStartCat(catItem.cat, topic);
   };
   const wide = useWide();
-  const line = mix ? t(`qz.${mix.key}Sum`) : catSum;
+  const line = mode ? t(`qz.${mode.key}Sum`) : clubKey ? t("qz.clubSum") : catSum;
   // On the phone a summary too long for one line (the longer ones at 320) breaks
   // only between its parts, after a dot: never "10" from "questions", and no
   // line starts with "·".
@@ -134,6 +188,32 @@ export function QuizScreen({ initialTopic, onStartMode, onStartCat, onStadiums, 
     <React.Fragment key={i}>{" "}<span className="qz-seg">{p}{i < parts.length - 1 ? "\u00a0·" : ""}</span></React.Fragment>
   ));
   const tick = (on) => on && <Check className="qz-tick" size={18} strokeWidth={2.6} aria-hidden="true" />;
+  // The club search: one field, its look given by each layout's class.
+  const field = (className) => (
+    <input
+      ref={inputRef}
+      type="search"
+      className={className}
+      value={q}
+      onChange={(e) => setQ(e.target.value)}
+      onFocus={(e) => {
+        // On a phone the keyboard takes the lower half: bring the field to the
+        // top, so the matches under it are above the keyboard.
+        const el = e.currentTarget;
+        if (!wide) setTimeout(() => { try { el.scrollIntoView({ block: "start", behavior: "smooth" }); } catch { /* old WebView */ } }, 280);
+      }}
+      onKeyDown={(e) => {
+        if (e.key === "Enter") { if (query && clubs[0]) pickClub(clubs[0]); else e.currentTarget.blur(); }
+        if (e.key === "Escape") setQ("");
+      }}
+      placeholder={t("home.finder.label")}
+      aria-label={t("home.finder.label")}
+      autoCapitalize="none" autoCorrect="off" autoComplete="off" spellCheck={false} enterKeyHint="search"
+    />
+  );
+  const clear = q && (
+    <button type="button" className="qz-clear" aria-label={t("tp.clear")} onClick={() => { setQ(""); inputRef.current?.focus(); }}><X size={18} strokeWidth={2.2} aria-hidden="true" /></button>
+  );
   const foot = (
     <>
       {/* Room for the fixed footer, so the last card can scroll clear of it. */}
@@ -149,33 +229,47 @@ export function QuizScreen({ initialTopic, onStartMode, onStartCat, onStadiums, 
     </>
   );
   if (!wide) return (
-    <div className="screen qz-screen is-list">
+    <div className={`screen qz-screen is-list${kbInset > 0 ? " is-typing" : ""}`}>
       <header className="qz-top">
         <button className="back-btn" onClick={onBack} aria-label={t("game.goBack")}><ArrowLeft size={18} strokeWidth={2.25} aria-hidden="true" /></button>
         <div className="qz-id">
           <h1 className="qz-title">{t("home.quiz.title")}</h1>
-          <p className="qz-line">{t("qz.classicSum")}</p>
+          <p className="qz-line">{t("qz.pick")}</p>
         </div>
       </header>
 
-      <section aria-labelledby="qz-h-mix">
-        <h2 className="home-section-title" id="qz-h-mix">{t("qz.mix")}</h2>
+      <div className="gp-list qz-card qz-every">
+        <button type="button" className={`qz-chip qz-row${mode === EVERYTHING ? " is-on" : ""}`} aria-pressed={mode === EVERYTHING} onClick={() => pick("classic")}>
+          <span className="qz-lead is-go" aria-hidden="true"><Timer size={20} strokeWidth={2.1} /></span>
+          <span className="qz-txt is-line"><span className="qz-name">{t("qz.classic")}</span><span className="qz-era">{t("qz.classicTag")}</span></span>
+          {tick(mode === EVERYTHING)}
+        </button>
+      </div>
+
+      <section aria-labelledby="qz-h-Clubs">
+        <h2 className="home-section-title" id="qz-h-Clubs">{t("qz.Clubs")}</h2>
         <div className="gp-list qz-card">
-          {QUIZ_MIX.map(({ key, Icon }) => {
-            const on = topic === key;
-            const every = key === "classic";
+          <div className="qz-row qz-find">
+            <span className="qz-lead is-quiet" aria-hidden="true"><Search size={20} strokeWidth={2.2} /></span>
+            {field("qz-in")}
+            {clear}
+          </div>
+          {clubs.map((key) => {
+            const on = clubKey === key;
             return (
-              <button key={key} type="button" className={`qz-chip qz-row${every ? " is-big" : ""}${on ? " is-on" : ""}`} aria-pressed={on} onClick={() => pick(key)}>
-                <span className={`qz-lead${every ? " is-go" : ""}`} aria-hidden="true">{React.createElement(LIST_ICON[key] || Icon, { size: every ? 20 : 18, strokeWidth: 2.1 })}</span>
-                {every
-                  ? <span className="qz-txt"><span className="qz-name">{t("qz.classic")}</span><span className="qz-sub">{t("qz.classicSub")}</span></span>
-                  : key === "legends"
-                    ? <span className="qz-txt is-line"><span className="qz-name">{t("cat.Legends")}</span><span className="qz-era">{t("qz.legendsEra")}</span></span>
-                    : <span className="qz-name">{t(`qz.${key}`)}</span>}
+              <button key={key} type="button" className={`qz-chip qz-row${on ? " is-on" : ""}`} aria-pressed={on} onClick={() => pickClub(key)}>
+                <span className={`qz-disc${tightDisc(discLetters(key)) ? " is-tight" : ""}`} style={discStyle(CLUB_PACKS[key].color)} aria-hidden="true">{discLetters(key)}</span>
+                <span className="qz-name">{CLUB_PACKS[key].name}</span>
                 {tick(on)}
               </button>
             );
           })}
+          {query && clubs.length === 0 && <p className="qz-row qz-none" role="status">{t("qz.noClub", { q: query })}</p>}
+          <button type="button" className="qz-row qz-all" onClick={() => onAllClubs(topic)}>
+            <span className="qz-lead is-quiet" aria-hidden="true"><Shield size={20} strokeWidth={2.2} /></span>
+            <span className="qz-name">{t("qz.allClubs", { n: CLUB_KEYS.size })}</span>
+            <ChevronRight className="qz-go" size={18} strokeWidth={2.2} aria-hidden="true" />
+          </button>
         </div>
       </section>
 
@@ -197,6 +291,13 @@ export function QuizScreen({ initialTopic, onStartMode, onStartCat, onStadiums, 
                 </button>
               );
             })}
+            {section.label === LEGENDS_GROUP && (
+              <button type="button" className={`qz-chip qz-row${mode === LEGENDS ? " is-on" : ""}`} aria-pressed={mode === LEGENDS} onClick={() => pick("legends")}>
+                <span className="qz-lead" aria-hidden="true"><ScrollText size={18} strokeWidth={2.1} /></span>
+                <span className="qz-txt is-line"><span className="qz-name">{t("cat.Legends")}</span><span className="qz-era">{t("qz.legendsEra")}</span></span>
+                {tick(mode === LEGENDS)}
+              </button>
+            )}
           </div>
         </section>
       ))}
@@ -214,6 +315,15 @@ export function QuizScreen({ initialTopic, onStartMode, onStartCat, onStadiums, 
       {foot}
     </div>
   );
+  // A pill of the wide window: its mark, its name, the tick when it is chosen.
+  const pill = (key, on, onClick, mark, name) => (
+    <button key={key} type="button" className={`cf-chip qz-chip${on ? " is-on" : ""}`} aria-pressed={on} onClick={onClick}>
+      {mark}
+      <span className="cf-chip-name">{name}</span>
+      {on && <Check className="qz-tick" size={15} strokeWidth={2.6} aria-hidden="true" />}
+    </button>
+  );
+  const modePill = ({ key, Icon }) => pill(key, topic === key, () => pick(key), <span className="qz-well" aria-hidden="true"><Icon size={16} strokeWidth={2.2} /></span>, t(`qz.${key}`));
   return (
     <div className="screen qz-screen">
       <div className="page-hdr">
@@ -222,19 +332,21 @@ export function QuizScreen({ initialTopic, onStartMode, onStartCat, onStadiums, 
       </div>
       <p className="qz-intro">{t("qz.intro")}</p>
 
-      <section className="qz-group" aria-labelledby="qz-h-mix">
-        <h2 className="qz-h" id="qz-h-mix">{t("qz.mix")}</h2>
+      <div className="qz-group">
+        <div className="cf-chips qz-chips">{modePill(EVERYTHING)}</div>
+      </div>
+
+      <section className="qz-group" aria-labelledby="qz-h-Clubs">
+        <h2 className="qz-h" id="qz-h-Clubs">{t("qz.Clubs")}</h2>
+        <div className="cf-field">
+          <Search size={18} strokeWidth={2.25} aria-hidden="true" className="cf-icon" />
+          {field("cf-input")}
+          {clear}
+        </div>
         <div className="cf-chips qz-chips">
-          {QUIZ_MIX.map(({ key, Icon }) => {
-            const on = topic === key;
-            return (
-              <button key={key} type="button" className={`cf-chip qz-chip${on ? " is-on" : ""}`} aria-pressed={on} onClick={() => pick(key)}>
-                <span className="qz-well" aria-hidden="true"><Icon size={16} strokeWidth={2.2} /></span>
-                <span className="cf-chip-name">{t(`qz.${key}`)}</span>
-                {on && <Check className="qz-tick" size={15} strokeWidth={2.6} aria-hidden="true" />}
-              </button>
-            );
-          })}
+          {clubs.map((key) => pill(key, clubKey === key, () => pickClub(key), <span className="cf-abbr" style={discStyle(CLUB_PACKS[key].color)} aria-hidden="true">{discLetters(key)}</span>, CLUB_PACKS[key].name))}
+          {query && clubs.length === 0 && <p className="qz-none" role="status">{t("qz.noClub", { q: query })}</p>}
+          <button type="button" className="cf-chip cf-chip-all qz-all" onClick={() => onAllClubs(topic)}>{t("qz.allClubs", { n: CLUB_KEYS.size })}<ChevronRight size={15} strokeWidth={2.4} aria-hidden="true" /></button>
         </div>
       </section>
 
@@ -242,16 +354,8 @@ export function QuizScreen({ initialTopic, onStartMode, onStartCat, onStadiums, 
         <section key={section.label} className="qz-group" aria-labelledby={`qz-h-${section.label}`}>
           <h2 className="qz-h" id={`qz-h-${section.label}`}>{en[`qz.${section.label}`] ? t(`qz.${section.label}`) : section.label}</h2>
           <div className="cf-chips qz-chips">
-            {section.items.map((it) => {
-              const on = topic === it.cat;
-              return (
-                <button key={it.cat} type="button" className={`cf-chip qz-chip${on ? " is-on" : ""}`} aria-pressed={on} onClick={() => pick(it.cat)}>
-                  <span className="cf-abbr" style={{ background: it.color, color: "#fff", boxShadow: swatchEdge(it.color) || undefined }} aria-hidden="true">{it.abbr}</span>
-                  <span className="cf-chip-name">{chipName(t, it)}</span>
-                  {on && <Check className="qz-tick" size={15} strokeWidth={2.6} aria-hidden="true" />}
-                </button>
-              );
-            })}
+            {section.items.map((it) => pill(it.cat, topic === it.cat, () => pick(it.cat), <span className="cf-abbr" style={{ background: it.color, color: "#fff", boxShadow: swatchEdge(it.color) || undefined }} aria-hidden="true">{it.abbr}</span>, chipName(t, it)))}
+            {section.label === LEGENDS_GROUP && modePill(LEGENDS)}
           </div>
         </section>
       ))}

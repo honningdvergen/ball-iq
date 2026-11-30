@@ -1158,4 +1158,11 @@ export const STEP7_EN = {
   'mq.rank': 'rank {r}',
   'mq.heatCold': 'cold',
   'mq.heatPlayer': 'the player',
+  // One picker for every quiz (30 Nov 2026, screens/QuizScreen.jsx).
+  'qz.pick': 'Pick a club, a league or a theme',
+  'qz.classicTag': 'all topics mixed',
+  'qz.Clubs': 'Clubs',
+  'qz.noClub': 'No club called “{q}”',
+  'qz.allClubs': 'All {n} clubs',
+  'qz.clubSum': '10 questions',
 };

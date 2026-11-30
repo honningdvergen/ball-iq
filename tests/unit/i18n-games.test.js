@@ -17,6 +17,17 @@
 //     block .mq-heat, with "Closest so far" and "rank N" as a row, the track (a picture named by
 //     the first guess row's band word) with its marker at 1 - ln(N) / ln(9030) in the track's
 //     colour there, and the two end labels.
+//     INTENDED CHANGE, 30 Nov 2026 (one picker for every quiz, home-club-5; Alex: "Yes, build
+//     it"). The five "quiz screen: ..." entries were replaced, and only those: the new render was
+//     dumped with a temporary copy of this test, 67 of 72 entries were byte-identical, and a
+//     script that first proved it re-serialises the old file byte for byte rebuilt each of the
+//     five from its OLD entry by one rule and matched the new render byte for byte: (1) the line
+//     under the title; (2) the Mix section goes: Everything's row stands in a card of its own
+//     (qz-every), not is-big, its words on one line as Legends' are, and the Chaos row is gone;
+//     (3) the Clubs section follows it (the search row, Arsenal, Liverpool, Barcelona, "All N
+//     clubs", its number scrubbed in i18n-games.scenarios.js); (4) the Legends row, unchanged,
+//     is the last of Themes. In "quiz screen: chaos" the topic the picker no longer offers opens
+//     it on Everything, so the tick and the summary are Everything's.
 //     INTENDED CHANGE, 28 Nov 2026 (the solo Top 10's play screen redrawn, top10-solo-4; Alex:
 //     "Yes, build it"). The six "top10: ..." entries that draw a game still being played were
 //     replaced, and only those (fresh player list, fresh nation list, three found one miss one
@@ -444,7 +455,8 @@ describe('Spanish (biq_lang=es)', () => {
     expect(unq(now['quiz: managers category, local mode'])).toContain('>Entrenadores<');
     expect(unq(now['quiz: no questions (could not load)'])).toContain('>No se pudieron cargar las preguntas<');
     const qs = unq(now['quiz screen: Premier League, rated']);
-    for (const s of ['>Mezcla<', '>De todo<', '>Ligas<', '>Torneos<', '>Temas<', '>Selecciones<', '>Eurocopa<', '>Otros formatos<', '>Estadios<', '>Empezar<', '>Diez preguntas\u00a0·<', '>sube tu media EPL<', '>Todos los temas mezclados<']) expect(qs).toContain(s);
+    for (const s of ['>De todo<', '>Clubes<', 'placeholder="Busca tu club"', '>Elige un club, una liga o un tema<', '>Ligas<', '>Torneos<', '>Temas<', '>Selecciones<', '>Eurocopa<', '>Otros formatos<', '>Estadios<', '>Empezar<', '>Diez preguntas\u00a0·<', '>sube tu media EPL<', '>todos los temas<']) expect(qs).toContain(s);
+    expect(qs).toContain('<span class="qz-name">Los N clubes</span>'); // the count is scrubbed (i18n-games.scenarios.js)
     // The phone list (26 Nov 2026): the summary in parts, each kept to one line.
     expect(unq(now['quiz screen: legends'])).toContain('<strong>Leyendas</strong>\u00a0·</span> <span class="qz-seg">Diez preguntas\u00a0·</span> <span class="qz-seg">antes de 2000</span>');
     expect(unq(now['quiz screen: legends'])).toContain('<span class="qz-name">Leyendas</span><span class="qz-era">antes de 2000</span>');

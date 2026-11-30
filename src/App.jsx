@@ -144,9 +144,10 @@ const SettingsScreen = withSuspense(lazyNamed(() => import('./screens/SettingsSc
 const DailyReviewScreen = withSuspense(lazyNamed(() => import('./screens/ReviewScreens.jsx'), 'DailyReviewScreen'), "Loading review");
 const PuzzleReviewScreen = withSuspense(lazyNamed(() => import('./screens/ReviewScreens.jsx'), 'PuzzleReviewScreen'), "Loading review");
 const ClubQuizScreen = withSuspense(lazyNamed(() => import('./screens/ClubQuizScreen.jsx'), 'ClubQuizScreen'), "Loading clubs");
-// The Quiz screen (16 Oct 2026): one door for Classic, Chaos, Legends, the
-// league/tournament/theme quizzes and Stadiums. Lazy so Home carries only the
-// row that opens it; the chips call the same launchers the old tiles did.
+// The Quiz screen (16 Oct 2026): one door for Classic, Legends, the clubs
+// (30 Nov 2026), the league/tournament/theme quizzes and Stadiums. Lazy so Home
+// carries only the row that opens it; its rows call the launchers the old
+// entries did.
 const QuizScreen = withSuspense(lazyNamed(() => import('./screens/QuizScreen.jsx'), 'QuizScreen'), "Loading quiz");
 // The quiz engine (i18n step 5, 21 Oct 2026). It was a STATIC import, and it
 // statically imports the results screen, which imports DailyDone: three play
@@ -3018,6 +3019,12 @@ function AppInner() {
   // came from the list (the new list makes that the usual way in). By its own
   // link (?game=stadiums) it still leaves to Home.
   const stadiumsFromQuiz = useRef(false);
+  // The same two ways back for the clubs, which moved into the picker on 30 Nov
+  // 2026: the all-clubs screen opened from it goes back to it, and so does
+  // quitting a club quiz it started. By any other door (a link, the card's
+  // Clubs face, the all-clubs screen's own rows) both leave as they did.
+  const clubListFromQuiz = useRef(false);
+  const clubRunFromQuiz = useRef(false);
   // Mates' leagues (web only): the open table, and the create / join sheet.
   const [leagueId, setLeagueId] = useState(null);
   // Stitch-up: the link's token (null = the builder). Web only (LEAGUES_WEB).
@@ -5030,7 +5037,7 @@ function AppInner() {
       setMode(m);
       if (m === "online") { setScreen("online-stage1"); return; }
       if (m === "local") { setScreen("local-setup"); return; }
-      if (m === "clubquiz") { setScreen("club-quiz"); return; }
+      if (m === "clubquiz") { clubListFromQuiz.current = false; setScreen("club-quiz"); return; }
       // The League Quiz picker became the Quiz screen (16 Oct 2026). Old doors
       // (?game=leaguequiz, the site's League Quiz card) land on it with a
       // competition already picked, so they still arrive at "pick a league".
@@ -5136,9 +5143,8 @@ function AppInner() {
   }, [user, isGuest, showFirstQuizTip, dailyDone, dailyScore, cat, showToast]);
   startModeRef.current = startMode;
 
-  // Launch a specific club's quiz directly (used by the picker AND the Home
-  // personalised tile). Prefers our verified, hint-bearing QB questions, and
-  // remembers the club as the user's favourite so Home shows a "your club" shortcut.
+  // Launch a specific club's quiz directly (the Quiz picker, the all-clubs
+  // screen and ?club= links). Prefers our verified, hint-bearing QB questions.
   const launchClubQuiz = useCallback(async (clubKey) => {
     try {
       // Lazy tables: in hand already unless this is the very first tap of a
@@ -5282,7 +5288,7 @@ function AppInner() {
   // club quizzes instead.
   const playCardFace = useCallback((catKey) => {
     if (LEAGUE_QUIZ_BY_CAT[catKey]) { launchLeagueQuiz(catKey); return; }
-    if (catKey === "Clubs") { haptic("soft"); setScreen("club-quiz"); }
+    if (catKey === "Clubs") { haptic("soft"); clubListFromQuiz.current = false; setScreen("club-quiz"); }
   }, [launchLeagueQuiz]);
 
   // SEO deep-links: launch straight into the club/league quiz named in the
@@ -7157,6 +7163,12 @@ function AppInner() {
     setActiveLeague(null);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [screen]);
+  // The all-clubs screen's back arrow, and Android's back button on it.
+  const leaveClubList = () => {
+    if (!clubListFromQuiz.current) { goHome(); return; }
+    clubListFromQuiz.current = false;
+    setScreen("quiz-topics");
+  };
   // Wordmark "Home" handler — wired to the mobile .logo and the BiqNav
   // brand. If the user is currently in a Stage 1 multiplayer room,
   // confirm before bailing so we don't accidentally orphan their seat.
@@ -7453,6 +7465,7 @@ function AppInner() {
       if (screen === "daily-review" || screen === "puzzle-review") { setScreen("home"); return; }
       if (screen === "friend-profile") { closeFriendProfile(); return; }
       if (screen === "stump") { setStumpRow(null); goHome(); return; }
+      if (screen === "club-quiz") { leaveClubList(); return; }
       if (screen === "online-stage1") { clearPendingJoin(); setOnlineAutoCreate(false); setPendingInviteFriendId(null); goHome(); setTab("online"); return; }
       if (screen !== "home") { goHome(); return; }
       if (tab !== "home") { setTab("home"); return; }
@@ -8372,8 +8385,8 @@ function AppInner() {
         {/* ── CLUB QUIZ ── */}
         {screen === "club-quiz" && (
           <ClubQuizScreen
-            onStart={launchClubQuiz}
-            onBack={goHome}
+            onStart={(k) => { clubRunFromQuiz.current = false; launchClubQuiz(k); }}
+            onBack={leaveClubList}
           />
         )}
 
@@ -8383,6 +8396,9 @@ function AppInner() {
             initialTopic={quizTopic}
             onStartMode={(m, t) => { setQuizTopic(t); startMode(m); }}
             onStartCat={(c, t) => { setQuizTopic(t); launchLeagueQuiz(c); }}
+            onStartClub={(k, t) => { setQuizTopic(t); clubRunFromQuiz.current = true; launchClubQuiz(k); }}
+            // After the call, not before: startMode clears the mark for every other door.
+            onAllClubs={(t) => { setQuizTopic(t); startMode("clubquiz"); clubListFromQuiz.current = true; }}
             // The topic chosen on the list is kept, so coming back from Stadiums
             // finds the same row ticked (it reset to Everything, 26 Nov 2026).
             onStadiums={(t) => { if (typeof t === "string") setQuizTopic(t); stadiumsFromQuiz.current = true; setScreen("stadiums"); }}
@@ -8658,7 +8674,7 @@ function AppInner() {
                 // and its three siblings a tab away, and 66% of players who play
                 // one daily play a second the same day.
                 if (mode === "daily") { setScreen("home"); setTab("home"); }
-                else if (activeClub) { setScreen("club-quiz"); }
+                else if (activeClub) { setScreen(clubRunFromQuiz.current ? "quiz-topics" : "club-quiz"); }
                 else if (activeLeague) { setQuizTopic(activeLeague); setScreen("quiz-topics"); }
                 else { setScreen("home"); setTab("home"); }
               }}

@@ -310,19 +310,18 @@ export default registerEnglish({
   'cat.chip.UCL': 'Europe',
   // The Quiz topic screen (screens/QuizScreen.jsx).
   'qz.intro': 'Pick a topic. Ten questions, and every answer builds your Ball IQ card.',
-  'qz.mix': 'Mix',
   'qz.Leagues': 'Leagues',
   'qz.Tournaments': 'Tournaments',
   'qz.Themes': 'Themes',
   'qz.classic': 'Everything',
   'qz.chaos': 'Chaos',
   'qz.legends': 'Legends · pre-2000',
-  // The phone list (26 Nov 2026): Everything's grey line under its name, and the grey word
-  // after "Legends" on its row (the wide window keeps qz.legends as one name).
+  // The grey line under "Everything" where it is a topic in pass and play (screens/LocalPlay.jsx);
+  // the grey word after "Legends" on the phone list's row (the wide window keeps qz.legends as
+  // one name); and "Chaos" over that mode's questions (screens/QuizEngine.jsx).
   'qz.classicSub': 'All topics mixed',
   'qz.legendsEra': 'pre-2000',
   'qz.classicSum': '10 questions · easy to hard',
-  'qz.chaosSum': '10 questions · wild cards',
   'qz.legendsSum': '10 questions · pre-2000',
   'qz.catSum': '10 questions · builds your {ab} rating',
   'qz.catSumAll': '10 questions · counts toward your overall Ball IQ',
@@ -2530,4 +2529,12 @@ export default registerEnglish({
   'mq.rank': 'rank {r}',
   'mq.heatCold': 'cold',
   'mq.heatPlayer': 'the player',
+  // One picker for every quiz (30 Nov 2026, screens/QuizScreen.jsx): the line under its title, the
+  // words after "Everything", and the clubs (the field's own words are home.finder.label).
+  'qz.pick': 'Pick a club, a league or a theme',
+  'qz.classicTag': 'all topics mixed',
+  'qz.Clubs': 'Clubs',
+  'qz.noClub': 'No club called “{q}”',
+  'qz.allClubs': 'All {n} clubs',
+  'qz.clubSum': '10 questions',
 });

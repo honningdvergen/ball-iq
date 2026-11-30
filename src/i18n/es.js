@@ -291,7 +291,6 @@ export default {
   'cat.chip.UCL': 'Europa',
   // Numbers before "preguntas" are spelt out (scripts/audit-no-question-count.mjs).
   'qz.intro': 'Elige un tema. Diez preguntas, y cada respuesta suma a tu carta de Ball IQ.',
-  'qz.mix': 'Mezcla',
   'qz.Leagues': 'Ligas',
   'qz.Tournaments': 'Torneos',
   'qz.Themes': 'Temas',
@@ -304,7 +303,6 @@ export default {
   'qz.classicSub': 'Todos los temas mezclados',
   'qz.legendsEra': 'antes de 2000',
   'qz.classicSum': 'Diez preguntas · de fácil a difícil',
-  'qz.chaosSum': 'Diez preguntas · sin orden',
   'qz.legendsSum': 'Diez preguntas · antes de 2000',
   'qz.catSum': 'Diez preguntas · sube tu media {ab}',
   'qz.catSumAll': 'Diez preguntas · suman a tu media de Ball IQ',
@@ -2409,4 +2407,11 @@ export default {
   'mq.rank': 'puesto {r}',
   'mq.heatCold': 'frío',
   'mq.heatPlayer': 'el jugador',
+  // One picker for every quiz (30 Nov 2026). Not yet read by a native reviewer.
+  'qz.pick': 'Elige un club, una liga o un tema',
+  'qz.classicTag': 'todos los temas',
+  'qz.Clubs': 'Clubes',
+  'qz.noClub': 'No hay ningún club llamado “{q}”',
+  'qz.allClubs': 'Los {n} clubes',
+  'qz.clubSum': 'Diez preguntas',
 };

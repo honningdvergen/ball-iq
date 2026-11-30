@@ -28,8 +28,11 @@ import { dateToYMD } from '../../src/lib/date.js';
 
 // Icon path data carries no strings and is most of the bytes, so each <svg>
 // keeps only its opening tag (same scrub as step 2).
+// The Quiz picker's "All N clubs" counts the club data, which grows with every
+// wave: that number is scrubbed too, or each wave would need the golden edited
+// (quiz-topic.test.js holds the real count).
 export function scrub(html) {
-  return html.replace(/(<svg[^>]*>)[\s\S]*?<\/svg>/g, '$1</svg>');
+  return html.replace(/(<svg[^>]*>)[\s\S]*?<\/svg>/g, '$1</svg>').replace(/>(All|Los) \d+ (clubs|clubes)</g, '>$1 N $2<');
 }
 
 const noop = () => {};
