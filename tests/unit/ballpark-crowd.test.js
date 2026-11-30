@@ -136,11 +136,11 @@ describe('the day against everyone else', () => {
     const say = (st, tab = en) => { const l = dayLine(st); return Object.entries(l.vars).reduce((s, [k, v]) => s.replace(`{${k}}`, v), tab[l.key]); };
     expect(say({ n: 0, beat: 0 })).toBe('You are the first to finish today.');
     expect(say({ n: 1, beat: 1 })).toBe('Closer than the one other player so far.');
-    expect(say({ n: 1, beat: 0 })).toBe('The one other player was closer.');
+    expect(say({ n: 1, beat: 0 })).toBe('The one other player was at least as close.');
     expect(say({ n: 7, beat: 5 })).toBe('Closer than 5 of the 7 others so far.');
     expect(say({ n: 143, beat: 102 })).toBe('Closer than 71% of players today.');
     expect(say({ n: 0, beat: 0 }, es)).toBe('Eres el primero en terminar hoy.');
-    expect(say({ n: 1, beat: 0 }, es)).toBe('El otro jugador se acercó más.');
+    expect(say({ n: 1, beat: 0 }, es)).toBe('El otro jugador se acercó al menos tanto como tú.');
     expect(say({ n: 143, beat: 102 }, es)).toBe('Más cerca que el 71% de los jugadores de hoy.');
   });
   it('never claims a player it did not beat: rounded down, 100 only for all of them, counts from 2 to 19', () => {

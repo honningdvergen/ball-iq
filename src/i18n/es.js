@@ -2402,7 +2402,7 @@ export default {
   // Ballpark: la tarjeta final (29 Nov 2026). Not yet read by a native reviewer.
   'bp.dayTitle': 'En la zona',
   'bp.dayCrowd.first': 'Eres el primero en terminar hoy.',
-  'bp.dayCrowd.oneLost': 'El otro jugador se acercó más.',
+  'bp.dayCrowd.oneLost': 'El otro jugador se acercó al menos tanto como tú.',
   'bp.dayCrowd.pct': 'Más cerca que el {p}% de los jugadores de hoy.',
   'bp.review': 'Los tres números',
 };

@@ -97,7 +97,7 @@ export function dayStanding({ questions, guesses, after = null }) {
 // same rules as a single guess (crowdLine), in the day's own words:
 //   nobody else yet      "You are the first to finish today."
 //   one other            "Closer than the one other player so far." /
-//                        "The one other player was closer."
+//                        "The one other player was at least as close."
 //   2 to 19 others       "Closer than 5 of the 7 others so far."
 //   20 or more           "Closer than 71% of players today."
 export function dayLine(standing) {

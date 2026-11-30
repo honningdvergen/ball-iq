@@ -2523,7 +2523,7 @@ export default registerEnglish({
   // Ballpark's end card in the house shape (29 Nov 2026): its title for every count, the day against everyone else's (with bp.crowd.oneWon and bp.crowd.count), the review's heading.
   'bp.dayTitle': 'In the ballpark',
   'bp.dayCrowd.first': 'You are the first to finish today.',
-  'bp.dayCrowd.oneLost': 'The one other player was closer.',
+  'bp.dayCrowd.oneLost': 'The one other player was at least as close.',
   'bp.dayCrowd.pct': 'Closer than {p}% of players today.',
   'bp.review': 'The three numbers',
 });
