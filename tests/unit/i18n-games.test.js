@@ -8,6 +8,15 @@
 //     markup the same scenarios produced on main before step 3 (d5d4cbc7). Do
 //     not regenerate the golden to make this pass: a diff here IS an English
 //     regression.
+//     INTENDED CHANGE, 30 Nov 2026 (Mystery Player's heat bar, mystery-heat-2; Alex: "Yes, build
+//     it"). The eight "mystery: ..." entries of a game with guesses still being played were
+//     replaced, and only those: the new render was dumped with a temporary copy of this test, 64
+//     of 72 entries were byte-identical, and a script that first proved it re-serialises the old
+//     file byte for byte rewrote each of the eight by one rule (asserted to apply once) and
+//     matched the new render byte for byte: the yellow line "Closest so far · rank N" is the
+//     block .mq-heat, with "Closest so far" and "rank N" as a row, the track (a picture named by
+//     the first guess row's band word) with its marker at 1 - ln(N) / ln(9030) in the track's
+//     colour there, and the two end labels.
 //     INTENDED CHANGE, 28 Nov 2026 (the solo Top 10's play screen redrawn, top10-solo-4; Alex:
 //     "Yes, build it"). The six "top10: ..." entries that draw a game still being played were
 //     replaced, and only those (fresh player list, fresh nation list, three found one miss one

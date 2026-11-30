@@ -1,6 +1,6 @@
 // The pieces of the Mystery Player play screen (screens/MysteryPlayer.jsx,
-// 26 Nov 2026): a guess with its four tiles, the round face, the hint strip,
-// the hint sheet, the photo credits sheet and the three starters. Drawn from
+// 26 Nov 2026): the heat bar, a guess with its four tiles, the round face, the
+// hint strip, the hint sheet, the photo credits sheet and the three starters. Drawn from
 // ball-iq-audit/2026-11-24/finish/mystery-guesses-11.png and mystery-hint-7.png
 // (measures in mq7.py to mq11.py there). Pure presentation: every fact on them
 // comes from lib/mysteryRules.js, which says how each one was checked.
@@ -10,6 +10,7 @@
 import React, { useRef, useState } from 'react';
 import { Lock, Lightbulb, Users, Shield, CalendarRange, Flag, Cake, ChevronRight, ArrowDown, ArrowUp, Shirt, ExternalLink } from 'lucide-react';
 import { photoView } from '../lib/photoCrop.js';
+import { heatPosition, heatColour } from '../lib/mysteryHeat.js';
 import { useModalA11y } from '../useModalA11y.js';
 import '../i18n/en.js'; // the full English table: not on Home's eager path
 
@@ -17,6 +18,41 @@ import '../i18n/en.js'; // the full English table: not on Home's eager path
 export const BAND_COLOUR = { win: '#8AE042', hot: '#8AE042', warm: '#FFC107', cold: '#9BA0B8' };
 /** Tile fill by verdict: green same, yellow close, dark different (and dark when unknown). */
 const FILL = { same: 'm', close: 'c', different: 'n', unknown: 'n' };
+
+/**
+ * THE HEAT BAR (29 Nov 2026; the drawing mystery-heat-2, "Yes, build it"): the
+ * closest guess as a row ("Closest so far", "rank 155") over one track from
+ * cold to the player, with a marker on it (lib/mysteryHeat.js). It takes the
+ * place of the yellow line "Closest so far · rank N".
+ *   poolSize  0 while the pool loads (a game picked up again): the track holds
+ *             its room and the marker waits, so it never starts in a wrong place
+ *   tight     a short screen with the keyboard up: the row alone, as tall as
+ *             the old line, so the search and its first name stay in view
+ *   fade      the first guess was made on this visit: fade in
+ * Spoken in order: "Closest so far", "rank 155", "Warm". The row carries the
+ * words and the number, so the track's text is only what it adds, the band.
+ */
+export function HeatBar({ rank, band, poolSize, tight = false, fade = false, t, num, bandWord }) {
+  const at = poolSize > 0 ? heatPosition(rank, poolSize) : null;
+  const word = bandWord(band);
+  return (
+    <div className={`mq-heat${fade ? ' is-in' : ''}`}>
+      <div className="mq-heat-r"><span>{t('mq.closestSoFar')}</span><b>{t('mq.rank', { r: num(rank) })}</b></div>
+      {!tight && (
+        <>
+          <div className="mq-heat-t" role="img" aria-label={word.charAt(0).toUpperCase() + word.slice(1)}>
+            {at != null && (
+              <span className="mq-heat-p" style={{ width: `${(at * 100).toFixed(2)}%` }}>
+                <i><b style={{ backgroundColor: heatColour(at) }} /></i>
+              </span>
+            )}
+          </div>
+          <div className="mq-heat-e" aria-hidden="true"><span>{t('mq.heatCold')}</span><b>{t('mq.heatPlayer')}</b></div>
+        </>
+      )}
+    </div>
+  );
+}
 
 /** A flag picture from public/flags (lib/mysteryRules.js flagOf), never an emoji. */
 export function FlagImg({ src, className = 'mq-flag' }) {

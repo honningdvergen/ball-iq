@@ -1153,4 +1153,9 @@ export const STEP7_EN = {
   'bp.dayCrowd.oneLost': 'The one other player was at least as close.',
   'bp.dayCrowd.pct': 'Closer than {p}% of players today.',
   'bp.review': 'The three numbers',
+  // Mystery Player's heat bar (29 Nov 2026): the row over the track, and the track's two ends.
+  'mq.closestSoFar': 'Closest so far',
+  'mq.rank': 'rank {r}',
+  'mq.heatCold': 'cold',
+  'mq.heatPlayer': 'the player',
 };

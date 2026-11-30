@@ -270,7 +270,6 @@ export const STEP3_EN = {
   'mq.who': "Who am I?",
   'mq.rule': "Every guess gets a rank. Rank\u00a01 is the secret player.",
   'mq.rules': "Guess any footballer, from any era. Each guess gets a rank: rank 1 is the secret player. Clubs they both played for count most, then the same position, then the same era. Four tiles under each guess compare it with the secret player: green is the same, yellow is close, dark is different. After 4 guesses you may choose a hint, and one more after 8.",
-  'mq.closest': "Closest so far · rank {r}",
   'mq.hint': "Hint",
   'mq.after': "After {n} guesses",
   'mq.hintReady': "Hint ready",

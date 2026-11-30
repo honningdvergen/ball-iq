@@ -2277,7 +2277,6 @@ export default {
   'mq.who': '¿Quién soy?',
   'mq.rule': 'Cada intento recibe un puesto. El puesto\u00a01 es el jugador secreto.',
   'mq.rules': 'Prueba con cualquier futbolista, de cualquier época. Cada intento recibe un puesto: el puesto 1 es el jugador secreto. Cuentan sobre todo los clubes de ambos, luego la posición y luego la época. Cuatro casillas bajo cada intento lo comparan con el jugador secreto: verde es igual, amarillo es cerca, oscuro es distinto. Tras 4 intentos puedes elegir una pista, y otra más tras 8.',
-  'mq.closest': 'Lo más cerca hasta ahora · puesto {r}',
   'mq.hint': 'Pista',
   'mq.after': 'Tras {n} intentos',
   'mq.hintReady': 'Pista lista',
@@ -2405,4 +2404,9 @@ export default {
   'bp.dayCrowd.oneLost': 'El otro jugador se acercó al menos tanto como tú.',
   'bp.dayCrowd.pct': 'Más cerca que el {p}% de los jugadores de hoy.',
   'bp.review': 'Los tres números',
+  // Mystery Player: la barra de calor (29 Nov 2026). Not yet read by a native reviewer.
+  'mq.closestSoFar': 'Lo más cerca hasta ahora',
+  'mq.rank': 'puesto {r}',
+  'mq.heatCold': 'frío',
+  'mq.heatPlayer': 'el jugador',
 };

@@ -47,7 +47,44 @@
 }
 .mq-who { margin: 0; font-size: 34px; line-height: 1; font-weight: 800; letter-spacing: -0.02em; color: #fff; }
 .mq-rule { margin: 12px 0 0; font-size: 16px; line-height: 1.35; font-weight: 500; color: rgba(255, 255, 255, 0.76); text-wrap: pretty; }
-.mq-best { margin: 12px 0 0; font-size: 13.5px; line-height: 1.2; font-weight: 700; color: #FFC107; font-variant-numeric: tabular-nums; }
+
+/* The heat bar (29 Nov 2026; the drawing mystery-heat-2, measures in
+   myst-heat.cjs): the closest rank as a row over one track. The track and its
+   end labels stand 12 in from the row, as drawn. The three colours are
+   HEAT_STOPS in lib/mysteryHeat.js, which gives the marker its place and its
+   disc the track's colour there. */
+.mq-heat { margin-top: 8px; }
+.mq-heat.is-in { animation: mq-heat-in 200ms ease-out; }
+@keyframes mq-heat-in { from { opacity: 0; } }
+.mq-heat-r {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+  font-size: 13.5px; line-height: 1.6; font-weight: 600; color: rgba(255, 255, 255, 0.74);
+}
+.mq-heat-r b { flex: none; font-weight: 700; color: #fff; font-variant-numeric: tabular-nums; }
+.mq-heat-t {
+  position: relative; height: 12px; margin: 14px 12px 0; border-radius: 999px;
+  background: linear-gradient(90deg, rgb(86, 156, 232) 0%, var(--gold) 50%, rgb(255, 61, 46) 100%);
+}
+/* The marker hangs on the right end of a box as wide as its place. The box's
+   smallest and largest widths keep the marker's centre its own radius (11)
+   from either end of the track, and a plain width slides in every engine. */
+.mq-heat-p {
+  position: absolute; top: 6px; left: 0; height: 0; min-width: 11px; max-width: calc(100% - 11px);
+  transition: width 450ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.mq-heat-p i { position: absolute; top: -11px; right: -11px; width: 22px; height: 22px; border-radius: 50%; background: #0B1F14; }
+.mq-heat-p b {
+  position: absolute; top: 2px; left: 2px; width: 18px; height: 18px; border-radius: 50%;
+  transition: background-color 450ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.mq-heat-p b::after {
+  content: ""; position: absolute; top: 4.5px; left: 4.5px; width: 9px; height: 9px; border-radius: 50%; background: #fff;
+}
+.mq-heat-e {
+  display: flex; justify-content: space-between; gap: 12px; margin: 12px 12px 0;
+  font-size: 12px; line-height: 1.2; font-weight: 600; color: rgba(255, 255, 255, 0.62);
+}
+.mq-heat-e b { font-weight: 700; color: #fff; }
 
 /* The hint strip: rows of 48 on a darker well. */
 .mq-strip { margin-top: 20px; padding: 0 16px; border-radius: 16px; background: rgba(0, 0, 0, 0.28); }
@@ -252,4 +289,5 @@ span.mq-go { display: inline-flex; align-items: center; cursor: inherit; }
 
 @media (prefers-reduced-motion: reduce) {
   .mq * { transition: none !important; }
+  .mq-heat.is-in { animation: none; }
 }

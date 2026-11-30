@@ -432,7 +432,6 @@ export default registerEnglish({
   'mq.who': 'Who am I?',
   'mq.rule': 'Every guess gets a rank. Rank\u00a01 is the secret player.',
   'mq.rules': 'Guess any footballer, from any era. Each guess gets a rank: rank 1 is the secret player. Clubs they both played for count most, then the same position, then the same era. Four tiles under each guess compare it with the secret player: green is the same, yellow is close, dark is different. After 4 guesses you may choose a hint, and one more after 8.',
-  'mq.closest': 'Closest so far · rank {r}',
   'mq.hint': 'Hint',
   'mq.after': 'After {n} guesses',
   'mq.hintReady': 'Hint ready',
@@ -2526,4 +2525,9 @@ export default registerEnglish({
   'bp.dayCrowd.oneLost': 'The one other player was at least as close.',
   'bp.dayCrowd.pct': 'Closer than {p}% of players today.',
   'bp.review': 'The three numbers',
+  // Mystery Player's heat bar (29 Nov 2026): the row over the track, and the track's two ends.
+  'mq.closestSoFar': 'Closest so far',
+  'mq.rank': 'rank {r}',
+  'mq.heatCold': 'cold',
+  'mq.heatPlayer': 'the player',
 });

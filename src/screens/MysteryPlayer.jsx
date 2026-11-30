@@ -26,7 +26,7 @@ import { usePlayerPool } from '../lib/usePlayerPool.js';
 import { rankPlayerSuggestions, suggestionSubtitle, SUGGEST_MAX } from '../lib/playerSearch.js';
 import { MODE_ACCENT } from '../lib/accents.js';
 import { dateToYMD } from '../lib/date.js';
-import { useKeyboardAwareInput } from '../lib/useKeyboardAwareInput.js';
+import { useKeyboardAwareInput, visibleBottom } from '../lib/useKeyboardAwareInput.js';
 // The day's answer: from the schedule the SITE serves when an installed app
 // has kept a good copy (lib/scheduleRemote.js), else the bundled schedule.
 import { mysteryAnswerIds } from '../lib/scheduleRemote.js';
@@ -34,7 +34,7 @@ import { t as tNow, useT, fmtLocale } from '../i18n/index.js';
 import '../i18n/en.js'; // the full English table: not on Home's eager path
 import './mystery.css';
 import ANSWER_IDS from "../data/mysteryAnswers.json";
-import { GuessRow, HintStrip, HintSheet, CreditsSheet, Face, FlagImg } from './mysteryParts.jsx';
+import { HeatBar, GuessRow, HintStrip, HintSheet, CreditsSheet, Face, FlagImg } from './mysteryParts.jsx';
 
 // Mystery Player — guess the secret footballer. Every guess returns a RANK
 // against the whole pool; the answer is 1. Under each guess, four tiles say how
@@ -46,8 +46,8 @@ import { GuessRow, HintStrip, HintSheet, CreditsSheet, Face, FlagImg } from './m
 // Alex approved are ball-iq-audit/2026-11-24/finish/mystery-guesses-11.png and
 // mystery-hint-7.png, the brief mystery-build-brief.md in 2026-11-26):
 //   · the green pitch card holds "Who am I?", the rule line until the first
-//     guess and "Closest so far · rank N" after it, the hint strip and the
-//     search field as a pill;
+//     guess and the closest rank after it (on the heat bar since 29 Nov, the
+//     drawing mystery-heat-2), the hint strip and the search field as a pill;
 //   · NO FREE CLUES (R5): the position and the birth decade are no longer
 //     given, before or during play. The tiles teach them;
 //   · two rounds of hints (R1), each CHOSEN on a sheet, never shown unasked:
@@ -68,6 +68,14 @@ import { GuessRow, HintStrip, HintSheet, CreditsSheet, Face, FlagImg } from './m
 
 /** The band words are mp.win / mp.hot / mp.warm / mp.cold in src/i18n/en.js. */
 const bandWord = (t, band) => t(`mp.${band}`);
+
+/**
+ * A screen is short when it has less than this above its keyboard. In the app
+ * the first name under the search ends 392 down with the whole heat bar above
+ * it (measured in WebKit at 375 and 393 wide). An iPhone SE of 375x667 has
+ * about 407 above its keyboard, one of 320x568 about 315.
+ */
+const HEAT_ROOM = 400;
 
 /** The curated answers: the starters and teammate hints draw only from them. */
 const KNOWN_PLAYERS = new Set(ANSWER_IDS);
@@ -140,6 +148,8 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
   const [lastId, setLastId] = useState(null);
   const [won, setWon] = useState(() => !!saved?.won);
   const [wonNow, setWonNow] = useState(false);
+  // The heat bar fades in after the first guess, not over a game picked up again.
+  const [startedEmpty] = useState(() => !saved?.guesses?.length);
   // ⚠️ THE TERMINAL STATE THIS MODE NEVER HAD (added 2026-08-17): without a
   // give-up, the hardest daily was the one where not solving cost the streak.
   const [gaveUp, setGaveUp] = useState(() => !!saved?.gaveUp);
@@ -400,6 +410,15 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
   // hiding the strip on focus alone hid "Hint ready" from a player who never
   // put the keyboard away (found playing it in WebKit, 26 Nov 2026).
   const stripOut = typing && q.length > 0;
+  // THE HEAT BAR GIVES WAY on a short screen while the keyboard is up: with it,
+  // the first name under the search sat wholly behind the keyboard at 320x568.
+  // Between guesses the row with the rank stays, as tall as the line it
+  // replaced; while a name is typed the row steps out too, with the hint strip.
+  // ⚠️ Read from the keyboard, not from the focus: the focus goes while a
+  // finger is still down on "Hint ready", and the track coming back then would
+  // move the button from under it. A browser that does not report its keyboard
+  // gives way once a name is typed.
+  const tight = (kbInset > 0 || stripOut) && visibleBottom(kbInset) < HEAT_ROOM;
   // Nothing to suggest for what is typed. Either nobody is called that, or the
   // only player who is has been guessed already (the list leaves guessed
   // players out). The second used to read "No player called … in today's
@@ -457,14 +476,17 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
       )}
 
       {/* THE PITCH CARD (B1). Before the first guess the rule line; after it
-          the closest rank in yellow. While a name is being typed the hint strip
+          the heat bar. While a name is being typed the hint strip
           steps out so three suggestions fit above the keyboard (B5). */}
       {!done && (
         <section className="mq-card" aria-label={t('mq.who')}>
           <h2 className="mq-who">{t('mq.who')}</h2>
           {rows.length === 0
             ? <p className="mq-rule">{t('mq.rule')}</p>
-            : <p className="mq-best">{t('mq.closest', { r: num(rows[0].rank) })}</p>}
+            : !(tight && stripOut) && (
+              <HeatBar rank={rows[0].rank} band={rows[0].band} poolSize={ranks ? POOL.length : 0}
+                tight={tight} fade={startedEmpty && n === 1} t={t} num={num} bandWord={(b) => bandWord(t, b)} />
+            )}
           {!stripOut && (
             <HintStrip n={n} taken={taken} cards={cards} held={held} open={open} t={t}
               onChoose={() => { ensureData(); setSheet('hints'); }} />
