@@ -62,6 +62,14 @@
 // 11 of 21 entries moved (every Home state with club packs). Same method: dumped, the golden proven
 // to re-serialise, each old entry with 'background:#EF0107;color:#fff' replaced by
 // 'background:#ee0107;color:#fff' equal to its new render byte for byte, the ten others untouched.
+// INTENDED CHANGE, 30 Nov 2026 (Home's club finder moved into the Quiz picker; Alex: "Yes, build
+// it"): the twelve Home entries moved, and only those. Same method: dumped, the golden proven to
+// re-serialise, and each of the 21 old entries rewritten by one rule equal to its new render byte
+// for byte, the rule changing nothing in the other nine: the title "Find a quiz" reads "Quizzes",
+// the whole <div class="club-finder"> after it is gone, and the Quiz line's second piece reads
+// " · any club or league". "home: no club packs (finder hidden)" was then the same markup as
+// "home: guest, nothing played" (checked) and has no state left to hold, so the scenario and its
+// entry were removed: 20 entries.
 import { describe, it, expect, beforeAll, afterAll, beforeEach } from 'vitest';
 import { vi } from 'vitest';
 import { readFileSync } from 'node:fs';
@@ -220,19 +228,10 @@ const STEP2_EN = {
   'home.rail.bestScore': "Best score",
   'home.rail.strongest': "Strongest",
   'home.rail.formEmpty': "Play a game to see your form.",
-  'home.findQuiz': "Find a quiz",
   'home.mates': "With your mates",
-  'home.finder.placeholder': "Find your club…",
   'home.finder.label': "Find your club",
-  'home.finder.results': "Clubs",
-  'home.finder.empty': "No club called “{q}” on file yet.",
-  'home.finder.seeAll': "See every club",
-  'home.finder.play': "Play →",
-  'home.finder.chips': "Most played clubs",
-  'home.finder.all_one': "All {count} clubs →",
-  'home.finder.all_other': "All {count} clubs →",
   'home.quiz.title': "Quiz",
-  'home.quiz.sub': "10 questions · any league or era",
+  'home.quiz.sub': "10 questions · any club or league",
   'home.moreModes': "More modes",
   'home.draft.sub': "Build an XI · real seasons",
   'home.top10lists.title': "Top 10 lists",
@@ -292,11 +291,6 @@ describe('the step 2 keys', () => {
   });
   it('the strings no static render reaches still print the old English', async () => {
     await boot(null);
-    // ClubFinder's dropdown (only open while typing).
-    expect(t('home.finder.empty', { q: 'Wrexham' })).toBe('No club called “Wrexham” on file yet.');
-    expect(t('home.finder.seeAll')).toBe('See every club');
-    expect(t('home.finder.play')).toBe('Play →');
-    expect(t('home.finder.results')).toBe('Clubs');
     // The site header's finder results and the open burger.
     expect(t('site.findEmpty', { q: 'Wrexham' })).toBe('Nothing on file called “Wrexham” yet.');
     expect(t('site.findLeague')).toBe('League quiz');
@@ -304,7 +298,6 @@ describe('the step 2 keys', () => {
     // Plurals keep English's one word for every count.
     expect(t('home.streak', { count: 1 })).toBe('1-day streak');
     expect(t('nav.notificationsNew', { count: 1 })).toBe('Notifications, 1 new');
-    expect(t('home.finder.all', { count: 1 })).toBe('All 1 clubs →');
     expect(t('home.mystery.guessesIn', { count: 1 })).toBe('1 guess in · keep hunting');
     expect(t('home.mystery.guessesIn', { count: 2 })).toBe('2 guesses in · keep hunting');
     // The Coming-soon shelf (empty today, so never rendered).
@@ -346,8 +339,8 @@ describe('Spanish (biq_lang=es)', () => {
     expect(guest).toContain('<span class="t7s-cta">Jugar</span>');
     // 29 Nov 2026: no row carries an aria-label; its printed words name it.
     expect(guest).not.toContain('aria-label="Jugar al Footle de hoy"');
-    expect(guest).toContain('<div class="home-section-title">Busca un quiz</div>');
-    expect(guest).toContain('placeholder="Busca tu club…"');
+    expect(guest).toContain('<div class="home-section-title">Quizzes</div>');
+    expect(guest).toContain('<span class="t7s-sub"><span class="t7s-p">Diez preguntas</span><span class="t7s-p"> · club o liga</span></span>');
     const busy = html(now['home: everything in progress (Footle 3 of 6, Top 10 open, Mystery side row 1 guess)']);
     expect(busy).toContain('<span class="t7s-sub"><span class="t7s-p">En juego</span><span class="t7s-p"> · <strong>3</strong> de 6</span></span>');
     expect(busy).toContain('<span class="t7s-sub"><span class="t7s-p">Hecho</span><span class="t7s-p"> · <strong>5/7</strong></span></span>');
@@ -369,7 +362,6 @@ describe('Spanish (biq_lang=es)', () => {
     expect(t('home.streak', { count: 30 })).toBe('Racha de 30 días');
     expect(t('nav.notificationsNew', { count: 1 })).toBe('Notificaciones, 1 nueva');
     expect(t('nav.notificationsNew', { count: 5 })).toBe('Notificaciones, 5 nuevas');
-    expect(t('home.finder.all', { count: 120 })).toBe('Los 120 clubes →');
   });
   it('the navs, in Spanish, agree with the mobile tab bar', async () => {
     await boot('es');
@@ -405,9 +397,5 @@ describe('no copy left behind in the source', () => {
     for (const f of ['screens/HomeScreen.jsx', 'components/MultiplayerCard.jsx', 'BiqNav.jsx', 'components/AppBar.jsx', 'marketing/SiteHeader.jsx']) {
       expect(read(f), f).toMatch(/const t = useT\(\);/);
     }
-    // ClubFinder is its own component inside HomeScreen: it needs its own.
-    const home = read('screens/HomeScreen.jsx');
-    const finder = home.slice(home.indexOf('function ClubFinder('), home.indexOf('function HomeScreenImpl('));
-    expect(finder).toMatch(/const t = useT\(\);/);
   });
 });

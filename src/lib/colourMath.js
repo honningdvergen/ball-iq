@@ -109,8 +109,8 @@ export function crestPaint(hex, min = 4.5) {
 }
 
 // ── A badge's disc under letters whose colour is already chosen ──────────────
-// Home's club chips and finder rows pick their letters' colour by one rule of
-// their own (HomeScreen.jsx, abbrInk) and keep it. axe measured "ARS" in white
+// The Quiz picker's club discs (Home's club chips until 30 Nov 2026) pick their
+// letters' colour by one rule of their own (abbrInk, below) and keep it. axe measured "ARS" in white
 // on Arsenal's #EF0107 at 4.48 to 1 (29 Nov 2026), and 24 of the 157 club
 // colours were under 4.5 to 1 with the letters they get. badgeDisc() moves the
 // DISC, never the letters: towards black under white letters, towards white
@@ -128,7 +128,7 @@ export const abbrInk = (hex) => {
   const n = parseInt(m[1], 16), r = (n >> 16) & 255, g = (n >> 8) & 255, b = n & 255;
   return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255 > 0.62 ? "#14171A" : "#fff";
 };
-// The disc a club badge on Home is painted with: the club colour, moved only
+// The disc a club badge in the Quiz picker is painted with: the club colour, moved only
 // as far as its letters need.
 export const abbrDisc = (hex) => {
   const ink = abbrInk(hex);

@@ -6,6 +6,8 @@
 // and, at its end, the grey arrow of the mates rows (Alex chose it over the soft
 // pill; Quiz keeps its pill). Nothing is outlined, and every tap goes where it
 // went. Hot Streak has no row on Home any more; the mode itself is untouched.
+// 30 Nov 2026 (Alex: "Yes, build it"): the club finder over the Quiz row is gone, the
+// clubs are in the Quiz picker, the title reads "Quizzes" and the Quiz line names them.
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -23,11 +25,15 @@ const pills = (card) => [...card.matchAll(/<span class="t7s-cta">([^<]*)<\/span>
 const arrows = (card) => (card.match(/<span class="mp-row-chev" aria-hidden="true"><svg [^>]*lucide-chevron-right[^>]*><\/svg><\/span><\/button>/g) || []).length;
 
 describe('the lower half of Home is two plain cards of rows', () => {
-  it('Quiz is one row in a card of its own, under the finder', () => {
+  it('Quiz is one row in a card of its own, under "Quizzes", with no club finder anywhere on Home', () => {
     const [quiz] = cards(GUEST);
     expect(names(quiz)).toEqual(['Quiz']);
     expect(pills(quiz)).toEqual(['Play']);
-    expect(GUEST.indexOf('class="club-finder"')).toBeLessThan(GUEST.indexOf('<div class="home-list">'));
+    expect(GUEST).toContain('<div class="home-section-title">Quizzes</div><div class="home-list"><button type="button" class="todays-seven-secondary mp-row quiz-entry">');
+    expect(quiz).toContain('<span class="t7s-sub"><span class="t7s-p">10 questions</span><span class="t7s-p"> · any club or league</span></span>');
+    for (const markup of Object.values(GOLDEN).filter((m) => m.includes('home-screen'))) expect(markup).not.toMatch(/club-finder|cf-|Find your club|Find a quiz|All \d+ clubs/);
+    expect(HOME).not.toMatch(/ClubFinder|clubPacks|launchClubQuiz|clubSearch|clubPacks\.js/);
+    expect(CSS).not.toMatch(/\.club-finder|\.cf-/);
     expect(GUEST.indexOf('<div class="home-list">')).toBeLessThan(GUEST.indexOf('>More modes</div>'));
   });
   it('More modes is ONE card, best first: Top 10 lists, Draft, Mystery Player, Survival, each ending in the arrow', () => {

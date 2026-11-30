@@ -28,18 +28,6 @@ export function scrub(html) {
 }
 
 const noop = () => {};
-const CLUB_PACKS = {
-  Arsenal: { name: 'Arsenal', color: '#EF0107' },
-  Liverpool: { name: 'Liverpool', color: '#C8102E' },
-  Barcelona: { name: 'Barcelona', color: '#A50044' },
-  Chelsea: { name: 'Chelsea', color: '#034694' },
-  ManCity: { name: 'Manchester City', color: '#6CABDD' },
-  RealMadrid: { name: 'Real Madrid', color: '#FFFFFF' },
-  Tottenham: { name: 'Tottenham', color: '#132257' },
-  ManUtd: { name: 'Manchester United', color: '#DA291C' },
-  Ajax: { name: 'Ajax' },
-};
-const CLUB_ABBR = { Arsenal: 'ARS', Liverpool: 'LIV', Barcelona: 'BAR', Chelsea: 'CHE', ManCity: 'MCI', RealMadrid: 'RMA', Tottenham: 'TOT' };
 const PLAYED_STATS = {
   totalAnswered: 120, totalCorrect: 84, bestScore: 8,
   catStats: { pl: { a: 40, c: 30 }, ucl: { a: 30, c: 20 } },
@@ -55,7 +43,6 @@ const home = (props = {}) => React.createElement(HomeScreen, {
   dailyDone: false, dailyScore: 0, setTab: noop, setNameEditNonce: noop, setScreen: noop, showToast: noop,
   viewPuzzleStatus: noop, viewDailyScore: noop, startMode: noop, shareCard: noop, challenge: null,
   onPlayChallenge: noop, onDismissChallenge: noop, setOnlineAutoCreate: noop,
-  clubPacks: CLUB_PACKS, clubAbbr: CLUB_ABBR, launchClubQuiz: noop,
   ...props,
 });
 
@@ -99,7 +86,6 @@ export const SCENARIOS = [
   ['home: all three done, Trail and Top 10 off', {
     ws: { kind: 'won', used: 2 }, trailLive: false, top10Live: false,
   }, () => home({ dailyDone: true, dailyScore: 3 })],
-  ['home: no club packs (finder hidden)', {}, () => home({ clubPacks: null })],
   ['multiplayer card', {}, () => React.createElement(MultiplayerCard, { onOpen: noop })],
   ['BiqNav: home tab, daily not done, signed out', {}, () => React.createElement(BiqNav, { tab: 'home', setTab: noop, setScreen: noop, dailyDone: false, onHomeClick: noop })],
   ['BiqNav: settings active, 12 notifications', {}, () => React.createElement(BiqNav, { tab: 'profile', active: 'settings', setTab: noop, setScreen: noop, dailyDone: true, onHomeClick: noop, notifCount: 12, onOpenNotifs: noop })],

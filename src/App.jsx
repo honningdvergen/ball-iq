@@ -8098,9 +8098,6 @@ function AppInner() {
               setOnlineAutoCreate={setOnlineAutoCreate}
               notifCount={notifCount}
               onOpenNotifs={user ? openNotifs : undefined}
-              clubPacks={clubs?.CLUB_PACKS}
-              clubAbbr={clubs?.CLUB_ABBR}
-              launchClubQuiz={launchClubQuiz}
               firstSession={showFirstQuizTip}
               onOpenLeague={LEAGUES_ON ? openLeagueTable : undefined}
               onStartLeague={LEAGUES_ON ? openLeagueCreateFromHome : undefined}

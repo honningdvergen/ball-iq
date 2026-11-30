@@ -8,6 +8,8 @@
 // must. On 29 Nov 2026 that was 24 of the 157 club colours, from 0.4% darker (Arsenal,
 // Union Berlin, Sunderland) to 28.6% (Valencia's orange); of the eight chips Home
 // shows, only Arsenal's moved.
+// 30 Nov 2026: the finder and its chips left Home; the Quiz picker paints its club
+// discs by the same two rules, on the same colours (screens/QuizScreen.jsx, discStyle).
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -17,8 +19,8 @@ import { contrast, abbrInk, abbrDisc, badgeDisc } from '../../src/lib/colourMath
 const INK = (hex) => (abbrInk(hex) === '#fff' ? '#FFFFFF' : abbrInk(hex));
 const colours = Object.entries(CLUB_PACKS).map(([key, p]) => [key, p.color]);
 
-describe('every club badge Home can draw', () => {
-  it('has a colour to test (the chips and the finder rows draw from CLUB_PACKS)', () => {
+describe('every club badge the Quiz picker can draw', () => {
+  it('has a colour to test (the rows and the pills draw from CLUB_PACKS)', () => {
     expect(colours.length).toBeGreaterThan(100);
     for (const [key, c] of colours) expect(c, key).toMatch(/^#[0-9a-f]{6}$/i);
   });
@@ -56,10 +58,10 @@ describe('every club badge Home can draw', () => {
     expect(parseInt(badgeDisc('#777777', '#14171A').slice(1, 3), 16)).toBeGreaterThan(0x77);
     expect(badgeDisc(undefined, '#FFFFFF')).toBe(undefined);
   });
-  it('is what Home paints, for the chips and for the finder rows', () => {
-    const home = readFileSync(fileURLToPath(new URL('../../src/screens/HomeScreen.jsx', import.meta.url)), 'utf8');
-    expect(home).toContain('background: pack.color ? abbrDisc(pack.color) : "var(--s2)", color: abbrInk(pack.color)');
-    expect(home).toContain('background: clubPacks[k].color ? abbrDisc(clubPacks[k].color) : "var(--s2)", color: abbrInk(clubPacks[k].color)');
-    expect(home).not.toMatch(/const abbrInk = /);
+  it('is what the Quiz picker paints, in its rows and in the wide window\'s pills', () => {
+    const quiz = readFileSync(fileURLToPath(new URL('../../src/screens/QuizScreen.jsx', import.meta.url)), 'utf8');
+    expect(quiz).toContain('const discStyle = (c) => ({ background: abbrDisc(c), color: abbrInk(c), boxShadow: swatchEdge(c) || undefined });');
+    expect(quiz.match(/style=\{discStyle\(CLUB_PACKS\[key\]\.color\)\}/g)).toHaveLength(2);
+    expect(quiz).not.toMatch(/const abbrInk = /);
   });
 });

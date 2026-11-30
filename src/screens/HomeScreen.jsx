@@ -1,7 +1,6 @@
 import React from "react";
-import { swatchEdge, abbrInk, abbrDisc } from '../lib/colourMath.js';
 import { currentAvatarId } from '../lib/currentAvatar.js';
-import { CircleCheck, CircleHelp, Flame, Zap, Trophy, Shield, ClipboardList, Route, ListOrdered, Heart, UserRoundSearch, Dices, Newspaper, Settings, Pencil, Search, Target, ChevronRight } from "lucide-react";
+import { CircleCheck, CircleHelp, Flame, Zap, Trophy, Shield, ClipboardList, Route, ListOrdered, Heart, UserRoundSearch, Dices, Newspaper, Settings, Pencil, Target, ChevronRight } from "lucide-react";
 import { useAuth } from "../useAuth.jsx";
 import { APP_NAME, MIN_RATED_ANSWERS } from "../lib/scoring.js";
 import { getLevelInfo } from "../lib/scoring.js";
@@ -38,96 +37,8 @@ const LeagueHomeCard = React.lazy(() => import("../components/LeagueHomeCard.jsx
 const MateReplyCard = React.lazy(() => import("../components/MateReplyCard.jsx"));
 const hasSentChallenge = () => { try { const v = localStorage.getItem("biq_sent_challenges"); return !!v && v.length > 4; } catch { return false; } };
 
-// ── CLUB FINDER (front door, 2026-09-03) ─────────────────────────────────────
-// Club quizzes are the largest single volume on the site — 763 anonymous plays
-// in 30 days, Arsenal 113, Liverpool 73, Barcelona 51 — and until now the only
-// way in from Home was one tile labelled "Pick your club" in the fourth screen
-// of the mode grid. Alex's brief for the rethink: "you want to find the game
-// mode or quiz you are looking for easily — maybe it is your club or your
-// league". So: a search field at the top of Home that goes straight into a
-// club's quiz, plus the twelve most-played clubs as chips. Search matches on
-// name and the three-letter code, prefix before substring, same rule as the
-// club picker sheet in App.jsx. clubPacks/clubAbbr arrive as props — importing
-// them from App.jsx would be a circular import (App imports this screen).
-// Eight, in 30-day play order (Arsenal 113 … Man Utd 11), so the row is two
-// lines on desktop and one swipe on a phone; the rest are one tap away.
-const FEATURED_CLUB_KEYS = [
-  "Arsenal", "Liverpool", "Barcelona", "Chelsea", "ManCity", "RealMadrid", "Tottenham", "ManUtd",
-];
-// Badge text colour from the club colour's luminance (abbrInk), and the disc
-// under it moved only as far as those letters need to reach 4.5 to 1
-// (abbrDisc; "ARS" in white on #EF0107 was 4.48, 29 Nov 2026). Both live in
-// lib/colourMath.js, where tests/unit/club-chip-contrast.test.js reads them.
 // withStrong (a value in <strong>) and rowLine (a row's grey line as pieces that
 // keep to one line) live in lib/rowLine.jsx: the two mates rows use them too.
-
-function ClubFinder({ clubPacks, clubAbbr, onPickClub, onAllClubs }) {
-  const t = useT();
-  const [q, setQ] = React.useState("");
-  const [focused, setFocused] = React.useState(false);
-  if (!clubPacks) return null;
-  const norm = (x) => String(x || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-  const nq = norm(q.trim());
-  const matches = !nq ? [] : Object.entries(clubPacks).map(([key, pack]) => {
-    const name = norm(pack.name), abbr = norm(clubAbbr?.[key]);
-    if (name.startsWith(nq) || abbr === nq) return { key, pack, rank: 0 };
-    if (name.includes(nq) || abbr.startsWith(nq)) return { key, pack, rank: 1 };
-    return null;
-  }).filter(Boolean).sort((a, b) => a.rank - b.rank || a.pack.name.localeCompare(b.pack.name)).slice(0, 8);
-  const pick = (key) => { setQ(""); onPickClub(key); };
-  const total = Object.keys(clubPacks).length;
-  return (
-    <div className="club-finder" role="search">
-      <div className="cf-field">
-        <Search size={18} strokeWidth={2.25} aria-hidden="true" className="cf-icon" />
-        <input
-          type="search"
-          className="cf-input"
-          value={q}
-          onChange={(e) => setQ(e.target.value)}
-          onFocus={(e) => {
-            setFocused(true);
-            // On a phone the keyboard takes the lower half, and the matches open
-            // under the field: bring the field to the top so they have the room.
-            const el = e.currentTarget;
-            if (typeof window !== "undefined" && window.matchMedia?.("(max-width:1023px)").matches) {
-              setTimeout(() => { try { el.scrollIntoView({ block: "start", behavior: "smooth" }); } catch { /* old WebView */ } }, 280);
-            }
-          }}
-          onBlur={() => setTimeout(() => setFocused(false), 120)}
-          onKeyDown={(e) => { if (e.key === "Enter" && matches[0]) pick(matches[0].key); if (e.key === "Escape") setQ(""); }}
-          placeholder={t("home.finder.placeholder")}
-          aria-label={t("home.finder.label")}
-          autoCapitalize="none" autoCorrect="off" spellCheck={false} enterKeyHint="search"
-        />
-      {nq && focused && (
-        <div className="cf-results" role="listbox" aria-label={t("home.finder.results")}>
-          {matches.length === 0 && <div className="cf-empty">{t("home.finder.empty", { q: q.trim() })} <button type="button" className="cf-link" onClick={onAllClubs}>{t("home.finder.seeAll")}</button></div>}
-          {matches.map(({ key, pack }) => (
-            <button key={key} type="button" role="option" className="cf-row" onMouseDown={(e) => e.preventDefault()} onClick={() => pick(key)}>
-              <span className="cf-abbr" style={{ background: pack.color ? abbrDisc(pack.color) : "var(--s2)", color: abbrInk(pack.color), boxShadow: swatchEdge(pack.color) || undefined }}>{clubAbbr?.[key] || pack.name.slice(0, 3).toUpperCase()}</span>
-              <span className="cf-name">{pack.name}</span>
-              <span className="cf-go">{t("home.finder.play")}</span>
-            </button>
-          ))}
-        </div>
-      )}
-      </div>
-      <div className="cf-chips" aria-label={t("home.finder.chips")}>
-        {FEATURED_CLUB_KEYS.filter((k) => clubPacks[k]).map((k) => (
-          <button key={k} type="button" className="cf-chip" onClick={() => onPickClub(k)}>
-            {/* Club colour on the badge (Alex, 2026-09-06: "should we not add
-                color to the clubs?") — the finder sits below Today now, so the
-                reds no longer compete with the first Play. */}
-            <span className="cf-abbr" style={{ background: clubPacks[k].color ? abbrDisc(clubPacks[k].color) : "var(--s2)", color: abbrInk(clubPacks[k].color), boxShadow: swatchEdge(clubPacks[k].color) || undefined }}>{clubAbbr?.[k] || k.slice(0, 3).toUpperCase()}</span>
-            <span className="cf-chip-name">{clubPacks[k].name}</span>
-          </button>
-        ))}
-        <button type="button" className="cf-chip cf-chip-all" onClick={onAllClubs}>{t("home.finder.all", { count: total })}</button>
-      </div>
-    </div>
-  );
-}
 
 // The desktop Footle hero (an inline board at >=1024) and the mobile FootleHero
 // card left the home on 2026-09-06: today's four are four equal rows, as on the
@@ -205,9 +116,6 @@ function HomeScreenImpl({
   setOnlineAutoCreate,
   notifCount = 0,
   onOpenNotifs,
-  clubPacks,
-  clubAbbr,
-  launchClubQuiz,
   // First session on this device (App.jsx showFirstQuizTip). The banner that
   // used to carry the tip is gone (2026-09-06 critique): the Footle row says
   // "Start here" instead, so the tip and its target are the same tap.
@@ -839,36 +747,22 @@ function HomeScreenImpl({
 
       {/* ─────────── BELOW GRID (full-width) ─────────── */}
       <div className="home-col-below">
-      {/* ── FIND A QUIZ ── The club finder moved here from the top of the screen
-          (2026-09-06 critique, Alex: the search bar and the club scroller "do not
-          belong where they sit"). On the return trip tap beats type: the four
-          Today rows come first, the catalogue follows. The finder IS the club
-          entry now — the Club Quiz tile below was the same door twice. */}
-      <div className="home-section-title">{t("home.findQuiz")}</div>
-      {/* FRONT DOOR: the club finder sits above everything but the greeting.
-          Today's dailies follow; the modes grid stays below. */}
-      <ClubFinder
-        clubPacks={clubPacks}
-        clubAbbr={clubAbbr}
-        onPickClub={(key) => { if (launchClubQuiz) launchClubQuiz(key); else startMode("clubquiz"); }}
-        onAllClubs={() => startMode("clubquiz")}
-      />
-      {/* ⚠️ THE LEAGUE DOOR BELONGS WITH THE CLUB DOOR. The grid below states
-          the rule itself — "No Club Quiz tile: the finder above this grid is
-          the club entry. Two doors to one room read as a longer list" — and
-          League Quiz was breaking it from the other side: the league entry sat
-          among the game MODES while the club entry sat here. They are the same
-          kind of thing (pick a competition, get a quiz), they are what "Find a
-          quiz" means, and League Quiz is the most-played mode in the grid over
-          the last fortnight (44 plays / 9 players). Moving it also leaves the
-          grid an even six, so the odd empty cell goes with it.
-          Row anatomy, not a tile: mode colour on the well, one action.
+      {/* ── QUIZZES ── One row, and every quiz is behind it (30 Nov 2026). A
+          club finder (a search field and eight club chips) stood over this row
+          from 6 Sep. Alex: "i also think the seach club quic area might itself
+          be a bit bad if i am being honest. do we need to simplify it?" He
+          turned down a remembered club here too ("people should not have to
+          select one club that just stays permanently on the home page like
+          that"), so the clubs are in the Quiz picker, with the search. Do not
+          bring a club field, chips or a pinned club back to Home. */}
+      <div className="home-section-title">{t("site.quizzes")}</div>
+      {/* Row anatomy, not a tile: mode colour on the well, one action.
           ⚠️ ONE QUIZ ROW, NOT FIVE ENTRIES (Alex, 16 Oct 2026). This row was
-          League Quiz; it now also stands for the Classic, Legends, Chaos and
-          Stadiums tiles that used to sit in the grid below. All five are chips
-          (or, for Stadiums, a row) on the lazy Quiz screen, each still started
-          by its own launcher. Do not put the tiles back next to it: two doors
-          to one room read as a longer app, the rule the grid states itself.
+          League Quiz; it now also stands for the clubs and for the Classic,
+          Legends and Stadiums tiles that used to sit in the grid below (and,
+          until 30 Nov 2026, the Chaos one). They are rows on the lazy Quiz
+          screen, each still started by its own launcher. Do not put the tiles
+          back next to it: two doors to one room read as a longer app.
           25 Nov 2026: the row sits in a plain card (.home-list, the dailies'
           card) and ends in the soft Play pill, in its own green; it keeps the
           pill while the More modes rows end in an arrow. */}
@@ -1014,9 +908,9 @@ function HomeScreenImpl({
           the ?game=hotstreak link (the website's own card opens it), its
           how-to sheet, its results and the best score on a profile. */}
         {[
-          // No Club Quiz tile: the finder above this grid is the club entry
-          // (search, chips, "All clubs"). Two doors to one room read as a longer
-          // app, not a bigger one (2026-09-06).
+          // No Club Quiz tile: the clubs are in the Quiz picker, behind the
+          // Quiz row above. Two doors to one room read as a longer app, not a
+          // bigger one (2026-09-06).
           // The topical pack sits high on purpose: it is the only tile whose
           // value DECAYS, so burying it below the evergreen modes wastes it.
           // Gated on topicalLive, and retirable by nulling TOPICAL_PACK.
@@ -1031,9 +925,10 @@ function HomeScreenImpl({
           // Mystery Player is a row in the Today block above (2026-09-06), same rule
           // as the Trail: one puzzle a day, listed once.
           // ⚠️ NO STADIUMS, CLASSIC, LEGENDS OR CHAOS TILES (16 Oct 2026). They
-          // moved behind the Quiz row above: Classic is the "Everything" chip,
-          // Legends and Chaos sit beside it in Mix, Stadiums is the row under
-          // "Not ten questions". What stays here are the two modes with rules
+          // moved behind the Quiz row above: Classic is its "Everything" row,
+          // Legends the last of its Themes, Stadiums the row under "Not ten
+          // questions" (Chaos left that screen on 30 Nov 2026; its link still
+          // starts it). What stays here are the two modes with rules
           // of their own (one miss and out, a 60-second clock), not topics.
           // A mode that earns a colour of its own passes accent and rgb (as the
           // rows above set --mode and --mode-rgb); nothing here does today.

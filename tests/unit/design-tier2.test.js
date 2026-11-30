@@ -111,11 +111,13 @@ describe('design review — tier 2', () => {
     expect(HOME, 'Mystery Player is a row, not a grid tile').not.toMatch(/\.\.\.\(mysteryLive \? \[\{ key:"mystery"/);
     expect(HOME, 'no hero card on the home').not.toMatch(/<FootleHero|DesktopFootleHero/);
     // 2026-09-06 critique (23/40): the top third was not the product. The
-    // finder sits BELOW the Today block as the head of the catalogue; the Club
+    // finder sat BELOW the Today block as the head of the catalogue; the Club
     // Quiz tile (the same door twice) is gone; Play is one colour.
-    expect(HOME.indexOf('<ClubFinder'), 'finder renders after the Today zone').toBeGreaterThan(HOME.indexOf('className="daily-zone"'));
-    expect(HOME, 'no Club Quiz tile — the finder is the club entry').not.toMatch(/key:"clubquiz"/);
-    expect(HOME, 'chips wear club colour (Alex 2026-09-06)').toMatch(/className="cf-abbr" style=\{\{ background: clubPacks\[k\]\.color/);
+    // 30 Nov 2026 (Alex): the finder left Home for the Quiz picker, which kept
+    // the clubs' colours on their discs.
+    expect(HOME, 'no club finder on the home').not.toMatch(/ClubFinder|cf-abbr/);
+    expect(HOME, 'no Club Quiz tile: the clubs are in the Quiz picker').not.toMatch(/key:"clubquiz"/);
+    expect(read('../../src/screens/QuizScreen.jsx'), 'a club wears its colour (Alex 2026-09-06)').toContain('className={`qz-disc${tightDisc(discLetters(key)) ? " is-tight" : ""}`} style={discStyle(CLUB_PACKS[key].color)}');
     const cta = CSS.match(/\n\.t7s-cta\{[^}]*\}/)?.[0] || '';
     expect(cta, 'Play is green on every row, like the website').toContain('background:var(--accent)');
     expect(CSS, 'inactive tabs are not dimmed by opacity').not.toMatch(/\.tab-item\{[^}]*opacity:0\.6/);

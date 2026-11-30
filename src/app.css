@@ -3818,49 +3818,6 @@ html.biq-cb .fh-tile-yellow{background:#85C0F9;color:#04203A;-webkit-text-fill-c
 .fpc-val{font-size:16px;font-weight:800;font-feature-settings:"tnum";line-height:1;}
 .fpc-abbr{font-size:11px;font-weight:700;color:var(--t3);letter-spacing:0.06em;line-height:1;}
 
-/* ── CLUB FINDER (front door, 2026-09-03) ─────────────────────────────────────
-   Search field + most-played club chips at the top of Home. Tokens only —
-   same surfaces, borders and text colours as the rest of the home screen. */
-.club-finder{position:relative;margin:0 0 20px;}
-.cf-field{position:relative;display:flex;align-items:center;}
-.cf-icon{position:absolute;left:14px;color:var(--t3);pointer-events:none;}
-.cf-input{width:100%;box-sizing:border-box;min-height:48px;padding:12px 14px 12px 42px;border-radius:14px;background:var(--s1);border:1px solid var(--border);color:var(--t1);font-family:inherit;font-size:16px;font-weight:600;outline:none;-webkit-appearance:none;appearance:none;transition:border-color .15s,box-shadow .15s;}
-.cf-input::placeholder{color:var(--t3);font-weight:500;}
-.cf-input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(88,204,2,0.18);}
-.cf-input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;}
-.cf-results{position:absolute;left:0;right:0;top:100%;z-index:30;margin-top:6px;padding:6px;background:var(--s1);border:1px solid var(--border);border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,0.55);}
-.cf-row{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:8px 10px;border:none;border-radius:10px;background:none;color:var(--t1);font-family:inherit;font-size:15px;font-weight:600;text-align:left;cursor:pointer;}
-.cf-row:hover,.cf-row:focus-visible{background:var(--s2);outline:none;}
-.cf-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
-.cf-go{font-size:12.5px;font-weight:700;color:var(--accent);}
-.cf-empty{padding:12px 10px;font-size:13.5px;color:var(--t2);}
-.cf-link{background:none;border:none;padding:0;color:var(--accent);font:inherit;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:3px;}
-.cf-abbr{flex:0 0 auto;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:8px;font-size:10.5px;font-weight:800;letter-spacing:.04em;color:#fff;}
-.cf-abbr-quiet{background:var(--s2);color:var(--t2);border:1px solid var(--border2);}
-/* In a pill the badge is a circle sharing the pill end's centre (radius 22, badge 15, 7 in); as a rounded square its corners crowded the curve, as the finish panel's did (11 Nov 2026). */
-.cf-chip .cf-abbr{border-radius:50%;}
-.cf-chips{display:flex;gap:8px;margin-top:10px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px;mask-image:linear-gradient(90deg,#000 92%,transparent);}
-.cf-chips::-webkit-scrollbar{display:none;}
-.cf-chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 12px 6px 6px;border-radius:999px;background:var(--s1);border:1px solid var(--border);color:var(--t1);font-family:inherit;font-size:13.5px;font-weight:700;cursor:pointer;white-space:nowrap;transition:border-color .15s,background .15s;}
-.cf-chip:hover,.cf-chip:focus-visible{border-color:var(--bd3, #3E4150);background:var(--s2);outline:none;}
-.cf-chip-all{padding:6px 14px;color:var(--t2);}
-/* On a phone the matches open IN the page, under the field, and push the rest
-   down. As a floating panel they ended half way down the League Quiz row, which
-   showed cut off underneath (13 Oct 2026). The field also moves to the top of
-   the screen on focus (HomeScreen), so the matches are above the keyboard. */
-.cf-icon{top:15px;}
-.cf-input{scroll-margin-top:calc(env(safe-area-inset-top,0px) + 64px);}
-/* In a browser tab the site header and the app bar are sticky and cover the
-   top 103px (107 on a tablet): at 64 the field came to rest under them. */
-body.biq-web .cf-input{scroll-margin-top:118px;}
-@media (max-width:1023px){
-  .cf-field{flex-wrap:wrap;}
-  .cf-results{position:static;flex:0 0 100%;box-shadow:none;}
-}
-@media (min-width:1024px){
-  .club-finder{margin:4px 0 16px;}
-  .cf-chips{flex-wrap:wrap;overflow:visible;mask-image:none;}
-}
 /* Transfer Trail row in the daily zone: amber family like the Daily 7, cooler. */
 /* .trail-row / .mystery-row / .footle-row need no rules of their own: the row
    reads --mode / --mode-rgb set inline from accents.js (2026-09-06). */
@@ -3898,7 +3855,7 @@ body.biq-web .cf-input{scroll-margin-top:118px;}
      under it is then a card of its own.
    - A pill means "play this now"; a row that takes you somewhere ends in an arrow (.mp-row-chev,
      in MultiplayerCard.jsx and LeagueStartRow.jsx). The arrow is drawn at every width.
-   - The Quiz row under the finder is a plain card too (since 25 Nov 2026 by .home-list, below).
+   - The Quiz row is a plain card too (since 25 Nov 2026 by .home-list, below).
    Phones only, as above. */
 .mp-row-chev{display:grid;place-items:center;width:34px;flex:none;color:#5E6270;}
 @media (max-width: 1023px){

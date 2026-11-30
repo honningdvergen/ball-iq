@@ -132,20 +132,11 @@ export default registerEnglish({
   'home.rail.bestScore': 'Best score',
   'home.rail.strongest': 'Strongest',
   'home.rail.formEmpty': 'Play a game to see your form.',
-  // Find a quiz: the club finder (search + chips) and the Quiz row.
-  'home.findQuiz': 'Find a quiz',
+  // The words of every club search (the site header's, the Quiz picker's), and Home's Quiz row.
   'home.mates': 'With your mates',
-  'home.finder.placeholder': 'Find your club…',
   'home.finder.label': 'Find your club',
-  'home.finder.results': 'Clubs',
-  'home.finder.empty': 'No club called “{q}” on file yet.',
-  'home.finder.seeAll': 'See every club',
-  'home.finder.play': 'Play →',
-  'home.finder.chips': 'Most played clubs',
-  'home.finder.all_one': 'All {count} clubs →',
-  'home.finder.all_other': 'All {count} clubs →',
   'home.quiz.title': 'Quiz',
-  'home.quiz.sub': '10 questions · any league or era',
+  'home.quiz.sub': '10 questions · any club or league',
   // More modes.
   'home.moreModes': 'More modes',
   'home.draft.sub': 'Build an XI · real seasons',
