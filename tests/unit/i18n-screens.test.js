@@ -16,6 +16,12 @@
 //     row for a player's first days: "dd: footle won in 3, everything on,
 //     loading" and the two Daily 7 results. DailyDone.jsx says why. The only
 //     difference in each is that button.)
+// INTENDED CHANGE, 30 Nov 2026 (the app's plain fixes, 3: tap areas). Eleven entries were replaced,
+// and only those: the eleven "results: ..." entries that end on the filled "Back to Home" pill. The
+// new render was dumped with a temporary copy of this test, 90 of 101 entries were byte-identical,
+// and a script that first proved it re-serialises the old file byte for byte rewrote each of the
+// eleven by one rule and matched the new render byte for byte: the pill has the class "rf-pill"
+// (dailyDone.css lays an invisible 44 over the 40).
 // INTENDED CHANGE, 26 Nov 2026 (the History tab on a PHONE; Alex, on its drawing: "Yes, build it").
 // Six entries were replaced, and only those: the six "history: ..." entries. The new render was dumped
 // with a temporary copy of this test; 95 of 101 entries were byte-identical. For each of the six a

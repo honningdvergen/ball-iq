@@ -2,6 +2,7 @@ import { Flag } from "lucide-react";
 import ReportButton from "./ReportButton.jsx";
 import { t, useT } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
+import "./dailyDone.css"; // .rf-pill (the static pages load it too, through DailyDone)
 
 /**
  * The foot of a finished daily: the way to tell us it is wrong, then the way out.
@@ -33,6 +34,7 @@ const HOME = {
 // The way out as a quiet FILLED pill, centred (round two of the Footle and
 // Daily 7 finishes, 24 Nov 2026; Alex chose it over the outlined bar and over a
 // bare link). 40 tall, the inset surface, no outline. A host asks with `pill`.
+// 44 to the thumb: .rf-pill (dailyDone.css) lays an invisible box over it.
 const PILL = {
   height: 40, padding: "0 22px", borderRadius: 999, border: 0, background: "var(--s2)",
   color: "var(--t1)", WebkitTextFillColor: "var(--t1)", fontWeight: 700, fontSize: 14, lineHeight: 1, fontFamily: "inherit", cursor: "pointer",
@@ -65,8 +67,8 @@ export default function ResultFoot({ thing, info, onReport, onHome, more, pill =
     if (!onHome && !more) return null;
     return (
       <div style={{ marginTop: 18, display: "flex", justifyContent: "center", ...(more ? { flexWrap: "wrap", gap: 8 } : null) }}>
-        {more && <button type="button" onClick={more.onClick} style={PILL}>{more.label}</button>}
-        {onHome && <button type="button" onClick={onHome} style={PILL}>{t("quiz.backHome")}</button>}
+        {more && <button type="button" className="rf-pill" onClick={more.onClick} style={PILL}>{more.label}</button>}
+        {onHome && <button type="button" className="rf-pill" onClick={onHome} style={PILL}>{t("quiz.backHome")}</button>}
       </div>
     );
   }

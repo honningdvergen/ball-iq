@@ -283,6 +283,9 @@ span.mq-go { display: inline-flex; align-items: center; cursor: inherit; }
 
 /* ── The finish (Job C; drawing mystery-finish-7, measures mf1.py) ────────── */
 .mq-fin-wrap { margin-top: 0; }
+/* The page ends on this pill: 2 of its invisible 44 under it (dailyDone.css)
+   made the page 2px taller, so here they are above it. */
+.mq-fin-wrap .rf-pill::after { top: -4px; bottom: 0; }
 .mq-fin { text-align: center; }
 .mq-fin-face { display: flex; justify-content: center; margin-bottom: 16px; }
 .mq-face.is-ring { box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.14), 0 10px 30px rgba(0, 0, 0, 0.35); }

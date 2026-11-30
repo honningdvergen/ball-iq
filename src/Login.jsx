@@ -44,6 +44,15 @@ const LOGIN_CSS = `
 .biql-ball { animation:biqFloat 7s ease-in-out infinite; }
 .biql-google:hover, .biql-email:hover { background:#1A1D27 !important; }
 .biql-guest:hover { background:#1A1D27 !important; border-color:#3A3E4E !important; color:#FFFFFF !important; }
+/* 44 to the thumb, unchanged to the eye (30 Nov 2026): an invisible box over the
+   close/back tile (34) and "Log in" (17 tall). The two links in the last sentence
+   take padding instead: on an inline link it moves no line, and it follows a
+   link that wraps. The second Spanish one does, at 371 wide and under (measured):
+   it then also stands under the first, so neither reaches towards the other. */
+.biql-icobtn, .biql-login-top { position:relative; }
+.biql-icobtn::after, .biql-login-top::after { content:""; position:absolute; top:50%; left:50%; width:100%; min-width:44px; height:44px; transform:translate(-50%,-50%); }
+.biql a { padding:15.1px 5.1px; margin:0 -5.1px; }
+@media (max-width:371px) { .biql a:lang(es) { padding-bottom:1.5px; } .biql a:lang(es) ~ a { padding-top:1.5px; padding-bottom:15.1px; } }
 .biql-icobtn:hover { border-color:#3E4150 !important; }
 .biql-login-top:hover { color:#fff !important; }
 @media (prefers-reduced-motion: reduce) { .biql-glow, .biql-ball { animation:none !important; } }

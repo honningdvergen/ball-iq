@@ -28,6 +28,7 @@ describe("Footle's colour key", () => {
     expect(rule).toContain('padding:0;border:0;background:none');
     expect(rule).not.toMatch(/min-height|height:/);
     // The larger hit area is an overlay, so the board and keyboard stay put.
-    expect(css).toMatch(/\.wd-legend--tap::after\{content:"";position:absolute;inset:-12px -8px;\}/);
+    // 30 Nov 2026: it was 12 over and 12 under (39 tall at 12px type, 38 at 11); now 44 at either size.
+    expect(css).toMatch(/\.wd-legend--tap::after\{content:"";position:absolute;left:-8px;right:-8px;top:50%;height:44px;transform:translateY\(-50%\);\}/);
   });
 });

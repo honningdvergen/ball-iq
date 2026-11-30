@@ -107,11 +107,11 @@ describe('the Daily 7 finish is the layout Footle has', () => {
     expect(at('Keep it with a free account')).toBeLessThan(at('>Back to Home</button>'));
     expect(at('>Back to Home</button>')).toBeLessThan(at('class="wr-head"'));
     expect(html).not.toMatch(/live on this phone only|>Save</);
-    expect(html).toMatch(/<button type="button" class="dd-xpc-go"><span>Keep it with a free account<\/span><svg[^>]*lucide-chevron-right[\s\S]*?<\/button><\/div><\/div><div class="dd-g" style="--i:1"><\/div><\/section><div style="margin-top:18px;display:flex;justify-content:center"><button type="button" style="height:40px;padding:0 22px;border-radius:999px;border:0;background:var\(--s2\);[^"]*">Back to Home<\/button><\/div>/);
+    expect(html).toMatch(/<button type="button" class="dd-xpc-go"><span>Keep it with a free account<\/span><svg[^>]*lucide-chevron-right[\s\S]*?<\/button><\/div><\/div><div class="dd-g" style="--i:1"><\/div><\/section><div style="margin-top:18px;display:flex;justify-content:center"><button type="button" class="rf-pill" style="height:40px;padding:0 22px;border-radius:999px;border:0;background:var\(--s2\);[^"]*">Back to Home<\/button><\/div>/);
     expect(text(html)).toContain('2 you missed');
     // 25 Nov 2026: with a missed list the page ends on the same pill again, so the bottom of a long
     // list has a way out. Two pills, the same markup, the list between them, and nothing after the second.
-    const PILL = '<div style="margin-top:18px;display:flex;justify-content:center"><button type="button" style="height:40px;padding:0 22px;border-radius:999px;border:0;background:var(--s2);color:var(--t1);-webkit-text-fill-color:var(--t1);font-weight:700;font-size:14px;line-height:1;font-family:inherit;cursor:pointer">Back to Home</button></div>';
+    const PILL = '<div style="margin-top:18px;display:flex;justify-content:center"><button type="button" class="rf-pill" style="height:40px;padding:0 22px;border-radius:999px;border:0;background:var(--s2);color:var(--t1);-webkit-text-fill-color:var(--t1);font-weight:700;font-size:14px;line-height:1;font-family:inherit;cursor:pointer">Back to Home</button></div>';
     expect(html.split(PILL).length).toBe(3);
     expect((html.match(/>Back to Home<\/button>/g) || []).length).toBe(2);
     expect(html.indexOf(PILL)).toBeLessThan(at('class="wr-head"'));

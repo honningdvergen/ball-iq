@@ -324,7 +324,7 @@ describe('Top 10: the ten are on the card, in one column', () => {
   it('"More Top 10 lists" rides beside the way out as a second quiet pill', () => {
     t10Day({ picks: FIRST(7), gaveUp: true, score: 7 });
     const html = top10({ onMoreLists: noop });
-    expect(html).toMatch(/<div style="margin-top:18px;display:flex;justify-content:center;flex-wrap:wrap;gap:8px"><button type="button" style="[^"]*background:var\(--s2\)[^"]*">More Top 10 lists<\/button><button type="button" style="[^"]*">Back to Home<\/button><\/div>/);
+    expect(html).toMatch(/<div style="margin-top:18px;display:flex;justify-content:center;flex-wrap:wrap;gap:8px"><button type="button" class="rf-pill" style="[^"]*background:var\(--s2\)[^"]*">More Top 10 lists<\/button><button type="button" class="rf-pill" style="[^"]*">Back to Home<\/button><\/div>/);
   });
   it('a list from the library is not the day\'s puzzle: no number, no XP, no list of dailies, and it says so', () => {
     store.set(`biq_top10_list_${LIST.id}`, JSON.stringify({ id: LIST.id, status: 'done', picks: FIRST(7), gaveUp: true, score: 7 }));

@@ -230,6 +230,17 @@
 .dd-line.is-set > span{display:inline-flex;align-items:center;gap:7px;}
 .dd-line.is-set svg{flex:none;}
 .dd-one .dd-share-alt{align-self:center;margin-top:14px;}
+/* 44 TO THE THUMB, THE SAME TO THE EYE (30 Nov 2026): an invisible box over the
+   control, which moves nothing. (.hit44 in app.css is the app's; these two are
+   on the static pages too.) "Stitch up a mate" is 15 tall and alone in its row,
+   with 14 over it (a reminder pill can stand there) and 18 under. "Back to
+   Home" (ResultFoot.jsx) is 40, so it takes 2 above and 2 under: half a pixel
+   is left between the link's box and the pill's, and pills on two rows, 8
+   apart, keep 4 between them. (Mystery Player's finish ends on the pill, with
+   nothing under it: there the 4 are all above, mystery.css.) */
+.dd-one .dd-share-alt,.rf-pill{position:relative;}
+.dd-one .dd-share-alt::after{content:"";position:absolute;top:-13.5px;right:0;bottom:-15.5px;left:0;}
+.rf-pill::after{content:"";position:absolute;top:-2px;right:0;bottom:-2px;left:0;}
 .dd-one .dd-getapp{margin-top:16px;}
 
 .dd-one .dd-getapp:empty{display:none;}

@@ -236,6 +236,7 @@
 .t10.is-tight .t10-head-sub:has(.ch-line) { display: block; }
 .t10.is-tight .t10-q-title { font-size: 17px; }
 .t10.is-tight .t10-info { width: 22px; height: 22px; }
+.t10.is-tight .t10-info::before { top: -11px; right: -11px; bottom: -11px; left: -11px; }
 /* The status row and the field give back what the redraw added, so the board
    starts about where it did before it (measured with the keyboard up at 320
    and 375 wide, 28 Nov 2026). */

@@ -202,7 +202,7 @@ describe('then one filled list: the most played daily not played today, then Pla
 describe('the way out and the missed questions', () => {
   it('"Back to Home" is the small filled pill, then the missed list as cards with no outline round it, then the pill again', async () => {
     const html = await render();
-    const PILL = '<div style="margin-top:18px;display:flex;justify-content:center"><button type="button" style="height:40px;padding:0 22px;border-radius:999px;border:0;background:var(--s2);color:var(--t1);-webkit-text-fill-color:var(--t1);font-weight:700;font-size:14px;line-height:1;font-family:inherit;cursor:pointer">Back to Home</button></div>';
+    const PILL = '<div style="margin-top:18px;display:flex;justify-content:center"><button type="button" class="rf-pill" style="height:40px;padding:0 22px;border-radius:999px;border:0;background:var(--s2);color:var(--t1);-webkit-text-fill-color:var(--t1);font-weight:700;font-size:14px;line-height:1;font-family:inherit;cursor:pointer">Back to Home</button></div>';
     expect(html.split(PILL).length).toBe(3);
     const at = (x) => { const i = html.indexOf(x); expect(i, x).toBeGreaterThan(-1); return i; };
     expect(at('class="dd-list rs-list"')).toBeLessThan(html.indexOf(PILL));

@@ -590,8 +590,10 @@ describe('the streak chip (components/StreakChip.jsx)', () => {
 describe('Back to Home as a quiet filled pill (components/ResultFoot.jsx, `pill`)', () => {
   it('centred, filled, 40 tall, no outline; not the full-width outlined bar and not a bare link', () => {
     const html = renderToStaticMarkup(el(ResultFoot, { onHome() {}, pill: true }));
-    expect(html).toBe('<div style="margin-top:18px;display:flex;justify-content:center"><button type="button" style="height:40px;padding:0 22px;border-radius:999px;border:0;background:var(--s2);color:var(--t1);-webkit-text-fill-color:var(--t1);font-weight:700;font-size:14px;line-height:1;font-family:inherit;cursor:pointer">Back to Home</button></div>');
+    expect(html).toBe('<div style="margin-top:18px;display:flex;justify-content:center"><button type="button" class="rf-pill" style="height:40px;padding:0 22px;border-radius:999px;border:0;background:var(--s2);color:var(--t1);-webkit-text-fill-color:var(--t1);font-weight:700;font-size:14px;line-height:1;font-family:inherit;cursor:pointer">Back to Home</button></div>');
     expect(html).not.toMatch(/width:100%|1px solid|underline|background:(none|transparent)/);
+    // 30 Nov 2026: 44 to the thumb. An invisible box 2 over it and 2 under it (the class "rf-pill").
+    expect(read('src/components/dailyDone.css')).toContain('.rf-pill::after{content:"";position:absolute;top:-2px;right:0;bottom:-2px;left:0;}');
   });
   it('with no way out there is no pill, and it never draws the report link itself', () => {
     expect(renderToStaticMarkup(el(ResultFoot, { pill: true }))).toBe('');
@@ -606,7 +608,7 @@ describe('Back to Home as a quiet filled pill (components/ResultFoot.jsx, `pill`
   });
   it('a second pill beside the way out (Top 10\'s "More Top 10 lists"): the same quiet fill, no colour of its own', () => {
     const html = renderToStaticMarkup(el(ResultFoot, { onHome() {}, pill: true, more: { label: 'More Top 10 lists', onClick() {}, accent: 'var(--t10)' } }));
-    expect(html).toMatch(/^<div style="margin-top:18px;display:flex;justify-content:center;flex-wrap:wrap;gap:8px"><button type="button" style="([^"]*)">More Top 10 lists<\/button><button type="button" style="\1">Back to Home<\/button><\/div>$/);
+    expect(html).toMatch(/^<div style="margin-top:18px;display:flex;justify-content:center;flex-wrap:wrap;gap:8px"><button type="button" class="rf-pill" style="([^"]*)">More Top 10 lists<\/button><button type="button" class="rf-pill" style="\1">Back to Home<\/button><\/div>$/);
     expect(html).not.toMatch(/--t10|width:100%|1px solid/);
   });
 });

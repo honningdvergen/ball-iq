@@ -21,6 +21,13 @@
 //     byte for byte rewrote each of the fifteen by one rule and matched the new render byte for
 //     byte: the line under the name is cut at " · " into pieces as Home's rows are (.is-line,
 //     .t7s-p). Its words and their order are the same.
+//     INTENDED CHANGE, 30 Nov 2026 (the app's plain fixes, 3: tap areas). Eighteen entries were
+//     replaced, and only those: every finished Footle, Trail, Mystery Player and Top 10. The new
+//     render was dumped with a temporary copy of this test, 54 of 72 entries were byte-identical,
+//     and a script that first proved it re-serialises the old file byte for byte rewrote each of
+//     the eighteen by one rule and matched the new render byte for byte: the filled pills under
+//     the panel ("Back to Home", "More Top 10 lists") have the class "rf-pill" (dailyDone.css
+//     lays an invisible 44 over the 40).
 //     INTENDED CHANGE, 30 Nov 2026 (boiling is orange-red on Mystery Player's guess rows;
 //     ball-iq-audit 2026-11-30/boiling/boiling-1.png, the right phone). One entry was replaced,
 //     and only that one: "mystery: archive, two guesses", the only one with a boiling row. The new

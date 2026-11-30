@@ -1108,6 +1108,8 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .toggle{width:42px;height:24px;border-radius:12px;border:none;cursor:pointer;transition:background 0.2s;position:relative;flex-shrink:0;}
 .toggle.on{background:var(--accent);}
 .toggle.off{background:var(--s3);}
+/* 44 by 44 to the thumb, 42 by 24 to the eye (30 Nov 2026). */
+.toggle::after{content:"";position:absolute;top:-10px;right:-1px;bottom:-10px;left:-1px;}
 .toggle-knob{width:18px;height:18px;border-radius:50%;background:white;position:absolute;top:3px;transition:left 0.2s cubic-bezier(0.22,1,0.36,1);box-shadow:0 1px 3px rgba(0,0,0,0.3);}
 .toggle.on .toggle-knob{left:21px;}
 .toggle.off .toggle-knob{left:3px;}

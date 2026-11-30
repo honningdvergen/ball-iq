@@ -62,12 +62,14 @@
 .wd-legend-item{display:inline-flex;align-items:center;gap:6px;}
 /* The key as a button (22 Nov 2026): the same text, no chrome, a taller hit area that does not move the board. */
 .wd-legend--tap{position:relative;padding:0;border:0;background:none;font-family:inherit;-webkit-text-fill-color:var(--t2);cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
-.wd-legend--tap::after{content:"";position:absolute;inset:-12px -8px;}
+.wd-legend--tap::after{content:"";position:absolute;left:-8px;right:-8px;top:50%;height:44px;transform:translateY(-50%);}
 .wd-legend--tap:active{opacity:0.7;}
 .wd-legend--tap:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:6px;}
 .wd-slot-row{display:flex;align-items:center;justify-content:center;gap:14px;}
 .wd-slot-row .wd-legend{margin:0;}
-.wd-hard{min-height:30px;padding:0 11px;border-radius:999px;border:1px solid var(--border);background:var(--s1);color:var(--t2);font:inherit;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap;}
+/* 44 to the thumb, 30 to the eye (30 Nov 2026), as the key beside it. */
+.wd-hard::after{content:"";position:absolute;left:0;right:0;top:50%;height:44px;transform:translateY(-50%);}
+.wd-hard{position:relative;min-height:30px;padding:0 11px;border-radius:999px;border:1px solid var(--border);background:var(--s1);color:var(--t2);font:inherit;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap;}
 .wd-hard.is-on{border-color:var(--accent);color:var(--accent);background:rgba(88,204,2,0.10);}
 .wd-legend-chip{width:11px;height:11px;border-radius:3px;flex-shrink:0;}
 .wd-legend-chip.is-green{background:var(--accent);}
@@ -268,6 +270,16 @@ html.biq-cb .wd-tile--next{border-color:rgba(245,121,58,0.55);box-shadow:inset 0
 @media (max-width: 720px) { body.biq-web .wd-grid { margin-inline: calc(-1 * clamp(16px, 4vw, 44px)); } body.biq-web .wd-keyboard { margin-inline: calc(6px - clamp(16px, 4vw, 44px)); } }
 /* Under the result card (22 Nov 2026): the report link alone, centred, with room above. */
 .wd-report-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 20px;margin:12px 0;}
+/* "Answer looks wrong? Tell us" is 15 tall, with 44 to the thumb beside "How to
+   play" (30 Nov 2026). Where the two stand on two rows there is less room than
+   that: 12 up to the "Back to Home" pill, whose own tap area takes 2 of it, and
+   8 down to "How to play". So the link takes 9 over and 7 under: 31 tall, and
+   no two of the three touch.
+   Measured in WebKit: two rows at 337 wide and under in English, 369 in Spanish. */
+.wd-report-row > button[aria-live]{position:relative;}
+.wd-report-row > button[aria-live]::after{content:"";position:absolute;top:-9px;right:0;bottom:-7px;left:0;}
+@media (min-width:338px){.wd-report-row > button[aria-live]:not(:lang(es))::after{top:-14.5px;bottom:-14.5px;}}
+@media (min-width:370px){.wd-report-row > button[aria-live]::after{top:-14.5px;bottom:-14.5px;}}
 /* Round two of the finish (24 Nov 2026). The rules, as a quiet link beside the
    report link and in its style: the header's "?" gave its corner to the streak
    chip once the result is up.
