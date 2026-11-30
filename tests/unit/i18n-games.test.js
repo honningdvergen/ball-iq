@@ -24,6 +24,7 @@
 //     run's bar (.qq-surv) is the header's line ("One miss ends the run", then "Best 12"; no
 //     flame and no 0 before a run), "PB: {n}" is "Best {n}" and "New PB" is "New best" (both
 //     keys, so the wide window's bar says them too). Its card keeps its first line.
+//     DAILY 7: one entry (71 byte-identical), "daily 7 (untimed)": "Daily 7" over "1 of 7".
 //     INTENDED CHANGE, 30 Nov 2026, later (the shared game header, app-pass/header/; Alex: "yeah
 //     corrected shared header"). Each game was replaced in its own commit, and only its entries:
 //     the new render was dumped with a temporary copy of this test, and a script that first

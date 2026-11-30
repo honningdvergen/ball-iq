@@ -1230,10 +1230,11 @@ const CTA_INSET = (() => {
     : PHONE_MODE[mode] ? { Icon: PHONE_MODE[mode].Icon, name: PHONE_MODE[mode].name(t) }
     : { Icon: null, name: quietTopic ? t("home.quiz.title") : chipLabel(t, q.cat) };
   const LeadIcon = lead.Icon;
-  // The rounds with the header every game has. Daily 7, club quizzes, Legends
-  // and Chaos still have the row of tile, steps and ring.
+  // The rounds with the header every game has. Club quizzes, Legends and Chaos
+  // still have the row of tile, steps and ring.
   const survival = mode === "survival";
-  const shared = mode !== "daily" && mode !== "legends" && mode !== "chaos" && q.cat !== "ClubQuiz";
+  const daily = mode === "daily";
+  const shared = mode !== "legends" && mode !== "chaos" && q.cat !== "ClubQuiz";
   // Survival is endless, so its header has no count: its card keeps its line.
   const cardLine = !shared || survival;
   const back = () => {
@@ -1272,7 +1273,8 @@ const CTA_INSET = (() => {
   );
   // What the player chose: the league or the theme, else the mode. Never the
   // question's own topic, which could answer it (lib/quizTopicMarks.js).
-  const chosen = quizLabel || (PHONE_MODE[mode] ? PHONE_MODE[mode].name(t) : "");
+  // Daily 7 is the header's name, so its line is the count alone.
+  const chosen = daily ? "" : quizLabel || (PHONE_MODE[mode] ? PHONE_MODE[mode].name(t) : "");
   const reportInfo = () => {
     const picked = isTF
       ? (selected === 1 ? "True" : selected === 0 ? "False" : null)
@@ -1294,7 +1296,7 @@ const CTA_INSET = (() => {
         // keeps the ring's place all the way through, so nothing beside it moves.
         <>
           <div className="qq-top">
-            <GameHeader title={t(survival ? "home.mode.survival" : "home.quiz.title")} onBack={back} backLabel={t("game.goBack")}
+            <GameHeader title={daily ? "Daily 7" : t(survival ? "home.mode.survival" : "home.quiz.title")} onBack={back} backLabel={t("game.goBack")}
               slot={<>{help}{roundTimed && <span className="qq-slot">{ring}</span>}</>}>
               {survival ? <SurvivalLine streak={streak} best={survivalBest} /> : <RoundLine topic={chosen} n={idx + 1} total={total} />}
             </GameHeader>

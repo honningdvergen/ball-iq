@@ -93,3 +93,18 @@ describe('Survival under the shared header', () => {
     expect(html).not.toMatch(/qq-steps|qq-ring|qq-slot|qq-surv/);
   });
 });
+
+describe('Daily 7 under the shared header', () => {
+  const seven = (patch = {}) => engine({ mode: 'daily', questions: Array(7).fill({ ...MCQ, ...patch }), timerEnabled: true });
+  it('is named once, says where you are, and has seven steps and no clock', () => {
+    const html = seven();
+    expect(html).toContain('<div class="gh-name">Daily 7</div><div class="gh-sub"><span class="gh-p q-ctr">1 of 7</span>');
+    expect(html).toContain('aria-label="Question 1 of 7, 0 right so far"');
+    expect(html).not.toMatch(/qq-ring|qq-slot|qq-cat/);
+  });
+  it('no longer says the question\'s topic, so it cannot answer it, and the card keeps its colour', () => {
+    const html = seven({ q: 'In which country do Besiktas play?', o: ['Turkey', 'Greece', 'Italy', 'Spain'], cat: 'SuperLig' });
+    expect(html).not.toMatch(/S\u00fcper Lig|flags\/turkey/);
+    expect(html).toContain('class="qq-card q-fade has-k" style="--qq-k:');
+  });
+});
