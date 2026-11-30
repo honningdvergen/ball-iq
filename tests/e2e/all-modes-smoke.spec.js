@@ -102,7 +102,7 @@ test('Chaos — by its link', async ({ page, context }) => {
   const errs = await captureErrors(page);
   await page.goto('/play?game=chaos');
   await page.waitForLoadState('networkidle');
-  await expect(page.locator('button.qq-o').first()).toBeVisible(); // a question is on screen
+  await expect(page.locator('button.opt').first()).toBeVisible(); // a question is on screen
   await expectNoCrash(page, errs, 'Chaos by link');
 });
 
@@ -131,11 +131,13 @@ test('Quiz screen — a club found by its name is the quiz that starts', async (
   await page.waitForLoadState('networkidle');
   await page.waitForTimeout(500);
   await page.locator('.quiz-entry').first().click();
-  await page.getByRole('searchbox', { name: 'Find your club' }).fill('wrex');
-  await page.getByRole('button', { name: 'Wrexham' }).click();
-  await expect(page.locator('.qz-sum')).toContainText('Wrexham');
-  await page.getByRole('button', { name: 'Start quiz' }).click();
-  await expect(page.locator('button.qq-o').first()).toBeVisible();
+  // Inside the picker: the site's header, over the page here, has a club search of its own.
+  const picker = page.locator('.qz-screen');
+  await picker.getByRole('searchbox', { name: 'Find your club' }).fill('wrex');
+  await picker.getByRole('button', { name: 'Wrexham' }).click();
+  await expect(picker.locator('.qz-sum')).toContainText('Wrexham');
+  await picker.getByRole('button', { name: 'Start quiz' }).click();
+  await expect(page.locator('button.opt').first()).toBeVisible();
   await expect(page.getByText('Wrexham', { exact: true }).first()).toBeVisible();
   await expectNoCrash(page, errs, 'Quiz screen club search');
 });

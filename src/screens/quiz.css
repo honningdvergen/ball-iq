@@ -21,7 +21,7 @@
 .cf-input::placeholder { color: var(--t3); font-weight: 500; }
 .cf-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(88,204,2,0.18); }
 .cf-abbr { flex: 0 0 auto; display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; font-size: 10.5px; font-weight: 800; letter-spacing: .04em; color: #fff; }
-.cf-chips { display: flex; gap: 8px; }
+.cf-chips { display: flex; gap: 8px; padding-bottom: 2px; }
 .cf-chip { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 6px; border-radius: 999px; background: var(--s1); border: 1px solid var(--border); color: var(--t1); font-family: inherit; font-weight: 700; cursor: pointer; white-space: nowrap; transition: border-color .15s, background .15s; }
 .cf-chip:hover, .cf-chip:focus-visible { border-color: var(--bd3, #3E4150); background: var(--s2); outline: none; }
 .cf-chip-all { min-height: 44px; gap: 4px; padding: 6px 14px; font-size: 13.5px; color: var(--t2); }
