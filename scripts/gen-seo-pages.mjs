@@ -4784,7 +4784,7 @@ function buildFootballQuizPage() {
   .fq-lg h3::after{content:"";flex:1;height:1px;background:var(--bd)}
   /* Auto-fill so the index uses the full width of a desktop instead of
      stranding it in a 760px column with half the screen empty. */
-  .fq-grid{display:grid;gap:9px;grid-template-columns:repeat(auto-fill,minmax(168px,1fr))}
+  .fq-grid{display:grid;gap:9px;grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
   .fq-club{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--bd);
     border-radius:12px;background:var(--card);min-height:46px;transition:border-color .15s,background .15s,transform .15s}
   .fq-club:hover{border-color:var(--club,var(--grn));background:var(--card2);text-decoration:none;transform:translateY(-1px)}
@@ -4792,7 +4792,9 @@ function buildFootballQuizPage() {
     font:800 10.5px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.02em;
     background:var(--club,#2A2F3A);color:var(--club-ink,#fff);box-shadow:inset 0 0 0 1px rgba(255,255,255,.10)}
   .fq-club span{color:var(--tx2);font-size:13.5px;font-weight:700;line-height:1.2;min-width:0;overflow-wrap:anywhere}
-  @media (max-width:420px){.fq-club{gap:8px;padding:10px}.fq-club span{font-size:12.5px}}
+  /* 190 and 170 are what "Mönchengladbach" needs beside its badge on one line:
+     at 168 its last letter stood alone on a line of its own (30 Nov 2026). */
+  @media (max-width:430px){.fq-grid{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}.fq-club{gap:6px;padding:10px 8px}.fq-club span{font-size:12.5px}}
   .fq-tools{margin:0 0 18px}
   .fq-filter{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 14px;background:var(--card);border:1px solid var(--bd2);border-radius:14px}
   .fq-filter-ic{display:flex;color:var(--tx3)}
