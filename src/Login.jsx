@@ -56,6 +56,19 @@ const LOGIN_CSS = `
 .biql-icobtn:hover { border-color:#3E4150 !important; }
 .biql-login-top:hover { color:#fff !important; }
 @media (prefers-reduced-motion: reduce) { .biql-glow, .biql-ball { animation:none !important; } }
+/* A NARROW, SHORT PHONE (30 Nov 2026). At 320x568 "Continue as guest" ended at 621
+   and the terms at 670, so both needed a scroll. There the space over the buttons
+   is tighter: the logo is 56 and stands in the empty row between Close and
+   "Log in" (34 tall, taken back by the margin), and the gaps under it are less.
+   The words and their sizes are the same. !important, because the styles it
+   overrides are inline. */
+@media (max-width: 374px) and (max-height: 639px) {
+  .biql-panel { padding-top:max(env(safe-area-inset-top,0px),12px) !important; }
+  .biql-hero { margin-top:-34px; padding:0 0 12px !important; }
+  .biql-hero .biql-ball { width:56px !important; height:56px !important; border-radius:14px !important; }
+  .biql-hero .biql-wm { margin-top:10px !important; }
+  .biql-hero h1, .biql-hero p { margin-top:8px !important; }
+}
 `
 
 function readLastEmail() {
@@ -356,7 +369,7 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
     <div className="biql" style={S.root}>
       <style>{LOGIN_CSS}</style>
       <div className="biql-glow" style={S.glow} aria-hidden="true" />
-      <div style={S.panel}>
+      <div className="biql-panel" style={S.panel}>
 
         {view === 'choices' ? (
           <>
@@ -374,9 +387,9 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
             </div>
 
             {/* brand hero */}
-            <div style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', textAlign: 'center', padding: '10px 0' }}>
+            <div className="biql-hero" style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', textAlign: 'center', padding: '10px 0' }}>
               <img src="/icon-192.png" alt="Ball IQ" className="biql-ball" width="104" height="104" style={{ width: 104, height: 104, borderRadius: 26 }} />
-              <div style={{ fontSize: 34, fontWeight: 900, letterSpacing: '-0.025em', color: '#fff', marginTop: 22 }}>Ball&nbsp;<span style={{ color: C.green }}>IQ</span></div>
+              <div className="biql-wm" style={{ fontSize: 34, fontWeight: 900, letterSpacing: '-0.025em', color: '#fff', marginTop: 22 }}>Ball&nbsp;<span style={{ color: C.green }}>IQ</span></div>
               <h1 style={{ margin: '14px 0 0', maxWidth: '15ch', fontSize: 26, fontWeight: 800, lineHeight: 1.12, letterSpacing: '-0.02em', color: '#fff' }}>{heroTitle}</h1>
               <p style={{ margin: '12px 0 0', maxWidth: '30ch', fontSize: 14.5, lineHeight: 1.5, color: C.t2 }}>{heroSub}</p>
             </div>
