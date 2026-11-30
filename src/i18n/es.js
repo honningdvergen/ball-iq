@@ -122,7 +122,7 @@ export default {
   'home.mates': 'Con tus amigos',
   'home.finder.label': 'Busca tu club',
   'home.quiz.title': 'Quiz',
-  'home.quiz.sub': 'Diez preguntas · club o liga', // 30 Nov 2026: not yet read by a native reviewer
+  'home.quiz.sub': 'Club o liga · diez preguntas', // 30 Nov 2026: not yet read by a native reviewer
   'home.moreModes': 'Más modos',
   'home.draft.sub': 'Arma tu once · temporadas reales',
   // Just "Listas": beside the NUEVO label anything longer (even "Los Top 10")

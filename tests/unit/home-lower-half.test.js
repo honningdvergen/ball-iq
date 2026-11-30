@@ -30,7 +30,7 @@ describe('the lower half of Home is two plain cards of rows', () => {
     expect(names(quiz)).toEqual(['Quiz']);
     expect(pills(quiz)).toEqual(['Play']);
     expect(GUEST).toContain('<div class="home-section-title">Quizzes</div><div class="home-list"><button type="button" class="todays-seven-secondary mp-row quiz-entry">');
-    expect(quiz).toContain('<span class="t7s-sub"><span class="t7s-p">10 questions</span><span class="t7s-p"> · any club or league</span></span>');
+    expect(quiz).toContain('<span class="t7s-sub"><span class="t7s-p">Any club or league</span><span class="t7s-p"> · 10 questions</span></span>');
     for (const markup of Object.values(GOLDEN).filter((m) => m.includes('home-screen'))) expect(markup).not.toMatch(/club-finder|cf-|Find your club|Find a quiz|All \d+ clubs/);
     expect(HOME).not.toMatch(/ClubFinder|clubPacks|launchClubQuiz|clubSearch|clubPacks\.js/);
     expect(CSS).not.toMatch(/\.club-finder|\.cf-/);

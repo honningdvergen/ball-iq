@@ -70,6 +70,12 @@
 // " · any club or league". "home: no club packs (finder hidden)" was then the same markup as
 // "home: guest, nothing played" (checked) and has no state left to hold, so the scenario and its
 // entry were removed: 20 entries.
+// INTENDED CHANGE, 30 Nov 2026 (clubs first on Home's Quiz line; Alex, shown both: "let's go with
+// B"). On phones under about 402 wide only the first half of the line has room, and that was
+// "10 questions", so nothing on Home said a quiz can be about your club. The eleven Home entries
+// with the line moved, and only those, by one rule asserted to apply once in each: the two halves
+// change places. The golden was proven to re-serialise first, and the test below holds all 20
+// entries to the new render byte for byte.
 import { describe, it, expect, beforeAll, afterAll, beforeEach } from 'vitest';
 import { vi } from 'vitest';
 import { readFileSync } from 'node:fs';
@@ -231,7 +237,7 @@ const STEP2_EN = {
   'home.mates': "With your mates",
   'home.finder.label': "Find your club",
   'home.quiz.title': "Quiz",
-  'home.quiz.sub': "10 questions · any club or league",
+  'home.quiz.sub': "Any club or league · 10 questions",
   'home.moreModes': "More modes",
   'home.draft.sub': "Build an XI · real seasons",
   'home.top10lists.title': "Top 10 lists",
@@ -340,7 +346,7 @@ describe('Spanish (biq_lang=es)', () => {
     // 29 Nov 2026: no row carries an aria-label; its printed words name it.
     expect(guest).not.toContain('aria-label="Jugar al Footle de hoy"');
     expect(guest).toContain('<div class="home-section-title">Quizzes</div>');
-    expect(guest).toContain('<span class="t7s-sub"><span class="t7s-p">Diez preguntas</span><span class="t7s-p"> · club o liga</span></span>');
+    expect(guest).toContain('<span class="t7s-sub"><span class="t7s-p">Club o liga</span><span class="t7s-p"> · diez preguntas</span></span>');
     const busy = html(now['home: everything in progress (Footle 3 of 6, Top 10 open, Mystery side row 1 guess)']);
     expect(busy).toContain('<span class="t7s-sub"><span class="t7s-p">En juego</span><span class="t7s-p"> · <strong>3</strong> de 6</span></span>');
     expect(busy).toContain('<span class="t7s-sub"><span class="t7s-p">Hecho</span><span class="t7s-p"> · <strong>5/7</strong></span></span>');

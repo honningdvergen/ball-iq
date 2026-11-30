@@ -136,7 +136,7 @@ export default registerEnglish({
   'home.mates': 'With your mates',
   'home.finder.label': 'Find your club',
   'home.quiz.title': 'Quiz',
-  'home.quiz.sub': '10 questions · any club or league',
+  'home.quiz.sub': 'Any club or league · 10 questions',
   // More modes.
   'home.moreModes': 'More modes',
   'home.draft.sub': 'Build an XI · real seasons',
