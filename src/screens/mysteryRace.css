@@ -13,23 +13,25 @@
 .mpr .mpr-rules { margin: 14px 4px 0; }
 .mpr .mpr-wait { min-height: 50vh; }
 
-/* The chips: the Top 10 in turns chip, with "Closest" under the name and the
-   player's best rank as a 20px number (the drawing's .rc-sc). */
+/* One caption over the chips, in the guess list's label style (.mq-label),
+   then the Top 10 in turns chip with the name over the player's best rank
+   (30 Nov 2026; ball-iq-audit 2026-11-30/race/race-score-1.png, the right
+   phone). 16 above the caption and 8 below it, then the chips' own 14. They
+   are padding, not margins, so the 16 is kept while the top is pinned. */
 .mpr .mpr-pin { padding-bottom: 10px; }
+.mpr .mpr-cap { margin: 0; padding: 16px 4px 8px; }
 .mpr .mpr-scs { padding-top: 14px; }
 .mpr .mpr-scs.is-many { padding-top: 14px; }
-/* A rank runs to four figures ("4,710") and a name to sixteen letters: beside
-   each other they cut the name to "Pla…" (found in WebKit, 29 Nov). So the
-   name has the chip's whole width on the first line, and "Closest" and the
-   number share the second, the number still at the chip's right end. */
-.mpr .mpr-sc { grid-template-rows: auto auto; row-gap: 6px; align-items: center; }
-.mpr .mpr-sc > .pp-disc { grid-row: 1 / span 2; }
-.mpr .mpr-sc-t { display: contents; }
-.mpr .mpr-sc-t b { grid-column: 2 / span 2; grid-row: 1; }
-.mpr .mpr-sc-t i { grid-column: 2; grid-row: 2; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 500 12px/1 var(--font); font-style: normal; color: #9BA0B8; }
-/* The drawn-back chips (72%) keep "Closest" readable (WCAG AA). */
-.mpr .mpr-sc:not(.is-turn) .mpr-sc-t i { color: #B4B8C4; }
-.mpr .mpr-sc-n { grid-column: 3; grid-row: 2; font-size: 20px; }
+/* The name and the number are one column, 2 apart, centred up and down in a
+   chip that keeps its 65. */
+.mpr .mpr-sc { grid-template-columns: 28px minmax(0, 1fr); min-height: 65px; }
+.mpr .mpr-sc-t { gap: 2px; }
+/* The name is cut off only sideways. At a line of 1 the hidden overflow took
+   the tail off the y in "Player 1", and would take the top off an accented
+   capital. So its box is 3 taller each way, and takes the same 3 back. */
+.mpr .mpr-sc-t b { padding: 3px 0; margin: -3px 0; }
+/* At the left now, so the bump grows from the left. */
+.mpr .mpr-sc-n { align-self: flex-start; font-size: 20px; transform-origin: left center; }
 .mpr .mpr-sc-n.is-none { color: #5E6270; font-weight: 600; }
 
 /* The pitch card holds "Who am I?" and the field only. */
@@ -64,12 +66,15 @@
 }
 
 /* The keyboard is up (or the window is short): the card gets shorter, so the
-   guesses keep some room under the pinned top. */
+   guesses keep some room under the pinned top. The caption gives way: at
+   320x568 its line put the foot of the field under the keyboard. */
+.mpr.is-kb .mpr-cap { display: none; }
 .mpr.is-kb .mpr-scs { padding-top: 10px; }
 .mpr.is-kb .mpr-card { margin-top: 12px; padding: 14px 16px 14px; border-radius: 24px; }
 .mpr.is-kb .mq-who { font-size: 24px; }
 .mpr.is-kb .mpr-search { margin-top: 10px; }
 @media (max-height: 480px) {
+  .mpr .mpr-cap { display: none; }
   .mpr .mpr-scs { padding-top: 10px; }
   .mpr .mpr-card { margin-top: 12px; padding: 14px 16px 14px; border-radius: 24px; }
   .mpr .mq-who { font-size: 24px; }
@@ -92,12 +97,8 @@
 /* The smallest phones (under 360): the two-player chips as Top 10 in turns
    draws them there, the number a step smaller. */
 @media (max-width: 359px) {
+  .mpr .mpr-scs:not(.is-many) .mpr-sc { grid-template-columns: 24px minmax(0, 1fr); }
   .mpr .mpr-scs:not(.is-many) .mpr-sc-n { font-size: 18px; }
-  /* Narrow chips (two of 135, or the 172 of three to six): the disc beside
-     the name only, so "Closest" and a four-figure rank have the chip's whole
-     width on the second line. */
-  .mpr .mpr-scs .mpr-sc > .pp-disc { grid-row: 1; }
-  .mpr .mpr-scs .mpr-sc-t i { grid-column: 1 / span 2; }
   /* The name wraps rather than being cut ("Mystery Player race" at 320). */
   .mpr .mpr-h1 { white-space: normal; font-size: 18px; text-wrap: balance; }
   .mpr-reveal { padding-left: 10px; padding-right: 10px; }

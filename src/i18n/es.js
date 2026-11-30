@@ -2342,10 +2342,9 @@ export default {
   'race.player': 'Jugador',
   'race.random': 'Un jugador misterioso al azar',
   'race.never': 'Nunca el del día',
-  'race.closest': 'Más cerca',
   'race.closestAria': 'Más cerca: puesto {r}',
   'race.noGuess': 'Aún sin intento',
-  'race.closestSoFar': 'Más cerca hasta ahora',
+  'race.closestSoFar': 'Intento más cercano hasta ahora', // 30 Nov 2026: not yet read by a native reviewer
   'race.yourGuess': '{name}, tu intento',
   'race.guesses': 'Intentos · {n}',
   'race.already': 'Ya probado',

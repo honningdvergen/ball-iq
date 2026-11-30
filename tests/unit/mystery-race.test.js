@@ -143,6 +143,18 @@ describe('the screen holds to the rules', () => {
     }
     expect(src).toContain('barredDailyIds');
   });
+  it('the scoreboard says what its numbers are once, above every chip (30 Nov 2026)', () => {
+    // One caption for the eye (the group's name says it to a screen reader), and no "Closest" in a chip.
+    expect(src).toContain('<p className="mq-label mpr-cap" aria-hidden="true">{t("race.closestSoFar")}</p>');
+    expect(src).toContain('role="group" aria-label={t("race.closestSoFar")}');
+    expect(src).toContain('aria-label={c == null ? t("race.noGuess") : t("race.closestAria", { r: num(c) })}');
+    expect(src).not.toContain('"race.closest"');
+    const css = read('src/screens/mysteryRace.css');
+    // No letter is clipped: the name's box is taller than its line, and takes that room back.
+    expect(css).toContain('.mpr .mpr-sc-t b { padding: 3px 0; margin: -3px 0; }');
+    // With the keyboard up the caption gives way to the field.
+    expect(css).toContain('.mpr.is-kb .mpr-cap { display: none; }');
+  });
   it('is its own lazy chunk, opened from LocalGameScreen', () => {
     const lp = read('src/screens/LocalPlay.jsx');
     expect(lp).toMatch(/lazy\(\(\) => import\("\.\/MysteryRace\.jsx"\)\)/);

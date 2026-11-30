@@ -390,9 +390,13 @@ function RaceBoard({ secretId, players, pool, careers, rules, year, onExit, onAn
       <Head onExit={onExit} onHelp={() => setHelpOpen((v) => !v)} helpOpen={helpOpen} />
       {helpOpen && <p className="mq-rules mpr-rules">{t("race.rules")}</p>}
       <div ref={pinRef} className="tt-pin mpr-pin">
-        {/* One chip per player: the disc, the name over "Closest", their best
-            rank so far in their colour. The ring is on whoever is up; three to
-            six scroll sideways and can be reached from the keyboard. */}
+        {/* What the numbers are, once, above every chip (30 Nov 2026). It is
+            the group's name too, so it is for the eye only: read out as both,
+            a screen reader would say it twice in a row. */}
+        <p className="mq-label mpr-cap" aria-hidden="true">{t("race.closestSoFar")}</p>
+        {/* One chip per player: the disc, then the name over their best rank
+            so far in their colour. The ring is on whoever is up; three to six
+            scroll sideways and can be reached from the keyboard. */}
         <div ref={chipsRef} className={`tt-scs mpr-scs${many ? " is-many" : ""}`} role="group" aria-label={t("race.closestSoFar")}
           tabIndex={many ? 0 : undefined}>
           {players.map((p) => {
@@ -401,9 +405,11 @@ function RaceBoard({ secretId, players, pool, careers, rules, year, onExit, onAn
             return (
               <div key={p.id} className={`tt-sc mpr-sc${on ? " is-turn" : ""}`} style={playerVars(p)}>
                 <PlayerDisc p={p} size={28} />
-                <span className="tt-sc-t mpr-sc-t"><b>{p.name}</b><i>{t("race.closest")}</i></span>
-                <span key={c ?? "none"} className={`tt-sc-n mpr-sc-n${bump === p.id ? " is-nudge" : ""}${c == null ? " is-none" : ""}`}
-                  role="img" aria-label={c == null ? t("race.noGuess") : t("race.closestAria", { r: num(c) })}>{c == null ? "–" : num(c)}</span>
+                <span className="tt-sc-t mpr-sc-t">
+                  <b>{p.name}</b>
+                  <span key={c ?? "none"} className={`tt-sc-n mpr-sc-n${bump === p.id ? " is-nudge" : ""}${c == null ? " is-none" : ""}`}
+                    role="img" aria-label={c == null ? t("race.noGuess") : t("race.closestAria", { r: num(c) })}>{c == null ? "–" : num(c)}</span>
+                </span>
               </div>
             );
           })}
