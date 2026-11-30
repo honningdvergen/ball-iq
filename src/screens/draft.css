@@ -45,6 +45,16 @@
 .dr-hard { display: flex; align-items: flex-start; gap: 10px; min-height: 44px; margin: 0 2px 16px; font-size: 13.5px; line-height: 1.35; color: var(--t2); cursor: pointer; }
 .dr-hard input { width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--dr); flex-shrink: 0; }
 .dr-hard b { color: var(--t1); }
+/* The smallest iPhone (320 by 568): Spin was cut off by the bottom of the
+   screen. The four steps' rows give up 3 above and below, and three gaps a
+   little; the words and their sizes are the same (30 Nov 2026; Alex on
+   draft320-before-after-v3: "spin fits is good"). Every larger phone has the
+   room and keeps the sizes above. */
+@media (max-width: 339px) and (max-height: 599px) {
+  .dr-intro h2 { margin: 4px 0 12px; }
+  .dr-intro ol { margin-bottom: 12px; }
+  .dr-intro li { padding-top: 6px; padding-bottom: 6px; }
+}
 
 .dr-cta {
   width: 100%; min-height: 52px; padding: 14px 20px; border: none; border-radius: 999px;

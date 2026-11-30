@@ -1296,7 +1296,7 @@ export default {
   'dr.i1': 'Un club real, una temporada real desde 1995.',
   'dr.i2b': 'Un jugador de cada uno',
   'dr.i2': 'Sus partidos, sus goles, la defensa de su club.',
-  'dr.i3b': 'Los partidos perdidos cuentan',
+  'dr.i3b': 'Las ausencias cuentan', // 30 Nov 2026: "partidos perdidos" also reads as lost matches. Not yet read by a native reviewer.
   'dr.i3': 'Los juega un suplente de un equipo descendido.',
   'dr.i4b': 'Después, 38 partidos',
   'dr.i4': 'Hoy, el mismo tablero y la misma suerte para todos.',
