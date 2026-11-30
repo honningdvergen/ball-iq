@@ -66,9 +66,10 @@
 }
 
 /* The keyboard is up (or the window is short): the card gets shorter, so the
-   guesses keep some room under the pinned top. The caption gives way: at
-   320x568 its line put the foot of the field under the keyboard. */
-.mpr.is-kb .mpr-cap { display: none; }
+   guesses keep some room under the pinned top. The caption gives way only where
+   there is no room for it (.is-short, MysteryRace.jsx): at 320x568 its line put
+   the foot of the field under the keyboard. */
+.mpr.is-short .mpr-cap { display: none; }
 .mpr.is-kb .mpr-scs { padding-top: 10px; }
 .mpr.is-kb .mpr-card { margin-top: 12px; padding: 14px 16px 14px; border-radius: 24px; }
 .mpr.is-kb .mq-who { font-size: 24px; }

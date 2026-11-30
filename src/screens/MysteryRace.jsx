@@ -53,6 +53,10 @@ const isCalm = () => {
 // The field's hand-on (Top 10 in turns' cross-fade), the newest row's light,
 // the chip's nudge and how long a refusal stays in the field.
 const wait = { cross: 140, lit: 900, nudge: 320, note: 1400 };
+// The caption over the chips gives way when there is less than this above the
+// keyboard. At 393 wide the first name ends 353 down with the caption on
+// (measured in WebKit); 400 is Mystery Player's own line (HEAT_ROOM).
+const CAPTION_ROOM = 400;
 
 function Head({ onExit, onHelp, helpOpen }) {
   const t = useT();
@@ -385,8 +389,9 @@ function RaceBoard({ secretId, players, pool, careers, rules, year, onExit, onAn
   const up = pById(shown);
   const prompt = up ? t("race.yourGuess", { name: up.name }) : "";
   const compact = kbInset > 0;
+  const short = compact && visibleBottom(kbInset) < CAPTION_ROOM;
   return (
-    <div className={`pp pp-page mq mpr${compact ? " is-kb" : ""}`} style={kbInset ? { paddingBottom: 24 + kbInset } : undefined}>
+    <div className={`pp pp-page mq mpr${compact ? " is-kb" : ""}${short ? " is-short" : ""}`} style={kbInset ? { paddingBottom: 24 + kbInset } : undefined}>
       <Head onExit={onExit} onHelp={() => setHelpOpen((v) => !v)} helpOpen={helpOpen} />
       {helpOpen && <p className="mq-rules mpr-rules">{t("race.rules")}</p>}
       <div ref={pinRef} className="tt-pin mpr-pin">

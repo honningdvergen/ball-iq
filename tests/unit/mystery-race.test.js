@@ -152,8 +152,12 @@ describe('the screen holds to the rules', () => {
     const css = read('src/screens/mysteryRace.css');
     // No letter is clipped: the name's box is taller than its line, and takes that room back.
     expect(css).toContain('.mpr .mpr-sc-t b { padding: 3px 0; margin: -3px 0; }');
-    // With the keyboard up the caption gives way to the field.
-    expect(css).toContain('.mpr.is-kb .mpr-cap { display: none; }');
+    // The field keeps its focus between turns, so the keyboard is up for most of a race: the
+    // caption gives way to it only where there is no room for both, never on every phone.
+    expect(css).toContain('.mpr.is-short .mpr-cap { display: none; }');
+    expect(css).not.toContain('.mpr.is-kb .mpr-cap');
+    expect(src).toContain('const CAPTION_ROOM = 400;');
+    expect(src).toContain('const short = compact && visibleBottom(kbInset) < CAPTION_ROOM;');
   });
   it('is its own lazy chunk, opened from LocalGameScreen', () => {
     const lp = read('src/screens/LocalPlay.jsx');
