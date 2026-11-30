@@ -121,6 +121,11 @@ export function ballparkMissKey(m, short = false) {
   return { key: `bp.${m.over ? 'over' : 'times'}${m.side < 0 ? 'Low' : 'High'}${end}`, vars: { x: m.x } };
 }
 
+// A miss in the end rows may wrap ("7.3 times high" is wider than the column).
+// Its last two words stay together, so the break falls after the number and
+// no word is left alone on the second line (30 Nov 2026).
+export const keepLastTwo = (s) => String(s).replace(/ (?=\S+$)/, "\u00a0");
+
 // ── The colour scale ───────────────────────────────────────────────────────
 // One scale of four steps, used everywhere in the mode (the reveal's headline,
 // the marker's ring, the end rows' miss, the numbered dots): green to 25% out,

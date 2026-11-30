@@ -9,7 +9,7 @@ import {
   ballparkSlot, ballparkDay, localDayIndex, loadBallpark, saveBallpark, ballparkSaveKey, ballparkExact, ballparkSquares,
   BALLPARK_DAYS, BALLPARK_ANCHOR_DAY, BALLPARK_PER_DAY, BALLPARK_VALUE_CAP, ballparkQuestion,
   ballparkTierColour, BALLPARK_GREEN, BALLPARK_SOFT, BALLPARK_YELLOW, BALLPARK_RED, BALLPARK_BLEND, ballparkMissKey,
-  trackReach, ballparkTrackX, TRACK_HALF, TRACK_CAP, ballparkCount, ballparkShareText,
+  trackReach, ballparkTrackX, TRACK_HALF, TRACK_CAP, ballparkCount, ballparkShareText, keepLastTwo,
 } from '../../src/lib/ballpark.js';
 import DATA from '../../src/data/ballparkQuestions.json';
 import en from '../../src/i18n/en.js';
@@ -493,5 +493,20 @@ describe('the headline on the pitch card can be read', async () => {
     for (let tier = 0; tier <= 3; tier++) expect(ballparkTierInk(tier)).toBe(ballparkTierColour(tier));
     expect(ballparkTierColour(4)).toBe(BALLPARK_RED);
     expect(ballparkTierInk(4)).toBe(BALLPARK_RED_ON_PITCH);
+  });
+});
+
+describe('a miss that wraps in the end rows', () => {
+  it('keeps its last two words together, and changes nothing else', () => {
+    expect(keepLastTwo('7.3 times high')).toBe('7.3 times\u00a0high');
+    expect(keepLastTwo('Over 1,000 times low')).toBe('Over 1,000 times\u00a0low');
+    expect(keepLastTwo('44% low')).toBe('44%\u00a0low');
+    expect(keepLastTwo('8 veces menos')).toBe('8 veces\u00a0menos');
+    expect(keepLastTwo('Exact')).toBe('Exact');
+  });
+  it('is used only where the rows print it: the words in the keys stay plain', () => {
+    const src = readFileSync(new URL('../../src/screens/Ballpark.jsx', import.meta.url), 'utf8');
+    expect(src.split('keepLastTwo(').length - 1).toBe(1);
+    expect(src).toContain('keepLastTwo(missText(guesses[i], q.answer, locale, true))');
   });
 });

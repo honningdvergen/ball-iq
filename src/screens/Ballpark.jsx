@@ -55,7 +55,7 @@ import { ballparkMoveOn, ballparkBackfill } from "../lib/ballparkSave.js";
 import {
   BALLPARK_PER_DAY, BALLPARK_DAYS, BALLPARK_BLEND,
   ballparkSlot, ballparkSaveKey, ballparkDay, ballparkTier, ballparkMiss, ballparkMissKey, ballparkTierColour, ballparkTierInk,
-  ballparkTrackX, TRACK_HALF, ballparkCount, ballparkShareText,
+  ballparkTrackX, TRACK_HALF, ballparkCount, ballparkShareText, keepLastTwo,
   pressKey, keypadValue, keypadShown, fullNumber, roundedParts, loadBallpark, saveBallpark,
 } from "../lib/ballpark.js";
 import { crowdStanding, crowdLine, dayStanding, dayLine } from "../lib/ballparkCrowd.js";
@@ -419,7 +419,7 @@ function DayReview({ questions, guesses }) {
               </span>
             </span>
             <span className="bp-row-miss">
-              <strong style={{ color: ballparkTierColour(tiers[i]), WebkitTextFillColor: ballparkTierColour(tiers[i]) }}>{missText(guesses[i], q.answer, locale, true)}</strong>
+              <strong style={{ color: ballparkTierColour(tiers[i]), WebkitTextFillColor: ballparkTierColour(tiers[i]) }}>{keepLastTwo(missText(guesses[i], q.answer, locale, true))}</strong>
               <span>{t(`bp.band.${tiers[i]}`)}</span>
             </span>
           </li>
