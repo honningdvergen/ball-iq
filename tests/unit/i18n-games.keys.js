@@ -86,8 +86,8 @@ export const STEP3_EN = {
   'quiz.surv2': "Keep going!",
   'quiz.surv5': "On fire!",
   'quiz.surv10': "Unstoppable!",
-  'quiz.pb': "PB: {n}",
-  'quiz.newPb': "New PB",
+  'quiz.pb': "Best {n}", // "PB: {n}" until 30 Nov 2026 (Survival's line, survival-states-v3)
+  'quiz.newPb': "New best", // "New PB" until the same day
   'quiz.secsLeft': "{n} seconds left",
   'quiz.timesUp': "Time's up",
   'quiz.streak': "{n} streak",

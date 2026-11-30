@@ -238,6 +238,38 @@ function RoundLine({ topic, n, total }) {
   );
 }
 
+// A best run is beaten only by a LONGER one: App.jsx saves nothing on a tie and
+// the finish says nothing, so a tie must not say "New best" (it did until
+// 30 Nov 2026). A player with no best run yet has nothing to beat.
+export const isNewBest = (streak, best) => best > 0 && streak > best;
+
+// Survival's line (survival-states-v3.png, "Yes, build it"). Left to right it is
+// always the run (the flame and its count, only once there is one), what the
+// game says (before a run, the rule) and the best run, with a dot between them.
+// What does not fit is hidden whole, and nothing else moves: the line is one
+// line high and wraps, so the best goes first and then the words. At a new best
+// it is the words that go first, so they and "New best" are packed to the LAST
+// line of a box of their own. A screen reader reads every part at any width.
+export function SurvivalLine({ streak, best = 0 }) {
+  const t = useT();
+  const says = t(streak === 0 ? "quiz.survRule" : streak === 1 ? "quiz.surv1" : streak < 5 ? "quiz.surv2" : streak < 10 ? "quiz.surv5" : "quiz.surv10");
+  const run = streak > 0 && <span className="gh-p qq-run"><Flame size={16} strokeWidth={2.4} aria-hidden="true" /><b>{streak}</b></span>;
+  const bestRun = best > 0 ? t("quiz.pb", { n: best }) : "";
+  if (isNewBest(streak, best)) return (
+    <div className="gh-sub">
+      {run}<span className="gh-p">{" · "}</span>
+      <span className="qq-last"><span className="gh-p">{`${says} · `}</span><span className="gh-p qq-new">{t("quiz.newPb")}</span></span>
+      <span className="sr-only">{bestRun}</span>
+    </div>
+  );
+  return (
+    <div className="gh-sub">
+      {run}<span className="gh-p">{run ? ` · ${says}` : says}</span>
+      {bestRun && <span className="gh-p">{` · ${bestRun}`}</span>}
+    </div>
+  );
+}
+
 export function QuizEngine({ questions, mode, diff, timerEnabled, timerSecondsOverride, soundEnabled, hintsEnabled, onComplete, onBack, survivalBest, onReport, quizLabel, onHowToPlay, dailyDay }) {
   const t = useT();
   const wide = useWide(); // which drawing; nothing else reads it
@@ -883,7 +915,7 @@ const CTA_INSET = (() => {
                 of "0 Survival Mode". The rule is what a first run needs. */}
             <strong className={streak === 0 ? "is-rule" : undefined}>{t(streak === 0 ? "quiz.survRule" : streak === 1 ? "quiz.surv1" : streak < 5 ? "quiz.surv2" : streak < 10 ? "quiz.surv5" : "quiz.surv10")}</strong>
             {survivalBest > 0 && <span style={{fontSize:11,color:"var(--t3)",marginLeft:6}}>{t("quiz.pb", { n: survivalBest })}</span>}
-            {streak > 0 && survivalBest > 0 && streak >= survivalBest && <span style={{fontSize:11,color:"var(--gold)",marginLeft:4,fontWeight:700}}>{t("quiz.newPb")}</span>}
+            {isNewBest(streak, survivalBest) && <span style={{fontSize:11,color:"var(--gold)",marginLeft:4,fontWeight:700}}>{t("quiz.newPb")}</span>}
           </div>
         </div>
       )}
@@ -1198,16 +1230,19 @@ const CTA_INSET = (() => {
     : PHONE_MODE[mode] ? { Icon: PHONE_MODE[mode].Icon, name: PHONE_MODE[mode].name(t) }
     : { Icon: null, name: quietTopic ? t("home.quiz.title") : chipLabel(t, q.cat) };
   const LeadIcon = lead.Icon;
-  // The rounds with the header every game has. Survival, Daily 7, club quizzes,
-  // Legends and Chaos still have the row of tile, steps and ring.
-  const shared = mode !== "survival" && mode !== "daily" && mode !== "legends" && mode !== "chaos" && q.cat !== "ClubQuiz";
+  // The rounds with the header every game has. Daily 7, club quizzes, Legends
+  // and Chaos still have the row of tile, steps and ring.
+  const survival = mode === "survival";
+  const shared = mode !== "daily" && mode !== "legends" && mode !== "chaos" && q.cat !== "ClubQuiz";
+  // Survival is endless, so its header has no count: its card keeps its line.
+  const cardLine = !shared || survival;
   const back = () => {
     if (idx === 0 && (!timed || !armed)) { onBack(); return; }
     setShowQuit(true);
   };
   // The steps say in words what their colours say: where you are and how many
   // are right (the running score that sat beside "1/10" before).
-  const steps = mode !== "survival" && (
+  const steps = !survival && (
     <div className={`qq-steps${shared ? " is-row" : ""}`} role="img" aria-label={t("quiz.stepsAria", { n: idx + 1, total, right: score })}>
       {Array.from({ length: total }, (_, i) => (
         <i key={i} className={i < marks.length ? (marks[i] ? "ok" : "no") : (i === marks.length && !answered ? "cur" : "")} />
@@ -1259,9 +1294,9 @@ const CTA_INSET = (() => {
         // keeps the ring's place all the way through, so nothing beside it moves.
         <>
           <div className="qq-top">
-            <GameHeader title={t("home.quiz.title")} onBack={back} backLabel={t("game.goBack")}
+            <GameHeader title={t(survival ? "home.mode.survival" : "home.quiz.title")} onBack={back} backLabel={t("game.goBack")}
               slot={<>{help}{roundTimed && <span className="qq-slot">{ring}</span>}</>}>
-              <RoundLine topic={chosen} n={idx + 1} total={total} />
+              {survival ? <SurvivalLine streak={streak} best={survivalBest} /> : <RoundLine topic={chosen} n={idx + 1} total={total} />}
             </GameHeader>
             {beat}
           </div>
@@ -1270,20 +1305,10 @@ const CTA_INSET = (() => {
       ) : (
         <div className="qq-hd">
           <button className="back-btn qq-tile" onClick={back} aria-label={t("game.goBack")}><ArrowLeft size={20} strokeWidth={2.2} aria-hidden="true" /></button>
-          {steps || <div className="qq-gap" />}
+          {steps}
           {help}
           {ring}
           {beat}
-        </div>
-      )}
-
-      {/* Survival's run and best, as before, on one quiet line under the row. */}
-      {mode === "survival" && (
-        <div className="qq-surv">
-          <span className="qq-surv-n"><Flame size={16} strokeWidth={2.4} aria-hidden="true" />{streak}</span>
-          <strong className={streak === 0 ? "is-rule" : undefined}>{t(streak === 0 ? "quiz.survRule" : streak === 1 ? "quiz.surv1" : streak < 5 ? "quiz.surv2" : streak < 10 ? "quiz.surv5" : "quiz.surv10")}</strong>
-          {survivalBest > 0 && <span className="qq-surv-pb">{t("quiz.pb", { n: survivalBest })}</span>}
-          {streak > 0 && survivalBest > 0 && streak >= survivalBest && <span className="qq-surv-new">{t("quiz.newPb")}</span>}
         </div>
       )}
 
@@ -1296,12 +1321,12 @@ const CTA_INSET = (() => {
           them, its mark and name and the count; then the question at 20/700 on
           1.42, the live screen's lighter type. */}
       <section key={idx} className={`qq-card q-fade${cardStyle ? " has-k" : ""}`} style={cardStyle}>
-        {!shared && <div className="qq-cat">
+        {cardLine && <div className="qq-cat">
           {flag
             ? <img className="qq-flag" src={`/${flag}`} width="26" height="18" decoding="async" alt="" aria-hidden="true" onError={(e) => { e.currentTarget.style.display = "none"; }} />
             : LeadIcon ? <span className="qq-lead" aria-hidden="true"><LeadIcon size={18} strokeWidth={2.1} /></span> : null}
           <span className="qq-cat-n">{lead.name}</span>
-          <span className="q-ctr qq-n">{mode === "survival" ? t("quiz.q", { n: idx + 1 }) : t("quiz.nOf", { n: idx + 1, total })}</span>
+          <span className="q-ctr qq-n">{survival ? t("quiz.q", { n: idx + 1 }) : t("quiz.nOf", { n: idx + 1, total })}</span>
         </div>}
         {/* noBreakScores: display only (keeps "6-1" on one line); q.q itself is untouched. */}
         <h2 className="qq-q">{noBreakScores(qv.q)}</h2>

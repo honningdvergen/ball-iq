@@ -20,6 +20,10 @@
 //     "Everything · 1 of 3"), "typed question, hints off", "managers category, local mode" and
 //     "unknown mode, no timer" (a mode with no name of its own has the count alone). Beside the
 //     line is the hidden copy of its widest state, which says which form of the count fits.
+//     SURVIVAL: two entries (70 byte-identical): "survival, no PB yet" and "survival, PB 12". Its
+//     run's bar (.qq-surv) is the header's line ("One miss ends the run", then "Best 12"; no
+//     flame and no 0 before a run), "PB: {n}" is "Best {n}" and "New PB" is "New best" (both
+//     keys, so the wide window's bar says them too). Its card keeps its first line.
 //     INTENDED CHANGE, 30 Nov 2026, later (the shared game header, app-pass/header/; Alex: "yeah
 //     corrected shared header"). Each game was replaced in its own commit, and only its entries:
 //     the new render was dumped with a temporary copy of this test, and a script that first
@@ -433,7 +437,7 @@ describe('English that only appears after a tap or is built from parts', () => {
     expect([t('quiz.next'), t('quiz.results'), t('quiz.leave'), t('quiz.leaveLost'), t('quiz.keepPlaying'), t('quiz.quit')])
       .toEqual(['Next →', 'Results →', 'Leave this quiz?', 'Your progress will be lost.', 'Keep playing', 'Quit']);
     expect(t('quiz.inARow', { n: 3 })).toBe('3 in a row');
-    expect([t('quiz.surv1'), t('quiz.surv2'), t('quiz.surv5'), t('quiz.surv10'), t('quiz.newPb')]).toEqual(['First one!', 'Keep going!', 'On fire!', 'Unstoppable!', 'New PB']);
+    expect([t('quiz.surv1'), t('quiz.surv2'), t('quiz.surv5'), t('quiz.surv10'), t('quiz.newPb')]).toEqual(['First one!', 'Keep going!', 'On fire!', 'Unstoppable!', 'New best']);
     expect([t('report.sending'), t('report.done')]).toEqual(['Sending…', '✓ Reported — thanks']);
   });
   it('Footle’s rich reveal line keeps its markup', () => {
@@ -514,7 +518,7 @@ describe('Spanish (biq_lang=es)', () => {
     // The header names what was chosen ("De todo"), not the question's topic ("Europa"), 30 Nov 2026.
     for (const s of ['>Quiz<', '>De todo · 1 de 3<', 'aria-label="Pregunta 1 de 3, 0 acertadas hasta ahora"', '>Quedan 20 segundos<', 'aria-label="Cómo se juega"', 'aria-label="Volver"']) expect(classic).toContain(s);
     const surv = unq(now['quiz: survival, PB 12']);
-    for (const s of ['>Un fallo y se acaba<', '>Récord: 12<', '>P 1<']) expect(surv).toContain(s);
+    for (const s of ['>Un fallo y se acaba<', '> · Récord 12<', '>A muerte<', '>P 1<', 'aria-label="Volver"']) expect(surv).toContain(s);
     // A club round's question names the club where a topic would be.
     expect(unq(now['quiz: speed, club label'])).toContain('<span class="qq-cat-n">Arsenal</span>');
     expect(unq(now['quiz: speed, club label'])).toContain('Quedan 10 segundos');

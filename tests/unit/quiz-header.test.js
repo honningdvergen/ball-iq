@@ -11,7 +11,7 @@ const React = (await import('react')).default;
 const { renderToStaticMarkup } = await import('react-dom/server');
 const { stubGlobals, bootLang } = await import('./i18n-games.harness.js');
 const { __resetI18nForTests } = await import('../../src/i18n/index.js');
-const { QuizEngine } = await import('../../src/screens/QuizEngine.jsx');
+const { QuizEngine, SurvivalLine, isNewBest } = await import('../../src/screens/QuizEngine.jsx');
 
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 const noop = () => {};
@@ -57,5 +57,39 @@ describe('the quiz under the shared header', () => {
     expect(css).toContain('.qq .qq-cat + .qq-q{margin-top:18px;}');
     expect(css).toMatch(/\.qq \.qq-q\{margin:0;/);
     expect(read('screens/LocalPlay.jsx')).toMatch(/<div className="qq-cat">[\s\S]*<\/div>\s*\{?[\s\S]{0,120}<h2 className="qq-q">/);
+  });
+});
+
+describe('Survival under the shared header', () => {
+  const line = (streak, best) => renderToStaticMarkup(React.createElement(SurvivalLine, { streak, best })).replace(/<svg.*?<\/svg>/g, '~');
+  const words = (h) => h.replace(/<span class="sr-only">.*?<\/span>/g, '').replace(/<[^>]*>/g, '');
+  it('a tie is not a new best: one below, equal, one above, and no best yet', () => {
+    expect([isNewBest(11, 12), isNewBest(12, 12), isNewBest(13, 12), isNewBest(1, 0), isNewBest(0, 0)]).toEqual([false, false, true, false, false]);
+    expect(isNewBest(3, undefined)).toBe(false);
+    expect(words(line(11, 12))).toBe('~11 · Unstoppable! · Best 12');
+    expect(words(line(12, 12))).toBe('~12 · Unstoppable! · Best 12');
+    expect(words(line(13, 12))).toBe('~13 · Unstoppable! · New best');
+    expect(words(line(1, 0))).toBe('~1 · First one!');
+  });
+  it('both copies use that rule, and it is the one the app saves by', () => {
+    const src = read('screens/QuizEngine.jsx');
+    expect(src).not.toMatch(/streak >= survivalBest/);
+    expect(src).toContain('{isNewBest(streak, survivalBest) && <span'); // the wide window's bar
+    expect(src).toContain('if (isNewBest(streak, best)) return (');
+    expect(read('App.jsx')).toMatch(/mode === "survival" && res\.score && res\.score > \(stats\.bestSurvival \|\| 0\)/);
+  });
+  it('before a run: the rule, then the best, with no flame and no 0', () => {
+    expect(line(0, 0)).toBe('<div class="gh-sub"><span class="gh-p">One miss ends the run</span></div>');
+    expect(words(line(0, 8))).toBe('One miss ends the run · Best 8');
+  });
+  it('at a new best a screen reader still reads the old best', () => {
+    expect(line(13, 12)).toContain('<span class="sr-only">Best 12</span>');
+  });
+  it('keeps the help tile and its card\'s own line; it has no steps and no clock', () => {
+    const html = engine({ mode: 'survival', onHowToPlay: noop, survivalBest: 12 });
+    expect(html).toContain('<div class="gh-name">Survival</div>');
+    expect(html).toContain('class="gh-tile" aria-label="How to play" title="How to play"');
+    expect(html).toMatch(/<div class="qq-cat">.*>Europe<\/span><span class="q-ctr qq-n">Q 1<\/span>/);
+    expect(html).not.toMatch(/qq-steps|qq-ring|qq-slot|qq-surv/);
   });
 });

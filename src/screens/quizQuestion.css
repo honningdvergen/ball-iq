@@ -27,6 +27,16 @@
 .qq .gh-sub{position:relative;}
 .quiz-wrap.qq .gh-sub .q-ctr{font:inherit;letter-spacing:0;color:inherit;font-variant-numeric:tabular-nums;}
 .qq .qq-sizer{position:absolute;left:0;top:0;width:max-content;white-space:pre;visibility:hidden;pointer-events:none;}
+/* Survival's line: the flame and its count, then the words, then the best run (SurvivalLine, in
+   QuizEngine.jsx, says which goes first when there is no room). */
+.qq .qq-run{display:inline-flex;align-items:center;gap:4px;}
+.qq .qq-run svg{display:block;flex:none;color:var(--gold);}
+.qq .qq-run b{font-weight:800;color:var(--t1);-webkit-text-fill-color:var(--t1);}
+.qq .qq-last{flex:1 1 0;min-width:0;display:flex;flex-wrap:wrap;align-content:flex-end;row-gap:12px;height:17px;overflow:hidden;}
+.qq .qq-new{font-weight:700;color:var(--gold);-webkit-text-fill-color:var(--gold);}
+/* Survival has no steps: its card stands where the drawing has it, 10 under a header that is now
+   4 lower. */
+.qq .qq-top ~ .qq-card{margin-top:10px;}
 /* The steps, a row of their own under that header: 14 below it, and the card 16 below them. The
    drawing has the header 4 higher and 20 here, so the card and the answers stand as drawn. */
 .qq .qq-steps.is-row{margin-top:14px;}
@@ -57,19 +67,9 @@
 .qq .qq-ring svg{position:absolute;inset:0;display:block;}
 .qq .qq-ring b{position:relative;font:700 13.5px/1 var(--font);color:#E4E6EC;font-variant-numeric:tabular-nums;}
 
-/* Survival's run and best: one quiet line under the row. */
-.qq .qq-surv{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-top:16px;font:600 13.5px/1.3 var(--font);color:var(--t2);}
-.qq .qq-surv-n{display:inline-flex;align-items:center;gap:5px;font:800 16px/1 var(--font);color:#fff;font-variant-numeric:tabular-nums;}
-.qq .qq-surv-n svg{color:var(--gold);}
-.qq .qq-surv strong{font-weight:700;color:var(--t1);}
-.qq .qq-surv strong.is-rule{font-weight:600;color:var(--t2);}
-.qq .qq-surv-pb{color:var(--t3);}
-.qq .qq-surv-new{color:var(--gold);font-weight:700;}
-
 /* The card: the topic's edge and a soft wash of its colour (lib/questionAccent.js
    sets --qq-k and --qq-kr). A category with no colour keeps the plain fill. */
 .qq .qq-card{position:relative;overflow:hidden;margin-top:20px;padding:22px 20px 26px 26px;border-radius:22px;background:var(--s1);}
-.qq .qq-surv ~ .qq-card{margin-top:14px;}
 .qq .qq-card.has-k{background:linear-gradient(110deg,rgba(var(--qq-kr),.20),rgba(var(--qq-kr),.05) 55%,rgba(var(--qq-kr),0) 80%),var(--s1);}
 .qq .qq-card.has-k::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--qq-k);}
 /* Its first line: the flag or icon and the topic, "1 of 10" at the right in grey. */

@@ -234,8 +234,8 @@ export default {
   'quiz.surv2': '¡Sigue así!',
   'quiz.surv5': '¡Estás que te sales!',
   'quiz.surv10': '¡Imparable!',
-  'quiz.pb': 'Récord: {n}',
-  'quiz.newPb': 'Nuevo récord',
+  'quiz.pb': 'Récord {n}', // 30 Nov 2026 (Survival's line). Not yet read by a native reviewer.
+  'quiz.newPb': 'Nuevo récord', // Not yet read by a native reviewer.
   'quiz.secsLeft': 'Quedan {n} segundos',
   'quiz.timesUp': '¡Tiempo!',
   'quiz.streak': 'Racha {n}',
