@@ -22,6 +22,12 @@
 // and a script that first proved it re-serialises the old file byte for byte rewrote each of the
 // eleven by one rule and matched the new render byte for byte: the pill has the class "rf-pill"
 // (dailyDone.css lays an invisible 44 over the 40).
+// INTENDED CHANGE, 30 Nov 2026 (the app's plain fixes, 5: one back arrow). 44 entries were replaced,
+// and only those: every entry that draws a back button. The new render was
+// dumped with a temporary copy of this test, 57 of 101 entries were byte-identical, and a script
+// that first proved it re-serialises the old file byte for byte rewrote each of them by one rule and
+// matched the new render byte for byte: the typed arrow between a button's tags is the shared icon
+// (components/BackArrow.jsx: lucide's arrow-left, 18, stroke 2.25, aria-hidden).
 // INTENDED CHANGE, 26 Nov 2026 (the History tab on a PHONE; Alex, on its drawing: "Yes, build it").
 // Six entries were replaced, and only those: the six "history: ..." entries. The new render was dumped
 // with a temporary copy of this test; 95 of 101 entries were byte-identical. For each of the six a

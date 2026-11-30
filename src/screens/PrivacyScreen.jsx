@@ -3,6 +3,7 @@ import React from "react";
 import { APP_NAME } from "../lib/scoring.js";
 import { privacyH2, privacyP, privacyLi } from "./privacyStyles.js";
 import { isNativeShell } from "../lib/inAppBrowser.js";
+import BackArrow from "../components/BackArrow.jsx";
 
 // ─── PRIVACY POLICY SCREEN ────────────────────────────────────────────────────
 // Full-screen in-app overlay. Content is hardcoded (no network fetch, no
@@ -66,7 +67,7 @@ export const PrivacyScreen = React.memo(function PrivacyScreen({ onClose }) {
             WebkitTapHighlightColor: "transparent",
             outline: "none",
           }}
-        >←</button>
+        ><BackArrow /></button>
         <div style={{fontSize: 17, fontWeight: 800, letterSpacing: "-0.3px"}}>Privacy Policy</div>
       </div>
       <div style={{maxWidth: 680, margin: "0 auto", padding: "28px 20px 80px", lineHeight: 1.7}}>

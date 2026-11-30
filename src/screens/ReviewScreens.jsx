@@ -11,6 +11,7 @@ import { useT, fmtLocale, fmtLocaleEnglish } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { useQuestionText } from "../i18n/questionText.js";
 import { rich } from "../i18n/rich.jsx";
+import BackArrow from "../components/BackArrow.jsx";
 
 export function Mini7Strip({ history, today }) {
   const t = useT();
@@ -87,7 +88,7 @@ export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, daily
   return (
     <div className="screen">
       <div className="page-hdr">
-        <button className="back-btn" onClick={onBack} aria-label={t("game.back")}>←</button>
+        <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>
         <div className="page-title">{t("rw.title")}</div>
       </div>
       <div className="settings-card" style={{padding:"22px 20px", textAlign:"center", marginBottom:18}}>

@@ -49,7 +49,7 @@ describe('the Daily 7 finish is the layout Footle has', () => {
   });
   it('the header: the back arrow, the game named ONCE with its day, "7 questions" under it, the streak chip on the right', async () => {
     const html = await render(5);
-    expect(html).toMatch(/<div class="dd-hd"><button type="button" class="back-btn" aria-label="Back to Home">←<\/button><div class="dd-hd-t"><div style="[^"]*"><span style="[^"]*">Daily 7<\/span><span style="[^"]*">(23 Nov|Nov 23)<\/span><\/div><div class="dd-hd-sub">7 questions<\/div><\/div><span class="dd-stk-slot"><span class="dd-stk" title="Day 1 of a daily streak"><svg[^>]*lucide-flame[^>]*>.*?<\/svg><span class="dd-stk-w">Day 1 streak<\/span><span class="dd-stk-n" aria-hidden="true">1<\/span><\/span><\/span><\/div>/);
+    expect(html).toMatch(/<div class="dd-hd"><button type="button" class="back-btn" aria-label="Back to Home"><svg[^>]*width="18"[^>]*stroke-width="2\.25"[^>]*lucide-arrow-left" aria-hidden="true">[\s\S]*?<\/svg><\/button><div class="dd-hd-t"><div style="[^"]*"><span style="[^"]*">Daily 7<\/span><span style="[^"]*">(23 Nov|Nov 23)<\/span><\/div><div class="dd-hd-sub">7 questions<\/div><\/div><span class="dd-stk-slot"><span class="dd-stk" title="Day 1 of a daily streak"><svg[^>]*lucide-flame[^>]*>.*?<\/svg><span class="dd-stk-w">Day 1 streak<\/span><span class="dd-stk-n" aria-hidden="true">1<\/span><\/span><\/span><\/div>/);
     // named once: the card under it has no top line
     expect(html).toContain('<section class="rc is-bare" aria-label="Daily 7: 5 out of 7">');
     expect(html).not.toContain('rc-eye');
@@ -212,7 +212,8 @@ describe('everything else keeps what it had', () => {
   it('another mode\'s results: the back arrow alone, no title or chip beside it, its own card with its top line', async () => {
     const R = await load();
     const html = phone(renderToStaticMarkup(el(R, { mode: 'classic', onHome() {}, onRetry() {}, onShare() {}, onPlayFootle() {}, onPlayDaily() {}, onReport() {}, result: { score: 7, total: 10, allAnswers: [] } })));
-    expect(html).toContain('<div class="dd-hd"><button type="button" class="back-btn" aria-label="Back to Home">←</button></div><section class="rc" ');
+    // 30 Nov 2026: the arrow is the shared icon (components/BackArrow.jsx), not a typed character.
+    expect(html).toMatch(/<div class="dd-hd"><button type="button" class="back-btn" aria-label="Back to Home"><svg[^>]*width="18"[^>]*stroke-width="2\.25"[^>]*lucide-arrow-left" aria-hidden="true">[\s\S]*?<\/svg><\/button><\/div><section class="rc" /);
     expect(html).not.toMatch(/dd-hd-t|dd-stk|is-bare|position:absolute;top:8px/);
     expect(html).toContain('<div class="rc-eye"><span>Quiz</span>');
   });

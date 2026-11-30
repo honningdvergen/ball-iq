@@ -66,6 +66,7 @@ import { trailPlayerForDate } from "../lib/scheduleRemote.js";
 import { t as tNow, useT } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { trailDetail } from "../lib/shareDetail.js";
+import BackArrow from "../components/BackArrow.jsx";
 
 function loadDay(ymd) {
   try {
@@ -375,7 +376,7 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
   if (!career.length) {
     return (
       <div className="screen" style={{ padding: 24, textAlign: "center" }}>
-        {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}>←</button>}
+        {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>}
         <div style={{ marginTop: 60, fontSize: 20, fontWeight: 800, color: "var(--t1)" }}>Transfer Trail</div>
         <div style={{ fontSize: 14, color: "var(--t2)", marginTop: 8 }}>{t("trail.soon")}</div>
       </div>
@@ -408,7 +409,7 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
       {/* `tt-head` (app.css): a step tighter on the smallest phones while the guesses
           left are beside the name. At 320 the name read "Transfer T…" (30 Nov 2026). */}
       <div className={done || embedded ? undefined : "tt-head"} style={{ display: "flex", alignItems: "center", gap: trailCard ? 12 : 10, padding: embedded ? "2px 4px 8px" : "8px 4px" }}>
-        {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}>←</button>}
+        {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>}
         {/* embedded: on the static page the H1 above already names the game,
             so the title row becomes one masthead line, like Footle's — the
             number and the state, nothing said twice. Before the finish that

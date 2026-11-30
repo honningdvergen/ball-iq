@@ -10,6 +10,7 @@ import { swatchEdge } from "../lib/colourMath.js";
 import { CLUB_ABBR, CLUB_LEAGUES, CLUB_LEAGUE_SECTIONS, CLUB_ORDER, CLUB_PACKS } from "../data/clubPacks.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { useT } from "../i18n/index.js";
+import BackArrow from "../components/BackArrow.jsx";
 
 // The words are t() since i18n step 7 (the cq.* keys). A section's heading is
 // cq.sec.<key> (CLUB_LEAGUE_SECTIONS: countries); club names stay as they are.
@@ -55,7 +56,7 @@ export function ClubQuizScreen({ onStart, onBack }) {
   return (
     <div className="screen">
       <div className="page-hdr">
-        <button className="back-btn" onClick={onBack} aria-label={t("game.goBack")}>←</button>
+        <button className="back-btn" onClick={onBack} aria-label={t("game.goBack")}><BackArrow /></button>
         <div className="page-title">{t("cq.title")}</div>
       </div>
       <p style={{fontSize:13,color:"var(--t2)",lineHeight:1.7,marginBottom:20}}>

@@ -30,6 +30,7 @@ import { StreakChip } from '../components/StreakChip.jsx';
 import { t, useT, fmtLocaleEnglish } from '../i18n/index.js';
 import '../i18n/en.js'; // the full English table: not on Home's eager path
 import { rich } from '../i18n/rich.jsx';
+import BackArrow from '../components/BackArrow.jsx';
 import './footle.css';
 
 // Per-tile flip duration; the reveal waits for the whole row to turn.
@@ -630,7 +631,7 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
           height budget pays for: has-inapp -> --wd-inapp-h in footle.css. */}
       <InAppStrip src={inApp.src} onDismiss={inApp.dismiss} />
       <div className={`wd-header${over ? " is-over" : ""}`}>
-        {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}>←</button>}
+        {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>}
         <div className="wd-header-text">
           {/* The shared title, with the number beside the name as Home writes
               it (13 Oct 2026). The header's height is the back button's 44px

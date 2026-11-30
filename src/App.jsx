@@ -218,6 +218,7 @@ import { IS_NATIVE } from './lib/platform.js';
 import { playSound, haptic } from './lib/feedback.js';
 import { loopEvent, isSyntheticTraffic } from './lib/funnel.js';
 import { Confetti } from './components/Confetti.jsx';
+import BackArrow from "./components/BackArrow.jsx";
 perfMark('module-load: App.jsx parsed');
 
 export const TIMINGS = {
@@ -1271,7 +1272,7 @@ function HotStreakEngine({ questions, onComplete, onBack, onHowToPlay, rulesOpen
         {timeLeft === 30 || timeLeft === 10 || timeLeft === 5 ? t("quiz.secsLeft", { n: timeLeft }) : timeLeft === 0 ? t("quiz.timesUp") : ""}
       </div>
       <div className="q-top">
-        <button className="back-btn" onClick={() => { clearInterval(timerRef.current); onBack(); }} aria-label={t("game.goBack")}>←</button>
+        <button className="back-btn" onClick={() => { clearInterval(timerRef.current); onBack(); }} aria-label={t("game.goBack")}><BackArrow /></button>
         <div className="prog-wrap"><div className="prog-bar" style={{width:`${pct}%`, background:barColor, transition:'width 1s linear'}} /></div>
         {picked && !picked.correct && <span className="hs-miss" aria-hidden="true">&minus;{HOT_STREAK_MISS_S}s</span>}
         <span className="q-ctr" style={{color: timeLeft <= 10 ? 'var(--red)' : 'var(--t2)', fontWeight: timeLeft <= 10 ? 800 : 500}}>{timeLeft}s</span>
@@ -1450,7 +1451,7 @@ function TrueFalseEngine({ questions, onComplete, onBack, onHowToPlay }) {
   return (
     <div className="quiz-wrap" onClick={onHoldTap}>
       <div className="q-top">
-        <button className="back-btn" onClick={onBack} aria-label={t("game.goBack")}>←</button>
+        <button className="back-btn" onClick={onBack} aria-label={t("game.goBack")}><BackArrow /></button>
         <div className="prog-wrap"><div className="prog-bar" style={{width:`${((idx + (picked?1:0)) / total) * 100}%`}} /></div>
         <span className="q-ctr">{idx + 1}/{total}</span>
         {onHowToPlay && <button className="icon-btn" onClick={onHowToPlay} aria-label={t("game.howTo")} title={t("game.howTo")}>?</button>}
@@ -2290,7 +2291,7 @@ const HelpScreen = React.memo(function HelpScreen({ onClose }) {
             WebkitTapHighlightColor: "transparent",
             outline: "none",
           }}
-        >←</button>
+        ><BackArrow /></button>
         <div style={{fontSize: 17, fontWeight: 800, letterSpacing: "-0.3px"}}>{tl("faq.title")}</div>
       </div>
       <div style={{maxWidth: 680, margin: "0 auto", padding: "28px 20px 80px", lineHeight: 1.7}}>
@@ -2365,7 +2366,7 @@ const KnownIssuesScreen = React.memo(function KnownIssuesScreen({ onClose }) {
             WebkitTapHighlightColor: "transparent",
             outline: "none",
           }}
-        >←</button>
+        ><BackArrow /></button>
         <div style={{fontSize: 17, fontWeight: 800, letterSpacing: "-0.3px"}}>{tl("ki.title")}</div>
       </div>
       <div style={{maxWidth: 680, margin: "0 auto", padding: "28px 20px 80px", lineHeight: 1.7}}>

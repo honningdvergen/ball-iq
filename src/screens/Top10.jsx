@@ -48,6 +48,7 @@ import { t as tNow, useT } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import "./top10.css";
 import { top10Detail } from "../lib/shareDetail.js";
+import BackArrow from "../components/BackArrow.jsx";
 
 const PLACEHOLDER = { player: "game.typePlayer", club: "top10.typeClub", nation: "top10.typeNation" };
 const SKIN = { "--t10": MODE_ACCENT.top10, "--t10-rgb": MODE_RGB.top10 };
@@ -110,7 +111,7 @@ function Head({ number, sub, onBack, embedded, chip = null }) {
   const t = useT();
   return (
     <div className={`t10-head${embedded ? " is-embedded" : ""}${chip ? " is-over" : ""}`}>
-      {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}>←</button>}
+      {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>}
       {embedded ? (
         <div className="t10-mast">
           {number > 0 && <><b>Top 10 #{number}</b>{" · "}</>}{sub}
@@ -194,7 +195,7 @@ export default function Top10({ date = new Date(), listId, onBack, onReport, onM
   if (!list) {
     return (
       <div className="screen t10" style={{ ...SKIN, padding: 24, textAlign: "center" }}>
-        {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}>←</button>}
+        {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>}
         <div style={{ marginTop: 60, fontSize: 20, fontWeight: 800, color: "var(--t1)" }}>Top 10</div>
         <div style={{ fontSize: 14, color: "var(--t2)", marginTop: 8 }}>
           {t(failed ? "top10.loadFail" : "top10.soon")}

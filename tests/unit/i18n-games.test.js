@@ -34,6 +34,12 @@
 //     were byte-identical, and a script that first proved it re-serialises the old file byte for
 //     byte rewrote each of the five by one rule and matched the new render byte for byte: the two
 //     labels are 11px in place of 10.5px.
+//     INTENDED CHANGE, 30 Nov 2026 (the app's plain fixes, 5: one back arrow). 34 entries were replaced,
+//     and only those: every "footle: ...", "trail: ..." and "top10: ..." entry that draws its back button. The new render was
+//     dumped with a temporary copy of this test, 38 of 72 entries were byte-identical, and a script
+//     that first proved it re-serialises the old file byte for byte rewrote each of them by one rule and
+//     matched the new render byte for byte: the typed arrow between a button's tags is the shared icon
+//     (components/BackArrow.jsx: lucide's arrow-left, 18, stroke 2.25, aria-hidden).
 //     INTENDED CHANGE, 30 Nov 2026 (boiling is orange-red on Mystery Player's guess rows;
 //     ball-iq-audit 2026-11-30/boiling/boiling-1.png, the right phone). One entry was replaced,
 //     and only that one: "mystery: archive, two guesses", the only one with a boiling row. The new

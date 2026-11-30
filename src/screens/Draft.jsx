@@ -38,6 +38,7 @@ import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { t as tNow, useT } from "../i18n/index.js";
 import { rich } from "../i18n/rich.jsx";
 import { ordinalText } from "../i18n/names.js";
+import BackArrow from "../components/BackArrow.jsx";
 
 const SKIN = { "--dr": MODE_ACCENT.draft, "--dr-rgb": MODE_RGB.draft };
 // The screen's words are t() (i18n step 7): the dr.* keys. A position's line
@@ -137,7 +138,7 @@ export default function Draft({ date, onBack, services }) {
   if (!D) {
     return (
       <div className="screen dr" style={{ ...SKIN, padding: 24, textAlign: "center" }} aria-busy={!failed}>
-        {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}>←</button>}
+        {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>}
         <div style={{ marginTop: 60, fontSize: 20, fontWeight: 800, color: "var(--t1)" }}>Draft</div>
         <div style={{ fontSize: 14, color: "var(--t2)", marginTop: 8 }}>
           {failed ? t("dr.loadFail") : t("dr.loading")}
@@ -336,7 +337,7 @@ function Head({ no, sub, onBack, right, info, onInfo }) {
   const t = useT();
   return (
     <div className="dr-head">
-      {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}>←</button>}
+      {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>}
       <div style={{ flex: 1, minWidth: 0 }}>
         <GameTitle no={no} className="dr-head-title">Draft</GameTitle>
         <div className="dr-head-sub">{sub}</div>

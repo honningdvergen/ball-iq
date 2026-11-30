@@ -23,6 +23,7 @@ import { dailyTierBand, scoreTaglineBand } from "../lib/resultsCopy.js";
 import { useT, fmtLocale } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { rich } from "../i18n/rich.jsx";
+import BackArrow from "../components/BackArrow.jsx";
 
 // TomorrowTeaser (the Daily-7-only return moment) retired 2026-09-06: the
 // return loop is one component for all four dailies — components/DailyDone.jsx.
@@ -296,7 +297,7 @@ export function Results({ result, mode, onHome, onRetry, onShare, onPlayFootle, 
           names the game on its own top line). */}
       {cardFinish ? (
         <div className="dd-hd">
-          <button type="button" className="back-btn" onClick={onHome} aria-label={t("quiz.backHome")}>←</button>
+          <button type="button" className="back-btn" onClick={onHome} aria-label={t("quiz.backHome")}><BackArrow /></button>
           <div className="dd-hd-t">
             <GameTitle tag={dailyCard.tag}>Daily 7</GameTitle>
             {/* "7 questions": the list row's line for this game, without its minutes. */}
@@ -308,7 +309,7 @@ export function Results({ result, mode, onHome, onRetry, onShare, onPlayFootle, 
         /* Every other mode: the back arrow alone, in the same row and at the
            same size, so the card starts where the Daily 7's does. */
         <div className="dd-hd">
-          <button type="button" className="back-btn" onClick={onHome} aria-label={t("quiz.backHome")}>←</button>
+          <button type="button" className="back-btn" onClick={onHome} aria-label={t("quiz.backHome")}><BackArrow /></button>
         </div>
       )}
 

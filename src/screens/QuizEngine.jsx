@@ -22,6 +22,7 @@ import { useT } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { useLiveQuestion } from "../i18n/questionText.js";
 import { rich } from "../i18n/rich.jsx";
+import BackArrow from "../components/BackArrow.jsx";
 
 // A category's chip label: App.jsx's catLabel (the cat.* keys, else CAT_LABELS).
 export { catLabel };
@@ -821,7 +822,7 @@ const CTA_INSET = (() => {
         <button className="back-btn" onClick={() => {
           if (idx === 0 && (!timed || !armed)) { onBack(); return; }
           setShowQuit(true);
-        }} aria-label={t("game.goBack")}>←</button>
+        }} aria-label={t("game.goBack")}><BackArrow /></button>
         {mode === "survival" ? (
           <div style={{flex:1}} />
         ) : (

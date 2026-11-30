@@ -4,6 +4,7 @@ import { CLUB_PACK_TO_QB, CLUB_PACKS, CLUB_ABBR } from "../data/clubPacks.js";
 import { swatchEdge } from "../lib/colourMath.js";
 import "../i18n/en.js";
 import { t as tNow, useT } from "../i18n/index.js";
+import BackArrow from "./BackArrow.jsx";
 
 // Moved out of App.jsx on 2026-10-16 with the club tables (see
 // src/data/clubPacks.js): both readers, the online lobby and local setup,
@@ -96,7 +97,7 @@ export function TopicPickerSheet({ value, onDone, onClose }) {
   return (
     <div style={{position:"fixed",inset:0,zIndex:999,background:"var(--bg)",display:"flex",flexDirection:"column"}}>
       <div style={{padding:"calc(14px + env(safe-area-inset-top, 0px)) 20px 0",display:"flex",alignItems:"center",gap:12}}>
-        <button onClick={onClose} aria-label={t("game.back")} style={{width:38,height:38,borderRadius:12,background:"var(--s1)",border:"1px solid var(--border)",color:"var(--t1)",fontSize:16,cursor:"pointer",fontFamily:"inherit"}}>←</button>
+        <button onClick={onClose} aria-label={t("game.back")} style={{width:38,height:38,borderRadius:12,background:"var(--s1)",border:"1px solid var(--border)",color:"var(--t1)",fontSize:16,cursor:"pointer",fontFamily:"inherit",padding:0,display:"grid",placeItems:"center"}}><BackArrow /></button>
         <span style={{fontSize:24,fontWeight:800,letterSpacing:"-0.02em",color:"var(--t1)"}}>{t("tp.title")}</span>
       </div>
       <div style={{flex:1,overflowY:"auto",WebkitOverflowScrolling:"touch",padding:"0 20px 20px"}}>

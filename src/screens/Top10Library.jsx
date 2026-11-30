@@ -18,6 +18,7 @@ import { swatchEdge } from "../lib/colourMath.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { t, useT, getLang, fmtLocale } from "../i18n/index.js";
 import { rich } from "../i18n/rich.jsx";
+import BackArrow from "../components/BackArrow.jsx";
 
 // The words are t() since i18n step 7 (the tl.* keys). The lists themselves
 // (titles, notes) are the game's data, like the question bank's English.
@@ -156,7 +157,7 @@ export default function Top10Library({ onBack, onPlay, clubInfo }) {
   return (
     <div ref={rootRef} className="t10 t10lib" style={SKIN}>
       <div className="t10-head">
-        {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}>←</button>}
+        {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>}
         <div style={{ flex: 1, minWidth: 0 }}>
           <GameTitle no={0} className="t10-head-title">{t("tl.title")}</GameTitle>
           <div className="t10-head-sub">{t("tl.sub")}</div>

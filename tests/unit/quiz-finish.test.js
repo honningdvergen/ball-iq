@@ -50,7 +50,7 @@ const render = async (extra, store) => phone(renderToStaticMarkup(el(await load(
 describe('the score is on the result card', () => {
   it('the card names the game once: "Quiz" on its top line, with the site; the back arrow above it stands alone', async () => {
     const html = await render();
-    expect(html).toMatch(/<div class="rd-mobile"><div class="dd-hd"><button type="button" class="back-btn" aria-label="Back to Home">←<\/button><\/div><section class="rc" aria-label="Quiz: 7 out of 10"><div class="rc-eye"><span>Quiz<\/span><span class="rc-site">balliq\.app<\/span><\/div>/);
+    expect(html).toMatch(/<div class="rd-mobile"><div class="dd-hd"><button type="button" class="back-btn" aria-label="Back to Home"><svg[^>]*width="18"[^>]*stroke-width="2\.25"[^>]*lucide-arrow-left" aria-hidden="true">[\s\S]*?<\/svg><\/button><\/div><section class="rc" aria-label="Quiz: 7 out of 10"><div class="rc-eye"><span>Quiz<\/span><span class="rc-site">balliq\.app<\/span><\/div>/);
     // no second title beside the arrow, and none of the old header
     expect(html).not.toMatch(/dd-hd-t|dd-stk|ds-eyebrow|Final score|position:absolute;top:8px/);
     expect((html.match(/class="rc"/g) || []).length).toBe(1);

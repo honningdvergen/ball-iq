@@ -158,6 +158,7 @@ import { loopEvent } from '../lib/funnel.js';
 // light under it, is how a badge is set into a surface.
 const avatarFrame = (accent) => ({ border: "3px solid rgba(6,8,14,0.78)", boxShadow: `0 0 0 1.5px ${accent}, 0 12px 26px -12px ${accent}` });
 import BallIqCardFace from '../components/BallIqCardFace.jsx';
+import BackArrow from "../components/BackArrow.jsx";
 export { ProfilePic };
 
 // The one row a player who is not signed in gets under their card: today's
@@ -947,7 +948,7 @@ function FriendProfileScreenImpl({ friendId, onBack, onChallenge, onToast }) {
     return (
       <div className="screen">
         <div className="page-hdr">
-          <button className="back-btn" onClick={onBack} aria-label={t("game.back")}>←</button>
+          <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>
           <div className="page-title">{t("pf.loading")}</div>
         </div>
         <div style={{padding:"40px 20px",color:"var(--t3)",textAlign:"center"}}>{t("pf.loadingProfile")}</div>
@@ -958,7 +959,7 @@ function FriendProfileScreenImpl({ friendId, onBack, onChallenge, onToast }) {
     return (
       <div className="screen">
         <div className="page-hdr">
-          <button className="back-btn" onClick={onBack} aria-label={t("game.back")}>←</button>
+          <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>
           <div className="page-title">{t("tab.profile")}</div>
         </div>
         <div style={{padding:"40px 20px",color:"var(--t3)",textAlign:"center"}}>{t("pf.loadProfileFail")}</div>
@@ -995,7 +996,7 @@ function FriendProfileScreenImpl({ friendId, onBack, onChallenge, onToast }) {
   return (
     <div className="screen">
       <div className="page-hdr" style={{position:"relative"}}>
-        <button className="back-btn" onClick={onBack} aria-label={t("game.back")}>←</button>
+        <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>
         {/* The name lives on the card, at 20px, right under the rating. Repeating
             it in the header put it on screen twice within 200px — Alex: "it is
             enough to have the username on the card and not above the card".
@@ -1308,7 +1309,7 @@ function BlockedUsersScreenImpl({ onBack, onToast }) {
   return (
     <div className="screen">
       <div className="page-hdr">
-        <button className="back-btn" onClick={onBack} aria-label={t("game.back")}>←</button>
+        <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>
         <div className="page-title">{t("st.blocked")}</div>
       </div>
       {rows === null ? (

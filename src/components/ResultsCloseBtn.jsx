@@ -5,6 +5,7 @@
 // from the other corner). 44×44px. All result screens use this.
 import { useT } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
+import BackArrow from "./BackArrow.jsx";
 
 export function ResultsCloseBtn({ onClose }) {
   const t = useT();
@@ -32,7 +33,7 @@ export function ResultsCloseBtn({ onClose }) {
         zIndex: 10,
       }}
     >
-      ←
+      <BackArrow />
     </button>
   );
 }

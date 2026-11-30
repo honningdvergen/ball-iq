@@ -14,6 +14,7 @@ import { useEffect, useMemo, useState, useCallback, useRef } from 'react';
 import { supabase } from './supabase.js';
 import { useAuth } from './useAuth.jsx';
 import { loadQuestions } from './questions-loader.js';
+import BackArrow from "./components/BackArrow.jsx";
 
 // V1.1 lazy-load: REVIEW_POOL is now built inside the load effect after
 // loadQuestions() resolves, instead of at module evaluation. Importing
@@ -413,7 +414,7 @@ function Frame({ onBack, children }) {
   return (
     <div className="screen">
       <div className="page-hdr">
-        <button className="back-btn" onClick={onBack} aria-label="Go back">←</button>
+        <button className="back-btn" onClick={onBack} aria-label="Go back"><BackArrow /></button>
         <div className="page-title">Review</div>
       </div>
       {children}

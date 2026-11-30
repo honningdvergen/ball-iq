@@ -9,6 +9,7 @@ import { clubColour, clubAbbr, packColourMap, tint, lift, onColour, crestPaint }
 import { Lightbulb } from "lucide-react";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { t, useT } from "../i18n/index.js";
+import BackArrow from "../components/BackArrow.jsx";
 // The words are t() since i18n step 7 (the sg.* keys); league, club and
 // stadium names stay as they are.
 
@@ -106,7 +107,7 @@ export default function StadiumGame({ onExit, shareCard }) {
     return (
       <div style={{ minHeight: "100dvh", padding: "16px 0 32px", maxWidth: 560, margin: "0 auto" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 10 }}>
-          <button className="back-btn" onClick={onExit} aria-label={t("game.back")}>←</button>
+          <button className="back-btn" onClick={onExit} aria-label={t("game.back")}><BackArrow /></button>
           <div style={{ flex: 1, minWidth: 0 }}>
             <div style={{ fontSize: 20, fontWeight: 900, letterSpacing: "-0.4px", color: "var(--text)" }}>{t("sg.title")}</div>
             <div style={{ fontSize: 12.5, color: "var(--t2)" }}>{t("sg.pick")}</div>
@@ -313,7 +314,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
   return (
     <div style={{ minHeight: "100dvh", padding: "16px 0 32px", paddingBottom: 32 + kbInset, maxWidth: 560, margin: "0 auto" }}>
       <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 4 }}>
-        <button className="back-btn" onClick={onExit} aria-label={t("game.back")}>←</button>
+        <button className="back-btn" onClick={onExit} aria-label={t("game.back")}><BackArrow /></button>
         <div style={{ flex: 1, minWidth: 0 }}>
           <div style={{ fontSize: 20, fontWeight: 900, letterSpacing: "-0.4px", color: "var(--text)" }}>{t("sg.title")}</div>
           <div style={{ fontSize: 12.5, color: "var(--t2)" }}>{league.name} · {league.season}</div>

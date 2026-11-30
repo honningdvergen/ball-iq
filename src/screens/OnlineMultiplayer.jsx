@@ -24,6 +24,7 @@ import { Dices, Flag, Gamepad2, Link2, Pencil, Skull, Target, Zap } from 'lucide
 import '../i18n/en.js'; // the full English table: not on Home's eager path
 import { t as tNow, useT, getLang } from '../i18n/index.js';
 import { rich } from '../i18n/rich.jsx';
+import BackArrow from "../components/BackArrow.jsx";
 
 // ── Online multiplayer (Stage 1) — extracted from App.jsx and lazy-loaded so
 // this ~1,700-line subtree stays out of the first-paint bundle. The logic is
@@ -189,7 +190,7 @@ function OnlineEntry({ onBack, onLobbyEnter, defaultName, defaultAvatar, autoJoi
   return (
     <div className="screen">
       <div className="page-hdr">
-        <button className="back-btn" onClick={onBack} aria-label={tNow("game.back")}>←</button>
+        <button className="back-btn" onClick={onBack} aria-label={tNow("game.back")}><BackArrow /></button>
         <div className="page-title">{tNow("mp.title")}</div>
       </div>
       <div style={{ maxWidth: 360, margin: "0 auto", padding: "0 4px", minHeight: "66vh", display: "flex", flexDirection: "column", justifyContent: "center" }}>
@@ -630,7 +631,7 @@ function LobbyView({ room, players, isHost, isMe, onCopy, onShareInvite, onStart
   return (
     <div className="screen">
       <div className="page-hdr" style={{ position: "relative" }}>
-        <button className="back-btn" onClick={onLeave} aria-label={tNow("mp.leaveRoomAria")}>←</button>
+        <button className="back-btn" onClick={onLeave} aria-label={tNow("mp.leaveRoomAria")}><BackArrow /></button>
         <div className="page-title">{tNow("mp.lobby")}</div>
         {showReconnecting && (
           <div style={{ position: "absolute", right: 16, top: 18, fontSize: 11, color: "var(--t3)" }}>
@@ -994,7 +995,7 @@ function LobbyError({ error, kind, onExit, onRetry, onPlayDaily }) {
   return (
     <div className="screen">
       <div className="page-hdr">
-        <button className="back-btn" onClick={onExit} aria-label={tNow("game.back")}>←</button>
+        <button className="back-btn" onClick={onExit} aria-label={tNow("game.back")}><BackArrow /></button>
         <div className="page-title">{tNow("mp.lobby")}</div>
       </div>
       <div style={{ padding: "40px 20px", textAlign: "center", maxWidth: 360, margin: "0 auto" }}>
@@ -2576,7 +2577,7 @@ function MultiplayerGameplay({ room, players, myPlayer, isHost, actions, onExit 
     return (
       <div className="screen">
         <div className="page-hdr">
-          <button className="back-btn" onClick={handleLeave} aria-label={tNow("lg.leaveYes")}>←</button>
+          <button className="back-btn" onClick={handleLeave} aria-label={tNow("lg.leaveYes")}><BackArrow /></button>
           <div className="page-title">{tNow("mp.game")}</div>
         </div>
         <div style={{ padding: 40, textAlign: "center", color: "var(--t2)" }}>
@@ -2616,7 +2617,7 @@ function MultiplayerGameplay({ room, players, myPlayer, isHost, actions, onExit 
   return (
     <div className="screen">
       <div className="page-hdr">
-        <button className="back-btn" onClick={handleLeave} aria-label={tNow("mp.leaveGame")}>←</button>
+        <button className="back-btn" onClick={handleLeave} aria-label={tNow("mp.leaveGame")}><BackArrow /></button>
         <div className="page-title">
           {tNow("mp.qOf", { n: currentQuestionIdx + 1, total: room.questions.length })}
         </div>

@@ -18,6 +18,7 @@ import { loopEvent } from "../lib/funnel.js";
 import { I18N_LIVE, LANGS, LANG_NAMES, setLang, useLang, useT } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { rich } from "../i18n/rich.jsx";
+import BackArrow from "../components/BackArrow.jsx";
 
 export function SettingsToggle({ val, onChange, label, disabled }) {
   return (
@@ -176,7 +177,7 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
   return (
     <div className="screen settings-screen" style={{background:"var(--bg)"}}>
       <div className="page-hdr">
-        <button className="back-btn" onClick={onBack} aria-label={t("game.goBack")}>←</button>
+        <button className="back-btn" onClick={onBack} aria-label={t("game.goBack")}><BackArrow /></button>
         <div className="page-title">{t("nav.settings")}</div>
       </div>
 
