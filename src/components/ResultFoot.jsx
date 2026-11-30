@@ -2,7 +2,6 @@ import { Flag } from "lucide-react";
 import ReportButton from "./ReportButton.jsx";
 import { t, useT } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
-import "./dailyDone.css"; // .rf-pill (the static pages load it too, through DailyDone)
 
 /**
  * The foot of a finished daily: the way to tell us it is wrong, then the way out.
@@ -35,6 +34,9 @@ const HOME = {
 // Daily 7 finishes, 24 Nov 2026; Alex chose it over the outlined bar and over a
 // bare link). 40 tall, the inset surface, no outline. A host asks with `pill`.
 // 44 to the thumb: .rf-pill (dailyDone.css) lays an invisible box over it.
+// ⚠️ That file is not imported here: every screen with the pill has it already
+// (DailyDone, StreakChip), and an import here put resultCard.css after it in
+// the built stylesheet they share, where it was before it (30 Nov 2026).
 const PILL = {
   height: 40, padding: "0 22px", borderRadius: 999, border: 0, background: "var(--s2)",
   color: "var(--t1)", WebkitTextFillColor: "var(--t1)", fontWeight: 700, fontSize: 14, lineHeight: 1, fontFamily: "inherit", cursor: "pointer",
