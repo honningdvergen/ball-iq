@@ -2509,7 +2509,7 @@ export default registerEnglish({
   'bp.timesHighShort': '{x} times high',
   'bp.overLowShort': 'Over {x} times low',
   'bp.overHighShort': 'Over {x} times high',
-  // Ballpark's end card in the house shape (29 Nov 2026): its title for every count, the day against everyone else's (with bp.crowd.oneWon and bp.crowd.count), the review's heading.
+  // Ballpark's end card in the house shape (29 Nov 2026): its title (at 0/3 it is bp.dayNone), the day against everyone else's (with bp.crowd.oneWon and bp.crowd.count), the review's heading.
   'bp.dayTitle': 'In the ballpark',
   'bp.dayCrowd.first': 'You are the first to finish today.',
   'bp.dayCrowd.oneLost': 'The one other player was at least as close.',
@@ -2528,4 +2528,6 @@ export default registerEnglish({
   'qz.noClub': 'No club called “{q}”',
   'qz.allClubs': 'All {n} clubs',
   'qz.clubSum': '10 questions',
+  // Ballpark's end card on a day with none right (30 Nov 2026, screens/Ballpark.jsx).
+  'bp.dayNone': 'None in the ballpark',
 });

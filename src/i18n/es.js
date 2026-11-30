@@ -2405,4 +2405,6 @@ export default {
   'qz.noClub': 'No hay ningún club llamado “{q}”',
   'qz.allClubs': 'Los {n} clubes',
   'qz.clubSum': 'Diez preguntas',
+  // Ballpark: un día sin ningún acierto (30 Nov 2026). Not yet read by a native reviewer.
+  'bp.dayNone': 'Ninguno en la zona',
 };

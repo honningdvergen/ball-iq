@@ -258,7 +258,7 @@ describe('the end of a day and its words', () => {
     const src = code('src/screens/Ballpark.jsx');
     expect(src).toContain('import "../components/resultCard.css";');
     expect(src).toContain('<span className="rc-num" aria-hidden="true"><b>{count}</b><span>/{BALLPARK_PER_DAY}</span></span>');
-    expect(src).toContain('<h1 className="rc-v bp-total"><span className="sr-only">{count}/{BALLPARK_PER_DAY} </span>{t("bp.dayTitle")}</h1>');
+    expect(src).toContain('<h1 className="rc-v bp-total"><span className="sr-only">{count}/{BALLPARK_PER_DAY} </span>{t(count === 0 ? "bp.dayNone" : "bp.dayTitle")}</h1>');
     expect(src).toContain('{lineText ? <p className="bp-day-line">{lineText}</p> : null}');
     expect(src).toContain('<button type="button" className="rc-act bp-share" onClick={share}>');
     expect(src).toContain('t("dd.shareMine")');
@@ -272,6 +272,9 @@ describe('the end of a day and its words', () => {
     expect(css).toContain('.bp-day-line{margin:0;font-size:14px;line-height:1.3;font-weight:600;color:rgba(255,255,255,0.74)');
     expect(css).toContain('.bp-card .bp-share{margin-top:22px;}');
     expect(en['bp.dayTitle']).toBe('In the ballpark');
+    // 30 Nov 2026: a day with none right says so; 1, 2 and 3 keep the title above.
+    expect(en['bp.dayNone']).toBe('None in the ballpark');
+    expect(es['bp.dayNone']).toBe('Ninguno en la zona');
     expect(en['bp.review']).toBe('The three numbers');
   });
   it('the new words, in English (and Home\'s in its eager table) and in Spanish marked for review', () => {

@@ -347,9 +347,10 @@ function Reveal({ q, guess, last, onNext }) {
 // sentence that repeated the score left the card. Then the three guesses on
 // the track, and the share button INSIDE the card in the dailies' quiet style:
 // on this screen the one loud thing is the Today list's first Play.
-// The title is "In the ballpark" for every count, 0/3 included: it is the
-// unit of the count (HQ, where the drawing is silent). No day line: the title
-// stands alone, centred against the number, and nothing holds its place.
+// The title is "In the ballpark" at 1, 2 and 3: it is the unit of the count.
+// With none right it is "None in the ballpark" (30 Nov 2026; Alex, "Yes, all
+// four"). No day line: the title stands alone, centred against the number,
+// and nothing holds its place.
 function DayCard({ slot, questions, guesses, track, forced = false }) {
   const locale = fmtLocale();
   const count = ballparkCount(guesses, questions);
@@ -382,10 +383,10 @@ function DayCard({ slot, questions, guesses, track, forced = false }) {
   return (
     <div className="bp-card is-score">
       <div className="rc-hero bp-hero">
-        {/* Read out once, by the heading ("3/3 In the ballpark"). */}
+        {/* Read out once, by the heading ("3/3 In the ballpark", "0/3 None in the ballpark"). */}
         <span className="rc-num" aria-hidden="true"><b>{count}</b><span>/{BALLPARK_PER_DAY}</span></span>
         <div className="rc-say bp-say">
-          <h1 className="rc-v bp-total"><span className="sr-only">{count}/{BALLPARK_PER_DAY} </span>{t("bp.dayTitle")}</h1>
+          <h1 className="rc-v bp-total"><span className="sr-only">{count}/{BALLPARK_PER_DAY} </span>{t(count === 0 ? "bp.dayNone" : "bp.dayTitle")}</h1>
           {lineText ? <p className="bp-day-line">{lineText}</p> : null}
         </div>
       </div>

@@ -1165,4 +1165,6 @@ export const STEP7_EN = {
   'qz.noClub': 'No club called “{q}”',
   'qz.allClubs': 'All {n} clubs',
   'qz.clubSum': '10 questions',
+  // Ballpark's end card on a day with none right (30 Nov 2026).
+  'bp.dayNone': 'None in the ballpark',
 };
