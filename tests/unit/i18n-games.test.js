@@ -8,6 +8,13 @@
 //     markup the same scenarios produced on main before step 3 (d5d4cbc7). Do
 //     not regenerate the golden to make this pass: a diff here IS an English
 //     regression.
+//     INTENDED CHANGE, 30 Nov 2026 (boiling is orange-red on Mystery Player's guess rows;
+//     ball-iq-audit 2026-11-30/boiling/boiling-1.png, the right phone). One entry was replaced,
+//     and only that one: "mystery: archive, two guesses", the only one with a boiling row. The new
+//     render was dumped with a temporary copy of this test, 71 of 72 entries were byte-identical,
+//     and a script that first proved it re-serialises the old file byte for byte rewrote the old
+//     entry by one rule (asserted to apply once) and matched the new render byte for byte: that
+//     row's --c is #FF6A2B in place of #8AE042.
 //     INTENDED CHANGE, 30 Nov 2026 (Mystery Player's heat bar, mystery-heat-2; Alex: "Yes, build
 //     it"). The eight "mystery: ..." entries of a game with guesses still being played were
 //     replaced, and only those: the new render was dumped with a temporary copy of this test, 64

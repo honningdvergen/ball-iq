@@ -14,8 +14,13 @@ import { heatPosition, heatColour } from '../lib/mysteryHeat.js';
 import { useModalA11y } from '../useModalA11y.js';
 import '../i18n/en.js'; // the full English table: not on Home's eager path
 
-/** The colour a rank and its band word are drawn in. */
-export const BAND_COLOUR = { win: '#8AE042', hot: '#8AE042', warm: '#FFC107', cold: '#9BA0B8' };
+/**
+ * The colour a rank and its band word are drawn in, on the daily's guess rows
+ * and the race's. Boiling is one orange-red whatever the rank (30 Nov 2026;
+ * ball-iq-audit 2026-11-30/boiling/boiling-1.png, the right phone): the green
+ * is kept for the player. It is 6.84:1 on the page; tokens.css has none near it.
+ */
+export const BAND_COLOUR = { win: '#8AE042', hot: '#FF6A2B', warm: '#FFC107', cold: '#9BA0B8' };
 /** Tile fill by verdict: green same, yellow close, dark different (and dark when unknown). */
 const FILL = { same: 'm', close: 'c', different: 'n', unknown: 'n' };
 

@@ -182,3 +182,11 @@ describe('when the bar is there', () => {
     for (const f of ['App.jsx', 'screens/HomeScreen.jsx', 'screens/DailyScreen.jsx']) expect(read(f), f).not.toContain('mysteryHeat');
   });
 });
+
+// 30 Nov 2026: boiling is one orange-red on every guess row, the daily's and the race's. The others did not move.
+describe('the colour of a rank and its band word', () => {
+  it('boiling is orange-red; the player keeps the green, warm the yellow, cold the grey', async () => {
+    const { BAND_COLOUR } = await import('../../src/screens/mysteryParts.jsx');
+    expect(BAND_COLOUR).toEqual({ win: '#8AE042', hot: '#FF6A2B', warm: '#FFC107', cold: '#9BA0B8' });
+  });
+});
