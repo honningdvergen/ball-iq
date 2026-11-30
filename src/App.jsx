@@ -8770,7 +8770,14 @@ function AppInner() {
               // so the recipient gets the head-to-head compare flow.
               ? shareDaily()
               : shareScore(result?.score, result?.total, mode, { streak: result?.bestStreak, club: activeClub, league: activeLeague }))}
-            onRetry={() => { bumpUsage('retry'); startMode(mode); }}
+            onRetry={() => {
+              bumpUsage('retry');
+              // The same quiz again. A club or league round runs as mode
+              // "classic", and startMode clears both, so it would be Everything.
+              if (activeClub) launchClubQuiz(activeClub);
+              else if (activeLeague) launchLeagueQuiz(activeLeague);
+              else startMode(mode);
+            }}
             // Daily results primary CTA: same navigation the Daily tab uses.
             onPlayFootle={() => setScreen("wordle")}
             dailyOpen={!dailyDone}

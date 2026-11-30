@@ -406,6 +406,11 @@ describe("the all-clubs screen and a club quiz opened from the picker go back to
     expect(APP).toContain('if (screen === "club-quiz") { leaveClubList(); return; }');
     expect(APP).toContain('else if (activeClub) { setScreen(clubRunFromQuiz.current ? "quiz-topics" : "club-quiz"); }');
   });
+  // Until 30 Nov 2026 it always called startMode, which clears the club and the
+  // league first: "Play again" after an Arsenal quiz was an Everything quiz.
+  it("Play again plays the same quiz: the club, the league, or the mode", () => {
+    expect(APP).toMatch(/onRetry=\{\(\) => \{\s*bumpUsage\('retry'\);(\s*\/\/[^\n]*)*\s*if \(activeClub\) launchClubQuiz\(activeClub\);\s*else if \(activeLeague\) launchLeagueQuiz\(activeLeague\);\s*else startMode\(mode\);\s*\}\}/);
+  });
   it("by any other door both leave as they did", () => {
     expect(APP).toContain('if (m === "clubquiz") { clubListFromQuiz.current = false; setScreen("club-quiz"); return; }');
     expect(APP).toContain('if (catKey === "Clubs") { haptic("soft"); clubListFromQuiz.current = false; setScreen("club-quiz"); }');
