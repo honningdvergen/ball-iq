@@ -20,6 +20,8 @@
 .cf-input { width: 100%; box-sizing: border-box; min-height: 48px; padding: 12px 48px 12px 42px; border-radius: 14px; background: var(--s1); border: 1px solid var(--border); color: var(--t1); font-family: inherit; font-size: 16px; font-weight: 600; outline: none; -webkit-appearance: none; appearance: none; transition: border-color .15s, box-shadow .15s; }
 .cf-input::placeholder { color: var(--t3); font-weight: 500; }
 .cf-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(88,204,2,0.18); }
+/* Its border is its ring: the app's own (app.css, input:focus-visible) drew a second one round it. */
+.cf-input:focus-visible { outline: none; }
 .cf-abbr { flex: 0 0 auto; display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; font-size: 10.5px; font-weight: 800; letter-spacing: .04em; color: #fff; }
 .cf-chips { display: flex; gap: 8px; padding-bottom: 2px; }
 .cf-chip { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 6px; border-radius: 999px; background: var(--s1); border: 1px solid var(--border); color: var(--t1); font-family: inherit; font-weight: 700; cursor: pointer; white-space: nowrap; transition: border-color .15s, background .15s; }
@@ -199,5 +201,6 @@ html.native-app .qz-screen { --qz-foot-pb: var(--foot-clear, 50px); }
   .qz-screen.is-list .qz-txt.is-line{gap:6px;}
   .qz-screen.is-list .qz-find{padding:0;}
   .qz-screen.is-list .qz-find .qz-lead{left:12px;}
-  .qz-screen.is-list .qz-in,.qz-screen.is-list .qz-none{padding-left:48px;}
+  .qz-screen.is-list .qz-in{padding-left:48px;}
+  .qz-screen.is-list .qz-none{padding:15px 12px 15px 48px;}
 }
