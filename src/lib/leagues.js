@@ -22,6 +22,7 @@ import { isNativeShell, leagueWeekStart, flushLeagueOutbox, setLeagueTokenSource
 import '../i18n/en.js'; // the full English table: not on Home's eager path
 import { t, getLang, fmtLocale } from '../i18n/index.js';
 import { ordinalText } from '../i18n/names.js';
+import { dayIndexForDate } from './date.js';
 
 // Re-exported so the app reaches the results lib through this lazy chunk: a
 // dynamic import of leagueResults.js from App.jsx pulled it into Home's eager
@@ -237,6 +238,24 @@ export const ERROR_COPY = {
 /** An error code's words in the player's language; an unknown code reads as offline. */
 export const errorText = (code) => t(`lg.err.${ERROR_COPY[code] ? code : 'offline'}`);
 export const membersBucket =(n) => (n <= 2 ? '2' : n <= 5 ? '3-5' : '6+');
+/**
+ * Which day the week on screen calls today. A league keeps the time zone of
+ * the phone that made it, so its day (`today`, from the server) can be a day
+ * ahead of or behind the phone's, and the dailies run on the phone's. On
+ * Alex's, 30 Nov 2026, a Monday still open was drawn as missed and Tuesday was
+ * outlined: it was already Tuesday in the league's zone.
+ *   mine  the day outlined: the phone's
+ *   open  no day from this one on is a miss: it is still open in one of the two
+ *   last  no day after this one is drawn
+ * More than a day apart is no time zone (an old saved table, a wrong clock):
+ * then the league's own day is all three, as it was. Points, the deadline and
+ * who won are the server's and do not change.
+ */
+export function leagueDays(today, now = new Date()) {
+  const phone = dayIndexForDate(now);
+  if (!Number.isInteger(today) || Math.abs(phone - today) > 1) return { mine: today, open: today, last: today };
+  return { mine: phone, open: Math.min(phone, today), last: Math.max(phone, today) };
+}
 export const leagueTz = () => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC'; } catch { return 'UTC'; } };
 export const leagueThisWeek = (today) => leagueWeekStart(today);
 

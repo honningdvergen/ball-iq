@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, afterEach, vi } from 'vitest';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { readFileSync } from 'node:fs';
@@ -128,6 +128,40 @@ describe('the league table', () => {
     const html = renderToStaticMarkup(h(LeagueTableView, { data: table(false), isAnon: true, onSave: () => {} }));
     expect(html).toContain('Your points live on this phone');
     expect(solids(html)).toBe(1);
+  });
+});
+
+// The same evening on the table itself (30 Nov 2026).
+describe('the week on the table, a day apart from the phone', () => {
+  const MONDAY = 20787; // 30 Nov 2026
+  afterEach(() => vi.useRealTimers());
+  const cells = (today, perDay) => {
+    vi.useFakeTimers({ toFake: ['Date'] }); vi.setSystemTime(new Date(2026, 10, 30, 18, 19));
+    const d = table(false);
+    const me = { ...rows(false)[1], rank: 1, tied: false, joined_day: MONDAY - 9, per_day: perDay };
+    const html = renderToStaticMarkup(h(LeagueTableView, { data: { ...d, meta: { ...d.meta, week_start: MONDAY, today }, rows: [me], last_week: null }, nextUp: [] }));
+    return [...html.matchAll(/<span class="(lg-cell[^"]*)"/g)].map((m) => m[1]);
+  };
+  const none = [null, null, null, null, null, null, null];
+
+  it('Monday is today and not missed, though the league is on Tuesday', () => {
+    const c = cells(MONDAY + 1, none);
+    expect(c).toHaveLength(7);
+    expect(c[0]).toContain('is-today'); expect(c[0]).not.toContain('is-miss');
+    expect(c[1]).not.toContain('is-today'); expect(c[1]).not.toContain('is-miss');
+  });
+  it('a score on the league\'s own later day still shows', () => {
+    expect(cells(MONDAY + 1, [null, 31, null, null, null, null, null])[1]).toContain('is-big');
+  });
+  it('a day over in both places is still a miss', () => {
+    const c = cells(MONDAY, none);
+    expect(c[0]).toContain('is-today');
+    vi.useFakeTimers({ toFake: ['Date'] }); vi.setSystemTime(new Date(2026, 11, 2, 12, 0));
+    const d = table(false);
+    const me = { ...rows(false)[1], rank: 1, tied: false, joined_day: MONDAY - 9, per_day: none };
+    const html = renderToStaticMarkup(h(LeagueTableView, { data: { ...d, meta: { ...d.meta, week_start: MONDAY, today: MONDAY + 2 }, rows: [me], last_week: null }, nextUp: [] }));
+    const later = [...html.matchAll(/<span class="(lg-cell[^"]*)"/g)].map((m) => m[1]);
+    expect(later[0]).toContain('is-miss'); expect(later[1]).toContain('is-miss'); expect(later[2]).toContain('is-today');
   });
 });
 

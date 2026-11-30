@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
 import {
   leagueInviteToken, parseLeagueInviteToken, leagueInviteUrl, homeCardLine, finalShareText,
-  h2hShareText, rankText, whistleLine, weekOfLabel, zoneCity, h2hLeagueName,
+  h2hShareText, rankText, whistleLine, weekOfLabel, zoneCity, h2hLeagueName, leagueDays,
 } from '../../src/lib/leagues.js';
 
 /**
@@ -99,6 +99,28 @@ describe('the words on the table', () => {
 });
 
 // ── the results panel sends a result exactly once ──
+// Alex's phone, 30 Nov 2026, 18:19: Monday in Oslo, in a league made in Saigon
+// time, where it was already Tuesday. Monday was drawn as missed while its
+// games could still be played, and Tuesday was outlined as today.
+describe('which day the week shows: the phone and the league can be a day apart', () => {
+  const MONDAY = 20787; // 30 Nov 2026
+  const on = (d) => new Date(2026, 10, 30 + d, 18, 19);
+
+  it('the same day in both: as it always was', () => {
+    expect(leagueDays(MONDAY, on(0))).toEqual({ mine: MONDAY, open: MONDAY, last: MONDAY });
+  });
+  it('the league is a day ahead: today is the phone\'s, and Monday is still open', () => {
+    expect(leagueDays(MONDAY + 1, on(0))).toEqual({ mine: MONDAY, open: MONDAY, last: MONDAY + 1 });
+  });
+  it('the phone is a day ahead: today is the phone\'s, and its score shows', () => {
+    expect(leagueDays(MONDAY, on(1))).toEqual({ mine: MONDAY + 1, open: MONDAY, last: MONDAY + 1 });
+  });
+  it('further apart (an old saved table, a wrong phone clock): the league\'s own day', () => {
+    expect(leagueDays(MONDAY, on(3))).toEqual({ mine: MONDAY, open: MONDAY, last: MONDAY });
+    expect(leagueDays(MONDAY, on(-4))).toEqual({ mine: MONDAY, open: MONDAY, last: MONDAY });
+  });
+});
+
 describe('recordLeagueResult: two panels, one request', () => {
   let store, fetchMock;
   const mem = () => ({

@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Trophy, ChevronRight } from "lucide-react";
 import "../screens/league.css";
-import { getMyLeagues, homeCardLine, leagueInviteUrl, inviteShareText, isLeagueMember, cachedLeagues } from "../lib/leagues.js";
+import { getMyLeagues, homeCardLine, leagueInviteUrl, inviteShareText, isLeagueMember, cachedLeagues, leagueDays } from "../lib/leagues.js";
 import { loopEvent } from "../lib/funnel.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { t, useT } from "../i18n/index.js";
@@ -71,7 +71,7 @@ export default function LeagueHomeCard({ onOpen, onStart, wait = null, from = "h
   // the top by activity and would otherwise hide a real table behind it.
   const solo = (x) => x.members === 1 && !x.is_final;
   const l = list.find((x) => !solo(x)) ?? list[0];
-  const todayAt = (l.today ?? 0) - (l.week_start ?? 0);
+  const todayAt = leagueDays(l.today ?? 0).mine - (l.week_start ?? 0);
   const days = Array.from({ length: 7 }, (_, i) => l.my_days?.[i] != null);
   const line = homeCardLine(l);
   // Neither button has an aria-label (29 Nov 2026, WCAG 2.5.3): the league's

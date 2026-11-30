@@ -6,7 +6,7 @@ import {
   getLeagueTable, createLeague, joinLeague, leaveLeague, leagueInviteUrl, parseLeagueInviteToken,
   inviteShareText, h2hShareText, finalShareText, whistleLine, rankText, weekOfLabelEnglish, DAY_LETTERS,
   LABEL_COPY, labelText, errorText, membersBucket, markFinalSeen, clearLeagueInvite, h2hLeagueName,
-  saveLeagueUi, readLeagueUi, announceLeagueOpen,
+  saveLeagueUi, readLeagueUi, announceLeagueOpen, leagueDays,
 } from "../lib/leagues.js";
 import { isProfaneUsername } from "../lib/profanity.js";
 import { useModalA11y } from "../useModalA11y.js";
@@ -190,13 +190,14 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
   const final = !!meta.is_final;
   const joint = rows.filter((r) => r.labels?.includes("crown")).length > 1;
   const maxDay = Math.max(0, ...rows.flatMap((r) => (r.per_day || []).filter((v) => typeof v === "number")));
+  const days = leagueDays(meta.today);
   const cell = (r, i) => {
     const day = meta.week_start + i;
     const v = r.per_day?.[i];
-    if (!final && day > meta.today) return { cls: "is-future", t: "" };
+    if (!final && day > days.last) return { cls: "is-future", t: "" };
     if (day < (r.joined_day ?? -Infinity)) return { cls: "is-before", t: "" };
-    // Today is still open: nothing yet is not a miss.
-    if (v == null && !final && day === meta.today) return { cls: "is-future", t: "" };
+    // A day still open, here or in the league's zone: nothing yet is not a miss.
+    if (v == null && !final && day >= days.open) return { cls: "is-future", t: "" };
     if (v == null) return { cls: "is-miss", t: "·" };
     // 9 Nov 2026 (Alex: "not tidy and premium enough", then "still cluttery"):
     // each day is a thin bar shaded by its score against the best day on the
@@ -244,7 +245,7 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
                 )}
               </div>
               <div className="lg-cells" aria-label={t("lg.cellsAria")}>
-                {DAY_LETTERS.map((_, i) => { const c = cell(r, i); return <span key={i} className={`lg-cell ${c.cls}${!final && meta.week_start + i === meta.today ? " is-today" : ""}`} style={c.h ? { "--h": c.h.toFixed(2) } : undefined}>{c.t && c.t !== "·" ? <span className="lg-sr">{c.t}</span> : null}</span>; })}
+                {DAY_LETTERS.map((_, i) => { const c = cell(r, i); return <span key={i} className={`lg-cell ${c.cls}${!final && meta.week_start + i === days.mine ? " is-today" : ""}`} style={c.h ? { "--h": c.h.toFixed(2) } : undefined}>{c.t && c.t !== "·" ? <span className="lg-sr">{c.t}</span> : null}</span>; })}
               </div>
             </div>
             <span className={`lg-total${r.rank === 1 && r.points > 0 ? " is-first" : ""}`} role="cell">{r.points}</span>
