@@ -1171,7 +1171,7 @@ export const STEP7_EN = {
   'ms.won': 'Who am I? I got it in {n} guesses',
   'ms.gaveUp_one': 'Who am I? I gave up after {count} guess',
   'ms.gaveUp_other': 'Who am I? I gave up after {count} guesses',
-  'ms.streak': '{n}-day streak',
+  'ms.streak': '{n}-day Mystery streak',
   'ms.askFewer': 'Can you do it in fewer?',
   'ms.askMatch': 'Can you match that?',
   'ms.askGet': 'Can you get it?',

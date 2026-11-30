@@ -58,7 +58,8 @@ export function shareWords({ won, count, streak = 0 }) {
     result: !won ? `Gave up after ${count} guess${count === 1 ? '' : 'es'}` : count === 1 ? 'Got it first time' : `Got it in ${count} guesses`,
     // No line about a near miss under the answer (Alex: "after you have
     // already answered correctly? that looks weird").
-    streak: won && streak > 1 ? `${streak}-day streak` : '',
+    // Its own name, as on the finish: Home's "N-day streak" counts every game.
+    streak: won && streak > 1 ? `${streak}-day Mystery streak` : '',
     ask: !won ? 'Can you get it?' : count === 1 ? 'Can you match that?' : 'Can you do it in fewer?',
   };
 }

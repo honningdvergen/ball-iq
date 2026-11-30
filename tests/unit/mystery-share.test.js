@@ -53,7 +53,7 @@ describe('the text', () => {
   it('one guess, a give-up and a streak each have their own words', () => {
     expect(text({ guesses: g([1]) })).toBe('⚽ Ball IQ · Mystery Player #120\nWho am I? I got it first time\n✅\nCan you match that?\n\nhttps://balliq.app/mystery');
     expect(text({ won: false, guesses: g([6800, 410, 12]) })).toBe('⚽ Ball IQ · Mystery Player #120\nWho am I? I gave up after 3 guesses\n🥶🌤️🔥❓\nCan you get it?\n\nhttps://balliq.app/mystery');
-    expect(text({ streak: 3 })).toContain('✅\n3-day streak\nCan you do it in fewer?');
+    expect(text({ streak: 3 })).toContain('✅\n3-day Mystery streak\nCan you do it in fewer?');
     expect(text({ streak: 1 })).not.toContain('streak');
   });
   it('says nothing about a miss, and gives no rank, name or club away', () => {
@@ -62,6 +62,9 @@ describe('the text', () => {
   });
   it('the streak has no fire: fire is Boiling here', () => {
     for (const table of [en, es]) expect(table['ms.streak']).not.toContain('🔥');
+    // Named, as every game's own streak is (streak-labels-name-their-source
+    // sweeps the code, and cannot see a line kept in the language files).
+    for (const table of [en, es]) expect(table['ms.streak']).toContain('Mystery');
   });
   it('every word is in both languages, and the squares\' words are gone', () => {
     for (const k of ['ms.wonOne', 'ms.won', 'ms.gaveUp_one', 'ms.gaveUp_other', 'ms.streak', 'ms.askFewer', 'ms.askMatch', 'ms.askGet']) {
@@ -89,7 +92,7 @@ describe('the picture', () => {
   const limits = bandLimits(POOL);
   const L = (ranks, over = {}) => huntLayout({ rows: g(ranks), pool: POOL, limits, won: true, ordered: true, box: { x0: 0, x1: 100, top: 0, foot: 100 }, ...over });
   it('is English, as every share picture is, and says what the text says', () => {
-    expect(shareWords({ won: true, count: 8, streak: 3 })).toEqual({ result: 'Got it in 8 guesses', streak: '3-day streak', ask: 'Can you do it in fewer?' });
+    expect(shareWords({ won: true, count: 8, streak: 3 })).toEqual({ result: 'Got it in 8 guesses', streak: '3-day Mystery streak', ask: 'Can you do it in fewer?' });
     expect(shareWords({ won: true, count: 1, streak: 0 })).toEqual({ result: 'Got it first time', streak: '', ask: 'Can you match that?' });
     expect(shareWords({ won: false, count: 10, streak: 9 })).toEqual({ result: 'Gave up after 10 guesses', streak: '', ask: 'Can you get it?' });
     expect(shareWords({ won: false, count: 1 }).result).toBe('Gave up after 1 guess');

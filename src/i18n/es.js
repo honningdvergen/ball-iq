@@ -2407,7 +2407,7 @@ export default {
   'ms.won': '¿Quién soy? Lo acerté en {n} intentos',
   'ms.gaveUp_one': '¿Quién soy? Me rendí tras {count} intento',
   'ms.gaveUp_other': '¿Quién soy? Me rendí tras {count} intentos',
-  'ms.streak': 'Racha de {n} días',
+  'ms.streak': 'Racha de {n} días en Mystery',
   'ms.askFewer': '¿Puedes hacerlo en menos?',
   'ms.askMatch': '¿Puedes igualarlo?',
   'ms.askGet': '¿Puedes acertarlo?',
