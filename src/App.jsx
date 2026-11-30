@@ -8616,29 +8616,9 @@ function AppInner() {
         {/* ── QUIZ ── */}
         {screen === "quiz" && mode !== "hotstreak" && mode !== "truefalse" && (
           <div className="quiz-screen-wrap">
-            {mode === "legends" && (
-              <div style={{marginTop:14,marginBottom:4,textAlign:"center",padding:"10px 0 6px",background:"linear-gradient(135deg,rgba(251,191,36,0.08),rgba(251,191,36,0.03))",borderRadius:12,border:"1px solid rgba(251,191,36,0.15)"}}>
-                <div style={{fontSize:10,fontFamily:"'Inter',sans-serif",color:"var(--gold)",fontWeight:700,letterSpacing:0.3,marginBottom:4}}>{t("qb.legends")}</div>
-                <div style={{fontSize:12,color:"var(--t3)",fontStyle:"italic"}}>{t("qb.legendsSub")}</div>
-              </div>
-            )}
-            {mode === "chaos" && (
-              <div style={{marginTop:14,marginBottom:4,textAlign:"center",padding:"10px 0 6px",background:"linear-gradient(135deg,rgba(88,204,2,0.10),rgba(255,106,0,0.06))",borderRadius:12,border:"1px solid rgba(88,204,2,0.22)"}}>
-                <div style={{fontSize:10,fontFamily:"'Inter',sans-serif",color:"var(--grn-soft)",fontWeight:700,letterSpacing:0.3,marginBottom:4}}>{t("qb.chaos")}</div>
-                <div style={{fontSize:12,color:"var(--t3)",fontStyle:"italic"}}>{t("qb.chaosSub")}</div>
-              </div>
-            )}
-            {activePack && (
-              <div style={{marginTop:14,marginBottom:6,display:"flex",alignItems:"center",gap:14,padding:"12px 14px",background:clubHexToRgba(activePack.color, 0.14),border:`1px solid ${clubHexToRgba(activePack.color, 0.4)}`,borderRadius:14}}>
-                <div style={{width:46,height:46,borderRadius:12,flexShrink:0,background:activePack.color,display:"flex",alignItems:"center",justifyContent:"center",boxShadow:`0 2px 8px ${clubHexToRgba(activePack.color, 0.45)}`}}>
-                  <span style={{fontWeight:900,fontSize:14,letterSpacing:0.3,color:clubReadableText(activePack.color)}}>{clubs.CLUB_ABBR[activeClub] || clubInitials(activePack.name)}</span>
-                </div>
-                <div style={{flex:1,minWidth:0}}>
-                  <div style={{fontSize:11,color:"var(--t3)",fontWeight:600,marginBottom:2}}>{t("cat.ClubQuiz")}</div>
-                  <div style={{fontSize:17,fontWeight:800,color:"var(--t1)",letterSpacing:"-0.2px"}}>{activePack.name}</div>
-                </div>
-              </div>
-            )}
+            {/* The Legends, Chaos and club banners that stood here are the wide
+                window's alone, and drawn there (QuizEngine.jsx, 30 Nov 2026):
+                on a phone the header says the round's name. */}
             {/* The league banner ("League Quiz / Premier League") went on 26 Nov
                 2026. Alex, on the new question screen: "Is league quiz premier
                 league really necessary to have at the top there? They already
@@ -8666,6 +8646,9 @@ function AppInner() {
               quizLabel={activePack ? activePack.name
                 : activeLeague && LEAGUE_QUIZ_BY_CAT[activeLeague] ? catLabel(t, activeLeague)
                 : undefined}
+              // A club quiz's header and its card's colour (30 Nov 2026). `abbr` is the
+              // picker's badge; `wideAbbr` the letters the wide window's banner has.
+              club={activePack ? { name: activePack.name, color: activePack.color, abbr: clubs.discLetters(activeClub), wideAbbr: clubs.CLUB_ABBR[activeClub] || clubInitials(activePack.name) } : undefined}
               // Audit #5: a club/league quit stranded the player on Home —
               // send them back to the picker they came from instead.
               onBack={() => {

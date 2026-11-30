@@ -27,6 +27,15 @@
 .qq .gh-sub{position:relative;}
 .quiz-wrap.qq .gh-sub .q-ctr{font:inherit;letter-spacing:0;color:inherit;font-variant-numeric:tabular-nums;}
 .qq .qq-sizer{position:absolute;left:0;top:0;width:max-content;white-space:pre;visibility:hidden;pointer-events:none;}
+/* A club quiz's name: the badge, 26 square in the Quiz picker's disc's own type (quiz.css,
+   .qz-disc; four letters a size down, as there), then the club. The badge is 2 taller than the
+   name's line and takes it from outside: the header stays 44. The club's name clips itself, so
+   nothing else is cut. */
+.qq .gh-name{overflow:visible;}
+.qq .qq-club{display:flex;align-items:center;gap:8px;min-width:0;}
+.qq .qq-badge{flex:none;display:grid;place-items:center;width:26px;height:26px;margin:-1px 0;border-radius:8px;font-size:9.5px;line-height:1;font-weight:800;letter-spacing:0.02em;-webkit-text-fill-color:currentColor;}
+.qq .qq-badge.is-four{font-size:8.5px;letter-spacing:-0.02em;}
+.qq .qq-club-n{position:relative;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;}
 /* Survival's line: the flame and its count, then the words, then the best run (SurvivalLine, in
    QuizEngine.jsx, says which goes first when there is no room). */
 .qq .qq-run{display:inline-flex;align-items:center;gap:4px;}
@@ -42,8 +51,8 @@
 .qq .qq-steps.is-row{margin-top:14px;}
 .qq .qq-steps.is-row ~ .qq-card{margin-top:20px;}
 
-/* Where the header above is not drawn (pass and play, and the rounds QuizEngine names): one row,
-   the back tile, the steps, the ring. Filled, not outlined. */
+/* Pass and play's one row (screens/LocalPlay.jsx, the only screen without that header): the back
+   tile, the steps and what it puts beside them. Filled, not outlined. */
 .qq .qq-hd{display:flex;align-items:center;gap:14px;position:relative;min-height:44px;}
 .quiz-wrap.qq .qq-tile{flex:none;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;border:0;border-radius:14px;background:var(--s1);color:var(--t2);display:grid;place-items:center;cursor:pointer;}
 .quiz-wrap.qq .qq-tile:hover{background:var(--s2);color:var(--t1);}
@@ -71,8 +80,10 @@
    sets --qq-k and --qq-kr). A category with no colour keeps the plain fill. */
 .qq .qq-card{position:relative;overflow:hidden;margin-top:20px;padding:22px 20px 26px 26px;border-radius:22px;background:var(--s1);}
 .qq .qq-card.has-k{background:linear-gradient(110deg,rgba(var(--qq-kr),.20),rgba(var(--qq-kr),.05) 55%,rgba(var(--qq-kr),0) 80%),var(--s1);}
+/* A club's colour is a little stronger on its card, and fades to the card's far edge, as drawn. */
+.qq .qq-card.has-k.is-club{background:linear-gradient(110deg,rgba(var(--qq-kr),.24),rgba(var(--qq-kr),.06) 55%,rgba(var(--qq-kr),0)),var(--s1);}
 .qq .qq-card.has-k::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--qq-k);}
-/* Its first line: the flag or icon and the topic, "1 of 10" at the right in grey. */
+/* Survival's first line, and pass and play's: the flag or icon and the topic, the count in grey. */
 .qq .qq-cat{display:flex;align-items:center;gap:8px;min-width:0;font:600 13.5px/1.2 var(--font);color:var(--t2);}
 .qq .qq-flag{flex:none;display:block;width:26px;height:18px;border-radius:4px;object-fit:cover;box-shadow:0 0 0 1px rgba(255,255,255,0.1);}
 .qq .qq-lead{flex:none;display:grid;place-items:center;width:26px;color:var(--t2);}

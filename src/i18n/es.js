@@ -2409,4 +2409,6 @@ export default {
   'ms.askFewer': '¿Puedes hacerlo en menos?',
   'ms.askMatch': '¿Puedes igualarlo?',
   'ms.askGet': '¿Puedes acertarlo?',
+  // La cabecera de un quiz de club (30 Nov 2026). Not yet read by a native reviewer.
+  'quiz.clubQuiz': 'Quiz de club',
 };

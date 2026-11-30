@@ -7,13 +7,13 @@ import { useModalA11y } from "../useModalA11y.js";
 import { questionSeconds } from "../lib/quiz.js";
 import { Results } from "../screens/ResultsScreen.jsx";
 import * as Sentry from "@sentry/react";
-import { Lightbulb, Flame, Flag, ArrowLeft, ArrowRight, Check, X, Trophy, Timer, Sparkle, ScrollText, ClipboardList, Heart, Shield, Zap, CircleHelp } from "lucide-react";
+import { Lightbulb, Flame, Flag, ArrowRight, Check, X, Trophy, Timer, Heart, CircleHelp } from "lucide-react";
 import ReportButton from "../components/ReportButton.jsx";
 import { QUIZ_LEAGUE_FLAGS, QUIZ_TOPIC_ICONS, LEGENDS_ICON, topicAnswersQuestion } from "../lib/quizTopicMarks.js";
 import { questionCardStyle } from "../lib/questionAccent.js";
 import "./quizQuestion.css";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { catLabel, chipLabel, LETTERS, TIMINGS, checkTyped, getACSuggestions, norm } from "../App.jsx";
+import { catLabel, chipLabel, clubHexToRgba, clubReadableText, LETTERS, TIMINGS, checkTyped, getACSuggestions, norm } from "../App.jsx";
 import { haptic, playSound } from "../lib/feedback.js";
 import { qTagStyle, qCardStyle } from "../lib/ballIqCard.js";
 import { noBreakScores } from "../lib/noBreakScore.js";
@@ -25,6 +25,8 @@ import { rich } from "../i18n/rich.jsx";
 import BackArrow from "../components/BackArrow.jsx";
 import GameHeader from "../components/GameHeader.jsx";
 import { useFits } from "../lib/useFits.js";
+import { abbrDisc, abbrInk, swatchEdge } from "../lib/colourMath.js";
+import { CLUB_SHORT_NAMES, clubCardStyle } from "../lib/clubCard.js";
 
 // A category's chip label: App.jsx's catLabel (the cat.* keys, else CAT_LABELS).
 export { catLabel };
@@ -206,17 +208,9 @@ function useWide() {
   return wide;
 }
 
-// The card's lead mark when the question's own topic has none (History,
-// Transfers, a club round, Chaos's own rows): the mode's name and icon, the
-// icons Home and the Quiz topic screen give these modes.
-const PHONE_MODE = {
-  daily: { Icon: ClipboardList, name: () => "Daily 7" },
-  classic: { Icon: Timer, name: (t) => t("qz.classic") },
-  chaos: { Icon: Sparkle, name: (t) => t("qz.chaos") },
-  legends: { Icon: ScrollText, name: (t) => t("cat.Legends") },
-  survival: { Icon: Heart, name: (t) => t("home.mode.survival") },
-  speed: { Icon: Zap, name: (t) => t("quiz.mode.speed") },
-};
+// What a round that is not a club, a league or a theme is called on the
+// header's second line.
+const MODE_TOPIC = { classic: "qz.classic", chaos: "qz.chaos", legends: "cat.Legends", speed: "quiz.mode.speed" };
 // The timer ring: r 15 in a 38 box (qq2.py's measures).
 const RING_C = 2 * Math.PI * 15;
 
@@ -242,6 +236,27 @@ function RoundLine({ topic, n, total }) {
 // the finish says nothing, so a tie must not say "New best" (it did until
 // 30 Nov 2026). A player with no best run yet has nothing to beat.
 export const isNewBest = (streak, best) => best > 0 && streak > best;
+
+// A club quiz's name: the club's badge, then the club ("Yes, build it":
+// clubs-short-names-320 and clubs-with-bar-393). The badge is the Quiz picker's
+// disc, squared: the same two colours, the same letters' size and the same faint
+// edge on a club that is almost black. The club's short name stands in only
+// where the whole one does not fit. Never a real crest, nor a shape like one.
+function ClubName({ club }) {
+  const [box, sizer, fits] = useFits(club.name);
+  const short = fits ? "" : CLUB_SHORT_NAMES[club.name] || "";
+  return (
+    <span className="qq-club">
+      <span className={`qq-badge${club.abbr.length > 3 ? " is-four" : ""}`} aria-hidden="true"
+        style={{ background: abbrDisc(club.color), color: abbrInk(club.color), boxShadow: swatchEdge(club.color) || undefined }}>{club.abbr}</span>
+      <span className="qq-club-n" ref={box}>
+        <span aria-hidden={short ? true : undefined}>{short || club.name}</span>
+        <span className="qq-sizer" aria-hidden="true" ref={sizer}>{club.name}</span>
+      </span>
+      {short && <span className="sr-only">{club.name}</span>}
+    </span>
+  );
+}
 
 // Survival's line (survival-states-v3.png, "Yes, build it"). Left to right it is
 // always the run (the flame and its count, only once there is one), what the
@@ -270,7 +285,7 @@ export function SurvivalLine({ streak, best = 0 }) {
   );
 }
 
-export function QuizEngine({ questions, mode, diff, timerEnabled, timerSecondsOverride, soundEnabled, hintsEnabled, onComplete, onBack, survivalBest, onReport, quizLabel, onHowToPlay, dailyDay }) {
+export function QuizEngine({ questions, mode, diff, timerEnabled, timerSecondsOverride, soundEnabled, hintsEnabled, onComplete, onBack, survivalBest, onReport, quizLabel, onHowToPlay, dailyDay, club }) {
   const t = useT();
   const wide = useWide(); // which drawing; nothing else reads it
   // 10 Nov 2026: leaving Daily 7 lost the run and let a player replay seen
@@ -825,8 +840,43 @@ const CTA_INSET = (() => {
         </div>
   );
 
+  // The round's banner over the WIDE window (moved here from App.jsx word for
+  // word, 30 Nov 2026, so that window is as it was). On the website the rule in
+  // app.css (.quiz-screen-wrap) hides Legends' and Chaos's, but not the club's,
+  // whose display is its own; the installed shell at 1024 and up shows them all.
+  // On a phone the header names the round.
+  const wideBanner = wide && (
+    <>
+      {mode === "legends" && (
+        <div style={{marginTop:14,marginBottom:4,textAlign:"center",padding:"10px 0 6px",background:"linear-gradient(135deg,rgba(251,191,36,0.08),rgba(251,191,36,0.03))",borderRadius:12,border:"1px solid rgba(251,191,36,0.15)"}}>
+          <div style={{fontSize:10,fontFamily:"'Inter',sans-serif",color:"var(--gold)",fontWeight:700,letterSpacing:0.3,marginBottom:4}}>{t("qb.legends")}</div>
+          <div style={{fontSize:12,color:"var(--t3)",fontStyle:"italic"}}>{t("qb.legendsSub")}</div>
+        </div>
+      )}
+      {mode === "chaos" && (
+        <div style={{marginTop:14,marginBottom:4,textAlign:"center",padding:"10px 0 6px",background:"linear-gradient(135deg,rgba(88,204,2,0.10),rgba(255,106,0,0.06))",borderRadius:12,border:"1px solid rgba(88,204,2,0.22)"}}>
+          <div style={{fontSize:10,fontFamily:"'Inter',sans-serif",color:"var(--grn-soft)",fontWeight:700,letterSpacing:0.3,marginBottom:4}}>{t("qb.chaos")}</div>
+          <div style={{fontSize:12,color:"var(--t3)",fontStyle:"italic"}}>{t("qb.chaosSub")}</div>
+        </div>
+      )}
+      {club && (
+        <div style={{marginTop:14,marginBottom:6,display:"flex",alignItems:"center",gap:14,padding:"12px 14px",background:clubHexToRgba(club.color, 0.14),border:`1px solid ${clubHexToRgba(club.color, 0.4)}`,borderRadius:14}}>
+          <div style={{width:46,height:46,borderRadius:12,flexShrink:0,background:club.color,display:"flex",alignItems:"center",justifyContent:"center",boxShadow:`0 2px 8px ${clubHexToRgba(club.color, 0.45)}`}}>
+            <span style={{fontWeight:900,fontSize:14,letterSpacing:0.3,color:clubReadableText(club.color)}}>{club.wideAbbr}</span>
+          </div>
+          <div style={{flex:1,minWidth:0}}>
+            <div style={{fontSize:11,color:"var(--t3)",fontWeight:600,marginBottom:2}}>{t("cat.ClubQuiz")}</div>
+            <div style={{fontSize:17,fontWeight:800,color:"var(--t1)",letterSpacing:"-0.2px"}}>{club.name}</div>
+          </div>
+        </div>
+      )}
+    </>
+  );
+
   // ── THE WIDE WINDOW (1024 and up): today's markup, unchanged (see useWide). ──
   if (wide) return (
+    <>
+    {wideBanner}
     <div className={`quiz-wrap qd-wrap${q?.cat ? ` cat-${q.cat}` : ""}`}>
       {hardRightBurst && <HardRightBurst />}
       {hardRightBurst && (
@@ -1204,6 +1254,7 @@ const CTA_INSET = (() => {
 
       {quitSheet}
     </div>
+    </>
   );
 
   // ── THE PHONE (under 1024): the approved drawing. ──────────────────────────
@@ -1216,27 +1267,19 @@ const CTA_INSET = (() => {
   const ratio = timed ? Math.max(0, Math.min(1, timeLeft / timerDuration)) : 1;
   // The bar's own thresholds, unchanged: green over half, yellow over a quarter, then red.
   const ringColor = ratio > 0.5 ? "var(--accent)" : ratio > 0.25 ? "var(--gold)" : "var(--red)";
-  const cardStyle = questionCardStyle(q.cat);
-  // Not when the topic line would answer the question (quizTopicMarks.js says
-  // why); in a quiz picked by that topic (quizLabel) it stays.
-  const quietTopic = !quizLabel && topicAnswersQuestion(q, chipLabel(t, q.cat));
-  const flag = quietTopic ? null : QUIZ_LEAGUE_FLAGS[q.cat];
-  const TopicIcon = quietTopic ? null : (QUIZ_TOPIC_ICONS[q.cat] || (q.cat === "Legends" ? LEGENDS_ICON : null));
-  // A topic of its own names itself; a question without one names the round:
-  // the club or pack (quizLabel), else the mode.
-  const lead = flag ? { name: chipLabel(t, q.cat) }
-    : TopicIcon ? { Icon: TopicIcon, name: chipLabel(t, q.cat) }
-    : quizLabel ? { Icon: Shield, name: quizLabel }
-    : PHONE_MODE[mode] ? { Icon: PHONE_MODE[mode].Icon, name: PHONE_MODE[mode].name(t) }
-    : { Icon: null, name: quietTopic ? t("home.quiz.title") : chipLabel(t, q.cat) };
-  const LeadIcon = lead.Icon;
-  // The rounds with the header every game has. Club quizzes, Legends and Chaos
-  // still have the row of tile, steps and ring.
+  // The club's own colour in a club quiz (its questions are all filed under
+  // "ClubQuiz"), the question's topic's everywhere else.
+  const cardStyle = club ? clubCardStyle(club.color) : questionCardStyle(q.cat);
   const survival = mode === "survival";
   const daily = mode === "daily";
-  const shared = mode !== "legends" && mode !== "chaos" && q.cat !== "ClubQuiz";
-  // Survival is endless, so its header has no count: its card keeps its line.
-  const cardLine = !shared || survival;
+  // Survival is endless, so its header has no count, and its card keeps its
+  // first line: the question's topic with its flag or icon, or the mode's own
+  // where there is none or where the topic would answer the question
+  // (quizTopicMarks.js says why).
+  const quietTopic = survival && topicAnswersQuestion(q, chipLabel(t, q.cat));
+  const flag = quietTopic ? null : QUIZ_LEAGUE_FLAGS[q.cat];
+  const TopicIcon = quietTopic ? null : (QUIZ_TOPIC_ICONS[q.cat] || (q.cat === "Legends" ? LEGENDS_ICON : null));
+  const LeadIcon = TopicIcon || Heart;
   const back = () => {
     if (idx === 0 && (!timed || !armed)) { onBack(); return; }
     setShowQuit(true);
@@ -1244,7 +1287,7 @@ const CTA_INSET = (() => {
   // The steps say in words what their colours say: where you are and how many
   // are right (the running score that sat beside "1/10" before).
   const steps = !survival && (
-    <div className={`qq-steps${shared ? " is-row" : ""}`} role="img" aria-label={t("quiz.stepsAria", { n: idx + 1, total, right: score })}>
+    <div className="qq-steps is-row" role="img" aria-label={t("quiz.stepsAria", { n: idx + 1, total, right: score })}>
       {Array.from({ length: total }, (_, i) => (
         <i key={i} className={i < marks.length ? (marks[i] ? "ok" : "no") : (i === marks.length && !answered ? "cur" : "")} />
       ))}
@@ -1269,12 +1312,14 @@ const CTA_INSET = (() => {
     <div className="streak-beat" role="status"><Flame size={14} strokeWidth={2.4} aria-hidden="true" /> {t("quiz.inARow", { n: streakBeat })}</div>
   );
   const help = onHowToPlay && (
-    <button className={shared ? "gh-tile" : "qq-tile qq-how"} onClick={onHowToPlay} aria-label={t("game.howTo")} title={t("game.howTo")}><CircleHelp size={20} strokeWidth={2.2} aria-hidden="true" /></button>
+    <button className="gh-tile" onClick={onHowToPlay} aria-label={t("game.howTo")} title={t("game.howTo")}><CircleHelp size={20} strokeWidth={2.2} aria-hidden="true" /></button>
   );
   // What the player chose: the league or the theme, else the mode. Never the
   // question's own topic, which could answer it (lib/quizTopicMarks.js).
-  // Daily 7 is the header's name, so its line is the count alone.
-  const chosen = daily ? "" : quizLabel || (PHONE_MODE[mode] ? PHONE_MODE[mode].name(t) : "");
+  // Daily 7 is the header's name, so its line is the count alone; a club is
+  // too, so its line says what kind of round it is.
+  const chosen = daily ? "" : club ? t("quiz.clubQuiz") : quizLabel || (MODE_TOPIC[mode] ? t(MODE_TOPIC[mode]) : "");
+  const title = club ? <ClubName club={club} /> : daily ? "Daily 7" : t(survival ? "home.mode.survival" : "home.quiz.title");
   const reportInfo = () => {
     const picked = isTF
       ? (selected === 1 ? "True" : selected === 0 ? "False" : null)
@@ -1291,44 +1336,32 @@ const CTA_INSET = (() => {
       {/* The trophy is lucide's, not the 🏆 emoji the wide window still prints. */}
       {hardRightBurst && <div className="qq-hard"><Trophy size={14} strokeWidth={2.6} aria-hidden="true" />{t("quiz.hardNailedTxt")}</div>}
 
-      {shared ? (
-        // The header, then the steps in a row of their own. A round with a clock
-        // keeps the ring's place all the way through, so nothing beside it moves.
-        <>
-          <div className="qq-top">
-            <GameHeader title={daily ? "Daily 7" : t(survival ? "home.mode.survival" : "home.quiz.title")} onBack={back} backLabel={t("game.goBack")}
-              slot={<>{help}{roundTimed && <span className="qq-slot">{ring}</span>}</>}>
-              {survival ? <SurvivalLine streak={streak} best={survivalBest} /> : <RoundLine topic={chosen} n={idx + 1} total={total} />}
-            </GameHeader>
-            {beat}
-          </div>
-          {steps}
-        </>
-      ) : (
-        <div className="qq-hd">
-          <button className="back-btn qq-tile" onClick={back} aria-label={t("game.goBack")}><ArrowLeft size={20} strokeWidth={2.2} aria-hidden="true" /></button>
-          {steps}
-          {help}
-          {ring}
-          {beat}
-        </div>
-      )}
+      {/* The header, then the steps in a row of their own. A round with a clock
+          keeps the ring's place all the way through, so nothing beside it moves. */}
+      <div className="qq-top">
+        <GameHeader title={title} onBack={back} backLabel={t("game.goBack")}
+          slot={<>{help}{roundTimed && <span className="qq-slot">{ring}</span>}</>}>
+          {survival ? <SurvivalLine streak={streak} best={survivalBest} /> : <RoundLine topic={chosen} n={idx + 1} total={total} />}
+        </GameHeader>
+        {beat}
+      </div>
+      {steps}
 
       <div className="sr-only" role="timer" aria-live="assertive" aria-atomic="true">
         {timed && !isTyped ? (timeLeft === 10 || timeLeft === 5 ? t("quiz.secsLeft", { n: timeLeft }) : timeLeft === 0 ? t("quiz.timesUp") : "") : ""}
       </div>
 
       {/* The card: the topic's coloured edge (Alex: keep it) and a soft wash of
-          the same colour (lib/questionAccent.js); where the header does not say
-          them, its mark and name and the count; then the question at 20/700 on
-          1.42, the live screen's lighter type. */}
-      <section key={idx} className={`qq-card q-fade${cardStyle ? " has-k" : ""}`} style={cardStyle}>
-        {cardLine && <div className="qq-cat">
+          the same colour (lib/questionAccent.js, or lib/clubCard.js); in Survival
+          its mark and name and "Q 3"; then the question at 20/700 on 1.42, the
+          live screen's lighter type. */}
+      <section key={idx} className={`qq-card q-fade${cardStyle ? " has-k" : ""}${club ? " is-club" : ""}`} style={cardStyle}>
+        {survival && <div className="qq-cat">
           {flag
             ? <img className="qq-flag" src={`/${flag}`} width="26" height="18" decoding="async" alt="" aria-hidden="true" onError={(e) => { e.currentTarget.style.display = "none"; }} />
-            : LeadIcon ? <span className="qq-lead" aria-hidden="true"><LeadIcon size={18} strokeWidth={2.1} /></span> : null}
-          <span className="qq-cat-n">{lead.name}</span>
-          <span className="q-ctr qq-n">{survival ? t("quiz.q", { n: idx + 1 }) : t("quiz.nOf", { n: idx + 1, total })}</span>
+            : <span className="qq-lead" aria-hidden="true"><LeadIcon size={18} strokeWidth={2.1} /></span>}
+          <span className="qq-cat-n">{flag || TopicIcon ? chipLabel(t, q.cat) : t("home.mode.survival")}</span>
+          <span className="q-ctr qq-n">{t("quiz.q", { n: idx + 1 })}</span>
         </div>}
         {/* noBreakScores: display only (keeps "6-1" on one line); q.q itself is untouched. */}
         <h2 className="qq-q">{noBreakScores(qv.q)}</h2>

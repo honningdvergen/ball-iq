@@ -96,7 +96,7 @@ const quizScenarios = () => [
   ['quiz: daily 7 (untimed)', {}, quiz({ mode: 'daily', questions: [MCQ, MCQ2, MCQ, MCQ2, MCQ, MCQ2, MCQ] })],
   ['quiz: survival, no PB yet', {}, quiz({ mode: 'survival', onHowToPlay: noop })],
   ['quiz: survival, PB 12', {}, quiz({ mode: 'survival', survivalBest: 12 })],
-  ['quiz: speed, club label', {}, quiz({ mode: 'speed', quizLabel: 'Arsenal', timerSecondsOverride: 10, questions: [CLUBQ, MCQ] })],
+  ['quiz: speed, club label', {}, quiz({ mode: 'speed', quizLabel: 'Arsenal', club: { name: 'Arsenal', color: '#EF0107', abbr: 'ARS' }, timerSecondsOverride: 10, questions: [CLUBQ, MCQ] })],
   ['quiz: legends, a typed question (easy, with the first-letter hint)', {}, quiz({ mode: 'legends', diff: 'easy', questions: [TYPED, MCQ] })],
   ['quiz: typed question, hints off', {}, quiz({ mode: 'classic', diff: 'easy', hintsEnabled: false, questions: [TYPED] })],
   ['quiz: true or false', {}, quiz({ mode: 'chaos', questions: [TF, MCQ] })],

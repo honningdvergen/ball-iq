@@ -25,6 +25,10 @@
 //     flame and no 0 before a run), "PB: {n}" is "Best {n}" and "New PB" is "New best" (both
 //     keys, so the wide window's bar says them too). Its card keeps its first line.
 //     DAILY 7: one entry (71 byte-identical), "daily 7 (untimed)": "Daily 7" over "1 of 7".
+//     CLUB QUIZZES, LEGENDS AND CHAOS: three entries (69 byte-identical). "speed, club label" is
+//     given its club as App.jsx now gives it, and is the club's badge and name over "Club quiz ·
+//     1 of 2" with the card in the club's colour (is-club) in place of the Clubs rating's orange;
+//     "legends, a typed question" and "true or false" (Chaos) are "Quiz" over the mode and count.
 //     INTENDED CHANGE, 30 Nov 2026, later (the shared game header, app-pass/header/; Alex: "yeah
 //     corrected shared header"). Each game was replaced in its own commit, and only its entries:
 //     the new render was dumped with a temporary copy of this test, and a script that first
@@ -520,8 +524,8 @@ describe('Spanish (biq_lang=es)', () => {
     for (const s of ['>Quiz<', '>De todo · 1 de 3<', 'aria-label="Pregunta 1 de 3, 0 acertadas hasta ahora"', '>Quedan 20 segundos<', 'aria-label="Cómo se juega"', 'aria-label="Volver"']) expect(classic).toContain(s);
     const surv = unq(now['quiz: survival, PB 12']);
     for (const s of ['>Un fallo y se acaba<', '> · Récord 12<', '>A muerte<', '>P 1<', 'aria-label="Volver"']) expect(surv).toContain(s);
-    // A club round's question names the club where a topic would be.
-    expect(unq(now['quiz: speed, club label'])).toContain('<span class="qq-cat-n">Arsenal</span>');
+    // A club round is named by its club, and its line says what it is (30 Nov 2026).
+    for (const s of ['style="background:#ee0107;color:#fff">ARS</span>', '<span>Arsenal</span>', '>Quiz de club · 1 de 2<']) expect(unq(now['quiz: speed, club label'])).toContain(s);
     expect(unq(now['quiz: speed, club label'])).toContain('Quedan 10 segundos');
     expect(unq(now['quiz: legends, a typed question (easy, with the first-letter hint)'])).toContain('Empieza por "T"');
     expect(unq(now['quiz: legends, a typed question (easy, with the first-letter hint)'])).toContain('>Enviar →<');

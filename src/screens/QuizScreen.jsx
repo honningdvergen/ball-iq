@@ -56,7 +56,7 @@
 import React from "react";
 import { abbrDisc, abbrInk, swatchEdge } from '../lib/colourMath.js';
 import { ArrowLeft, ArrowRight, Check, ChevronRight, LandPlot, ScrollText, Search, Shield, Timer, X } from "lucide-react";
-import { CLUB_ABBR, CLUB_PACKS } from "../data/clubPacks.js";
+import { CLUB_ABBR, CLUB_PACKS, discLetters } from "../data/clubPacks.js";
 import { findClubs, pickerClubs } from "../lib/clubSearch.js";
 import { useKeyboardAwareInput } from "../lib/useKeyboardAwareInput.js";
 import { QUIZ_LEAGUE_FLAGS, QUIZ_TOPIC_ICONS } from "../lib/quizTopicMarks.js";
@@ -106,7 +106,6 @@ export function normaliseQuizTopic(t) {
 // A club's round disc, painted as Home's chips painted theirs: the club's own
 // colour, moved only as far as its letters need (lib/colourMath.js).
 const discStyle = (c) => ({ background: abbrDisc(c), color: abbrInk(c), boxShadow: swatchEdge(c) || undefined });
-const discLetters = (key) => CLUB_ABBR[key] || CLUB_PACKS[key].name.slice(0, 3).toUpperCase();
 // Too wide for the phone list's smaller disc at its usual size (quiz.css).
 const tightDisc = (letters) => letters.length > 3 || /[WM]/.test(letters);
 

@@ -1138,7 +1138,7 @@ export default registerEnglish({
   'sm.copied': 'Link copied 📋',
 
   // ── i18n step 6: the last English surfaces (tests/unit/i18n-last-english.keys.js) ──
-  // The banners above the quiz (App.jsx); the Club Quiz one is cat.ClubQuiz.
+  // The banners above the quiz in the wide window (QuizEngine.jsx); the Club Quiz one is cat.ClubQuiz.
   'qb.legends': '📜 Legends & History',
   'qb.legendsSub': 'Take your time. These are the stories that made the game.',
   'qb.chaos': '🎭 Chaos',
@@ -2532,4 +2532,6 @@ export default registerEnglish({
   'ms.askFewer': 'Can you do it in fewer?',
   'ms.askMatch': 'Can you match that?',
   'ms.askGet': 'Can you get it?',
+  // A club quiz's header (30 Nov 2026, screens/QuizEngine.jsx): "Club quiz · 1 of 10" under the club.
+  'quiz.clubQuiz': 'Club quiz',
 });

@@ -11,6 +11,9 @@ const React = (await import('react')).default;
 const { renderToStaticMarkup } = await import('react-dom/server');
 const { stubGlobals, bootLang } = await import('./i18n-games.harness.js');
 const { __resetI18nForTests } = await import('../../src/i18n/index.js');
+const { CLUB_PACKS, CLUB_ABBR, discLetters } = await import('../../src/data/clubPacks.js');
+const { CLUB_SHORT_NAMES, clubCardColour } = await import('../../src/lib/clubCard.js');
+const { abbrDisc, abbrInk, contrast } = await import('../../src/lib/colourMath.js');
 const { QuizEngine, SurvivalLine, isNewBest } = await import('../../src/screens/QuizEngine.jsx');
 
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
@@ -112,5 +115,56 @@ describe('Daily 7 under the shared header', () => {
     const html = seven({ q: 'In which country do Besiktas play?', o: ['Turkey', 'Greece', 'Italy', 'Spain'], cat: 'SuperLig' });
     expect(html).not.toMatch(/S\u00fcper Lig|flags\/turkey/);
     expect(html).toContain('class="qq-card q-fade has-k" style="--qq-k:');
+  });
+});
+
+describe('club quizzes, Legends and Chaos under the shared header', () => {
+  const ARS = { name: 'Arsenal', color: '#EF0107', abbr: 'ARS' };
+  const hex = (rgb) => `#${rgb.map((v) => v.toString(16).padStart(2, '0')).join('')}`;
+  it('a club quiz is its badge and its name over "Club quiz · 1 of 10", and its card wears its colour', () => {
+    const html = engine({ club: ARS, quizLabel: 'Arsenal', questions: Array(10).fill({ ...MCQ, cat: 'ClubQuiz' }) });
+    expect(html).toContain('aria-hidden="true" style="background:#ee0107;color:#fff">ARS</span>');
+    expect(html).toContain('<span>Arsenal</span>');
+    expect(html).toContain('>Club quiz · 1 of 10</span>');
+    expect(html).toContain('class="qq-card q-fade has-k is-club" style="--qq-k:#ef0107;--qq-kr:239,1,7"');
+    expect(html).not.toMatch(/qq-cat|EE8707|<img/); // no topic line, not the Clubs rating's orange, no crest
+  });
+  it('the three colours the owner was shown', () => {
+    expect([clubCardColour('#EF0107'), clubCardColour('#003399'), clubCardColour('#000000')]).toEqual([[239, 1, 7], [0, 82, 245], [226, 228, 236]]);
+  });
+  it('every club: 3 to 1 on the card, the badge 4.5 to 1, and the question 4.5 to 1 on its tint', () => {
+    const clubs = Object.values(CLUB_PACKS);
+    expect(clubs.length).toBeGreaterThanOrEqual(157);
+    for (const c of clubs) {
+      const k = clubCardColour(c.color);
+      expect(contrast(hex(k), '#13151C'), c.name).toBeGreaterThanOrEqual(3);
+      expect(contrast(abbrDisc(c.color), abbrInk(c.color) === '#fff' ? '#FFFFFF' : abbrInk(c.color)), c.name).toBeGreaterThanOrEqual(4.5);
+      const tint = [19, 21, 28].map((v, i) => Math.round(v * 0.76 + k[i] * 0.24)); // its strongest, at the bar
+      expect(contrast(hex(tint), '#FFFFFF'), c.name).toBeGreaterThanOrEqual(4.5);
+    }
+  });
+  it('every short name belongs to a club, and App hands the engine the club with its own letters', () => {
+    const names = Object.values(CLUB_PACKS).map((c) => c.name);
+    expect(Object.keys(CLUB_SHORT_NAMES)).toHaveLength(28);
+    for (const [full, short] of Object.entries(CLUB_SHORT_NAMES)) { expect(names).toContain(full); expect(short.length).toBeLessThan(full.length); }
+    // The picker's own rule, shared: ten clubs have no code, and the header shows what was tapped.
+    expect([discLetters('Arsenal'), discLetters('Birmingham'), discLetters('Anderlecht')]).toEqual(['ARS', 'BIR', 'RSCA']);
+    expect(Object.keys(CLUB_PACKS).filter((k) => !CLUB_ABBR[k])).toHaveLength(10);
+    expect(read('App.jsx')).toContain('abbr: clubs.discLetters(activeClub), wideAbbr: clubs.CLUB_ABBR[activeClub] || clubInitials(activePack.name) }');
+    expect(read('screens/QuizScreen.jsx')).toMatch(/import \{ CLUB_ABBR, CLUB_PACKS, discLetters \} from/);
+    expect(read('screens/QuizScreen.jsx')).not.toMatch(/const discLetters/);
+    expect(read('screens/QuizEngine.jsx')).toContain('{short && <span className="sr-only">{club.name}</span>}');
+  });
+  it('Legends (both ways in) and Chaos are "Quiz" over their own name; the banners are the wide window\'s', () => {
+    for (const [props, topic] of [[{ mode: 'legends' }, 'Legends'], [{ mode: 'classic', quizLabel: 'Legends' }, 'Legends'], [{ mode: 'chaos' }, 'Chaos']]) {
+      const html = engine(props);
+      expect(html).toContain('<div class="gh-name">Quiz</div>');
+      expect(html).toContain(`>${topic} · 1 of 2</span>`);
+      expect(html).not.toMatch(/pre-2000|stories that made|take a beat/);
+    }
+    expect(engine({ mode: 'legends' })).not.toContain('qq-slot');
+    expect(engine({ mode: 'classic', quizLabel: 'Legends' })).toContain('qq-slot');
+    expect(read('App.jsx')).not.toContain('t("qb.legends")');
+    expect(read('screens/QuizEngine.jsx')).toMatch(/const wideBanner = wide && \(/);
   });
 });

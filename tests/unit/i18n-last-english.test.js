@@ -281,10 +281,14 @@ describe('the screens and sheets', () => {
   it('the banners, how-to sheets and the share-name sheet in App.jsx print through t()', () => {
     const app = read('src/App.jsx');
     for (const lit of ['📜 Legends & History</div>', '🎭 Chaos</div>', '>Club Quiz</div>', 'You have 60 seconds on the clock', 'You get 20 football statements', 'Who should we say it&apos;s from?', '>Share challenge<', "Here's today's Daily 7"]) expect(app, lit).not.toContain(lit);
-    for (const k of ['qb.legends', 'qb.legendsSub', 'qb.chaos', 'qb.chaosSub', 'cat.ClubQuiz', 'sn.title', 'sn.share', 'sn.noName']) expect(app, k).toContain(`t("${k}")`);
+    // 30 Nov 2026: the three banners are the wide window's alone, and drawn by the quiz engine.
+    const engine = read('src/screens/QuizEngine.jsx');
+    for (const k of ['qb.legends', 'qb.legendsSub', 'qb.chaos', 'qb.chaosSub', 'cat.ClubQuiz']) { expect(engine, k).toContain(`t("${k}")`); expect(app, k).not.toContain(`t("${k}")`); }
+    for (const k of ['sn.title', 'sn.share', 'sn.noName']) expect(app, k).toContain(`t("${k}")`);
     expect(app).toContain('hotstreak: { titleKey:"home.mode.hotstreak", stepKey:"help.hotstreak" },');
     expect(app).toContain('truefalse: { titleKey:"help.truefalse.title", stepKey:"help.truefalse" },');
     // App.jsx is on Home's eager path: the sheets' lines must be in en.home.js.
-    for (const k of Object.keys(STEP6_EN).filter((x) => /^(help\.|qb\.|sn\.|toast\.)/.test(x))) expect(enHome[k], k).toBe(STEP6_EN[k]);
+    for (const k of Object.keys(STEP6_EN).filter((x) => /^(help\.|sn\.|toast\.)/.test(x))) expect(enHome[k], k).toBe(STEP6_EN[k]);
+    for (const k of Object.keys(STEP6_EN).filter((x) => x.startsWith('qb.'))) expect(Object.hasOwn(enHome, k), k).toBe(false);
   });
 });

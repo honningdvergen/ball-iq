@@ -952,3 +952,8 @@ export const CLUB_SEARCH_NICKNAMES = {
   cherries: "Bournemouth", eagles: "Crystal Palace", cottagers: "Fulham",
   bees: "Brentford", toon: "Newcastle", irons: "West Ham",
 };
+
+// The letters on a club's badge in the Quiz picker and on a club quiz's header
+// (screens/QuizScreen.jsx and QuizEngine.jsx): its code above, else its first
+// three letters. One rule for both, so a player meets the badge they tapped.
+export const discLetters = (key) => CLUB_ABBR[key] || CLUB_PACKS[key].name.slice(0, 3).toUpperCase();

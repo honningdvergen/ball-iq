@@ -1174,4 +1174,6 @@ export const STEP7_EN = {
   'ms.askFewer': 'Can you do it in fewer?',
   'ms.askMatch': 'Can you match that?',
   'ms.askGet': 'Can you get it?',
+  // A club quiz's header (30 Nov 2026).
+  'quiz.clubQuiz': 'Club quiz',
 };
