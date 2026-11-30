@@ -36,6 +36,6 @@ describe('one back arrow', () => {
         n++;
       }
     }
-    expect(n).toBe(34); // the shared game header's is one more (30 Nov 2026)
+    expect(n).toBe(33); // the shared game header's is one more and Draft's own one less (30 Nov 2026)
   });
 });

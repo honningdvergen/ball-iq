@@ -38,7 +38,6 @@ export const STEP7_EN = {
   'dr.today': 'Today’s board',
   'dr.spinOf': 'Spin {n} of {total}',
   'dr.respun': 'Re-spin used',
-  'dr.respinAria': 'Re-spin this squad',
   'dr.respin': 'Re-spin',
   'dr.onCourse': 'On course for {n} points',
   'dr.meta': 'Finished {pos} · {pts} points · scored {gf}, conceded {ga}',

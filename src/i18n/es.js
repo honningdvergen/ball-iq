@@ -1320,7 +1320,6 @@ export default {
   'dr.today': 'Tablero de hoy',
   'dr.spinOf': 'Giro {n} de {total}',
   'dr.respun': 'Giro extra usado',
-  'dr.respinAria': 'Volver a girar esta plantilla',
   'dr.respin': 'Repetir giro',
   'dr.onCourse': 'Rumbo a {n} puntos',
   'dr.meta': 'Acabó {pos} · {pts} puntos · {gf} a favor, {ga} en contra',

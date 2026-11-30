@@ -495,7 +495,13 @@ describe('Draft No. N, par and the share', () => {
   it('the screen shows the number and par, and its start and finish reach the funnel', () => {
     const app = readFileSync(new URL('../../src/App.jsx', import.meta.url), 'utf8');
     const screen = readFileSync(new URL('../../src/screens/Draft.jsx', import.meta.url), 'utf8');
-    expect(screen).toMatch(/<GameTitle no=\{no\}/);
+    // Since 30 Nov 2026 in the shared game header, where the spin is the part that always shows.
+    expect(screen).toContain('<GameHeader title="Draft" onBack={onBack}');
+    expect(screen).toContain('<GameLine no={no} text={sub} keepText={!intro} />');
+    expect(screen.match(/<Head /g)).toHaveLength(2);
+    expect(screen).toContain('sub={t(isPractice ? "dr.practice" : "dr.introSub")} intro onBack={onBack}');
+    // Re-spin is its icon: its name is the words it used to print, and once used it is disabled.
+    expect(screen).toMatch(/disabled=\{g\.respun\}\s+aria-label=\{t\(g\.respun \? "dr\.respun" : "dr\.respin"\)\}/);
     expect(screen).toMatch(/const number = isPractice \? 0 : draftNumber\(day\);/);
     // The words are a key since i18n step 7 (en: "Par today: {par} points").
     expect(screen).toMatch(/"dr\.parToday"/);

@@ -21,7 +21,7 @@
 // draft-start / draft-finish). It still sends no daily-completed event, so it
 // feeds no streak, no day bar and no "Next up": an optional bonus. See the
 // note on board() in draftModel.js for why it is not a full daily yet.
-import GameTitle from "../components/GameTitle.jsx";
+import GameHeader, { GameLine } from "../components/GameHeader.jsx";
 import React, { useCallback, useEffect, useMemo, useState } from "react";
 import { Info, RefreshCw } from "lucide-react";
 import { dayIndexForDate } from "../lib/date.js";
@@ -227,7 +227,10 @@ function DraftGame({ D, day, isPractice, onBack, services, onAnother }) {
   if (!g.started) {
     return (
       <div className="screen dr" style={SKIN}>
-        <Head no={number} sub={t("dr.introSub")} onBack={onBack} info={info} onInfo={() => setInfo((v) => !v)} />
+        {/* A practice board has no number, so its line must fit whole on its own:
+            the words it ends on ("Practice board"), where "Eleven spins. One
+            season." does not fit at 320 (HQ, 30 Nov 2026). */}
+        <Head no={number} sub={t(isPractice ? "dr.practice" : "dr.introSub")} intro onBack={onBack} info={info} onInfo={() => setInfo((v) => !v)} />
         {info && <DraftInfo onClose={() => setInfo(false)} />}
         <div className="dr-intro">
           <h2>{t("dr.introH")}</h2>
@@ -261,8 +264,12 @@ function DraftGame({ D, day, isPractice, onBack, services, onAnother }) {
       <Head no={number} sub={done ? (isPractice ? t("dr.practice") : t("dr.today")) : t("dr.spinOf", { n: at + 1, total: SPINS })} onBack={onBack}
         info={info} onInfo={() => setInfo((v) => !v)}
         right={!done && (
-          <button className="dr-respin" onClick={onRespin} disabled={g.respun} aria-label={g.respun ? t("dr.respun") : t("dr.respinAria")}>
-            <RefreshCw size={15} strokeWidth={2.4} aria-hidden="true" />{g.respun ? t("dr.respun") : t("dr.respin")}
+          /* Its icon alone (30 Nov 2026; Alex, on the drawing: "Yes, build it").
+             The words it printed are its name. Once used it stays where it is,
+             grey and disabled, so nothing beside it moves. */
+          <button type="button" className="gh-tile dr-respin" onClick={onRespin} disabled={g.respun}
+            aria-label={t(g.respun ? "dr.respun" : "dr.respin")} title={t(g.respun ? "dr.respun" : "dr.respin")}>
+            <RefreshCw size={20} strokeWidth={2.4} aria-hidden="true" />
           </button>
         )} />
       {info && <DraftInfo onClose={() => setInfo(false)} />}
@@ -333,20 +340,25 @@ function DraftGame({ D, day, isPractice, onBack, services, onAnother }) {
   );
 }
 
-function Head({ no, sub, onBack, right, info, onInfo }) {
+// The header every game has (components/GameHeader.jsx, 30 Nov 2026), with two
+// tiles in its slot while a spin can be swapped: Re-spin, then (i). The spin
+// always shows, so where both do not fit it is the number that goes (keepText).
+// The opening card has no spin to keep, and at 320 its words do not fit even
+// alone (180 in Spanish, 168 of room): there, as in every game, the number
+// stays and the words go whole. The card's first row says them.
+function Head({ no, sub, onBack, right, info, onInfo, intro = false }) {
   const t = useT();
   return (
-    <div className="dr-head">
-      {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>}
-      <div style={{ flex: 1, minWidth: 0 }}>
-        <GameTitle no={no} className="dr-head-title">Draft</GameTitle>
-        <div className="dr-head-sub">{sub}</div>
+    <GameHeader title="Draft" onBack={onBack} slot={(
+      <div className="dr-tiles">
+        {right}
+        <button type="button" className="gh-tile dr-info-btn" onClick={onInfo} aria-expanded={info} aria-label={t("dr.infoAria")} title={t("dr.infoAria")}>
+          <Info size={18} strokeWidth={2.2} aria-hidden="true" />
+        </button>
       </div>
-      {right}
-      <button type="button" className="icon-btn dr-info-btn" onClick={onInfo} aria-expanded={info} aria-label={t("dr.infoAria")} title={t("dr.infoAria")}>
-        <Info size={18} strokeWidth={2.2} aria-hidden="true" />
-      </button>
-    </div>
+    )}>
+      <GameLine no={no} text={sub} keepText={!intro} />
+    </GameHeader>
   );
 }
 
