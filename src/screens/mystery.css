@@ -31,12 +31,26 @@
 /* On the finish the streak chip takes what the name leaves (components/StreakChip.jsx). */
 .mq-top.is-over .mq-title { flex: 0 1 auto; }
 .mq-name { font-size: 20px; line-height: 1.2; font-weight: 800; letter-spacing: -0.01em; color: var(--t1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-/* Wraps whole words on a narrow phone rather than cutting "Unlimited guesses". */
 .mq-sub {
   margin-top: 3px; font-size: 13.5px; line-height: 1.25; font-weight: 500; color: var(--t2);
   font-variant-numeric: tabular-nums;
 }
 .mq-sub b { font-weight: 800; }
+/* "No. 120 · Unlimited guesses" on one line (30 Nov 2026), as Home's rows do it
+   (app.css, .t7s-sub and .t7s-p, which the static page does not load): a row of
+   parts that is one line high and wraps, so a part with no room falls to a
+   second line that is never drawn. The race's line has the class .mq-sub too
+   and is a sentence: this is only for the daily's (.is-line). */
+.mq-sub.is-line { display: flex; flex-wrap: wrap; align-content: flex-start; row-gap: 12px; height: 1.25em; overflow: hidden; white-space: nowrap; }
+.mq-sub.is-line .t7s-p { flex: none; max-width: 100%; white-space: pre; overflow: hidden; text-overflow: ellipsis; }
+/* An archive day has a third part, "archive". The three stopped fitting at 383
+   wide and under (measured in WebKit, "No. 63 · Unlimited guesses · archive";
+   Spanish at 381): from there "archive" stands before "Unlimited guesses", so
+   what is dropped is not the word that says this is not today's. */
+@media (max-width: 383px) {
+  .mq-sub.is-line .t7s-p:nth-child(3) { order: 1; }
+  .mq-sub.is-line .t7s-p:nth-child(2) { order: 2; }
+}
 .mq-rules { margin: 14px 4px 0; font-size: 13.5px; line-height: 1.5; color: var(--t2); text-wrap: pretty; }
 
 /* ── The pitch card ──────────────────────────────────────────────────────── */

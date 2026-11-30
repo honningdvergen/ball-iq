@@ -26,6 +26,7 @@ import { photoView } from '../lib/photoCrop.js';
 import { usePlayerPool } from '../lib/usePlayerPool.js';
 import { rankPlayerSuggestions, suggestionSubtitle, SUGGEST_MAX } from '../lib/playerSearch.js';
 import { MODE_ACCENT } from '../lib/accents.js';
+import { rowLine } from '../lib/rowLine.jsx';
 import { dateToYMD } from '../lib/date.js';
 import { useKeyboardAwareInput, visibleBottom } from '../lib/useKeyboardAwareInput.js';
 // The day's answer: from the schedule the SITE serves when an installed app
@@ -448,11 +449,20 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
         )}
         <div className="mq-title">
           {!embedded && <div className="mq-name">Mystery Player</div>}
-          <div className="mq-sub">
-            {embedded && <b style={{ color: MODE_ACCENT.mystery }}>{t('game.no', { n: mysteryNumber(date) })}</b>}
-            {!embedded && `${t('game.no', { n: mysteryNumber(date) })} · ${t('mp.unlimited')}`}
-            {isArchive ? ` · ${t('mp.archive')}` : ''}
-          </div>
+          {/* ONE LINE, BY HOME'S RULE (30 Nov 2026; lib/rowLine.jsx, .is-line in
+              mystery.css): each part is whole or not shown. At 320 the line
+              wrapped; there it is the number alone, or the number and
+              "archive" on an archive day. */}
+          {embedded ? (
+            <div className="mq-sub">
+              <b style={{ color: MODE_ACCENT.mystery }}>{t('game.no', { n: mysteryNumber(date) })}</b>
+              {isArchive ? ` · ${t('mp.archive')}` : ''}
+            </div>
+          ) : (
+            <div className="mq-sub is-line">
+              {rowLine(`${t('game.no', { n: mysteryNumber(date) })} · ${t('mp.unlimited')}${isArchive ? ` · ${t('mp.archive')}` : ''}`)}
+            </div>
+          )}
         </div>
         {/* Once the result is up the streak has this corner, as on the other finishes. */}
         {done && answer && <StreakChip streak={finishStreak} isArchive={isArchive} floor />}

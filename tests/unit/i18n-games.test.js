@@ -14,6 +14,13 @@
 //     entries were byte-identical, and a script that first proved it re-serialises the old file
 //     byte for byte rewrote each of the four by one rule and matched the new render byte for
 //     byte: the header row has the class "tt-head" (app.css, narrower gaps under 340).
+//     INTENDED CHANGE, 30 Nov 2026 (the app's plain fixes, 2: Mystery Player's header line is one
+//     line). Fifteen entries were replaced, and only those: every "mystery: ..." entry but the
+//     two embedded ones. The new render was dumped with a temporary copy of this test, 57 of 72
+//     entries were byte-identical, and a script that first proved it re-serialises the old file
+//     byte for byte rewrote each of the fifteen by one rule and matched the new render byte for
+//     byte: the line under the name is cut at " · " into pieces as Home's rows are (.is-line,
+//     .t7s-p). Its words and their order are the same.
 //     INTENDED CHANGE, 30 Nov 2026 (boiling is orange-red on Mystery Player's guess rows;
 //     ball-iq-audit 2026-11-30/boiling/boiling-1.png, the right phone). One entry was replaced,
 //     and only that one: "mystery: archive, two guesses", the only one with a boiling row. The new
