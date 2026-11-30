@@ -7,7 +7,7 @@
 //
 // ⚠️ NO IMPORT FROM App.jsx and nothing from app.css: the screen also mounts as
 // an island on the static /mystery-player/ page. Its styles are mystery.css.
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Lock, Lightbulb, Users, Shield, CalendarRange, Flag, Cake, ChevronRight, ArrowDown, ArrowUp, Shirt, ExternalLink } from 'lucide-react';
 import { photoView } from '../lib/photoCrop.js';
 import { heatPosition, heatColour } from '../lib/mysteryHeat.js';
@@ -67,6 +67,9 @@ export function FlagImg({ src, className = 'mq-flag' }) {
     onError={(e) => { e.currentTarget.style.display = 'none'; }} />;
 }
 
+/** How long to wait before fetching a photo that failed again: three tries, further and further apart. */
+export const PHOTO_RETRY_MS = [1500, 6000, 20000];
+
 /**
  * The round face: the reviewed photo cropped on the head (lib/photoCrop.js), or
  * the shirt in a ring from the guest Profile when there is none. Production has
@@ -80,6 +83,29 @@ export function Face({ entry, px, ring = false }) {
   // must not leave an empty dark circle: the shirt takes its place, as for a
   // player with no photo. Keyed on the picture, so a new one gets its own try.
   const [failedSrc, setFailedSrc] = useState(null);
+  const src = v?.src;
+  // ONE FAILED LOAD WAS FINAL (30 Nov 2026): Alex's phone showed the shirt for
+  // Van Basten, whose photo is in the app. So it is fetched again a few times,
+  // and whenever the phone is back online. Off the page, so the shirt stays
+  // until the photo is here and nothing flickers.
+  useEffect(() => {
+    if (!src || failedSrc !== src) return undefined;
+    const waits = [...PHOTO_RETRY_MS];
+    let timer = 0; let busy = false; let gone = false;
+    const wait = () => { if (waits.length) timer = setTimeout(fetchAgain, waits.shift()); };
+    function fetchAgain() {
+      if (busy || gone) return;
+      busy = true; clearTimeout(timer);
+      const img = new Image();
+      img.referrerPolicy = 'no-referrer';
+      img.onload = () => { if (!gone) setFailedSrc(null); };
+      img.onerror = () => { busy = false; if (!gone) wait(); };
+      img.src = src;
+    }
+    wait();
+    window.addEventListener('online', fetchAgain);
+    return () => { gone = true; clearTimeout(timer); window.removeEventListener('online', fetchAgain); };
+  }, [src, failedSrc]);
   if (!v || failedSrc === v.src) {
     return (
       <span className={`mq-face is-none${ring ? ' is-ring' : ''}`} style={size} aria-hidden="true">
