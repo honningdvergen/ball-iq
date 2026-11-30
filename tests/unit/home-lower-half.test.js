@@ -60,7 +60,10 @@ describe('the lower half of Home is two plain cards of rows', () => {
   it('NEW and PREVIEW are the small tag, in the row\'s colour', () => {
     expect(cards(GUEST)[1].match(/<span class="t7s-tag">NEW<\/span>/g)).toHaveLength(2);
     expect(HOME).toContain('<span className="t7s-tag">{t("home.ballpark.tag")}</span>');
-    expect(CSS).toMatch(/\.t7s-tag\{flex:none;margin-left:8px;padding:2px 7px;border-radius:6px;background:rgba\(var\(--mode-rgb\),0\.18\);color:var\(--mode\);font-size:10\.5px;font-weight:800;letter-spacing:0\.08em;\}/);
+    // 30 Nov 2026: 11 (it was 10.5). One does not fit at 11 and keeps 10.5: a preview build's tag
+    // in Spanish, on the narrowest phones (app.css says where, measured).
+    expect(CSS).toMatch(/\.t7s-tag\{flex:none;margin-left:8px;padding:2px 7px;border-radius:6px;background:rgba\(var\(--mode-rgb\),0\.18\);color:var\(--mode\);font-size:11px;font-weight:800;letter-spacing:0\.08em;\}/);
+    expect(CSS).toContain('@media (max-width:322px){[data-preview] .t7s-tag:lang(es){font-size:10.5px;}}');
   });
   it('with no pill to say it, a Mystery Player in progress or finished says so in its grey line', () => {
     const line = (name) => cards(GOLDEN[name])[1].match(/<span class="t7s-name">Mystery Player<\/span>.*?<span class="t7s-sub">(.*?)<\/span><\/span>/)[1].replace(/<[^>]+>/g, '');
