@@ -14,7 +14,9 @@
 // no challenge it draws that line.
 //
 // In the shared game header (components/GameHeader.jsx, 30 Nov 2026) it takes
-// the whole line, the puzzle's number too. `before` is drawn ahead of it, and
+// the whole line, the puzzle's number too, 6 under the name (app.css, .gh
+// .ch-line): that header is 50 high with a challenge in it and 44 without.
+// Footle's own header has no such room and stays 44. `before` is drawn ahead of it, and
 // only when there is a challenge: the number, for a screen reader alone.
 //
 // One line, always: a long name trims, the score never does, and "Beat it?"

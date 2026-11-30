@@ -22,6 +22,9 @@
 //     TRANSFER TRAIL: eight entries (64 byte-identical). The same header; "Whose career is
 //     this?" is for a screen reader alone, the finished words follow the number, and the guesses
 //     left are the five dots, unchanged, beside a live line only a screen reader gets.
+//     THEN, the same day (6 under the name for a mate's score; Alex: "Yes, use 6"): the box round
+//     the dots has the class gh-mid in place of its inline flex-shrink. Only the four Trail
+//     entries still being played moved (68 byte-identical), by that one rule.
 //     INTENDED CHANGE, 30 Nov 2026 (the app's plain fixes, 1: "Transfer Trail" whole at 320).
 //     Four entries were replaced, and only those: the four "trail: ..." entries of a game still
 //     being played. The new render was dumped with a temporary copy of this test, 68 of 72

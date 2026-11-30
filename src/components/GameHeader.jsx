@@ -7,8 +7,9 @@
  * the number beside the title, under it, or as "#10". Now: the back tile, the
  * name, one grey line under it, and ONE slot on the right (help, progress, the
  * streak). It stands where Mystery Player's did: 8 under the screen's top and
- * at the app's side gutter, and it is 44 high in every state but one (`tall`). The look is in
- * app.css (.gh): the app only. The static pages keep their own masthead line,
+ * at the app's side gutter, and it is 44 high in every state but two: 50 with
+ * a mate's score to beat, and a Stitch-up (`tall`). The look is in app.css
+ * (.gh): the app only. The static pages keep their own masthead line,
  * so a screen that is also an island does not draw this when `embedded`.
  *
  * The name is not a heading: App.jsx has the screen's one <h1> (sr-only), and
@@ -16,7 +17,8 @@
  *
  *   title     the game's name, always whole
  *   onBack    the game's own back behaviour; none = no tile
- *   slot      what stands on the right
+ *   slot      what stands on the right; one lower than the tile goes in a
+ *             .gh-mid, which keeps it level with the tile in a taller header
  *   over      the result is up and the slot is the streak chip, which takes
  *             what the title leaves (components/StreakChip.jsx)
  *   tall      a Stitch-up's only: its line is a sentence with a name in it,

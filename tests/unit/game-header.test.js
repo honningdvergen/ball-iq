@@ -44,12 +44,21 @@ describe('the shared game header', () => {
     expect(users).toEqual(['TransferTrail']);
     expect(read('screens/TransferTrail.jsx')).toContain('tall={!!stitch}');
   });
-  it('44 high in every state: 24 + 3 + 17 beside the 44 tile, and the line is one line', () => {
+  it('44 high: 24 + 3 + 17 beside the 44 tile, and the line is one line', () => {
     expect(css).toMatch(/\.gh\{display:flex;align-items:center;gap:12px;padding:8px 0;\}/);
     expect(css).toMatch(/\.gh-tile\{[^}]*width:44px;height:44px;[^}]*border:0;border-radius:14px;background:var\(--s1\);color:var\(--t2\);/);
     expect(css).toMatch(/\.gh-name\{font-size:20px;line-height:24px;font-weight:800;/);
     expect(css).toMatch(/\.gh-sub\{display:flex;flex-wrap:wrap;align-content:flex-start;[^}]*height:17px;margin-top:3px;font-size:13\.5px;line-height:17px;font-weight:500;[^}]*overflow:hidden;\}/);
     expect(css).toContain('.gh-sub.is-text{align-content:flex-end;}');
+  });
+  it('a mate\'s score to beat stands 6 under the name, and what is beside the name does not move', () => {
+    expect(css).toContain('.gh .ch-line{margin-top:6px;}');
+    expect(css).toContain('.gh > .gh-tile{align-self:flex-start;}');
+    expect(css).toContain('.gh-mid{flex:none;align-self:flex-start;display:flex;align-items:center;height:44px;}');
+    expect(read('screens/TransferTrail.jsx')).toMatch(/<div className="gh-mid">\s*<span role="status" className="sr-only">/);
+    // No :has() for it (old Android WebViews), and nothing on the chip itself: Footle draws the same one.
+    expect(css.slice(css.indexOf('THE SHARED GAME HEADER')).replace(/\/\*[\s\S]*?\*\//g, '')).not.toContain(':has(');
+    expect(read('components/ChallengeBanner.jsx').replace(/^\/\/.*$/gm, '')).not.toMatch(/margin/);
   });
   it('the arrow is the app\'s one back arrow', () => {
     expect(read('components/GameHeader.jsx')).toContain('<BackArrow />');

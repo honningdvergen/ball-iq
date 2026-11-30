@@ -450,7 +450,7 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
             /* Guesses left, drawn. The words are a live line for a screen
                reader: it hears the new count after every guess, and the last
                one's red is not its only sign. */
-            <div style={{ flexShrink: 0 }}>
+            <div className="gh-mid">
               <span role="status" className="sr-only">{t("game.left", { count: left })}</span>
               <div aria-hidden="true" style={{ display: "flex", gap: 5 }}><LeftDots left={left} /></div>
             </div>

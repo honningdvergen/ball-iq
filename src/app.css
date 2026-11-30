@@ -4089,8 +4089,9 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
 /* THE SHARED GAME HEADER (30 Nov 2026; components/GameHeader.jsx, which says what goes where, and
    the drawings in ball-iq-audit 2026-11-30/app-pass/header/). The back tile at the app's gutter, 8
    under the screen's top; the name 20/800 over one grey line 13.5/500; one slot on the right.
-   24 + 3 + 17 = the tile's 44, so the header is one height in every state. A screen that needs
-   other room under it says so in its own stylesheet (.gh there). Filled, not outlined. */
+   24 + 3 + 17 = the tile's 44, so the header is one height in every state but two: a mate's score
+   to beat (below) and a Stitch-up (.is-tall). A screen that needs other room under it says so in
+   its own stylesheet (.gh there). Filled, not outlined. */
 .gh{display:flex;align-items:center;gap:12px;padding:8px 0;}
 .gh-tile{flex:none;width:44px;height:44px;min-width:44px;padding:0;border:0;border-radius:14px;background:var(--s1);color:var(--t2);display:grid;place-items:center;font-family:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;}
 .gh-tile svg{display:block;}
@@ -4100,11 +4101,19 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
 .gh-name{font-size:20px;line-height:24px;font-weight:800;letter-spacing:-0.01em;color:var(--t1);-webkit-text-fill-color:var(--t1);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 /* The second line is one line high and wraps: the piece that does not fit falls to a line that is
    never drawn (Home's .t7s-sub). .is-text packs the row to its last line, so it is the number that
-   goes. The 3px over it belong to the line, not to the box round it, so that a mate's score to beat
-   (ChallengeBanner, 20 high in its place) still makes 44. */
+   goes. The 3px over it belong to the line, not to the box round it: a mate's score to beat stands
+   in its place with its own room over it (.ch-line, below). */
 .gh-sub{display:flex;flex-wrap:wrap;align-content:flex-start;row-gap:12px;height:17px;margin-top:3px;font-size:13.5px;line-height:17px;font-weight:500;color:var(--t2);-webkit-text-fill-color:var(--t2);font-variant-numeric:tabular-nums;overflow:hidden;}
 .gh-sub.is-text{align-content:flex-end;}
 .gh-p{flex:none;max-width:100%;white-space:pre;overflow:hidden;text-overflow:ellipsis;}
+/* A MATE'S SCORE TO BEAT (ChallengeBanner, 20 high): 6 under the name, where 0 had the two lines
+   touching (Alex, 30 Nov 2026: "Yes, use 6"). 24 + 6 + 20 = 50, all of it downwards. So what
+   stands beside the name is held to the tile's 44 and never centred on the 50: the tile itself,
+   and a slot lower than it (.gh-mid, the Trail's dots). In every other state they stand where
+   centring put them. Footle has its own header and its own room. */
+.gh .ch-line{margin-top:6px;}
+.gh > .gh-tile{align-self:flex-start;}
+.gh-mid{flex:none;align-self:flex-start;display:flex;align-items:center;height:44px;}
 /* Once the result is up the streak chip takes what the name leaves (components/StreakChip.jsx).
    "Mystery Player" is 147.6 wide and a 320pt phone with a three-figure streak has 147 (measured in
    WebKit: the name was cut). So the name may come 4 closer to the chip than the gap; nothing moves
