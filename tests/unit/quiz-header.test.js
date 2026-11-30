@@ -52,6 +52,12 @@ describe('the quiz under the shared header', () => {
     // clips, where WebKit cut the short form with dots for them.
     expect(read('screens/QuizEngine.jsx')).toContain('{!fits && <span className="sr-only">{t("quiz.nOf", { n, total })}</span>}');
   });
+  it('the gaps under the header are the drawn ones: 14 to the steps, 20 to the card, 14 in Survival', () => {
+    const css = read('screens/quizQuestion.css');
+    expect(css).toContain('.qq .qq-steps.is-row{margin-top:14px;}');
+    expect(css).toContain('.qq .qq-steps.is-row ~ .qq-card{margin-top:20px;}');
+    expect(css).toContain('.qq .qq-top ~ .qq-card{margin-top:14px;}');
+  });
   it('the room over the question goes with the line it belonged to, and pass and play keeps both', () => {
     const css = read('screens/quizQuestion.css');
     expect(css).toContain('.qq .qq-cat + .qq-q{margin-top:18px;}');
