@@ -56,13 +56,16 @@ describe('the score to beat sits in the header, over nothing', () => {
     expect(code).toMatch(/className="ch-chip"[^>]*height: 20[^>]*background: `rgba\(\$\{rgb\},0\.16\)`/);
   });
   it('each game puts it where its usual second line was, and only on the live puzzle', () => {
-    expect(read('screens/Top10.jsx')).toContain('sub={isArchive || embedded ? sub : <ChallengeBanner game="top10" edition={number} finished={g.done}>{sub}</ChallengeBanner>}');
+    // In the shared game header (30 Nov 2026) it takes the whole second line, the number too,
+    // which is then there for a screen reader alone.
+    expect(read('screens/Top10.jsx')).toMatch(/line=\{isArchive \|\| embedded \? null : \(\s*<ChallengeBanner game="top10" edition=\{number\} finished=\{g\.done\} before=\{<span className="sr-only">\{t\("game\.no", \{ n: number \}\)\}<\/span>\}>\s*<GameLine no=\{number\} text=\{sub\} \/>/);
     expect(read('screens/TransferTrail.jsx')).toContain('<ChallengeBanner game="trail" edition={daily && !isArchive ? number : -1} finished={done}>');
     expect(read('games/FootballWordle.jsx')).toContain('<div className="wd-sub"><ChallengeBanner game="footle" edition={isArchive ? -1 : getFootleNumber(date)} finished={state.status !== "playing"}>');
     // The chip is 20px where Footle's own line is 17px: the gap above it goes, so the header stays 44px.
     expect(read('games/footle.css')).toContain('.wd-sub:has(.ch-line){margin-top:0;}');
-    // Top 10 hides its second line when a short phone has the keyboard up: not when it is the score to beat.
-    expect(read('screens/top10.css')).toContain('.t10.is-tight .t10-head-sub:has(.ch-line) { display: block; }');
+    // Top 10 hid its second line when a short phone had the keyboard up, except a score to beat. Since
+    // 30 Nov 2026 the number is on that line, so nothing there hides it (it costs no height).
+    expect(read('screens/top10.css')).not.toMatch(/is-tight \.(t10-head-sub|gh-sub|gh-t)/);
     for (const f of ['screens/Top10.jsx', 'screens/TransferTrail.jsx', 'games/FootballWordle.jsx']) {
       expect((read(f).match(/<ChallengeBanner /g) || []).length, f).toBe(1);
     }

@@ -16,6 +16,8 @@
   margin-right: auto;
 }
 
+/* The app's header is the one every game has (components/GameHeader.jsx, .gh in
+   app.css). The .t10-head below is the static page's line, and the library's. */
 .t10-head { display: flex; align-items: center; gap: 10px; padding: 8px 4px; }
 .t10-head.is-embedded { padding: 2px 4px 8px; }
 /* Once the result is up (25 Nov 2026): the title keeps its own width and the
@@ -227,13 +229,11 @@
 
 /* A short phone with the keyboard up: the header gives its room to the board.
    The question stays; the lines that explain it go until the keyboard does. */
-.t10.is-tight .t10-head { padding-top: 2px; padding-bottom: 2px; }
-/* The status row (lives and count) stays: it is what is being played for. */
-.t10.is-tight .t10-head-sub { display: none; }
-/* Except a mate's score to beat (ChallengeBanner): it is the reason this
-   player is here, and it costs no room, since the 44px back button sets the
-   header's height with or without a second line (18 Nov 2026). */
-.t10.is-tight .t10-head-sub:has(.ch-line) { display: block; }
+.t10.is-tight .gh, .t10.is-tight .t10-head { padding-top: 2px; padding-bottom: 2px; }
+/* The status row (lives and count) stays: it is what is being played for. So
+   does the header's second line since 30 Nov 2026: the puzzle's number is on it
+   (it was beside the title, which stayed), and it costs no room, since the 44px
+   back tile sets the header's height with or without it. */
 .t10.is-tight .t10-q-title { font-size: 17px; }
 .t10.is-tight .t10-info { width: 22px; height: 22px; }
 .t10.is-tight .t10-info::before { top: -11px; right: -11px; bottom: -11px; left: -11px; }

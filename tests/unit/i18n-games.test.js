@@ -17,6 +17,8 @@
 //     MYSTERY PLAYER: 15 entries (57 byte-identical). The header is .gh: the back tile's arrow at
 //     18/2.25, the name, "No. N" without "· Unlimited guesses" ("· archive" stays on the one
 //     archive entry), and the help tile's class.
+//     TOP 10: eleven entries (61 byte-identical). The same header; "No. N · Name all ten" (a list
+//     opened by name has no number), or the finished words after the number.
 //     INTENDED CHANGE, 30 Nov 2026 (the app's plain fixes, 1: "Transfer Trail" whole at 320).
 //     Four entries were replaced, and only those: the four "trail: ..." entries of a game still
 //     being played. The new render was dumped with a temporary copy of this test, 68 of 72
@@ -545,12 +547,12 @@ describe('Spanish (biq_lang=es)', () => {
   it('Top 10', () => {
     const fresh = unq(now['top10: fresh, a player list']);
     // The date and the clue are behind the (i) since the redraw (28 Nov 2026); the count, the pills.
-    for (const s of ['>Nombra los diez. Tres vidas.<', 'aria-label="Sobre esta lista"', '>0 de 10<', 'aria-label="Te quedan 3 de 3 vidas"', 'aria-label="Los diez"', '>Pista · quedan 3<', '>Enséñame la lista<', 'placeholder="Escribe un jugador…"']) expect(fresh).toContain(s);
+    for (const s of ['<span class="gh-p"> · Nombra los diez</span>', 'aria-label="Sobre esta lista"', '>0 de 10<', 'aria-label="Te quedan 3 de 3 vidas"', 'aria-label="Los diez"', '>Pista · quedan 3<', '>Enséñame la lista<', 'placeholder="Escribe un jugador…"']) expect(fresh).toContain(s);
     expect(unq(now['top10: fresh, a nation list with no clue label or note'])).toContain('placeholder="Escribe un país…"');
     expect(unq(now['top10: out of lives'])).toContain('>Sin vidas<');
-    expect(unq(now['top10: out of lives'])).toContain('>La lista completa<');
+    expect(unq(now['top10: out of lives'])).toContain('> · La lista completa<');
     expect(unq(now['top10: gave up on nought'])).toContain('>Hoy tocaba una difícil<');
-    expect(unq(now['top10: perfect, no miss'])).toContain('>Diez de diez<');
+    expect(unq(now['top10: perfect, no miss'])).toContain('> · Diez de diez<');
     expect(unq(now['top10: perfect, no miss'])).toContain('>Sin un solo fallo<');
     expect(unq(now['top10: perfect, one life spare'])).toContain('>Con 1 vida de sobra<');
     expect(unq(now['top10: perfect, two lives spare'])).toContain('>Con 2 vidas de sobra<');

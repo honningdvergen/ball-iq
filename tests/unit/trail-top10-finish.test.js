@@ -289,7 +289,7 @@ describe('Top 10: the ten are on the card, in one column', () => {
     expect(html).not.toContain('is-miss');
     expect(html).toMatch(/<\/ol><\/div><p class="rc-note">Without a single miss<\/p><button type="button" class="rc-act">/);
     expect(html).toContain('Share my 10/10');
-    expect(html).toContain('>Perfect ten<');
+    expect(html).toContain('> · Perfect ten<');
     t10Day({ picks: [...picks(['zz']), ...FIRST(10)], score: 10, hints: [0] });
     expect(top10()).toContain('<p class="rc-note">With 2 lives to spare · One hint used.</p>');
   });
@@ -303,9 +303,10 @@ describe('Top 10: the ten are on the card, in one column', () => {
     t10Day({ picks: FIRST(7), gaveUp: true, score: 7 });
     const html = top10();
     const head = html.slice(0, html.indexOf('<div class="t10-result">'));
-    expect(head).toContain('<div class="t10-head is-over">');
-    expect(head).toContain('>Top 10</span>');
-    expect(head).toContain('<div class="t10-head-sub">The list, in full</div>');
+    // The shared game header since 30 Nov 2026 (components/GameHeader.jsx).
+    expect(head).toContain('<div class="gh is-over">');
+    expect(head).toContain('<div class="gh-name">Top 10</div>');
+    expect(head).toContain('<span class="gh-p"> · The list, in full</span>');
     expect(head).toMatch(/<span class="dd-stk-slot has-floor" style="--stk-min:48px;--stk-min-sh:56px"><span class="dd-stk" title="4-day daily streak">/);
     expect(head).not.toContain('t10-lives');
     expect(head.endsWith('</span></span></div>')).toBe(true);              // and nothing between the header and the card
@@ -432,7 +433,9 @@ describe('the look that was agreed (the drawings\' measures)', () => {
   it('the card sits 14px under the finished header on both screens (the header\'s own 8 and 6 more)', () => {
     expect(read('src/screens/TransferTrail.jsx')).toMatch(/\{done && trailCard && \([\s\S]{0,500}<div style=\{\{ marginTop: 6 \}\}>/);
     expect(read('src/screens/top10.css')).toContain('.t10-result { margin-top: 6px; text-align: left; }');
-    expect(read('src/screens/top10.css')).toContain('.t10-head { display: flex; align-items: center; gap: 10px; padding: 8px 4px; }');
+    // the header's own 8 is the shared game header's since 30 Nov 2026 (app.css)
+    expect(read('src/app.css')).toContain('.gh{display:flex;align-items:center;gap:12px;padding:8px 0;}');
+    expect(read('src/screens/top10.css')).not.toMatch(/\.t10 \.gh ?\{/);
   });
 });
 

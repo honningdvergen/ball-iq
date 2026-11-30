@@ -11,7 +11,7 @@
 // The board is two columns of five ON PURPOSE. Ten rows in one column push the
 // guess box under a phone keyboard; this way the question, the box and all ten
 // ranks stay visible while typing, which is the whole game.
-import GameTitle from "../components/GameTitle.jsx";
+import GameHeader, { GameLine } from "../components/GameHeader.jsx";
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import ChallengeBanner from "../components/ChallengeBanner.jsx";
 import { Heart, Info, Search } from "lucide-react";
@@ -102,26 +102,31 @@ export function useTop10Data(date, listId, { library = false } = {}) {
   return state;
 }
 
+// In the app, the header every game has (components/GameHeader.jsx, 30 Nov
+// 2026): "Top 10" over "No. 50 · Name all ten". "Three lives." left the line:
+// the hearts on the status row say it. On the static page the masthead line,
+// as it always was.
 // `chip`: once the result is up the streak has the corner (25 Nov 2026, as on
 // Footle and the Daily 7); the title then keeps its own width and the chip
 // takes what is left. During play the corner is EMPTY: the hearts moved down
 // to the status row over the field (the redraw Alex approved on 28 Nov 2026,
 // top10-solo-4), so lives and progress sit beside where the names are typed.
-function Head({ number, sub, onBack, embedded, chip = null }) {
+// `line`: what stands in place of the usual second line (a mate's score).
+function Head({ number, sub, line = null, onBack, embedded, chip = null }) {
   const t = useT();
+  if (!embedded) {
+    return (
+      <GameHeader title="Top 10" onBack={onBack} slot={chip} over={!!chip}>
+        {line || <GameLine no={number} text={sub} />}
+      </GameHeader>
+    );
+  }
   return (
-    <div className={`t10-head${embedded ? " is-embedded" : ""}${chip ? " is-over" : ""}`}>
+    <div className={`t10-head is-embedded${chip ? " is-over" : ""}`}>
       {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>}
-      {embedded ? (
-        <div className="t10-mast">
-          {number > 0 && <><b>Top 10 #{number}</b>{" · "}</>}{sub}
-        </div>
-      ) : (
-        <div style={{ flex: chip ? "0 1 auto" : 1, minWidth: 0 }}>
-          <GameTitle no={number} className="t10-head-title">Top 10</GameTitle>
-          <div className="t10-head-sub">{sub}</div>
-        </div>
-      )}
+      <div className="t10-mast">
+        {number > 0 && <><b>Top 10 #{number}</b>{" · "}</>}{sub}
+      </div>
       {chip}
     </div>
   );
@@ -181,7 +186,7 @@ export default function Top10({ date = new Date(), listId, onBack, onReport, onM
   if (!data && !failed) {
     return (
       <div className="screen t10" style={SKIN} aria-busy="true">
-        <Head number={number} sub={t("top10.sub")} onBack={onBack} embedded={embedded} />
+        <Head number={number} sub={t(embedded ? "top10.sub" : "tl.nameAll")} onBack={onBack} embedded={embedded} />
         <div className="t10-board is-l" style={{ "--t10-row": `${T10_ROW_MAX}px` }} aria-hidden="true">
           {Array.from({ length: 10 }, (_, i) => (
             <div key={i} className="t10-cell is-open is-skeleton"><span className="t10-rank">{i + 1}</span></div>
@@ -513,12 +518,18 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
   // beside the date ("1/10") and in the large figure under the board (13 Oct
   // 2026). The large figure is the one; the header names the state and the
   // count is for a game still being played.
-  const sub = t(g.done ? (g.perfect ? "top10.perfect" : "top10.full") : "top10.sub");
+  const sub = t(g.done ? (g.perfect ? "top10.perfect" : "top10.full") : embedded ? "top10.sub" : "tl.nameAll");
 
   return (
     <div className={`screen t10${fit.tight ? " is-tight" : ""}`} style={{ ...SKIN, paddingBottom: kbInset ? 20 + kbInset : "var(--foot-clear, 20px)" }}>
       {g.perfect && Confetti ? <Confetti /> : null}
-      <Head number={number} sub={isArchive || embedded ? sub : <ChallengeBanner game="top10" edition={number} finished={g.done}>{sub}</ChallengeBanner>} onBack={onBack} embedded={embedded}
+      {/* A mate's score takes the whole second line; its number is still read out. */}
+      <Head number={number} sub={sub} onBack={onBack} embedded={embedded}
+        line={isArchive || embedded ? null : (
+          <ChallengeBanner game="top10" edition={number} finished={g.done} before={<span className="sr-only">{t("game.no", { n: number })}</span>}>
+            <GameLine no={number} text={sub} />
+          </ChallengeBanner>
+        )}
         chip={g.done ? <StreakChip streak={finishStreak} isArchive={isArchive} floor /> : null} />
 
       {/* ONCE THE RESULT IS UP THE BOARD IS NOT DRAWN (25 Nov 2026): the title

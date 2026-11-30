@@ -32,6 +32,13 @@ describe('the score to beat, or the usual line', () => {
     expect(html).toMatch(/class="ch-chip"[^>]*background:rgba\(255,138,101,0\.16\)/);
     expect(html).not.toContain('Name all ten');
   });
+  it('what a screen reader still needs is drawn ahead of it, and only when there is a challenge', () => {
+    const before = h('span', { className: 'sr-only' }, 'No. 38');
+    expect(draw({ game: 'top10', edition: 38, finished: false, before })).toBe('Name all ten. Three lives.');
+    storeChallenge({ game: 'top10', edition: 38, score: 7, name: 'Jonas Berg' });
+    expect(draw({ game: 'top10', edition: 38, finished: false, before })).toMatch(/^<span class="sr-only">No\. 38<\/span><span class="ch-line"/);
+    expect(draw({ game: 'top10', edition: 38, finished: true, before })).toBe('Name all ten. Three lives.');
+  });
   it('each game reads its own score, and a miss is a miss', () => {
     storeChallenge({ game: 'footle', edition: 199, score: 5, name: 'Jonas' });
     expect(text(draw({ game: 'footle', edition: 199, finished: false }))).toBe('Jonas 5/6 Beat it?');

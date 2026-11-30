@@ -13,6 +13,10 @@
 // two than in the first six seconds. Wrap the header's usual line in it; with
 // no challenge it draws that line.
 //
+// In the shared game header (components/GameHeader.jsx, 30 Nov 2026) it takes
+// the whole line, the puzzle's number too. `before` is drawn ahead of it, and
+// only when there is a challenge: the number, for a screen reader alone.
+//
 // One line, always: a long name trims, the score never does, and "Beat it?"
 // drops off whole when there is no room for it (it wraps to a second line the
 // fixed height hides), rather than being cut mid-word.
@@ -23,7 +27,7 @@ import { MODE_ACCENT, MODE_RGB } from "../lib/accents.js";
 import { useT } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 
-export default function ChallengeBanner({ game, edition, finished, children = null }) {
+export default function ChallengeBanner({ game, edition, finished, children = null, before = null }) {
   const t = useT();
   const c = useMemo(() => readChallenge(game, edition), [game, edition]);
   if (!c || finished) return children;
@@ -35,13 +39,13 @@ export default function ChallengeBanner({ game, edition, finished, children = nu
   // the reason this player opened the link, so it has to be seen in the first
   // second; the chip is 20 px tall, which the header's 44 px row still holds.
   return (
-    <span className="ch-line" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", columnGap: 8, height: 20, lineHeight: "20px", overflow: "hidden", fontSize: 13.5, color: "var(--t1)", WebkitTextFillColor: "var(--t1)", fontWeight: 800 }}>
+    <>{before}<span className="ch-line" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", columnGap: 8, height: 20, lineHeight: "20px", overflow: "hidden", fontSize: 13.5, color: "var(--t1)", WebkitTextFillColor: "var(--t1)", fontWeight: 800 }}>
       <span className="ch-chip" style={{ display: "inline-flex", alignItems: "center", gap: 5, minWidth: 0, maxWidth: "100%", height: 20, padding: "0 9px 0 7px", borderRadius: 999, background: `rgba(${rgb},0.16)`, boxShadow: `inset 0 0 0 1px rgba(${rgb},0.45)`, boxSizing: "border-box" }}>
         <Swords size={13} strokeWidth={2.5} color={accent} aria-hidden="true" style={{ flexShrink: 0 }} />
         <span style={{ minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{who}</span>
         <span style={{ flexShrink: 0, whiteSpace: "nowrap", color: accent, WebkitTextFillColor: accent }}>{scoreLabel(game, c.score, t)}</span>
       </span>
       <strong style={{ whiteSpace: "nowrap", color: accent, WebkitTextFillColor: accent }}>{t("gc.beatIt")}</strong>
-    </span>
+    </span></>
   );
 }
