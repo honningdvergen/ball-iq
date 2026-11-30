@@ -4092,3 +4092,25 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
 .notif-line{font-size:14px;}
 .notif-when{font-size:12px;color:var(--t3);margin-top:-2px;}
 .notif-btn{min-height:36px;padding:0 16px;}
+
+/* THE SHARED GAME HEADER (30 Nov 2026; components/GameHeader.jsx, which says what goes where, and
+   the drawings in ball-iq-audit 2026-11-30/app-pass/header/). The back tile at the app's gutter, 8
+   under the screen's top; the name 20/800 over one grey line 13.5/500; one slot on the right.
+   24 + 3 + 17 = the tile's 44, so the header is one height in every state. A screen that needs
+   other room under it says so in its own stylesheet (.gh there). Filled, not outlined. */
+.gh{display:flex;align-items:center;gap:12px;padding:8px 0;}
+.gh-tile{flex:none;width:44px;height:44px;min-width:44px;padding:0;border:0;border-radius:14px;background:var(--s1);color:var(--t2);display:grid;place-items:center;font-family:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;}
+.gh-tile svg{display:block;}
+.gh-tile:disabled{opacity:0.4;cursor:default;}
+@media (hover:hover){.gh-tile:not(:disabled):hover{background:var(--s2);color:var(--t1);}}
+.gh-t{flex:1;min-width:0;}
+.gh-name{font-size:20px;line-height:24px;font-weight:800;letter-spacing:-0.01em;color:var(--t1);-webkit-text-fill-color:var(--t1);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+/* The second line is one line high and wraps: the piece that does not fit falls to a line that is
+   never drawn (Home's .t7s-sub). .is-text packs the row to its last line, so it is the number that
+   goes. The 3px over it belong to the line, not to the box round it, so that a mate's score to beat
+   (ChallengeBanner, 20 high in its place) still makes 44. */
+.gh-sub{display:flex;flex-wrap:wrap;align-content:flex-start;row-gap:12px;height:17px;margin-top:3px;font-size:13.5px;line-height:17px;font-weight:500;color:var(--t2);-webkit-text-fill-color:var(--t2);font-variant-numeric:tabular-nums;overflow:hidden;}
+.gh-sub.is-text{align-content:flex-end;}
+.gh-p{flex:none;max-width:100%;white-space:pre;overflow:hidden;text-overflow:ellipsis;}
+/* Once the result is up the streak chip takes what the name leaves (components/StreakChip.jsx). */
+.gh.is-over .gh-t{flex:0 1 auto;}

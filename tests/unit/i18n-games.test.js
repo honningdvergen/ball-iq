@@ -568,7 +568,7 @@ describe('Spanish (biq_lang=es)', () => {
 });
 
 describe('no copy left behind in the source', () => {
-  const FILES = ['games/FootballWordle.jsx', 'screens/QuizEngine.jsx', 'screens/QuizScreen.jsx', 'screens/TransferTrail.jsx', 'screens/MysteryPlayer.jsx', 'screens/Top10.jsx', 'components/InAppStrip.jsx', 'components/GameTitle.jsx'];
+  const FILES = ['games/FootballWordle.jsx', 'screens/QuizEngine.jsx', 'screens/QuizScreen.jsx', 'screens/TransferTrail.jsx', 'screens/MysteryPlayer.jsx', 'screens/Top10.jsx', 'components/InAppStrip.jsx', 'components/GameTitle.jsx', 'components/GameHeader.jsx'];
   it('the game screens print no English literal a step 3 key replaced', () => {
     // Not scanned: words that are also ids or data in this code. "Legends" is a
     // category id, "correct" a sound and haptic name, TRUE/FALSE the stored
