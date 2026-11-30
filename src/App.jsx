@@ -7716,8 +7716,10 @@ function AppInner() {
                 prototype was web only (the website's header, never this strip)
                 until a test build opened it inside the app, where "Ball IQ"
                 stood above its own back arrow and "Ballpark #5" (Alex, on his
-                phone: "an old bug up top left"). */}
-            {!["settings", "home", "league", "online-stage1", "online-stage1-lobby", "club-quiz", "results", "local-setup", "local-results", "wordle", "trail", "top10", "top10lib", "draft", "mystery", "stadiums", "quiz-topics", "stump", "daily-review", "puzzle-review", "review", "blocked-users", "friend-profile", "ballpark"].includes(screen) && (
+                phone: "an old bug up top left"). `stitch` joined on 30 Nov 2026,
+                the same mistake a third time (Alex, on a picture of it). A test
+                now holds every screen to this list: wordmark-screens.test.js. */}
+            {!["settings", "home", "league", "online-stage1", "online-stage1-lobby", "club-quiz", "results", "local-setup", "local-results", "wordle", "trail", "top10", "top10lib", "draft", "mystery", "stadiums", "quiz-topics", "stump", "daily-review", "puzzle-review", "review", "blocked-users", "friend-profile", "ballpark", "stitch"].includes(screen) && (
               <button
                 className="logo"
                 onClick={handleHomeClick}
