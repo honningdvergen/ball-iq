@@ -23,6 +23,8 @@ import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { useLiveQuestion } from "../i18n/questionText.js";
 import { rich } from "../i18n/rich.jsx";
 import BackArrow from "../components/BackArrow.jsx";
+import GameHeader from "../components/GameHeader.jsx";
+import { useFits } from "../lib/useFits.js";
 
 // A category's chip label: App.jsx's catLabel (the cat.* keys, else CAT_LABELS).
 export { catLabel };
@@ -179,9 +181,12 @@ export const READ_GRACE_MS = 800;
 // THE PHONE AND THE WIDE WINDOW (26 Nov 2026). Under 1024 wide the question and
 // the reveal are the drawing Alex approved ("Yes, build it": ball-iq-audit/
 // 2026-11-24/finish/quiz-question-3.png, the right phone, and quiz-answer-3.png):
-// one row of back tile, steps and a small timer ring; the card in its topic's
-// colour with the topic's flag or icon and "1 of 10"; four filled tiles; a plain
-// "Why?"; the one solid Next. Its styles are quizQuestion.css, in this chunk.
+// the card in its topic's colour; four filled tiles; a plain "Why?"; the one
+// solid Next. Its styles are quizQuestion.css, in this chunk. Its top is the
+// header every game has (components/GameHeader.jsx) since 30 Nov 2026, with the
+// steps in a row of their own under it ("Yes, build it": app-pass/header/
+// quiz-before-after-393.png): the header names the quiz that was chosen and
+// says where you are, so the card's own topic line and "1 of 10" went.
 // The wide window (1024 and up: the website's rail, the installed app's sidebar)
 // was not part of the drawing and keeps today's markup exactly, so it is drawn
 // by its own branch below rather than re-styled. Same breakpoint as the Quiz
@@ -214,6 +219,24 @@ const PHONE_MODE = {
 };
 // The timer ring: r 15 in a 38 box (qq2.py's measures).
 const RING_C = 2 * Math.PI * 15;
+
+// The line under the header's name: what was chosen and where you are,
+// "Premier League · 3 of 10". Where that does not fit it is "3/10", and the
+// topic is never cut. The form is chosen by the LAST question's line, the
+// widest one, so it is one form for the whole round.
+function RoundLine({ topic, n, total }) {
+  const t = useT();
+  const lead = topic ? `${topic} · ` : "";
+  const widest = lead + t("quiz.nOf", { n: total, total });
+  const [box, sizer, fits] = useFits(widest);
+  return (
+    <div className="gh-sub" ref={box}>
+      <span className="gh-p q-ctr">{lead}{fits ? t("quiz.nOf", { n, total }) : <span aria-hidden="true">{`${n}/${total}`}</span>}</span>
+      {!fits && <span className="sr-only">{t("quiz.nOf", { n, total })}</span>}
+      <span className="qq-sizer" aria-hidden="true" ref={sizer}>{widest}</span>
+    </div>
+  );
+}
 
 export function QuizEngine({ questions, mode, diff, timerEnabled, timerSecondsOverride, soundEnabled, hintsEnabled, onComplete, onBack, survivalBest, onReport, quizLabel, onHowToPlay, dailyDay }) {
   const t = useT();
@@ -390,7 +413,10 @@ export function QuizEngine({ questions, mode, diff, timerEnabled, timerSecondsOv
   // during render, and a dep array evaluates at the call site, not inside the
   // closure. Declaring it after the effect is a TDZ crash on first render
   // (caught by the browser verify pass, 2026-08-30).
-  const timed = (timerEnabled !== false) && mode !== "survival" && mode !== "legends" && mode !== "chaos" && mode !== "daily" && q?.type !== "tf";
+  // Whether the ROUND has a clock: the header keeps the ring's place for all of
+  // it, through a true or false (no clock) and an answered question (no ring).
+  const roundTimed = (timerEnabled !== false) && mode !== "survival" && mode !== "legends" && mode !== "chaos" && mode !== "daily";
+  const timed = roundTimed && q?.type !== "tf";
 
   useEffect(() => {
     const onHwBack = (e) => {
@@ -1172,6 +1198,46 @@ const CTA_INSET = (() => {
     : PHONE_MODE[mode] ? { Icon: PHONE_MODE[mode].Icon, name: PHONE_MODE[mode].name(t) }
     : { Icon: null, name: quietTopic ? t("home.quiz.title") : chipLabel(t, q.cat) };
   const LeadIcon = lead.Icon;
+  // The rounds with the header every game has. Survival, Daily 7, club quizzes,
+  // Legends and Chaos still have the row of tile, steps and ring.
+  const shared = mode !== "survival" && mode !== "daily" && mode !== "legends" && mode !== "chaos" && q.cat !== "ClubQuiz";
+  const back = () => {
+    if (idx === 0 && (!timed || !armed)) { onBack(); return; }
+    setShowQuit(true);
+  };
+  // The steps say in words what their colours say: where you are and how many
+  // are right (the running score that sat beside "1/10" before).
+  const steps = mode !== "survival" && (
+    <div className={`qq-steps${shared ? " is-row" : ""}`} role="img" aria-label={t("quiz.stepsAria", { n: idx + 1, total, right: score })}>
+      {Array.from({ length: total }, (_, i) => (
+        <i key={i} className={i < marks.length ? (marks[i] ? "ok" : "no") : (i === marks.length && !answered ? "cur" : "")} />
+      ))}
+    </div>
+  );
+  // The ring only where the engine runs a clock (the same test as the bar it
+  // replaced), and only until the answer is in, as drawn. The seconds are its
+  // text; the sentence is for a screen reader.
+  const ring = timed && !isTyped && !answered && (
+    <span className="qq-ring">
+      <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
+        <circle cx="19" cy="19" r="15" fill="none" stroke="#1E222C" strokeWidth="3.5" />
+        <circle cx="19" cy="19" r="15" fill="none" stroke={ringColor} strokeWidth="3.5" strokeLinecap="round"
+          strokeDasharray={RING_C} strokeDashoffset={RING_C * (1 - ratio)} transform="rotate(-90 19 19)"
+          style={{ transition: timeLeft > prevTimeLeftRef.current ? "none" : "stroke-dashoffset 0.9s linear, stroke 0.3s ease" }} />
+      </svg>
+      <b aria-hidden="true">{timeLeft}</b>
+      <span className="sr-only">{t("quiz.secsLeft", { n: timeLeft })}</span>
+    </span>
+  );
+  const beat = streakBeat > 0 && (
+    <div className="streak-beat" role="status"><Flame size={14} strokeWidth={2.4} aria-hidden="true" /> {t("quiz.inARow", { n: streakBeat })}</div>
+  );
+  const help = onHowToPlay && (
+    <button className={shared ? "gh-tile" : "qq-tile qq-how"} onClick={onHowToPlay} aria-label={t("game.howTo")} title={t("game.howTo")}><CircleHelp size={20} strokeWidth={2.2} aria-hidden="true" /></button>
+  );
+  // What the player chose: the league or the theme, else the mode. Never the
+  // question's own topic, which could answer it (lib/quizTopicMarks.js).
+  const chosen = quizLabel || (PHONE_MODE[mode] ? PHONE_MODE[mode].name(t) : "");
   const reportInfo = () => {
     const picked = isTF
       ? (selected === 1 ? "True" : selected === 0 ? "False" : null)
@@ -1188,44 +1254,28 @@ const CTA_INSET = (() => {
       {/* The trophy is lucide's, not the 🏆 emoji the wide window still prints. */}
       {hardRightBurst && <div className="qq-hard"><Trophy size={14} strokeWidth={2.6} aria-hidden="true" />{t("quiz.hardNailedTxt")}</div>}
 
-      {/* One row: the back tile, the steps, the ring. The separate timer bar
-          and the "1/10" beside the steps are gone: the count is on the card. */}
-      <div className="qq-hd">
-        <button className="back-btn qq-tile" onClick={() => {
-          if (idx === 0 && (!timed || !armed)) { onBack(); return; }
-          setShowQuit(true);
-        }} aria-label={t("game.goBack")}><ArrowLeft size={20} strokeWidth={2.2} aria-hidden="true" /></button>
-        {mode === "survival" ? (
-          <div className="qq-gap" />
-        ) : (
-          // The steps say in words what their colours say: where you are and how
-          // many are right (the running score that sat beside "1/10" before).
-          <div className="qq-steps" role="img" aria-label={t("quiz.stepsAria", { n: idx + 1, total, right: score })}>
-            {Array.from({ length: total }, (_, i) => (
-              <i key={i} className={i < marks.length ? (marks[i] ? "ok" : "no") : (i === marks.length && !answered ? "cur" : "")} />
-            ))}
+      {shared ? (
+        // The header, then the steps in a row of their own. A round with a clock
+        // keeps the ring's place all the way through, so nothing beside it moves.
+        <>
+          <div className="qq-top">
+            <GameHeader title={t("home.quiz.title")} onBack={back} backLabel={t("game.goBack")}
+              slot={<>{help}{roundTimed && <span className="qq-slot">{ring}</span>}</>}>
+              <RoundLine topic={chosen} n={idx + 1} total={total} />
+            </GameHeader>
+            {beat}
           </div>
-        )}
-        {onHowToPlay && <button className="qq-tile qq-how" onClick={onHowToPlay} aria-label={t("game.howTo")} title={t("game.howTo")}><CircleHelp size={20} strokeWidth={2.2} aria-hidden="true" /></button>}
-        {/* The ring only where the engine runs a clock (the same test as the
-            bar it replaces), and only until the answer is in, as drawn. The
-            seconds are its text; the sentence is for a screen reader. */}
-        {timed && !isTyped && !answered && (
-          <span className="qq-ring">
-            <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
-              <circle cx="19" cy="19" r="15" fill="none" stroke="#1E222C" strokeWidth="3.5" />
-              <circle cx="19" cy="19" r="15" fill="none" stroke={ringColor} strokeWidth="3.5" strokeLinecap="round"
-                strokeDasharray={RING_C} strokeDashoffset={RING_C * (1 - ratio)} transform="rotate(-90 19 19)"
-                style={{ transition: timeLeft > prevTimeLeftRef.current ? "none" : "stroke-dashoffset 0.9s linear, stroke 0.3s ease" }} />
-            </svg>
-            <b aria-hidden="true">{timeLeft}</b>
-            <span className="sr-only">{t("quiz.secsLeft", { n: timeLeft })}</span>
-          </span>
-        )}
-        {streakBeat > 0 && (
-          <div className="streak-beat" role="status"><Flame size={14} strokeWidth={2.4} aria-hidden="true" /> {t("quiz.inARow", { n: streakBeat })}</div>
-        )}
-      </div>
+          {steps}
+        </>
+      ) : (
+        <div className="qq-hd">
+          <button className="back-btn qq-tile" onClick={back} aria-label={t("game.goBack")}><ArrowLeft size={20} strokeWidth={2.2} aria-hidden="true" /></button>
+          {steps || <div className="qq-gap" />}
+          {help}
+          {ring}
+          {beat}
+        </div>
+      )}
 
       {/* Survival's run and best, as before, on one quiet line under the row. */}
       {mode === "survival" && (
@@ -1242,16 +1292,17 @@ const CTA_INSET = (() => {
       </div>
 
       {/* The card: the topic's coloured edge (Alex: keep it) and a soft wash of
-          the same colour (lib/questionAccent.js); its mark and name, the count;
-          then the question at 20/700 on 1.42, the live screen's lighter type. */}
+          the same colour (lib/questionAccent.js); where the header does not say
+          them, its mark and name and the count; then the question at 20/700 on
+          1.42, the live screen's lighter type. */}
       <section key={idx} className={`qq-card q-fade${cardStyle ? " has-k" : ""}`} style={cardStyle}>
-        <div className="qq-cat">
+        {!shared && <div className="qq-cat">
           {flag
             ? <img className="qq-flag" src={`/${flag}`} width="26" height="18" decoding="async" alt="" aria-hidden="true" onError={(e) => { e.currentTarget.style.display = "none"; }} />
             : LeadIcon ? <span className="qq-lead" aria-hidden="true"><LeadIcon size={18} strokeWidth={2.1} /></span> : null}
           <span className="qq-cat-n">{lead.name}</span>
           <span className="q-ctr qq-n">{mode === "survival" ? t("quiz.q", { n: idx + 1 }) : t("quiz.nOf", { n: idx + 1, total })}</span>
-        </div>
+        </div>}
         {/* noBreakScores: display only (keeps "6-1" on one line); q.q itself is untouched. */}
         <h2 className="qq-q">{noBreakScores(qv.q)}</h2>
       </section>

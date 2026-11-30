@@ -13,7 +13,27 @@
    multiplayer, the wrong-answers review, Hot Streak) render as they did. Where a
    rule has to beat app.css's own for those shared classes it says .quiz-wrap.qq. */
 
-/* The one row: the back tile, the steps, the ring. Filled, not outlined. */
+/* The header every game has (.gh, app.css) stands where it does in the others: 24 from the
+   screen's top and 44 high. .quiz-wrap starts at 20, so .qq-top adds 4, and .gh's own room goes.
+   It holds the streak message (app.css, .streak-beat) on the header's middle. */
+.qq .qq-top{position:relative;margin-top:4px;}
+.qq .qq-top .gh{padding:0;}
+/* The ring's place, kept for the whole of a round with a clock. It stands 8 from the words, not 12:
+   at 320 that leaves them 178, where "Champions League · 10/10" is 175.7 wide and would be cut in
+   174. The ring is drawn 2.25 inside its box, so the two are never nearer than 10. */
+.qq .qq-slot{flex:none;width:38px;height:38px;margin-left:-4px;}
+/* The count beside the topic is the line's own type; a hidden copy of the round's widest line
+   says which form fits (lib/useFits.js). It is inside the line's own clip, so it adds no width. */
+.qq .gh-sub{position:relative;}
+.quiz-wrap.qq .gh-sub .q-ctr{font:inherit;letter-spacing:0;color:inherit;font-variant-numeric:tabular-nums;}
+.qq .qq-sizer{position:absolute;left:0;top:0;width:max-content;white-space:pre;visibility:hidden;pointer-events:none;}
+/* The steps, a row of their own under that header: 14 below it, and the card 16 below them. The
+   drawing has the header 4 higher and 20 here, so the card and the answers stand as drawn. */
+.qq .qq-steps.is-row{margin-top:14px;}
+.qq .qq-steps.is-row ~ .qq-card{margin-top:16px;}
+
+/* Where the header above is not drawn (pass and play, and the rounds QuizEngine names): one row,
+   the back tile, the steps, the ring. Filled, not outlined. */
 .qq .qq-hd{display:flex;align-items:center;gap:14px;position:relative;min-height:44px;}
 .quiz-wrap.qq .qq-tile{flex:none;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;border:0;border-radius:14px;background:var(--s1);color:var(--t2);display:grid;place-items:center;cursor:pointer;}
 .quiz-wrap.qq .qq-tile:hover{background:var(--s2);color:var(--t1);}
@@ -58,7 +78,9 @@
 .qq .qq-lead{flex:none;display:grid;place-items:center;width:26px;color:var(--t2);}
 .qq .qq-cat-n{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 .quiz-wrap.qq .qq-n{margin-left:auto;padding-left:10px;flex:none;font:600 13.5px/1.2 var(--font);letter-spacing:0;color:var(--t3);font-variant-numeric:tabular-nums;}
-.qq .qq-q{margin:18px 0 0;font:700 20px/1.42 var(--font);letter-spacing:-0.01em;color:#fff;text-wrap:pretty;overflow-wrap:break-word;}
+/* The 18 over the question belongs to that line: where the line is gone, so is the 18. */
+.qq .qq-cat + .qq-q{margin-top:18px;}
+.qq .qq-q{margin:0;font:700 20px/1.42 var(--font);letter-spacing:-0.01em;color:#fff;text-wrap:pretty;overflow-wrap:break-word;}
 
 /* The answers: filled tiles 62 high, the letter in a small well, no outlines. A
    long option wraps inside its tile and the tile grows; nothing is cut. */

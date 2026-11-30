@@ -17,6 +17,7 @@
  *
  *   title     the game's name, always whole
  *   onBack    the game's own back behaviour; none = no tile
+ *   backLabel the tile's name where it is not "Back" (the quiz's is "Go back")
  *   slot      what stands on the right; one lower than the tile goes in a
  *             .gh-mid, which keeps it level with the tile in a taller header
  *   over      the result is up and the slot is the streak chip, which takes
@@ -31,11 +32,11 @@ import BackArrow from "./BackArrow.jsx";
 import { useT } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 
-export default function GameHeader({ title, onBack, slot = null, over = false, tall = false, children }) {
+export default function GameHeader({ title, onBack, backLabel, slot = null, over = false, tall = false, children }) {
   const t = useT();
   return (
     <div className={`gh${over ? " is-over" : ""}${tall ? " is-tall" : ""}`}>
-      {onBack && <button type="button" className="gh-tile" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>}
+      {onBack && <button type="button" className="gh-tile" onClick={onBack} aria-label={backLabel || t("game.back")}><BackArrow /></button>}
       <div className="gh-t">
         <div className="gh-name">{title}</div>
         {children}

@@ -8,6 +8,18 @@
 //     markup the same scenarios produced on main before step 3 (d5d4cbc7). Do
 //     not regenerate the golden to make this pass: a diff here IS an English
 //     regression.
+//     INTENDED CHANGE, 30 Nov 2026, evening (the quiz engine's phone header is the shared one;
+//     app-pass/header/, every part approved). Each part was replaced in its own commit, and only
+//     its entries, by one script: it first proved it re-serialises the old file byte for byte,
+//     then rebuilt each entry from its OLD one by one rule (each piece asserted to be there
+//     once) and matched the new render byte for byte. The rule: the row of tile, steps and ring
+//     (.qq-hd) is .qq-top with the shared header (.gh) in it, its back tile still named "Go
+//     back", a name, one line, the help tile and the ring's place (.qq-slot, only in a round with
+//     a clock), then the steps as a row of their own (is-row); the card's first line is gone.
+//     THE QUIZ: four entries (68 byte-identical): "classic, timed, first question" ("Quiz" over
+//     "Everything · 1 of 3"), "typed question, hints off", "managers category, local mode" and
+//     "unknown mode, no timer" (a mode with no name of its own has the count alone). Beside the
+//     line is the hidden copy of its widest state, which says which form of the count fits.
 //     INTENDED CHANGE, 30 Nov 2026, later (the shared game header, app-pass/header/; Alex: "yeah
 //     corrected shared header"). Each game was replaced in its own commit, and only its entries:
 //     the new render was dumped with a temporary copy of this test, and a script that first
@@ -499,7 +511,8 @@ describe('Spanish (biq_lang=es)', () => {
     // The phone's question (26 Nov 2026): the wide window's badge, counter, eyebrow and pills
     // ("Clásico", "P 01 / 3", "Pregunta 1", "aciertos", "Racha 0") are not in its markup.
     const classic = unq(now['quiz: classic, timed, first question']);
-    for (const s of ['>Europa<', '>1 de 3<', 'aria-label="Pregunta 1 de 3, 0 acertadas hasta ahora"', '>Quedan 20 segundos<', 'aria-label="Cómo se juega"', 'aria-label="Volver"']) expect(classic).toContain(s);
+    // The header names what was chosen ("De todo"), not the question's topic ("Europa"), 30 Nov 2026.
+    for (const s of ['>Quiz<', '>De todo · 1 de 3<', 'aria-label="Pregunta 1 de 3, 0 acertadas hasta ahora"', '>Quedan 20 segundos<', 'aria-label="Cómo se juega"', 'aria-label="Volver"']) expect(classic).toContain(s);
     const surv = unq(now['quiz: survival, PB 12']);
     for (const s of ['>Un fallo y se acaba<', '>Récord: 12<', '>P 1<']) expect(surv).toContain(s);
     // A club round's question names the club where a topic would be.
@@ -508,7 +521,8 @@ describe('Spanish (biq_lang=es)', () => {
     expect(unq(now['quiz: legends, a typed question (easy, with the first-letter hint)'])).toContain('Empieza por "T"');
     expect(unq(now['quiz: legends, a typed question (easy, with the first-letter hint)'])).toContain('>Enviar →<');
     expect(unq(now['quiz: true or false'])).toContain('>VERDADERO<');
-    expect(unq(now['quiz: managers category, local mode'])).toContain('>Entrenadores<');
+    expect(classic).not.toContain('Europa');
+    expect(unq(now['quiz: managers category, local mode'])).not.toContain('Entrenadores');
     expect(unq(now['quiz: no questions (could not load)'])).toContain('>No se pudieron cargar las preguntas<');
     const qs = unq(now['quiz screen: Premier League, rated']);
     for (const s of ['>De todo<', '>Clubes<', 'placeholder="Busca tu club"', '>Elige un club, una liga o un tema<', '>Ligas<', '>Torneos<', '>Temas<', '>Selecciones<', '>Eurocopa<', '>Otros formatos<', '>Estadios<', '>Empezar<', '>Diez preguntas\u00a0·<', '>sube tu media EPL<', '>todos los temas<']) expect(qs).toContain(s);
