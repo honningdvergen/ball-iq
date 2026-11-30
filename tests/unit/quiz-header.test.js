@@ -74,6 +74,16 @@ describe('the quiz under the shared header', () => {
     expect(app).toContain('animation:streakBeatPop 1.6s cubic-bezier(.2,.9,.3,1) both;');
     expect(read('screens/QuizEngine.jsx').match(/className="streak-beat" role="status"/g)).toHaveLength(2);
   });
+  it('the hard badge stands under the header, not on its words, and its own animation moves neither up nor down', () => {
+    const css = read('screens/quizQuestion.css'), app = read('app.css');
+    expect(css).toMatch(/\.qq \.qq-hard\{position:fixed;top:calc\(env\(safe-area-inset-top, 0px\) \+ 87px\);/);
+    expect(css).toContain('animation:qqHardBadge 1.5s cubic-bezier(0.22,1,0.36,1) forwards;');
+    // The same animation as app.css's (the wide window's), with its rise gone: it stays on its middle.
+    const line = (src, name) => src.split('\n').find((l) => l.startsWith(`@keyframes ${name}{`)).slice(`@keyframes ${name}`.length);
+    expect(line(app, 'hardRightBadge')).toMatch(/translate\(-50%,-30%\)[\s\S]*translate\(-50%,-70%\)/);
+    expect(line(css, 'qqHardBadge')).toBe(line(app, 'hardRightBadge').replace('translate(-50%,-30%)', 'translate(-50%,-50%)').replace('translate(-50%,-70%)', 'translate(-50%,-50%)'));
+    expect(read('screens/QuizEngine.jsx')).toContain('animation:"hardRightBadge 1.5s');
+  });
   it('the room over the question goes with the line it belonged to, and pass and play keeps both', () => {
     const css = read('screens/quizQuestion.css');
     expect(css).toContain('.qq .qq-cat + .qq-q{margin-top:18px;}');
