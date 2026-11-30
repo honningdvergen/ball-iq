@@ -1793,6 +1793,7 @@ ${SHELL_CSS}
   .llinks a:focus-visible{outline:2px solid var(--grn);outline-offset:2px}
   .llink-t{min-width:0}
   .llink-n{flex:0 0 auto;font-size:12.5px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--tx4);white-space:nowrap}
+  .llinks li>.llink-n{display:block;margin-top:-6px;padding:0 15px 12px}
   .skip{position:absolute;left:-9999px;top:0;z-index:200;padding:12px 20px;background:var(--grn);color:var(--grn-ink);font-weight:800;border-radius:0 0 12px 0}
   .skip:focus{left:0}
   .kicker{display:flex;align-items:center;gap:12px;margin-bottom:16px}
@@ -1918,7 +1919,7 @@ ${FG_CSS}
   .hero-facts .hf b{display:block;font-size:19px;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums;color:#fff;line-height:1}
   .hero-facts .hf span{display:block;font-size:11.5px;color:var(--tx4);margin-top:5px}
   .hero-free{margin:14px 0 0;font-size:13px;color:var(--tx4)}
-  .byline{margin:6px 16px 0;font-size:13px;line-height:1.5;color:var(--tx4)}
+  .byline{margin:6px 0 0;max-width:600px;font-size:13px;line-height:1.5;color:var(--tx4)}
   .byline a{color:var(--tx3);text-decoration:underline}
   .tiles-all{margin:12px 2px 0;font-size:14.5px;font-weight:700}
   .tiles-all a{color:var(--grn)}
@@ -4790,7 +4791,8 @@ function buildFootballQuizPage() {
   .fq-badge{flex:0 0 auto;width:30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;
     font:800 10.5px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.02em;
     background:var(--club,#2A2F3A);color:var(--club-ink,#fff);box-shadow:inset 0 0 0 1px rgba(255,255,255,.10)}
-  .fq-club span{color:var(--tx2);font-size:13.5px;font-weight:700;line-height:1.2}
+  .fq-club span{color:var(--tx2);font-size:13.5px;font-weight:700;line-height:1.2;min-width:0;overflow-wrap:anywhere}
+  @media (max-width:420px){.fq-club{gap:8px;padding:10px}.fq-club span{font-size:12.5px}}
   .fq-tools{margin:0 0 18px}
   .fq-filter{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 14px;background:var(--card);border:1px solid var(--bd2);border-radius:14px}
   .fq-filter-ic{display:flex;color:var(--tx3)}

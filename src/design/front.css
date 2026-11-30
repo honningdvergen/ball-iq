@@ -210,7 +210,7 @@
 .fd-foot{border-top:1px solid var(--bd);background:#0F1116;padding:36px 0 28px}
 .fd-foot-in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
 .fd-foot-col{display:flex;flex-direction:column;gap:5px;min-width:0}
-.fd-foot-col a{font-size:13.5px;color:var(--t2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fd-foot-col a{font-size:13.5px;line-height:1.35;color:var(--t2);overflow-wrap:break-word}
 .fd-foot-col a:hover{color:var(--t1)}
 .fd-foot-app{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .fd-foot-line{margin-top:26px;font-size:12.5px;color:var(--t3)}

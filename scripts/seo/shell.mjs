@@ -284,7 +284,7 @@ export const SHELL_CSS = `
   .fd-foot-in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
   .fd-foot-col{display:flex;flex-direction:column;gap:5px;min-width:0}
   .fd-foot-col h3{margin:0 0 8px;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--tx4)}
-  .fd-foot-col a{font-size:13.5px;color:var(--tx3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:24px}
+  .fd-foot-col a{font-size:13.5px;line-height:1.35;color:var(--tx3);overflow-wrap:break-word;min-height:24px}
   .fd-foot-col a:hover{color:var(--tx);text-decoration:none}
   .fd-foot-app{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
   .fd-foot-badge{display:inline-flex;line-height:0;border-radius:9px}
