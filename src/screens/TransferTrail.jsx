@@ -405,7 +405,9 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
           solved Trail. */}
       {won && !finishedBefore(savedAtMount.current.status) && Confetti ? <Confetti /> : null}
 
-      <div style={{ display: "flex", alignItems: "center", gap: trailCard ? 12 : 10, padding: embedded ? "2px 4px 8px" : "8px 4px" }}>
+      {/* `tt-head` (app.css): a step tighter on the smallest phones while the guesses
+          left are beside the name. At 320 the name read "Transfer T…" (30 Nov 2026). */}
+      <div className={done || embedded ? undefined : "tt-head"} style={{ display: "flex", alignItems: "center", gap: trailCard ? 12 : 10, padding: embedded ? "2px 4px 8px" : "8px 4px" }}>
         {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}>←</button>}
         {/* embedded: on the static page the H1 above already names the game,
             so the title row becomes one masthead line, like Footle's — the
