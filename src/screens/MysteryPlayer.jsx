@@ -9,6 +9,7 @@ import { ArrowLeft, CircleHelp, Search } from 'lucide-react';
 import { resolveDailyServices } from '../games/dailyServices.js';
 import { DailyDone } from '../components/DailyDone.jsx';
 import { StreakChip } from '../components/StreakChip.jsx';
+import GameHeader, { GameLine } from '../components/GameHeader.jsx';
 import ResultFoot from '../components/ResultFoot.jsx';
 import {
   rankPool, bandFor, matchGuess,
@@ -26,7 +27,6 @@ import { photoView } from '../lib/photoCrop.js';
 import { usePlayerPool } from '../lib/usePlayerPool.js';
 import { rankPlayerSuggestions, suggestionSubtitle, SUGGEST_MAX } from '../lib/playerSearch.js';
 import { MODE_ACCENT } from '../lib/accents.js';
-import { rowLine } from '../lib/rowLine.jsx';
 import { dateToYMD } from '../lib/date.js';
 import { useKeyboardAwareInput, visibleBottom } from '../lib/useKeyboardAwareInput.js';
 // The day's answer: from the schedule the SITE serves when an installed app
@@ -438,39 +438,37 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
   const noneLeft = !done && ready && q.length >= 2 && suggestions.length === 0;
   const repeatOf = noneLeft ? (rankPlayerSuggestions(POOL, text, { limit: SUGGEST_MAX })[0] || null) : null;
   const noMatch = noneLeft && !repeatOf;
+  // The header's one slot: help while playing; once the result is up the streak
+  // has this corner, as on the other finishes.
+  const slot = !done ? (
+    <button type="button" className={embedded ? 'mq-tile' : 'gh-tile'} onClick={() => setShowRules((v) => !v)}
+      aria-label={t('game.howTo')} aria-expanded={showRules} title={t('game.howTo')}><CircleHelp size={22} strokeWidth={2.1} aria-hidden="true" /></button>
+  ) : answer ? <StreakChip streak={finishStreak} isArchive={isArchive} floor /> : null;
   return (
     <div ref={rootRef} className={`mp mq${embedded ? ' is-embedded' : ''}`} style={{ minHeight: '100%', display: 'flex', flexDirection: 'column', paddingBottom: kbInset ? 24 + kbInset : undefined }}>
-      {/* The header: the back tile, the name over "No. N · Unlimited guesses",
-          the help tile. On the static page the page's H1 names the game, so
-          the line is the number alone, as it was. */}
-      <div className={`mq-top${done && answer ? ' is-over' : ''}`}>
-        {onExit && (
-          <button type="button" onClick={onExit} aria-label={t('game.back')} className="mq-tile"><ArrowLeft size={22} strokeWidth={2.2} aria-hidden="true" /></button>
-        )}
-        <div className="mq-title">
-          {!embedded && <div className="mq-name">Mystery Player</div>}
-          {/* ONE LINE, BY HOME'S RULE (30 Nov 2026; lib/rowLine.jsx, .is-line in
-              mystery.css): each part is whole or not shown. At 320 the line
-              wrapped; there it is the number alone, or the number and
-              "archive" on an archive day. */}
-          {embedded ? (
+      {/* The header every game has (components/GameHeader.jsx): the name over
+          "No. N" (and "archive" on another day's board), the help tile, and once
+          the result is up the streak chip. "Unlimited guesses" left it on
+          30 Nov 2026. On the static page the page's H1 names the game, so there
+          the line is the number alone, as it always was. */}
+      {embedded ? (
+        <div className={`mq-top${done && answer ? ' is-over' : ''}`}>
+          {onExit && (
+            <button type="button" onClick={onExit} aria-label={t('game.back')} className="mq-tile"><ArrowLeft size={22} strokeWidth={2.2} aria-hidden="true" /></button>
+          )}
+          <div className="mq-title">
             <div className="mq-sub">
               <b style={{ color: MODE_ACCENT.mystery }}>{t('game.no', { n: mysteryNumber(date) })}</b>
               {isArchive ? ` · ${t('mp.archive')}` : ''}
             </div>
-          ) : (
-            <div className="mq-sub is-line">
-              {rowLine(`${t('game.no', { n: mysteryNumber(date) })} · ${t('mp.unlimited')}${isArchive ? ` · ${t('mp.archive')}` : ''}`)}
-            </div>
-          )}
+          </div>
+          {slot}
         </div>
-        {/* Once the result is up the streak has this corner, as on the other finishes. */}
-        {done && answer && <StreakChip streak={finishStreak} isArchive={isArchive} floor />}
-        {!done && (
-          <button type="button" className="mq-tile" onClick={() => setShowRules((v) => !v)}
-            aria-label={t('game.howTo')} aria-expanded={showRules} title={t('game.howTo')}><CircleHelp size={22} strokeWidth={2.1} aria-hidden="true" /></button>
-        )}
-      </div>
+      ) : (
+        <GameHeader title="Mystery Player" onBack={onExit} slot={slot} over={done && !!answer}>
+          <GameLine no={mysteryNumber(date)} text={isArchive ? t('mp.archive') : ''} />
+        </GameHeader>
+      )}
 
       {!done && showRules && <p className="mq-rules">{t('mq.rules')}</p>}
 

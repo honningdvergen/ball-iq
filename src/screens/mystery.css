@@ -16,7 +16,11 @@
 .mq button { font-family: inherit; -webkit-tap-highlight-color: transparent; }
 .mq-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 
-/* ── The header: two filled tiles round the name ─────────────────────────── */
+/* ── The header ──────────────────────────────────────────────────────────────
+   In the app it is the one every game has (components/GameHeader.jsx, .gh in
+   app.css): nothing under it but the card's own 18. The .mq-top below is the
+   static page's line and the race's (MysteryRace.jsx). */
+.mq .gh { padding-bottom: 0; }
 .mq-top { display: flex; align-items: center; gap: 12px; padding: 8px 0 0; min-height: 44px; }
 .mq.is-embedded .mq-top { padding-top: 2px; }
 .mq-tile {
@@ -36,21 +40,6 @@
   font-variant-numeric: tabular-nums;
 }
 .mq-sub b { font-weight: 800; }
-/* "No. 120 · Unlimited guesses" on one line (30 Nov 2026), as Home's rows do it
-   (app.css, .t7s-sub and .t7s-p, which the static page does not load): a row of
-   parts that is one line high and wraps, so a part with no room falls to a
-   second line that is never drawn. The race's line has the class .mq-sub too
-   and is a sentence: this is only for the daily's (.is-line). */
-.mq-sub.is-line { display: flex; flex-wrap: wrap; align-content: flex-start; row-gap: 12px; height: 1.25em; overflow: hidden; white-space: nowrap; }
-.mq-sub.is-line .t7s-p { flex: none; max-width: 100%; white-space: pre; overflow: hidden; text-overflow: ellipsis; }
-/* An archive day has a third part, "archive". The three stopped fitting at 383
-   wide and under (measured in WebKit, "No. 63 · Unlimited guesses · archive";
-   Spanish at 381): from there "archive" stands before "Unlimited guesses", so
-   what is dropped is not the word that says this is not today's. */
-@media (max-width: 383px) {
-  .mq-sub.is-line .t7s-p:nth-child(3) { order: 1; }
-  .mq-sub.is-line .t7s-p:nth-child(2) { order: 2; }
-}
 .mq-rules { margin: 14px 4px 0; font-size: 13.5px; line-height: 1.5; color: var(--t2); text-wrap: pretty; }
 
 /* ── The pitch card ──────────────────────────────────────────────────────── */

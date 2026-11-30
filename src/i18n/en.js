@@ -357,7 +357,6 @@ export default registerEnglish({
   'mp.already': 'You already guessed {name}.',
   'mp.loadingList': 'Loading the player list — one moment.',
   'mp.noSuch': 'No player called "{q}" in today\'s pool.',
-  'mp.unlimited': 'Unlimited guesses',
   'mp.unlimitedLc': 'unlimited guesses',
   'mp.archive': 'archive',
   'mp.closest': 'Closest',

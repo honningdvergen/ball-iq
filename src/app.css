@@ -4112,5 +4112,8 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
 .gh-sub{display:flex;flex-wrap:wrap;align-content:flex-start;row-gap:12px;height:17px;margin-top:3px;font-size:13.5px;line-height:17px;font-weight:500;color:var(--t2);-webkit-text-fill-color:var(--t2);font-variant-numeric:tabular-nums;overflow:hidden;}
 .gh-sub.is-text{align-content:flex-end;}
 .gh-p{flex:none;max-width:100%;white-space:pre;overflow:hidden;text-overflow:ellipsis;}
-/* Once the result is up the streak chip takes what the name leaves (components/StreakChip.jsx). */
-.gh.is-over .gh-t{flex:0 1 auto;}
+/* Once the result is up the streak chip takes what the name leaves (components/StreakChip.jsx).
+   "Mystery Player" is 147.6 wide and a 320pt phone with a three-figure streak has 147 (measured in
+   WebKit: the name was cut). So the name may come 4 closer to the chip than the gap; nothing moves
+   where there is room. */
+.gh.is-over .gh-t{flex:0 1 auto;margin-right:-4px;}

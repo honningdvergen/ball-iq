@@ -335,7 +335,6 @@ export default {
   'mp.already': 'Ya has probado con {name}.',
   'mp.loadingList': 'Cargando la lista de jugadores, un momento.',
   'mp.noSuch': 'No hay ningún "{q}" en la lista de hoy.',
-  'mp.unlimited': 'Intentos ilimitados',
   'mp.unlimitedLc': 'intentos ilimitados',
   'mp.archive': 'archivo',
   'mp.closest': 'Mejor',

@@ -8,6 +8,15 @@
 //     markup the same scenarios produced on main before step 3 (d5d4cbc7). Do
 //     not regenerate the golden to make this pass: a diff here IS an English
 //     regression.
+//     INTENDED CHANGE, 30 Nov 2026, later (the shared game header, app-pass/header/; Alex: "yeah
+//     corrected shared header"). Each game was replaced in its own commit, and only its entries:
+//     the new render was dumped with a temporary copy of this test, and a script that first
+//     proved it re-serialises the old file byte for byte rebuilt each entry from its OLD one by
+//     one rule (asserted to apply once) and matched the new render byte for byte. What is
+//     embedded on the static pages did not move in any of them.
+//     MYSTERY PLAYER: 15 entries (57 byte-identical). The header is .gh: the back tile's arrow at
+//     18/2.25, the name, "No. N" without "· Unlimited guesses" ("· archive" stays on the one
+//     archive entry), and the help tile's class.
 //     INTENDED CHANGE, 30 Nov 2026 (the app's plain fixes, 1: "Transfer Trail" whole at 320).
 //     Four entries were replaced, and only those: the four "trail: ..." entries of a game still
 //     being played. The new render was dumped with a temporary copy of this test, 68 of 72
@@ -518,7 +527,7 @@ describe('Spanish (biq_lang=es)', () => {
   it('Mystery Player', () => {
     // The play screen of 26 Nov 2026: no free clues, two rounds of hints, four tiles a guess.
     const fresh = unq(now['mystery: fresh, the pool in (the rule line and three starters)']);
-    for (const s of ['· Intentos ilimitados<', '>¿Quién soy?<', '>Cada intento recibe un puesto. El puesto\u00a01 es el jugador secreto.<', '>Pista<', '>Tras 4 intentos<', 'placeholder="Busca un jugador"', '>¿No sabes por dónde empezar?<', '>Probar<']) expect(fresh).toContain(s);
+    for (const s of ['<span class="gh-p">N.º 79</span></div>', '>¿Quién soy?<', '>Cada intento recibe un puesto. El puesto\u00a01 es el jugador secreto.<', '>Pista<', '>Tras 4 intentos<', 'placeholder="Busca un jugador"', '>¿No sabes por dónde empezar?<', '>Probar<']) expect(fresh).toContain(s);
     expect(fresh).not.toContain('Posición');
     const five = unq(now['mystery: five guesses (hint ready, give up offered)']);
     for (const s of ['>Pista lista<', '>Elegir<', '>Rendirse y ver la respuesta<', '>Club en común<', '>Selección<', '>Nacido<', '>caliente<', 'Igual que el jugador secreto']) expect(five).toContain(s);
