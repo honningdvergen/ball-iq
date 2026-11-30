@@ -1166,4 +1166,13 @@ export const STEP7_EN = {
   'qz.clubSum': '10 questions',
   // Ballpark's end card on a day with none right (30 Nov 2026).
   'bp.dayNone': 'None in the ballpark',
+  // Mystery Player's shared text (30 Nov 2026, lib/mysteryShare.js).
+  'ms.wonOne': 'Who am I? I got it first time',
+  'ms.won': 'Who am I? I got it in {n} guesses',
+  'ms.gaveUp_one': 'Who am I? I gave up after {count} guess',
+  'ms.gaveUp_other': 'Who am I? I gave up after {count} guesses',
+  'ms.streak': '{n}-day streak',
+  'ms.askFewer': 'Can you do it in fewer?',
+  'ms.askMatch': 'Can you match that?',
+  'ms.askGet': 'Can you get it?',
 };

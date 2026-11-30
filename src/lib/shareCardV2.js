@@ -15,6 +15,8 @@
 //   - the Q and "Ball IQ" small at the top, the address small at the foot;
 //   - spoiler-free: no player, no club, no answer.
 import { tint } from './colourMath.js';
+import { huntLayout, shareWords } from './mysteryShare.js';
+import { HEAT_STOPS } from './mysteryHeat.js';
 
 const W = 1080, H = 1920, CX = W / 2;
 const BG = '#101318';
@@ -199,28 +201,12 @@ const MODES = {
       }
     },
   },
-  mystery: {
-    acc: '#B9A5FF', name: 'MYSTERY PLAYER', path_: 'mystery',
-    hero: (d) => (d.won ? [String((d.bands || []).length), ''] : ['?', '']),
-    label: (d) => (d.won ? ((d.bands || []).length === 1 ? 'guess' : 'guesses') : 'gave up'),
-    brag: (d) => (!d.won ? '' : d.streak > 1 ? `🔥 ${d.streak}-day streak` : (d.bands || []).length <= 3 ? 'Barely needed a clue' : 'Got him'),
-    path(ctx, d) {
-      // Coldest first, ending on the answer. Close guesses are the same green
-      // as the answer but hollow: one green, two meanings told by fill.
-      const b = (d.bands || []).slice(-30);
-      const tile = b.length <= 10 ? 84 : 72;
-      tiles(ctx, b, { cols: 10, tile, gap: 12, top: 1000, radius: 18, draw: (x0, x, y, t, rad) => {
-        rr(ctx, x, y, t, t, rad);
-        if (x0 === 'hot') { ctx.fillStyle = 'rgba(123,224,74,0.14)'; ctx.fill(); ctx.strokeStyle = GREEN; ctx.lineWidth = 6; rr(ctx, x + 3, y + 3, t - 6, t - 6, rad - 3); ctx.stroke(); }
-        else { ctx.fillStyle = x0 === 'win' ? GREEN : x0 === 'warm' ? AMBER : DARK; ctx.fill(); }
-      } });
-    },
-  },
 };
 
 export const V2_TYPES = new Set(['wordle', 'draft', 'top10', 'trail', 'mystery', 'standard', 'hotstreak', 'stadiums']);
 
 export async function renderShareCardV2(type, data = {}) {
+  if (type === 'mystery') return renderHunt(data);
   const key = type === 'wordle' ? 'footle' : type;
   const base = MODES[key];
   // A mode can take its colour and its name from the result (Daily 7 is gold).
@@ -282,12 +268,19 @@ export async function renderShareCardV2(type, data = {}) {
 
   // The invitation as an outline, so it does not compete with the score, and
   // where to go: short addresses only (balliq.app/draft, not ?game=draft).
-  const ask = (key === 'trail' || key === 'mystery') && !data.won ? 'Can you get him?' : key === 'footle' && data.failed ? 'Can you get it?' : 'Can you beat me?';
+  const ask = key === 'trail' && !data.won ? 'Can you get him?' : key === 'footle' && data.failed ? 'Can you get it?' : 'Can you beat me?';
   ctx.font = `900 50px ${FONT}`;
   const pw = Math.max(560, ctx.measureText(ask).width + 120), ph = 108, py = 1500;
   ctx.strokeStyle = M.acc; ctx.lineWidth = 4; rr(ctx, CX - pw / 2, py, pw, ph, ph / 2); ctx.stroke();
   text(ctx, ask, CX, py + 70, 50, 900, M.acc);
 
+  await drawFoot(ctx, q);
+
+  return toPng(canvas);
+}
+
+// The foot every card shares.
+async function drawFoot(ctx, q) {
   // The app: the Q and its store name, the two badges under it, and the
   // address last.
   const NAME = 'Ball IQ: Football Quiz';
@@ -305,8 +298,99 @@ export async function renderShareCardV2(type, data = {}) {
   // badges say where the app is.
   if (ios) { ctx.drawImage(ios, bx2, 1784, iw, bh); bx2 += iw + gap; }
   if (play) ctx.drawImage(play, bx2, 1784, gw, bh);
-
+}
+function toPng(canvas) {
   return new Promise((resolve, reject) => {
     canvas.toBlob((blob) => (blob ? resolve(blob) : reject(new Error('toBlob returned null'))), 'image/png');
   });
+}
+
+// ── MYSTERY PLAYER: THE HUNT (30 Nov 2026) ──────────────────────────────────
+// Its own drawing, not a MODES row: a mate who has never played has to
+// understand it. The game's question, one sentence on how it works, then every
+// guess in the order it was made, climbing through three named zones to the
+// player. The squares it replaces were in an order and colours nothing
+// explained. Drawing and Alex's words: ball-iq-audit 2026-11-30/mystery-share/
+// (mystery-share-v2.png). Spoiler-free: no name, no club, no rank.
+const LILAC = '#B9A5FF', LILAC_INK = '#160B35', PANEL = '#1A1D26', QUIET = '#A9AFC2';
+// Boiling and warm are the guess rows' colours (mysteryParts.jsx BAND_COLOUR);
+// cold is their grey with some of the bar's blue, so it reads as cold here.
+const ZONE = { hot: '#FF6A2B', warm: '#FFC107', cold: '#7FA6D9' };
+const disc = (ctx, x, y, r, color) => { ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = color; ctx.fill(); };
+
+async function renderHunt(data) {
+  const { rows = [], ordered = false, pool = 0, limits, won = false, streak = 0 } = data;
+  const n = rows.length, words = shareWords({ won, count: n, streak });
+  const canvas = document.createElement('canvas');
+  canvas.width = W; canvas.height = H;
+  const ctx = canvas.getContext('2d');
+  try { if (document.fonts?.ready) await Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 1000))]); } catch { /* default face */ }
+  ctx.textBaseline = 'alphabetic';
+  ctx.fillStyle = BG; ctx.fillRect(0, 0, W, H);
+  const glow = ctx.createRadialGradient(CX, 760, 0, CX, 760, 980);
+  glow.addColorStop(0, tint(LILAC, 0.13)); glow.addColorStop(1, tint(LILAC, 0));
+  ctx.fillStyle = glow; ctx.fillRect(0, 0, W, H);
+  const q = await load('/marketing/ball.png');
+
+  // The game and its number, the question, the sentence.
+  const name = 'MYSTERY PLAYER', no = Number(data.num) > 0 ? `  #${data.num}` : '';
+  ctx.font = `800 40px ${FONT}`;
+  const trackW = [...name].reduce((a, c) => a + ctx.measureText(c).width + 6, -6);
+  let hx = CX - (trackW + (no ? ctx.measureText(no).width : 0)) / 2;
+  ctx.textAlign = 'left'; ctx.fillStyle = LILAC;
+  for (const c of name) { ctx.fillText(c, hx, 268); hx += ctx.measureText(c).width + 6; }
+  if (no) { ctx.fillStyle = '#8E94A8'; ctx.fillText(no, hx - 6, 268); }
+  text(ctx, 'Who am I?', CX, 404, 120, 900, '#FFFFFF');
+  text(ctx, 'One secret footballer. Every guess', CX, 482, 42, 700, QUIET);
+  text(ctx, 'tells you how close you are.', CX, 536, 42, 700, QUIET);
+
+  // The panel. The zones are told by their names and a hairline between them.
+  const L = 84, R = 996, top = 716, foot = 1204, x1 = R - 74;
+  const { points, yHot, yWarm, line, numbers } = huntLayout({ rows, pool, limits, won, ordered, box: { x0: L + 264, x1, top, foot } });
+  ctx.fillStyle = PANEL; rr(ctx, L, 622, R - L, 640, 48); ctx.fill();
+  ctx.strokeStyle = 'rgba(255,255,255,0.10)'; ctx.lineWidth = 3;
+  for (const y of [yHot, yWarm]) { ctx.beginPath(); ctx.moveTo(L + 40, y); ctx.lineTo(R - 40, y); ctx.stroke(); }
+  const end = won ? GREEN : LILAC; // green is kept for getting the player
+  ctx.strokeStyle = end; ctx.lineWidth = 7; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  ctx.beginPath(); ctx.moveTo(L + 40, top); ctx.lineTo(x1, top); ctx.stroke();
+  text(ctx, 'The secret player', L + 40, top - 24, 40, 800, end, 'left');
+  text(ctx, 'Boiling', L + 40, (top + yHot) / 2 + 14, 40, 800, ZONE.hot, 'left');
+  text(ctx, 'Warm', L + 40, (yHot + yWarm) / 2 + 14, 40, 800, ZONE.warm, 'left');
+  text(ctx, 'Cold', L + 40, (yWarm + foot + 20) / 2 + 14, 40, 800, ZONE.cold, 'left');
+
+  if (line) {
+    if (!won) {
+      const last = points[n - 1];
+      ctx.setLineDash([2, 20]); ctx.lineWidth = 8; ctx.strokeStyle = LILAC;
+      ctx.beginPath(); ctx.moveTo(last.x, last.y); ctx.lineTo(x1, top); ctx.stroke();
+      ctx.setLineDash([]);
+    }
+    const heat = ctx.createLinearGradient(0, foot, 0, top); // the heat bar's own colours
+    for (const [at, rgb] of HEAT_STOPS) heat.addColorStop(at, `rgb(${rgb.join(', ')})`);
+    ctx.strokeStyle = heat; ctx.lineWidth = n > 20 ? 7 : 11;
+    ctx.beginPath(); points.forEach((p, i) => (i ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y))); ctx.stroke();
+  }
+  // Past sixty the dots would run together, so a known order is the line alone.
+  const dot = n > 60 && line ? 0 : n > 24 ? 8 : n > 12 ? 14 : 23;
+  points.forEach((p, i) => {
+    if (p.band === 'win' || !dot) return;
+    if (numbers) disc(ctx, p.x, p.y, dot + 5, PANEL);
+    disc(ctx, p.x, p.y, dot, ZONE[p.band] || ZONE.cold);
+    if (numbers) text(ctx, String(i + 1), p.x, p.y + 11, 30, 900, '#12131A');
+  });
+  disc(ctx, x1, top, 52, PANEL); disc(ctx, x1, top, 42, end);
+  if (won) tick(ctx, x1, top, 54, '#0B2A12'); else text(ctx, '?', x1, top + 20, 58, 900, LILAC_INK);
+
+  // The result, the streak if there is one, the challenge.
+  let size = 76;
+  for (; size > 56; size -= 2) { ctx.font = `900 ${size}px ${FONT}`; if (ctx.measureText(words.result).width <= 880) break; }
+  text(ctx, words.result, CX, words.streak ? 1368 : 1400, size, 900, '#FFFFFF');
+  if (words.streak) text(ctx, words.streak, CX, 1434, 42, 800, LILAC);
+  ctx.font = `900 50px ${FONT}`;
+  const pw = Math.max(560, ctx.measureText(words.ask).width + 120);
+  ctx.fillStyle = LILAC; rr(ctx, CX - pw / 2, 1492, pw, 112, 56); ctx.fill();
+  text(ctx, words.ask, CX, 1566, 50, 900, LILAC_INK);
+
+  await drawFoot(ctx, q);
+  return toPng(canvas);
 }

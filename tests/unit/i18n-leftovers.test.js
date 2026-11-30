@@ -22,7 +22,6 @@ const { STEP6_EN } = await import('./i18n-last-english.keys.js');
 const { STEP7_EN } = await import('./i18n-step7.keys.js');
 const { footleShareHead } = await import('../../src/lib/wordle.js');
 const { buildTrailShareText, TRAIL_MAX_ATTEMPTS } = await import('../../src/lib/trail.js');
-const { buildMysteryShareText } = await import('../../src/lib/mysteryPlayer.js');
 const { buildTop10ShareText, TOP10_LIVES } = await import('../../src/lib/top10.js');
 const { scoreLabel } = await import('../../src/lib/gameChallenge.js');
 const { countdownText } = await import('../../src/i18n/names.js');
@@ -45,14 +44,6 @@ const OLD = {
     const streakLine = won && streak > 0 ? `\n🔥 ${streak}-day Trail streak` : '';
     return `${head}\n${line}${streakLine}\n\nhttps://balliq.app/trail`;
   },
-  mystery: ({ number, guesses = [], won, streak = 0 } = {}) => {
-    const head = `⚽ Ball IQ · Mystery Player${number > 0 ? ` #${number}` : ''}`;
-    const icon = { win: '🟩', hot: '🟩', warm: '🟨', cold: '⬜' };
-    const grid = [...guesses].sort((a, b) => b.rank - a.rank).map((g) => icon[g.band] || '⬜').join('');
-    const line = won ? `Solved in ${guesses.length} ${guesses.length === 1 ? 'guess' : 'guesses'}` : 'Gave up';
-    const streakLine = won && streak > 1 ? `\n🔥 ${streak}-day Mystery streak` : '';
-    return `${head}\n${line}\n${grid}${streakLine}\n\nhttps://balliq.app/mystery`;
-  },
   top10: ({ number, title, found = [], lives = 0, streak = 0 } = {}) => {
     const score = found.filter(Boolean).length;
     const head = `⚽ Ball IQ · Top 10${number > 0 ? ` #${number}` : ''}`;
@@ -67,8 +58,6 @@ const OLD = {
   app: '⚽ Ball IQ — the football quiz for real fans. https://balliq.app/get',
 };
 const LINK = 'https://balliq.app/q?id=q_1f5bf2&qt=Who%3F&c=UCL';
-const guess = (rank, band) => ({ rank, band });
-const MYSTERY_GUESSES = [[], [guess(1, 'win')], [guess(40, 'cold'), guess(9, 'warm'), guess(1, 'win')]];
 
 let store;
 beforeAll(() => { store = stubGlobals(); });
@@ -114,12 +103,8 @@ describe('English share texts are byte-identical', () => {
       expect(buildTrailShareText(o)).toBe(OLD.trail(o));
     }
   });
-  it('Mystery Player', () => {
-    for (const number of [0, 88]) for (const won of [true, false]) for (const guesses of MYSTERY_GUESSES) for (const streak of [0, 1, 2, 9]) {
-      const o = { number, won, guesses, streak };
-      expect(buildMysteryShareText(o)).toBe(OLD.mystery(o));
-    }
-  });
+  // Mystery Player's text changed on purpose on 30 Nov 2026 (Alex on its picture: "Yes, build it"):
+  // tests/unit/mystery-share.test.js holds the new one, in both languages.
   it('Top 10', () => {
     for (const number of [0, 12]) for (const lives of [0, 2, 3]) for (const streak of [0, 1, 2, 7]) {
       const o = { number, title: 'Premier League top scorers', found: [true, false, true, true, false, true, true, true, false, true], lives, streak };
@@ -160,8 +145,6 @@ describe('a Spanish player shares in Spanish', () => {
     expect(footleShareHead('Ball IQ', 150, true, 3, true, true)).toBe('⚽ Ball IQ Footle #150 3/6 Difícil 💡');
     expect(buildTrailShareText({ number: 61, won: true, clubsUsed: 2, streak: 4 })).toBe('⚽ Ball IQ · Transfer Trail #61\nAcertado con 2 clubes ⚽⚽\n🔥 Racha de 4 días en Trail\n\nhttps://balliq.app/trail');
     expect(buildTrailShareText({ number: 61, won: false })).toBe(`⚽ Ball IQ · Transfer Trail #61\nNo lo acerté: X/${TRAIL_MAX_ATTEMPTS}\n\nhttps://balliq.app/trail`);
-    expect(buildMysteryShareText({ number: 88, won: true, guesses: MYSTERY_GUESSES[1], streak: 0 })).toBe('⚽ Ball IQ · Mystery Player #88\nResuelto en 1 intento\n🟩\n\nhttps://balliq.app/mystery');
-    expect(buildMysteryShareText({ number: 88, won: false, guesses: MYSTERY_GUESSES[2] })).toContain('\nMe rendí\n');
     expect(buildTop10ShareText({ number: 12, title: 'X', found: [true], lives: 3, streak: 5 })).toContain('\n🔥 Racha de 5 días en Top 10\n');
     expect(t('share.challenge', { what: 'Transfer Trail', edition: 61, score: scoreLabel('trail', 2, t) })).toBe('Transfer Trail n.º 61: 2 clubes. ¿Me superas?');
     expect(t('share.app')).toBe('⚽ Ball IQ: el quiz de fútbol para los que saben. https://balliq.app/get');

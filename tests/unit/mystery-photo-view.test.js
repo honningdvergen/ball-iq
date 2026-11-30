@@ -3,7 +3,7 @@
 // path is proved here on a TEST-ONLY fixture, never in the bundle.
 import { describe, it, expect } from 'vitest';
 import { photoView, LIST_PX, HERO_PX } from '../../src/lib/photoCrop.js';
-import { mysteryXp, buildMysteryShareText } from '../../src/lib/mysteryPlayer.js';
+import { mysteryXp } from '../../src/lib/mysteryPlayer.js';
 import lean from '../../src/data/mysteryPhotoLean.json';
 import reviewed from '../../src/data/mysteryPhotoReviewed.json';
 
@@ -43,15 +43,10 @@ describe('photoView: what a round face draws', () => {
   });
 });
 
-describe('the finish XP and share line', () => {
+describe('the finish XP', () => {
   it('is the app\'s rule of 17 Aug 2026: 50 within 5 guesses, 35 within 15, else 20; a give-up 0; hints do not change it', () => {
     expect([1, 5, 6, 15, 16, 40].map((n) => mysteryXp(true, n))).toEqual([50, 50, 35, 35, 20, 20]);
     expect(mysteryXp(false, 3)).toBe(0);
   });
-  it('the share text says the hints when the screen hands them over, and is unchanged when it does not', () => {
-    const g = [{ rank: 1, band: 'win' }, { rank: 40, band: 'hot' }];
-    expect(buildMysteryShareText({ number: 113, guesses: g, won: true, hintWords: 'no hints' })).toContain('\nSolved in 2 guesses · no hints\n');
-    expect(buildMysteryShareText({ number: 113, guesses: g, won: true })).toContain('\nSolved in 2 guesses\n');
-    expect(buildMysteryShareText({ number: 113, guesses: g, won: false, hintWords: '1 hint' })).not.toContain('hint');
-  });
+  // The share text has its own file since 30 Nov 2026: tests/unit/mystery-share.test.js.
 });

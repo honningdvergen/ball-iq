@@ -1121,10 +1121,6 @@ export default registerEnglish({
   'share.trailGot_other': 'Got it on {count} clubs',
   'share.trailMissed': 'Didn\'t get it — X/{max}',
   'share.trailStreak': '🔥 {n}-day Trail streak',
-  'share.mysterySolved_one': 'Solved in {count} guess',
-  'share.mysterySolved_other': 'Solved in {count} guesses',
-  'share.mysteryGaveUp': 'Gave up',
-  'share.mysteryStreak': '🔥 {n}-day Mystery streak',
   'share.top10Streak': '🔥 {n}-day Top 10 streak',
   'share.challenge': '{what} No. {edition}: {score}. Can you beat it?',
   'share.stumpMissed': 'This one got me 🙈 bet you can\'t get it either ⚽ {link}',
@@ -2529,4 +2525,13 @@ export default registerEnglish({
   'qz.clubSum': '10 questions',
   // Ballpark's end card on a day with none right (30 Nov 2026, screens/Ballpark.jsx).
   'bp.dayNone': 'None in the ballpark',
+  // Mystery Player's shared text (30 Nov 2026, lib/mysteryShare.js): the game's own question, the result, the challenge.
+  'ms.wonOne': 'Who am I? I got it first time',
+  'ms.won': 'Who am I? I got it in {n} guesses',
+  'ms.gaveUp_one': 'Who am I? I gave up after {count} guess',
+  'ms.gaveUp_other': 'Who am I? I gave up after {count} guesses',
+  'ms.streak': '{n}-day streak',
+  'ms.askFewer': 'Can you do it in fewer?',
+  'ms.askMatch': 'Can you match that?',
+  'ms.askGet': 'Can you get it?',
 });

@@ -1001,10 +1001,6 @@ export default {
   'share.trailGot_other': 'Acertado con {count} clubes',
   'share.trailMissed': 'No lo acerté: X/{max}',
   'share.trailStreak': '🔥 Racha de {n} días en Trail',
-  'share.mysterySolved_one': 'Resuelto en {count} intento',
-  'share.mysterySolved_other': 'Resuelto en {count} intentos',
-  'share.mysteryGaveUp': 'Me rendí',
-  'share.mysteryStreak': '🔥 Racha de {n} días en Mystery',
   'share.top10Streak': '🔥 Racha de {n} días en Top 10',
   'share.challenge': '{what} n.º {edition}: {score}. ¿Me superas?',
   // The one share message's first line (25 Nov 2026). "Pudo conmigo" for a
@@ -2406,4 +2402,13 @@ export default {
   'qz.clubSum': 'Diez preguntas',
   // Ballpark: un día sin ningún acierto (30 Nov 2026). Not yet read by a native reviewer.
   'bp.dayNone': 'Ninguno en la zona',
+  // Mystery Player: el texto al compartir (30 Nov 2026). Not yet read by a native reviewer.
+  'ms.wonOne': '¿Quién soy? Lo acerté a la primera',
+  'ms.won': '¿Quién soy? Lo acerté en {n} intentos',
+  'ms.gaveUp_one': '¿Quién soy? Me rendí tras {count} intento',
+  'ms.gaveUp_other': '¿Quién soy? Me rendí tras {count} intentos',
+  'ms.streak': 'Racha de {n} días',
+  'ms.askFewer': '¿Puedes hacerlo en menos?',
+  'ms.askMatch': '¿Puedes igualarlo?',
+  'ms.askGet': '¿Puedes acertarlo?',
 };

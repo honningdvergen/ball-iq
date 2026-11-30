@@ -12,9 +12,10 @@ import { StreakChip } from '../components/StreakChip.jsx';
 import ResultFoot from '../components/ResultFoot.jsx';
 import {
   rankPool, bandFor, matchGuess,
-  mysteryDayIndex, mysteryNumber, buildMysteryShareText,
+  mysteryDayIndex, mysteryNumber, bandLimits,
   saveMysteryResult, loadMysteryResult, computeMysteryStreak, puzzleYear, mysteryXp,
 } from '../lib/mysteryPlayer.js';
+import { buildMysteryShareText, guessOrder } from '../lib/mysteryShare.js';
 import { careerOf, spellYears } from '../lib/mysteryCareer.js';
 import {
   tileVerdicts, hintCards, heldHints, openRounds, hintsFromSave, saveHintFields, startersForDay, starterLine,
@@ -357,11 +358,14 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
   const shareResult = async (w) => {
     const text = buildMysteryShareText({ number: mysteryNumber(date), guesses: rows, won: w, streak: w ? streak : 0, hintWords: w ? hintWords : '' });
     // In the app the result goes as a picture (shareCardRender "mystery"),
-    // the guesses coldest first as in the text's grid (23 Oct).
+    // the guesses in the order they were made, as in the text (30 Nov).
     if (shareCard) {
       const toast = (m) => window.dispatchEvent(new CustomEvent('biq:show-toast', { detail: m }));
-      const bands = [...rows].sort((a, b) => b.rank - a.rank).map((g) => g.band);
-      return shareCard('mystery', { num: mysteryNumber(date), won: w, bands, streak: w ? streak : 0, deepLink: '/mystery' }, { textFallback: text, onToast: toast });
+      const order = guessOrder(rows);
+      return shareCard('mystery', {
+        num: mysteryNumber(date), won: w, rows: order.rows, ordered: order.ordered, pool: POOL.length, limits: bandLimits(POOL.length),
+        streak: w ? streak : 0, deepLink: '/mystery',
+      }, { textFallback: text, onToast: toast });
     }
     try {
       if (navigator.share) await navigator.share({ text });

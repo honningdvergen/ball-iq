@@ -618,22 +618,3 @@ export function mysteryXp(won, tries) {
   const n = Math.max(1, Number(tries) || 1);
   return n <= 5 ? 50 : n <= 15 ? 35 : 20;
 }
-
-/**
- * `hintWords` (26 Nov 2026): the screen's words for the hints a solve took
- * ("no hints", "1 hint"), added to the solved line ("Solved in 6 guesses · no
- * hints"). Worded by the screen, off Home's eager path: this file is on it
- * (App.jsx reads MYSTERY_ENABLED), so it names no new key. A caller that
- * leaves it out gets the text it always had.
- */
-export function buildMysteryShareText({ number, guesses = [], won, streak = 0, hintWords = '' } = {}) {
-  const head = `⚽ Ball IQ · Mystery Player${number > 0 ? ` #${number}` : ''}`;
-  const icon = { win: '🟩', hot: '🟩', warm: '🟨', cold: '⬜' };
-  const grid = [...guesses]
-    .sort((a, b) => b.rank - a.rank)
-    .map((g) => icon[g.band] || '⬜')
-    .join('');
-  const line = won ? `${t('share.mysterySolved', { count: guesses.length })}${hintWords ? ` · ${hintWords}` : ''}` : t('share.mysteryGaveUp');
-  const streakLine = won && streak > 1 ? `\n${t('share.mysteryStreak', { n: streak })}` : '';
-  return `${head}\n${line}\n${grid}${streakLine}\n\nhttps://balliq.app/mystery`;
-}
