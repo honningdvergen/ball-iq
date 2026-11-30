@@ -226,11 +226,16 @@ function Track({ dots, slide = false, label }) {
       <text x={MID} y="78" textAnchor="middle" className="bp-track-answer">{t("bp.trackAnswer")}</text>
       <text x={MID - TRACK_HALF} y="78" className="bp-track-side">{t("bp.mapLow")}</text>
       <text x={MID + TRACK_HALF} y="78" textAnchor="end" className="bp-track-side">{t("bp.mapHigh")}</text>
+      {/* Every stem before any dot (30 Nov 2026): drawn with its own dot, the top
+          one's stem ran through the number of the dot under it. On a day with
+          three exact guesses the 2 was struck out. */}
+      {at.map((u, i) => (u.y !== DOT_Y
+        ? <line key={`s${i}`} x1={u.x} y1={u.y + DOT_R} x2={u.x} y2={TRACK_Y} className="bp-track-stem" />
+        : null))}
       {at.map((u, i) => {
         const x = placed ? u.x : MID;
         return (
           <g key={i}>
-            {u.y !== DOT_Y ? <line x1={u.x} y1={u.y + DOT_R} x2={u.x} y2={TRACK_Y} className="bp-track-stem" /> : null}
             <g className={`bp-dot${slide ? " is-slide" : ""}`} style={{ transform: `translate(${x}px, ${u.y}px)` }}>
               <circle r={DOT_R} className="bp-dot-edge" />
               <circle r="12.5" fill={ballparkTierColour(u.tier)} />

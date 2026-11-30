@@ -287,3 +287,13 @@ describe('the end of a day and its words', () => {
     expect(esSrc.slice(esSrc.indexOf("'home.ballpark.open'") - 200, esSrc.indexOf("'home.ballpark.open'"))).toContain('Not yet read by a native reviewer');
   });
 });
+
+describe('the track draws its numbers last', () => {
+  it('every stem comes before any dot, so no stem runs through a number (30 Nov 2026)', () => {
+    const src = read('src/screens/Ballpark.jsx');
+    expect(src.split('className="bp-track-stem"').length - 1).toBe(1);
+    expect(src.indexOf('className="bp-track-stem"')).toBeLessThan(src.indexOf('className="bp-dot-edge"'));
+    // The stems are one pass of their own: a dot's group never draws one.
+    expect(src.slice(src.indexOf('<g key={i}>'), src.indexOf('className="bp-dot-edge"'))).not.toContain('<line');
+  });
+});
