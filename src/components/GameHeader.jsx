@@ -7,7 +7,7 @@
  * the number beside the title, under it, or as "#10". Now: the back tile, the
  * name, one grey line under it, and ONE slot on the right (help, progress, the
  * streak). It stands where Mystery Player's did: 8 under the screen's top and
- * at the app's side gutter, and it is 44 high in every state. The look is in
+ * at the app's side gutter, and it is 44 high in every state but one (`tall`). The look is in
  * app.css (.gh): the app only. The static pages keep their own masthead line,
  * so a screen that is also an island does not draw this when `embedded`.
  *
@@ -19,6 +19,9 @@
  *   slot      what stands on the right
  *   over      the result is up and the slot is the streak chip, which takes
  *             what the title leaves (components/StreakChip.jsx)
+ *   tall      a Stitch-up's only: its line is a sentence with a name in it,
+ *             which is never cut. It wraps on whole words and the header grows
+ *             downwards; the tile, the name and the slot stay where they are
  *   children  the second line: a <GameLine>, or a mate's score to beat
  *             (<ChallengeBanner> round it), which takes the whole line
  */
@@ -26,10 +29,10 @@ import BackArrow from "./BackArrow.jsx";
 import { useT } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 
-export default function GameHeader({ title, onBack, slot = null, over = false, children }) {
+export default function GameHeader({ title, onBack, slot = null, over = false, tall = false, children }) {
   const t = useT();
   return (
-    <div className={`gh${over ? " is-over" : ""}`}>
+    <div className={`gh${over ? " is-over" : ""}${tall ? " is-tall" : ""}`}>
       {onBack && <button type="button" className="gh-tile" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>}
       <div className="gh-t">
         <div className="gh-name">{title}</div>

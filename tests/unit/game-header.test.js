@@ -34,6 +34,16 @@ describe('the shared game header', () => {
     expect(html(h(GameLine, { no: 0, text: 'Practice board', keepText: true }))).toBe('<div class="gh-sub is-text"><span class="gh-p">Practice board</span></div>');
     expect(html(h(GameLine, { no: 120, sr: 'Whose career is this?' }))).toBe('<div class="gh-sub"><span class="gh-p">No. 120</span><span class="sr-only">Whose career is this?</span></div>');
   });
+  it('a Stitch-up\'s line is a sentence with a name in it: it wraps, is never cut, and moves nothing beside it', () => {
+    expect(html(h(GameHeader, { title: 'Stitch-up', tall: true }))).toContain('<div class="gh is-tall">');
+    expect(css).toContain('.gh.is-tall{align-items:flex-start;padding-bottom:0;}');
+    expect(css).toContain('.gh.is-tall .gh-t{box-sizing:border-box;min-height:52px;padding-bottom:6px;}');
+    expect(css).toContain('.gh.is-tall .gh-t + *{display:flex;align-items:center;height:44px;}');
+    expect(css).toContain('.gh.is-tall .gh-p{white-space:normal;overflow:visible;overflow-wrap:break-word;}');
+    const users = ['MysteryPlayer', 'Top10', 'Ballpark', 'TransferTrail', 'Draft'].filter((f) => / tall=\{/.test(read(`screens/${f}.jsx`)));
+    expect(users).toEqual(['TransferTrail']);
+    expect(read('screens/TransferTrail.jsx')).toContain('tall={!!stitch}');
+  });
   it('44 high in every state: 24 + 3 + 17 beside the 44 tile, and the line is one line', () => {
     expect(css).toMatch(/\.gh\{display:flex;align-items:center;gap:12px;padding:8px 0;\}/);
     expect(css).toMatch(/\.gh-tile\{[^}]*width:44px;height:44px;[^}]*border:0;border-radius:14px;background:var\(--s1\);color:var\(--t2\);/);

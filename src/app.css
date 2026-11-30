@@ -1866,13 +1866,6 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
    appear in a single frame (2026-10-07). Same 260ms entrance as a question. */
 @keyframes ttClubIn{from{opacity:0;transform:translateY(8px) scale(0.98)}to{opacity:1;transform:none}}
 .tt-club{animation:ttClubIn 0.26s cubic-bezier(0.22,1,0.36,1) both;}
-/* The Trail's header while guesses are left, on the smallest phones (30 Nov 2026):
-   6px between its three parts in place of 10 (the gap is inline, hence !important).
-   Measured in WebKit with Inter: "Transfer Trail" is 132.5 wide and had 128.6 at 320,
-   beside "5 guesses left"; with 6 it has 136.6. With 10 it is cut up to 323 and whole
-   from 324, with nothing to spare. Not under 360 like the other small-phone rules:
-   there the Spanish header had its number at 359 and not at 360. */
-@media (max-width:339px){.tt-head{gap:6px!important;}}
 /* The dialog reads as a sheet of the app's own material, not a grey slab:
    the lifted card surface, one hairline, and a scrim that blurs what is
    behind it so the dialog is clearly ON TOP rather than beside. */
@@ -4117,3 +4110,16 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
    WebKit: the name was cut). So the name may come 4 closer to the chip than the gap; nothing moves
    where there is room. */
 .gh.is-over .gh-t{flex:0 1 auto;margin-right:-4px;}
+/* A Stitch-up alone (HQ's ruling, 30 Nov 2026): its line says who set the puzzle, so it is never cut
+   ("Johannes stitched you up" is 166 wide, 320pt has 147; in Spanish it is longer still). It wraps
+   on whole words, a name that fits no line breaks as the last resort, and only the room under it
+   grows: the tile, the name and the slot (44 high beside the tile) do not move. The answer field
+   may stand hardly lower than it did (4 at most), or the keyboard hides more of it: so the 8 under
+   the header counts as part of its 52 (one line), and a longer sentence uses 2 of it. With the banner's own 2
+   that is 8 between the sentence and the banner, where 4 looked crammed. */
+.gh.is-tall{align-items:flex-start;padding-bottom:0;}
+.gh.is-tall .gh-t{box-sizing:border-box;min-height:52px;padding-bottom:6px;}
+.gh.is-tall .gh-t + *{display:flex;align-items:center;height:44px;}
+.gh.is-tall .gh-sub{display:block;height:auto;line-height:16px;overflow:visible;}
+.gh.is-tall .gh-p{white-space:normal;overflow:visible;overflow-wrap:break-word;}
+@supports (text-wrap:balance){.gh.is-tall .gh-sub{text-wrap:balance;}}

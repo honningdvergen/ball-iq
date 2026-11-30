@@ -19,6 +19,9 @@
 //     archive entry), and the help tile's class.
 //     TOP 10: eleven entries (61 byte-identical). The same header; "No. N · Name all ten" (a list
 //     opened by name has no number), or the finished words after the number.
+//     TRANSFER TRAIL: eight entries (64 byte-identical). The same header; "Whose career is
+//     this?" is for a screen reader alone, the finished words follow the number, and the guesses
+//     left are the five dots, unchanged, beside a live line only a screen reader gets.
 //     INTENDED CHANGE, 30 Nov 2026 (the app's plain fixes, 1: "Transfer Trail" whole at 320).
 //     Four entries were replaced, and only those: the four "trail: ..." entries of a game still
 //     being played. The new render was dumped with a temporary copy of this test, 68 of 72
@@ -513,12 +516,12 @@ describe('Spanish (biq_lang=es)', () => {
   });
   it('Transfer Trail', () => {
     const fresh = unq(now['trail: fresh']);
-    for (const s of ['>¿Qué jugador es?<', '>5 intentos<', 'aria-label="5 intentos"', '>cedido<', '>Pasar y ver el siguiente club<', 'placeholder="Escribe un jugador…"']) expect(fresh).toContain(s);
+    for (const s of ['>¿Qué jugador es?<', '<span role="status" class="sr-only">5 intentos</span>', '>cedido<', '>Pasar y ver el siguiente club<', 'placeholder="Escribe un jugador…"']) expect(fresh).toContain(s);
     expect(unq(now['trail: one guess left'])).toContain('>1 intento<');
     expect(unq(now['trail: one wrong guess'])).toContain('>↩ vuelve<');
     const won = unq(now['trail: won on the first two clubs']);
     // The result card (23 Nov 2026): the club it took as the score, a win word, the name under it.
-    for (const s of ['>Resuelto<', '>Era Xabi Alonso<', '<b>2</b><span>/6</span>', '>¡Por la escuadra!<']) expect(won).toContain(s);
+    for (const s of ['> · Resuelto<', '>Era Xabi Alonso<', '<b>2</b><span>/6</span>', '>¡Por la escuadra!<']) expect(won).toContain(s);
     expect(unq(now['trail: lost'])).toContain('>Sin intentos<');
     expect(unq(now['trail: archive, lost'])).toContain('>Sin intentos<');
     // The static page's H1 and lead say it; the masthead is the number alone (declutter, 26 Oct 2026).

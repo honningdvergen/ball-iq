@@ -678,7 +678,10 @@ describe('Transfer Trail keeps the keyboard up between guesses (Alex\'s recordin
   });
   it('the guesses left are drawn and named', () => {
     // Named through i18n since step 3: game.left_one / _other, "{count} guess(es) left".
+    // The static page: a named picture. The app's header (30 Nov 2026): the dots, hidden from a
+    // screen reader, beside a live line that says the new count after each guess.
     expect(trail).toMatch(/aria-label=\{t\("game\.left", \{ count: left \}\)\}/);
+    expect(trail).toMatch(/<span role="status" className="sr-only">\{t\("game\.left", \{ count: left \}\)\}<\/span>/);
     expect(trail).toMatch(/Array\.from\(\{ length: TRAIL_MAX_ATTEMPTS \}/);
   });
 });

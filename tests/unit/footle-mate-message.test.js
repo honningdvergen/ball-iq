@@ -59,7 +59,7 @@ describe('the score to beat sits in the header, over nothing', () => {
     // In the shared game header (30 Nov 2026) it takes the whole second line, the number too,
     // which is then there for a screen reader alone.
     expect(read('screens/Top10.jsx')).toMatch(/line=\{isArchive \|\| embedded \? null : \(\s*<ChallengeBanner game="top10" edition=\{number\} finished=\{g\.done\} before=\{<span className="sr-only">\{t\("game\.no", \{ n: number \}\)\}<\/span>\}>\s*<GameLine no=\{number\} text=\{sub\} \/>/);
-    expect(read('screens/TransferTrail.jsx')).toContain('<ChallengeBanner game="trail" edition={daily && !isArchive ? number : -1} finished={done}>');
+    expect(read('screens/TransferTrail.jsx')).toMatch(/<ChallengeBanner game="trail" edition=\{daily && !isArchive \? number : -1\} finished=\{done\}\s+before=\{<span className="sr-only">\{t\("game\.no", \{ n: number \}\)\}<\/span>\}>/);
     expect(read('games/FootballWordle.jsx')).toContain('<div className="wd-sub"><ChallengeBanner game="footle" edition={isArchive ? -1 : getFootleNumber(date)} finished={state.status !== "playing"}>');
     // The chip is 20px where Footle's own line is 17px: the gap above it goes, so the header stays 44px.
     expect(read('games/footle.css')).toContain('.wd-sub:has(.ch-line){margin-top:0;}');

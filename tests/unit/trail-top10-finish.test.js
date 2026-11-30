@@ -115,16 +115,21 @@ describe('Transfer Trail: the career is on the card', () => {
     trailDay(NOW, WON_ON_3);
     const html = trail();
     const head = html.slice(0, html.indexOf('<section class="rc'));
-    expect(head).toContain('>Transfer Trail</span>');
+    // The shared game header since 30 Nov 2026: the number and the result are its second line.
+    expect(head).toContain('<div class="gh is-over">');
+    expect(head).toContain('<div class="gh-name">Transfer Trail</div>');
     expect(head).toContain(`>No. ${getTrailNumber(NOW)}</span>`);
-    expect(head).toContain('>Solved<');
+    expect(head).toContain('> · Solved<');
     expect(head).toMatch(/<span class="dd-stk-slot has-floor" style="--stk-min:48px;--stk-min-sh:56px"><span class="dd-stk" title="4-day daily streak">/);
     expect(head).not.toContain('guesses left');
     // while playing the corner is the guesses left, and there is no chip
     store.clear();
     const playing = trail();
     expect(playing).not.toContain('dd-stk');
-    expect(playing).toContain('5 guesses left');
+    // (five dots; the words are a live line for a screen reader since 30 Nov 2026)
+    expect(playing).toContain('<span role="status" class="sr-only">5 guesses left</span><div aria-hidden="true"');
+    expect((playing.match(/5 guesses left/g) || []).length).toBe(1);
+    expect(playing).toContain('<span class="sr-only">Whose career is this?</span>');
     expect(playing).toContain('tt-club');
   });
   it('the caption and the other dailies as one list, each with the soft Play', () => {
@@ -154,7 +159,7 @@ describe('Transfer Trail: the career is on the card', () => {
     expect(html).not.toContain('rc-num');
     expect((html.match(/<li>/g) || []).length).toBe(4);
     expect(html).not.toMatch(/is-got|is-off|Got him here|Not needed|rc-note/);
-    expect(html).toContain('>Not this time<');
+    expect(html).toContain('> · Not this time<');
     expect(html).toContain('Share my result');
     // a lost puzzle keeps the app's streak: the caption says so
     expect(text(html)).toMatch(/Streak safe/);

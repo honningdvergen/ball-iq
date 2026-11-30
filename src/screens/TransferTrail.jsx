@@ -10,7 +10,7 @@
 // Only revealed clubs are drawn. No "?" placeholders for the rest: the LENGTH of
 // a career is itself a clue — a six-club journeyman reads very differently from
 // a three-club one-club-man — and handing that over free undoes the ladder.
-import GameTitle from "../components/GameTitle.jsx";
+import GameHeader, { GameLine } from "../components/GameHeader.jsx";
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import ChallengeBanner from "../components/ChallengeBanner.jsx";
 import { dateToYMD } from "../lib/date.js";
@@ -86,6 +86,14 @@ function saveDay(ymd, state) {
 // never fires biq:daily-completed (XP, the streak, a scores row) or
 // biq:daily-reviewed, shows no puzzle number, no challenge banner and no
 // return-loop panel. Its own attempts go through stitch.load/save only.
+// Guesses left, drawn: one dot a guess, spent ones dimmed, the last one red. It
+// was a bare number over a 9px "LEFT" (Alex's recording, 12 Oct 2026: nothing
+// said what the 5 counted).
+const LeftDots = ({ left }) => Array.from({ length: TRAIL_MAX_ATTEMPTS }, (_, i) => (
+  <i key={i} style={{ width: 9, height: 9, borderRadius: 5,
+                      background: i < left ? (left <= 1 ? "var(--red)" : "var(--t1)") : "var(--s3)" }} />
+));
+
 export default function TransferTrail({ player: bundledPlayer, date = new Date(), onBack, onReport, services, embedded = false, stitch = null }) {
   const t = useT();
   const { haptic, playSound, Confetti, GetAppCTA, dailyDone, shareCard, paysXp } = resolveDailyServices(services);
@@ -406,52 +414,55 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
           solved Trail. */}
       {won && !finishedBefore(savedAtMount.current.status) && Confetti ? <Confetti /> : null}
 
-      {/* `tt-head` (app.css): a step tighter on the smallest phones while the guesses
-          left are beside the name. At 320 the name read "Transfer T…" (30 Nov 2026). */}
-      <div className={done || embedded ? undefined : "tt-head"} style={{ display: "flex", alignItems: "center", gap: trailCard ? 12 : 10, padding: embedded ? "2px 4px 8px" : "8px 4px" }}>
-        {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>}
-        {/* embedded: on the static page the H1 above already names the game,
-            so the title row becomes one masthead line, like Footle's — the
-            number and the state, nothing said twice. Before the finish that
-            is the number alone: "name the player from their career" was the
-            H1 and the lead above, said a third time (declutter, 26 Oct 2026). */}
-        {embedded ? (
+      {/* embedded: on the static page the H1 above already names the game,
+          so the title row is one masthead line, like Footle's: the number and
+          the state, nothing said twice. Before the finish that is the number
+          alone: "name the player from their career" was the H1 and the lead
+          above, said a third time (declutter, 26 Oct 2026).
+          In the app, the header every game has (components/GameHeader.jsx,
+          30 Nov 2026): the name over "No. N" and, once it is over, how it
+          went. "Whose career is this?" is the game, and read out. A Stitch-up
+          keeps its own name and line.
+          ONCE THE RESULT IS UP THE STREAK HAS THE CORNER (25 Nov 2026, as on
+          Footle and the Daily 7): a small filled chip where the guesses left
+          sat during play. The title keeps its own width and the chip takes
+          what is left (components/StreakChip.jsx). */}
+      {embedded ? (
+        <div style={{ display: "flex", alignItems: "center", gap: trailCard ? 12 : 10, padding: "2px 4px 8px" }}>
+          {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>}
           <div style={{ flex: trailCard ? "0 1 auto" : 1, minWidth: 0, fontSize: 13.5, color: "var(--t2)", fontVariantNumeric: "tabular-nums" }}>
             {number > 0 && <b style={{ color: "var(--t1)", fontWeight: 800 }}>Trail #{number}</b>}
             {done && <>{number > 0 ? " · " : ""}{t(won ? "trail.solved" : "trail.notThisTime")}</>}
           </div>
-        ) : (
-          <div style={{ flex: trailCard ? "0 1 auto" : 1, minWidth: 0 }}>
-            <GameTitle no={number}>{daily ? "Transfer Trail" : t("su.title")}</GameTitle>
-            <div style={{ fontSize: 12.5, color: "var(--t2)" }}>
-              <ChallengeBanner game="trail" edition={daily && !isArchive ? number : -1} finished={done}>
-                {done ? t(won ? "trail.solved" : "trail.notThisTime") : (stitch?.sub || t("trail.sub"))}
-              </ChallengeBanner>
+          {trailCard && <StreakChip streak={finishStreak} isArchive={isArchive} floor />}
+          {!done && (
+            <div role="img" aria-label={t("game.left", { count: left })} style={{ flexShrink: 0, textAlign: "right" }}>
+              <div style={{ display: "flex", gap: 5, justifyContent: "flex-end" }}><LeftDots left={left} /></div>
+              <div style={{ marginTop: 4, fontSize: 11.5, fontWeight: 700, color: left <= 1 ? "var(--red)" : "var(--t2)", fontVariantNumeric: "tabular-nums" }}>
+                {t("game.left", { count: left })}
+              </div>
             </div>
-          </div>
-        )}
-        {/* ONCE THE RESULT IS UP THE STREAK HAS THIS CORNER (25 Nov 2026, as
-            on Footle and the Daily 7): a small filled chip where the guesses
-            left sat during play. The title keeps its own width and the chip
-            takes what is left (components/StreakChip.jsx). */}
-        {trailCard && <StreakChip streak={finishStreak} isArchive={isArchive} floor />}
-        {!done && (
-          /* Guesses left, drawn: one pip a guess, spent ones dimmed, the last
-             one red. It was a bare number over a 9px "LEFT" (Alex's recording,
-             12 Oct 2026: nothing said what the 5 counted). */
-          <div role="img" aria-label={t("game.left", { count: left })} style={{ flexShrink: 0, textAlign: "right" }}>
-            <div style={{ display: "flex", gap: 5, justifyContent: "flex-end" }}>
-              {Array.from({ length: TRAIL_MAX_ATTEMPTS }, (_, i) => (
-                <i key={i} style={{ width: 9, height: 9, borderRadius: 5,
-                                    background: i < left ? (left <= 1 ? "var(--red)" : "var(--t1)") : "var(--s3)" }} />
-              ))}
+          )}
+        </div>
+      ) : (
+        <GameHeader title={daily ? "Transfer Trail" : t("su.title")} onBack={onBack} over={!!trailCard} tall={!!stitch}
+          slot={trailCard ? <StreakChip streak={finishStreak} isArchive={isArchive} floor /> : !done ? (
+            /* Guesses left, drawn. The words are a live line for a screen
+               reader: it hears the new count after every guess, and the last
+               one's red is not its only sign. */
+            <div style={{ flexShrink: 0 }}>
+              <span role="status" className="sr-only">{t("game.left", { count: left })}</span>
+              <div aria-hidden="true" style={{ display: "flex", gap: 5 }}><LeftDots left={left} /></div>
             </div>
-            <div style={{ marginTop: 4, fontSize: 11.5, fontWeight: 700, color: left <= 1 ? "var(--red)" : "var(--t2)", fontVariantNumeric: "tabular-nums" }}>
-              {t("game.left", { count: left })}
-            </div>
-          </div>
-        )}
-      </div>
+          ) : null}>
+          <ChallengeBanner game="trail" edition={daily && !isArchive ? number : -1} finished={done}
+            before={<span className="sr-only">{t("game.no", { n: number })}</span>}>
+            {done ? <GameLine no={number} text={t(won ? "trail.solved" : "trail.notThisTime")} />
+              : stitch?.sub ? <GameLine text={stitch.sub} />
+                : <GameLine no={number} sr={t("trail.sub")} />}
+          </ChallengeBanner>
+        </GameHeader>
+      )}
 
       {stitch?.Banner && !done && <stitch.Banner />}
 
