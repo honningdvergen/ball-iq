@@ -8,9 +8,13 @@
    outlines), one loud thing per state (the question, then the true number, then
    the total), and the space between blocks is set here, block by block, instead
    of one gap for everything. The screen fills the phone under the web header,
-   so the keys and the button sit low, in the thumb's half. */
+   so the keys and the button sit low, in the thumb's half.
 
-.bp-screen{--bp:#56DCC8;--bp-rgb:86,220,200;--tc:var(--accent);max-width:480px;margin:0 auto;padding:6px 16px calc(24px + env(safe-area-inset-bottom, 0px));display:flex;flex-direction:column;min-height:calc(100vh - 152px);min-height:calc(100dvh - 152px);box-sizing:border-box;}
+   No side padding of its own (30 Nov 2026; ball-iq-audit 2026-11-30/gutter/).
+   The content stands at the app's gutter (.app: 20px, and 16px or more in the
+   web shell), the same edge as the other dailies. It used to add 16px more. */
+
+.bp-screen{--bp:#56DCC8;--bp-rgb:86,220,200;--tc:var(--accent);max-width:480px;margin:0 auto;padding:6px 0 calc(24px + env(safe-area-inset-bottom, 0px));display:flex;flex-direction:column;min-height:calc(100vh - 152px);min-height:calc(100dvh - 152px);box-sizing:border-box;}
 .bp-top{display:flex;align-items:center;gap:6px;min-height:44px;}
 .bp-back{width:44px;height:44px;margin-left:-10px;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;border:0;background:none;color:var(--t1);-webkit-text-fill-color:var(--t1);cursor:pointer;border-radius:12px;-webkit-tap-highlight-color:transparent;}
 .bp-name{flex:1;min-width:0;font-size:15px;font-weight:800;color:var(--t1);-webkit-text-fill-color:var(--t1);}

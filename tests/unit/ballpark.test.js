@@ -479,6 +479,9 @@ describe('the typing screen: the number sits in the middle, above the keys', () 
     expect(rule('.bp-truth')).not.toMatch(/align-items:center|text-align:center/);
     expect(rule('.bp-card')).not.toMatch(/text-align:center/);
   });
+  it('the screen adds no side margin to the app\'s gutter; its top, bottom and 480 stay (30 Nov 2026)', () => {
+    expect(rule('.bp-screen')).toContain('max-width:480px;margin:0 auto;padding:6px 0 calc(24px + env(safe-area-inset-bottom, 0px));');
+  });
 });
 
 // 28 Nov 2026: the scale's red fails contrast as a headline on the pitch card.
