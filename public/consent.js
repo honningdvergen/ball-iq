@@ -168,10 +168,6 @@
     SITE + '{background:#13151C;border-top-color:#242730;color:#F0F1F5}',
     SITE + ' button{background:#1B1E27;color:#F0F1F5}',
     SITE + ' button:hover{background:#242730}',
-    SITE + ' .biq-c-txt a{white-space:nowrap}',
-    /* On a computer the words and buttons keep to the pages' 1200px frame. */
-    '@media (min-width:1021px){' + SITE + '{padding-left:max(clamp(20px,4vw,44px),calc((100% - 1200px)/2 + 44px));',
-    'padding-right:max(clamp(20px,4vw,44px),calc((100% - 1200px)/2 + 44px))}}',
     '@media (prefers-reduced-motion:reduce){#biq-consent{transition:none}}',
   ].join('');
 
