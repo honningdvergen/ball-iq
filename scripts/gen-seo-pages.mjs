@@ -4093,8 +4093,10 @@ function buildSimplePage(cfg) {
   });
 
   const bodyHtml = cfg.body.map((p) => `<p>${p}</p>`).join('\n');
+  // About on a computer: 600px lines, and no single word left on a last line.
+  const extraHead = cfg.slug === 'about' ? '<style>@media(min-width:721px){.prose{max-width:600px;text-wrap:pretty}}</style>' : '';
 
-  const html = `${head({ title: cfg.title, description: cfg.description, canonical, ld })}
+  const html = `${head({ title: cfg.title, description: cfg.description, canonical, ld, extraHead })}
 <body>
 ${NAV}
 <main id="main">
