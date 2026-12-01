@@ -3159,7 +3159,7 @@ ${bodyRows}
      costs vertical space, which this page has, and buys back the column. */
   @media (max-width:520px){
     .ltable{font-size:13.5px}
-    .ltable th{white-space:normal;padding:10px 7px;font-size:10.5px;letter-spacing:.03em}
+    .ltable th{white-space:normal;padding:10px 7px;font-size:11px;letter-spacing:.03em}
     .ltable td{padding:9px 7px}
   }
   /* ⚠️ min-width forces 520px of demand into a 350px wrapper on a phone. The
@@ -3172,9 +3172,13 @@ ${bodyRows}
      shadow above appears only when there is genuinely more table off-screen. */
   @media (max-width:430px){
     .ltable{font-size:12.5px}
-    .ltable th{padding:9px 5px;font-size:10px}
-    .ltable td{padding:8px 5px}
+    .ltable th{padding:9px 4px}
+    .ltable td{padding:8px 4px}
+    .ltable th:last-child,.ltable td:last-child{padding-right:5px}
   }
+  /* The first column starts 12px from the card's edge: 11 and its 1px border.
+     The 4px above gives those 6px back: at 390 no table runs further out. */
+  @media (max-width:520px){ .ltable th:first-child,.ltable tr:not(.ltable-ad)>td:first-child{padding-left:11px} }
   .ltable tbody tr:nth-child(even){background:rgba(255,255,255,.015)}
   .ltable .lt-first{font-weight:700;color:#fff;white-space:nowrap}
   .ltable-ad td{padding:0;border:0}
@@ -3220,7 +3224,7 @@ ${/* TABLE FIRST (critique 2026-09-05, P2). These pages rank on "with answers"
 <section class="sec narrow">
 ${playable ? `<div id="lp-bar" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 12px;padding:13px 16px;border:1px solid var(--accent-b, rgba(88,204,2,.28));border-radius:13px;background:rgba(88,204,2,.06)">
 <span style="font-weight:800;color:#fff">Reckon you can name them all?</span>
-<button id="lp-start" type="button" style="margin-left:auto;background:var(--accent,var(--grn));color:var(--grn-ink);border:0;border-radius:999px;padding:9px 20px;font-weight:800;font-size:14px;cursor:pointer;font-family:inherit">Play — hide the answers</button>
+<button id="lp-start" type="button" style="min-height:44px;background:var(--accent,var(--grn));color:var(--grn-ink);border:0;border-radius:999px;padding:9px 20px;font-weight:800;font-size:14px;cursor:pointer;font-family:inherit">Play — hide the answers</button>
 </div>
 <div id="lp-live" hidden style="position:sticky;top:0;z-index:5;display:flex;gap:8px;align-items:center;margin:0 0 12px;padding:10px 12px;border:1px solid var(--bd2);border-radius:13px;background:var(--card2,var(--card2))">
 <input id="lp-input" type="search" placeholder="Type a name…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Your guess" style="flex:1;min-width:0;background:var(--card,var(--card));border:1px solid var(--bd2);border-radius:10px;padding:10px 13px;color:#fff;font-size:16px;font-family:inherit;outline:none">
@@ -3228,7 +3232,7 @@ ${playable ? `<div id="lp-bar" style="display:flex;align-items:center;gap:12px;f
 <button id="lp-give" type="button" style="background:none;border:1px solid var(--bd2);border-radius:10px;padding:9px 12px;color:var(--tx3);font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">Give up</button>
 <button id="lp-share" type="button" hidden style="background:var(--accent,var(--grn));color:var(--grn-ink);border:0;border-radius:10px;padding:9px 14px;font-weight:800;font-size:13px;cursor:pointer;font-family:inherit">Share score</button>
 </div>
-<style>.lp-hid{color:transparent!important;text-shadow:0 0 14px rgba(255,255,255,.45);user-select:none}.lp-got .lt-first{color:var(--accent,var(--grn))!important}.lp-shake{animation:lpsh .25s}@keyframes lpsh{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}</style>
+<style>#lp-start{margin-left:auto}@media(max-width:560px){#lp-start{flex:1 0 100%;margin-left:0}}.lp-hid{color:transparent!important;text-shadow:0 0 14px rgba(255,255,255,.45);user-select:none}.lp-got .lt-first{color:var(--accent,var(--grn))!important}.lp-shake{animation:lpsh .25s}@keyframes lpsh{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}</style>
 <script type="application/json" id="lp-data">${jsonLd ? JSON.stringify(playData).replace(/</g, '\\u003c') : JSON.stringify(playData)}</script>` : ''}
 ${table}
 ${playable ? `<script>${LIST_PLAY_JS}</script>` : ''}
