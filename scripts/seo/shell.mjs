@@ -347,6 +347,6 @@ export const SHELL_CSS = `
     .fd-foot-in{grid-template-columns:repeat(2,minmax(0,1fr))}
     /* 36px rows. Direct children only: the store badges are links too. */
     .fd-foot-col{gap:0}
-    .fd-foot-col>a{display:flex;align-items:center;min-height:36px;padding:6px 0}
+    .fd-foot-col>a{display:flex;align-items:center;min-height:36px;padding:6px 0;overflow-wrap:anywhere}
   }
 `;
