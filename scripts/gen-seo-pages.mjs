@@ -3218,7 +3218,7 @@ ${/* TABLE FIRST (critique 2026-09-05, P2). These pages rank on "with answers"
    five-question quiz they did not ask for. The quiz follows, for the ones who
    want to test themselves after reading. */ ''}
 <section class="sec narrow">
-${playable ? `<div id="lp-bar" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 12px;padding:13px 16px;border:1px solid var(--accent-b, rgba(88,204,2,.28));border-radius:13px;background:rgba(88,204,2,.06)">
+${playable ? `<div id="lp-bar" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 12px;padding:13px 16px;border:1px solid var(--accent-b, rgba(88,204,2,.28));border-radius:13px;background:rgba(88,204,2,.06)">
 <span style="font-weight:800;color:#fff">Reckon you can name them all?</span>
 <button id="lp-start" type="button" style="min-height:44px;background:var(--accent,var(--grn));color:var(--grn-ink);border:0;border-radius:999px;padding:9px 20px;font-weight:800;font-size:14px;cursor:pointer;font-family:inherit">Play — hide the answers</button>
 </div>
@@ -3228,7 +3228,7 @@ ${playable ? `<div id="lp-bar" style="display:flex;align-items:center;gap:12px;f
 <button id="lp-give" type="button" style="background:none;border:1px solid var(--bd2);border-radius:10px;padding:9px 12px;color:var(--tx3);font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">Give up</button>
 <button id="lp-share" type="button" hidden style="background:var(--accent,var(--grn));color:var(--grn-ink);border:0;border-radius:10px;padding:9px 14px;font-weight:800;font-size:13px;cursor:pointer;font-family:inherit">Share score</button>
 </div>
-<style>#lp-start{margin-left:auto}@media(max-width:560px){#lp-start{flex:1 0 100%;margin-left:0}}.lp-hid{color:transparent!important;text-shadow:0 0 14px rgba(255,255,255,.45);user-select:none}.lp-got .lt-first{color:var(--accent,var(--grn))!important}.lp-shake{animation:lpsh .25s}@keyframes lpsh{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}</style>
+<style>.lp-hid{color:transparent!important;text-shadow:0 0 14px rgba(255,255,255,.45);user-select:none}.lp-got .lt-first{color:var(--accent,var(--grn))!important}.lp-shake{animation:lpsh .25s}@keyframes lpsh{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}</style>
 <script type="application/json" id="lp-data">${jsonLd ? JSON.stringify(playData).replace(/</g, '\\u003c') : JSON.stringify(playData)}</script>` : ''}
 ${table}
 ${playable ? `<script>${LIST_PLAY_JS}</script>` : ''}
