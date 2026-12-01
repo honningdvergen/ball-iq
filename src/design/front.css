@@ -89,6 +89,10 @@
 .fd-sec-sub{font-size:13.5px;color:var(--t3)}
 .fd-sec-link{font-size:13.5px;font-weight:600;color:var(--t2)}
 .fd-sec-link:hover{color:var(--t1)}
+/* A 44px tap area round the 20px words; the cards start 14px below. nowrap:
+   with the ::after inside, WebKit sizes the link 0.2px under its words. */
+.fd-sec-link{position:relative;white-space:nowrap}
+.fd-sec-link::after{content:"";position:absolute;inset:-12px 0}
 .fd-progress{font-size:13.5px;color:var(--t2)}
 .fd-progress b{color:var(--t1)}
 /* Returning player's streak: one quiet line under the Today header. Amber is
