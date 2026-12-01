@@ -9,7 +9,8 @@
 //                           later, then the rest; by fame in each) and each one's own
 //                           Commons category (P373) and image (P18), read
 //                           fresh from his own Wikidata record
-//     search [top300|rest|all|<ids…>]
+//     search [top300|rest|all|<ids…>] [--check]
+//                           (--check: say what would be searched; sends nothing)
 //                           (also now | recent | older: the three groups
 //                           below) per player: his category and its subcategories,
 //                           the files' records, up to CANDS pictures measured
@@ -30,12 +31,15 @@
 //   · the order of what passes learns from his choices: face quality,
 //     sharpness and face size first. They only RANK, and no measurement
 //     replaces looking: he reviews every one of these pictures himself.
+//   · someone else in a file name or description: lib/mystery-photo-people.mjs
 // Nothing here goes into the app, and nothing writes pass 2's files.
+// Every request is a line in <workdir>/requests.log. The exit codes are in
+// lib/polite-net.mjs. SIGTERM saves and stops; the same command goes on.
 //
 // One process, one picture at a time, deleted once measured. It waits for the
 // Mac before every request (lib/mac-pause.mjs), and each player is one file
 // in <workdir>/players/, so it can be stopped and started at any time.
-import { readFileSync, writeFileSync, existsSync, mkdirSync, renameSync, readdirSync, rmSync } from 'fs';
+import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, renameSync, readdirSync, rmSync } from 'fs';
 import { execFileSync } from 'child_process';
 import { homedir } from 'os';
 import { dirname, join } from 'path';
@@ -45,7 +49,11 @@ import { withCareerFixes } from '../src/lib/mysteryCareer.js';
 import { normaliseName } from '../src/lib/mysteryPlayer.js';
 import { photoPass, API, ART, SCENE, SHIRT, FREE, NOTFREE, YAW_MAX, SHARP_MIN, sleep, title, yearOf } from './lib/mystery-photo-rules.mjs';
 import { wholeNames, nameIndex, subcategorySkip, identityDoubt, namesWhole, sameAsAny, careerYears, eraOf, ERAS } from './lib/mystery-photo-identity.mjs';
-import { waitForMac, pauses } from './lib/mac-pause.mjs';
+import { peopleIndex, knownNames, nameSources, fileNameDoubt, otherInDescription } from './lib/mystery-photo-people.mjs';
+import { EXIT, politeHooks } from './lib/polite-net.mjs';
+import { waitForMac, pauses, macState, pauseReason } from './lib/mac-pause.mjs';
+import { STADIUM_LEAGUES } from '../src/data/stadiums.js';
+import { CLUB_NICKNAMES } from '../src/lib/clubSearch.js';
 import { cutCrop, sheet } from './lib/mystery-photo-draw.mjs';
 
 const [WORK, PHASE, ...ARGS] = process.argv.slice(2);
@@ -62,6 +70,10 @@ const PASS2_STATE = join(AUDIT, '2026-11-26/mystery/photo-work-2/state.json');
 // ⚠️ Nothing sent to an outside service may name the project or anyone in it.
 // Refused? Stop and say so. Never swap it for another.
 const USER_AGENT = 'player-photo-research/1.0';
+// Goes up when a rule changes: a player searched under older rules is searched
+// again. The pictures he still has as candidates keep their measures.
+// 2: someone else in a file name or description (mystery-photo-people.mjs).
+const RULES = 2;
 const CANDS = 60;        // pictures measured per player
 const LEVELS = 2;        // how far down the subcategories go
 const FILE_CAP = 4000;   // files listed per player before it stops, and says so
@@ -120,22 +132,50 @@ const PLAN = `${WORK}/plan.json`;
 const playerPath = (id) => `${WORK}/players/${id}.json`;
 const S = { meta: {}, m: {} };
 let current = null; // the player being worked on, saved with his measures
-const save = () => { if (current) { current.m = S.m; write(playerPath(current.id), current); } };
+// Nothing is written before his candidates are known, so a stop while his
+// lists are being read leaves what was saved for him before as it was.
+const save = () => { if (current?.candidates) { current.m = S.m; write(playerPath(current.id), current); } };
+const isDone = (id) => { if (!existsSync(playerPath(id))) return false; const d = read(playerPath(id)); return d.done === true && d.rules === RULES; };
+
+// ── One run at a time, and a clean stop ─────────────────────────────────────
+const PID = `${WORK}/run.pid`;
+const CHECK = ARGS.includes('--check');
+if (['plan', 'search', 'choose'].includes(PHASE) && !CHECK) {
+  const other = existsSync(PID) ? Number(readFileSync(PID, 'utf8')) : 0;
+  let command = '';
+  if (other) try { command = execFileSync('/bin/ps', ['-p', String(other), '-o', 'command='], { encoding: 'utf8' }); } catch { /* not running */ }
+  if (command.includes('mystery-photo-pass3')) { console.error(`process ${other} is already using this work folder: not starting`); process.exit(EXIT.running); }
+  writeFileSync(PID, String(process.pid));
+  process.on('exit', () => { try { if (Number(readFileSync(PID, 'utf8')) === process.pid) rmSync(PID); } catch { /* already gone */ } });
+  for (const [signal, code] of [['SIGTERM', EXIT.stopped], ['SIGINT', EXIT.interrupted]]) process.on(signal, () => stop(code, `${signal} received`));
+}
+/** Save the player being worked on, delete the picture being measured, and end. */
+function stop(code, why) {
+  console.error(`${new Date().toISOString()} STOPPED (exit ${code}): ${why}. Finished players are kept${current ? `; ${current.id} goes on from what is saved` : ''}.`);
+  save();
+  rmSync(`${WORK}/tmp`, { recursive: true, force: true });
+  process.exit(code);
+}
+const macReady = () => waitForMac({ giveUp: (why) => stop(EXIT.macBusy, why) });
+
+// ── Someone else in a file's name or text ───────────────────────────────────
+const squads = read('src/data/squads.json');
+const people = peopleIndex(pool, squads);
+const known = knownNames(nameSources({
+  careers, pool, squads, nations: read('src/data/mysteryNations.json'), leagueClubs: read('scripts/_league-clubs.json'),
+  clubQids: read('scripts/_club-qids.json'), stadiumLeagues: STADIUM_LEAGUES, nicknames: CLUB_NICKNAMES,
+}), people);
+let records = null;
+const namesOf = (player) => { records ||= existsSync(PLAN) ? read(PLAN).records : {}; return wholeNames(player, records[player.id]?.cats[0]); };
+const nameDoubt = (f, player) => fileNameDoubt(f, player, namesOf(player), people, known, pass.othersNamed);
 const pass = photoPass({
-  userAgent: USER_AGENT, S, save, work: WORK, portrait: PORTRAIT, pool, careers, cands: CANDS, descMax: 3000, followContinue: true, pause: () => waitForMac(), on429: (r, label) => tooMany(r, label),
+  userAgent: USER_AGENT, S, save, work: WORK, portrait: PORTRAIT, pool, careers, cands: CANDS, descMax: 3000, followContinue: true, pause: macReady,
+  ...politeHooks({ line: (l) => appendFileSync(`${WORK}/requests.log`, l + '\n'), stop }), exits: { blocked: EXIT.blocked, limited: EXIT.limited },
+  othersNamedRule: (f, player) => !!nameDoubt(f, player),
   // judge() hands the crop rule a measured face, which carries its yaw.
   cropFor: (f, img) => headCrop(f, img, f.yaw),
 });
-const { get, metaFor, measureBatch, judge, othersNamed, SURNAMES } = pass;
-
-/** Say what a 429 says, wait as long as it asks, and stop if it is about who we are. */
-async function tooMany(r, label) {
-  const asked = Number(r.headers.get('retry-after')) || 0;
-  const says = (await r.text().catch(() => '')).replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
-  console.log(`${stamp()} 429 at ${label}; retry-after ${r.headers.get('retry-after') || 'not given'}; it says: ${says.slice(0, 400)}`);
-  if (/user.?agent/i.test(says)) { console.error('The answer is about the User-Agent: stopping. Report it; do not change it.'); save(); process.exit(4); }
-  return asked * 1000;
-}
+const { get, metaFor, measureBatch, judge } = pass;
 
 // ── phase: plan ─────────────────────────────────────────────────────────────
 if (PHASE === 'plan') {
@@ -231,13 +271,13 @@ async function searchOne(id, pass2) {
   const player = byId.get(id); const rec = read(PLAN).records[id];
   if (!rec) return console.log(`  ! ${id}: run "plan" first`);
   const old = existsSync(playerPath(id)) ? read(playerPath(id)) : null;
-  if (old?.done) return;
+  if (isDone(id)) return;
   S.meta = {}; S.m = old?.m || {};
   const category = rec.cats[0] || null;
   const names = wholeNames(player, category);
   // Two categories on one record: we cannot tell which is his. Wikidata image only.
   const usable = rec.cats.length === 1;
-  current = { id, name: player.name, rank: rank.get(id), category, p18: rec.p18, removed: {}, done: false, m: S.m };
+  current = { id, name: player.name, rank: rank.get(id), category, p18: rec.p18, removed: {}, done: false, rules: RULES, m: S.m };
   const bump = (k, n = 1) => { if (n) current.removed[k] = (current.removed[k] || 0) + n; };
 
   const w = usable ? await walk(player, category, names) : { categories: [], files: {}, capped: false, broken: null };
@@ -256,14 +296,13 @@ async function searchOne(id, pass2) {
     else if (sameAsAny(f, theirs)) bump('shown for another player');
     else if (ART.test(f)) bump('art, by its name');
     else if (SCENE.test(f)) bump('a scene, by its name');
-    else if (othersNamed(f, player)) {
-      bump('its name has someone else too');
-      // For the report only: the word that did it, and the files.
-      const mine = normaliseName(player.name).split(' ');
-      const word = normaliseName(title(f).replace(/\.[a-z]+$/i, '')).split(' ').find((x) => !mine.includes(x) && SURNAMES.has(x)) || 'a joining word';
-      (current.someoneElse ||= []).push([f, word]);
+    else {
+      const x = nameDoubt(f, player);
+      if (!x) { files.push(f); continue; }
+      bump(`file name: ${x.how}`);
+      // For the report only: the rule, the word and the file.
+      (current.someoneElse ||= []).push([f, x.how, x.word]);
     }
-    else files.push(f);
   }
   // Files named after him first, if there are more than we read records for.
   files.sort((a, b) => namesWhole(b, names) - namesWhole(a, names));
@@ -289,7 +328,9 @@ async function searchOne(id, pass2) {
     const paths = w.files[f] || [];
     const d = identityDoubt(m, { player, category, names, index, byId, careers, paths, direct: direct(f), isP18: rec.p18.includes(f) });
     if (d) { bump(d.step); if (d.step !== 'his whole name is not in its name or description') (current.doubts ||= []).push([m.file, d.step, d.why]); continue; }
-    if (!metas.some((x) => x.file === m.file)) metas.push(Object.assign(m, { paths, direct: direct(f), isP18: rec.p18.includes(f) }));
+    const x = otherInDescription(`${m.object || ''}. ${m.desc || ''}`, player, people, known);
+    if (x) { bump(`description: ${x.how}`); (current.doubts ||= []).push([m.file, `description: ${x.how}`, x.word]); continue; }
+    if (!metas.some((x2) => x2.file === m.file)) metas.push(Object.assign(m, { paths, direct: direct(f), isP18: rec.p18.includes(f) }));
   }
 
   // 4. Measured, best first. A picture pass 2 measured is not fetched again
@@ -306,7 +347,7 @@ async function searchOne(id, pass2) {
     if (!(m.file in S.m) && pass2.m[m.file] && was?.w === m.w && was?.h === m.h) { S.m[m.file] = pass2.m[m.file]; current.reused = (current.reused || 0) + 1; }
   }
   save();
-  for (const m of chosen) if (!(m.file in S.m)) { await waitForMac(); await measureBatch([m.file]); }
+  for (const m of chosen) if (!(m.file in S.m)) await measureBatch([m.file]);
   // A picture that would not load is asked for once more, then noted.
   for (const m of chosen) if (!(m.file in S.m)) { await measureBatch([m.file]); if (!(m.file in S.m)) S.m[m.file] = { faces: 0, err: 'not fetched' }; }
   current.done = true;
@@ -320,16 +361,33 @@ async function searchOne(id, pass2) {
 function isClean(v) { return v.ok && !Object.values(v.flags).some(Boolean); }
 
 if (PHASE === 'search') {
-  const what = ARGS.length ? ARGS : ['all'];
+  const what = ARGS.filter((a) => a !== '--check');
+  if (!what.length) what.push('all');
   const list = what[0] === 'all' ? targets : what[0] === 'top300' ? targets.filter((i) => rank.get(i) <= 300) : what[0] === 'rest' ? targets.filter((i) => rank.get(i) > 300)
     : ['now', 'recent', 'older'].includes(what[0]) ? targets.filter((i) => era(i) === ['now', 'recent', 'older'].indexOf(what[0])) : targets.filter((i) => what.includes(i));
+  const left = list.filter((id) => !isDone(id));
+  if (CHECK) {
+    const plan = existsSync(PLAN) ? read(PLAN) : { records: {} };
+    const reasons = {}; for (const c of choice.values()) if (c.s !== 'approve') reasons[c.why || 'no reason'] = (reasons[c.why || 'no reason'] || 0) + 1;
+    console.log(`choices: ${CHOICES}\n  ${choice.size} read, ${[...choice.values()].filter((c) => c.s === 'approve').length} approved, rejected ${JSON.stringify(reasons)}`);
+    console.log(`approved in chat, so never a target: ${[...APPROVED_IN_CHAT].map((id) => `${id}${targets.includes(id) ? ' (PROBLEM: still a target)' : ''}`).join(', ')}`);
+    console.log(`rejected for good: ${[...NEVER_AGAIN.keys()].map((id) => `${id} (${targets.includes(id) ? 'a target for a better file' : 'PROBLEM: not a target'}; ${recentre.includes(id) ? 'PROBLEM: would be offered again' : 'its old file is never offered'}: ${rejectedFiles(id).join('')})`).join(', ')}`);
+    console.log(`targets: ${targets.length} (${ERAS.map((e, k) => `${e} ${targets.filter((i) => era(i) === k).length}`).join(', ')}) · newly centred: ${recentre.length} · without a saved Wikidata record: ${targets.filter((i) => !plan.records[i]).length}`);
+    console.log(`this list: ${list.length}, done ${list.length - left.length}, left ${left.length}, next: ${left.slice(0, 3).map((i) => byId.get(i).name).join(', ') || 'none'}`);
+    console.log(`searched under older rules, so again: ${list.filter((i) => existsSync(playerPath(i)) && read(playerPath(i)).done && !isDone(i)).map((i) => byId.get(i).name).join(', ') || 'none'}`);
+    console.log(`User-Agent: ${USER_AGENT} · the Mac now: ${pauseReason(macState()) || 'free'} · nothing was sent`);
+    process.exit(EXIT.done);
+  }
   // A copy in the work folder, never the original.
   if (!existsSync(`${WORK}/pass2-state-copy.json`)) writeFileSync(`${WORK}/pass2-state-copy.json`, readFileSync(PASS2_STATE));
   const p2 = read(`${WORK}/pass2-state-copy.json`);
   const pass2 = { m: p2.m, meta: Object.fromEntries(Object.entries(p2.meta).filter(([, v]) => v).map(([k, v]) => [k, { w: v.w, h: v.h }])) };
-  console.log(`${stamp()} ${list.length} players, ${list.filter((i) => existsSync(playerPath(i)) && read(playerPath(i)).done).length} already done`);
-  for (const id of list) await searchOne(id, pass2);
-  console.log(`${stamp()} finished this list; paused ${pauses.count} times, ${Math.round(pauses.seconds / 60)} minutes`);
+  console.log(`${stamp()} ${list.length} players, ${list.length - left.length} already done`);
+  let n = list.length - left.length;
+  for (const id of left) { await searchOne(id, pass2); if (isDone(id)) console.log(`${stamp()} ${++n} of ${list.length} done`); }
+  const open = list.filter((id) => !isDone(id));
+  console.log(`${stamp()} ${open.length ? `${open.length} not finished, run the same command again: ${open.join(', ')}` : 'finished this list'}; paused ${pauses.count} times, ${Math.round(pauses.seconds / 60)} minutes`);
+  if (open.length) process.exitCode = EXIT.unfinished;
 }
 
 // ── Ranking what passes ─────────────────────────────────────────────────────
@@ -457,7 +515,7 @@ if (PHASE === 'choose') {
     const p = byId.get(id);
     const strike = (reason, extra = {}) => strikes.push({ id, name: p.name, reason, ...extra, replaces: replacesOf(id), category: existsSync(playerPath(id)) ? read(playerPath(id)).category : null });
     let best = null, why = null, perRule = {};
-    if (!existsSync(playerPath(id)) || !read(playerPath(id)).done) why = 'not searched yet';
+    if (!isDone(id)) why = 'not searched yet';
     else {
       const d = read(playerPath(id));
       S.meta = Object.fromEntries(d.candidates.map((m) => [m.file, m])); S.m = d.m;
@@ -531,7 +589,7 @@ if (PHASE === 'choose') {
   for (const x of Object.values(picks)) {
     for (const k of ['new', 'again']) if (x.bufs?.[k]) {
       const tmp = `${WORK}/span.jpg`; writeFileSync(tmp, x.bufs[k]);
-      await waitForMac();
+      await macReady();
       try {
         const r = JSON.parse(execFileSync(HEADSPAN, [tmp], { encoding: 'utf8' }).trim());
         const s = r.spans.filter((q) => q.at >= -0.1 && q.at <= 0.4);

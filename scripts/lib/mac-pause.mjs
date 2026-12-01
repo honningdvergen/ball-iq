@@ -2,13 +2,15 @@
 //
 // await waitForMac() before each request or picture. It waits, checking every
 // 30 seconds, while someone holds the heavy-job lock, free disk is under 9 GB
-// or swap in use is over 7 GB. It never touches the lock.
+// or swap in use is over 7 GB. It never touches the lock. After three hours in
+// one wait it gives up and says so.
 import { existsSync, statfsSync } from 'fs';
 import { execFileSync } from 'child_process';
 
 export const LOCK = '/tmp/hq-gate.lock';
 export const MIN_FREE_GB = 9;
 export const MAX_SWAP_GB = 7;
+export const MAX_WAIT_MINUTES = 180;
 
 export function macState() {
   const d = statfsSync('/System/Volumes/Data');
@@ -24,18 +26,19 @@ export function pauseReason(s) {
   return null;
 }
 
-let checked = 0;
 export const pauses = { count: 0, seconds: 0 };
-export async function waitForMac(log = console.log) {
-  // The lock is looked at every time; disk and swap at most every 30 seconds.
-  if (Date.now() - checked < 30000 && !existsSync(LOCK)) return;
-  let said = null;
+/**
+ * Lock, disk and swap, every time it is called. `giveUp(why)` is called after
+ * MAX_WAIT_MINUTES in one wait, and must end the run. `state` is for tests.
+ */
+export async function waitForMac({ log = console.log, giveUp = (why) => { throw new Error(why); }, state = macState } = {}) {
+  let said = null, waited = 0;
   for (;;) {
-    const why = pauseReason(macState());
-    checked = Date.now();
+    const why = pauseReason(state());
     if (!why) { if (said) log(`[${new Date().toISOString()}] going on`); return; }
     if (why !== said) { if (!said) pauses.count++; log(`[${new Date().toISOString()}] paused: ${why}`); said = why; }
     await new Promise((s) => setTimeout(s, 30000));
-    pauses.seconds += 30;
+    pauses.seconds += 30; waited += 30;
+    if (waited >= MAX_WAIT_MINUTES * 60) return giveUp(`waited ${MAX_WAIT_MINUTES} minutes: ${why}`);
   }
 }

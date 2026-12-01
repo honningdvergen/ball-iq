@@ -64,6 +64,8 @@ export function namesPlayer(text, player) {
   const last = parts[parts.length - 1];
   return !!last && t.includes(` ${last} `);
 }
+// Words that join two people in a file name.
+export const JOINING = /\s(and|&|with|y|e|und|et|con|mit|vs\.?)\s/i;
 // In a club or national shirt, read from a file's categories.
 export const SHIRT = /national (football|soccer) team|\bF\.?C\.?\b|football club|players of|in (the )?\d{4}.*(cup|league)|matches|squad/i;
 export const yearOf = (d) => { const m = String(d || '').match(/\b(18|19|20)\d\d\b/); return m ? Number(m[0]) : null; };
@@ -91,33 +93,44 @@ export function laplacianVariance(px, n) {
  *   cropFor         the crop rule, (face, picture) => crop (pass 2: faceCrop)
  *   fallbackMeta    metadata to use when the state has none (pass 2: pass 1's)
  *   pause           awaited before every request (pass 2: nothing)
+ *   onTry           told of every try: { label, status, retryAfter, error } (pass 2: nothing)
+ *   onUsable        told of an answer that could be used (pass 2: nothing)
+ *   onGaveUp        told of a request given up on after four tries (pass 2: nothing)
+ *   exits           the exit codes for a 403 and for a fourth 429 (pass 2: 2 and 2)
+ *   othersNamedRule judge()'s rule for someone else in a file name (pass 2: its own)
  *   on429           told of every 429 answer; returns the least wait in ms it asks for (pass 2: nothing)
  */
-export function photoPass({ userAgent: UA, S, save, work: WORK, portrait: PORTRAIT, pool, careers, fallbackMeta = {}, cands = 15, descMax = 500, followContinue = false, cropFor = faceCrop, pause = async () => {}, on429 = async () => 0 }) {
+export function photoPass({ userAgent: UA, S, save, work: WORK, portrait: PORTRAIT, pool, careers, fallbackMeta = {}, cands = 15, descMax = 500, followContinue = false, cropFor = faceCrop, pause = async () => {}, on429 = async () => 0, onTry = () => {}, onGaveUp = () => {}, onUsable = () => {}, exits = { blocked: 2, limited: 2 }, othersNamedRule = null }) {
   if (!UA) throw new Error('photoPass: pass a userAgent');
   // A second person named in the file name: a joining word ("and", "y", "mit" …)
   // or the surname of another player in the pool ("Kuyt Alonso Liverpool.jpg").
   const SURNAMES = new Set(pool.map((x) => normaliseName(x.name).split(" ").pop()).filter((w) => w && w.length >= 4));
   const othersNamed = (f, p) => {
-    if (/\s(and|&|with|y|e|und|et|con|mit|vs\.?)\s/i.test(` ${title(f).replace(/\.[a-z]+$/i, "")} `)) return true;
+    if (JOINING.test(` ${title(f).replace(/\.[a-z]+$/i, "")} `)) return true;
     if (!p) return false;
     const mine = new Set(normaliseName(p.name).split(" "));
     return normaliseName(title(f).replace(/\.[a-z]+$/i, "")).split(" ").some((w) => !mine.has(w) && SURNAMES.has(w));
   };
+
+  // Pass 3 reads a file name with its own rule (mystery-photo-people.mjs).
+  const nameRule = othersNamedRule || othersNamed;
 
   async function get(url, label, binary = false) {
     for (let a = 1; a <= 4; a++) {
       try {
         await pause();
         const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: binary ? '*/*' : 'application/json' }, signal: AbortSignal.timeout(60000) });
-        if (r.status === 403) { console.error(`\nBLOCKED (403) at ${label}: stopping`); save(); process.exit(2); }
-        if (r.status === 429) { const told = await on429(r, label); if (a === 4) { console.error(`\nRATE-LIMITED at ${label}: stopping`); save(); process.exit(2); } await sleep(Math.max(15000 * a, told || 0)); continue; }
+        onTry({ label, status: r.status, retryAfter: r.headers?.get('retry-after') ?? null });
+        if (r.status === 403) { console.error(`\nBLOCKED (403) at ${label}: stopping`); save(); process.exit(exits.blocked); }
+        if (r.status === 429) { const told = await on429(r, label); if (a === 4) { console.error(`\nRATE-LIMITED at ${label}: stopping`); save(); process.exit(exits.limited); } await sleep(Math.max(15000 * a, told || 0)); continue; }
         if (!r.ok) throw new Error('HTTP ' + r.status);
-        if (binary) return Buffer.from(await r.arrayBuffer());
+        if (binary) { const b = Buffer.from(await r.arrayBuffer()); onUsable(label); return b; }
         const t = await r.text();
         if (!t.trimEnd().endsWith('}')) throw new Error('truncated');
-        return JSON.parse(t);
-      } catch (e) { if (a === 4) { console.error(`  ! ${label}: ${e.message}`); return null; } await sleep(4000 * a); }
+        const v = JSON.parse(t);
+        onUsable(label);
+        return v;
+      } catch (e) { onTry({ label, error: e.message }); if (a === 4) { console.error(`  ! ${label}: ${e.message}`); onGaveUp(label); return null; } await sleep(4000 * a); }
     }
     return null;
   }
@@ -250,7 +263,7 @@ export function photoPass({ userAgent: UA, S, save, work: WORK, portrait: PORTRA
     if (art) { v.strike = `not a photograph of him ("${art[0]}" in its name, description or categories)`; return v; }
     // On a candidate a scene word strikes it; on his own Wikidata image it is a flag for the reader.
     if (scene && how === 'category') { v.strike = `a scene, not a portrait ("${scene[0]}")`; return v; }
-    if (how === 'category' && othersNamed(m.file, player)) { v.strike = 'the file name names someone else too'; return v; }
+    if (how === 'category' && nameRule(m.file, player)) { v.strike = 'the file name names someone else too'; return v; }
     const f = S.m[m.file];
     if (!f) { v.strike = 'not measured'; return v; }
     if (f.faces !== 1) { v.strike = f.faces ? 'more than one face' : 'no face'; return v; }
@@ -272,7 +285,7 @@ export function photoPass({ userAgent: UA, S, save, work: WORK, portrait: PORTRA
       smallFace: !crop.serves.hero,
       wide: m.w / m.h > 1.3,
       offCentre: crop.offCentre > 0.1,
-      othersNamed: othersNamed(m.file, player),
+      othersNamed: nameRule(m.file, player),
       scene: !!scene,
     };
     // Preference among pictures that pass every rule: facing the camera, lit,
@@ -328,5 +341,5 @@ export function photoPass({ userAgent: UA, S, save, work: WORK, portrait: PORTRA
     return out;
   }
 
-  return { get, metaFor, measureBatch, judge, rankCandidates, othersNamed, SURNAMES };
+  return { get, metaFor, measureBatch, judge, rankCandidates, othersNamed };
 }
