@@ -96,6 +96,66 @@ export function faceCrop(face, img) {
   };
 }
 
+// ── The crop for a turned head (1 Dec 2026) ─────────────────────────────────
+/**
+ * How far the middle of the whole HEAD is from the middle of the face box, in
+ * face widths, for sin(yaw) = 1. Vision's box is the face; turn the head and
+ * the rest of it is to one side. All 21 photos the owner called "not centred"
+ * are turned 14 degrees or more. Measured on 61 original pictures against
+ * Apple's person mask (scripts/facebox/headspan.swift): -0.500 fits best
+ * (-0.495 to -0.512 over four choices of rows), the side is right on all 42
+ * turned heads, and the median miss is 0.03 of a face width.
+ */
+export const YAW_SHIFT = -0.5;
+
+/**
+ * faceCrop for NEW pictures, centred sideways on the whole head. Same limits,
+ * and at yaw 0 and scale 1 exactly the same numbers.
+ *
+ * ⚠️ faceCrop itself must never change: the owner approved its crops, number
+ * by number, and the build gate compares them. Do not fold the two together.
+ *
+ * @param {{x:number,y:number,w:number,h:number}} face  face box, fractions
+ * @param {{w:number,h:number}} img  the ORIGINAL picture's size in pixels
+ * @param {number} yaw  Vision's yaw in degrees (positive: the head is left of the face box's middle)
+ * @param {{scale?: number}} [opt]  the crop's size against faceCrop's
+ * @returns the same shape as faceCrop
+ */
+export function headCrop(face, img, yaw, { scale = 1 } = {}) {
+  const W = Number(img?.w), H = Number(img?.h);
+  if (!face || !(W > 0) || !(H > 0) || !(face.w > 0) || !(face.h > 0)) return { ok: false, reason: 'no face box or size' };
+  if (!Number.isFinite(yaw)) return { ok: false, reason: 'no yaw' };
+  const fx = face.x * W, fy = face.y * H, fw = face.w * W, fh = face.h * H;
+  const shift = YAW_SHIFT * fw * Math.sin((yaw * Math.PI) / 180);
+  const cx = fx + fw / 2 + shift, cy = fy - (HAIR_LIFT * fh) / 2 + fh / 2;
+  // What the sides must keep whole: the face box, and a head as wide as it
+  // round the new middle (measured: 1.06 face widths, the median of 60).
+  const l = fx + Math.min(0, shift), r = fx + fw + Math.max(0, shift);
+  const want = scale * Math.max(fw / FACE_SHARE, fh * (1 + ROOM_ABOVE + ROOM_BELOW));
+  const least = Math.max((r - l) + fw * 2 * MIN_ROOM_SIDE, fh * (1 + MIN_ROOM_ABOVE + MIN_ROOM_BELOW));
+  const room = Math.min(W, H);
+  if (least > room) return { ok: false, reason: 'tight' };
+  const side = Math.min(Math.max(want, least), room);
+  const left = Math.max(0, Math.min(W - side, cx - side / 2));
+  const top = Math.max(0, Math.min(H - side, cy - side / 2));
+  const above = (fy - top) / fh, below = (top + side - (fy + fh)) / fh;
+  const sides = Math.min(l - left, left + side - r) / fw;
+  if (above < MIN_ROOM_ABOVE - 1e-9) return { ok: false, reason: 'no room above the hair' };
+  if (below < MIN_ROOM_BELOW - 1e-9) return { ok: false, reason: 'no room below the chin' };
+  if (sides < MIN_ROOM_SIDE - 1e-9) return { ok: false, reason: 'face at the side edge' };
+  const offCentre = Math.hypot(cx - (left + side / 2), cy - (top + side / 2)) / side;
+  const hero = thumbWidthFor(side, W, HERO_PX * DENSITY);
+  const list = thumbWidthFor(side, W, LIST_PX * DENSITY);
+  return {
+    ok: true,
+    left: Math.round(left), top: Math.round(top), side: Math.round(side),
+    x: +(left / W).toFixed(4), y: +(top / H).toFixed(4), s: +(side / W).toFixed(4),
+    offCentre: +offCentre.toFixed(3),
+    serves: { hero: hero != null, list: list != null },
+    srcW: { hero, list },
+  };
+}
+
 // ── The reviewed-list gate (R11, R12) ───────────────────────────────────────
 
 export function sameCrop(a, b) {
