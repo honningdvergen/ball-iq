@@ -74,7 +74,8 @@ export const BQ_CSS = `  .bq{scroll-margin-top:72px}
      CLS stays at 0. */
   .bq-q{content-visibility:auto;contain-intrinsic-size:auto 420px}
   .bq-q + .bq-q{margin-top:26px;padding-top:26px;border-top:1px solid var(--bd)}
-  .bq-qn{font-family:var(--mono);font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--tx4);margin-bottom:7px}
+  /* The site's 12px label style (.eyebrow). */
+  .bq-qn{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--tx3);margin-bottom:7px}
   .bq-qx{font-size:19px;font-weight:700;color:var(--tx);line-height:1.3;letter-spacing:-.015em;margin:0 0 15px;text-wrap:balance}
   .bq-os{display:grid;gap:8px}
   .bq-o{display:flex;align-items:center;gap:11px;width:100%;min-height:44px;text-align:left;padding:12px 13px;border-radius:11px;border:1px solid var(--bd);background:var(--bg2);color:var(--tx2);font:inherit;font-size:14.5px;font-weight:600;cursor:pointer;transition:transform .09s ease-out,border-color .18s,background .18s;-webkit-user-select:none;user-select:none;touch-action:manipulation}

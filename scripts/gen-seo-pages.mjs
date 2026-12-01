@@ -1922,7 +1922,9 @@ ${FG_CSS}
   .byline{margin:6px 0 0;max-width:600px;font-size:13px;line-height:1.5;color:var(--tx4)}
   .byline a{color:var(--tx3);text-decoration:underline}
   .tiles-all{margin:12px 2px 0;font-size:14.5px;font-weight:700}
-  .tiles-all a{color:var(--grn)}
+  /* A 44px tap area, between the tiles above and the line below. */
+  .tiles-all a{position:relative;display:inline-block;white-space:nowrap;color:var(--grn)}
+  .tiles-all a::after{content:"";position:absolute;inset:-11px 0 -10px}
 </style>
 <script defer src="/_vercel/insights/script.js"></script>
 ${ld ? `<script type="application/ld+json">${ld}</script>` : '' /* an empty ld+json block is an error, not an omission — /embed/quiz/ shipped one */}
@@ -6085,9 +6087,12 @@ ${g.leagues.map((L) => `<a class="cd-rl" href="#lg-${cdSlug(L.league)}"><span>${
   .cd-note{font-size:11px;color:#3c3f4c;margin:6px 0 0;line-height:1.5}
   .cd-search{display:flex;align-items:center;gap:10px;padding:13px 16px;background:#12141b;border:1px solid var(--bd2);border-radius:14px;margin:0 0 16px}
   .cd-search svg{flex:0 0 auto;color:var(--tx4)}
-  .cd-search input{flex:1;min-width:0;background:transparent;border:none;outline:none;font:500 14px Inter,sans-serif;color:#fff}
-  .cd-search input::placeholder{color:var(--tx4)}
-  .cd-pop{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 22px}
+  .cd-search input{flex:1;min-width:0;background:transparent;border:none;outline:none;font:500 16px Inter,sans-serif;color:#fff}
+  /* 16px typed text stops the iPhone zoom; the prompt stays 14px, or it is cut at 390. */
+  .cd-search input::placeholder{color:var(--tx4);font-size:14px}
+  /* 16px between the rows of 30px pills, and 28px under them, so that no two
+     of the 44px tap areas below can meet. */
+  .cd-pop{display:flex;flex-wrap:wrap;align-items:center;gap:16px 8px;margin:0 0 28px}
   .cd-pop-t{font:700 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--tx3);margin-right:2px}
   .cd-pill{display:flex;align-items:center;gap:6px;padding:7px 11px;background:#1a1d27;border:1px solid var(--bd2);border-radius:999px;text-decoration:none;font:600 12px Inter,sans-serif;color:var(--tx);white-space:nowrap}
   .cd-pill:hover{border-color:#3a3f52;text-decoration:none}
@@ -6101,6 +6106,9 @@ ${g.leagues.map((L) => `<a class="cd-rl" href="#lg-${cdSlug(L.league)}"><span>${
   .cd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:8px}
   .cd-card{display:flex;align-items:center;min-width:0;gap:8px;padding:10px 11px;background:#1a1d27;border:1px solid var(--bd2);border-radius:12px;text-decoration:none}
   a.cd-card:hover{border-color:#3a3f52;text-decoration:none}
+  a.cd-card,.cd-pill,.cd-lp{position:relative}
+  a.cd-card::after,.cd-pill::after{content:"";position:absolute;inset:calc(50% - 22px) -1px}
+  .cd-lp::after{content:"";position:absolute;inset:-23px 0 -6px}
   .cd-dot{display:inline-block;width:8px;height:8px;border-radius:50%;flex:0 0 auto}
   .cd-code{font:700 10px 'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--tx3);letter-spacing:.04em;flex:0 0 auto}
   .cd-name{flex:1;min-width:0;font:600 12.5px Inter,sans-serif;color:var(--tx);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
