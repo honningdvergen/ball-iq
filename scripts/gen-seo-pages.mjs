@@ -1814,7 +1814,7 @@ ${SHELL_CSS}
   .sec{padding:30px 0}
   .sub{color:var(--tx3);font-size:15px;margin:-6px 0 16px;max-width:60ch}
   /* app cta band */
-  .appband{position:relative;overflow:hidden;border-radius:12px;padding:clamp(24px,4vw,36px);background:var(--card);border:1px solid var(--bd)}
+  .appband{position:relative;max-width:760px;overflow:hidden;border-radius:12px;padding:clamp(24px,4vw,36px);background:var(--card);border:1px solid var(--bd)}
   .appband-flame{display:none}
   .appband-in{position:relative;max-width:34ch}
   .appband h2{color:#fff;font-size:clamp(22px,3vw,30px);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-bottom:10px}
@@ -4574,7 +4574,7 @@ ${NAV}
 <main>
 <section class="sec narrow">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="${SITE.base}/">Home</a> › <span>Football Grid</span></nav>
-<h1>${esc(cfg.h1)}</h1>
+<h1 style="font-weight:800">${esc(cfg.h1)}</h1>
 <p class="hero-sub" style="margin:8px 0 0;color:var(--tx2);font-size:16px;max-width:60ch">Three clubs down, three across. Name a player who turned out for both — nine cells, nine guesses. A new grid every day, and a different one on every club page.</p>
 </section>
 ${grid.html}
@@ -5597,7 +5597,7 @@ function recentFootleSection() {
   const rows = recentFootleAnswers(30);
   if (!rows.length) return '';
   return `<section class="sec"><h2>Recent Footle answers</h2>
-<p>Each finished puzzle has its own page — the answer, how the letters fell, and the puzzles either side. <a href="${SITE.base}/football-wordle/answer/">Today's hints</a> stay spoiler-free until you tap.</p>
+<p style="max-width:600px">Each finished puzzle has its own page — the answer, how the letters fell, and the puzzles either side. <a href="${SITE.base}/football-wordle/answer/">Today's hints</a> stay spoiler-free until you tap.</p>
 <ul class="ans-days">${rows.map((a) => `<li><a href="${a.url}"><b>No. ${a.n}</b> · ${esc(a.date)} — ${esc(a.full)}</a></li>`).join('')}</ul>
 ${ANS_DAYS_CSS}</section>`;
 }

@@ -319,6 +319,9 @@ export const FG_CSS = `
   .fg-club{border:1px solid var(--bd);border-radius:999px;padding:7px 13px;font-size:13px;
     font-weight:600;color:var(--tx2);text-decoration:none;background:var(--card)}
   .fg-club:hover{border-color:var(--bd2);color:var(--tx)}
+  /* A 44px tap area round the 37px chip; the 8px row gap holds both halves. */
+  .fg-club{position:relative;white-space:nowrap}
+  .fg-club::after{content:"";position:absolute;inset:calc(50% - 22px) -1px}
   .fg-bar b{color:var(--tx);font-variant-numeric:tabular-nums}
   .fg-ask{margin-top:12px;background:var(--card2);border:1px solid var(--bd);border-radius:12px;
     padding:13px;display:flex;flex-direction:column;gap:9px}
