@@ -216,10 +216,11 @@ describe('the helper: four dailies off, five on', () => {
     expect(html).toContain('--dd-rgb:86,220,200;--dd-c:#56DCC8');
     expect(html).toContain('lucide-target');
   });
-  it("Home: Ballpark counts on the day line and in the fold only on the helper; its row says its state", () => {
+  it("Home: Ballpark's row is in More modes and says its state, and it is NOT counted in Today (1 Dec 2026)", () => {
     const home = code('src/screens/HomeScreen.jsx');
-    expect(home).toContain('const total = 2 + (trailLive ? 1 : 0) + (top10Live ? 1 : 0) + (mysteryDaily ? 1 : 0) + (ballparkRow ? 1 : 0);');
-    expect(home).toContain('+ (ballparkRow?.done ? 1 : 0);');
+    // It was counted ("0/5" over four rows). The count is today's listed games and nothing else.
+    expect(home).toContain('const total = games.length;');
+    expect(home).not.toMatch(/ballparkRow\?\.done/);
     expect(home).toContain('const bp = BALLPARK_LIVE ?');
     expect(home).toContain('rowLine(t("home.row.doneScore"), { score: `${bp.count}/3` })');
     expect(home).toContain('rowLine(t("home.ballpark.open"), { n: bp.guessed })');

@@ -768,22 +768,23 @@ describe('A finish screen ends above the home indicator (simulator, 12 Oct 2026)
   });
 });
 
-describe('Top 10 takes Mystery Player\'s place as the fourth daily (Alex, 9 Oct 2026)', () => {
+// 1 Dec 2026: Mystery Player is in Today again, AFTER Top 10, as the fifth game (Alex, 30 Nov:
+// "Yes, Mystery in Today"). Top 10 keeps its place; which games a day has is lib/todayGames.js
+// (tests/unit/today-games.test.js), and the website's front door still makes the old swap.
+describe('Top 10 is the fourth daily, with Mystery Player after it', () => {
   const read = (rel) => readFileSync(new URL(`../../${rel}`, import.meta.url), 'utf8');
   const HOME = read('src/screens/HomeScreen.jsx');
   const APP = read('src/App.jsx');
   const HISTORY = read('src/screens/DailyScreen.jsx');
   const DOOR = read('src/marketing/FrontDoor.jsx');
 
-  it('Home lists Mystery in Today only on a day Top 10 has no list, and never drops it', () => {
-    expect(HOME).toMatch(/const mysteryDaily = mysteryLive && !top10Live;/);
-    // The Today row and the day's count both follow mysteryDaily...
-    expect(HOME).toMatch(/\.\.\.\(mysteryDaily \? \[\{\s*key:"mystery"/);
-    // 29 Nov 2026: a preview build's Ballpark follows it on the count (tests/unit/ballpark-daily.test.js).
-    expect(HOME).toMatch(/\+ \(mysteryDaily \? 1 : 0\)( \+ \(ballparkRow \? 1 : 0\))?;/);
-    expect(HOME).toMatch(/\(mysteryDaily && mysteryDone \? 1 : 0\)/);
-    // ...and on a Top 10 day the game is still one tap away, under More modes.
-    expect(HOME).toMatch(/\{mysteryLive && !mysteryDaily && \(\(\) => \{/);
+  it('Home takes its rows and its count from the one list, Mystery after Top 10, and has no second row for it', () => {
+    expect(HOME).toContain('const games = gamesOn();');
+    expect(HOME).toContain('const total = games.length;');
+    expect(HOME).toContain('const doneCount = games.filter((k) => finished[k]).length;');
+    expect(HOME.indexOf('...(top10Live ? [{')).toBeLessThan(HOME.indexOf('...(mysteryLive ? [{'));
+    expect(HOME.match(/Mystery Player"/g).length).toBe(2); // the row's name and its done strip name
+    expect(HOME).not.toMatch(/isTop10Live|hasTrailOn|MYSTERY_SCHEDULE|mysteryDaily/);
   });
 
   it('the widget and the next-up rows count four dailies, not five', () => {

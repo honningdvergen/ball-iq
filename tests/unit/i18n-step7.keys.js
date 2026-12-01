@@ -1176,4 +1176,6 @@ export const STEP7_EN = {
   'ms.askGet': 'Can you get it?',
   // A club quiz's header (30 Nov 2026).
   'quiz.clubQuiz': 'Club quiz',
+  // Five games in Today (1 Dec 2026).
+  'home.done.titleFive': 'Today’s five, done',
 };

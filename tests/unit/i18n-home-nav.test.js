@@ -76,6 +76,15 @@
 // with the line moved, and only those, by one rule asserted to apply once in each: the two halves
 // change places. The golden was proven to re-serialise first, and the test below holds all 20
 // entries to the new render byte for byte.
+// INTENDED CHANGE, 1 Dec 2026 (Mystery Player in Today; Alex, 30 Nov: "Yes, Mystery in Today"). Seven
+// Home entries moved and thirteen did not. The golden was proven to re-serialise first, and each of
+// the 20 old entries, rewritten by one rule, equals its new render byte for byte: Mystery Player's
+// row leaves the More modes card; where Today shows its rows it is the row after Top 10 (class
+// "is-mode mystery-row", its arrow now the Play / Continue / Review pill); and "n/4 today" is
+// "n/5 today", one more done where Mystery is done. The four names that said "side row" say what
+// they hold now. "all four done" is a day with no Mystery puzzle (S.mysteryLive), so its strip is
+// the one line it was: the rule only takes the side row away. Two entries are new: all five done,
+// and four of five done. (The league line's new words are in no entry: no state here draws it.)
 import { describe, it, expect, beforeAll, afterAll, beforeEach } from 'vitest';
 import { vi } from 'vitest';
 import { readFileSync } from 'node:fs';
@@ -111,7 +120,7 @@ vi.mock('../../src/lib/top10.js', async (orig) => ({
 vi.mock('../../src/lib/mysteryPlayer.js', async (orig) => ({
   ...(await orig()),
   MYSTERY_ENABLED: true,
-  answerIdForDay: () => 'p1',
+  answerIdForDay: () => (S.mysteryLive ? 'p1' : null),
   mysteryNumber: () => 88,
   loadMysteryResult: () => S.mysteryRes,
 }));
@@ -218,7 +227,7 @@ const STEP2_EN = {
   'home.mp.invite': "Invite",
   'home.mp.inviteAria': "Create a room and invite friends",
   'home.league.title': "Mates’ league",
-  'home.league.sub': "The four dailies · scored all week",
+  'home.league.sub': "Scored Monday to Sunday",
   'home.league.start': "Start",
   'home.rail.label': "Your stats",
   'home.rail.anonName': "Ball IQ Player",
@@ -333,10 +342,10 @@ describe('Spanish (biq_lang=es)', () => {
   it('the Today block, in Spanish', async () => {
     await boot('es');
     const now = renderAll(S);
-    const guest = html(now['home: guest, nothing played, Top 10 day (Mystery as a side row)']);
+    const guest = html(now['home: guest, nothing played, Top 10 day (all five games)']);
     expect(guest).toContain('aria-label="Retos de hoy"');
-    expect(guest).toContain('>0/4 hoy<');
-    expect(guest).toContain('aria-label="0/4 hoy, abrir Historial"');
+    expect(guest).toContain('>0/5 hoy<');
+    expect(guest).toContain('aria-label="0/5 hoy, abrir Historial"');
     expect(guest).toContain('<span class="t7s-sub"><span class="t7s-p">Apellido de futbolista</span></span>');
     expect(guest).toContain('<span class="t7s-title"><span class="t7s-name">Footle</span><span class="t7s-no">N.º 150</span></span>');
     // A line of two pieces: the separator rides with the second, which is the one that gives way.
@@ -347,7 +356,7 @@ describe('Spanish (biq_lang=es)', () => {
     expect(guest).not.toContain('aria-label="Jugar al Footle de hoy"');
     expect(guest).toContain('<div class="home-section-title">Quizzes</div>');
     expect(guest).toContain('<span class="t7s-sub"><span class="t7s-p">Club o liga</span><span class="t7s-p"> · diez preguntas</span></span>');
-    const busy = html(now['home: everything in progress (Footle 3 of 6, Top 10 open, Mystery side row 1 guess)']);
+    const busy = html(now['home: everything in progress (Footle 3 of 6, Top 10 open, Mystery 1 guess)']);
     expect(busy).toContain('<span class="t7s-sub"><span class="t7s-p">En juego</span><span class="t7s-p"> · <strong>3</strong> de 6</span></span>');
     expect(busy).toContain('<span class="t7s-sub"><span class="t7s-p">Hecho</span><span class="t7s-p"> · <strong>5/7</strong></span></span>');
     expect(busy).toContain('<span class="t7s-sub"><span class="t7s-p"><strong>2</strong> de 10 encontrados</span></span>');
@@ -358,6 +367,10 @@ describe('Spanish (biq_lang=es)', () => {
     // Step 5: the countdown in Spanish's own format (time.* keys), was "12h 0m".
     expect(done).toContain('<span class="dds-next">Más en 12 h 0 min</span>');
     expect(done).toContain('>4/4 hechos<');
+    const five = html(now['home: all five done (the done strip, two lines)']);
+    expect(five).toContain('<span class="dds-title">Los cinco, listos</span>');
+    expect(five).toContain('>5/5 hechos<');
+    expect(html(now['home: four of the five done, Mystery Player to play'])).toContain('>4/5 hoy<');
     expect(t('home.done.title', { n: 3 })).toBe('Los 3, listos');
   });
   it('plurals pick the Spanish form, with numbers in Spanish word order', async () => {

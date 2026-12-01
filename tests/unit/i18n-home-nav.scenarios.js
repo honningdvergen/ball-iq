@@ -34,7 +34,7 @@ const PLAYED_STATS = {
 };
 
 const baseState = () => ({
-  ws: { kind: 'none' }, trailLive: true, trailDay: null, top10Live: true, top10Day: null, mysteryRes: null,
+  ws: { kind: 'none' }, trailLive: true, trailDay: null, top10Live: true, top10Day: null, mysteryLive: true, mysteryRes: null,
   auth: { user: null, profile: null, isGuest: true, openAuthPrompt: noop },
 });
 
@@ -51,7 +51,7 @@ const YESTERDAY = '20261019';
 
 /** [name, state patch, element] — state patch is applied to S before render. */
 export const SCENARIOS = [
-  ['home: guest, nothing played, Top 10 day (Mystery as a side row)', {}, () => home()],
+  ['home: guest, nothing played, Top 10 day (all five games)', {}, () => home()],
   ['home: first session, notifications, named challenge today', {}, () => home({
     firstSession: true, notifCount: 3, onOpenNotifs: noop, loginStreak: 4, bestLoginStreak: 9,
     challenge: { name: 'Sam', score: 5, date: TODAY },
@@ -60,15 +60,15 @@ export const SCENARIOS = [
     notifCount: 0, onOpenNotifs: noop, showSettings: false,
     challenge: { score: 6, date: YESTERDAY },
   })],
-  ['home: everything in progress (Footle 3 of 6, Top 10 open, Mystery side row 1 guess)', {
+  ['home: everything in progress (Footle 3 of 6, Top 10 open, Mystery 1 guess)', {
     ws: { kind: 'in-progress', used: 3 },
     top10Day: { status: 'playing', picks: ['a', 'b'], score: 2 },
     mysteryRes: { guesses: ['x'] },
   }, () => home({ dailyDone: true, dailyScore: 5, stats: PLAYED_STATS, xp: 2350, loginStreak: 12, bestLoginStreak: 20, profile: { name: 'Alex' } })],
-  ['home: Mystery side row with 2 guesses, Footle solved', {
+  ['home: Mystery with 2 guesses, Footle solved', {
     ws: { kind: 'won', used: 4 }, mysteryRes: { guesses: ['x', 'y'] },
   }, () => home()],
-  ['home: Mystery side row done, Footle lost, Trail done', {
+  ['home: Mystery done, Footle lost, Trail done', {
     ws: { kind: 'lost', used: 6 }, mysteryRes: { won: true }, trailDay: { status: 'won' },
   }, () => home()],
   ['home: no Top 10 today — Mystery is the fourth daily, 1 guess in', {
@@ -80,7 +80,14 @@ export const SCENARIOS = [
   ['home: no Top 10 today — Mystery daily done', {
     top10Live: false, mysteryRes: { gaveUp: true },
   }, () => home()],
+  // A day with no Mystery puzzle has four games: the strip is the one line it was (1 Dec 2026).
   ['home: all four done (the done strip)', {
+    mysteryLive: false, ws: { kind: 'won', used: 2 }, trailDay: { status: 'lost' }, top10Day: { status: 'done', score: 7, picks: [] },
+  }, () => home({ dailyDone: true, dailyScore: 7 })],
+  ['home: all five done (the done strip, two lines)', {
+    ws: { kind: 'won', used: 2 }, trailDay: { status: 'lost' }, top10Day: { status: 'done', score: 7, picks: [] }, mysteryRes: { gaveUp: true, guesses: ['x'] },
+  }, () => home({ dailyDone: true, dailyScore: 7 })],
+  ['home: four of the five done, Mystery Player to play', {
     ws: { kind: 'won', used: 2 }, trailDay: { status: 'lost' }, top10Day: { status: 'done', score: 7, picks: [] },
   }, () => home({ dailyDone: true, dailyScore: 7 })],
   ['home: all three done, Trail and Top 10 off', {

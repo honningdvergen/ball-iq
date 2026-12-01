@@ -6,11 +6,12 @@ import { APP_NAME, MIN_RATED_ANSWERS } from "../lib/scoring.js";
 import { getLevelInfo } from "../lib/scoring.js";
 import { readWordleTodayStatus, getWordleDateKey } from "../lib/wordleStatus.js";
 // lib/trailDay.js, never lib/trail.js: that one is every Trail career (Home's eager budget).
-import { hasTrailOn, loadTrailDay, getTrailNumber } from "../lib/trailDay.js";
-import { isTop10Live, getTop10Number, loadTop10Day } from "../lib/top10.js";
+import { loadTrailDay, getTrailNumber } from "../lib/trailDay.js";
+import { getTop10Number, loadTop10Day } from "../lib/top10.js";
 import { localDayNow } from "../lib/streak.js";
-import { answerIdForDay, mysteryDayIndex, mysteryNumber, MYSTERY_ENABLED, loadMysteryResult } from "../lib/mysteryPlayer.js";
-import MYSTERY_SCHEDULE from "../data/mysterySchedule.json";
+import { mysteryNumber, loadMysteryResult } from "../lib/mysteryPlayer.js";
+// Which games are today's: the one answer History, the finish panel and the widget use too.
+import { gamesOn, mysteryFinished } from "../lib/todayGames.js";
 import { dateToYMD, msToNextLocalMidnight } from "../lib/date.js";
 import { dailyRunAnswered } from "../lib/dailyRun.js";
 import { countdownText, levelName } from "../i18n/names.js";
@@ -205,37 +206,26 @@ function HomeScreenImpl({
   // Display name for the desktop rail cards (mirrors the greeting's name logic;
   // plain consts, not hooks, so hook order is untouched). Placeholder usernames
   // (Player / player_xxxxx) fall back to a neutral label rather than being shown.
-  // Whether Trail has a puzzle today. Read once here rather than inside the
-  // daily-zone IIFE, because the entry point now lives in the More-modes grid.
-  const trailLive = (() => { try { return hasTrailOn(); } catch { return false; } })();
-  // Top 10 has a list today when the day falls inside its schedule. The lists
-  // themselves stay in the lazy screen chunk; this reads one number.
-  const top10Live = (() => { try { return isTop10Live(); } catch { return false; } })();
-  // Cheap enough to compute inline: an array lookup against the frozen log,
-  // no ranking work. The heavy pool/ranking import stays inside the lazy
-  // screen chunk so the home screen never pays for it.
-  // MYSTERY_ENABLED is the pull switch (see lib/mysteryPlayer.js) — the search
-  // bank cannot find Ronaldo, so the mode is hidden rather than shipped broken.
-  const mysteryLive = (() => {
-    if (!MYSTERY_ENABLED) return false;
-    try { return !!answerIdForDay(MYSTERY_SCHEDULE, mysteryDayIndex()); } catch { return false; }
-  })();
+  // TODAY'S GAMES (lib/todayGames.js). Transfer Trail, Top 10 and Mystery
+  // Player are each listed, and counted, only on a day they have a puzzle.
+  // Cheap enough to ask inline: three schedule look-ups, no lists, no ranking
+  // work; the games' own data stays in their lazy screens.
+  //
+  // MYSTERY PLAYER IS THE FIFTH (Alex, 30 Nov 2026: "Yes, Mystery in Today").
+  // From 9 Oct Top 10 had its place ("We fully replace Mystery Player with top
+  // 10") and it was a row in More modes on every day Top 10 had a list. It is
+  // after Top 10 now, and on a day Top 10 has none it is the fourth, as before.
+  const games = gamesOn();
+  const trailLive = games.includes("trail");
+  const top10Live = games.includes("top10");
+  const mysteryLive = games.includes("mystery");
 
-  // Top 10 took Mystery Player's place as the fourth daily (Alex, 9 Oct 2026:
-  // "We fully replace Mystery Player with top 10"). On a day Top 10 has a list,
-  // Mystery is a side mode: one card at the top of More modes, not a row in
-  // Today and not counted in the day's set. Before Top 10's first day, and on
-  // any day its schedule has run dry, Mystery is the fourth daily as before,
-  // so the Today block never drops to three.
-  const mysteryDaily = mysteryLive && !top10Live;
-
-  // BALLPARK, IN A PREVIEW BUILD (29 Nov 2026): one of the day's dailies
-  // (BALLPARK_LIVE, lib/ballparkPreview.js). It counts on the day line and in
-  // the fold to one strip, and its row stays under More modes for now: where
-  // it finally lives is the owner's call. The row is one object in the shape
-  // of the Today rows below, so moving it into that stack is a move (push it
-  // onto `rows`), not a rewrite. With the switch off it is null and nothing
-  // here counts it.
+  // BALLPARK, IN A PREVIEW BUILD (29 Nov 2026; BALLPARK_LIVE,
+  // lib/ballparkPreview.js). Its row is under More modes, so it is NOT counted
+  // in Today (1 Dec 2026: it was, and Home said "0/5" over four rows). Where it
+  // finally lives is the owner's call. The row is one object in the shape of
+  // the Today rows below, so moving it into that stack is a move (a place in
+  // gamesOn and in `rows`), not a rewrite. With the switch off it is null.
   const bp = BALLPARK_LIVE ? (() => { try { return ballparkToday(); } catch { return { state: "none", guessed: 0, count: null }; } })() : null;
   const ballparkRow = bp ? {
     key: "ballpark", name: "Ballpark", Icon: Target, accent: BALLPARK_ACCENT, rgb: BALLPARK_RGB,
@@ -246,7 +236,7 @@ function HomeScreenImpl({
     onTap: () => setScreen("ballpark"),
   } : null;
 
-  // Same discipline as trailLive/mysteryLive: never advertise a mode that
+  // Same discipline as today's games: never advertise a mode that
   // cannot be played. Counted against the per-tag COUNTS (a few bytes), not the
   // index (562 KB) and never the bank (2.3 MB): Home decides, it does not play.
   // ⚠️ Importing questions-index.js statically here puts it in the Home chunk
@@ -394,23 +384,19 @@ function HomeScreenImpl({
       )}
 
       {/* ── TODAY ZONE ──
-          Four equal rows (Footle, Daily 7, Transfer Trail, Mystery Player) under
-          a shared "TODAY" eyebrow and an X/4 counter — the same block the website
-          renders. Since 2026-09-06 there is no hero card and no inline board here:
-          the rows carry state (Play / Continue / Review) and the edition number. */}
+          Equal rows, one for each of today's games (Footle, Daily 7, Transfer
+          Trail, Top 10, Mystery Player), under the date and a count of them.
+          Since 2026-09-06 there is no hero card and no inline board here: the
+          rows carry state (Play / Continue / Review) and the edition number. */}
       {(() => {
         const ws = readWordleTodayStatus();
         const footleDone = ws.kind === "won" || ws.kind === "lost";
-        // Since 2026-09-06 nothing here is a hero: four equal rows, like the
-        // website's Today block. The COUNT was already all four. It says "today", and since the
-        // Daily tab now lists all four it has to mean all four — a Home reading
-        // "0/2 today" beside a Daily tab reading "0 of 4 played" is the app
-        // contradicting itself. So the fraction counts every live daily puzzle
-        // and the whole status becomes the way through to the other two: it
-        // promotes them without adding a card.
+        // The count is of today's games and of nothing else, the same list
+        // History draws its Today row from: a Home reading "4/4 done" beside a
+        // History with a game left to play is the app contradicting itself.
         const trailDone = ["won", "lost"].includes(loadTrailDay()?.status);
         const mysteryRes = loadMysteryResult(new Date());
-        const mysteryDone = !!(mysteryRes?.won || mysteryRes?.gaveUp);
+        const mysteryDone = mysteryFinished(mysteryRes);
         const mysteryGuesses = mysteryDone ? 0 : (mysteryRes?.guesses?.length || 0);
         // 10 Nov 2026: an unfinished Daily 7 is kept (lib/dailyRun.js), so the
         // row says Continue with the count, like Footle's.
@@ -419,10 +405,9 @@ function HomeScreenImpl({
         const top10Done = top10Day?.status === "done";
         const top10Found = top10Day?.score || 0;
         const top10Open = !top10Done && (top10Day?.picks?.length || 0) > 0;
-        const total = 2 + (trailLive ? 1 : 0) + (top10Live ? 1 : 0) + (mysteryDaily ? 1 : 0) + (ballparkRow ? 1 : 0);
-        const doneCount = (footleDone ? 1 : 0) + (dailyDone ? 1 : 0)
-          + (trailLive && trailDone ? 1 : 0) + (top10Live && top10Done ? 1 : 0) + (mysteryDaily && mysteryDone ? 1 : 0)
-          + (ballparkRow?.done ? 1 : 0);
+        const finished = { footle: footleDone, daily7: dailyDone, trail: trailDone, top10: top10Done, mystery: mysteryDone };
+        const total = games.length;
+        const doneCount = games.filter((k) => finished[k]).length;
         const allDone = doneCount === total;
         return (
           <div className="daily-zone" role="group" aria-label={t("home.today.label")}>
@@ -461,11 +446,11 @@ function HomeScreenImpl({
                 every other section on this page keeps its title outside its
                 content (Find a quiz, More modes), so this one does too. */}
             <div className="daily-well">
-            {/* FOUR EQUAL ROWS (Alex, 2026-09-06, after seeing the app home beside the
+            {/* EQUAL ROWS (Alex, 2026-09-06, after seeing the app home beside the
                 website's Today block): the Footle hero card carried a worked example
                 the returning player has seen a hundred times, Mystery sat in the mode
                 grid while the counter said "/4", and the Trail row wore the Daily 7's
-                amber pill. One row shape for all four, each carrying its own mode
+                amber pill. One row shape for all of them, each carrying its own mode
                 colour in the icon well and the pill through --mode / --mode-rgb, the
                 edition number beside the name, the state in the subline — the same
                 block the website renders, so the app and the site are one product. */}
@@ -478,7 +463,7 @@ function HomeScreenImpl({
                   sub: ws.kind === "won" ? rowLine(t("home.footle.solved"), { n: ws.used })
                     : ws.kind === "lost" ? rowLine(t("home.footle.lost"))
                     : ws.kind === "in-progress" ? rowLine(t("home.footle.inProgress"), { n: ws.used })
-                    // ⚠️ ONE LINE EACH, ON EVERY PHONE. These four sub-lines must stay
+                    // ⚠️ ONE LINE EACH, ON EVERY PHONE. These sub-lines must stay
                     // short enough not to wrap at 360pt: a row whose line wraps is
                     // taller than its neighbours, and the stack reads as uneven
                     // (seen in the simulator at 402pt, 13 Oct 2026: Footle and
@@ -518,7 +503,7 @@ function HomeScreenImpl({
                   onTap: () => setScreen("top10"),
                   doneAria: t("home.top10.ariaDone", { n: top10Found }),
                 }] : []),
-                ...(mysteryDaily ? [{
+                ...(mysteryLive ? [{
                   key:"mystery", Icon: UserRoundSearch, name: "Mystery Player", no: mysteryNumber(), accent: MODE_ACCENT.mystery, rgb: MODE_RGB.mystery,
                   // ⚠️ AN IN-PROGRESS MYSTERY READ AS UNTOUCHED. Every guess is
                   // persisted (saveMysteryResult writes on each one), so two
@@ -546,10 +531,11 @@ function HomeScreenImpl({
                   <div className="daily-done-strip">
                     <div className="dds-head">
                       <CircleCheck size={20} strokeWidth={2.2} aria-hidden="true" className="dds-tick" />
-                      <span className="dds-title">{total === 4 ? t("home.done.titleFour") : t("home.done.title", { n: total })}</span>
+                      <span className="dds-title">{total === 5 ? t("home.done.titleFive") : total === 4 ? t("home.done.titleFour") : t("home.done.title", { n: total })}</span>
                       <NextDailiesIn />
                     </div>
-                    <div className="dds-chips">
+                    {/* More than four do not fit one line (app.css, .is-lines). */}
+                    <div className={rows.length > 4 ? "dds-chips is-lines" : "dds-chips"}>
                       {rows.map((r) => (
                         <button key={r.key} type="button" className="dds-chip" style={{ "--mode": r.accent, "--mode-rgb": r.rgb }} onClick={r.onTap} aria-label={r.doneAria}>
                           <span className="dds-chip-icon" aria-hidden="true">{r.Icon ? <r.Icon size={15} strokeWidth={2} /> : <span className="dds-f">F</span>}</span>
@@ -805,7 +791,8 @@ function HomeScreenImpl({
           THE ORDER is Alex's, the same day, on the picture of this card: "let
           us put the best modes to the top yeah? probably top 10, ballpark and
           draft". So: Top 10 lists, Ballpark (preview builds only), Draft,
-          Mystery Player, Survival. */}
+          Survival. Mystery Player stood before Survival until 1 Dec 2026, when
+          it became one of today's games. */}
       <div className="home-list">
       {/* Top 10 lists: the browser of club lists and past dailies (Alex, 15 Oct
           2026: a fan must be able to find their own club's lists). First in
@@ -847,7 +834,7 @@ function HomeScreenImpl({
           {modeEnd(t(ballparkRow.done ? "home.row.review" : ballparkRow.open ? "home.row.continue" : "common.play"))}
         </button>
       )}
-      {/* The Draft. Above Mystery Player, with a NEW label that stays until
+      {/* The Draft, with a NEW label that stays until
           DRAFT_NEW_UNTIL whether or not it has been opened (Alex, 15 Oct 2026:
           "I see Draft as a way superior game mode to Mystery Player ... a new
           banner so people are more likely to see it"). It was first; since 25
@@ -869,32 +856,6 @@ function HomeScreenImpl({
         </span>
         {modeEnd(t("common.play"))}
       </button>
-      {/* Mystery Player, once Top 10 has its place in Today. A row and not a
-          seventh tile, for two reasons: it is still one puzzle a day with a
-          number and a state worth showing (five in six regulars play it), and
-          a seventh tile would leave one tile alone on the last line. */}
-      {mysteryLive && !mysteryDaily && (() => {
-        const res = loadMysteryResult(new Date());
-        const done = !!(res?.won || res?.gaveUp);
-        const guesses = done ? 0 : (res?.guesses?.length || 0);
-        return (
-          <button
-            type="button"
-            className={`todays-seven-secondary mp-row${done ? " is-done" : ""}`}
-            style={{ "--mode": MODE_ACCENT.mystery, "--mode-rgb": MODE_RGB.mystery }}
-            onClick={() => setScreen("mystery")}
-          >
-            <span className="t7s-icon" aria-hidden="true"><UserRoundSearch size={22} strokeWidth={2} /></span>
-            <span className="t7s-body">
-              <span className="t7s-title"><span className="t7s-name">Mystery Player</span><span className="t7s-no">{t("home.row.no", { n: mysteryNumber() })}</span></span>
-              <span className="t7s-sub">{rowLine(done ? t("home.mystery.doneSub")
-                : guesses > 0 ? t("home.mystery.guessesIn", { count: guesses })
-                : t("home.mystery.sub"))}</span>
-            </span>
-            {modeEnd(t(done ? "home.row.review" : guesses > 0 ? "home.row.continue" : "common.play"))}
-          </button>
-        );
-      })()}
       {/* Survival, the mode with a rule of its own (one miss and out). It was
           an outlined half-width tile in a grid under the rows; since 25 Nov
           2026 it is a row of this card like the ones above it. It has no
@@ -919,11 +880,8 @@ function HomeScreenImpl({
           // zone above, pointing at the SAME screen — one puzzle a day, listed
           // twice on one screen. A duplicate entry does not add a way in, it
           // just makes the grid look longer than the app is (Alex, 2026-09-04).
-          // Same gate as the Trail: the card only exists if the frozen
-          // schedule actually has a puzzle for today, so nothing advertises a
-          // mode that cannot be played. mysteryLive is computed above.
-          // Mystery Player is a row in the Today block above (2026-09-06), same rule
-          // as the Trail: one puzzle a day, listed once.
+          // Mystery Player is a row in the Today block above, same rule as the
+          // Trail: one puzzle a day, listed once.
           // ⚠️ NO STADIUMS, CLASSIC, LEGENDS OR CHAOS TILES (16 Oct 2026). They
           // moved behind the Quiz row above: Classic is its "Everything" row,
           // Legends the last of its Themes, Stadiums the row under "Not ten

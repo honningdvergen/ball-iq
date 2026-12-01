@@ -2411,4 +2411,6 @@ export default {
   'ms.askGet': '¿Puedes acertarlo?',
   // La cabecera de un quiz de club (30 Nov 2026). Not yet read by a native reviewer.
   'quiz.clubQuiz': 'Quiz de club',
+  // Cinco retos en Hoy (1 Dec 2026). Not yet read by a native reviewer.
+  'home.done.titleFive': 'Los cinco, listos',
 };

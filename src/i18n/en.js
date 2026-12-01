@@ -115,7 +115,7 @@ export default registerEnglish({
   'home.mp.invite': 'Invite',
   'home.mp.inviteAria': 'Create a room and invite friends',
   'home.league.title': 'Mates’ league',
-  'home.league.sub': 'The four dailies · scored all week',
+  'home.league.sub': 'Scored Monday to Sunday',
   'home.league.start': 'Start',
   // Desktop right rail.
   'home.rail.label': 'Your stats',
@@ -2534,4 +2534,6 @@ export default registerEnglish({
   'ms.askGet': 'Can you get it?',
   // A club quiz's header (30 Nov 2026, screens/QuizEngine.jsx): "Club quiz · 1 of 10" under the club.
   'quiz.clubQuiz': 'Club quiz',
+  // Five games in Today (Mystery Player, 1 Dec 2026, screens/HomeScreen.jsx).
+  'home.done.titleFive': 'Today’s five, done',
 });
