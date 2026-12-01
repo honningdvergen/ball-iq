@@ -1216,7 +1216,8 @@ export default registerEnglish({
   'share.draftPar': ' · par {par}',
   'share.pasteAnywhere': '📋 Copied — paste it anywhere',
   // League invites (lib/leagues.js).
-  'share.leagueInvite': 'Join {name} on Ball IQ: the four dailies, Monday to Sunday. {url}',
+  // {name} is the LEAGUE's name ("Mates' league"), so never "{name}'s league".
+  'share.leagueInvite': 'Join {name} on Ball IQ. Daily football games, one table, Monday to Sunday. {url}',
   'share.h2hWhat': '{game} No. {edition}',
   'share.h2h': '{what}: {mine} v your {theirs}. Make it a week? {url}',
   // Stitch-up's share (screens/StitchUp.jsx): the taunts are lib/stitchToken.js
@@ -1521,7 +1522,8 @@ export default registerEnglish({
   'lg.theLeague': 'the league',
   'lg.invited': '{name} invited you to',
   'lg.aLeague': 'a league',
-  'lg.f1': 'The four dailies: Footle, Daily 7, Transfer Trail and Top 10',
+  // Five games in Today, four in the league (1 Dec 2026): the line says which.
+  'lg.f1': 'Points from Footle, Daily 7, Transfer Trail and Top 10. Mystery Player is not scored.',
   'lg.f2': 'Monday to Sunday, final whistle Sunday midnight',
   'lg.f3': 'Points start today',
   'lg.yourName': 'Your name in the table',

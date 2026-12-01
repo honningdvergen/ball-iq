@@ -29,6 +29,27 @@ const table = (final) => ({
   last_week: { winners: ['Alex'], points: 214, week_start: MON - 7 },
 });
 
+// 1 Dec 2026: Today has five games and the league scores four of them. Whoever joins is told which.
+describe('which games score', () => {
+  it('the join sheet names the four and says Mystery Player is not scored', () => {
+    const html = renderToStaticMarkup(h(LeagueJoinSheet, { token: 'K7QM2XPA.The%20Lads.Alex', displayName: 'Sam' }));
+    expect(html).toContain('<li>Points from Footle, Daily 7, Transfer Trail and Top 10. Mystery Player is not scored.</li>');
+    expect(html).not.toMatch(/four dailies/i);
+  });
+  it('and it is true: the app sends the league those four games and never Mystery Player', () => {
+    expect(read('../../src/components/DailyDone.jsx')).toContain('const LEAGUE_GAMES = ["footle", "daily7", "trail", "top10"];');
+    // "Play today's" on the table never opens a game that does not score.
+    const html = renderToStaticMarkup(h(LeagueTableView, { data: table(false), nextUp: [{ key: 'mystery', name: "Today's Mystery Player" }] }));
+    expect(html).not.toContain('Play today');
+  });
+  it('no printed English or Spanish line says "the four dailies" any more', async () => {
+    const en = (await import('../../src/i18n/en.js')).default;
+    const es = (await import('../../src/i18n/es.js')).default;
+    for (const [k, v] of Object.entries(en)) expect(/four (of the )?dailies|four daily/i.test(v), k).toBe(false);
+    for (const [k, v] of Object.entries(es)) expect(/cuatro retos|4 retos/i.test(v), k).toBe(false);
+  });
+});
+
 describe('the league table', () => {
   it('live, with dailies open: one solid button, "Play today\'s", and no banter yet', () => {
     const html = renderToStaticMarkup(h(LeagueTableView, { data: table(false), nextUp: [{ key: 'trail', name: "Today's Transfer Trail" }] }));

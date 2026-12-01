@@ -99,7 +99,8 @@ const OLD = {
     const line = `${se.pts} points · ${se.w}-${se.d}-${se.l}${par != null ? ` · par ${par}` : ''}`;
     return `${head}\n${line}\n${[0, 10, 20, 30].map((i) => row(se.matches.slice(i, i + 10))).join('\n')}\n\nhttps://balliq.app/play?game=draft`;
   },
-  invite: (name, url) => `Join ${name} on Ball IQ: the four dailies, Monday to Sunday. ${url}`,
+  // 1 Dec 2026: was "Join X on Ball IQ: the four dailies, Monday to Sunday."
+  invite: (name, url) => `Join ${name} on Ball IQ. Daily football games, one table, Monday to Sunday. ${url}`,
   stitch: (taunt) => `Whose career is this? ${STITCH_TAUNTS[taunt] || 'Go on then'}.`,
   mpInvite: `⚽ Play me at ${APP}! Tap to join:`,
   mpResult: (oppName, draw, won) => {
@@ -236,7 +237,7 @@ describe('a Spanish player shares in Spanish', () => {
     expect(NEW_LINE('standard', { modeLabel: 'Arsenal Quiz', shareLabel: scoreShareLabel('classic', 'Arsenal'), score: 9, total: 10 }, 'L')).toBe('He sacado 9/10 en Quiz de Arsenal. ¿Me superas? L');
     expect(NEW_LINE('wordle', { num: 150, score: 3, clue: true }, 'L')).toBe('Footle #150 en 3 intentos (con pista 💡). ¿Me superas? ⚽ https://balliq.app/footle');
     expect(shareLine(computeCard({}), null, APP, t)).toBe('¿Me superas en Ball IQ? ⚽');
-    expect(inviteShareText('Los de Alex', 'U')).toBe('Únete a Los de Alex en Ball IQ: los cuatro retos diarios, de lunes a domingo. U');
+    expect(inviteShareText('Los de Alex', 'U')).toBe('Únete a Los de Alex en Ball IQ. Retos diarios de fútbol, una sola tabla, de lunes a domingo. U');
     expect(h2hShareText({ game: 'footle', edition: 166, mine: 3, theirs: 5 }, 'U')).toBe('Footle n.º 166: mi 3 contra tu 5. ¿Nos lo jugamos a una semana? U');
     expect(stitchShareText(1)).toBe('¿De quién es esta carrera? Hasta mi abuela la ha sacado.');
     expect(t('share.mpInvite', { app: APP })).toBe('⚽ ¡Juega contra mí en Ball IQ! Toca para unirte:');

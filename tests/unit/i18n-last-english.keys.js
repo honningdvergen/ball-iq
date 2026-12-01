@@ -71,7 +71,7 @@ export const STEP6_EN = {
   'share.draftLine': '{pts} points · {w}-{d}-{l}',
   'share.draftPar': ' · par {par}',
   'share.pasteAnywhere': '📋 Copied — paste it anywhere',
-  'share.leagueInvite': 'Join {name} on Ball IQ: the four dailies, Monday to Sunday. {url}',
+  'share.leagueInvite': 'Join {name} on Ball IQ. Daily football games, one table, Monday to Sunday. {url}', // 1 Dec 2026: was "the four dailies"
   'share.h2hWhat': '{game} No. {edition}',
   'share.h2h': '{what}: {mine} v your {theirs}. Make it a week? {url}',
   'share.stitch': 'Whose career is this? {taunt}.',

@@ -102,7 +102,8 @@ export default {
   'home.pass.title': 'Multijugador local',
   'home.pass.sub': 'Un móvil · de 2 a 6 jugadores',
   'home.league.title': 'Liga de amigos',
-  'home.league.sub': 'Los 4 retos diarios · toda la semana',
+  // 1 Dec 2026. Not yet read by a native reviewer.
+  'home.league.sub': 'Puntúa de lunes a domingo',
   'home.league.start': 'Crear',
   'home.rail.label': 'Tus estadísticas',
   'home.rail.anonName': 'Jugador de Ball IQ',
@@ -1103,7 +1104,8 @@ export default {
   'share.draftLine': '{pts} puntos · {w}-{d}-{l}',
   'share.draftPar': ' · par {par}',
   'share.pasteAnywhere': '📋 Copiado: pégalo donde quieras',
-  'share.leagueInvite': 'Únete a {name} en Ball IQ: los cuatro retos diarios, de lunes a domingo. {url}',
+  // 1 Dec 2026. Not yet read by a native reviewer. {name} es el nombre de la LIGA.
+  'share.leagueInvite': 'Únete a {name} en Ball IQ. Retos diarios de fútbol, una sola tabla, de lunes a domingo. {url}',
   'share.h2hWhat': '{game} n.º {edition}',
   'share.h2h': '{what}: mi {mine} contra tu {theirs}. ¿Nos lo jugamos a una semana? {url}',
   'share.stitch': '¿De quién es esta carrera? {taunt}.',
@@ -1506,7 +1508,8 @@ export default {
   'lg.theLeague': 'la liga',
   'lg.invited': '{name} te ha invitado a',
   'lg.aLeague': 'una liga',
-  'lg.f1': 'Los cuatro retos diarios: Footle, Daily 7, Transfer Trail y Top 10',
+  // 1 Dec 2026: cinco retos en Hoy, cuatro en la liga. Not yet read by a native reviewer.
+  'lg.f1': 'Puntúan Footle, Daily 7, Transfer Trail y Top 10. Mystery Player no puntúa.',
   'lg.f2': 'De lunes a domingo, pitido final el domingo a medianoche',
   'lg.f3': 'Los puntos cuentan desde hoy',
   'lg.yourName': 'Tu nombre en la clasificación',

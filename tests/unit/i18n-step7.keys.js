@@ -222,7 +222,7 @@ export const STEP7_EN = {
   'lg.theLeague': 'the league',
   'lg.invited': '{name} invited you to',
   'lg.aLeague': 'a league',
-  'lg.f1': 'The four dailies: Footle, Daily 7, Transfer Trail and Top 10',
+  'lg.f1': 'Points from Footle, Daily 7, Transfer Trail and Top 10. Mystery Player is not scored.', // 1 Dec 2026: Mystery Player joined Today and is not scored
   'lg.f2': 'Monday to Sunday, final whistle Sunday midnight',
   'lg.f3': 'Points start today',
   'lg.yourName': 'Your name in the table',
