@@ -2414,4 +2414,7 @@ export default {
   'quiz.clubQuiz': 'Quiz de club',
   // Cinco retos en Hoy (1 Dec 2026). Not yet read by a native reviewer.
   'home.done.titleFive': 'Los cinco, listos',
+  // La liga: el reto de Hoy que no puntúa (1 Dec 2026). Not yet read by a native reviewer.
+  'lg.help.6': 'Mystery Player',
+  'lg.help.6.d': 'No puntúa.',
 };

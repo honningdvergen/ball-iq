@@ -42,6 +42,27 @@ describe('which games score', () => {
     const html = renderToStaticMarkup(h(LeagueTableView, { data: table(false), nextUp: [{ key: 'mystery', name: "Today's Mystery Player" }] }));
     expect(html).not.toContain('Play today');
   });
+  it('"How points work" says Mystery Player is not scored, after Top 10 and before the day you skip, drawn as the others are', () => {
+    const solo = { ...table(false), rows: [{ ...rows(false)[1], rank: 1, tied: false }], last_week: null };
+    const html = renderToStaticMarkup(h(LeagueTableView, { data: solo, nextUp: [] }));
+    const list = html.match(/<ul class="lg-help">(.*?)<\/ul>/)[1];
+    expect([...list.matchAll(/<strong>([^<]*)<\/strong><span>([^<]*)<\/span>/g)].map((m) => m[1])).toEqual(['Footle', 'Transfer Trail', 'Daily 7', 'Top 10', 'Mystery Player', 'A day you skip']);
+    expect(list).toContain('<strong>Mystery Player</strong><span>Not scored.</span>');
+    // Its own icon in its own colour, in the same markup as the rows above it: Top 10's, its icon and colours swapped.
+    const li = (g) => list.match(new RegExp(`<li>(?:(?!</li>).)*<strong>${g}</strong>(?:(?!</li>).)*</li>`))[0];
+    const shape = (s) => s.replace(/<svg.*?<\/svg>/, '<svg/>').replace(/<strong>.*<\/span>/, '').replace(/rgba\([\d,. ]+,(0\.\d+)\)/g, 'rgba(C,$1)').replace(/#[0-9A-F]{6}/gi, '#C');
+    expect(shape(li('Mystery Player'))).toBe(shape(li('Top 10')));
+    expect(li('Mystery Player')).toMatch(/lucide-user-round-search/);
+    expect(li('Mystery Player')).toContain('color:#B9A5FF');
+    expect(li('Mystery Player')).toContain('rgba(139,108,240,0.14)');
+    // One list, drawn in one place: the league page's own rules.
+    expect(read('../../src/screens/LeagueScreen.jsx').match(/<PointsRules \/>/g)).toHaveLength(1);
+  });
+  it('and says it in Spanish', async () => {
+    const es = (await import('../../src/i18n/es.js')).default;
+    expect([es['lg.help.6'], es['lg.help.6.d']]).toEqual(['Mystery Player', 'No puntúa.']);
+    expect(read('../../src/i18n/es.js')).toMatch(/Not yet read by a native reviewer\.\n  'lg\.help\.6': /);
+  });
   it('no printed English or Spanish line says "the four dailies" any more', async () => {
     const en = (await import('../../src/i18n/en.js')).default;
     const es = (await import('../../src/i18n/es.js')).default;
@@ -79,9 +100,9 @@ describe('the league table', () => {
     expect(html).not.toMatch(/lg-rank is-first/);
     // The rules are laid out from the start, each with its game's mark; Leave is last.
     expect(html).toMatch(/class="lg-rules"><h2 class="lg-rules-title">How points work<\/h2>/);
-    expect((html.match(/class="lg-mark[ "]/g) || []).length).toBe(5); // Footle, Trail, Daily 7, Top 10, and the day you skip
+    expect((html.match(/class="lg-mark[ "]/g) || []).length).toBe(6); // Footle, Trail, Daily 7, Top 10, Mystery Player (1 Dec 2026), and the day you skip
     // One mark a row: Footle and Transfer Trail each have their own (Alex: two marks side by side "looks really bad").
-    expect((html.match(/<li><span class="lg-mark[^>]*>(?:F|<svg[^>]*>.*?<\/svg>)<\/span><span class="lg-help-text">/g) || []).length).toBe(5);
+    expect((html.match(/<li><span class="lg-mark[^>]*>(?:F|<svg[^>]*>.*?<\/svg>)<\/span><span class="lg-help-text">/g) || []).length).toBe(6);
     expect(html).toMatch(/<strong>Footle<\/strong>/);
     expect(html).toMatch(/<strong>Transfer Trail<\/strong><span>Scored the same as Footle\.<\/span>/);
     // A seat's name for a screen reader carries the words on it.

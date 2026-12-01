@@ -1176,4 +1176,7 @@ export const STEP7_EN = {
   'quiz.clubQuiz': 'Club quiz',
   // Five games in Today (1 Dec 2026).
   'home.done.titleFive': 'Today’s five, done',
+  // The league's "How points work": the game that is not scored (1 Dec 2026).
+  'lg.help.6': 'Mystery Player',
+  'lg.help.6.d': 'Not scored.',
 };

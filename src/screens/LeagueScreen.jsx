@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useReducer, useRef, useState } from "react";
-import { ChevronLeft, ChevronDown, Copy, Check, Crown, TrendingDown, Ghost, Trophy, Users, Share, Plus, ClipboardList, Route, ListOrdered, Minus } from "lucide-react";
+import { ChevronLeft, ChevronDown, Copy, Check, Crown, TrendingDown, Ghost, Trophy, Users, Share, Plus, ClipboardList, Route, ListOrdered, UserRoundSearch, Minus } from "lucide-react";
 import { MODE_ACCENT, MODE_RGB } from "../lib/accents.js";
 import "./league.css";
 import {
@@ -30,14 +30,17 @@ import { t, useT } from "../i18n/index.js";
 // grey text in a box). The last row is no game: a day you skip.
 // One row a game, one mark a row (Alex, 18 Nov 2026, on Footle and Transfer
 // Trail sharing a row with two marks side by side: "looks really bad").
+// Mystery Player is in Today and is not scored, so it has a row that says so
+// (1 Dec 2026), after the four that are. Nothing here scores anything.
 const POINTS_HELP = [
   { n: 1, mark: "footle" },
   { n: 5, mark: "trail" },
   { n: 2, mark: "daily7" },
   { n: 3, mark: "top10" },
+  { n: 6, mark: "mystery" },
   { n: 4, mark: null },
 ];
-const MARK_ICON = { daily7: ClipboardList, trail: Route, top10: ListOrdered };
+const MARK_ICON = { daily7: ClipboardList, trail: Route, top10: ListOrdered, mystery: UserRoundSearch };
 function PointsMark({ mode }) {
   const Icon = MARK_ICON[mode];
   const rgb = MODE_RGB[mode];
