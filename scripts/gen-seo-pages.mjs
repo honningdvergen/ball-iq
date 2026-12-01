@@ -5031,12 +5031,6 @@ ${t.facts.map((f) => { n += 1; const q = factQuizLink(f.t); return `<li class="f
   .ff-toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
   .ff-toc a{padding:8px 13px;border:1px solid var(--bd2);border-radius:999px;color:var(--tx2);font-size:13.5px;font-weight:700}
   .ff-toc a:hover{border-color:var(--grn);color:#fff;text-decoration:none}
-  /* Each chip is wider than half a phone, so there the words wrap inside two
-     equal columns. Under 360px a column is too narrow for that. */
-  @media(min-width:360px) and (max-width:560px){
-    .ff-toc{display:grid;grid-template-columns:1fr 1fr}
-    .ff-toc a{display:flex;align-items:center;min-height:44px;border-radius:14px;line-height:1.35;text-wrap:balance}
-  }
   .ff-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
   .ff{display:flex;gap:14px;align-items:flex-start;padding:15px 17px;background:var(--card);
     border:1px solid var(--bd);border-radius:14px}
