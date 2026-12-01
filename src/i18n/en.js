@@ -1496,7 +1496,7 @@ export default registerEnglish({
   'lg.help.4': 'A day you skip',
   'lg.help.4.d': 'Scores nothing and costs nothing else. Points count from the day you join.',
   'lg.help.5': 'Transfer Trail',
-  'lg.help.5.d': 'Scored the same as Footle.',
+  'lg.help.5.d': '9 with two clubs, 1 less for each extra club, down to 5. A miss still scores 1.',
   'lg.lastWon': 'Last week: {names} won on {n}',
   'lg.lastShared': 'Last week: {names} shared it on {n}',
   'lg.phoneOnly': 'Your points live on this phone',

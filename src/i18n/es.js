@@ -1482,7 +1482,7 @@ export default {
   'lg.help.4': 'Un día que no juegas',
   'lg.help.4.d': 'No suma nada y no te quita nada más. Los puntos cuentan desde el día en que te unes.',
   'lg.help.5': 'Transfer Trail',
-  'lg.help.5.d': 'Puntúa igual que Footle.',
+  'lg.help.5.d': '9 con dos clubes, 1 menos por cada club más, hasta 5. Fallar aún da 1.',
   'lg.lastWon': 'La semana pasada: ganó {names} con {n}',
   'lg.lastShared': 'La semana pasada: {names} compartieron el título con {n}',
   'lg.phoneOnly': 'Tus puntos solo están en este móvil',

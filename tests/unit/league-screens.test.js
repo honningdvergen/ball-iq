@@ -104,7 +104,7 @@ describe('the league table', () => {
     // One mark a row: Footle and Transfer Trail each have their own (Alex: two marks side by side "looks really bad").
     expect((html.match(/<li><span class="lg-mark[^>]*>(?:F|<svg[^>]*>.*?<\/svg>)<\/span><span class="lg-help-text">/g) || []).length).toBe(6);
     expect(html).toMatch(/<strong>Footle<\/strong>/);
-    expect(html).toMatch(/<strong>Transfer Trail<\/strong><span>Scored the same as Footle\.<\/span>/);
+    expect(html).toMatch(/<strong>Transfer Trail<\/strong><span>9 with two clubs, 1 less for each extra club, down to 5\. A miss still scores 1\.<\/span>/);
     // A seat's name for a screen reader carries the words on it.
     expect(html).toMatch(/class="lg-row is-seat" aria-label="Waiting for a mate\. Invite a mate"/);
     expect(html).not.toContain('Footle and Transfer Trail');

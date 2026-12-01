@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { LEAGUE_DAY_OFFSET, leagueDayIndex, leaguePoints, leagueWeekStart, LEAGUE_BUCKET_MAX } from '../../src/lib/leagueResults.js';
 import { WORDLE_ANCHOR_DAY, getFootleNumber } from '../../src/lib/footleNumber.js';
-import { TRAIL_ANCHOR_DAY, getTrailNumber } from '../../src/lib/trail.js';
+import { TRAIL_ANCHOR_DAY, TRAIL_MAX_ATTEMPTS, TRAIL_OPENING_CLUBS, cluesShown, getTrailNumber } from '../../src/lib/trail.js';
 import { TOP10_ANCHOR_DAY } from '../../src/data/top10Meta.js';
 import { getTop10Number } from '../../src/lib/top10.js';
 import { dayIndexForDate } from '../../src/lib/date.js';
@@ -78,6 +78,17 @@ describe('the scale, SQL and its display copy', () => {
     expect(leaguePoints('trail', 0, false)).toBe(1);
     expect([0, 1, 4, 7].map((b) => leaguePoints('daily7', b, true))).toEqual([1, 4, 7, 10]);
     expect([0, 1, 7, 10].map((b) => leaguePoints('top10', b, true))).toEqual([1, 1, 7, 10]);
+  });
+
+  // Trail sends the number of clubs on screen at the solve, and it never opens
+  // with one. So nobody can score 10: the league page's rule (lg.help.5.d)
+  // says 9 with two clubs. A puzzle that opens with three starts at 8.
+  it("Trail's printed rule is what a solve really scores", () => {
+    expect(TRAIL_OPENING_CLUBS).toBe(2);
+    const scores = (opening) => Array.from({ length: TRAIL_MAX_ATTEMPTS }, (_, misses) =>
+      leaguePoints('trail', cluesShown(misses, 12, opening), true));
+    expect(scores(2)).toEqual([9, 8, 7, 6, 5]);
+    expect(scores(3)).toEqual([8, 7, 6, 5, 5]);
   });
 
   it('the client limits on the bucket are the server\'s', () => {
