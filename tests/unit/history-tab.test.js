@@ -14,8 +14,10 @@
 // "yellow").
 // 1 Dec 2026: Mystery Player is a fifth column, after Top 10 (Alex, 30 Nov: "Small step first"), and
 // each game stands under its own head on every day, so the small mark on an old Mystery result is
-// gone. The golden's "today" is 20 Oct, before that landed: its past days with no finished Mystery
-// are blank. tests/unit/history-five.test.js holds that rule and the days after it.
+// gone. The golden's "today" is 20 Oct, before that landed: its past days WITH a Top 10 list (from 12
+// Oct) and no finished Mystery are blank. Up to 11 Oct there was no list and Mystery was one of the
+// four, so a missed one there is the dash and a half-finished one the dot, as it always was (HQ,
+// later on 1 Dec). tests/unit/history-five.test.js holds both rules and the days after it landed.
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -251,14 +253,18 @@ describe('the mark a cell draws', () => {
     expect(text(rowOf(gaps, 'Sat Oct 17')).split('|').filter(Boolean).slice(1)).toEqual(['Sat', 'Oct 17', 'dash', 'dash', 'dash', 'dot']);
     // Thu Oct 8, before Top 10: the solved Mystery Player is a tick in its OWN column, the last, and
     // Top 10's is empty (1 Dec 2026; it stood under Top 10 with a small violet mark). Wed Oct 7's
-    // board was left half way, before Mystery was one of this phone's games: blank.
+    // board, left half way, is the dot, and Sun Oct 11's missed one the dash, each in the same
+    // column: no Top 10 on those days, so Mystery was one of the four.
     const thu = rowOf(gaps, 'Thu Oct 8');
     expect(thu.match(/<span class="hs-c" aria-hidden="true">/g)).toHaveLength(5);
     expect(thu).toMatch(/<span class="hs-c" aria-hidden="true"><\/span><span class="hs-c" aria-hidden="true"><svg[^>]*lucide-check hs-ok[^>]*><\/svg><\/span>$/);
     expect(thu).not.toContain('user-round-search');
     expect(thu).toContain('Mystery Player solved in 5');
-    expect(rowOf(gaps, 'Wed Oct 7')).not.toContain('Mystery Player');
-    expect(text(rowOf(gaps, 'Wed Oct 7')).split('|').filter(Boolean).slice(1)).toEqual(['Wed', 'Oct 7', 'dash', '7', '/7', 'dash']);
+    expect(rowOf(gaps, 'Wed Oct 7')).toContain('Mystery Player still open');
+    expect(rowOf(gaps, 'Wed Oct 7')).toMatch(/<span class="hs-c" aria-hidden="true"><\/span><span class="hs-c" aria-hidden="true"><u><\/u><\/span>$/);
+    expect(text(rowOf(gaps, 'Wed Oct 7')).split('|').filter(Boolean).slice(1)).toEqual(['Wed', 'Oct 7', 'dash', '7', '/7', 'dash', 'dot']);
+    expect(rowOf(gaps, 'Sun Oct 11')).toContain('Mystery Player not played');
+    expect(rowOf(gaps, 'Sun Oct 11')).toMatch(/<span class="hs-c" aria-hidden="true"><\/span><span class="hs-c" aria-hidden="true"><s><\/s><\/span>$/);
   });
   it('the four game colours are on the head tiles and the play buttons only', () => {
     const rules = CSS.replace(/\/\*[\s\S]*?\*\//g, '');

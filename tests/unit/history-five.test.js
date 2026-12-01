@@ -6,14 +6,23 @@
 //   - a day finished four of four before Mystery joined Today NEVER looks as if a game was missed
 //     or left open, on a phone that updates on the landing day or weeks later;
 //   - after that, a skipped Mystery is the dash, like any other game;
+//   - on a day WITHOUT a Top 10 list it was already one of the four, so there a skipped one is the
+//     dash on every day, with yesterday's replay and the streak repair (HQ, 1 Dec 2026);
 //   - a result is never shown twice, or under another game's head.
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { readFileSync } from 'node:fs';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import { DailyTabScreen, rowCells, cellMark, listCols } from '../../src/screens/DailyScreen.jsx';
-import { gamesOn, MYSTERY_LANDING_DAY, MYSTERY_PHONE_DAY_KEY } from '../../src/lib/todayGames.js';
 import { dateToYMD } from '../../src/lib/date.js';
+
+// Days a test says have no Top 10 list; every other day asks the real schedule.
+const S = vi.hoisted(() => ({ none: new Set() }));
+vi.mock('../../src/lib/top10.js', async (orig) => {
+  const real = await orig();
+  return { ...real, isTop10Live: (d = new Date()) => !S.none.has(dateToYMD(d)) && real.isTop10Live(d) };
+});
+const { DailyTabScreen, rowCells, cellMark, listCols } = await import('../../src/screens/DailyScreen.jsx');
+const { gamesOn, MYSTERY_LANDING_DAY, MYSTERY_PHONE_DAY_KEY } = await import('../../src/lib/todayGames.js');
 
 const read = (p) => readFileSync(new URL(`../../${p}`, import.meta.url), 'utf8');
 const noop = () => {};
@@ -50,7 +59,7 @@ const row = (html, ymd) => {
 };
 
 beforeEach(() => {
-  store = new Map(); daily = {};
+  store = new Map(); daily = {}; S.none.clear();
   vi.useFakeTimers({ toFake: ['Date'] });
   vi.stubGlobal('localStorage', {
     getItem: (k) => (store.has(k) ? store.get(k) : null), setItem: (k, v) => { store.set(k, String(v)); }, removeItem: (k) => { store.delete(k); },
@@ -130,6 +139,81 @@ describe('past days, before and after Mystery Player joined this phone\'s Today'
     html = draw(dayAt(first, 2));
     expect(row(html, first).marks[4]).toBe('empty');
     expect(row(html, dayAt(first, 1)).marks[4]).toBe('play'); // yesterday, not played
+  });
+});
+
+// A day with no Top 10 list, its other three games done.
+const three = (ymd) => {
+  S.none.add(ymd);
+  put(`biq_wordle_${ymd}`, { status: 'won', guesses: ['A', 'B', 'C'] });
+  put(`biq_trail_${ymd}`, { status: 'won', attempts: ['A'] });
+  daily[ymd] = 6;
+};
+
+describe('past days without a Top 10 list: Mystery Player was already one of the four', () => {
+  const LAND = MYSTERY_LANDING_DAY;
+  const up = dayAt(LAND, 10); // the phone's first day with this version
+  const BEFORE = [dayAt(LAND, -4), dayAt(LAND, -3)]; // before the landing day: without, with a list
+  const BETWEEN = [dayAt(LAND, 4), dayAt(LAND, 5)]; // after it, before the phone's first day
+  it('a missed one is the dash, before the landing day and between it and the phone\'s first day; the day beside it WITH a list stays blank', () => {
+    put(MYSTERY_PHONE_DAY_KEY, up);
+    for (const [without, withList] of [BEFORE, BETWEEN]) { three(without); four(withList); }
+    const html = draw(up);
+    for (const [without, withList] of [BEFORE, BETWEEN]) {
+      expect(row(html, without).marks, without).toEqual(['tick', 'score', 'tick', 'empty', 'dash']);
+      expect(row(html, without).says).toContain('Mystery Player not played');
+      expect(row(html, without).says).not.toContain('Top 10');
+      expect(row(html, withList).marks, withList).toEqual(['tick', 'score', 'tick', 'score', 'empty']);
+      expect(row(html, withList).says).not.toContain('Mystery');
+    }
+    // The wide window too: one "not played" for each of the two days.
+    expect(split(html).wide.match(/Mystery Player not played/g)).toHaveLength(2);
+  });
+  it('a board left half way is the dot again; on a day with a list in the same range it stays blank', () => {
+    put(MYSTERY_PHONE_DAY_KEY, up);
+    for (const [without, withList] of [BEFORE, BETWEEN]) { three(without); mystery(without, 'open'); four(withList); mystery(withList, 'open'); }
+    const html = draw(up);
+    for (const [without, withList] of [BEFORE, BETWEEN]) {
+      expect([row(html, without).marks[4], row(html, without).says], without).toEqual(['dot', expect.stringContaining('Mystery Player still open')]);
+      expect(row(html, withList).marks[4], withList).toBe('empty');
+    }
+  });
+  it('yesterday without a list: its replay is offered, and so is the streak repair; with a list, neither', () => {
+    // Today is the phone's first day, so yesterday is inside the blank days.
+    put(MYSTERY_PHONE_DAY_KEY, up);
+    const y = dayAt(up, -1);
+    const repair = { streakRepair: { fell: 5 } };
+    three(y);
+    let html = draw(up, repair);
+    expect(row(html, y).marks).toEqual(['tick', 'score', 'tick', 'empty', 'play']);
+    // On the phone and in the wide window, and one repair button in each.
+    expect(html.match(/<button[^>]*aria-label="Play Yesterday&#x27;s Mystery Player"/g)).toHaveLength(2);
+    expect(html.match(/aria-label="Repair the streak — play yesterday&#x27;s Mystery Player"/g)).toHaveLength(2);
+    // Begun and left, it is the dot and is not offered, as for the other games.
+    mystery(y, 'open');
+    expect(row(draw(up, repair), y).marks[4]).toBe('dot');
+    store.delete(`biq_mystery_${y}`);
+    // The same yesterday with a Top 10 list, and all four done: blank, nothing offered.
+    S.none.clear(); four(y);
+    html = draw(up, repair);
+    expect(row(html, y).marks).toEqual(['tick', 'score', 'tick', 'score', 'empty']);
+    expect(html).not.toContain('yesterday&#x27;s Mystery Player');
+    expect(html).not.toContain('Yesterday&#x27;s Mystery Player');
+  });
+  it('blocked storage does not turn the dash into a blank there', () => {
+    const y = dayAt(up, -1);
+    three(y); four(dayAt(up, -2));
+    const set = localStorage.setItem;
+    localStorage.setItem = () => { throw new Error('full'); };
+    const html = draw(up);
+    localStorage.setItem = set;
+    expect(store.has(MYSTERY_PHONE_DAY_KEY)).toBe(false);
+    expect([row(html, y).marks[4], row(html, dayAt(up, -2)).marks[4]]).toEqual(['play', 'empty']);
+  });
+  it('a day with nothing played is still a day off, with or without a list', () => {
+    put(MYSTERY_PHONE_DAY_KEY, up);
+    four(dayAt(up, -2)); four(dayAt(up, -5)); S.none.add(dayAt(up, -3)); S.none.add(dayAt(up, -4));
+    expect(split(draw(up)).phone).toContain('2 days off');
   });
 });
 

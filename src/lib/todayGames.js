@@ -55,17 +55,22 @@ export function mysteryFinished(save) {
 
 // ── PAST DAYS: WHEN IS A MISSING MYSTERY RESULT "NOT PLAYED"? ────────────────
 //
-// Only History's drawing asks this. A past day with a finished Mystery shows
-// its result. Without one it is blank, as for a game that did not exist that
-// day, on every day before Mystery was one of THIS PHONE's daily games; after
-// that the dash means "not played", as for the other games.
+// Only History asks this, for its rows and for the replay of yesterday they
+// offer. A past day with a finished Mystery shows its result. Without one:
 //
-// One fixed date cannot say when that was. The web gets the change the day it
-// lands, testers with the next build, and store players whenever they update,
-// perhaps weeks later; with a fixed date alone, every four-game day finished in
-// between would read as a day with a game missed. So the blank runs up to AND
-// INCLUDING the later of two days: the day the change landed, and the first day
-// this version was opened on this phone.
+//   - A DAY WITH NO TOP 10 LIST: the dash, "not played", on every such day
+//     Mystery had a puzzle. It was already the fourth of that day's games, so
+//     a missing one really was missed. Neither of the two days below matters.
+//   - A DAY WITH A TOP 10 LIST: blank, as for a game that did not exist that
+//     day, on every day before Mystery was one of THIS PHONE's daily games;
+//     after that, the dash, as for the other games.
+//
+// For the second kind, one fixed date cannot say when that was. The web gets
+// the change the day it lands, testers with the next build, and store players
+// whenever they update, perhaps weeks later; with a fixed date alone, every
+// four-game day finished in between would read as a day with a game missed. So
+// the blank runs up to AND INCLUDING the later of two days: the day the change
+// landed, and the first day this version was opened on this phone.
 
 /** The day Mystery Player in Today landed. The one fixed date; set when it lands. */
 export const MYSTERY_LANDING_DAY = '2026-12-01';
@@ -98,9 +103,11 @@ export function mysteryPhoneDay(today = new Date(), storage) {
 }
 
 /**
- * On this PAST day, does "no Mystery result" mean it was not played?
- * `landingDay` is an argument for the tests only; the app never passes it.
+ * On this PAST day, which had a Mystery puzzle, was it one of the day's games,
+ * so that "no result" means it was not played? `hadTop10`: the day had a Top
+ * 10 list. `landingDay` is an argument for the tests only; the app never
+ * passes it.
  */
-export function mysteryWasDaily(ymd, phoneDay, landingDay = MYSTERY_LANDING_DAY) {
-  return ymd > (phoneDay > landingDay ? phoneDay : landingDay);
+export function mysteryWasDaily(ymd, hadTop10, phoneDay, landingDay = MYSTERY_LANDING_DAY) {
+  return !hadTop10 || ymd > (phoneDay > landingDay ? phoneDay : landingDay);
 }

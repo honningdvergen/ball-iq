@@ -375,9 +375,10 @@ export function rowCells(m) {
     // Mystery Player: solved, or given up (finished and not solved, the cross,
     // as a lost Footle). A FINISHED board shows on any day it was played, also
     // as a side game. `myLive` is "was one of this player's daily games that
-    // day" (matchdays, below): where it was not, an empty day and a board left
-    // half way are both blank, so a day finished four of four never looks as
-    // if a game was missed or left open.
+    // day" (matchdays, below), which it always was on a day without a Top 10
+    // list. Where it was not, an empty day and a board left half way are both
+    // blank, so a day finished four of four never looks as if a game was
+    // missed or left open.
     { key: "mystery", theme: MODE_THEME.mystery, text: String(m.myUsed),
       state: m.myWon ? "win" : m.myLost ? "miss" : !m.myLive ? "off" : m.myAttempt ? "open" : "none",
       aria: m.myWon ? solved("Mystery Player", m.myUsed) : m.myLost ? notSolved("Mystery Player") : !m.myLive ? "" : m.myAttempt ? t("hi.open", { g: "Mystery Player" }) : notPlayed("Mystery Player") },
@@ -741,7 +742,8 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
   }), [loginStreak, bestLoginStreak]);
 
   // The first day this version was opened on this phone (lib/todayGames.js):
-  // before the day after it, a missing Mystery Player is not a missed one.
+  // before the day after it, a missing Mystery Player is not a missed one on a
+  // day Top 10 had a list.
   // App.jsx saves it as the app starts; asked here too, so order cannot matter.
   const phoneDay = useMemo(() => mysteryPhoneDay(today), [todayYMD]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -803,12 +805,12 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
       // Availability is per-day, not global: the other games launched after
       // Footle, so cells before their first puzzle stay blank rather than
       // printing a dash the user could read as a missed day. Mystery Player
-      // had puzzles long before it was one of the day's games, so a past day
-      // also asks whether it was one yet, on this phone.
+      // had puzzles on days it was not one of the games (Top 10 had its
+      // place), so a past day also asks whether it was one, on this phone.
       const had = gamesOn(noon(ms));
       const trLive = had.includes("trail");
       const t10Live = had.includes("top10");
-      const myLive = had.includes("mystery") && (isToday || mysteryWasDaily(ymd, phoneDay));
+      const myLive = had.includes("mystery") && (isToday || mysteryWasDaily(ymd, t10Live, phoneDay));
       const t10Info = t10Live ? top10History.get(ymd) : null;
       const t10Done = t10Info?.status === "done";
       const t10Attempt = !!t10Info;

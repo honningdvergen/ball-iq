@@ -79,9 +79,28 @@ describe('a finished Mystery Player', () => {
 // The days a blank cell covers: up to and including the LATER of the landing day and the first day
 // this version was opened on the phone. `missed` is a day whose empty Mystery cell is the dash.
 const LAND = '2026-12-01';
-const missed = (day, phoneDay) => mysteryWasDaily(day, phoneDay, LAND);
+// These are days WITH a Top 10 list; the days without one are in the next block.
+const missed = (day, phoneDay) => mysteryWasDaily(day, true, phoneDay, LAND);
 
-describe('a past day with no Mystery result', () => {
+// HQ, 1 Dec 2026: on a day without a Top 10 list Mystery Player was already the fourth of the
+// day's games, so a missing one really was missed, whatever the landing day or the phone's day.
+describe('a past day with no Mystery result and no Top 10 list: always the dash', () => {
+  const noTop10 = (day, phoneDay) => mysteryWasDaily(day, false, phoneDay, LAND);
+  it('before the landing day, and on it; the same days with a Top 10 list are blank', () => {
+    for (const d of ['2026-10-05', '2026-11-30', LAND]) expect([noTop10(d, LAND), missed(d, LAND)], d).toEqual([true, false]);
+  });
+  it('after the landing day and up to the phone\'s first day; the same days with a Top 10 list are blank', () => {
+    for (const d of ['2026-12-02', '2026-12-14', '2026-12-15']) expect([noTop10(d, '2026-12-15'), missed(d, '2026-12-15')], d).toEqual([true, false]);
+  });
+  it('after both: the dash on every day', () => {
+    expect([noTop10('2026-12-16', '2026-12-15'), missed('2026-12-16', '2026-12-15')]).toEqual([true, true]);
+  });
+  it('blocked storage changes nothing here: today stands in for the phone\'s day, and it is not asked', () => {
+    expect([noTop10('2026-12-19', '2026-12-20'), missed('2026-12-19', '2026-12-20')]).toEqual([true, false]);
+  });
+});
+
+describe('a past day with no Mystery result, on a day with a Top 10 list', () => {
   it('a phone that updates 14 days after the landing day: none of those days looks missed', () => {
     const store = mem();
     const updated = new Date(2026, 11, 15, 9);
@@ -151,7 +170,7 @@ describe('a past day with no Mystery result', () => {
   });
   it('one fixed date, in one place', () => {
     expect(MYSTERY_LANDING_DAY).toMatch(/^\d{4}-\d{2}-\d{2}$/);
-    expect(mysteryWasDaily(MYSTERY_LANDING_DAY, '2026-11-01')).toBe(false);
+    expect(mysteryWasDaily(MYSTERY_LANDING_DAY, true, '2026-11-01')).toBe(false);
     for (const f of ['src/App.jsx', 'src/screens/HomeScreen.jsx', 'src/screens/DailyScreen.jsx']) {
       const src = readFileSync(new URL(`../../${f}`, import.meta.url), 'utf8');
       expect(src, f).not.toContain('MYSTERY_LANDING_DAY');

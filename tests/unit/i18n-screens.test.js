@@ -315,6 +315,14 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // the fourth is empty and a solved Mystery is a tick (the wide window's pill) in its own cell without
 // the small mark, while "not played" and "still open" are blank and not read out. The two scenarios
 // that finish the day needed Mystery finished to go on being finished days.
+// INTENDED CHANGE, 1 Dec 2026, later (a day without a Top 10 list keeps its dash; HQ). One entry was
+// replaced, "history: two weeks with gaps, yesterday open", and only that: its rows up to 11 Oct had
+// no Top 10 list, and Mystery Player was one of the four. The golden was proven to re-serialise first,
+// and each of the 101 old entries, rewritten by one rule, equals its new render byte for byte: in a
+// row up to 11 Oct with no Mystery result, the last cell is the dash and "Mystery Player not played"
+// is said again, or the dot and "still open" for the board left half way on 7 Oct (phone: 7 and 11
+// Oct; wide window: 7, 9, 10 and 11 Oct). Each of those rows' sentences, and the 8 Oct one, is then
+// the one 9368877b's golden had.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
