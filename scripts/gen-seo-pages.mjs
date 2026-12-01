@@ -4933,7 +4933,9 @@ function buildNicknamesPage() {
   .nk-row{padding:16px 18px;background:var(--card);border:1px solid var(--bd);border-radius:14px}
   .nk-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:7px}
   .nk-head b{font-size:17px;color:#fff;font-weight:800;letter-spacing:-.01em}
-  .nk-head b a{color:#fff}
+  /* A 44px tap area round the name, inside the card's own padding. */
+  .nk-head b a{position:relative;display:inline-block;color:#fff}
+  .nk-head b a::after{content:"";position:absolute;inset:calc(50% - 22px) min(0px,calc(50% - 22px))}
   .nk-head span{font:700 12px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.06em;
     color:var(--grn-soft);background:rgba(88,204,2,.12);padding:5px 8px;border-radius:6px}
   .nk-row p{margin:0;color:var(--tx2);font-size:14.5px;line-height:1.6}
@@ -5027,6 +5029,12 @@ ${t.facts.map((f) => { n += 1; const q = factQuizLink(f.t); return `<li class="f
   .ff-toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
   .ff-toc a{padding:8px 13px;border:1px solid var(--bd2);border-radius:999px;color:var(--tx2);font-size:13.5px;font-weight:700}
   .ff-toc a:hover{border-color:var(--grn);color:#fff;text-decoration:none}
+  /* Each chip is wider than half a phone, so there the words wrap inside two
+     equal columns. Under 360px a column is too narrow for that. */
+  @media(min-width:360px) and (max-width:560px){
+    .ff-toc{display:grid;grid-template-columns:1fr 1fr}
+    .ff-toc a{display:flex;align-items:center;min-height:44px;border-radius:14px;line-height:1.35;text-wrap:balance}
+  }
   .ff-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
   .ff{display:flex;gap:14px;align-items:flex-start;padding:15px 17px;background:var(--card);
     border:1px solid var(--bd);border-radius:14px}
