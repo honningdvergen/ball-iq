@@ -2369,8 +2369,6 @@ export default {
   // Ballpark as a daily, preview builds only (29 Nov 2026). Not yet read by a native reviewer.
   'home.ballpark.open': '{n} de 3 respondidos',
   'dd.hook.ballpark': 'Tres números · un intento cada uno',
-  'hi.bp': 'Ballpark: {n} de 3',
-  'hi.bpDone': 'Ballpark: hecho',
   // Ballpark: los fallos de dos veces o más con palabras (29 Nov 2026). Not yet read by a native reviewer.
   'bp.timesLow': '{x} veces por debajo',
   'bp.timesHigh': '{x} veces por encima',

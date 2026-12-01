@@ -2488,11 +2488,9 @@ export default registerEnglish({
   'dd.xpSpoken': 'Plus {n} XP.',
   'dd.keepIt': 'Keep it with a free account',
   // Ballpark as a daily, preview builds only (29 Nov 2026): Home's row in progress (and its
-  // name for a screen reader), the hook on the Today list under every finish, History's cell.
+  // name for a screen reader), the hook on the Today list under every finish.
   'home.ballpark.open': '{n} of 3 guessed',
   'dd.hook.ballpark': 'Three numbers · one guess each',
-  'hi.bp': 'Ballpark {n} of 3',
-  'hi.bpDone': 'Ballpark done',
   // Ballpark's misses of two times or more in plain words (29 Nov 2026): long on the reveal, short in the end rows; no times sign.
   'bp.timesLow': '{x} times too low',
   'bp.timesHigh': '{x} times too high',

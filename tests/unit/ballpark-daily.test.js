@@ -13,8 +13,10 @@
 //   - a day finished before (guesses only, the old save) opens finished, gets its count saved,
 //     and sends nothing: no second XP;
 //   - the XP table (10 for finishing, 10 a guess in the ballpark) and the score row's shape;
-//   - the helper: off is four dailies everywhere, on is five (the Today list's count, History's
-//     cells, Home's day line, the app's Today list and day keys);
+//   - the helper: off, nothing of it exists. On, its row is in Home's More modes and in the Today
+//     list under every finish. Since 1 Dec 2026 it is NOT one of the games a day counts, in any
+//     build (its row is not in Today; lib/todayGames.js): not Home's day line, not a column in
+//     History (Mystery Player is the fifth). A day it was finished still lights its square;
 //   - the prototype bits are gone, and their words with them.
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { readFileSync } from 'node:fs';
@@ -28,7 +30,7 @@ const { renderToStaticMarkup } = await import('react-dom/server');
 const { ballparkMoveOn, ballparkBackfill, loadBallpark, saveBallpark, ballparkToday, ballparkHistory, localDayIndex, DAY_MS } = await import('../../src/lib/ballparkSave.js');
 const { ballparkCount, ballparkDay, BALLPARK_PER_DAY } = await import('../../src/lib/ballpark.js');
 const { getBallparkXP } = await import('../../src/lib/dailyXp.js');
-const { todayCells } = await import('../../src/screens/DailyScreen.jsx');
+const { todayCells, listCols } = await import('../../src/screens/DailyScreen.jsx');
 const { DailyDone } = await import('../../src/components/DailyDone.jsx');
 const en = (await import('../../src/i18n/en.js')).default;
 const es = (await import('../../src/i18n/es.js')).default;
@@ -159,59 +161,58 @@ describe('XP and the score row', () => {
   });
 });
 
-describe('the helper: four dailies off, five on', () => {
+describe('the helper, and what it no longer changes', () => {
   const day = (over = {}) => ({
     ymd: '2026-11-29', dateLabel: 'Today', dateSub: 'Nov 29', isToday: true, isYesterday: false,
     t7Score: undefined, t7Done: false, fAttempt: false, fWon: false, fUsed: 0,
-    trAttempt: false, trWon: false, trUsed: 0, trLive: true, myAttempt: false, myWon: false, myUsed: 0, myLive: false,
-    t10Live: true, t10Done: false, t10Attempt: false, t10Score: 0, bpLive: true, bpDone: true, bpAttempt: true, bpCount: 2, ...over,
+    trAttempt: false, trWon: false, trUsed: 0, trLive: true, myAttempt: false, myWon: false, myLost: false, myUsed: 0, myLive: true,
+    t10Live: true, t10Done: false, t10Attempt: false, t10Score: 0, ...over,
   });
-  const games = (keys) => keys.map((key) => ({ key, done: key === 'ballpark', started: false, onTap: () => key }));
-  it("History's cells: four with the switch off, Ballpark's count as a fifth with it on", () => {
-    expect(todayCells(day(), games(['footle', 'daily7', 'trail', 'top10'])).map((c) => c.key)).toEqual(['footle', 'daily7', 'trail', 'top10']);
-    S.live = true;
-    const cells = todayCells(day(), games(['footle', 'daily7', 'trail', 'top10', 'ballpark']));
-    expect(cells.map((c) => c.key)).toEqual(['footle', 'daily7', 'trail', 'top10', 'ballpark']);
-    expect(cells[4]).toMatchObject({ state: 'win', score: [2, 3], aria: 'Ballpark 2 of 3', play: null });
-    // Finished before the count was saved: a tick. Not played today: its play button.
-    expect(todayCells(day({ bpCount: null }), games(['ballpark']))[4]).toMatchObject({ state: 'win', score: null, aria: 'Ballpark done' });
-    const open = todayCells(day({ bpDone: false, bpAttempt: false, bpCount: null }), [{ key: 'ballpark', done: false, started: false, onTap: () => 'bp' }]);
-    expect(open[4]).toMatchObject({ state: 'play' });
-    expect(open[4].play()).toBe('bp');
-  });
-  it('History has a fifth column only on the helper, and the phone list makes room for it', () => {
+  const games = (keys) => keys.map((key) => ({ key, done: false, started: false, onTap: () => key }));
+  it("History's columns and cells are the same five with the switch off and on: Ballpark has none", () => {
+    const five = ['footle', 'daily7', 'trail', 'top10', 'mystery'];
+    for (const on of [false, true]) {
+      S.live = on;
+      expect(todayCells(day(), games([...five, 'ballpark'])).map((c) => c.key), String(on)).toEqual(five);
+      expect(listCols([...five, 'ballpark'], [day()]).map((c) => c.key), String(on)).toEqual(five);
+    }
     const src = code('src/screens/DailyScreen.jsx');
-    expect(src).toContain('...(BALLPARK_LIVE ? [{ key: "ballpark", label: "BALLPARK", theme: ballparkTheme() }] : []),');
-    // Five heads (six things in the row) make the five-column grid; the four's markup is untouched.
-    const css = read('src/screens/history.css');
-    expect(css).toContain('.hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-row,.hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-heads{grid-template-columns:minmax(0,1fr) repeat(5,var(--hs-col));}');
+    expect(src).not.toMatch(/ballparkTheme|bpLive|"ballpark"/);
+    // Its finished days still light their squares, as they count for the streak.
+    expect(src).toContain('const bpAttempt = ballparkDays.get(ymd)?.status === "done";');
+  });
+  it('five columns have a grid of their own, set by a class and not by :has() (an older WebView does not know it)', () => {
+    const css = read('src/screens/history.css').replace(/\/\*[\s\S]*?\*\//g, '');
+    expect(css).toContain('.hs .hs-list.is-five .hs-row,.hs .hs-list.is-five .hs-heads{grid-template-columns:minmax(0,1fr) repeat(5,var(--hs-col));}');
+    expect(css).not.toContain('.hs-list:has(');
   });
   it('beside five columns a day\'s name gives way: older days to their date under 390, yesterday too under 360', () => {
     // 29 Nov 2026: "Yesterday" was cut to "Yesterc" at 320 with five columns (HQ, WebKit).
     const src = code('src/screens/DailyScreen.jsx');
     expect(src).toContain('if (five && m.isYesterday) {');
     expect(src).toContain('<span className="hs-day"><span className="hs-yday">{m.dateLabel}</span><span className="hs-yday-date">{m.dateSub}</span></span>');
-    expect(src.match(/five=\{cols\.length > 4\}/g)).toHaveLength(2);
+    expect(src.match(/five=\{five\}/g)).toHaveLength(2);
+    expect(src).toContain('const five = cols.length > 4;');
     const css = read('src/screens/history.css').replace(/\/\*[\s\S]*?\*\//g, '');
-    const five = '.hs .hs-list:has(> .hs-heads > :nth-child(6))';
+    const five = '.hs .hs-list.is-five';
     expect(css).toContain('.hs .hs-yday-date{display:none;}');
     expect(css).toContain(`@media (max-width: 389px){\n  ${five} .hs-day span:first-child:not(:only-child):not(.hs-yday){display:none;}\n}`);
     expect(css).toContain(`@media (max-width: 359px){\n  ${five} .hs-day .hs-yday{display:none;}\n  ${five} .hs-day .hs-yday-date{display:block;}\n}`);
     // Under 330 a date alone needs more than the 52 left: set closer, reaching 12 into the first column.
     expect(css).toContain(`@media (max-width: 329px){\n  ${five} .hs-day{margin-right:-12px;letter-spacing:-0.04em;}\n}`);
   });
-  it("the Today list under every daily's finish: 'Ballpark · Three numbers · Play', and the day counts five", () => {
+  it("the Today list under every daily's finish: 'Ballpark · Three numbers · Play', and the day counts today's five", () => {
     const html = renderToStaticMarkup(React.createElement(DailyDone, {
       game: 'footle', edition: 210, won: true, bucket: 3, layout: 'one', xpTotal: 500,
       card: { title: 'Footle', score: 3, outOf: 6, verdict: 'Nice', xp: 40 },
-      day: { keys: ['footle', 'daily7', 'trail', 'top10', 'ballpark'] },
+      day: { keys: ['footle', 'daily7', 'trail', 'top10', 'mystery'] },
       nextUp: [
         { key: 'daily7', name: "Today's Daily 7", short: 'Daily 7', onTap: () => {} },
         { key: 'ballpark', name: "Today's Ballpark", short: 'Ballpark', accent: '#56DCC8', rgb: '86,220,200', onTap: () => {} },
       ],
     }));
     const t = text(html);
-    expect(t).toContain('Today 3 of 5');
+    expect(t).toContain('Today 4 of 5'); // the Daily 7 is open; Ballpark is offered and not counted
     expect(t).toContain('Ballpark Three numbers Play');
     expect(html).toContain('--dd-rgb:86,220,200;--dd-c:#56DCC8');
     expect(html).toContain('lucide-target');
@@ -282,9 +283,10 @@ describe('the end of a day and its words', () => {
     expect(en['home.ballpark.sub']).toBe('Three numbers · one guess each');
     expect(en['home.ballpark.open']).toBe('{n} of 3 guessed');
     expect(en['dd.hook.ballpark']).toBe('Three numbers · one guess each');
-    expect(en['hi.bp']).toBe('Ballpark {n} of 3');
     for (const k of ['home.ballpark.sub', 'home.ballpark.open']) expect(enHome[k], k).toBe(en[k]);
-    for (const k of ['home.ballpark.open', 'dd.hook.ballpark', 'hi.bp', 'hi.bpDone']) expect(es[k], k).toBeTruthy();
+    for (const k of ['home.ballpark.open', 'dd.hook.ballpark']) expect(es[k], k).toBeTruthy();
+    // 1 Dec 2026: History has no Ballpark column, so the two sentences it read out are gone.
+    for (const k of ['hi.bp', 'hi.bpDone']) { expect(k in en, k).toBe(false); expect(k in es, k).toBe(false); }
     // 29 Nov 2026: the row's own spoken name went (WCAG 2.5.3, HomeScreen.jsx): its printed words name it.
     for (const k of ['home.ballpark.ariaOpen']) { expect(k in en, k).toBe(false); expect(k in es, k).toBe(false); }
     const esSrc = read('src/i18n/es.js');

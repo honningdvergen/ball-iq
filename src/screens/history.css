@@ -6,10 +6,10 @@
    (ball-iq-audit/2026-11-24/finish/history-6-compare.png, the right phone): "Yes, build it".
    Top to bottom: "History" with the countdown as its one grey line and the gear tile on the same
    row; the streak card; the label "RECENT DAYS" alone on its line; and ONE card for all days. That
-   card's first row heads the four columns with the four games' own icons, a day is one line, and
+   card's first row heads the columns with the games' own icons, a day is one line, and
    Today is always the first day, its round play buttons the one loud thing on the screen. A game
    you solve or do not is a green tick or a red cross; a game with a score is the score in white.
-   The four game colours are on the head tiles and the play buttons only. No day-complete card.
+   The game colours are on the head tiles and the play buttons only. No day-complete card.
 
    The kit is the one Home, the Multiplayer tab and the Profile are built on, and its classes are
    REUSED, not copied: a plain filled card is .gp-list, a row with a well is Home's
@@ -105,12 +105,10 @@
 .hs .hs-c > b{font-size:16px;line-height:1;font-weight:700;font-variant-numeric:tabular-nums;color:var(--t1);-webkit-text-fill-color:var(--t1);}
 .hs .hs-c > i{font-style:normal;font-size:11px;line-height:1;font-weight:600;font-variant-numeric:tabular-nums;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 /* Solved: the green tick. Not solved: the red cross. Started and never finished: a small grey
-   dot. Not played: a short grey dash. (Mystery Player's small mark, before its tick, is its own
-   violet: a result from before Top 10 took that column.) */
-.hs .hs-c > svg,.hs .hs-c > u,.hs .hs-c > s,.hs .hs-c > .hs-tile,.hs .hs-c > .hs-of{align-self:center;}
+   dot. Not played: a short grey dash. Not a game that day: nothing. */
+.hs .hs-c > svg,.hs .hs-c > u,.hs .hs-c > s,.hs .hs-c > .hs-tile{align-self:center;}
 .hs .hs-c .hs-ok{color:var(--accent);}
 .hs .hs-c .hs-x{color:#FF6B6B;}
-.hs .hs-c .hs-of{display:grid;margin-right:2px;}
 .hs .hs-c u{width:4px;height:4px;border-radius:50%;background:var(--t3);text-decoration:none;}
 .hs .hs-c s{width:12px;height:2px;border-radius:1px;background:#2E3340;text-decoration:none;}
 /* A phone whose own dates are long (.is-long, DailyScreen.jsx: a Norwegian one writes
@@ -134,33 +132,43 @@
 .hs .hs-gap{position:relative;display:grid;place-items:center;height:34px;font-size:11px;line-height:1;font-weight:500;font-variant-numeric:tabular-nums;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 .hs .hs-gap.hs-first{height:48px;font-size:13.5px;text-align:center;}
 
-/* FIVE COLUMNS, in a preview build with Ballpark as the fifth daily (29 Nov 2026, DailyScreen.jsx
-   modeCols). Told apart by the heads row holding six things (the day's blank and five tiles), so the
-   markup of the four is untouched. The same room is shared five ways, never under the 44 a thumb
-   needs: at 393 each is 46.4, and from 375 down 44, which leaves the day's name less room than
-   the four do. */
-.hs .hs-list:has(> .hs-heads > :nth-child(6)){--hs-col:clamp(44px,calc((min(100vw,420px) - 161px) / 5),var(--hs-colmax));}
-.hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-row,.hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-heads{grid-template-columns:minmax(0,1fr) repeat(5,var(--hs-col));}
-/* The day's name beside five (29 Nov 2026): about 97 at 393, 83 at 375, 68 at 360 and 52 at 320,
-   where "Wed 13 May" needs 96.5 and "Yesterday" about 75. Under 390 every older day is its date
-   alone, as a long locale's are (.is-long above): one way down the whole list. Under 360
-   yesterday's row shows its short date too (DayName, DailyScreen.jsx, gives it the date as a
-   second part only when there are five columns); "Today" fits and stays. The row's spoken name
-   (rowAria) keeps the full words. With four columns none of this matches. */
+/* FIVE COLUMNS: Mystery Player after Top 10 (1 Dec 2026, DailyScreen.jsx listCols; Alex, 30 Nov:
+   "Small step first"). The layout was built on 29 Nov for a preview build, with Ballpark as the
+   fifth. .is-five is the screen's own class: it was the list's heads row holding six things, read
+   with :has(), which an older phone's WebView does not know. The same room is shared five ways,
+   never under the 44 a thumb needs: 45 each at 393, as drawn, 44.4 at 390, and 44 under that. */
+.hs .hs-list.is-five{--hs-col:clamp(44px,calc((min(100vw,420px) - 168px) / 5),var(--hs-colmax));}
+.hs .hs-list.is-five .hs-row,.hs .hs-list.is-five .hs-heads{grid-template-columns:minmax(0,1fr) repeat(5,var(--hs-col));}
+/* The day's name beside five: 96 from 390 up, 83 at 375, 68 at 360 and 44 at 320, where "Wed 13 May"
+   needs 96.5 and "Yesterday" about 75. Under 390 every older day is its date alone, as a long
+   locale's are (.is-long above): one way down the whole list. Under 360 yesterday's row shows its
+   short date too (DayName, DailyScreen.jsx, gives it the date as a second part only when there are
+   five columns); "Today" fits and stays. The row's spoken name (rowAria) keeps the full words. With
+   four columns none of this matches. */
 .hs .hs-yday-date{display:none;}
 @media (max-width: 389px){
-  .hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-day span:first-child:not(:only-child):not(.hs-yday){display:none;}
+  .hs .hs-list.is-five .hs-day span:first-child:not(:only-child):not(.hs-yday){display:none;}
 }
 @media (max-width: 359px){
-  .hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-day .hs-yday{display:none;}
-  .hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-day .hs-yday-date{display:block;}
+  .hs .hs-list.is-five .hs-day .hs-yday{display:none;}
+  .hs .hs-list.is-five .hs-day .hs-yday-date{display:block;}
 }
-/* Under 330 even a date alone is wider than the 52 left (up to 58.4: "10 sept", measured in WebKit
-   at 16/500 set a hair closer), so there the name is set closer still and reaches 12 into the first
-   column, not 8: 56 of room for at most 55. The first column's tick stays 4 clear of it, the type
-   keeps its 16 and the columns their 44. */
+/* Under 330 even a date alone is wider than its place (up to 58.4: "10 sept", measured in WebKit at
+   16/500 set a hair closer), so there the name is set closer still and reaches 12 into the first
+   column, not 8. The type keeps its 16 and the columns their 44. */
 @media (max-width: 329px){
-  .hs .hs-list:has(> .hs-heads > :nth-child(6)) .hs-day{margin-right:-12px;letter-spacing:-0.04em;}
+  .hs .hs-list.is-five .hs-day{margin-right:-12px;letter-spacing:-0.04em;}
+}
+/* A NAME NEVER ALMOST TOUCHES ITS FIRST MARK (1 Dec 2026). Alex, of another list: "look how close
+   that checkmark is". With five columns the longest date ended 5 from its tick at 320, "Today" 4
+   from its play button there, "Yesterday" 7 from its tick at 360, and the longest date 9 at 393.
+   At 393 the drawn 45 (it was 46.4) makes it 14. Under 370 the five columns stand 8 further right,
+   in room that was empty: the last mark is centred in its 44 with the card's padding beside it, and
+   Today's last play button still keeps 8 to the card's edge at 320 and 12 at 360. Measured over
+   every date of a year, with "Yesterday", "Today" and "Ayer": 12 or more at every width from 320.
+   The cells move, not the row, so the hairlines keep the card's padding on both sides. */
+@media (max-width: 369px){
+  .hs .hs-list.is-five .hs-c,.hs .hs-list.is-five .hs-play{position:relative;left:8px;}
 }
 
 /* The smallest phones (under 360 wide): the page's gutter is 16 where it is 20, a card's side

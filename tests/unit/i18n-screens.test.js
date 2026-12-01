@@ -304,6 +304,17 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // dumped with a temporary copy of this test; 94 of 101 entries were byte-identical, and for each of
 // the seven a script (ball-iq-audit/2026-11-28/xp-card/built/how/golden.py) deleted exactly that save
 // row or that XP line from the old entry and asserted the result equals the new entry byte for byte.
+// INTENDED CHANGE, 1 Dec 2026 (History's fifth column, Mystery Player; Alex, 30 Nov: "Small step
+// first"). Six entries were replaced, and only those: the six "history: ..." entries. The golden was
+// proven to re-serialise first, and each of the 101 old entries, rewritten by one rule, equals its
+// new render byte for byte. The rule: the list is "is-five"; a head tile (and the wide window's
+// "MYSTERY") follows Top 10's; Today ends in Mystery's play button, or its result in the two states
+// whose scenarios now finish it (solved, and given up), whose square names it and whose wide window
+// counts one more solved where it was solved; Yesterday carries its date as a second part; every past
+// row ends in a fifth, empty cell; and on a day before Top 10, where the fourth cell was Mystery's,
+// the fourth is empty and a solved Mystery is a tick (the wide window's pill) in its own cell without
+// the small mark, while "not played" and "still open" are blank and not read out. The two scenarios
+// that finish the day needed Mystery finished to go on being finished days.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
@@ -516,7 +527,7 @@ describe('Spanish (biq_lang=es)', () => {
     // line (the weekday and the date as two words of one label), the games head their columns as
     // images with their names, a score is the number and its small "/7", and the dates of a run of
     // days off are words only a screen reader gets.
-    for (const s of ['aria-label="Notificaciones, 2 nuevas"', 'aria-label="Ajustes"', '<span class="hs-day"><span>dom</span><span>18 oct</span></span>', '<span class="hs-day"><span>Ayer</span></span>', 'role="img" aria-label="Transfer Trail"', '<b>5</b><i>/7</i>', '<span class="sr-only">15 oct – 16 oct: </span>2 días libres<']) expect(h, s).toContain(s);
+    for (const s of ['aria-label="Notificaciones, 2 nuevas"', 'aria-label="Ajustes"', '<span class="hs-day"><span>dom</span><span>18 oct</span></span>', '<span class="hs-day"><span class="hs-yday">Ayer</span><span class="hs-yday-date">19 oct</span></span>', 'role="img" aria-label="Transfer Trail"', '<b>5</b><i>/7</i>', '<span class="sr-only">15 oct – 16 oct: </span>2 días libres<']) expect(h, s).toContain(s);
     const swept = unq(now['history: all done today, yesterday open, streak broke']);
     expect(swept).toContain('>Se rompió tu racha de 9 días<');
     // No day-complete card on a phone, in Spanish either: the wide window keeps its own.

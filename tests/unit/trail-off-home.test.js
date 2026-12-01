@@ -70,7 +70,9 @@ describe('lib/trail.js is off Home\'s eager path', () => {
     for (const f of HOME_PATH) {
       const imports = staticImports(resolve(SRC, f)).map(rel);
       for (const h of HEAVY) expect(imports, `${f} imports ${h} statically`).not.toContain(h);
-      expect(imports, `${f} reads the Trail's day from lib/trailDay.js`).toContain('lib/trailDay.js');
+      // 1 Dec 2026: the Daily tab asks which games a day has (lib/todayGames.js, which reads
+      // lib/trailDay.js), so it no longer imports the Trail's day itself.
+      expect(imports.includes('lib/trailDay.js') || imports.includes('lib/todayGames.js'), `${f} reads the Trail's day from lib/trailDay.js, or through lib/todayGames.js`).toBe(true);
     }
   });
 

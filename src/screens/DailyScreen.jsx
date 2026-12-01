@@ -1,22 +1,20 @@
 import React, { useState, useEffect, useMemo, useCallback, useRef } from "react";
-import { ClipboardList, Route, UserRoundSearch, ListOrdered, Flame, X, Play, Check, HeartCrack, Shield, Bell, Settings, Target } from "lucide-react";
+import { ClipboardList, Route, UserRoundSearch, ListOrdered, Flame, X, Play, Check, HeartCrack, Shield, Bell, Settings } from "lucide-react";
 import { Confetti } from "../components/Confetti.jsx";
 import { haptic } from "../lib/feedback.js";
 import { dateToYMD, msToNextLocalMidnight } from '../lib/date.js';
 import { localDayNow } from "../lib/streak.js";
 import { countdownText } from '../i18n/names.js';
 import { footleAnswerFor } from "../lib/wordle.js";
-// lib/trailDay.js, never lib/trail.js: that one is every Trail career (Home's eager budget).
-import { hasTrailOn } from "../lib/trailDay.js";
-import { answerIdForDay, mysteryDayIndex, MYSTERY_ENABLED } from "../lib/mysteryPlayer.js";
-import MYSTERY_SCHEDULE from "../data/mysterySchedule.json";
-import { isTop10Live } from "../lib/top10.js";
+// Which games a day has, from the one place Home, the finish panel and the widget ask too.
+import { gamesOn, mysteryFinished, mysteryPhoneDay, mysteryWasDaily } from "../lib/todayGames.js";
 import { FOOTLE_SHORT } from "../lib/modeCopy.js";
 import { MODE_ACCENT, MODE_RGB } from '../lib/accents.js';
-// Ballpark, a fifth column in a preview build only (BALLPARK_LIVE): its days
-// read from its save, without its question bank.
+// Ballpark, in a preview build only (BALLPARK_LIVE): a day it was finished
+// lights its square, as it counts for the streak. It has no column (1 Dec 2026:
+// Mystery Player is the fifth; Ballpark was, from 29 Nov).
 import { BALLPARK_LIVE } from "../lib/ballparkPreview.js";
-import { ballparkHistory, BALLPARK_ANCHOR_DAY, BALLPARK_ACCENT, BALLPARK_RGB } from "../lib/ballparkSave.js";
+import { ballparkHistory } from "../lib/ballparkSave.js";
 import { t, useT, useLang, isLangLoaded, fmtLocale, fmtFixed } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { rich } from "../i18n/rich.jsx";
@@ -54,47 +52,21 @@ function tacticsPbDistance(unbeaten, bestUnbeaten) {
   return `${bestUnbeaten - unbeaten} to your best`;
 }
 
-// Was there a Trail / Mystery puzzle on this day at all? Both modes launched
-// AFTER Footle and the Daily 7, so a naive column would print "—" (which reads
-// as "you missed it") for days when the mode did not exist yet. Both answer
-// look-ups already return null outside their schedule, so they are the honest
-// gate — a blank cell, not a dash. Module scope so the memos below don't
-// re-run on every render.
+// WHICH GAMES A DAY HAD is lib/todayGames.js's gamesOn(day), today and for
+// every past row: a cell for a game that did not exist that day is blank, not
+// the dash that reads as "you missed it". It is asked with the day's local
+// noon, the safe input for anything date-shaped.
 //
-// ⚠️ noon() is now REDUNDANT for Mystery and kept for the Trail. It existed
-// because mysteryDayIndex floored a UTC millisecond count, so local midnight in
-// a UTC+ zone landed on the previous UTC day and the first Mystery rendered as
-// "not available". mysteryDayIndex now reads the LOCAL calendar date, so noon
-// and midnight of the same local day give the same index. Left in place rather
-// than unpicked from the call sites: it is a no-op for Mystery and still the
-// safe input for anything date-shaped.
-function trailLiveOn(d) {
-  try { return hasTrailOn(d); } catch { return false; }
-}
-function mysteryLiveOn(d) {
-  if (!MYSTERY_ENABLED) return false;
-  try { return !!answerIdForDay(MYSTERY_SCHEDULE, mysteryDayIndex(d)); } catch { return false; }
-}
-// THE FOURTH DAILY CHANGES BY DAY. Top 10 took Mystery Player's place (Alex,
-// 9 Oct 2026). On a day Top 10 has a list it is the fourth game here and
-// Mystery is a side mode; on every day before that, Mystery was. Each row
-// therefore asks this about ITS OWN day, so a week-old row still shows the
-// Mystery result the player earned, under the column Top 10 now heads.
-function top10LiveOn(d) {
-  try { return isTop10Live(d); } catch { return false; }
-}
-// Ballpark had numbers from its first day on (lib/ballparkSave.js), in a
-// preview build only. `d` is a local noon, as for the others.
-function BALLPARK_LIVEOn(d) {
-  if (!BALLPARK_LIVE) return false;
-  return Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 86400000) >= BALLPARK_ANCHOR_DAY;
-}
+// MYSTERY PLAYER HAS A COLUMN OF ITS OWN (1 Dec 2026), after Top 10. From 9 Oct
+// the fourth column was "whichever game was the fourth daily that day", so an
+// old Mystery result stood under Top 10's head with a small mark to say so.
+// Now each game is under its own head on every day, and the mark is gone.
 function noon(t) {
   const d = new Date(t);
   return new Date(d.getFullYear(), d.getMonth(), d.getDate(), 12, 0, 0, 0);
 }
 
-// Footle's mark is a lettermark, the other three are lucide glyphs painted with
+// Footle's mark is a lettermark, the others are lucide glyphs painted with
 // currentColor — so the caller sets colour on the wrapper, not here.
 function ModeGlyph({ mode, size = 22 }) {
   if (mode === "footle") {
@@ -103,7 +75,6 @@ function ModeGlyph({ mode, size = 22 }) {
   if (mode === "daily7") return <ClipboardList size={size} strokeWidth={2} />;
   if (mode === "trail") return <Route size={size} strokeWidth={2} />;
   if (mode === "top10") return <ListOrdered size={size} strokeWidth={2} />;
-  if (mode === "ballpark") return <Target size={size} strokeWidth={2} />;
   // ⚠️ Must match Home's More Modes grid. `Search` was both this glyph AND
   // the icon inside Mystery's own search field, so the mode was identified
   // by the same mark as one of its controls.
@@ -123,12 +94,9 @@ const COL_W = 54;
 
 // A game's colour for the kit's wells, pills and play buttons (app.css reads
 // --mode and --mode-rgb on a row; history.css on a play button).
-// Ballpark's colour is its own (lib/ballparkSave.js), not in lib/accents.js.
-const modeVars = (key) => (key === "ballpark"
-  ? { "--mode": BALLPARK_ACCENT, "--mode-rgb": BALLPARK_RGB }
-  : { "--mode": MODE_ACCENT[key], "--mode-rgb": MODE_RGB[key] });
+const modeVars = (key) => ({ "--mode": MODE_ACCENT[key], "--mode-rgb": MODE_RGB[key] });
 
-const MODE_LABEL = { footle: "Footle", daily7: "Daily 7", trail: "Transfer Trail", mystery: "Mystery Player", top10: "Top 10", ballpark: "Ballpark" };
+const MODE_LABEL = { footle: "Footle", daily7: "Daily 7", trail: "Transfer Trail", mystery: "Mystery Player", top10: "Top 10" };
 
 // Local yesterday, at NOON — the same guard the availability checks use, so a
 // UTC-offset device cannot land on the wrong side of a date boundary.
@@ -138,19 +106,15 @@ function yesterday() {
 }
 
 // One Recent-days cell. Five states, not two — a mode that did not EXIST that
-// day must not render the same "—" as a day the user skipped, and Mystery has
-// no lose state so an abandoned board is "open", never a red ✗.
-//
-// `glyph` names the game when the cell is NOT the game its column is headed by:
-// a Mystery result from before Top 10 took the fourth column. Without the mark
-// a violet "4" under "TOP 10" reads as a Top 10 score.
-function ScoreCell({ state, text, theme, w = COL_W, glyph = null }) {
+// day must not render the same "—" as a day the user skipped, and a board left
+// half way is "open", never a red ✗.
+function ScoreCell({ state, text, theme, w = COL_W }) {
   const base = { width: w, display: "inline-flex", justifyContent: "center", flexShrink: 0 };
   if (state === "off") return <span style={base} aria-hidden="true" />;
   return (
     <span style={base} aria-hidden="true">
       {state === "win"
-        ? <span style={{ display: "inline-flex", alignItems: "center", gap: 3, padding: "3px 8px", borderRadius: 999, background: theme.chipBg, fontFamily: MONO, fontSize: 11.5, fontWeight: 800, color: theme.fg, fontVariantNumeric: "tabular-nums" }}>{glyph ? <ModeGlyph mode={glyph} size={11} /> : null}{text}</span>
+        ? <span style={{ display: "inline-flex", alignItems: "center", gap: 3, padding: "3px 8px", borderRadius: 999, background: theme.chipBg, fontFamily: MONO, fontSize: 11.5, fontWeight: 800, color: theme.fg, fontVariantNumeric: "tabular-nums" }}>{text}</span>
         : state === "miss"
         ? <span style={{ display: "inline-flex", color: "#FF6B6B" }} aria-label={t("gc.missed")}><X size={14} strokeWidth={2.6} /></span>
         : state === "open"
@@ -220,9 +184,8 @@ export function cellMark(c) {
 // the one loud thing in the list. On Yesterday (`bare`) it is the arrow alone,
 // so a player who skipped both days sees one row of buttons, not two. Either
 // way the button is the whole column wide and 48 of the row's 52 high, more
-// than the 44 a thumb needs; the well is 36 to the eye. `glyph` is Mystery
-// Player's small mark, on a result from before Top 10 took the fourth column.
-function DayCell({ c, glyph = null, onTap = null, bare = false, label = "" }) {
+// than the 44 a thumb needs; the well is 36 to the eye.
+function DayCell({ c, onTap = null, bare = false, label = "" }) {
   if (onTap) {
     return (
       <button type="button" className={bare ? "hs-play is-bare" : "hs-play"} style={modeVars(c.key)} onClick={onTap} aria-label={label} title={label}>
@@ -233,7 +196,7 @@ function DayCell({ c, glyph = null, onTap = null, bare = false, label = "" }) {
   const mark = cellMark(c);
   return (
     <span className="hs-c" aria-hidden="true">
-      {mark === "tick" ? <>{glyph ? <span className="hs-of" style={{ color: c.theme.fg }}><ModeGlyph mode={glyph} size={13} /></span> : null}<Check className="hs-ok" size={18} strokeWidth={2.8} /></>
+      {mark === "tick" ? <Check className="hs-ok" size={18} strokeWidth={2.8} />
         : mark === "score" ? <><b>{c.score[0]}</b><i>/{c.score[1]}</i></>
         : mark === "cross" ? <X className="hs-x" size={16} strokeWidth={2.6} />
         : mark === "dot" ? <u />
@@ -268,11 +231,12 @@ function HeadTile({ mode }) {
 export function dayLabel(m) {
   return m.isToday || m.isYesterday ? [m.dateLabel] : [m.dateLabel, m.dateSub];
 }
-// FIVE COLUMNS (a preview build, Ballpark the fifth; 29 Nov 2026): the name has
-// less room, and under 360 wide "Yesterday" does not fit either. There it shows
-// its short date like the older days (history.css), so with five columns its
-// name carries the date as a second part, hidden until then. Four columns
-// render exactly as before: `five` is false and nothing here changes.
+// FIVE COLUMNS (built 29 Nov 2026 with Ballpark as a preview build's fifth;
+// every build's since 1 Dec, Mystery Player the fifth): the name has less room,
+// and under 360 wide "Yesterday" does not fit either. There it shows its short
+// date like the older days (history.css), so with five columns its name
+// carries the date as a second part, hidden until then. Four columns render
+// exactly as before: `five` is false and nothing here changes.
 function DayName({ m, five = false }) {
   if (five && m.isYesterday) {
     return <span className="hs-day"><span className="hs-yday">{m.dateLabel}</span><span className="hs-yday-date">{m.dateSub}</span></span>;
@@ -349,31 +313,25 @@ const MODE_THEME = {
   },
 };
 
-// Ballpark's, in the same shape, built only when a preview build asks for it.
-const ballparkTheme = () => ({
-  fg: BALLPARK_ACCENT, head: BALLPARK_ACCENT,
-  card: `linear-gradient(120deg,rgba(${BALLPARK_RGB},0.13),rgba(${BALLPARK_RGB},0.03) 55%,var(--s1))`,
-  bd: `1px solid rgba(${BALLPARK_RGB},0.24)`,
-  iconBg: `rgba(${BALLPARK_RGB},0.15)`, iconBd: `1px solid rgba(${BALLPARK_RGB},0.32)`,
-  btnBg: `rgba(${BALLPARK_RGB},0.16)`, btnBd: `1px solid rgba(${BALLPARK_RGB},0.44)`,
-  chipBg: `rgba(${BALLPARK_RGB},0.11)`, resBd: `1.5px solid rgba(${BALLPARK_RGB},0.5)`,
-});
-
-// Recent-days columns, left to right. Same order as the Today cards. The
-// fourth is headed by whichever game is the fourth daily TODAY. In a preview
-// build Ballpark is a fifth (29 Nov 2026, BALLPARK_LIVE), last as it is last
-// in Home's count.
-const modeCols = (top10Today) => [
+// Recent-days columns, left to right: the five games in the order Home lists
+// them (gamesOn). Every game is under its own head, whatever else a day had.
+const MODE_COLS = [
   { key: "footle", label: "FOOTLE", theme: MODE_THEME.footle },
   { key: "daily7", label: "DAILY 7", theme: MODE_THEME.daily7 },
   { key: "trail", label: "TRAIL", theme: MODE_THEME.trail },
-  top10Today
-    ? { key: "top10", label: "TOP 10", theme: MODE_THEME.top10 }
-    : { key: "mystery", label: "MYSTERY", theme: MODE_THEME.mystery },
-  ...(BALLPARK_LIVE ? [{ key: "ballpark", label: "BALLPARK", theme: ballparkTheme() }] : []),
+  { key: "top10", label: "TOP 10", theme: MODE_THEME.top10 },
+  { key: "mystery", label: "MYSTERY", theme: MODE_THEME.mystery },
 ];
+// Top 10 and Mystery Player have a column when today has the game, or any day
+// in the list shows something for it. So a list with no Mystery in it (no
+// puzzle, no results) is the four columns it was, and the same for Top 10.
+export function listCols(todayKeys, days) {
+  const used = new Set(todayKeys || []);
+  for (const m of days || []) for (const c of rowCells(m)) if (c.state !== "off") used.add(c.key);
+  return MODE_COLS.filter((c) => (c.key !== "top10" && c.key !== "mystery") || used.has(c.key));
+}
 
-// A matchday row → its four cells, plus the sentence a screen reader gets.
+// A matchday row → its five cells, plus the sentence a screen reader gets.
 // Derived in one place so the mobile table and the desktop table can never
 // disagree about what a given day means.
 // A run of days with nothing played folds into ONE quiet line (2026-10-08).
@@ -392,7 +350,7 @@ function foldUnplayed(days) {
   }
   return out;
 }
-function rowCells(m) {
+export function rowCells(m) {
   // The screen readers' sentence per cell; {g} is the game's (product) name.
   const solved = (g, n) => t("hi.solvedIn", { g, n });
   const notSolved = (g) => t("hi.notSolved", { g });
@@ -409,23 +367,20 @@ function rowCells(m) {
     { key: "trail", theme: MODE_THEME.trail, text: String(m.trUsed),
       state: !m.trLive ? "off" : m.trWon ? "win" : m.trAttempt ? "miss" : "none",
       aria: !m.trLive ? "" : m.trWon ? solved("Transfer Trail", m.trUsed) : m.trAttempt ? notSolved("Transfer Trail") : notPlayed("Transfer Trail") },
-    // The fourth game is the one that was the fourth daily on THIS row's day.
     // A finished Top 10 is a score like Daily 7's, never a miss: running out
     // of lives at six found is still six found.
-    m.t10Live
-      ? { key: "top10", theme: MODE_THEME.top10, text: `${m.t10Score}/10`, score: [m.t10Score, 10],
-          state: m.t10Done ? "win" : m.t10Attempt ? "open" : "none",
-          aria: m.t10Done ? t("hi.t10", { n: m.t10Score }) : m.t10Attempt ? t("hi.open", { g: "Top 10" }) : notPlayed("Top 10") }
-      // Mystery cannot be lost, so an unfinished board is "open", never a miss.
-      : { key: "mystery", theme: MODE_THEME.mystery, text: String(m.myUsed),
-          state: !m.myLive ? "off" : m.myWon ? "win" : m.myAttempt ? "open" : "none",
-          aria: !m.myLive ? "" : m.myWon ? solved("Mystery Player", m.myUsed) : m.myAttempt ? t("hi.open", { g: "Mystery Player" }) : notPlayed("Mystery Player") },
-    // Ballpark, a preview build's fifth: its count like Top 10's score ("2/3"),
-    // never a miss. A day finished before the count was saved is a tick until
-    // it is opened again (lib/ballparkSave.js).
-    ...(BALLPARK_LIVE ? [{ key: "ballpark", theme: ballparkTheme(), text: m.bpCount == null ? "" : `${m.bpCount}/3`, score: m.bpCount == null ? null : [m.bpCount, 3],
-      state: !m.bpLive ? "off" : m.bpDone ? "win" : m.bpAttempt ? "open" : "none",
-      aria: !m.bpLive ? "" : m.bpDone ? (m.bpCount == null ? t("hi.bpDone") : t("hi.bp", { n: m.bpCount })) : m.bpAttempt ? t("hi.open", { g: "Ballpark" }) : notPlayed("Ballpark") }] : []),
+    { key: "top10", theme: MODE_THEME.top10, text: `${m.t10Score}/10`, score: [m.t10Score, 10],
+      state: !m.t10Live ? "off" : m.t10Done ? "win" : m.t10Attempt ? "open" : "none",
+      aria: !m.t10Live ? "" : m.t10Done ? t("hi.t10", { n: m.t10Score }) : m.t10Attempt ? t("hi.open", { g: "Top 10" }) : notPlayed("Top 10") },
+    // Mystery Player: solved, or given up (finished and not solved, the cross,
+    // as a lost Footle). A FINISHED board shows on any day it was played, also
+    // as a side game. `myLive` is "was one of this player's daily games that
+    // day" (matchdays, below): where it was not, an empty day and a board left
+    // half way are both blank, so a day finished four of four never looks as
+    // if a game was missed or left open.
+    { key: "mystery", theme: MODE_THEME.mystery, text: String(m.myUsed),
+      state: m.myWon ? "win" : m.myLost ? "miss" : !m.myLive ? "off" : m.myAttempt ? "open" : "none",
+      aria: m.myWon ? solved("Mystery Player", m.myUsed) : m.myLost ? notSolved("Mystery Player") : !m.myLive ? "" : m.myAttempt ? t("hi.open", { g: "Mystery Player" }) : notPlayed("Mystery Player") },
   ];
 }
 // Which screen a given column replays into. Daily 7 keeps its own launcher
@@ -450,8 +405,8 @@ function rowAria(m) {
 //   - a game NOT finished, started or not, is its play button (`play`, with
 //     `started` for the words a screen reader gets).
 //   - a game with NO ANSWER today is empty ("off"), as in any other row.
-// `games` is todayModes: the list, the gates and the onTap Home's own rows are
-// built from, so this row cannot offer a game that is not live today. A game
+// `games` is todayModes: gamesOn's list, the one Home's own rows are built
+// from, so this row cannot offer a game that is not live today. A game
 // finished with no result on this row (a Daily 7 saved without its score)
 // prints nothing: an empty cell is true, a made-up figure is not.
 export function todayCells(m, games) {
@@ -530,7 +485,7 @@ function yesterdayOpen(matchdays, today, playArchive, playDailyForDate) {
 // THE WIDE WINDOW'S ALONE since 26 Nov 2026. A phone had its own drawing of
 // this block for a day; Alex, of it: "survival never runs out? i am not sure
 // what that even points to in this context", and of the screen "it does not
-// pass the eye test". On a phone a finished day is now its four results on
+// pass the eye test". On a phone a finished day is now its results on
 // the Today row, the streak's line and the countdown, and nothing else: no
 // card, no Survival, no confetti.
 function DayComplete({ open, onSurvival, wide, todayYMD, swept = false }) {
@@ -710,13 +665,14 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
   }, [todayYMD]);
 
   // Trail + Mystery history, same shape as footleHistory ({ status, used }) so
-  // the row renderer treats all four modes identically. One pass over
+  // the row renderer treats every mode identically. One pass over
   // localStorage for both — walking it twice for two prefixes is pure waste.
   //
   // Storage shapes differ by mode and are NOT ours to change here:
   //   biq_trail_<ymd>   → { status: won|lost|playing, attempts: [...] }
-  //   biq_mystery_<ymd> → { won: bool, guesses: [...] }        (no lose state —
-  //                        Mystery is unlimited guesses, so "lost" cannot occur)
+  //   biq_mystery_<ymd> → { won: bool, gaveUp?: bool, guesses: [...] }  (unlimited
+  //                        guesses, so it is never lost; a give-up is "lost" here:
+  //                        finished and not solved, as Home counts it)
   //   biq_top10_<ymd>   → { status: done|playing, score, picks: [...] }
   //   (biq_top10_list_<id> is a list opened by name, not a day: skipped)
   const { trailHistory, mysteryHistory, top10History } = useMemo(() => {
@@ -741,7 +697,7 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
           try {
             const p = JSON.parse(localStorage.getItem(k));
             const used = Array.isArray(p?.guesses) ? p.guesses.length : 0;
-            if (p?.won) mystery.set(k.slice(MP.length), { status: "won", used, arc: !!p.arc });
+            if (mysteryFinished(p)) mystery.set(k.slice(MP.length), { status: p.won ? "won" : "lost", used, arc: !!p.arc });
             else if (used > 0) mystery.set(k.slice(MP.length), { status: "in-progress", used, arc: !!p.arc });
           } catch {}
         } else if (k.startsWith(XP) && /^\d{4}-\d{2}-\d{2}$/.test(k.slice(XP.length))) {
@@ -756,7 +712,7 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
     } catch {}
     return { trailHistory: trail, mysteryHistory: mystery, top10History: top10 };
   }, [todayYMD]);
-  // Ballpark's days (a preview build's fifth daily): { status, count } by day.
+  // Ballpark's days (a preview build), for the squares: { status, count } by day.
   const ballparkDays = useMemo(() => {
     if (!BALLPARK_LIVE) return new Map();
     try { return ballparkHistory(); } catch { return new Map(); }
@@ -783,6 +739,11 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
     unbeaten: loginStreak,
     bestUnbeaten: Math.max(bestLoginStreak || 0, loginStreak),
   }), [loginStreak, bestLoginStreak]);
+
+  // The first day this version was opened on this phone (lib/todayGames.js):
+  // before the day after it, a missing Mystery Player is not a missed one.
+  // App.jsx saves it as the app starts; asked here too, so order cannot matter.
+  const phoneDay = useMemo(() => mysteryPhoneDay(today), [todayYMD]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Sprint #16 Stage 4: per-matchday rows for the history list. Walks
   // backward from today to either 30 days or first-played, whichever
@@ -835,25 +796,23 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
       const trUsed = trInfo?.used || 0;
       const myInfo = mysteryHistory.get(ymd);
       const myWon = myInfo?.status === "won";
+      const myLost = myInfo?.status === "lost";
       const myAttempt = !!myInfo;
       const myUsed = myInfo?.used || 0;
-      // Availability is per-day, not global: both modes launched after Footle,
-      // so cells before their first puzzle stay blank rather than printing a
-      // dash the user could read as a missed day.
-      const dNoon = noon(ms);
-      const trLive = trailLiveOn(dNoon);
-      const t10Live = top10LiveOn(dNoon);
-      const myLive = !t10Live && mysteryLiveOn(dNoon);
+      const isToday = i === 0;
+      // Availability is per-day, not global: the other games launched after
+      // Footle, so cells before their first puzzle stay blank rather than
+      // printing a dash the user could read as a missed day. Mystery Player
+      // had puzzles long before it was one of the day's games, so a past day
+      // also asks whether it was one yet, on this phone.
+      const had = gamesOn(noon(ms));
+      const trLive = had.includes("trail");
+      const t10Live = had.includes("top10");
+      const myLive = had.includes("mystery") && (isToday || mysteryWasDaily(ymd, phoneDay));
       const t10Info = t10Live ? top10History.get(ymd) : null;
       const t10Done = t10Info?.status === "done";
       const t10Attempt = !!t10Info;
       const t10Score = t10Info?.score || 0;
-      const bpLive = BALLPARK_LIVEOn(dNoon);
-      const bpInfo = bpLive ? ballparkDays.get(ymd) : null;
-      const bpDone = bpInfo?.status === "done";
-      const bpAttempt = !!bpInfo;
-      const bpCount = bpDone ? bpInfo.count : null;
-      const isToday = i === 0;
       let dateLabel;
       if (isToday) dateLabel = t("site.today");
       else if (i === 1) dateLabel = t("dd.yday");
@@ -863,12 +822,12 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
         // isYesterday gates EVERY replay control (2026-09-09 — see ReplayCell):
         // Daily 7's catch-up launcher and the three archive modes alike.
         ymd, md, dateLabel, dateSub, isToday, isYesterday: i === 1, t7Score, t7Done, fAttempt, fWon, fUsed,
-        trAttempt, trWon, trUsed, trLive, myAttempt, myWon, myUsed, myLive,
-        t10Live, t10Done, t10Attempt, t10Score, bpLive, bpDone, bpAttempt, bpCount,
+        trAttempt, trWon, trUsed, trLive, myAttempt, myWon, myLost, myUsed, myLive,
+        t10Live, t10Done, t10Attempt, t10Score,
       });
     }
     return rows;
-  }, [today, dailyHistory, footleHistory, trailHistory, mysteryHistory, top10History, ballparkDays, lang, uiReady]);
+  }, [today, dailyHistory, footleHistory, trailHistory, mysteryHistory, top10History, ballparkDays, phoneDay, lang, uiReady]);
 
   const form14 = useMemo(() => {
     const t7Set = new Set(Object.keys(dailyHistory || {}));
@@ -907,18 +866,21 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
       const fAttempt = fInfo?.status === "won" || fInfo?.status === "lost";
       const trInfo = trailHistory.get(ymd);
       const trAttempt = trInfo?.status === "won" || trInfo?.status === "lost";
-      // The fourth daily that day: Top 10 once it has a list, Mystery before.
-      // A Mystery board played as a side mode is not part of the day's form.
-      const t10Day = top10LiveOn(noon(d.getTime()));
+      const t10Day = gamesOn(noon(d.getTime())).includes("top10");
       const t10Info = t10Day ? top10History.get(ymd) : null;
       const t10Attempt = t10Info?.status === "done";
-      const myAttempt = !t10Day && !!mysteryHistory.get(ymd);
+      // A FINISHED Mystery Player lights its day, whatever else was played. It
+      // counted for the streak all along, and since 1 Dec 2026 its result has a
+      // column: a day showing a tick in the list must not be "Missed" here. On
+      // a day without a Top 10 list a board begun lit it too, and still does.
+      const myInfo = mysteryHistory.get(ymd);
+      const myAttempt = myInfo?.status === "won" || myInfo?.status === "lost" || (!t10Day && !!myInfo);
       const bpAttempt = ballparkDays.get(ymd)?.status === "done";
-      // Four modes now, so W/D can't mean "both" any more: W = a properly
+      // More than two modes now, so W/D can't mean "both" any more: W = a properly
       // full day (2+ modes), D = exactly one. The squares themselves only
       // render played-vs-not, so this distinction is carried by the label.
       const done = [
-        t7 && "Daily 7", fAttempt && "Footle", trAttempt && "Trail", myAttempt && "Mystery", t10Attempt && "Top 10", bpAttempt && "Ballpark",
+        t7 && "Daily 7", fAttempt && "Footle", trAttempt && "Trail", t10Attempt && "Top 10", myAttempt && "Mystery", bpAttempt && "Ballpark",
       ].filter(Boolean);
       // A day whose every play carries the arc stamp was CAUGHT UP later, not
       // played on the day — it still fills the strip (a true record of the
@@ -930,8 +892,8 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
         t7 && "Daily 7",
         fAttempt && !fInfo?.arc && "Footle",
         trAttempt && !trInfo?.arc && "Trail",
-        myAttempt && !mysteryHistory.get(ymd)?.arc && "Mystery",
         t10Attempt && !t10Info?.arc && "Top 10",
+        myAttempt && !myInfo?.arc && "Mystery",
         bpAttempt && "Ballpark",
       ].filter(Boolean);
       const arcOnly = done.length > 0 && liveDone.length === 0;
@@ -958,20 +920,21 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
   // desktop "N letters · surname of a footballer"), and four modes across two
   // layouts is where that becomes a real maintenance trap.
   //
-  // Trail and Mystery are CONDITIONAL: neither has an answer for every date, so
-  // a hard-coded card would offer a puzzle that cannot be played. Same gate
-  // HomeScreen uses for its tiles.
+  // WHICH games, and in what order, is gamesOn(today): the same call Home's
+  // rows and count make. Each game's own state is described once here and the
+  // list picks from it, so "all done" on this tab and "5/5 done" on Home are
+  // one answer.
   //
   // 26 Nov 2026: the phone's Today row (todayCells) reads key, done, started
   // and onTap from this list. `started` is a board begun and not finished.
   const todayModes = useMemo(() => {
-    const nowNoon = noon(today.getTime());
     const f = footleHistory.get(todayYMD);
     const tr = trailHistory.get(todayYMD);
     const my = mysteryHistory.get(todayYMD);
+    const t10 = top10History.get(todayYMD);
     const footleLen = (() => { try { return footleAnswerFor().length; } catch { return 0; } })();
 
-    const list = [
+    const all = [
       {
         key: "footle", name: "Footle", theme: MODE_THEME.footle,
         sub: FOOTLE_SHORT,
@@ -997,9 +960,7 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
         replay: false,
         onTap: () => startMode?.("daily"),
       },
-    ];
-    if (trailLiveOn(nowNoon)) {
-      list.push({
+      {
         key: "trail", name: "Transfer Trail", theme: MODE_THEME.trail,
         sub: "Name him from his clubs",
         subLong: "Clubs revealed one by one · 5 guesses",
@@ -1010,11 +971,8 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
         started: tr?.status === "in-progress",
         replay: true,
         onTap: () => setScreen?.("trail"),
-      });
-    }
-    if (top10LiveOn(nowNoon)) {
-      const t10 = top10History.get(todayYMD);
-      list.push({
+      },
+      {
         key: "top10", name: "Top 10", theme: MODE_THEME.top10,
         sub: "Name all ten · three lives",
         subLong: "A ranked list of ten · name them all · three lives",
@@ -1027,44 +985,32 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
         started: !!t10 && t10.status !== "done",
         replay: true,
         onTap: () => setScreen?.("top10"),
-      });
-    } else if (mysteryLiveOn(nowNoon)) {
-      list.push({
+      },
+      {
         key: "mystery", name: "Mystery Player", theme: MODE_THEME.mystery,
         // Short enough to stay on ONE line beside a 46pt icon and a Play
         // button at 375pt — the longer copy wrapped and made this card taller
         // than the three above it.
         sub: "Warmer or colder",
         subLong: "Every guess is ranked · unlimited tries",
-        // No lose state: Mystery is unlimited guesses, so the day is only
-        // "done" once it is solved.
-        done: my?.status === "won",
+        // Done when it is solved or given up (mysteryFinished), as on Home.
+        // A give-up is a finished day and not a clean sweep.
+        done: my?.status === "won" || my?.status === "lost",
         won: my?.status === "won",
-        result: `Solved in ${my?.used || 0}`,
-        cta: my ? "Continue" : "Play",
-        started: !!my && my.status !== "won",
+        result: my?.status === "won" ? `Solved in ${my.used}` : "Not solved",
+        cta: my?.status === "in-progress" ? "Continue" : "Play",
+        started: my?.status === "in-progress",
         replay: true,
         onTap: () => setScreen?.("mystery"),
-      });
-    }
-    if (BALLPARK_LIVEOn(nowNoon)) {
-      const bp = ballparkDays.get(todayYMD);
-      list.push({
-        // What the Today row reads (todayCells): no words of its own.
-        key: "ballpark", name: "Ballpark", theme: ballparkTheme(),
-        done: bp?.status === "done",
-        won: true,
-        started: !!bp && bp.status !== "done",
-        replay: true,
-        onTap: () => setScreen?.("ballpark"),
-      });
-    }
-    return list;
-  }, [today, todayYMD, footleHistory, trailHistory, mysteryHistory, top10History, ballparkDays, dailyDone, dailyScore, setScreen, startMode]);
+      },
+    ];
+    return gamesOn(noon(today.getTime())).map((key) => all.find((g) => g.key === key)).filter(Boolean);
+  }, [today, todayYMD, footleHistory, trailHistory, mysteryHistory, top10History, dailyDone, dailyScore, setScreen, startMode]);
 
-  // The Recent-days header: the fourth column is named for today's fourth daily.
-  const cols = useMemo(() => modeCols(top10LiveOn(noon(today.getTime()))), [today]);
-  const headKeys = useMemo(() => new Set(cols.map(c => c.key)), [cols]);
+  // The columns, and the cells of a row that have one.
+  const cols = useMemo(() => listCols(todayModes.map(g => g.key), matchdays), [todayModes, matchdays]);
+  const inCols = useMemo(() => { const keys = new Set(cols.map(c => c.key)); return (c) => keys.has(c.key); }, [cols]);
+  const five = cols.length > 4;
 
   const playedCount = todayModes.filter(m => m.done).length;
   // What the list holds. The wide window lists past days only, as ruled on
@@ -1097,8 +1043,9 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
   // Has today been counted towards the streak? A daily finished today on this
   // screen's own list says yes. So does the streak's record (the one App.jsx
   // keeps beside the number it hands down), which also knows a day counted by
-  // a game this list does not hold: Mystery Player finished as a side game on a
-  // day Top 10 is the fourth daily. Read again whenever the number changes.
+  // a day counted by something this list does not hold: Ballpark in a preview
+  // build, or a daily finished on another of the account's phones. Read again
+  // whenever the number changes.
   const countedToday = useMemo(() => {
     if (!(loginStreak > 0)) return false; // nothing to keep yet
     if (playedCount > 0) return true;
@@ -1162,7 +1109,7 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
           ALWAYS shown on a phone (26 Nov 2026), also at zero. From 6 Sept it was
           hidden until one of the 14 days was played, because "0 day streak, play
           one puzzle to light it" stood over 14 dim squares on a tab that offered
-          nothing to play. The Today row under it now offers the four games, so
+          nothing to play. The Today row under it now offers today's games, so
           the line has somewhere to send its reader. The wide window keeps its
           own gate (hasFormHistory, below). */}
       <section className="gp-list hs-streak" role="status" aria-label={t("hi.streakAria", { count: streak.unbeaten, n: streak.unbeaten, b: streak.bestUnbeaten })}>
@@ -1190,17 +1137,19 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
       <div className="home-section-title">{t("hi.recent")}</div>
 
       {/* ONE card for all days, a hairline between rows. Its first row heads
-          the four columns with the four games' own icons. */}
-      <section className={longDayNames(pastDays) ? "gp-list hs-list is-long" : "gp-list hs-list"}>
+          the columns with the games' own icons. `is-five` sets the fifth
+          column's grid: a class, not :has(), which a phone's older WebView
+          does not know (five cells would wrap there on every row). */}
+      <section className={`gp-list hs-list${five ? " is-five" : ""}${longDayNames(pastDays) ? " is-long" : ""}`}>
         <div className="hs-heads">
           <span aria-hidden="true" />
           {cols.map(c => <HeadTile key={c.key} mode={c.key} />)}
         </div>
         {todayRow && (
           <div className="hs-row" role="group" aria-label={rowAria(todayRow)}>
-            <DayName m={todayRow} five={cols.length > 4} />
-            {todayCells(todayRow, todayModes).map(c => (
-              <DayCell key={c.key} c={c} glyph={headKeys.has(c.key) ? null : c.key} onTap={c.play} label={c.play ? c.aria : ""} />
+            <DayName m={todayRow} five={five} />
+            {todayCells(todayRow, todayModes).filter(inCols).map(c => (
+              <DayCell key={c.key} c={c} onTap={c.play} label={c.play ? c.aria : ""} />
             ))}
           </div>
         )}
@@ -1226,23 +1175,23 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
               </div>
             );
           }
-          const cells = rowCells(m);
+          const cells = rowCells(m).filter(inCols);
           const catchUp = m.isYesterday && !m.t7Done && playDailyForDate;
           return (
             <div key={m.ymd} className="hs-row" role="group" aria-label={rowAria(m)}>
-              <DayName m={m} five={cols.length > 4} />
+              <DayName m={m} five={five} />
               {cells.map(c => (
                 c.key === "daily7" && catchUp ? (
                   // Comeback hook (opportunity-scan #8): yesterday's missed
                   // Daily 7 stays playable for one day, the same bare arrow as
-                  // the other three, with its own label for screen readers.
+                  // the others, with its own label for screen readers.
                   <DayCell key={c.key} c={c} bare label={t("hi.catchUp")}
                     onTap={() => playDailyForDate(new Date(today.getFullYear(), today.getMonth(), today.getDate() - 1))} />
                 ) : (m.isYesterday && c.state === "none" && REPLAY_SCREEN[c.key] && playArchive) ? (
                   <DayCell key={c.key} c={c} bare
                     label={t("hi.playDay", { d: m.dateLabel, g: MODE_LABEL[c.key] })}
                     onTap={() => { const [ry, rm, rd] = m.ymd.split("-").map(Number); playArchive(REPLAY_SCREEN[c.key], new Date(ry, rm - 1, rd)); }} />
-                ) : <DayCell key={c.key} c={c} glyph={headKeys.has(c.key) ? null : c.key} />
+                ) : <DayCell key={c.key} c={c} />
               ))}
             </div>
           );
@@ -1277,8 +1226,8 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
           // both breakpoints light identical days.
           const streakCells = form14.map(d => ({ done: d.cls === "W" || d.cls === "D", isToday: d.isToday }));
 
-          // "This week" — last 7 local days. Puzzles solved now counts all four
-          // modes, not just Footle + Daily 7; leaving Trail and Mystery out
+          // "This week" — last 7 local days. Puzzles solved counts the
+          // solved-or-not modes as well, not just Footle + Daily 7; leaving Trail and Mystery out
           // would under-report the week the moment they appear in the table
           // right above this card.
           const weekMid = new Date(today.getFullYear(), today.getMonth(), today.getDate()).getTime();
@@ -1338,7 +1287,7 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
                     ) : (
                       <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
                         {recentDays.map(m => {
-                          const cells = rowCells(m);
+                          const cells = rowCells(m).filter(inCols);
                           const catchUp = m.isYesterday && !m.t7Done && playDailyForDate;
                           return (
                             <div key={m.ymd} aria-label={rowAria(m)}
@@ -1357,7 +1306,7 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
                                   <ReplayCell key={c.key} w={DCOL_W} theme={c.theme}
                                     label={t("hi.playDay", { d: m.dateLabel, g: MODE_LABEL[c.key] })}
                                     onTap={() => { const [ry, rm, rd] = m.ymd.split("-").map(Number); playArchive(REPLAY_SCREEN[c.key], new Date(ry, rm - 1, rd)); }} />
-                                ) : <ScoreCell key={c.key} w={DCOL_W} state={c.state} text={c.text} theme={c.theme} glyph={headKeys.has(c.key) ? null : c.key} />
+                                ) : <ScoreCell key={c.key} w={DCOL_W} state={c.state} text={c.text} theme={c.theme} />
                               ))}
                             </div>
                           );

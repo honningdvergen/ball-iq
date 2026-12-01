@@ -793,13 +793,13 @@ describe('Top 10 is the fourth daily, with Mystery Player after it', () => {
     expect(APP).toMatch(/if \(MYSTERY_ENABLED && !isTop10Live\(\)\) \{/);
   });
 
-  it('History decides the fourth game per day, so an old Mystery result is still shown', () => {
-    expect(HISTORY).toMatch(/const myLive = !t10Live && mysteryLiveOn\(dNoon\);/);
-    expect(HISTORY).toMatch(/m\.t10Live\s*\? \{ key: "top10"/);
+  it('History has a column for each, so no result stands under the other game\'s head', () => {
+    expect(HISTORY).toContain('const had = gamesOn(noon(ms));');
+    expect(HISTORY).toContain('{ key: "top10", theme: MODE_THEME.top10, text:');
+    expect(HISTORY).toContain('{ key: "mystery", theme: MODE_THEME.mystery, text:');
+    expect(HISTORY).not.toMatch(/glyph=|headKeys|hs-of/);
     // A list opened by name (biq_top10_list_<id>) is not a day and must not become a row.
     expect(HISTORY).toMatch(/k\.startsWith\(XP\) && \/\^\\d\{4\}-\\d\{2\}-\\d\{2\}\$\/\.test\(k\.slice\(XP\.length\)\)/);
-    // A cell that is not the game its column is headed by says which game it is.
-    expect(HISTORY).toMatch(/glyph=\{headKeys\.has\(c\.key\) \? null : c\.key\}/);
   });
 
   it('the web front door makes the same swap', () => {

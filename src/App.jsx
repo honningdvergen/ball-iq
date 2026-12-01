@@ -53,6 +53,7 @@ import { isNetFail, markSyncOwed } from './lib/syncOwed.js';
 // this file is Home's eager path. The lazy Trail screen resolves the player.
 import { hasTrailOn, loadTrailDay } from './lib/trailDay.js';
 import { isTop10Live, loadTop10Day } from './lib/top10.js';
+import { mysteryPhoneDay } from './lib/todayGames.js';
 import { dailyRunAnswered } from './lib/dailyRun.js';
 import { OnboardingScreen } from './screens/OnboardingScreen.jsx';
 import { privacyH2, privacyP } from './screens/privacyStyles.js';
@@ -3527,6 +3528,11 @@ function AppInner() {
     document.addEventListener("visibilitychange", onVis);
     return () => document.removeEventListener("visibilitychange", onVis);
   }, []);
+  // The first day this version is opened on this phone, saved once and never
+  // sent (lib/todayGames.js): History must not call Mystery Player missed on a
+  // day before it was one of this phone's daily games. Here, as the app
+  // starts, because someone may not open History for weeks.
+  useEffect(() => { mysteryPhoneDay(); }, []);
   const tabScrollRef = useRef({});
   const tabNowRef = useRef(tab);
   const tabScreenRef = useRef(screen);

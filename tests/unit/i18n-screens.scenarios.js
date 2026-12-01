@@ -186,11 +186,13 @@ const historyScenarios = () => [
     ...my(12, { won: true, guesses: g(5) }), ...my(13, { won: false, guesses: g(2) }),
   }, hist({ dailyHistory: { [ymd(2)]: 5, [ymd(9)]: 3, [ymd(13)]: 7 }, loginStreak: 1, bestLoginStreak: 6, shieldCount: 1, onOpenNotifs: noop, notifCount: 2 })],
   ['history: all done today, yesterday open, streak broke', {
-    ...fl(0, { guesses: g(3), status: 'won' }), ...tr(0, { status: 'won', attempts: g(2) }), ...t10(0, { status: 'done', score: 7 }),
+    // 1 Dec 2026: five games make a finished day, so both states below finish Mystery Player too
+    // (solved here, given up in the next).
+    ...fl(0, { guesses: g(3), status: 'won' }), ...tr(0, { status: 'won', attempts: g(2) }), ...t10(0, { status: 'done', score: 7 }), ...my(0, { won: true, guesses: g(4) }),
     ...fl(4, { guesses: g(4), status: 'won' }),
   }, hist({ dailyDone: true, dailyScore: 6, dailyHistory: { [ymd(0)]: 6, [ymd(4)]: 4 }, loginStreak: 1, bestLoginStreak: 1, shieldCount: 2, streakRepair: { fell: 9 } })],
   ['history: all done today and yesterday (survival), at best', {
-    ...fl(0, { guesses: g(1), status: 'won' }), ...tr(0, { status: 'lost', attempts: g(5) }), ...t10(0, { status: 'done', score: 10 }),
+    ...fl(0, { guesses: g(1), status: 'won' }), ...tr(0, { status: 'lost', attempts: g(5) }), ...t10(0, { status: 'done', score: 10 }), ...my(0, { won: false, gaveUp: true, guesses: g(6) }),
     ...fl(1, { guesses: g(2), status: 'won' }), ...tr(1, { status: 'won', attempts: g(1) }), ...t10(1, { status: 'done', score: 3 }),
   }, hist({ dailyDone: true, dailyScore: 7, dailyHistory: { [ymd(0)]: 7, [ymd(1)]: 2 }, loginStreak: 2, bestLoginStreak: 2, onStartLeague: noop })],
   ['history: streak broke, yesterday all done', {
