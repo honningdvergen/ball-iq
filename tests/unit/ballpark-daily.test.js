@@ -198,8 +198,11 @@ describe('the helper, and what it no longer changes', () => {
     expect(css).toContain('.hs .hs-yday-date{display:none;}');
     expect(css).toContain(`@media (max-width: 389px){\n  ${five} .hs-day span:first-child:not(:only-child):not(.hs-yday){display:none;}\n}`);
     expect(css).toContain(`@media (max-width: 359px){\n  ${five} .hs-day .hs-yday{display:none;}\n  ${five} .hs-day .hs-yday-date{display:block;}\n}`);
-    // Under 330 a date alone needs more than the 52 left: set closer, reaching 12 into the first column.
-    expect(css).toContain(`@media (max-width: 329px){\n  ${five} .hs-day{margin-right:-12px;letter-spacing:-0.04em;}\n}`);
+    // Under 330 a date alone needs more than its place: set closer, and (1 Dec 2026) reaching 20, as the
+    // columns stand 8 further right and a Norwegian "10. mars" was cut at 12.
+    expect(css).toContain(`@media (max-width: 329px){\n  ${five} .hs-day{margin-right:-20px;letter-spacing:-0.04em;}\n}`);
+    // It comes after the rule for every phone under 370, which it must win over.
+    expect(css.indexOf('@media (max-width: 329px)')).toBeGreaterThan(css.indexOf('@media (max-width: 369px)'));
   });
   it("the Today list under every daily's finish: 'Ballpark · Three numbers · Play', and the day counts today's five", () => {
     const html = renderToStaticMarkup(React.createElement(DailyDone, {

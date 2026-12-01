@@ -153,22 +153,33 @@
   .hs .hs-list.is-five .hs-day .hs-yday{display:none;}
   .hs .hs-list.is-five .hs-day .hs-yday-date{display:block;}
 }
-/* Under 330 even a date alone is wider than its place (up to 58.4: "10 sept", measured in WebKit at
-   16/500 set a hair closer), so there the name is set closer still and reaches 12 into the first
-   column, not 8. The type keeps its 16 and the columns their 44. */
-@media (max-width: 329px){
-  .hs .hs-list.is-five .hs-day{margin-right:-12px;letter-spacing:-0.04em;}
-}
 /* A NAME NEVER ALMOST TOUCHES ITS FIRST MARK (1 Dec 2026). Alex, of another list: "look how close
    that checkmark is". With five columns the longest date ended 5 from its tick at 320, "Today" 4
    from its play button there, "Yesterday" 7 from its tick at 360, and the longest date 9 at 393.
    At 393 the drawn 45 (it was 46.4) makes it 14. Under 370 the five columns stand 8 further right,
    in room that was empty: the last mark is centred in its 44 with the card's padding beside it, and
    Today's last play button still keeps 8 to the card's edge at 320 and 12 at 360. Measured over
-   every date of a year, with "Yesterday", "Today" and "Ayer": 12 or more at every width from 320.
-   The cells move, not the row, so the hairlines keep the card's padding on both sides. */
+   every date of a year, in English (UK and US dates) and Spanish, with "Yesterday", "Today" and
+   "Ayer": 12 or more at every width from 320. The cells move, not the row, so the hairlines keep the
+   card's padding on both sides; the name may reach as much further as they moved. */
 @media (max-width: 369px){
   .hs .hs-list.is-five .hs-c,.hs .hs-list.is-five .hs-play{position:relative;left:8px;}
+  .hs .hs-list.is-five .hs-day{margin-right:-16px;}
+}
+/* Under 330 even a date alone is wider than its place (up to 58.4: "10 sept", measured in WebKit at
+   16/500 set a hair closer), so there the name is set closer still and reaches 20, not 16. The type
+   keeps its 16 and the columns their 44. 20 and not 12: a phone's own "10. mars" was cut. */
+@media (max-width: 329px){
+  .hs .hs-list.is-five .hs-day{margin-right:-20px;letter-spacing:-0.04em;}
+}
+/* A phone whose own dates are long (.is-long), from 390 to 429 wide: a Norwegian "ons. 10. mars"
+   needs more than the 104 beside five columns, so ten days of the year lost their weekday while the
+   rest kept it, and the longest of those ended 7 from its tick. There the columns stand 12 further
+   right (the last play button keeps 8 to the card's edge) and the name may reach as much further:
+   every day keeps its weekday, 14 or more from its tick. English and Spanish lists never are .is-long. */
+@media (min-width: 390px) and (max-width: 429px){
+  .hs .hs-list.is-five.is-long .hs-c,.hs .hs-list.is-five.is-long .hs-play{position:relative;left:12px;}
+  .hs .hs-list.is-five.is-long .hs-day{margin-right:-20px;}
 }
 
 /* The smallest phones (under 360 wide): the page's gutter is 16 where it is 20, a card's side

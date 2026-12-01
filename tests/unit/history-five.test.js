@@ -181,9 +181,19 @@ describe('today, beside Home', () => {
 describe('the room between a day\'s name and its first mark', () => {
   const css = read('src/screens/history.css').replace(/\/\*[\s\S]*?\*\//g, '');
   it('under 370 the five columns stand 8 further right, in the empty room beside the last one; the row does not move', () => {
-    expect(css).toContain('@media (max-width: 369px){\n  .hs .hs-list.is-five .hs-c,.hs .hs-list.is-five .hs-play{position:relative;left:8px;}\n}');
+    expect(css).toContain('@media (max-width: 369px){\n  .hs .hs-list.is-five .hs-c,.hs .hs-list.is-five .hs-play{position:relative;left:8px;}\n  .hs .hs-list.is-five .hs-day{margin-right:-16px;}\n}');
     // The last play button's round well (36 in a 44 column) still keeps 8 to the card's edge at 320.
     expect(12 + (44 - 36) / 2 - 8).toBe(8);
+  });
+  // In English the app prints dates as the phone does. Measured in WebKit on a Norwegian phone, every
+  // date of a year: at 390 to 412 wide ten days lost their weekday while 356 kept it, and the tightest
+  // ended 7.3 from its tick; at 320 65 dates were cut. After: every weekday kept, 14.1 or more, none cut.
+  it('a phone whose own dates are long keeps every weekday from 390 wide, in the same empty room', () => {
+    expect(css).toContain('@media (min-width: 390px) and (max-width: 429px){\n  .hs .hs-list.is-five.is-long .hs-c,.hs .hs-list.is-five.is-long .hs-play{position:relative;left:12px;}\n  .hs .hs-list.is-five.is-long .hs-day{margin-right:-20px;}\n}');
+    // The last play button's well (36 in a 44.4 column at 390, beside 16 of padding) keeps 8 to the edge.
+    expect(Math.floor(16 + (44.4 - 36) / 2 - 12)).toBe(8);
+    // Only such a phone: the screen's own test for it is unchanged, and English and Spanish never pass it.
+    expect(read('src/screens/DailyScreen.jsx')).toContain('longDayNames(pastDays) ? " is-long" : ""');
   });
   it('no new type size and no new date format came with it', () => {
     expect(css).not.toMatch(/is-five[^{]*\{[^}]*font-size/);
