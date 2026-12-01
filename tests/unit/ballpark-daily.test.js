@@ -227,12 +227,13 @@ describe('the helper, and what it no longer changes', () => {
     expect(home).toContain('rowLine(t("home.ballpark.open"), { n: bp.guessed })');
     expect(home).toContain('rowLine(t("home.ballpark.sub"))');
   });
-  it("the app's Today list and day keys take Ballpark only on the helper", () => {
+  it("the app's Today list offers Ballpark only on the helper, and its day keys never hold it", () => {
     const app = code('src/App.jsx');
     // The flag alone in the test, outside the try: a normal build drops the whole block.
     expect(app).toContain('if (BALLPARK_LIVE) {\n      try {\n        const bpDay = ballparkToday();');
     expect(app).toContain('if (bpDay.state !== "done") nextUp.push({ ...today("ballpark", "Ballpark"), open: bpDay.state === "open"');
-    expect(app).toContain('if (BALLPARK_LIVE) dayKeys = [...dayKeys, "ballpark"];');
+    expect(app).toContain('day: { keys: games, who: resolveChallengerName },');
+    expect(app).not.toContain('dayKeys');
   });
 });
 

@@ -93,9 +93,9 @@ function CardDeltaRow({ d }) {
 
 // The dailies by how much they are played, most first: real play counts read on
 // 25 Nov 2026 (Transfer Trail, Top 10, Footle, the Daily 7). The quiz finish
-// offers the first of these the player has not played today. Mystery Player is
-// a daily only on a day Top 10 has no list; Ballpark, a test-build prototype,
-// would come last.
+// offers the first of these the player has not played today (and that today
+// has: the list comes from App.jsx). Ballpark, a test-build prototype, would
+// come last.
 const DAILY_ORDER = ["trail", "top10", "footle", "daily7", "mystery", "ballpark"];
 const modeOf = (k) => (k === "daily" ? "daily7" : k);
 

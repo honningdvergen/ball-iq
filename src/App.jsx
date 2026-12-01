@@ -20,7 +20,7 @@ import { appDayEvent, playDays } from './lib/cohort.js';
 // between JavaScriptCore and V8); pickDailyQuestions is what keeps every player
 // on the same Daily 7. See tests/unit/quiz.test.js.
 import { seededShuffle, pickAvoidingConflicts, TOPICAL_PACK, RETIRED_TAGS, optionOrder } from './lib/quiz.js';
-import { MYSTERY_ENABLED } from './lib/mysteryPlayer.js';
+import { MYSTERY_ENABLED, loadMysteryResult } from './lib/mysteryPlayer.js';
 import { Timer, Flame, Zap, ScrollText, Brain, Sparkles, Trophy, Share, Home, CalendarDays, User, Globe, Users, KeyRound, Gamepad2, Settings, Bell, Lightbulb, Star, Mail, ArrowUpRight, Check, X, ClipboardList, Route, ListOrdered, UserRoundSearch, CircleX, CircleHelp, Pencil, Moon, BrickWall, Flag, Handshake, Smartphone } from 'lucide-react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 import { mpCreateRoom, mpJoinRoom, mpLeaveRoom, mpLookupRoom, useMpRetryStatus } from './multiplayerRpc.js';
@@ -52,8 +52,8 @@ import { isNetFail, markSyncOwed } from './lib/syncOwed.js';
 // lib/trailDay.js, never lib/trail.js: that one is every Trail career, and
 // this file is Home's eager path. The lazy Trail screen resolves the player.
 import { hasTrailOn, loadTrailDay } from './lib/trailDay.js';
-import { isTop10Live, loadTop10Day } from './lib/top10.js';
-import { mysteryPhoneDay } from './lib/todayGames.js';
+import { loadTop10Day } from './lib/top10.js';
+import { gamesOn, mysteryFinished, mysteryPhoneDay } from './lib/todayGames.js';
 import { dailyRunAnswered } from './lib/dailyRun.js';
 import { OnboardingScreen } from './screens/OnboardingScreen.jsx';
 import { privacyH2, privacyP } from './screens/privacyStyles.js';
@@ -3926,32 +3926,26 @@ function AppInner() {
 
   // Android widget sync (1.6.2). done-count reads per-mode completion the
   // same way the Daily hub does, but from storage directly so this works
-  // regardless of which screen is mounted. Fixed total of 4: both frozen
-  // schedules run hundreds of days deep, and a rare gap day showing /4 is
-  // harmless in a launcher glance.
+  // regardless of which screen is mounted. The total is today's games
+  // (lib/todayGames.js), the list Home counts, and only those are counted as
+  // done: five since 1 Dec 2026, four on a day one of them has no puzzle. The
+  // widget draws whatever two numbers it is given (DailyWidgetProvider.java).
   const syncDailyWidget = useCallback(() => {
     try {
       const ymd = dateToYMD(new Date());
       const ws = readWordleTodayStatus();
       const footleDone = ws.kind === "won" || ws.kind === "lost";
-      let trailDone = false, mysteryDone = false;
-      try {
-        const t = JSON.parse(localStorage.getItem(`biq_trail_${ymd}`) || "null");
-        trailDone = t?.status === "won" || t?.status === "lost";
-      } catch {}
-      try {
-        const m = JSON.parse(localStorage.getItem(`biq_mystery_${ymd}`) || "null");
-        mysteryDone = !!(m && (m.won || m.gaveUp));
-      } catch {}
-      // The fourth daily is Top 10 on a day it has a list and Mystery Player
-      // otherwise (Top 10 took its place, 9 Oct 2026), so the widget's total
-      // stays four and never counts a puzzle Home does not list in Today.
-      const top10Live = isTop10Live();
-      const fourthDone = top10Live ? loadTop10Day(ymd)?.status === "done" : mysteryDone;
-      const done = (dailyDone ? 1 : 0) + (footleDone ? 1 : 0) + (trailDone ? 1 : 0) + (fourthDone ? 1 : 0);
-      syncWidget({ date: ymd, done, total: 4, streak: loginStreak || 0 });
+      const finished = {
+        footle: footleDone,
+        daily7: !!dailyDone,
+        trail: ["won", "lost"].includes(loadTrailDay()?.status),
+        top10: loadTop10Day(ymd)?.status === "done",
+        mystery: mysteryFinished(loadMysteryResult(new Date())),
+      };
+      const games = gamesOn();
+      syncWidget({ date: ymd, done: games.filter((k) => finished[k]).length, total: games.length, streak: loginStreak || 0 });
     } catch { /* widget is decoration */ }
-    // top10Tick: which game is fourth can change when a longer schedule arrives
+    // top10Tick: whether today has a Top 10 can change when a longer schedule arrives
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [dailyDone, loginStreak, top10Tick]);
   useEffect(() => { syncDailyWidget(); }, [syncDailyWidget]);
@@ -4348,7 +4342,7 @@ function AppInner() {
   }, [user?.id, showToast]);
 
   // Completing YESTERDAY's puzzle in the archive is the repair trigger —
-  // any of the four dailies counts, consistent with the A0 rule that any
+  // any of the dailies counts, consistent with the A0 rule that any
   // completion counts toward the streak.
   useEffect(() => {
     const onArchiveDone = (e) => {
@@ -5632,6 +5626,9 @@ function AppInner() {
   const uiReady = isLangLoaded(uiLang);
   const dailyDoneServices = useMemo(() => {
     const nextUp = [];
+    // Today's games, in Home's order (lib/todayGames.js): what is offered here
+    // and what the count is out of are the same list.
+    const games = gamesOn();
     // `short`: the chip's name, the product's own.
     const today = (key, g) => ({ key, name: tl("dd.today", { g }), short: g });
     try {
@@ -5646,25 +5643,25 @@ function AppInner() {
     let d7Open = false; try { d7Open = dailyRunAnswered(dateToYMD(new Date())) > 0; } catch {}
     if (!dailyDone) nextUp.push({ ...today("daily7", "Daily 7"), open: d7Open, icon: <ClipboardList size={18} strokeWidth={2.2} />, onTap: () => startMode("daily") });
     try {
-      if (hasTrailOn() && !["won", "lost"].includes(loadTrailDay()?.status)) {
+      if (games.includes("trail") && !["won", "lost"].includes(loadTrailDay()?.status)) {
         nextUp.push({ ...today("trail", "Transfer Trail"), icon: <Route size={18} strokeWidth={2.2} />, onTap: () => setScreen("trail") });
       }
     } catch {}
     try {
-      const t10 = isTop10Live() ? loadTop10Day(dateToYMD(new Date())) : null;
-      if (isTop10Live() && t10?.status !== "done") {
+      const t10 = games.includes("top10") ? loadTop10Day(dateToYMD(new Date())) : null;
+      if (games.includes("top10") && t10?.status !== "done") {
         nextUp.push({ ...today("top10", "Top 10"), open: (t10?.picks?.length || 0) > 0, icon: <ListOrdered size={18} strokeWidth={2.2} />, onTap: () => setScreen("top10") });
       }
     } catch {}
     try {
-      // Not a daily on a day Top 10 has a list, so it is not "still open today".
-      if (MYSTERY_ENABLED && !isTop10Live()) {
-        const m = JSON.parse(localStorage.getItem(`biq_mystery_${dateToYMD(new Date())}`) || "null");
-        if (!(m && (m.won || m.gaveUp))) nextUp.push({ ...today("mystery", "Mystery Player"), icon: <UserRoundSearch size={18} strokeWidth={2.2} />, onTap: () => setScreen("mystery") });
+      // The last of the five (1 Dec 2026). Done is solved or given up, as everywhere.
+      const m = games.includes("mystery") ? loadMysteryResult(new Date()) : null;
+      if (games.includes("mystery") && !mysteryFinished(m)) {
+        nextUp.push({ ...today("mystery", "Mystery Player"), open: (m?.guesses?.length || 0) > 0, icon: <UserRoundSearch size={18} strokeWidth={2.2} />, onTap: () => setScreen("mystery") });
       }
     } catch {}
-    // Ballpark, in a preview build (BALLPARK_LIVE): the fifth daily, last in
-    // the list as it is last in the count.
+    // Ballpark, in a preview build (BALLPARK_LIVE): offered last, and not
+    // counted (its row is in More modes, not in Today; 1 Dec 2026).
     // The flag alone in the test, so a normal build drops the whole block.
     if (BALLPARK_LIVE) {
       try {
@@ -5672,13 +5669,10 @@ function AppInner() {
         if (bpDay.state !== "done") nextUp.push({ ...today("ballpark", "Ballpark"), open: bpDay.state === "open", accent: BALLPARK_ACCENT, rgb: BALLPARK_RGB, onTap: () => setScreen("ballpark") });
       } catch {}
     }
-    // The day's dailies, for the Next up card's progress bar (16 Oct 2026).
-    let dayKeys = ["footle", "daily7", "trail"];
-    try { dayKeys = [...dayKeys, ...(isTop10Live() ? ["top10"] : MYSTERY_ENABLED ? ["mystery"] : [])]; } catch {}
-    if (BALLPARK_LIVE) dayKeys = [...dayKeys, "ballpark"];
     return {
+      // `keys`: today's games, for the finish panel's count and its dashes.
       // `who`: the name a challenge link carries ('Alex solved it in 3').
-      day: { keys: dayKeys, who: resolveChallengerName },
+      day: { keys: games, who: resolveChallengerName },
       remind: { state: resultsRemindState, onRemind: remindFromResults },
       // "daily streak" — the cross-mode one; the islands pass the per-game label.
       // keepsOnLoss: this streak ticks on ANY finished daily, a loss included
@@ -5709,7 +5703,7 @@ function AppInner() {
     };
     // `screen` is a deliberate dep: the open/closed set changes when a game ends.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    // top10Tick: the "still open today" rows name Top 10 or Mystery, whichever is today's fourth
+    // top10Tick: whether today has a Top 10 can change when a longer schedule arrives
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [resultsRemindState, remindFromResults, loginStreak, user, isGuest, dailyDone, startMode, screen, stats?.shieldsUsed, stats?.gamesPlayed, xp, top10Tick, resolveChallengerName, dailyPromotion, uiLang, uiReady]);
   const footleServices = useMemo(() => ({ ...FOOTLE_SERVICES, dailyDone: dailyDoneServices }), [dailyDoneServices]);
@@ -7093,10 +7087,12 @@ function AppInner() {
         const ymd = dateToYMD(new Date());
         const ws = readWordleTodayStatus();
         const trail = JSON.parse(localStorage.getItem(`biq_trail_${ymd}`) || "null");
-        const mystery = JSON.parse(localStorage.getItem(`biq_mystery_${ymd}`) || "null");
+        // A finished Mystery Player counts on every day, not only where it
+        // stood in for Top 10 (1 Dec 2026). Each line can only add a credit.
         playedToday = ws.kind === "won" || ws.kind === "lost"
           || trail?.status === "won" || trail?.status === "lost"
-          || (isTop10Live() ? loadTop10Day(ymd)?.status === "done" : !!(mystery && (mystery.won || mystery.gaveUp)));
+          || (gamesOn().includes("top10") && loadTop10Day(ymd)?.status === "done")
+          || mysteryFinished(loadMysteryResult(new Date()));
       } catch { /* unreadable storage: nothing to credit */ }
     }
     if (needsTodayCredit(hydratedStreak.rec, playedToday)) tickLoginStreak();

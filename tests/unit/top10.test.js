@@ -787,10 +787,10 @@ describe('Top 10 is the fourth daily, with Mystery Player after it', () => {
     expect(HOME).not.toMatch(/isTop10Live|hasTrailOn|MYSTERY_SCHEDULE|mysteryDaily/);
   });
 
-  it('the widget and the next-up rows count four dailies, not five', () => {
-    expect(APP).toMatch(/const fourthDone = top10Live \? loadTop10Day\(ymd\)\?\.status === "done" : mysteryDone;/);
-    expect(APP).toMatch(/syncWidget\(\{ date: ymd, done, total: 4, streak/);
-    expect(APP).toMatch(/if \(MYSTERY_ENABLED && !isTop10Live\(\)\) \{/);
+  it('the widget, the next-up rows and their count follow the one list (tests/unit/five-after-a-finish.test.js)', () => {
+    expect(APP).toContain('done: games.filter((k) => finished[k]).length, total: games.length,');
+    expect(APP).toContain('day: { keys: games, who: resolveChallengerName },');
+    expect(APP).not.toMatch(/isTop10Live|fourthDone|dayKeys/);
   });
 
   it('History has a column for each, so no result stands under the other game\'s head', () => {
