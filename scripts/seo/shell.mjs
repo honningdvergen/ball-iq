@@ -290,7 +290,9 @@ export const SHELL_CSS = `
   .fd-foot-badge{display:inline-flex;line-height:0;border-radius:9px}
   .fd-foot-badge img{display:block;height:40px;width:auto}
   .fd-foot-badge:hover{opacity:.88;text-decoration:none}
-  .fd-foot-line{margin-top:26px;font-size:12.5px;line-height:1.6;color:var(--tx4);max-width:90ch}
+  /* The 90ch cap made .fd-w centre this line by its own width, about 245px
+     right of the columns at 1440. The left margin is the frame's own. */
+  .fd-foot-line{margin:26px auto 0 max(0px,calc((100% - 1200px)/2));font-size:12.5px;line-height:1.6;color:var(--tx4);max-width:90ch}
   @media(max-width:1000px){.fd-foot-in{grid-template-columns:repeat(3,minmax(0,1fr))}}
   /* ⚠️ BETWEEN 721px AND ~970px THE NAV DID NOT FIT, AND ITS LABELS BROKE ONTO TWO
    LINES — "Football games", "Sign in", "Futbol / oyunları" — in EVERY language,
@@ -316,6 +318,9 @@ export const SHELL_CSS = `
   @media(max-width:720px){
     .fd-head-in{gap:10px;height:56px}
     .fd-mark span{display:none}
+    /* A 44px tap area round the 26px ball; it stops 1px short of the search box. */
+    .fd-mark{position:relative}
+    .fd-mark::after{content:"";position:absolute;inset:-9px}
     .fd-nav{display:none}
     .fd-nav.is-open{display:flex;position:absolute;left:0;right:0;top:56px;flex-direction:column;gap:0;padding:8px;background:var(--card);border-bottom:1px solid var(--bd);z-index:110}
     .fd-nav.is-open a{min-height:44px;display:flex;align-items:center;font-size:16px}
@@ -340,5 +345,8 @@ export const SHELL_CSS = `
     .fd-head-app::after{content:"";position:absolute;inset:-5px -2px}
     .fd-burger{display:grid;place-items:center}
     .fd-foot-in{grid-template-columns:repeat(2,minmax(0,1fr))}
+    /* 36px rows. Direct children only: the store badges are links too. */
+    .fd-foot-col{gap:0}
+    .fd-foot-col>a{display:flex;align-items:center;min-height:36px;padding:6px 0}
   }
 `;

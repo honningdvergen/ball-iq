@@ -33,6 +33,8 @@
 .fd-w{max-width:1120px;margin:0 auto;padding:0 24px}
 .fd-skip{position:absolute;left:-9999px;top:8px;z-index:200;padding:10px 14px;background:var(--grn);color:var(--grn-ink);font-weight:700;border-radius:8px}
 .fd-skip:focus{left:8px}
+/* .fd a{color:inherit} outranks .fd-skip's own ink: it was near-white on green. */
+.fd .fd-skip{color:var(--grn-ink)}
 .fd-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .fd :focus-visible{outline:2px solid var(--grn);outline-offset:2px;border-radius:8px}
 
@@ -237,6 +239,10 @@
   .fd-w{padding:0 16px}
   .fd-head-in{gap:10px;height:56px}
   .fd-mark span{display:none}
+  /* A 44px tap area round the 26px ball, as in shell.mjs. Only on the front
+     door (.fd): the app's screens wear this header too and are unchanged. */
+  .fd .fd-mark{position:relative}
+  .fd .fd-mark::after{content:"";position:absolute;inset:-9px}
   .fd-nav{display:none}
   .fd-nav.is-open{display:flex;position:absolute;left:0;right:0;top:56px;flex-direction:column;gap:0;padding:8px;background:var(--s1);border-bottom:1px solid var(--bd)}
   .fd-nav.is-open a{min-height:44px;display:flex;align-items:center;font-size:16px}
@@ -291,6 +297,9 @@
   .fd-daily .fd-state{grid-column:2;grid-row:2;justify-self:start}
   .fd-daily .fd-play{grid-column:3;grid-row:1 / span 2;align-self:center}
   .fd-foot-in{grid-template-columns:repeat(2,minmax(0,1fr))}
+  /* 36px rows, as in shell.mjs. Direct children only: the store badges are links too. */
+  .fd-foot-col{gap:0}
+  .fd-foot-col>a{display:flex;align-items:center;min-height:36px;padding:6px 0}
 }
 @media (prefers-reduced-motion:reduce){.fd *{transition:none!important}}
 

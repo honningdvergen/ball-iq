@@ -127,6 +127,7 @@
     setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 220);
   }
 
+  var SITE = ':is(body:not(:has(> #root)),body:has(> #root > .fd)) > #biq-consent';
   var css = [
     '#biq-consent{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;',
     'display:flex;flex-wrap:wrap;align-items:center;gap:14px;',
@@ -160,6 +161,17 @@
     '#biq-consent .biq-c-txt{flex-basis:100%;font-size:12.5px;line-height:1.4}',
     '#biq-consent .biq-c-btns{flex:1 1 100%}',
     '#biq-consent button{flex:1}}',
+    /* THE WEBSITE'S OWN LOOK: the static pages (no #root) and the front door
+       (#root > .fd). The app's own screens keep the bar above exactly as it is.
+       Tokens by value: this bar also runs on pages that define none of them
+       (card 13151C, card2 1B1E27, bd 242730, tx F0F1F5 in src/design/tokens.js). */
+    SITE + '{background:#13151C;border-top-color:#242730;color:#F0F1F5}',
+    SITE + ' button{background:#1B1E27;color:#F0F1F5}',
+    SITE + ' button:hover{background:#242730}',
+    SITE + ' .biq-c-txt a{white-space:nowrap}',
+    /* On a computer the words and buttons keep to the pages' 1200px frame. */
+    '@media (min-width:1021px){' + SITE + '{padding-left:max(clamp(20px,4vw,44px),calc((100% - 1200px)/2 + 44px));',
+    'padding-right:max(clamp(20px,4vw,44px),calc((100% - 1200px)/2 + 44px))}}',
     '@media (prefers-reduced-motion:reduce){#biq-consent{transition:none}}',
   ].join('');
 
