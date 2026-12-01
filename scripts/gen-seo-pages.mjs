@@ -3159,7 +3159,7 @@ ${bodyRows}
      costs vertical space, which this page has, and buys back the column. */
   @media (max-width:520px){
     .ltable{font-size:13.5px}
-    .ltable th{white-space:normal;padding:10px 7px;font-size:11px;letter-spacing:.03em}
+    .ltable th{white-space:normal;padding:10px 7px;font-size:10.5px;letter-spacing:.03em}
     .ltable td{padding:9px 7px}
   }
   /* ⚠️ min-width forces 520px of demand into a 350px wrapper on a phone. The
@@ -3172,13 +3172,9 @@ ${bodyRows}
      shadow above appears only when there is genuinely more table off-screen. */
   @media (max-width:430px){
     .ltable{font-size:12.5px}
-    .ltable th{padding:9px 4px}
-    .ltable td{padding:8px 4px}
-    .ltable th:last-child,.ltable td:last-child{padding-right:5px}
+    .ltable th{padding:9px 5px;font-size:10px}
+    .ltable td{padding:8px 5px}
   }
-  /* The first column starts 12px from the card's edge: 11 and its 1px border.
-     The 4px above gives those 6px back: at 390 no table runs further out. */
-  @media (max-width:520px){ .ltable th:first-child,.ltable tr:not(.ltable-ad)>td:first-child{padding-left:11px} }
   .ltable tbody tr:nth-child(even){background:rgba(255,255,255,.015)}
   .ltable .lt-first{font-weight:700;color:#fff;white-space:nowrap}
   .ltable-ad td{padding:0;border:0}
