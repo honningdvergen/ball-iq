@@ -29,9 +29,23 @@ export async function lib() {
   const tk = await server.ssrLoadModule('/src/lib/stitchToken.js');
   const tr = await server.ssrLoadModule('/src/lib/trail.js');
   const pf = await server.ssrLoadModule('/src/lib/profanity.js');
+  const mp = await server.ssrLoadModule('/src/lib/mysteryPlayer.js');
+  const pool = (await server.ssrLoadModule('/src/data/mysteryPool.json')).default;
+  const sched = (await server.ssrLoadModule('/src/data/mysterySchedule.json')).default;
   await server.close();
-  const window = (to) => { const u = new Set(); for (let d = -3; d <= to; d++) for (const n of st.dailyAnswerNames(new Date(Date.now() + d * 86400000))) u.add(n); return u; };
-  ctx = { st, tk, tr, pf, unsafe: window(30), unsafePicked: window(120) };
+  // The Trail comes round again, so its window is a month (a year would bar
+  // every career). The Mystery daily does not: its schedule is one list of 400
+  // days, so every Mystery answer from 3 days ago to the list's end is barred,
+  // and only one from before that counts as past.
+  const today = mp.mysteryDayIndex(new Date());
+  const nameOf = new Map(pool.map((r) => [r.id, r.name]));
+  const mysteryFuture = new Set();
+  const mysteryPast = new Set();
+  for (let d = today - 3; mp.answerIdForDay(sched, d); d++) mysteryFuture.add(tr.normaliseGuess(nameOf.get(mp.answerIdForDay(sched, d)) || ''));
+  for (let d = today - 4; mp.answerIdForDay(sched, d); d--) mysteryPast.add(tr.normaliseGuess(nameOf.get(mp.answerIdForDay(sched, d)) || ''));
+  for (const k of mysteryFuture) mysteryPast.delete(k);
+  const window = (to) => { const u = new Set(mysteryFuture); for (let d = -3; d <= to; d++) for (const n of st.dailyAnswerNames(new Date(Date.now() + d * 86400000))) u.add(n); return u; };
+  ctx = { st, tk, tr, pf, unsafe: window(30), unsafePicked: window(120), mysteryPast };
   return ctx;
 }
 const D = 5; // the page's clock, 5 days back
@@ -65,22 +79,42 @@ export async function namesSafe(page, sel) {
   const names = await page.locator(sel).allInnerTexts();
   return names.every((n) => !unsafe.has(tr.normaliseGuess(n)));
 }
+// Random lists (the builder's five ideas, a search, a dropdown) often hold a
+// recent or future daily answer: with every future Mystery answer barred, only
+// about a third of the Trail careers are safe. So before the picture each such
+// name is swapped, in the page only, for a safe Trail name of about the same
+// length. The layout stays the app's own; the name is never read or written.
+// Returns how many were swapped.
+export async function maskNames(page, sel) {
+  const { st, tr, unsafe } = await lib();
+  const safe = st.stitchPlayers(osloDay(D).date).filter((x) => x.src === 't' && !unsafe.has(tr.normaliseGuess(x.name))).map((x) => x.name);
+  const texts = await page.locator(sel).allInnerTexts();
+  const shown = new Set(texts.map((t) => tr.normaliseGuess(t)));
+  const swaps = [];
+  texts.forEach((t, i) => {
+    if (!unsafe.has(tr.normaliseGuess(t))) return;
+    const pool = safe.filter((n) => !shown.has(tr.normaliseGuess(n)));
+    const by = pool.sort((a, b) => Math.abs(a.length - t.length) - Math.abs(b.length - t.length))[0];
+    if (!by) return;
+    shown.add(tr.normaliseGuess(by));
+    swaps.push([i, by]);
+  });
+  if (swaps.length) await page.evaluate(([q, sw]) => { const els = document.querySelectorAll(q); for (const [i, n] of sw) if (els[i]) els[i].textContent = n; }, [sel, swaps]);
+  if (!(await namesSafe(page, sel))) SKIP('a recent or future daily answer could not be swapped out');
+  return swaps.length;
+}
 
 async function openBuild(page, origin) {
-  for (let i = 0; i < 20; i++) {
-    await page.goto(`${origin}/play?stitch=new`, { waitUntil: 'domcontentloaded' });
-    await page.locator('.st-screen').waitFor({ state: 'visible', timeout: 15000 });
-    await page.waitForTimeout(400);
-    if (await namesSafe(page, '.st-pick-name')) return;
-  }
-  SKIP('the ideas list held a recent or future daily answer on every load');
+  await page.goto(`${origin}/play?stitch=new`, { waitUntil: 'domcontentloaded' });
+  await page.locator('.st-screen').waitFor({ state: 'visible', timeout: 15000 });
+  await page.waitForTimeout(400);
+  await maskNames(page, '.st-pick-name');
 }
 async function pick(page, origin) {
   const p = await pastPlayer();
   await openBuild(page, origin);
   await page.locator('.st-search .st-input').fill(p.name);
   await page.waitForTimeout(300);
-  if (!(await namesSafe(page, '.st-pick-name'))) SKIP('the search results held a recent or future daily answer');
   await page.locator('.st-pick', { hasText: p.name }).first().click();
   await page.locator('.st-career').waitFor({ state: 'visible', timeout: 5000 });
   await page.waitForTimeout(300);
@@ -134,7 +168,7 @@ export const states = [
     await openBuild(p, c.origin);
     await p.locator('.st-search .st-input').fill(pl.name.split(' ').slice(-1)[0].slice(0, 4));
     await p.waitForTimeout(300);
-    if (!(await namesSafe(p, '.st-pick-name'))) SKIP('the search results held a recent or future daily answer');
+    await maskNames(p, '.st-pick-name');
   } },
   { ...base, state: 'build-no-results', run: async (p, c) => { await openBuild(p, c.origin); await p.locator('.st-search .st-input').fill('Zqxw'); await p.waitForTimeout(300); } },
   { ...base, state: 'build-picked', run: (p, c) => pick(p, c.origin) },
@@ -176,18 +210,22 @@ export const states = [
     await p.locator('.st-h2h').waitFor({ state: 'visible', timeout: 15000 });
     await bottom(p);
   } },
-  // The five ideas are random, so the whole play is tried again (the saved
-  // play cleared first) until they hold no recent or future daily answer.
   { ...base, state: 'send-back', run: async (p, c) => {
-    for (let i = 0; i < 20; i++) {
-      if (i) await p.evaluate(() => { try { localStorage.removeItem('biq_stitch_play'); } catch { /* nothing */ } });
-      await finish(p, c.origin, { win: true, opts: { name: 'Kristoffer', tally: [1, 1] } });
-      await p.locator('.st-link', { hasText: /back/i }).click();
-      await p.locator('.st-screen').waitFor({ state: 'visible', timeout: 5000 });
-      await p.waitForTimeout(400);
-      if (await namesSafe(p, '.st-pick-name')) return;
-    }
-    SKIP('the ideas list held a recent or future daily answer on every try');
+    await finish(p, c.origin, { win: true, opts: { name: 'Kristoffer', tally: [1, 1] } });
+    await p.locator('.st-link', { hasText: /back/i }).click();
+    await p.locator('.st-screen').waitFor({ state: 'visible', timeout: 5000 });
+    await p.waitForTimeout(400);
+    await maskNames(p, '.st-pick-name');
+  } },
+  // A well-formed link whose player is in no list (there is no expiry: a link
+  // goes bad only when its player leaves the verified list, StitchUp.jsx:326).
+  { ...base, state: 'unknown-player', run: async (p, c) => {
+    const { st, tk } = await lib();
+    const hash = 'zzzzzzz';
+    if (st.findStitchPlayer(hash)) SKIP('the made-up hash matched a player');
+    const tok = tk.makeStitchToken({ hash, shown: 2, taunt: 3, name: 'Alex', tally: [0, 0] });
+    await p.goto(`${c.origin}/play?stitch=${encodeURIComponent(tok)}`, { waitUntil: 'domcontentloaded' });
+    await p.locator('.st-screen').waitFor({ state: 'visible', timeout: 15000 });
   } },
   // ── Broken, edge, language, size ──
   { ...base, state: 'broken', run: async (p, c) => { await p.goto(`${c.origin}/play?stitch=not-a-real-token`, { waitUntil: 'domcontentloaded' }); await p.locator('.st-screen').waitFor({ state: 'visible', timeout: 15000 }); } },

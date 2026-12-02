@@ -2,15 +2,16 @@
 // to six players). States for capture-batch-6.mjs (see batch-6-mystery-race.md).
 //
 // SPOILER RULE. The race's secret is never a daily answer from yesterday to a
-// month on (lib/mysteryRace.js barredDailyIds), but a daily further ahead could
-// be drawn. So every name on screen (the guesses typed here, an open dropdown,
-// the reveal at the end) is checked at run time against every daily answer
-// from 3 days ago to 30 days on (the app's own dailyAnswerNames, via
-// stitch-up.mjs; a wider window is impossible because the schedules come round
-// again); a picture that would show one is not taken. No name is written to a
-// file.
+// month on (lib/mysteryRace.js barredDailyIds), but a later Mystery day could
+// be drawn. So (via stitch-up.mjs's lib()):
+// - the guesses typed are Trail names that are no daily answer from 3 days ago
+//   to 30 days on and no Mystery answer from 3 days ago to the schedule's end;
+// - an open dropdown has any such name swapped in the page (maskNames);
+// - the reveal at the end must be a Mystery answer from before 3 days ago, or
+//   the race is played again.
+// No name is written to a file.
 import { SKIP } from '../harness.mjs';
-import { lib, namesSafe } from './stitch-up.mjs';
+import { lib, namesSafe, maskNames } from './stitch-up.mjs';
 import { osloDay } from '../batch-2/footle.mjs';
 
 const D = 5;
@@ -42,7 +43,9 @@ async function guess(page, name) {
   await input.click();
   await input.fill(name);
   await page.waitForTimeout(400);
-  const opt = page.locator('.tt-opt', { hasText: name }).first();
+  // The option whose name is exactly this one, not a longer name holding it.
+  const exact = new RegExp(`^${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`);
+  const opt = page.locator('.tt-opt').filter({ has: page.locator('.tt-opt-n', { hasText: exact }) }).first();
   if (!(await opt.count())) return false;
   await opt.click();
   await page.waitForTimeout(1200);
@@ -64,12 +67,14 @@ async function giveUp(page) {
   await page.waitForTimeout(500);
 }
 async function ended(page, origin) {
-  for (let i = 0; i < 6; i++) {
+  const { tr, mysteryPast } = await lib();
+  for (let i = 0; i < 20; i++) {
     await board(page, origin, 1);
     await giveUp(page);
-    if (await namesSafe(page, '.mpr-fin-name')) return;
+    const name = await page.locator('.mpr-fin-name').innerText();
+    if (mysteryPast.has(tr.normaliseGuess(name)) && (await namesSafe(page, '.mpr-fin-name'))) return;
   }
-  SKIP('every secret drawn was a recent or future daily answer');
+  SKIP('no secret drawn was a past Mystery answer');
 }
 
 const S = { top: '.mpr-top', chips: '.mpr-sc', card: '.mpr-card', search: '.mpr-search', list: '.mq-list li', give: '.mq-give', win: '.mpr-win', reveal: '.mpr-reveal', another: '.pp-go' };
@@ -77,6 +82,30 @@ const base = { screen: 'mrace', daysBack: D, selectors: S, settle: 700 };
 
 export const states = [
   { ...base, state: 'first-turn', run: (p, c) => start(p, c.origin) },
+  // Two players: the default count, with its own chip layout (mysteryRace.css:100-102).
+  { ...base, state: 'two-players', run: (p, c) => start(p, c.origin, { players: 2 }) },
+  // A refusal in the field: text that names nobody, then Enter (MysteryRace.jsx:294-299).
+  // It shows for 1.4 s, so the picture is taken at once.
+  { ...base, state: 'note-pick', settle: 100, run: async (p, c) => {
+    await start(p, c.origin);
+    await p.locator('.mpr-search input').fill('Zqxw');
+    await p.locator('.mpr-search input').press('Enter');
+    await p.waitForTimeout(150);
+    await p.locator('.mpr-search.is-note').waitFor({ state: 'visible', timeout: 2000 });
+  } },
+  // The same player twice: "Already guessed", the turn kept (MysteryRace.jsx:247-253).
+  { ...base, state: 'note-repeat', settle: 100, run: async (p, c) => {
+    await start(p, c.origin);
+    const names = await safeGuesses(4);
+    let done = null;
+    for (const n of names) { if (await guess(p, n)) { done = n; break; } }
+    if (!done) SKIP('no safe guess was in the race pool');
+    if (await p.locator('.mpr-win').count()) SKIP('a guess named the secret');
+    await p.locator('.mpr-search input').fill(done);
+    await p.locator('.mpr-search input').press('Enter');
+    await p.waitForTimeout(150);
+    await p.locator('.mpr-search.is-note').waitFor({ state: 'visible', timeout: 2000 });
+  } },
   { ...base, state: 'three-guesses', run: (p, c) => board(p, c.origin, 3) },
   { ...base, state: 'dropdown', run: async (p, c) => {
     await start(p, c.origin);
@@ -84,7 +113,7 @@ export const states = [
     await p.locator('.mpr-search input').click();
     await p.locator('.mpr-search input').fill(name.slice(0, 4));
     await p.waitForTimeout(500);
-    if (!(await namesSafe(p, '.tt-opt-n'))) SKIP('the dropdown held a recent or future daily answer');
+    await maskNames(p, '.tt-opt-n');
   } },
   { ...base, state: 'rules-open', run: async (p, c) => { await start(p, c.origin); await p.locator('.mpr-top .mq-tile').last().click(); await p.waitForTimeout(300); } },
   { ...base, state: 'give-up-armed', run: async (p, c) => { await board(p, c.origin, 2); await p.locator('.mq-give').click(); await p.waitForTimeout(300); await p.locator('.mq-give').scrollIntoViewIfNeeded(); } },
