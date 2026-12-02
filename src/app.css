@@ -162,6 +162,11 @@ a{-webkit-tap-highlight-color:transparent;}
 }
 html,#root{background:var(--bg);min-height:100vh;min-height:100dvh;scroll-behavior:smooth;}
 body{font-family:var(--font);background:var(--bg);color:var(--text);min-height:100vh;min-height:100dvh;-webkit-font-smoothing:antialiased;transition:color 0.18s;-webkit-overflow-scrolling:touch;scroll-behavior:smooth;overscroll-behavior-y:contain;}
+/* Form controls draw in the browser's own face unless told otherwise, and one
+   button at a time kept forgetting (sign-in links, "?", "Got it", Settings rows;
+   groundwork batches 3-5, 2 Dec 2026). One rule ends it; a class or inline
+   font still wins. */
+button,input,select,textarea{font-family:inherit;}
 
 /* ── DESIGN-SYSTEM UTILITIES ─────────────────────────────────────────── */
 /* Numeric displays (scores, timers, IQ, streak counters). Tabular-nums prevents
