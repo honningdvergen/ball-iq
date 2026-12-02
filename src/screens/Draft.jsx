@@ -498,7 +498,7 @@ function Season({ shareCard, result, number, picks, shown, played, hard, isPract
                 <span className="dr-xi-who">
                   <b>{p.n}</b>
                   {/* The word joiner keeps "18–19" whole if the line ever wraps. */}
-                  <i aria-hidden="true">{t("dr.xiFinished", { season: shortSeason(sq.season).replace("–", "–⁠"), club: shortClub(sq.club), pos: ord(sq.pos) })}</i>
+                  <i aria-hidden="true">{t("dr.xiFinished", { season: shortSeason(sq.season).replace("–", "–\u2060"), club: shortClub(sq.club), pos: ord(sq.pos) })}</i>
                   <span className="sr-only">{t("dr.xiFinished", { season: sq.season, club: sq.club, pos: ord(sq.pos) })}</span>
                 </span>
                 <span className="dr-xi-num">
