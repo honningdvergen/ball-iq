@@ -1014,7 +1014,7 @@ function FriendProfileScreenImpl({ friendId, onBack, onChallenge, onToast }) {
             position:"absolute", right:12, top:"50%", transform:"translateY(-50%)",
             width:36, height:36, borderRadius:10,
             background:"transparent", border:"1px solid var(--border)",
-            color:"var(--t1)", fontSize:20, lineHeight:1, cursor:"pointer",
+            color:"var(--t1)", fontSize:20, fontFamily:"inherit", lineHeight:1, cursor:"pointer",
             display:"flex", alignItems:"center", justifyContent:"center",
             WebkitTapHighlightColor:"transparent",
           }}
@@ -2302,7 +2302,7 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 14 }}>
                 <span style={{ fontSize: 10, fontWeight: 900, letterSpacing: 2, color: pal.accent, border: `1px solid ${pal.accent}66`, borderRadius: 999, padding: "3px 9px" }}>{t("pf.EXAMPLE")}</span>
                 <button type="button" onClick={dismissSample} aria-label={t("pf.close")}
-                        style={{ width: 44, height: 44, margin: "-6px -8px -6px 0", borderRadius: 999, border: "none", background: "rgba(255,255,255,0.10)", color: pal.text, fontSize: 16, fontWeight: 800, cursor: "pointer", lineHeight: 1, display: "inline-flex", alignItems: "center", justifyContent: "center" }}>&#10005;</button>
+                        style={{ width: 44, height: 44, margin: "-6px -8px -6px 0", borderRadius: 999, border: "none", background: "rgba(255,255,255,0.10)", color: pal.text, fontSize: 16, fontWeight: 800, fontFamily: "inherit", cursor: "pointer", lineHeight: 1, display: "inline-flex", alignItems: "center", justifyContent: "center" }}>&#10005;</button>
               </div>
               <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
                 <div style={{ flex: 1, minWidth: 0 }}>
