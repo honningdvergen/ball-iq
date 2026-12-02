@@ -1346,15 +1346,17 @@ export default {
   'dr.kickoff': 'Arranca la liga',
   'dr.tapSkip': ' · toca para saltar',
   'dr.ptsSmall': ' puntos',
-  'dr.goalsLine': 'Ganados {w}, empatados {d}, perdidos {l} · goles {gf}–{ga}',
+  'dr.goalsLine': 'Goles {gf}–{ga}',
   'dr.parPractice': 'Par de este tablero: {par} puntos',
   'dr.parToday': 'Par de hoy: {par} puntos',
   'dr.vAll': 'Con {pts} puntos se gana la liga en todas las temporadas desde 1995.',
   'dr.vSome': 'Con {pts} puntos se gana la liga en {n} de las {total} temporadas desde 1995.',
   'dr.vDown': 'Con {pts} puntos se baja en {n} de las {total} temporadas desde 1995.',
   'dr.vNever': 'Con {pts} puntos nunca se ha ganado la liga. Lo normal es acabar {pos}.',
-  'dr.whyStarted': '{name} fue titular en {n} de los 38 partidos de liga de la temporada {season}. Lo sustituyó un suplente de un equipo que descendió.',
-  'dr.whyPlayed': '{name} jugó {n} de los 38 partidos de liga de la temporada {season}. Lo sustituyó un suplente de un equipo que descendió.',
+  // 2 Dec 2026: NOT YET READ BY A NATIVE REVIEWER.
+  'dr.whyStartedBench': '{name} solo fue titular en {n} de los 38 partidos de liga de la temporada {season} y salió desde el banquillo en {su} más. Un suplente de un equipo que descendió jugó el resto.',
+  'dr.whyStarted': '{name} solo fue titular en {n} de los 38 partidos de liga de la temporada {season}. Un suplente de un equipo que descendió jugó los otros {rest}.',
+  'dr.whyPlayed': '{name} solo jugó {n} de los 38 partidos de liga de la temporada {season}. Un suplente de un equipo que descendió jugó los otros {rest}.',
   'dr.whyNobody': 'Nadie de tu once se perdió muchos partidos.',
   'dr.top': '{name} marcó {g} en la temporada {season}.',
   'dr.xiFinished': '{club} {season} · {pos}',
@@ -1414,6 +1416,8 @@ export default {
   'su.sendBack': 'Devuélvesela',
   'su.broken': 'Esta encerrona se ha roto',
   'su.brokenSub': 'El enlace está roto o incompleto. Pide a tu colega que te lo vuelva a mandar, o prepara uno tú.',
+  'su.gone': 'Este jugador ya no está en el juego',
+  'su.goneSub': 'El futbolista de esta encerrona ya no está en la lista de Ball IQ, así que no se puede jugar. Pide otra a tu colega, o prepara una tú.',
   // Ligas entre colegas
   'lg.dayLetters': 'L M X J V S D',
   'lg.weekOf': 'Semana del {d}',
@@ -1825,10 +1829,6 @@ export default {
   'cq.all': 'Ver los {n}',
   'cq.missing': '¿No está tu club?',
   'cq.missingSub': 'Añadimos clubes nuevos a menudo, y vienen más ligas.',
-  'cq.soonAria': 'Pronto, más quiz de clubes',
-  'cq.soon': 'Pronto, más',
-  'cq.soonSub': 'Vienen más paquetes de clubes. ¡Sigue jugando para estar listo!',
-  'cq.gotIt': '¡Entendido!',
   // Listas Top 10
   'tl.lists_one': '{n} lista',
   'tl.lists_other': '{n} listas',
@@ -1887,6 +1887,7 @@ export default {
   'sg.hintAria': 'Revelar una letra del estadio de {club}',
   'sg.hint': 'Pista',
   'sg.answers': 'Enséñame las respuestas',
+  'sg.missSr': 'No es ninguno de estos estadios. Prueba otra vez.',
   // Pantallas de carga
   'ld.loading': 'Cargando',
   'ld.signin': 'Cargando el inicio de sesión',
@@ -2093,6 +2094,7 @@ export default {
   'ts.modeFail': '⚠️ No se ha podido empezar el modo',
   'ts.packDone': 'Te sabes el paquete de {name} de memoria: alguna de estas se repetirá',
   'ts.noClubQs': 'Aún no hay preguntas de este club',
+  'ts.clubLoadFail': 'Las preguntas no se han cargado. Revisa tu conexión.',
   'ts.clubFail': '⚠️ No se ha podido empezar el quiz del club',
   'ts.noCompQs': 'Aún no hay preguntas de esta competición',
   'ts.leagueFail': '⚠️ No se ha podido empezar el quiz de la liga',
@@ -2474,4 +2476,6 @@ export default {
   'lg.levelD': 'Va por delante quien tenga más dieces perfectos y, después, quien haya puntuado más días. Un diez perfecto es un juego que dio exactamente 10 puntos. Si sigue el empate, compartís el puesto.',
   'lg.close': 'Cerrar',
   'lg.f1b': 'Puntúan Footle, Daily 7, Transfer Trail, Top 10 y Mystery Player.',
+  // 2 Dec 2026, NOT YET READ BY A NATIVE REVIEWER.
+  'rc.answer': 'La respuesta',
 };

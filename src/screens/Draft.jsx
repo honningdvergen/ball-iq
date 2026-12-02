@@ -22,7 +22,8 @@
 // feeds no streak, no day bar and no "Next up": an optional bonus. See the
 // note on board() in draftModel.js for why it is not a full daily yet.
 import GameHeader, { GameLine } from "../components/GameHeader.jsx";
-import React, { useCallback, useEffect, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { pitchName } from "../lib/draftNames.js";
 import { Info, RefreshCw } from "lucide-react";
 import { dayIndexForDate } from "../lib/date.js";
 import {
@@ -274,7 +275,7 @@ function DraftGame({ D, day, isPractice, onBack, services, onAnother }) {
         )} />
       {info && <DraftInfo onClose={() => setInfo(false)} />}
 
-      <Pitch picks={picks} chosen={chosen} />
+      <Pitch picks={picks} chosen={chosen} done={done} />
       {/* Not before the first pick (28 Nov 2026): "On course for 34 points" over
           eleven empty places is what a relegated side's stand-ins would score,
           and read as a verdict on a team nobody had picked yet. */}
@@ -379,10 +380,31 @@ function DraftInfo({ onClose }) {
 // The eleven so far, attack at the top. A place lights up when it is filled;
 // the man being considered shows where he would go. Each man stands on his own
 // side of the pitch (lineUp, draftModel.js), not just the next place along.
-function Pitch({ picks, chosen }) {
+function Pitch({ picks, chosen, done }) {
   const t = useT();
+  const ref = useRef(null);
+  // THE FINISHED PITCH NEVER CUTS A NAME (design session, 2 Dec 2026). Each name
+  // is hyphenated at its syllables (lib/draftNames.js) and may take two lines;
+  // one that still overflows its chip or needs a third line steps to 11, then to
+  // 10.5 with -0.01em: the one written exception to the 12 floor (ruling about
+  // 23:30), on this pitch only, for the few names that need it at that width.
+  useLayoutEffect(() => {
+    if (!done || !ref.current) return undefined;
+    const fit = () => {
+      for (const b of ref.current.querySelectorAll(".dr-slot.is-on b")) {
+        for (const [size, track] of [["12px", ""], ["11px", ""], ["10.5px", "-0.01em"]]) {
+          b.style.fontSize = size; b.style.letterSpacing = track;
+          const lines = Math.round(b.getBoundingClientRect().height / (parseFloat(size) * 1.1));
+          if (b.scrollWidth <= b.clientWidth + 0.5 && lines <= 2) break;
+        }
+      }
+    };
+    fit();
+    window.addEventListener("resize", fit);
+    return () => window.removeEventListener("resize", fit);
+  }, [done, picks]);
   return (
-    <div className="dr-pitch" role="list" aria-label={t("dr.xi")}>
+    <div ref={ref} className="dr-pitch" role="list" aria-label={t("dr.xi")}>
       {LINES.map((pos) => {
         const men = picks.filter((x) => x.p.p === pos).map((x) => ({ x, lane: x.p.lane }));
         if (chosen?.p === pos) men.push({ ghost: true, lane: chosen.lane });
@@ -394,7 +416,7 @@ function Pitch({ picks, chosen }) {
               const ghost = !!at[i]?.ghost;
               return (
                 <div key={i} role="listitem" className={`dr-slot${x ? " is-on" : ghost ? " is-ghost" : ""}`}>
-                  {x ? <><b>{surname(x.p.n)}</b><i>{x.sq.season.slice(2)}</i></>
+                  {x ? <><b>{done ? pitchName(x.p.id, surname(x.p.n)) : surname(x.p.n)}</b><i>{x.sq.season.slice(2)}</i></>
                     : ghost ? <b>{surname(chosen.n)}</b>
                       : <span>{t(`dr.ab.${pos}`)}</span>}
                 </div>
@@ -448,7 +470,7 @@ function Season({ shareCard, result, number, picks, shown, played, hard, isPract
   }, [se, number, par, shareCard]);
 
   return (
-    <div className="dr-season">
+    <div className={`dr-season${played ? " is-played" : ""}`}>
       <div className="dr-record">
         <span className="dr-record-n">{w}<i>–</i>{d}<i>–</i>{l}</span>
         <span className="dr-record-l">{t("dr.wdl")}</span>
@@ -456,6 +478,13 @@ function Season({ shareCard, result, number, picks, shown, played, hard, isPract
       <button type="button" className="dr-ticker" onClick={onSkip} aria-label={played ? t("dr.matchesAria") : t("dr.skipAria")}>
         {se.matches.map((m, i) => <i key={i} className={i < shown ? `is-${m.r}` : undefined} />)}
       </button>
+      {/* The strip's key, once the season has played (2 Dec 2026): the record
+          above it is small now, and the squares say which was which. */}
+      {played && (
+        <div className="dr-key" aria-hidden="true">
+          {["w", "d", "l"].map((r) => <span key={r}><i className={`is-${r}`} />{t(`dr.r.${r}`)}</span>)}
+        </div>
+      )}
       {!played && (
         <div className="dr-tick-note" aria-hidden="true">
           {last ? t(last.home ? "dr.mdHome" : "dr.mdAway", { n: shown, r: t(`dr.r.${last.r}`), f: last.f, a: last.a, pos: ord(last.place) }) : t("dr.kickoff")}
@@ -475,7 +504,11 @@ function Season({ shareCard, result, number, picks, shown, played, hard, isPract
           <p className="dr-verdict">{verdict}</p>
           <p className="dr-why">
             {absent.p.on < 0.8
-              ? t(absent.sq.split ? "dr.whyStarted" : "dr.whyPlayed", { name: absent.p.n, n: absent.p.st, season: absent.sq.season })
+              // Starts and games off the bench told apart (2 Dec 2026): "started 13"
+              // beside "35 played" in the list read as a contradiction.
+              ? (absent.sq.split && absent.p.su > 0
+                ? t("dr.whyStartedBench", { name: absent.p.n, n: absent.p.st, su: absent.p.su, season: absent.sq.season })
+                : t(absent.sq.split ? "dr.whyStarted" : "dr.whyPlayed", { name: absent.p.n, n: absent.p.st, rest: 38 - absent.p.st, season: absent.sq.season }))
               : <>{t("dr.whyNobody")} {top.p.g > 0 ? t("dr.top", { name: top.p.n, g: top.p.g, season: top.sq.season }) : ""}</>}
           </p>
 

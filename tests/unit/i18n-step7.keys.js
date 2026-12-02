@@ -4,6 +4,8 @@
 // purpose. Keys with a plural (_one / _other) print the English the screen
 // printed for that count; ord.n is never printed in English (ordinalText).
 export const STEP7_EN = {
+  // Round 3 fixes (2 Dec 2026): new words, not a replaced literal.
+  'ts.clubLoadFail': 'The questions did not load. Check your connection.',
   'share.footleStreak_one': '🔥 {n}-day Footle streak',
   'share.footleStreak_other': '🔥 {n}-day Footle streak',
   'ord.n': '{n}',
@@ -62,15 +64,17 @@ export const STEP7_EN = {
   'dr.kickoff': 'Kick-off',
   'dr.tapSkip': ' · tap to skip',
   'dr.ptsSmall': ' points',
-  'dr.goalsLine': 'Won {w}, drew {d}, lost {l} · goals {gf}–{ga}',
+  'dr.goalsLine': 'Goals {gf}–{ga}',
   'dr.parPractice': 'Par for this board: {par} points',
   'dr.parToday': 'Par today: {par} points',
   'dr.vAll': '{pts} points wins the league in every season since 1995.',
   'dr.vSome': '{pts} points wins the league in {n} of the {total} seasons since 1995.',
   'dr.vDown': '{pts} points goes down in {n} of the {total} seasons since 1995.',
   'dr.vNever': '{pts} points has never won the league. It usually finishes {pos}.',
-  'dr.whyStarted': '{name} started {n} of the 38 league games in {season}. A stand-in from a relegated side filled in for him.',
-  'dr.whyPlayed': '{name} played {n} of the 38 league games in {season}. A stand-in from a relegated side filled in for him.',
+  // 2 Dec 2026 (design session batch 2, Alex saw it): starts and games off the bench told apart.
+  'dr.whyStartedBench': '{name} started only {n} of the 38 league games in {season} and came off the bench in {su} more. A stand-in from a relegated side played the rest.',
+  'dr.whyStarted': '{name} started only {n} of the 38 league games in {season}. A stand-in from a relegated side played the other {rest}.',
+  'dr.whyPlayed': '{name} played only {n} of the 38 league games in {season}. A stand-in from a relegated side played the other {rest}.',
   'dr.whyNobody': 'Nobody in your eleven missed much.',
   'dr.top': '{name} scored {g} in {season}.',
   'dr.xiFinished': '{season} {club} · {pos}',
@@ -531,10 +535,6 @@ export const STEP7_EN = {
   'cq.all': 'Show all {n}',
   'cq.missing': 'Missing your club?',
   'cq.missingSub': 'New clubs are added regularly — more leagues are on the way.',
-  'cq.soonAria': 'More club quizzes coming soon',
-  'cq.soon': 'More Coming Soon',
-  'cq.soonSub': 'Additional club packs are on the way. Keep playing to stay ready!',
-  'cq.gotIt': 'Got it!',
   'tl.lists_one': '{n} list',
   'tl.lists_other': '{n} lists',
   'tl.todayAria': '{title}: today\'s daily',
@@ -1241,4 +1241,9 @@ export const STEP7_EN = {
   'lg.levelD': 'Whoever has more perfect 10s is ahead, then whoever has scored on more days. A perfect 10 is a game that gave exactly 10 points. Still level: you share the place.',
   'lg.close': 'Close',
   'lg.f1b': 'Points from Footle, Daily 7, Transfer Trail, Top 10 and Mystery Player.',
+  'rc.answer': 'The answer',
+  'sg.missSr': 'Not one of these grounds. Try again.',
+  // Stitch-up: a whole link whose player has left the list (round 3).
+  'su.gone': 'This player is no longer in the game',
+  'su.goneSub': 'The footballer in this stitch-up has left Ball IQ\'s list, so it can\'t be played. Ask your mate for another, or make one of your own.',
 };

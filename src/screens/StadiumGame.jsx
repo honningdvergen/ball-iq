@@ -41,6 +41,15 @@ function saveState(leagueId, state) {
   try { localStorage.setItem(KEY_PREFIX + leagueId, JSON.stringify(state)); } catch {}
 }
 
+// ⚠️ GIVING UP IS NOT A FULL SCORE (round 3, 2 Dec 2026). Giving up fills
+// `solved` with every club so the board can show the answers, and the picker
+// and the counter read that as "20/20" (the counter in green). `named` keeps
+// the clubs the player named themselves, saved at the moment of giving up. A
+// run given up before this field existed has no record of it: it reads "–".
+function namedCount(state) {
+  return Array.isArray(state.named) ? state.named.length : "–";
+}
+
 // Masked display: revealed letters stay letters, everything else becomes a
 // dot — but spaces survive, so "······ ·····" still telegraphs word shape,
 // which is itself part of the fun.
@@ -147,7 +156,7 @@ export default function StadiumGame({ onExit, shareCard }) {
                   <div style={{ fontSize: 12, color: "var(--t2)" }}>{l.season}</div>
                 </div>
                 <span className="numeric-mono" style={{ fontSize: 13.5, fontWeight: 700, color: done ? "var(--accent)" : "var(--t2)" }}>
-                  {done ? "✓ " : ""}{saved.gaveUp ? solvedN : solvedN}/{l.clubs.length}
+                  {done ? "✓ " : ""}{saved.gaveUp ? namedCount(saved) : solvedN}/{l.clubs.length}
                 </span>
               </button>
             );
@@ -166,6 +175,11 @@ function StadiumBoard({ league, onExit, shareCard }) {
   const [text, setText] = useState("");
   const [shake, setShake] = useState(false);
   const [justSolved, setJustSolved] = useState(null);
+  // A miss was a shake, a sound and a vibration, and nothing a screen reader
+  // could hear (round 3, 2 Dec 2026). Each miss bumps this count; the live
+  // region below says the line again, a no-break space added on every other
+  // miss so the same words are announced twice in a row.
+  const [missN, setMissN] = useState(0);
   // Two-tap confirm for the reset. A window.confirm() blocks the whole webview
   // and looks like a browser, not the app; a second tap on the same button is
   // lighter and undoable by simply not tapping again.
@@ -177,6 +191,9 @@ function StadiumBoard({ league, onExit, shareCard }) {
   // are needed, which is exactly why this is one hook and not three copies.
   const { inputRef, kbInset, keepInputVisible } = useKeyboardAwareInput();
   const solvedSet = useMemo(() => new Set(state.solved), [state.solved]);
+  // After a give-up, the clubs the player named keep their green; the rest
+  // were revealed and stay grey.
+  const namedSet = useMemo(() => new Set(Array.isArray(state.named) ? state.named : []), [state.named]);
   // Every solved stadium inserts a row above the input.
   useEffect(keepInputVisible, [solvedSet.size, keepInputVisible]);
   const done = solvedSet.size === total;
@@ -269,7 +286,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
     if (e.key !== "Enter") return;
     // Enter with no match = the "that's not it" beat; matches land on
     // keystroke so Enter only ever means a miss.
-    if (text.trim()) { haptic("wrong"); playSound("wrong"); setShake(true); setTimeout(() => setShake(false), 420); }
+    if (text.trim()) { haptic("wrong"); playSound("wrong"); setShake(true); setTimeout(() => setShake(false), 420); setMissN((n) => n + 1); }
   };
 
   const toggleClubs = () => { haptic("select"); setState((s) => ({ ...s, clubsHidden: !s.clubsHidden })); };
@@ -279,7 +296,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
   };
   const giveUp = () => {
     const nextSolved = league.clubs.map((c) => c.club);
-    setState((s) => ({ ...s, gaveUp: true, solved: nextSolved }));
+    setState((s) => ({ ...s, gaveUp: true, named: s.solved, solved: nextSolved }));
     finish(state.solved, true);
   };
 
@@ -306,7 +323,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
 
   const resetRun = () => {
     setConfirmReset(false);
-    setState({ solved: [], clubsHidden: false, letters: {}, gaveUp: false });
+    setState({ solved: [], clubsHidden: false, letters: {}, gaveUp: false, named: [] });
     setText("");
     try { inputRef.current?.focus(); } catch {}
   };
@@ -319,9 +336,13 @@ function StadiumBoard({ league, onExit, shareCard }) {
           <div style={{ fontSize: 20, fontWeight: 900, letterSpacing: "-0.4px", color: "var(--text)" }}>{t("sg.title")}</div>
           <div style={{ fontSize: 12.5, color: "var(--t2)" }}>{league.name} · {league.season}</div>
         </div>
-        <div className="numeric-mono" aria-live="polite" style={{ fontSize: 16, fontWeight: 700, color: solvedSet.size === total ? "var(--accent)" : "var(--t2)" }}>
-          {state.gaveUp ? state.solved.length : solvedSet.size}/{total}
+        <div className="numeric-mono" aria-live="polite" style={{ fontSize: 16, fontWeight: 700, color: !state.gaveUp && solvedSet.size === total ? "var(--accent)" : "var(--t2)" }}>
+          {state.gaveUp ? namedCount(state) : solvedSet.size}/{total}
         </div>
+      </div>
+
+      <div className="sr-only" role="status" aria-live="assertive" aria-atomic="true">
+        {missN > 0 ? t("sg.missSr") + (missN % 2 ? "" : "\u00a0") : ""}
       </div>
 
       {!done && (
@@ -345,7 +366,11 @@ function StadiumBoard({ league, onExit, shareCard }) {
           <div style={{ display: "flex", gap: 8, marginTop: 10, alignItems: "center" }}>
             {/* Hard mode, not a hint. Hiding the clubs is the pure recall run
                 the cold start used to force on everybody; it is now opt-in. */}
-            <button onClick={toggleClubs} aria-pressed={state.clubsHidden}
+            {/* hit44 (app.css): 44 to the thumb, unchanged to the eye, on this
+                screen's six text buttons (round 3, 2 Dec 2026: Hint was 29
+                tall, this one 36, Start over 35, the answers link 32, Share and
+                Run it again 43). */}
+            <button className="hit44" onClick={toggleClubs} aria-pressed={state.clubsHidden}
               style={{ padding: "9px 14px", borderRadius: 11, background: "var(--s2)", border: "1px solid var(--border)", color: "var(--text)", fontFamily: "inherit", fontSize: 13, fontWeight: 700, cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 6 }}>
               <Lightbulb size={13} strokeWidth={2.5} aria-hidden="true" />
               {showClubs ? t("sg.hideClubs") : t("sg.showClubs")}
@@ -363,6 +388,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
                 board has nothing to reset and the control would be noise. */}
             {(solvedSet.size > 0 || hintsUsed > 0) && (
               <button
+                className="hit44"
                 onClick={() => {
                   if (!confirmReset) { setConfirmReset(true); return; }
                   setConfirmReset(false);
@@ -397,11 +423,11 @@ function StadiumBoard({ league, onExit, shareCard }) {
           </div>
           <div style={{ display: "flex", gap: 8, justifyContent: "center", marginTop: 14, flexWrap: "wrap" }}>
             {!state.gaveUp && (
-              <button onClick={share} style={{ padding: "12px 22px", borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)", background: "var(--accent)", border: "none", color: "#0a1a00", fontFamily: "inherit", fontSize: 14, fontWeight: 800, cursor: "pointer" }}>
+              <button className="hit44" onClick={share} style={{ padding: "12px 22px", borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)", background: "var(--accent)", border: "none", color: "#0a1a00", fontFamily: "inherit", fontSize: 14, fontWeight: 800, cursor: "pointer" }}>
                 {t("sg.shareBtn")}
               </button>
             )}
-            <button onClick={resetRun} style={{ padding: "12px 18px", borderRadius: 12, background: "var(--s2)", border: "1px solid var(--border)", color: "var(--text)", fontFamily: "inherit", fontSize: 14, fontWeight: 700, cursor: "pointer" }}>
+            <button className="hit44" onClick={resetRun} style={{ padding: "12px 18px", borderRadius: 12, background: "var(--s2)", border: "1px solid var(--border)", color: "var(--text)", fontFamily: "inherit", fontSize: 14, fontWeight: 700, cursor: "pointer" }}>
               {t("sg.again")}
             </button>
           </div>
@@ -441,10 +467,11 @@ function StadiumBoard({ league, onExit, shareCard }) {
           // Solved stays GREEN. That is the mode's core feedback and club
           // colour must not compete with it, so identity lives on the chip and
           // the tint only dresses rows still to be named.
+          const byPlayer = !state.gaveUp || namedSet.has(c.club);
           const bg = isSolved
-            ? (state.gaveUp && !flash ? "var(--s2)" : "rgba(88,204,2,0.10)")
+            ? (!byPlayer && !flash ? "var(--s2)" : "rgba(88,204,2,0.10)")
             : (col ? `linear-gradient(90deg, ${tint(lift(col), 0.22)} 0%, ${tint(lift(col), 0.04)} 100%)` : "var(--s2)");
-          const bd = isSolved && !state.gaveUp
+          const bd = isSolved && byPlayer
             ? "rgba(88,204,2,0.35)"
             : (col ? tint(lift(col), 0.38) : "var(--border)");
           return (
@@ -481,7 +508,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
                    "Hint" is also the word this screen already uses — the
                    counter below the input reads "No hints yet" / "3 hints" and
                    is fed by this exact button. */
-                <button onClick={() => revealLetter(c.club)} aria-label={t("sg.hintAria", { club: c.club })}
+                <button className="hit44" onClick={() => revealLetter(c.club)} aria-label={t("sg.hintAria", { club: c.club })}
                   style={{ flexShrink: 0, padding: "6px 10px", borderRadius: 9, background: "transparent", border: "1px solid var(--border)", color: "var(--t2)", fontFamily: "inherit", fontSize: 12, fontWeight: 700, cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 5 }}>
                   <Lightbulb size={11} strokeWidth={2.5} aria-hidden="true" />
                   {t("sg.hint")}
@@ -505,7 +532,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
           bars with nothing to read, which also pushed real content under the
           keyboard. See the note on the empty-board card above. */}
       {!done && solvedSet.size > 0 && (
-        <button onClick={giveUp}
+        <button className="hit44" onClick={giveUp}
           style={{ marginTop: 16, display: "block", marginLeft: "auto", marginRight: "auto", padding: 8, background: "none", border: "none", color: "var(--t3)", fontFamily: "inherit", fontSize: 13, fontWeight: 700, textDecoration: "underline", cursor: "pointer" }}>
           {t("sg.answers")}
         </button>

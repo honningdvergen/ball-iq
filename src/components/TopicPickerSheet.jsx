@@ -111,7 +111,7 @@ export function TopicPickerSheet({ value, onDone, onClose }) {
         </button>
         <div style={{display:"flex",gap:6,marginTop:16,padding:4,borderRadius:14,background:"var(--s1)",border:"1px solid var(--border)"}}>
           {[{ id: "leagues", label: t("tp.leagues") }, { id: "clubs", label: t("tp.clubs") }, { id: "tournaments", label: t("tp.tournaments") }].map(tb => (
-            <button key={tb.id} onClick={() => { setTab(tb.id); setQ(""); }} style={{flex:1,borderRadius:10,padding:9,textAlign:"center",fontSize:13,cursor:"pointer",fontFamily:"inherit",
+            <button key={tb.id} className="hit44" onClick={() => { setTab(tb.id); setQ(""); }} style={{flex:1,borderRadius:10,padding:9,textAlign:"center",fontSize:13,cursor:"pointer",fontFamily:"inherit",
               ...(tab === tb.id ? {background:"var(--s2)",border:"1px solid #3E4150",fontWeight:800,color:"var(--t1)"} : {background:"transparent",border:"1px solid transparent",fontWeight:700,color:"var(--t2)"})}}>{tb.label}</button>
           ))}
         </div>

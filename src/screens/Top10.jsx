@@ -69,6 +69,9 @@ const isCalm = () => {
 // installed app past its bundled schedule does not refetch before drawing it.
 export function useTop10Data(date, listId, { library = false } = {}) {
   const [state, setState] = useState({ data: null, failed: false });
+  // `retry` loads again after a failure (the browser's Try again, 2 Dec 2026).
+  const [attempt, setAttempt] = useState(0);
+  const retry = useCallback(() => { setState({ data: null, failed: false }); setAttempt((n) => n + 1); }, []);
   useEffect(() => {
     let live = true;
     (async () => {
@@ -98,8 +101,8 @@ export function useTop10Data(date, listId, { library = false } = {}) {
     // The day asked for when the screen opened decides whether to fetch; a
     // clock that passes midnight with the screen open does not fetch again.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-  return state;
+  }, [attempt]);
+  return { ...state, retry };
 }
 
 // In the app, the header every game has (components/GameHeader.jsx, 30 Nov
@@ -476,7 +479,7 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
     picture: (
       <>
         <p className="rc-q">{list.title}</p>
-        <ol className="rc-ten" aria-label={t("top10.theTen")}>
+        <ol className={`rc-ten${g.perfect ? " is-perfect" : ""}`} aria-label={t("top10.theTen")}>
           {list.slots.map((s, i) => (
             <li key={s.key} className={g.found[i] ? undefined : "is-miss"}>
               <i>{i + 1}</i>

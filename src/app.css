@@ -255,6 +255,12 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
    shorter rim and tighter spacing so the action column doesn't dominate. */
 .results-actions{display:flex;flex-direction:column;gap:8px;}
 .results-actions .btn-3d{min-height:0;padding:12px 20px;font-size:15px;margin:0!important;}
+/* 44 to the thumb, unchanged to the eye (round 3, 2 Dec 2026): on Hot Streak's and True or False's
+   finish these buttons were 43 ("Run it back", Share) and the text link 37 ("Back to Home"). An
+   invisible box over each reaches 44; the 8 between them leaves room. */
+.results-actions .btn-3d::after{content:"";position:absolute;left:0;right:0;top:50%;min-height:44px;height:100%;transform:translateY(-50%);}
+.results-exit{position:relative;}
+.results-exit::after{content:"";position:absolute;left:0;right:0;top:50%;height:44px;transform:translateY(-50%);}
 .results-actions .btn-3d:active,.results-actions .btn-3d.is-pressed{transform:scale(0.97);opacity:0.92;}
 .results-actions .btn-3d.ghost:active,.results-actions .btn-3d.ghost.is-pressed{opacity:0.85;}
 .results-row{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;}
@@ -4187,3 +4193,7 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
    press shows the large version there); at 120% they had 5 of the bar's 46 left for padding. */
 html.tz-on :is(.lt-display,.rc-num,.dr-record-n,.dr-points,.onboard-mark,.biql-wm,.tab-label,.tab-pill i){-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 html.tz-on :is(.lt-title,.gh-name,.hg-greet,.page-title,.onboard-title,.online-hub .oh-h1,.online-hub .oh-q,.mq-fin-name,.profile-screen .gp-name,.biql-hero h1){-webkit-text-size-adjust:var(--tz-title,100%);text-size-adjust:var(--tz-title,100%);}
+/* The Ball IQ card's league row, the one row that is a button (BallIqCardFace.jsx): 40 tall on the
+   signed-in card, 42 on the others. 44 to the thumb (round 3, 2 Dec 2026), unchanged to the eye. */
+.bq-pick{position:relative;}
+.bq-pick::after{content:"";position:absolute;left:0;right:0;top:50%;min-height:44px;height:100%;transform:translateY(-50%);}

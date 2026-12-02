@@ -84,6 +84,10 @@
 .pp-sws { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
 .pp-sw { aspect-ratio: 1; min-width: 0; padding: 0; border: 0; border-radius: 50%; background: var(--pc); color: #0B0C10; display: grid; place-items: center; cursor: pointer; }
 .pp-sw svg { display: block; }
+/* 44 to the thumb (2 Dec 2026): at 320 a swatch is 40 across with 8 between, so 2 more on each side
+   reaches 44 and still leaves 4 between two of them. Nothing moves on screen. */
+.pp-sw { position: relative; }
+.pp-sw::after { content: ""; position: absolute; inset: -2px; border-radius: 50%; }
 .pp-sw.on { box-shadow: 0 0 0 3px #171A22, 0 0 0 6px var(--pc); }
 .pp-sw.tk { opacity: 0.22; cursor: default; }
 .pp-bgs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
@@ -159,6 +163,11 @@
 .pp-meta { margin: 12px 0 0; font: 500 16px/1.3 var(--font); color: rgba(255,255,255,0.78); font-variant-numeric: tabular-nums; }
 .pp-win .pp-go { margin-top: 20px; }
 .pp-again { display: inline-block; margin-top: 14px; padding: 6px 8px; min-height: 32px; border: 0; background: none; font: 600 13.5px/1.3 var(--font); color: rgba(255,255,255,0.78); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+/* 44-point tap for the quiet link (32 tall), nothing moves: an invisible box
+   6 past its top and foot. Used by pass and play's end, Top 10 in turns and
+   the Mystery Player race ("Change topic or mode", "Swap who starts"). */
+.pp-again { position: relative; }
+.pp-again::after { content: ""; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 100%; height: 44px; min-width: 44px; }
 .pp-share { display: block; margin: 16px auto 0; padding: 10px 14px; min-height: 44px; border: 0; background: none; font: 600 13.5px/1.3 var(--font); color: var(--t2); cursor: pointer; display: flex; align-items: center; gap: 7px; }
 /* The draw: the tied discs facing each other, the score between. */
 .pp-win.is-draw { padding-top: 26px; }
