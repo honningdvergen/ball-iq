@@ -1358,7 +1358,6 @@ export default {
   'dr.whyNobody': 'Nadie de tu once se perdió muchos partidos.',
   'dr.top': '{name} marcó {g} en la temporada {season}.',
   'dr.xiFinished': '{club} {season} · {pos}',
-  'dr.ofSmall': ' de {total}',
   'dr.goalSmall_one': ' gol',
   'dr.goalSmall_other': ' goles',
   'dr.hardNote': 'Has jugado con los números ocultos.',
@@ -2419,4 +2418,7 @@ export default {
   'lg.help.6.d': 'No puntúa.',
   // La liga: el botón bajo la clasificación final de la semana pasada (2 Dec 2026). Not yet read by a native reviewer.
   'lg.thisWeek': 'Clasificación de esta semana',
+  // Draft: el once terminado, "34 jugados" (2 Dec 2026). Not yet read by a native reviewer.
+  'dr.playedSmall_one': ' jugado',
+  'dr.playedSmall_other': ' jugados',
 };

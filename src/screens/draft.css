@@ -105,7 +105,6 @@
 .dr-slot.is-on i { font-style: normal; font-size: 11px; line-height: 1.1; font-weight: 700; letter-spacing: 0; color: var(--dr); font-variant-numeric: tabular-nums; }
 .dr-slot.is-ghost { border-color: rgba(var(--dr-rgb), 0.7); }
 .dr-slot.is-ghost b { font-size: 11.5px; font-weight: 800; letter-spacing: 0; color: var(--dr); opacity: 0.85; }
-
 /* Where the spin landed. */
 .dr-spin { padding: 18px 4px 4px; animation: drLand 260ms cubic-bezier(0.2, 0.9, 0.3, 1.1) both; }
 .dr-spin-season { color: var(--dr); font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -189,19 +188,30 @@ html.is-android .dr-take { padding-bottom: var(--foot-clear); }
 .dr-par { margin-top: 3px; font-size: 12.5px; color: var(--t3); font-variant-numeric: tabular-nums; }
 .dr-verdict { margin: 12px 0 0; font-size: 16px; line-height: 1.3; font-weight: 800; color: var(--t1); text-wrap: balance; }
 .dr-why { margin: 6px 0 0; font-size: 13.5px; line-height: 1.4; color: var(--t2); text-wrap: pretty; }
+/* Share the season, straight after the verdict (30 Nov 2026), before the list. */
+.dr-final .dr-share { margin-top: 16px; }
 .dr-xi-h { margin: 20px 4px 6px; text-align: left; font-size: 12.5px; font-weight: 700; color: var(--t2); }
-.dr-xi { display: grid; gap: 5px; margin-bottom: 16px; text-align: left; }
+/* THE LIST OF ELEVEN FITS THE PHONE (approved 30 Nov 2026). It was one grid
+   column as wide as its longest line: 107 past the screen at 320, 67 at 360,
+   34 at 393, and the page scrolled sideways. Now the column is the list's own
+   width (minmax(0, 1fr)), and every row is as tall as the tallest on the board
+   (the 1fr rows, in CSS, so a late font or a turned phone re-measures them and
+   nothing is fixed by script): 55 with one-line names, 68 at 320 when a name
+   takes two lines. Names are never cut. A long one takes two balanced lines.
+   The season line is short enough to stay on one line clear of the numbers
+   (DRAFT_SHORT_CLUBS, draftModel.js); a club printed whole that still does not
+   fit (Crystal Palace at "20th" at 320) takes two balanced lines, not a cut. */
+.dr-xi { display: grid; grid-template-columns: minmax(0, 1fr); grid-auto-rows: minmax(52px, 1fr); gap: 6px; margin-bottom: 16px; text-align: left; }
 .dr-xi-row {
-  display: flex; align-items: center; gap: 10px; height: 52px; padding: 0 12px; box-sizing: border-box;
+  display: flex; align-items: center; gap: 10px; min-width: 0; padding: 9px 12px; box-sizing: border-box;
   background: var(--s1); border: 1px solid var(--border); border-radius: 12px;
 }
 .dr-xi-pos { flex: none; width: 24px; font: 700 11px/1 'JetBrains Mono', ui-monospace, monospace; color: var(--dr); }
 .dr-xi-who { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
-.dr-xi-who b { font-size: 14px; line-height: 1.2; font-weight: 800; color: var(--t1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.dr-xi-who i { font-style: normal; font-size: 11.5px; line-height: 1.2; color: var(--t3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-/* Two columns, so games line up under games and goals under goals; a keeper's goals cell stays empty. */
-.dr-xi-num { flex-shrink: 0; display: grid; grid-template-columns: auto 54px; column-gap: 10px; align-items: baseline; font-size: 13px; font-weight: 700; color: var(--t1); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.dr-xi-num > span:first-child { text-align: right; }
+.dr-xi-who b { font-size: 14px; line-height: 1.15; font-weight: 800; color: var(--t1); overflow-wrap: break-word; text-wrap: balance; }
+.dr-xi-who i { font-style: normal; font-size: 11.5px; line-height: 1.2; color: var(--t3); overflow-wrap: break-word; text-wrap: balance; }
+/* Games over goals, right-aligned. A keeper has only his games. */
+.dr-xi-num { flex-shrink: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 3px; min-width: 58px; font-size: 13px; font-weight: 700; color: var(--t1); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .dr-xi-num small { font-size: 11px; font-weight: 600; color: var(--t3); }
 
 @keyframes drRise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }

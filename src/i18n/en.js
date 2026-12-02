@@ -1372,7 +1372,6 @@ export default registerEnglish({
   'dr.whyNobody': 'Nobody in your eleven missed much.',
   'dr.top': '{name} scored {g} in {season}.',
   'dr.xiFinished': '{season} {club} · {pos}',
-  'dr.ofSmall': ' of {total}',
   'dr.goalSmall_one': ' goal',
   'dr.goalSmall_other': ' goals',
   'dr.hardNote': 'You played with the numbers hidden.',
@@ -2541,4 +2540,7 @@ export default registerEnglish({
   'lg.help.6.d': 'Not scored.',
   // The quiet button under last week's final, opened once after the whistle (2 Dec 2026, screens/LeagueScreen.jsx).
   'lg.thisWeek': 'This week’s table',
+  // Draft's finished eleven (2 Dec 2026, screens/Draft.jsx): "34 played", starts and games off the bench, where it said "34 of 38".
+  'dr.playedSmall_one': ' played',
+  'dr.playedSmall_other': ' played',
 });

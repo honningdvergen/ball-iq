@@ -22,7 +22,9 @@ import {
   POS, FORMATION, SPINS, BENCH, GAMES, HOME, AWAY,
   prepare, value, strength, firstEleven, chances, rng, dayLuck, playSeason, board, tierOf,
   freshGame, restoreGame, squadKeyAt, picksOf, openIn, settleSpin, respin, takePick, standing, ordinal, SAVE_V,
+  shortSeason, shortClub, DRAFT_SHORT_CLUBS,
 } from '../../src/lib/draftModel.js';
+import { CLUB_SHORT_NAMES } from '../../src/lib/clubCard.js';
 
 const RAW = JSON.parse(readFileSync(new URL('../../src/data/draftSquads.json', import.meta.url), 'utf8'));
 const D = prepare(RAW);
@@ -427,6 +429,66 @@ describe('where it lives', () => {
   it('the season only counts as played once there is a season', () => {
     expect(screen).toMatch(/const played = done && shown >= GAMES;/);
     expect(screen).toMatch(/if \(!played \|\| !result \|\| g\.seen\) return;/);
+  });
+});
+
+// The list of eleven on the finish (approved 30 Nov 2026, built 2 Dec). That
+// every line FITS is held in WebKit (the build's report), not here: the repo
+// has no layout engine. What is held here is everything that can go wrong
+// without one.
+describe('the finished eleven', () => {
+  const screen = readFileSync(new URL('../../src/screens/Draft.jsx', import.meta.url), 'utf8');
+  const clubs = RAW.clubs;
+  it('the season is the chips\' two digits: "2018–19" is "18–19", for every season in the data', () => {
+    expect(shortSeason('2018–19')).toBe('18–19');
+    expect(shortSeason('1999–00')).toBe('99–00');
+    for (const sq of D.squads) expect(shortSeason(sq.season)).toMatch(/^\d\d–\d\d$/);
+    // The pitch prints the same two digits.
+    expect(screen).toContain('<i>{x.sq.season.slice(2)}</i>');
+  });
+  it('every short name is for a club in the data, none is empty, and no two clubs print the same name', () => {
+    for (const [club, short] of Object.entries(DRAFT_SHORT_CLUBS)) {
+      expect(clubs, club).toContain(club);
+      expect(short.trim().length, club).toBeGreaterThan(1);
+      expect(short.length, club).toBeLessThan(club.length);
+    }
+    const printed = clubs.map(shortClub);
+    expect(new Set(printed.map((s) => s.toLowerCase())).size).toBe(clubs.length);
+    // Nor one that is a word of another club's whole name (the Manchesters, the Uniteds).
+    for (const club of clubs) {
+      const s = shortClub(club);
+      if (s === club) continue;
+      for (const other of clubs) if (other !== club) expect(other.split(' ').join(' ') === s || other.startsWith(s + ' '), `${s} (${club}) ~ ${other}`).toBe(false);
+    }
+  });
+  it('where the club quiz\'s checked list has a club, the Draft prints the same short name', () => {
+    for (const [club, short] of Object.entries(DRAFT_SHORT_CLUBS)) if (CLUB_SHORT_NAMES[club]) expect(short, club).toBe(CLUB_SHORT_NAMES[club]);
+  });
+  it('the clubs the approved drawing prints whole stay whole, and its five short names are the ones printed', () => {
+    for (const club of ['Crystal Palace', 'Aston Villa', 'Chelsea', 'Watford', 'Liverpool', 'Arsenal']) expect(shortClub(club)).toBe(club);
+    expect(['Wolverhampton Wanderers', 'Stoke City', 'Tottenham Hotspur', 'Birmingham City', 'Manchester City'].map(shortClub))
+      .toEqual(['Wolves', 'Stoke', 'Tottenham', 'Birmingham', 'Man City']);
+  });
+  it('"34 played" is the number the list always showed, starts and games off the bench, and the note\'s starts are never more', () => {
+    const src = screen.slice(screen.indexOf('const games = '), screen.indexOf('\n', screen.indexOf('const games = ')));
+    const games = new Function(`${src}; return games;`)();
+    for (const sq of D.squads) for (const p of sq.players) {
+      const n = +games(p, sq);
+      expect(n).toBe(p.st + (sq.split ? p.su : 0));
+      expect(n).toBeGreaterThanOrEqual(p.st);
+      expect(n).toBeLessThanOrEqual(GAMES);
+    }
+  });
+  it('the screen: Share once, after the verdict and before the list; "played" where it said "of 38"; the screen reader hears the whole line', () => {
+    const fin = screen.slice(screen.indexOf('<p className="dr-why">'));
+    const share = fin.indexOf('onClick={share}'), list = fin.indexOf('<h3 className="dr-xi-h">');
+    expect(share).toBeGreaterThan(0);
+    expect(list).toBeGreaterThan(share);
+    expect((screen.match(/onClick=\{share\}/g) || []).length).toBe(1);
+    expect(screen).toContain('t("dr.playedSmall", { count: +games(p, sq) })');
+    expect(screen).not.toContain('dr.ofSmall');
+    expect(screen).toContain('<i aria-hidden="true">{t("dr.xiFinished", { season: shortSeason(sq.season)');
+    expect(screen).toContain('<span className="sr-only">{t("dr.xiFinished", { season: sq.season, club: sq.club, pos: ord(sq.pos) })}</span>');
   });
 });
 
