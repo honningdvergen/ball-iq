@@ -28,6 +28,10 @@
 /* The name, with its pencil. Two lines at most: "Hoofball Enjoyer" beside the face is wider than
    a small phone, and a name cut short is worse than a name on two lines. */
 .profile-screen .gp-name{display:inline-flex;align-items:center;gap:8px;max-width:100%;margin:0;padding:0;border:0;background:none;color:#fff;-webkit-text-fill-color:#fff;font-family:inherit;font-size:24px;line-height:1.1;font-weight:800;letter-spacing:-0.02em;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
+/* 44 to the thumb, unchanged to the eye (round 3, 2 Dec 2026): the name was a 24 to 28 tall button.
+   The box reaches over the number above and the line below, neither of which is tappable. */
+.profile-screen .gp-name{position:relative;}
+.profile-screen .gp-name::after{content:"";position:absolute;left:0;right:0;top:50%;min-height:44px;height:100%;transform:translateY(-50%);}
 .profile-screen .gp-name span{min-width:0;padding-bottom:2px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere;text-wrap:balance;}
 .profile-screen .gp-name svg{flex:none;color:rgba(255,255,255,0.45);}
 .profile-screen .gp-name-edit{display:flex;align-items:center;gap:8px;max-width:100%;}
