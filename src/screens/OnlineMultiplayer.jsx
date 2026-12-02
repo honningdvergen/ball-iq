@@ -525,7 +525,7 @@ function MultiplayerLobby({ code, onExit, defaultName, defaultAvatar, onRematch,
   // with error=null before the next render shows LobbyLoading. Safari's
   // paint timing made the flash visible.
   if (error) return <LobbyError error={error} kind={errorKind} onExit={onExit} onRetry={actions.retry} onPlayDaily={onPlayDaily} />;
-  if (loading || !room) return <LobbyLoading />;
+  if (loading || !room) return <LobbyLoading onLeave={handleLeave} />;
   if (room.state === "ended") return <LobbyEnded players={players} myPlayer={myPlayer} onExit={onExit} room={room} onRematch={onRematch} onReport={onReport} defaultAvatar={defaultAvatar} onPlayDaily={onPlayDaily} />;
   if (room.state === "playing") {
     return (
@@ -945,11 +945,16 @@ function LobbyView({ room, players, isHost, isMe, onCopy, onShareInvite, onStart
   );
 }
 
-function LobbyLoading() {
+// A back button while it connects (2 Dec 2026): a room that never answered
+// left only the site's own navigation. It leaves the room as the lobby's own
+// Leave does (the player has already joined by the time this draws), in the
+// same header the error screens use.
+function LobbyLoading({ onLeave }) {
   useT();
   return (
     <div className="screen">
       <div className="page-hdr">
+        <button className="back-btn" onClick={onLeave} aria-label={tNow("game.back")}><BackArrow /></button>
         <div className="page-title">{tNow("mp.lobby")}</div>
       </div>
       <div style={{ padding: "40px 20px", textAlign: "center", color: "var(--t3)" }}>
