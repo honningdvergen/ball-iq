@@ -1,0 +1,240 @@
+{
+ "id": "Q19518278",
+ "name": "Diogo Jota",
+ "era": "stopped in 2015 or later",
+ "rank": 186,
+ "category": "Diogo Jota",
+ "categoriesOnRecord": [
+  "Diogo Jota"
+ ],
+ "p18": [
+  "Diogo Jota 2025 Cropped.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+  "not a picture": 1,
+  "under 400 px, or very wide": 2,
+  "description: another player's last name": 2,
+  "its text names another player": 2,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Diogo Jota"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "doubts": [
+  [
+   "Diogo Jota 2021 (cropped2).jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Diogo Jota 2021.jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "WINNERS (52134492753) (Diogo Jota hasteando a bandeira dos Reds).jpg",
+   "its text names another player",
+   "\"jordan henderson\""
+  ],
+  [
+   "WINNERS (52134492753) (Diogo Jota).jpg",
+   "its text names another player",
+   "\"jordan henderson\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Diogo Jota 2018 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diogo_Jota_2018_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Diogo_Jota_2018_%28cropped%29.jpg/500px-Diogo_Jota_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 720,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 886,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Diogo_Jota_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2018-12-05 20:07:52",
+   "object": "Diogo Jota 2018 (cropped)",
+   "desc": "Diogo Jota playing for Wolverhampton Wanderers in a Premier League match against Chelsea FC on 5 December 2018.",
+   "cats": [
+    "Diogo Jota",
+    "FA Premier League season 2018-2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diogo Jota"
+    ]
+   ],
+   "photoKey": "diogojota2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diogo Jota\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "615 x 886: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Diogo Jota 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diogo_Jota_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Diogo_Jota_2018.jpg/500px-Diogo_Jota_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1608,
+    "original": false
+   },
+   "original": {
+    "w": 754,
+    "h": 2425,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Diogo_Jota_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2018-12-05 20:07:52",
+   "object": "Diogo Jota 2018",
+   "desc": "Diogo Jota playing for Wolverhampton Wanderers in a Premier League match against Chelsea FC on 5 December 2018.",
+   "cats": [
+    "Diogo Jota",
+    "FA Premier League season 2018-2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diogo Jota"
+    ]
+   ],
+   "photoKey": "diogojota2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diogo Jota\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "754 x 2425: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Diogo Jota Euro 2025.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Diogo_Jota_Euro_2025.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Diogo_Jota_Euro_2025.png/500px-Diogo_Jota_Euro_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 344,
+    "original": false
+   },
+   "original": {
+    "w": 2052,
+    "h": 1410,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Diogo_Jota_Euro_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "LHC88",
+   "date": "2025-07-05",
+   "object": "Diogo Jota Euro 2025",
+   "desc": "Euro 2025 game between France and England in Zurich on July 5, 2025.",
+   "cats": [
+    "Diogo Jota",
+    "France 2–1 England, 5 July 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diogo Jota"
+    ]
+   ],
+   "photoKey": "diogojotaeuro2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diogo Jota\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2052 x 1410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Jota Tribute Oasis Cardiff 04-07-2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jota_Tribute_Oasis_Cardiff_04-07-2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Jota_Tribute_Oasis_Cardiff_04-07-2025.jpg/500px-Jota_Tribute_Oasis_Cardiff_04-07-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2048,
+    "h": 1536,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Jota_Tribute_Oasis_Cardiff_04-07-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Jamie Talbot9",
+   "date": "2025-07-04",
+   "object": "Jota Tribute Oasis Cardiff 04-07-2025",
+   "desc": "Oasis' tribute to Diogo Jota at their Live '25 tour at the Millennium Stadium.",
+   "cats": [
+    "Concerts at Millennium Stadium",
+    "Diogo Jota",
+    "Oasis - Principality Stadium, Cardiff - Friday 4th July 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diogo Jota"
+    ]
+   ],
+   "photoKey": "jotatributeoasiscardiff04072025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diogo Jota\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2048 x 1536: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T20:28:24.433Z"
+}

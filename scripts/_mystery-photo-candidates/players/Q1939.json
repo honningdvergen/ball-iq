@@ -1,0 +1,333 @@
+{
+ "id": "Q1939",
+ "name": "Nicolas Anelka",
+ "era": "stopped in 2015 or later",
+ "rank": 193,
+ "category": "Nicolas Anelka",
+ "categoriesOnRecord": [
+  "Nicolas Anelka"
+ ],
+ "p18": [
+  "Nicolas Anelka 4720.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's whole name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 8,
+  "his whole name is not in its name or description": 2,
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nicolas Anelka"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Drogba and Anelka.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "France Irlande William Gallas But.jpg",
+   "another player's whole name",
+   "william gallas"
+  ],
+  [
+   "Nicolas Anelka & Stuart Holden - Chelsea vs Bolton Wanderers.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Nicolas Anelka Stuart Holden - Chelsea vs Bolton Wanderers 2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Yoann Gourcuff & Nicolas Anelka (France 2010).jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Anelka.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anelka.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Anelka.jpg/500px-Anelka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 579,
+    "original": false
+   },
+   "original": {
+    "w": 1181,
+    "h": 1368,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Anelka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Mark Freeman from Hornchurch, UK",
+   "date": "2008-01-12 14:32",
+   "object": "Anelka",
+   "desc": "Nicolas Anelka",
+   "cats": [
+    "Chelsea v Tottenham Hotspur, 12 January 2008",
+    "Nicolas Anelka",
+    "Number 39 on association football kits",
+    "Players of Chelsea F.C. 2007/2008"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolas Anelka"
+    ]
+   ],
+   "photoKey": "anelka",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolas Anelka\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1181 x 1368: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Anelka Chelsea.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anelka_Chelsea.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Anelka_Chelsea.jpg/500px-Anelka_Chelsea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 600,
+    "original": false
+   },
+   "original": {
+    "w": 977,
+    "h": 1173,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Anelka_Chelsea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Mark Freeman from Hornchurch, UK",
+   "date": "2008-04-05 13:39",
+   "object": "Anelka Chelsea",
+   "desc": "Nicolas Anelka",
+   "cats": [
+    "Manchester City v Chelsea, 5 April 2008",
+    "Nicolas Anelka",
+    "Players of Chelsea F.C. 2007/2008"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolas Anelka"
+    ]
+   ],
+   "photoKey": "anelkachelsea",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolas Anelka\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "977 x 1173: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "NAnelka.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NAnelka.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/NAnelka.jpg/500px-NAnelka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 669,
+    "original": false
+   },
+   "original": {
+    "w": 904,
+    "h": 1209,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/NAnelka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Rani777",
+   "date": "Avr 2008",
+   "object": "NAnelka",
+   "desc": "Nicolas Anelka during France-Colombia friendly match.",
+   "cats": [
+    "Nicolas Anelka",
+    "Players of Chelsea F.C. 2007/2008"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolas Anelka"
+    ]
+   ],
+   "photoKey": "nanelka",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolas Anelka\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "904 x 1209: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Nicolas Anelka.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Anelka.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Nicolas_Anelka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 403,
+    "h": 948,
+    "original": true
+   },
+   "original": {
+    "w": 403,
+    "h": 948,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Nicolas_Anelka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Lynchg at English Wikipedia",
+   "date": "17 January 2010 (original upload date)",
+   "object": "Nicolas Anelka",
+   "desc": "Nicolas Anelka",
+   "cats": [
+    "Nicolas Anelka",
+    "Number 39 on association football kits",
+    "Players of Chelsea F.C. 2009/2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolas Anelka"
+    ]
+   ],
+   "photoKey": "nicolasanelka",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolas Anelka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "403 x 948: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Nicolas Anelka 4721.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Anelka_4721.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Nicolas_Anelka_4721.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 483,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 483,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Nicolas_Anelka_4721.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-10-19",
+   "object": "Nicolas Anelka 4721",
+   "desc": "Nicolas Anelka",
+   "cats": [
+    "Nicolas Anelka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolas Anelka"
+    ]
+   ],
+   "photoKey": "nicolasanelka4721",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolas Anelka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "483 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Nicolas Anelka 4700.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Anelka_4700.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Nicolas_Anelka_4700.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 427,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 427,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Nicolas_Anelka_4700.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-10-19",
+   "object": "Nicolas Anelka 4700",
+   "desc": "Nicolas Anelka",
+   "cats": [
+    "Nicolas Anelka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolas Anelka"
+    ]
+   ],
+   "photoKey": "nicolasanelka4700",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolas Anelka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "427 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-02T20:28:28.559Z"
+}
