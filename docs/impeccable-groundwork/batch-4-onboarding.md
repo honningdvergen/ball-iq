@@ -8,7 +8,7 @@ Source files:
 - `src/main.jsx:299-308` (a browser tab at /play is marked onboarded before React mounts)
 - Words: `src/i18n/en.home.js:217-224` and the `ob.*` lines in `src/i18n/es.js`
 
-Capture status: tested in WebKit (Playwright's WebKit on Linux) here on 2 December 2026: see section 3 for the counts of the final run. Nothing skipped. One caveat: in WebKit no frame is drawn while the app chunk is held back, so the two static-shell states also save a Chromium picture (see section 3).
+Capture status: tested in WebKit (Playwright's WebKit on Linux) here on 2 December 2026: 18 ok, 0 skipped, 0 failed (9 states at two widths), plus 4 Chromium pictures of the static shell. One caveat: in WebKit no frame is drawn while the app chunk is held back, so the two static-shell states also save a Chromium picture (see section 3).
 
 Who sees this screen at all: an installed PWA or the native app, on a device without `biq_onboarded=1`. A browser tab never sees it (`src/main.jsx:306-308` writes the flag, and `index.html:744-745` returns early unless display-mode is standalone). A deep link (`?game=`, `?club=`, `/c/`, `/join/`, and the others in `src/App.jsx:3218-3250`) defers it for that session. A signed-in player whose profile has `onboarded_at` skips it (`src/App.jsx:4763-4795`).
 
@@ -63,7 +63,7 @@ What the measurements showed (measured in WebKit on Linux; the Mac run should co
 - 320x568, Spanish wrong: "¡A jugar!" is squeezed to 80 wide and wraps onto two lines (72 tall), and "Primero echo un vistazo" wraps too (58 tall). The button bottom is 588, 20px below the fold.
 - 320 wide: the title "Quick one. Give it a go." breaks with "go." alone on the second line (title box 272x62).
 - 393 wide: the question sits mid-screen; title top 234, options 343 to 573, Skip at 772.
-- Large text (zoom 1.3): re-measure from the final run's JSON; with the px sizes the layout is expected to grow as one block and push the actions further below the fold.
+- Large text (harness `textScale: 1.3`, page zoom 1.3): at 393 the wrong-answer feedback wraps to 3 lines and "Let's play" wraps onto two lines inside its pill (121 wide, 92 tall); the actions still fit (button bottom 811 of 852). At 320 only the first three options and part of the fourth are on screen: the feedback, Skip and "Let's play" are all below the fold (the step scrolls).
 
 ## 4. Impeccable rules that bear on it
 

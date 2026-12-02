@@ -8,7 +8,7 @@ Source files:
 - Doors into the sheet: `src/screens/ProfileScreen.jsx:1569` and `:2554-2555` (guest Profile: 'save'), `src/screens/SettingsScreen.jsx:243` (Settings row: 'save' or 'upgrade'), `src/App.jsx:5036-5038`, `:8045-8048` (online: 'online'), `src/screens/OnlineMultiplayer.jsx:1234`, `:1986` ('upgrade'), `src/App.jsx:3094` ('league')
 - Words: the `au.*`, `ap.pw*` and `us.*` lines in `src/i18n/en.js` (`:1766-1834`, `:2057-2066`, `:2277-2281`) and `src/i18n/es.js`
 
-Capture status: tested in WebKit (Playwright's WebKit on Linux) here on 2 December 2026: see section 3 for the counts of the final run. Two states are approximate, and the social sign-in errors are not captured; both explained below.
+Capture status: tested in WebKit (Playwright's WebKit on Linux) here on 2 December 2026: 54 ok, 0 skipped, 0 failed (27 states at two widths). One state is approximate (the expired banner) and some states are not captured (Apple and Google errors on the web, the anonymous 'upgrade' sheet, password updated); all explained below. `reset-password` failed once in an earlier run on a 15-second wait while other workers loaded the machine; the wait is now 30 seconds.
 
 How it is reached: since the guest-first change the app always opens as a guest (`App.jsx:8929-8935`, comment) and Login is an overlay opened by `openAuthPrompt(reason)`. `reason` picks the heading (`PROMPT_COPY`, `Login.jsx:111-130`): online, invite, friends, leaderboard (hard and soft gates), save, upgrade. Any other reason ('league', 'expired', none) shows the plain hero, "How good is your Ball IQ?".
 
@@ -92,8 +92,8 @@ What the measurements showed (measured in WebKit on Linux; the Mac run should co
 - 320x568, 'online' hard gate: the sheet is 625 tall; the terms start at 577, below the fold. "Have a room code? Join as a guest" wraps to two lines (70 tall).
 - 320x568, Spanish 'save': the terms run to 569, 1px past the fold, and wrap to three lines.
 - 393x852: the button stack sits at the bottom (Apple 538, guest 727 to 778), the terms at 792.
-- Username sheet at 320: the 28-character prefill is wider than the field and its first and last letters are cut by the field's edges (`.profile-name-input` 18px, centred, `app.css:1503`; inline `maxWidth: 340`, `UsernameSetupModal.jsx:161`). The field caps typing at 24 (`:181`) but the prefill is longer.
-- Large text (zoom 1.3): re-measure from the final run's JSON.
+- Username sheet at 320: the 28-character prefill is wider than the field and its first and last letters are cut by the field's edges (`.profile-name-input` 18px, centred, `app.css:1503`; inline `maxWidth: 340`, `UsernameSetupModal.jsx:161`). The field caps typing at 24 (`:181`) but the prefill is longer. WebKit also draws a green box round the whole field in this state (a focus ring or outline, not in the code as a border); the Mac run should confirm.
+- Large text (harness `textScale: 1.3`, page zoom 1.3), 'save' choices: at 393 the stack no longer fits; the terms line is cut by the bottom edge and needs a scroll. At 320 "Continue with Apple" wraps onto two lines and everything from Google down is below the fold.
 - Nothing past the right edge except `.biql-glow`, the decorative 520-wide gradient (`Login.jsx:319-323`), which is clipped by the sheet.
 
 ## 4. Impeccable rules that bear on it
