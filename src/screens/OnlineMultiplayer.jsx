@@ -830,7 +830,8 @@ function LobbyView({ room, players, isHost, isMe, onCopy, onShareInvite, onStart
                 <button
                   onClick={saveName}
                   disabled={savingName}
-                  style={{ padding: "10px 14px", borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)", background: "var(--accent)", color: "#0a1a00", border: "none", fontFamily: "inherit", fontSize: 13, fontWeight: 800, cursor: "pointer", WebkitTextFillColor: "#0a1a00", opacity: savingName ? 0.6 : 1 }}
+                  // The soft green, no glow (2 Dec 2026): Start below is the lobby's one solid green.
+                  style={{ padding: "10px 14px", borderRadius:999, background: "rgba(88,204,2,0.16)", color: "var(--grn-soft)", border: "none", fontFamily: "inherit", fontSize: 13, fontWeight: 800, cursor: "pointer", WebkitTextFillColor: "var(--grn-soft)", opacity: savingName ? 0.6 : 1 }}
                 >
                   {savingName ? "…" : tNow("lg.save")}
                 </button>
@@ -1297,8 +1298,9 @@ function AddFriendRow({ players, myUserId, isAnonUser, openAuthPrompt }) {
                 disabled={done || busy.has(p.user_id)}
                 aria-label={done ? tNow('mp.sentTo', { name: p.name || tNow('mp.playerLc') }) : tNow('mp.addAria', { name: p.name || tNow('mp.playerLc') })}
                 style={{ flexShrink: 0, padding: '8px 14px', borderRadius: 10, border: 'none',
-                         background: done ? 'var(--s3)' : 'var(--accent)',
-                         color: done ? 'var(--t2)' : 'var(--grn-ink)',
+                         // The soft green (2 Dec 2026): it was one solid green per opponent, beside the finish's own main button.
+                         background: done ? 'var(--s3)' : 'rgba(88,204,2,0.16)',
+                         color: done ? 'var(--t2)' : 'var(--grn-soft)',
                          fontFamily: 'inherit', fontSize: 13, fontWeight: 800,
                          cursor: done ? 'default' : 'pointer' }}
               >
