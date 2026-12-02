@@ -1,0 +1,81 @@
+{
+ "id": "Q159045",
+ "name": "Andreas Brehme",
+ "era": "everyone else",
+ "rank": 420,
+ "category": "Andreas Brehme",
+ "categoriesOnRecord": [
+  "Andreas Brehme"
+ ],
+ "p18": [
+  "Andreas Brehme.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 1,
+  "art, by its text or categories": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Andreas Brehme"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Grab andreas brehme.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grab_andreas_brehme.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Grab_andreas_brehme.jpg/500px-Grab_andreas_brehme.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 3797,
+    "h": 5706,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Grab_andreas_brehme.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "GWillhalm",
+   "date": "2024-03-13",
+   "object": "Grab andreas brehme",
+   "desc": "Grab von Andreas Brehme",
+   "cats": [
+    "Andreas Brehme",
+    "Ostfriedhof (München)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andreas Brehme"
+    ]
+   ],
+   "photoKey": "grabandreasbrehme",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andreas Brehme\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3797 x 5706: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T21:13:24.868Z"
+}

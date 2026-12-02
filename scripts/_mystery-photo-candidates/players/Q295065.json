@@ -1,0 +1,177 @@
+{
+ "id": "Q295065",
+ "name": "Ivica Vastić",
+ "era": "everyone else",
+ "rank": 459,
+ "category": "Ivica Vastić",
+ "categoriesOnRecord": [
+  "Ivica Vastić"
+ ],
+ "p18": [
+  "Ivica Vastic, SV Mattersburg 2015-2016 (01).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "licence or author": 3,
+  "his whole name is not in its name or description": 17
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ivica Vastić"
+   ],
+   "files": 33,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 33,
+ "someoneElse": [
+  [
+   "FC Admira Wacker vs. SV Mattersburg 2015-12-12 (052).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker vs. SV Mattersburg 2015-12-12 (053).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker vs. SV Mattersburg 2015-12-12 (148).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SV Mattersburg vs. SK Rapid Wien 2015-11-21 (119).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SV Mattersburg vs. SK Rapid Wien 2015-11-21 (120).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SV Mattersburg vs. SK Rapid Wien 2015-11-21 (156).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SV Mattersburg vs. SK Sturm Graz 2015-09-13 (118).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SV Mattersburg vs. SK Sturm Graz 2015-09-13 (119).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SV Mattersburg vs. SK Sturm Graz 2015-09-13 (120).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SV Mattersburg vs. SK Sturm Graz 2015-09-13 (121).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "IvicaVastic.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:IvicaVastic.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/IvicaVastic.JPG/500px-IvicaVastic.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 575,
+    "original": false
+   },
+   "original": {
+    "w": 2736,
+    "h": 3147,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/IvicaVastic.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Shuriikn",
+   "date": "2008-11-18",
+   "object": "IvicaVastic",
+   "desc": "Image of Austrian Football-Player Ivica Vastic",
+   "cats": [
+    "Ivica Vastić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivica Vastić"
+    ]
+   ],
+   "photoKey": "ivicavastic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivica Vastić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "2736 x 3147: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ivica Anni Vastić Filmball Vienna 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivica_Anni_Vasti%C4%87_Filmball_Vienna_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Ivica_Anni_Vasti%C4%87_Filmball_Vienna_2015.jpg/500px-Ivica_Anni_Vasti%C4%87_Filmball_Vienna_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4200,
+    "h": 2800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Ivica_Anni_Vasti%C4%87_Filmball_Vienna_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Manfred Werner - Tsui",
+   "date": "2015-03-14",
+   "object": "Ivica Anni Vastić Filmball Vienna 2015",
+   "desc": "Anni and Ivica Vastić on the red carpet of the Filmball Vienna at Rathaus , Vienna , Austria .",
+   "cats": [
+    "Filmball Vienna 2015",
+    "Ivica Vastić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivica Vastić"
+    ]
+   ],
+   "photoKey": "ivicaannivasticfilmballvienna2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivica Vastić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4200 x 2800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T21:13:33.433Z"
+}

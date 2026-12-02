@@ -1,0 +1,346 @@
+{
+ "id": "Q128829",
+ "name": "Michael Owen",
+ "era": "everyone else",
+ "rank": 113,
+ "category": "Michael Owen",
+ "categoriesOnRecord": [
+  "Michael Owen"
+ ],
+ "p18": [
+  "Michael Owen.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "file name: a joining word": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 6,
+  "a scene, by its text": 3,
+  "description: another player's last name": 1,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Michael Owen"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "Michael Owen Johnny Heitinga 2.jpg",
+   "another player's last name",
+   "heitinga"
+  ],
+  [
+   "Michael Owen Johnny Heitinga cropped (cropped).jpg",
+   "another player's last name",
+   "heitinga"
+  ],
+  [
+   "Michael Owen Johnny Heitinga cropped.jpg",
+   "another player's last name",
+   "heitinga"
+  ],
+  [
+   "Michael Owen vs Everton 2009.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Michael Owen vs Johnny Heitinga.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Michael Owen 2009.jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Michael Owen 2010.jpg",
+   "its text names another player",
+   "\"jamie carragher\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Michael Owen (Portrait).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Owen_(Portrait).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Michael_Owen_%28Portrait%29.jpg/500px-Michael_Owen_%28Portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 636,
+    "original": false
+   },
+   "original": {
+    "w": 528,
+    "h": 672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Michael_Owen_%28Portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Florian Christoph from Dublin, Ireland Derivative work: MagentaGreen",
+   "date": "2014-09-14 15:41",
+   "object": "Michael Owen (Portrait)",
+   "desc": "Michael Owen",
+   "cats": [
+    "Curragh racecourse",
+    "Michael Owen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Owen"
+    ]
+   ],
+   "photoKey": "michaelowenportrait",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Owen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "528 x 672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Owen4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Owen4.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Owen4.jpg/500px-Owen4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 558,
+    "original": false
+   },
+   "original": {
+    "w": 1827,
+    "h": 2038,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Owen4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Brian Minkoff-London Pixels",
+   "date": "2012-09-22 15:19:11",
+   "object": "Owen4",
+   "desc": "Michael Owen playing for Stoke City at Chelsea, September 2012",
+   "cats": [
+    "FA Premier League season 2012-2013",
+    "Michael Owen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Owen"
+    ]
+   ],
+   "photoKey": "owen4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Owen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1827 x 2038: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Michael Owen (15253095816) (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Owen_(15253095816)_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Michael_Owen_%2815253095816%29_%282%29.jpg/500px-Michael_Owen_%2815253095816%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 336,
+    "original": false
+   },
+   "original": {
+    "w": 2048,
+    "h": 1377,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Michael_Owen_%2815253095816%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Florian Christoph from Dublin, Ireland",
+   "date": "2014-09-14 15:41",
+   "object": "Michael Owen (15253095816) (2)",
+   "desc": "Michael Owen",
+   "cats": [
+    "Curragh racecourse",
+    "Michael Owen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Owen"
+    ]
+   ],
+   "photoKey": "michaelowen152530958162",
+   "photoNumber": "15253095816",
+   "passed": [
+    "in his own category \"Michael Owen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2048 x 1377: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Michael Owen (15253095816) crop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Owen_(15253095816)_crop.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Michael_Owen_%2815253095816%29_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 478,
+    "h": 601,
+    "original": true
+   },
+   "original": {
+    "w": 478,
+    "h": 601,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Michael_Owen_%2815253095816%29_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Florian Christoph from Dublin, Ireland",
+   "date": "2014-09-14 15:41",
+   "object": "Michael Owen (15253095816) crop",
+   "desc": "Michael Owen",
+   "cats": [
+    "Curragh racecourse",
+    "Michael Owen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Owen"
+    ]
+   ],
+   "photoKey": "michaelowen15253095816",
+   "photoNumber": "15253095816",
+   "passed": [
+    "in his own category \"Michael Owen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "478 x 601: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Owen10707wi4 (1559079663).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Owen10707wi4_(1559079663).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Owen10707wi4_%281559079663%29.jpg/500px-Owen10707wi4_%281559079663%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 480,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Owen10707wi4_%281559079663%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "michael.kjaer",
+   "date": "2007-07-05 12:22",
+   "object": "Owen10707wi4 (1559079663)",
+   "desc": "Michael Owen training at Stegersbach",
+   "cats": [
+    "Michael Owen",
+    "Sports in Burgenland",
+    "Stegersbach"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Owen"
+    ]
+   ],
+   "photoKey": "owen10707wi41559079663",
+   "photoNumber": "1559079663",
+   "passed": [
+    "in his own category \"Michael Owen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "640 x 480: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Michael Owen (15253095816) crop-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Owen_(15253095816)_crop-2.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Michael_Owen_%2815253095816%29_crop-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 478,
+    "h": 601,
+    "original": true
+   },
+   "original": {
+    "w": 478,
+    "h": 601,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Michael_Owen_%2815253095816%29_crop-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "File:Michael Owen (15253095816) crop.jpg : PLEASE COMPLETE AUTHOR INFORMATION derivative work: Ralf Roletschek",
+   "date": "2018-05-26 22:24",
+   "object": "Michael Owen (15253095816) crop-2",
+   "desc": "Michael Owen",
+   "cats": [
+    "Michael Owen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Owen"
+    ]
+   ],
+   "photoKey": "michaelowen15253095816",
+   "photoNumber": "15253095816",
+   "passed": [
+    "in his own category \"Michael Owen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "478 x 601: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-02T21:11:44.925Z"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "Q201900",
+ "name": "Rüştü Reçber",
+ "era": "everyone else",
+ "rank": 601,
+ "category": "Rüştü Reçber",
+ "categoriesOnRecord": [
+  "Rüştü Reçber"
+ ],
+ "p18": [
+  "Rustu Recber 2010.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: a joining word": 1,
+  "art, by its name": 1,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rüştü Reçber"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "RUSTU RECBER WITH AHMET TURGUT.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "Besiktas JK - Trabzonspor match.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Filip Hološko\")"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T21:14:30.917Z"
+}

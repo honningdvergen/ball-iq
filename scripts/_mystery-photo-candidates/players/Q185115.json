@@ -1,0 +1,277 @@
+{
+ "id": "Q185115",
+ "name": "Edgar Davids",
+ "era": "everyone else",
+ "rank": 497,
+ "category": "Edgar Davids",
+ "categoriesOnRecord": [
+  "Edgar Davids"
+ ],
+ "p18": [
+  "Edgar Davids.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: another player's last name": 2,
+  "file name: another player's whole name": 1,
+  "not a picture": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 3,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Edgar Davids"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "10-03-29 Irarrazaval - Clínica de fútbol de Zamorano, Davis y Montero (4474617430).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "10-03-29 Irarrazaval - Clínica de fútbol de Zamorano, Davis y Montero (4474617692).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Clínica de fútbol de Zamorano, Davids y Montero.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ali Karimi sprinting through Roberto Carlos and Edgar Davids.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Edgar Davids (Juventus F.C., no. 26) clashing with Gennaro Gattuso (A.C. Milan) - 20030528.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Edgar Davids and Emerson during WC 1998 semifinal Netherlands vs Brazil.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "EdgarDavids Vermaelen VdWiel.jpg",
+   "another player's last name",
+   "vermaelen"
+  ],
+  [
+   "Henrik Larsson Euro 2004.jpg",
+   "another player's whole name",
+   "henrik larsson"
+  ],
+  [
+   "Mido Training.jpg",
+   "another player's last name",
+   "mido"
+  ],
+  [
+   "World Stars Football team vs Iranian Stars football team in a charity match in Tehran.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Save the Dream event in Times Square, New York (28324363222).jpg",
+   "description: another player's last name",
+   "umar"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Edgar Davids 16-02-2013 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edgar_Davids_16-02-2013_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Edgar_Davids_16-02-2013_1.jpg/500px-Edgar_Davids_16-02-2013_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 850,
+    "original": false
+   },
+   "original": {
+    "w": 1066,
+    "h": 1813,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Edgar_Davids_16-02-2013_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mattythewhite",
+   "date": "2013-02-16",
+   "object": "Edgar Davids 16-02-2013 1",
+   "desc": "Edgar Davids .",
+   "cats": [
+    "Edgar Davids",
+    "Sportspeople with goggles"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Edgar Davids"
+    ]
+   ],
+   "photoKey": "edgardavids160220131",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Edgar Davids\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1066 x 1813: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Edgar Davids 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edgar_Davids_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Edgar_Davids_2.jpg/500px-Edgar_Davids_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Edgar_Davids_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Edgar Davids 2",
+   "desc": "Edgar Davids",
+   "cats": [
+    "Edgar Davids"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Edgar Davids"
+    ]
+   ],
+   "photoKey": "edgardavids2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Edgar Davids\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Tiger Street Football, Thailand 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tiger_Street_Football,_Thailand_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Tiger_Street_Football%2C_Thailand_2012.jpg/500px-Tiger_Street_Football%2C_Thailand_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 757,
+    "h": 505,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Tiger_Street_Football%2C_Thailand_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Asia Pacific Breweries Limited",
+   "date": "2012-03-09 12:57:20",
+   "object": "Tiger Street Football, Thailand 2012",
+   "desc": "Edgar Davids showcasing his skills at Tiger Street Football Thailand 2012",
+   "cats": [
+    "Edgar Davids",
+    "Events in thailand",
+    "Panna (ball game)",
+    "Sportspeople with goggles"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Edgar Davids"
+    ]
+   ],
+   "photoKey": "tigerstreetfootballthailand2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Edgar Davids\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "757 x 505: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Edgar Davids 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edgar_Davids_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Edgar_Davids_3.jpg/500px-Edgar_Davids_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Edgar_Davids_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Edgar Davids 3",
+   "desc": "Edgar Davids",
+   "cats": [
+    "Edgar Davids"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Edgar Davids"
+    ]
+   ],
+   "photoKey": "edgardavids3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Edgar Davids\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T21:13:45.235Z"
+}

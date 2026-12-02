@@ -1,0 +1,92 @@
+{
+ "id": "Q310373",
+ "name": "Osvaldo Ardiles",
+ "era": "everyone else",
+ "rank": 613,
+ "category": "Osvaldo Ardiles",
+ "categoriesOnRecord": [
+  "Osvaldo Ardiles"
+ ],
+ "p18": [
+  "Osvaldo Ardiles (1981).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "art, by its name": 1,
+  "file name: another player's last name": 6,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "licence or author": 13,
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Osvaldo Ardiles"
+   ],
+   "files": 29,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 29,
+ "someoneElse": [
+  [
+   "Ajax vs Spurs 1981 European Cup Winners' Cup.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ardiles villa fa cup.jpg",
+   "another player's last name",
+   "villa"
+  ],
+  [
+   "Ardiles y barbas en 1979.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ardiles y Villa -Seleccion Argentina- - El Gráfico 3013.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Bertoni ardiles kempes.jpg",
+   "another player's last name",
+   "bertoni"
+  ],
+  [
+   "Ceballos Kempes Ardiles.jpg",
+   "another player's last name",
+   "ceballos"
+  ],
+  [
+   "Elgrafico 3066 villa ardiles.jpg",
+   "another player's last name",
+   "villa"
+  ],
+  [
+   "Elgrafico 3268 bertoni ardiles.jpg",
+   "another player's last name",
+   "bertoni"
+  ],
+  [
+   "Instituto Mario Kempes y Osvaldo Ardiles. Nacional 1973.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Osvaldo Ardiles Instituto de Córdoba, 1973.jpg",
+   "another player's last name",
+   "cordoba"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T21:14:39.354Z"
+}

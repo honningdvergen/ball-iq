@@ -1,0 +1,54 @@
+{
+ "id": "Q222924",
+ "name": "Tito Vilanova",
+ "era": "everyone else",
+ "rank": 467,
+ "category": "Tito Vilanova",
+ "categoriesOnRecord": [
+  "Tito Vilanova"
+ ],
+ "p18": [
+  "Tito Vilanova (2012).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tito Vilanova"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Josep Guardiola - coach of Barça B.JPG",
+   "another player's last name",
+   "guardiola"
+  ],
+  [
+   "Mourinho vs Tito Vilanova.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tito Vilanova, Jordi Roura y Aureli Altimira (2012).jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T21:13:36.934Z"
+}

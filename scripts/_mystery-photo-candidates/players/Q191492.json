@@ -1,0 +1,219 @@
+{
+ "id": "Q191492",
+ "name": "Bobby Moore",
+ "era": "everyone else",
+ "rank": 598,
+ "category": "Bobby Moore",
+ "categoriesOnRecord": [
+  "Bobby Moore"
+ ],
+ "p18": [
+  "Bobby moore elgrafico 1970.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "art, by its name": 2,
+  "file name: another player's last name": 1,
+  "a scene, by its text": 2,
+  "art, by its text or categories": 2,
+  "also in another person's category": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Bobby Moore"
+   ],
+   "files": 18,
+   "skipped": [
+    [
+     "Monuments and memorials to Bobby Moore",
+     "art or objects (\"monuments\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Anefo 922-9422 Peter Bonetti, Bobby Moore, Amsterdam 05.11.1969.jpg",
+   "another player's whole name",
+   "peter bonetti"
+  ],
+  [
+   "Bobby Moore and Karl Odermatt.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Bobby Moore vs Josef Masopust 1963.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Pele farewell captains.jpg",
+   "another player's last name",
+   "pele"
+  ]
+ ],
+ "doubts": [
+  [
+   "Voetbal Engeland tegen Rest van de Wereld 2-1 Bobby Moore in duel met linkshalf, Bestanddeelnr 915-6620.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Josef Masopust in 1963\")"
+  ],
+  [
+   "BMTRIBS.JPG",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Bobby Moore 1969.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bobby_Moore_1969.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Bobby_Moore_1969.jpg/500px-Bobby_Moore_1969.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 941,
+    "original": false
+   },
+   "original": {
+    "w": 724,
+    "h": 1362,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Bobby_Moore_1969.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Eric Koch for Anefo",
+   "date": "1969-11-05",
+   "object": "Bobby Moore 1969",
+   "desc": "Bobby Moore",
+   "cats": [
+    "Bobby Moore",
+    "Football photography by Eric Koch",
+    "Photographs by Eric Koch in Amsterdam (1969)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bobby Moore"
+    ]
+   ],
+   "photoKey": "bobbymoore1969",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bobby Moore\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1969, after he was 15",
+    "724 x 1362: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "România - Anglia 1968 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rom%C3%A2nia_-_Anglia_1968_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Rom%C3%A2nia_-_Anglia_1968_2.jpg/500px-Rom%C3%A2nia_-_Anglia_1968_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 574,
+    "original": false
+   },
+   "original": {
+    "w": 1305,
+    "h": 1497,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Rom%C3%A2nia_-_Anglia_1968_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Paul Romoșan or Ion Mihăică",
+   "date": "1968-11-06",
+   "object": "România - Anglia 1968 2",
+   "desc": "România - Anglia 0-0 pe stadionul 23 August din București. Ion Barbu și Bobby Moore — căpitanii",
+   "cats": [
+    "Bobby Moore",
+    "Ion Barbu (footballer)",
+    "Romania - England, 6 November 1968"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bobby Moore"
+    ]
+   ],
+   "photoKey": "romaniaanglia19682",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bobby Moore\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1968, after he was 15",
+    "1305 x 1497: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "România - Anglia 1968 9.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rom%C3%A2nia_-_Anglia_1968_9.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Rom%C3%A2nia_-_Anglia_1968_9.jpg/500px-Rom%C3%A2nia_-_Anglia_1968_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 558,
+    "original": false
+   },
+   "original": {
+    "w": 2620,
+    "h": 2923,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Rom%C3%A2nia_-_Anglia_1968_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Paul Romoșan or Ion Mihăică",
+   "date": "1968-11-06",
+   "object": "România - Anglia 1968 9",
+   "desc": "România - Anglia 0-0 pe stadionul 23 August din București. Vasile Gergely îl depășește pe Bobby Moore",
+   "cats": [
+    "Bobby Moore",
+    "Romania - England, 6 November 1968",
+    "Vasile Gergely"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bobby Moore"
+    ]
+   ],
+   "photoKey": "romaniaanglia19689",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bobby Moore\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1968, after he was 15",
+    "2620 x 2923: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-02T21:14:27.001Z"
+}

@@ -1,0 +1,216 @@
+{
+ "id": "Q160206",
+ "name": "Hernán Crespo",
+ "era": "everyone else",
+ "rank": 118,
+ "category": "Hernán Crespo",
+ "categoriesOnRecord": [
+  "Hernán Crespo"
+ ],
+ "p18": [
+  "Hernán Crespo.png"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "licence or author": 2,
+  "his whole name is not in its name or description": 3,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hernán Crespo"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "CrespoInter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CrespoInter.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/CrespoInter.jpg/500px-CrespoInter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 948,
+    "h": 1432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/CrespoInter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Luigi Inter",
+   "date": "2007-09-26",
+   "object": "CrespoInter",
+   "desc": "Hernán Crespo in Inter colours during 2007.",
+   "cats": [
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Hernán Crespo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hernán Crespo"
+    ]
+   ],
+   "photoKey": "crespointer",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hernán Crespo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "948 x 1432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Crespo 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Crespo_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Crespo_2016.jpg/500px-Crespo_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 529,
+    "original": false
+   },
+   "original": {
+    "w": 644,
+    "h": 681,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Crespo_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liguria Pics",
+   "date": "2016-06-29 19:29:57",
+   "object": "Crespo 2016",
+   "desc": "Hernan Crespo in una foto del 2016",
+   "cats": [
+    "Hernán Crespo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hernán Crespo"
+    ]
+   ],
+   "photoKey": "crespo2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hernán Crespo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "644 x 681: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Chelsea Legends 1 Inter Forever 4 (27457022797).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_Legends_1_Inter_Forever_4_(27457022797).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Chelsea_Legends_1_Inter_Forever_4_%2827457022797%29.jpg/500px-Chelsea_Legends_1_Inter_Forever_4_%2827457022797%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2244,
+    "h": 3366,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Chelsea_Legends_1_Inter_Forever_4_%2827457022797%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2018-05-18 21:10",
+   "object": "Chelsea Legends 1 Inter Forever 4 (27457022797)",
+   "desc": "Hernán Crespo with Inter Legends team called Inter Forever after a friendly match against Chelsea Legends at Stamford Bridge.",
+   "cats": [
+    "Chelsea Legends vs Inter Forever, 18 May 2018",
+    "Hernán Crespo",
+    "Photographs by Chelsea Debs in May 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hernán Crespo"
+    ]
+   ],
+   "photoKey": "chelsealegends1interforever427457022797",
+   "photoNumber": "27457022797",
+   "passed": [
+    "in his own category \"Hernán Crespo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2244 x 3366: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "2016 Wyscout Football Festival - Chiavari - Carnevali, Mantovani, Crespo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2016_Wyscout_Football_Festival_-_Chiavari_-_Carnevali,_Mantovani,_Crespo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2016_Wyscout_Football_Festival_-_Chiavari_-_Carnevali%2C_Mantovani%2C_Crespo.jpg/500px-2016_Wyscout_Football_Festival_-_Chiavari_-_Carnevali%2C_Mantovani%2C_Crespo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3264,
+    "h": 2448,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2016_Wyscout_Football_Festival_-_Chiavari_-_Carnevali%2C_Mantovani%2C_Crespo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liguria Pics",
+   "date": "Taken on 29 June 2016, 18:52:18",
+   "object": "2016 Wyscout Football Festival - Chiavari - Carnevali, Mantovani, Crespo",
+   "desc": "Da sinistra: il DG del Sassuolo Giovanni Carnevali, Enrico Mantovani ed Hernán Crespo al Wyscout Football Festival di Chiavari.",
+   "cats": [
+    "Enrico Mantovani",
+    "Events in Chiavari",
+    "Hernán Crespo",
+    "People in Chiavari"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hernán Crespo"
+    ]
+   ],
+   "photoKey": "2016wyscoutfootballfestivalchiavaricarnevalimantovanicrespo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hernán Crespo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3264 x 2448: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T21:12:16.950Z"
+}

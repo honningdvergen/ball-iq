@@ -1,0 +1,103 @@
+{
+ "id": "Q366783",
+ "name": "Ivica Osim",
+ "era": "everyone else",
+ "rank": 681,
+ "category": "Ivica Osim",
+ "categoriesOnRecord": [
+  "Ivica Osim"
+ ],
+ "p18": [
+  "Ivica Osim - SK Sturm (1999) (cropped).jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "art, by its text or categories": 2,
+  "licence or author": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ivica Osim"
+   ],
+   "files": 7,
+   "skipped": [
+    [
+     "Bulevar Ivice Osima",
+     "its title does not name him"
+    ],
+    [
+     "Funeral of Ivica Osim",
+     "art or objects"
+    ],
+    [
+     "Ivica-Osim-Platz, Liebenau",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "doubts": [
+  [
+   "Nogometni savez BiH.jpg",
+   "its text names another player",
+   "\"michel platini\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ivica Osim - SK Sturm (1999) (headshot).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivica_Osim_-_SK_Sturm_(1999)_(headshot).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ivica_Osim_-_SK_Sturm_%281999%29_%28headshot%29.jpg/500px-Ivica_Osim_-_SK_Sturm_%281999%29_%28headshot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 406,
+    "original": false
+   },
+   "original": {
+    "w": 532,
+    "h": 432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ivica_Osim_-_SK_Sturm_%281999%29_%28headshot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Radiofabrik Community Media Association Salzburg",
+   "date": "1999-06-16 23:11:55",
+   "object": "Ivica Osim - SK Sturm (1999) (headshot)",
+   "desc": "Ivica Osim - SK Sturm (1999) on local radio program",
+   "cats": [
+    "Ivica Osim",
+    "June 1999 in Salzburg",
+    "Radiofabrik 107,5"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivica Osim"
+    ]
+   ],
+   "photoKey": "ivicaosimsksturm1999headshot",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivica Osim\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1999, after he was 15",
+    "532 x 432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T21:15:01.009Z"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "Q47516",
+ "name": "Pierre Littbarski",
+ "era": "everyone else",
+ "rank": 563,
+ "category": "Pierre Littbarski",
+ "categoriesOnRecord": [
+  "Pierre Littbarski"
+ ],
+ "p18": [
+  "Pierre Littbarski 2006 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "art, by its text or categories": 3,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pierre Littbarski"
+   ],
+   "files": 7,
+   "skipped": [
+    [
+     "Pierre Littbarski - ZDF-Fernsehgarten 2023-05-21",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Freiburg im Breisgau- Fußballturnier mit Freiburger FC, SC Freiburg, 1. FC Köln und Borussia Mönchengladbach (u.a. mit Pierre Littbarski) - LABW - Staatsarchiv Freiburg W 140 Nr. 00150.jpeg",
+   "a joining word",
+   "mit"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T21:14:15.003Z"
+}

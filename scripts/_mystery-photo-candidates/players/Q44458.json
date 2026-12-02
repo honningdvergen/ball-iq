@@ -1,0 +1,210 @@
+{
+ "id": "Q44458",
+ "name": "Paul Breitner",
+ "era": "everyone else",
+ "rank": 343,
+ "category": "Paul Breitner",
+ "categoriesOnRecord": [
+  "Paul Breitner"
+ ],
+ "p18": [
+  "Paul Breitner 2011.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 11,
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: a joining word": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 4,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Paul Breitner"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "Italy v West Germany (Rome, 1974) - Breitner, Chinaglia.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Bayern Munchen tegen Aston Villa 0-1 Europa Cup. Breitner in aktie.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Bayern Munchen tegen Aston Villa 0-1 Europa Cup. Hoeness, Breitner in aktie.jpg",
+   "another player's last name",
+   "hoeness"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3085.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3086.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3097 (cropped).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3097.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3098.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3101 (cropped).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3101.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3113.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederland 2-1; Neeskens, Beckenbauer, Rep en Breitner.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Freiburg im Breisgau- Freiburger FC gegen Bayern München (u.a. mit Paul Breitner und Hans-Joachim Stuck) - LABW - Staatsarchiv Freiburg W 140 Nr. 00050.jpeg",
+   "a joining word",
+   "mit"
+  ],
+  [
+   "Freiburg im Breisgau- SC Freiburg gegen FC Bayern München (u.a. mit Paul Breitner) - LABW - Staatsarchiv Freiburg W 140 Nr. 00771.jpeg",
+   "a joining word",
+   "mit"
+  ]
+ ],
+ "doubts": [
+  [
+   "Paul Breitner penalty 1974.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Arie Haan\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Fussballspieler Paul Breitner (Kiel 66.967).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fussballspieler_Paul_Breitner_(Kiel_66.967).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Fussballspieler_Paul_Breitner_%28Kiel_66.967%29.jpg/500px-Fussballspieler_Paul_Breitner_%28Kiel_66.967%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 687,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Fussballspieler_Paul_Breitner_%28Kiel_66.967%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Magnussen, Friedrich (1914-1987)",
+   "date": "1975-11-14",
+   "object": "Fussballspieler Paul Breitner (Kiel 66.967)",
+   "desc": "Autogrammstunde in der Werkstatt für Behinderte am Drachensee in der Hamburger Chaussee.",
+   "cats": [
+    "Paul Breitner",
+    "Photographs by Friedrich Magnussen",
+    "Portrait images from Stadtarchiv Kiel",
+    "Stiftung Drachensee"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paul Breitner"
+    ]
+   ],
+   "photoKey": "fussballspielerpaulbreitnerkiel66967",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paul Breitner\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1975, after he was 15",
+    "1024 x 687: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "2008-05-18 PaulBreitner.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2008-05-18_PaulBreitner.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/2008-05-18_PaulBreitner.jpg/500px-2008-05-18_PaulBreitner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/2008-05-18_PaulBreitner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Michael Lucan",
+   "date": "2008-05-17",
+   "object": "2008-05-18 PaulBreitner",
+   "desc": "Paul Breitner, ehemaliger deutscher Fußballspieler (FC Bayern München, Real Madrid und Eintracht Braunschweig). Heute: Scout für den FC Bayern München. Titel : \"Paul Breitner im Mai 2008\"",
+   "cats": [
+    "Files by Michael Lucan",
+    "Paul Breitner"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paul Breitner"
+    ]
+   ],
+   "photoKey": "20080518paulbreitner",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paul Breitner\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T21:13:05.325Z"
+}

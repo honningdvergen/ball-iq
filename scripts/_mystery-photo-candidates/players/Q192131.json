@@ -1,0 +1,147 @@
+{
+ "id": "Q192131",
+ "name": "Giuseppe Meazza",
+ "era": "everyone else",
+ "rank": 233,
+ "category": "Giuseppe Meazza",
+ "categoriesOnRecord": [
+  "Giuseppe Meazza"
+ ],
+ "p18": [
+  "Giuseppe Meazza 1935.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: another player's whole name": 3,
+  "art, by its name": 2,
+  "file name: a joining word": 3,
+  "file name: another player's last name": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "licence or author": 22,
+  "description: another player's last name": 1,
+  "art, by its text or categories": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Giuseppe Meazza"
+   ],
+   "files": 43,
+   "skipped": [
+    [
+     "Things named after Giuseppe Meazza",
+     "not photographs of him (\"named after\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 43,
+ "someoneElse": [
+  [
+   "Giuseppe Meazza, Amedeo Biavati 1946.jpg",
+   "another player's whole name",
+   "amedeo biavati"
+  ],
+  [
+   "Calcio Italia vs Cecoslovacchia WC 1934.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Coupe du monde de football 1938, le président Albert Lebrun remet la Coupe Jules Rimet à Giuseppe Meazza.jpg",
+   "another player's last name",
+   "albert"
+  ],
+  [
+   "Finale de la Coupe du monde 1938 de football, l'arbitre français M.Capdeville entre les capitaines Meazza (G.) et Sarosi (D.), à Colombes.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Finale de la Coupe du monde de football 1938, Giuseppe Meazza reçoit l'accolade de Vittorio Pozzo.jpg",
+   "another player's whole name",
+   "vittorio pozzo"
+  ],
+  [
+   "Giuseppe meazza and Giampiero Combi.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Giuseppe Meazza Franco Ossola.jpg",
+   "another player's last name",
+   "franco"
+  ],
+  [
+   "Meazza-Sarosi - Finale de la Coupe du monde de football 1938 à Paris.jpg",
+   "another player's last name",
+   "sarosi"
+  ],
+  [
+   "Victoire de l'Italie en finale de Coupe du monde de football 1938, Giuseppe Meazza congratule Silvio Piola.jpg",
+   "another player's whole name",
+   "silvio piola"
+  ]
+ ],
+ "doubts": [
+  [
+   "Giuseppe meazza 1937.jpg",
+   "description: another player's last name",
+   "given"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Giuseppe Meazza 1949.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giuseppe_Meazza_1949.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Giuseppe_Meazza_1949.jpg/500px-Giuseppe_Meazza_1949.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 706,
+    "original": false
+   },
+   "original": {
+    "w": 906,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Giuseppe_Meazza_1949.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Bilinmiyor",
+   "date": "21 Haziran 1949",
+   "object": "Giuseppe Meazza 1949",
+   "desc": "Giuseppe Meazza Beşiktaş forması ile",
+   "cats": [
+    "Giuseppe Meazza"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Giuseppe Meazza"
+    ]
+   ],
+   "photoKey": "giuseppemeazza1949",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Giuseppe Meazza\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1949, after he was 15",
+    "906 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T21:12:41.070Z"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "Q352826",
+ "name": "Daniele Massaro",
+ "era": "everyone else",
+ "rank": 619,
+ "category": "Daniele Massaro",
+ "categoriesOnRecord": [
+  "Daniele Massaro"
+ ],
+ "p18": [
+  "Daniele Massaro.JPG"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daniele Massaro"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T21:14:42.941Z"
+}

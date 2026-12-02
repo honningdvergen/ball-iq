@@ -1,0 +1,197 @@
+{
+ "id": "Q170328",
+ "name": "Eric Cantona",
+ "era": "everyone else",
+ "rank": 107,
+ "category": "Éric Cantona",
+ "categoriesOnRecord": [
+  "Éric Cantona"
+ ],
+ "p18": [
+  "Eric Cantona Cannes 2009.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "a scene, by its name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 3,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Éric Cantona"
+   ],
+   "files": 11,
+   "skipped": [
+    [
+     "Cantona at The Lowry, February 2017",
+     "its title does not name him"
+    ],
+    [
+     "Graffiti of Éric Cantona",
+     "art or objects (\"graffiti\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Éric & 51.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "CantonaCosmosAugust52011.jpg",
+   "its text names another player",
+   "\"paul scholes\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Cantona, Eric.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cantona,_Eric.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Cantona%2C_Eric.jpg/500px-Cantona%2C_Eric.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 720,
+    "original": false
+   },
+   "original": {
+    "w": 676,
+    "h": 974,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Cantona%2C_Eric.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Stan Wiechers",
+   "date": "2007-01-25 12:43:19",
+   "object": "Cantona, Eric",
+   "desc": "- Taken at 12:43 PM on January 25, 2007 - cameraphone upload by ShoZu",
+   "cats": [
+    "Celebrations of Manchester United FC",
+    "Éric Cantona"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Éric Cantona"
+    ]
+   ],
+   "photoKey": "cantonaeric",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Éric Cantona\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "676 x 974: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Spitting Image Puppet of Eric Cantona (2956625432).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spitting_Image_Puppet_of_Eric_Cantona_(2956625432).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Spitting_Image_Puppet_of_Eric_Cantona_%282956625432%29.jpg/500px-Spitting_Image_Puppet_of_Eric_Cantona_%282956625432%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Spitting_Image_Puppet_of_Eric_Cantona_%282956625432%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Stuart Frisby from Fukuoka, Japan",
+   "date": "2008-10-19 14:36",
+   "object": "Spitting Image Puppet of Eric Cantona (2956625432)",
+   "desc": "Spitting Image Puppet of Éric Cantona displayed at the \"Only a Game\" exhibition at the World Museum , Liverpool. [1]",
+   "cats": [
+    "Collections of the World Museum Liverpool",
+    "Spitting Image",
+    "Éric Cantona"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Éric Cantona"
+    ]
+   ],
+   "photoKey": "spittingimagepuppetofericcantona2956625432",
+   "photoNumber": "2956625432",
+   "passed": [
+    "in his own category \"Éric Cantona\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1200 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Eric Cantona à Namur pour \"UBU ENCHAINE\".jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eric_Cantona_%C3%A0_Namur_pour_%22UBU_ENCHAINE%22.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Eric_Cantona_%C3%A0_Namur_pour_%22UBU_ENCHAINE%22.jpg/500px-Eric_Cantona_%C3%A0_Namur_pour_%22UBU_ENCHAINE%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 328,
+    "original": false
+   },
+   "original": {
+    "w": 1335,
+    "h": 876,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Eric_Cantona_%C3%A0_Namur_pour_%22UBU_ENCHAINE%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Michaël Bemelmans",
+   "date": "2011-11-09 22:59:19",
+   "object": "Eric Cantona à Namur pour \"UBU ENCHAINE\"",
+   "desc": "Eric Cantona à Namur pour \"UBU ENCHAINE\"",
+   "cats": [
+    "Photographs by Michaël Bemelmans",
+    "Ubu Roi",
+    "Éric Cantona"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Éric Cantona"
+    ]
+   ],
+   "photoKey": "ericcantonaanamurpourubuenchaine",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Éric Cantona\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1335 x 876: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-02T21:11:40.895Z"
+}

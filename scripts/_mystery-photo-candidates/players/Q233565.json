@@ -1,0 +1,59 @@
+{
+ "id": "Q233565",
+ "name": "Denis Law",
+ "era": "everyone else",
+ "rank": 609,
+ "category": "Denis Law",
+ "categoriesOnRecord": [
+  "Denis Law"
+ ],
+ "p18": [
+  "Denis Law.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "its text names another player": 2,
+  "art, by its text or categories": 2,
+  "licence or author": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Denis Law"
+   ],
+   "files": 8,
+   "skipped": [
+    [
+     "Denis Law statue, Aberdeen",
+     "art or objects (\"statue\")"
+    ],
+    [
+     "United Trinity",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "doubts": [
+  [
+   "Denis Law (4x5 cropped).jpg",
+   "its text names another player",
+   "\"kenny dalglish\""
+  ],
+  [
+   "WillemIIManchesterUnited1963c.jpg",
+   "its text names another player",
+   "\"bobby charlton\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T21:14:34.956Z"
+}

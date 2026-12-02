@@ -1,0 +1,38 @@
+{
+ "id": "Q213879",
+ "name": "Gordon Banks",
+ "era": "everyone else",
+ "rank": 432,
+ "category": "Gordon Banks",
+ "categoriesOnRecord": [
+  "Gordon Banks"
+ ],
+ "p18": [
+  "Gordon banks figurita.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "art, by its name": 3,
+  "under 400 px, or very wide": 2,
+  "art, by its text or categories": 5,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gordon Banks"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T21:13:29.045Z"
+}

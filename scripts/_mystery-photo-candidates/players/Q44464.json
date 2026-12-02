@@ -1,0 +1,219 @@
+{
+ "id": "Q44464",
+ "name": "Rudi Völler",
+ "era": "everyone else",
+ "rank": 398,
+ "category": "Rudi Völler",
+ "categoriesOnRecord": [
+  "Rudi Völler"
+ ],
+ "p18": [
+  "Rudi Völler Bühne (cropped).jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+  "a scene, by its text": 1,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rudi Völler"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "doubts": [
+  [
+   "Rudi voeller stadtbuch.jpg",
+   "description: another player's last name",
+   "koch"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rudi Völler (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rudi_V%C3%B6ller_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Rudi_V%C3%B6ller_%282%29.jpg/500px-Rudi_V%C3%B6ller_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 3632,
+    "h": 5456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Rudi_V%C3%B6ller_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "9EkieraM1",
+   "date": "2016-11-27 20:35:18",
+   "object": "Rudi Völler (2)",
+   "desc": "Rudi Völler bei der \"Kölner Charity Sports Night\", am 27.11.2016 im Kölner Dorint Hotel.",
+   "cats": [
+    "Kölner Charity Sports Night 2016",
+    "Rudi Völler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rudi Völler"
+    ]
+   ],
+   "photoKey": "rudivoller2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rudi Völler\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3632 x 5456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Rudi Völler junie 2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rudi_V%C3%B6ller_junie_2009.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Rudi_V%C3%B6ller_junie_2009.jpg/500px-Rudi_V%C3%B6ller_junie_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2736,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Rudi_V%C3%B6ller_junie_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Thomas Pusch",
+   "date": "2009-06-19",
+   "object": "Rudi Völler junie 2009",
+   "desc": "The German football coach Rudi Völler in June 2009 (in Riedstadt , Germany )",
+   "cats": [
+    "Rudi Völler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rudi Völler"
+    ]
+   ],
+   "photoKey": "rudivollerjunie2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rudi Völler\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2736 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Rudi-Voeller.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rudi-Voeller.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Rudi-Voeller.jpg/500px-Rudi-Voeller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 2134,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Rudi-Voeller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fuguito",
+   "date": "2014-08-10 12:41:33",
+   "object": "Rudi-Voeller",
+   "desc": "Rudolf „Rudi“ Völler, ehemaliger deutscher Fußballspieler",
+   "cats": [
+    "Rudi Völler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rudi Völler"
+    ]
+   ],
+   "photoKey": "rudivoeller",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rudi Völler\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1600 x 2134: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Rudi Völler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rudi_V%C3%B6ller.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Rudi_V%C3%B6ller.jpg/500px-Rudi_V%C3%B6ller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5456,
+    "h": 3632,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Rudi_V%C3%B6ller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "9EkieraM1",
+   "date": "2016-11-27 19:51:31",
+   "object": "Rudi Völler",
+   "desc": "Rudi Völler bei der \"Kölner Charity Sports Night\", am 27.11.2016 im Kölner Dorint Hotel.",
+   "cats": [
+    "Kölner Charity Sports Night 2016",
+    "Rudi Völler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rudi Völler"
+    ]
+   ],
+   "photoKey": "rudivoller",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rudi Völler\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "5456 x 3632: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T21:13:16.872Z"
+}

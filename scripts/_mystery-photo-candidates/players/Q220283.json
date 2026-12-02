@@ -1,0 +1,44 @@
+{
+ "id": "Q220283",
+ "name": "Rivelino",
+ "era": "everyone else",
+ "rank": 363,
+ "category": "Roberto Rivelino",
+ "categoriesOnRecord": [
+  "Roberto Rivelino"
+ ],
+ "p18": [
+  "Rivelino brasil figurita.jpg"
+ ],
+ "removed": {
+  "not a picture": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "licence or author": 1,
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 1,
+  "art, by its text or categories": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Roberto Rivelino"
+   ],
+   "files": 8,
+   "skipped": [
+    [
+     "Roberto Rivelino by year",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T21:13:08.877Z"
+}

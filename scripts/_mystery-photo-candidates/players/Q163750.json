@@ -1,0 +1,34 @@
+{
+ "id": "Q163750",
+ "name": "Jorginho",
+ "era": "everyone else",
+ "rank": 507,
+ "category": "Jorginho (association football player born 1964)",
+ "categoriesOnRecord": [
+  "Jorginho (association football player born 1964)"
+ ],
+ "p18": [
+  "Jorginho 2005.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jorginho (association football player born 1964)"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T21:13:55.928Z"
+}

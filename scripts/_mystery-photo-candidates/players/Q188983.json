@@ -1,0 +1,175 @@
+{
+ "id": "Q188983",
+ "name": "Giorgos Karagounis",
+ "era": "everyone else",
+ "rank": 651,
+ "category": "Georgios Karagounis",
+ "categoriesOnRecord": [
+  "Georgios Karagounis"
+ ],
+ "p18": [
+  "Georgios Karagounis 2010.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 3,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Georgios Karagounis"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Tyton broni karnego.jpg",
+   "another player's last name",
+   "tyton"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Giorgos Karagounis - Fulham FC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giorgos_Karagounis_-_Fulham_FC.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Giorgos_Karagounis_-_Fulham_FC.jpg/500px-Giorgos_Karagounis_-_Fulham_FC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 680,
+    "original": false
+   },
+   "original": {
+    "w": 1896,
+    "h": 2578,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Giorgos_Karagounis_-_Fulham_FC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick from Bristol, UK",
+   "date": "2013-05-04 15:13",
+   "object": "Giorgos Karagounis - Fulham FC",
+   "desc": "Giorgos Karagounis playing for Fulham against Reading in May 2013.",
+   "cats": [
+    "Georgios Karagounis"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Georgios Karagounis"
+    ]
+   ],
+   "photoKey": "giorgoskaragounisfulhamfc",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Georgios Karagounis\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1896 x 2578: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Giorgos Karagounis (November 2020).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Giorgos_Karagounis_(November_2020).png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Giorgos_Karagounis_%28November_2020%29.png/500px-Giorgos_Karagounis_%28November_2020%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 541,
+    "original": false
+   },
+   "original": {
+    "w": 942,
+    "h": 1020,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Giorgos_Karagounis_%28November_2020%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Gazzetta.gr",
+   "date": "2020-11-08",
+   "object": "Giorgos Karagounis (November 2020)",
+   "desc": "Ο Έλληνας πρώην διεθνής ποδοσφαιριστής Γιώργος Καραγκούνης, τον Νοέμβριο του 2020.",
+   "cats": [
+    "Georgios Karagounis"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Georgios Karagounis"
+    ]
+   ],
+   "photoKey": "giorgoskaragounisnovember2020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Georgios Karagounis\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "942 x 1020: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Georgios Karagounis 2010 FIFA World Cup.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Georgios_Karagounis_2010_FIFA_World_Cup.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Georgios_Karagounis_2010_FIFA_World_Cup.jpg/500px-Georgios_Karagounis_2010_FIFA_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3264,
+    "h": 2448,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Georgios_Karagounis_2010_FIFA_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liam E. Bekker",
+   "date": "2010-06-12 13:35:18",
+   "object": "Georgios Karagounis 2010 FIFA World Cup",
+   "desc": "Georgios Karagounis vs South Korea at the 2010 FIFA World Cup",
+   "cats": [
+    "2010 FIFA World Cup Match 4, South Korea v Greece",
+    "Georgios Karagounis"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Georgios Karagounis"
+    ]
+   ],
+   "photoKey": "georgioskaragounis2010fifaworldcup",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Georgios Karagounis\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "3264 x 2448: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-02T21:14:57.049Z"
+}

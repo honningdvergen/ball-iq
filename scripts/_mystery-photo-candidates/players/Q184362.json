@@ -1,0 +1,158 @@
+{
+ "id": "Q184362",
+ "name": "Claude Makelélé",
+ "era": "everyone else",
+ "rank": 472,
+ "category": "Claude Makélélé",
+ "categoriesOnRecord": [
+  "Claude Makélélé"
+ ],
+ "p18": [
+  "Claude Makélélé (53557564951) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Claude Makélélé"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Ambassador’s UAE Trip in Support of the Abraham Accords. March 28-30, 2022 45.jpg",
+   "another player's last name",
+   "abraham"
+  ],
+  [
+   "Ambassador’s UAE Trip in Support of the Abraham Accords. March 28-30, 2022 47.jpg",
+   "another player's last name",
+   "abraham"
+  ],
+  [
+   "Ambassador’s UAE Trip in Support of the Abraham Accords. March 28-30, 2022 59.jpg",
+   "another player's last name",
+   "abraham"
+  ],
+  [
+   "Joe Cole vs Arsenal.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Man U vs Chelsea ref.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Olimpia 2002-12-03.png",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alex Makélélé.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Mak%C3%A9l%C3%A9l%C3%A9.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Alex_Mak%C3%A9l%C3%A9l%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 470,
+    "h": 538,
+    "original": true
+   },
+   "original": {
+    "w": 470,
+    "h": 538,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Alex_Mak%C3%A9l%C3%A9l%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Mark Freeman from Hornchurch, UK",
+   "date": "2008-01-12 14:57",
+   "object": "Alex Makélélé",
+   "desc": "Alex with Claude Makélélé",
+   "cats": [
+    "Alex Rodrigo Dias da Costa",
+    "Claude Makélélé"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Claude Makélélé"
+    ]
+   ],
+   "photoKey": "alexmakelele",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Claude Makélélé\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "470 x 538: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Claude Makelele, staff PSG.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Claude_Makelele,_staff_PSG.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Claude_Makelele%2C_staff_PSG.JPG/500px-Claude_Makelele%2C_staff_PSG.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 883,
+    "original": false
+   },
+   "original": {
+    "w": 2214,
+    "h": 3912,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Claude_Makelele%2C_staff_PSG.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Liondartois",
+   "date": "2013-09-25 18:37:23",
+   "object": "Claude Makelele, staff PSG",
+   "desc": "Claude Makelele, staff PSG",
+   "cats": [
+    "Claude Makélélé"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Claude Makélélé"
+    ]
+   ],
+   "photoKey": "claudemakelelestaffpsg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Claude Makélélé\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2214 x 3912: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T21:13:41.257Z"
+}

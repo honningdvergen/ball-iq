@@ -1,0 +1,253 @@
+{
+ "id": "Q151853",
+ "name": "Mark van Bommel",
+ "era": "everyone else",
+ "rank": 419,
+ "category": "Mark van Bommel",
+ "categoriesOnRecord": [
+  "Mark van Bommel"
+ ],
+ "p18": [
+  "2010 Mark van Bommel.jpg (cropped).jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: a joining word": 3,
+  "not a picture": 1,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "licence or author": 1,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mark van Bommel"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "Mark van Bommel Euro 2012 vs Denmark.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Mark van Bommel Euro 2012 vs Germany.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Mesut Özil and Joris Mathijsen Netherlands-Germany Euro 2012.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "V Bommel, vd Wiel, de Zeeuw, v Bronckhorst.jpg",
+   "another player's last name",
+   "wiel"
+  ]
+ ],
+ "doubts": [
+  [
+   "FIFA World Cup 2010 Final Netherlands team.JPG",
+   "its text names another player",
+   "\"gregory van der wiel\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mark van Bommel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_van_Bommel.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Mark_van_Bommel.jpg/500px-Mark_van_Bommel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 504,
+    "original": false
+   },
+   "original": {
+    "w": 716,
+    "h": 722,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Mark_van_Bommel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Darz Mol",
+   "date": "2006-05-07",
+   "object": "Mark van Bommel",
+   "desc": "Futbol Club Barcelona 's player Mark van Bommel during La Liga 2005-2006 celebration.",
+   "cats": [
+    "Celebrations of FC Barcelona (association football)",
+    "Mark van Bommel",
+    "Players of FC Barcelona 2005/2006"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark van Bommel"
+    ]
+   ],
+   "photoKey": "markvanbommel",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark van Bommel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "716 x 722: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "2010 Mark van Bommel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2010_Mark_van_Bommel.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/2010_Mark_van_Bommel.jpg/500px-2010_Mark_van_Bommel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 398,
+    "original": false
+   },
+   "original": {
+    "w": 3724,
+    "h": 2967,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/2010_Mark_van_Bommel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "TBWABusted",
+   "date": "2010-06-05 19:37:59",
+   "object": "2010 Mark van Bommel",
+   "desc": "Dutch footballer Mark van Bommel, midfielder of Netherlands national team, in June 2010 en route to South Africa for the FIFA World Cup.",
+   "cats": [
+    "Mark van Bommel",
+    "People with Adidas clothing",
+    "White male clothing"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark van Bommel"
+    ]
+   ],
+   "photoKey": "2010markvanbommel",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark van Bommel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "3724 x 2967: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Mark van Bommel Euro 2012 training.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_van_Bommel_Euro_2012_training.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Mark_van_Bommel_Euro_2012_training.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 436,
+    "h": 656,
+    "original": true
+   },
+   "original": {
+    "w": 436,
+    "h": 656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Mark_van_Bommel_Euro_2012_training.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Неймырок",
+   "date": "2012-06-17",
+   "object": "Mark van Bommel Euro 2012 training",
+   "desc": "Mark van Bommel training at the Euro 2012",
+   "cats": [
+    "2012-06-08 Netherlands national football team open training",
+    "Association football products of Nike, Inc.",
+    "Mark van Bommel",
+    "Nike clothing"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark van Bommel"
+    ]
+   ],
+   "photoKey": "markvanbommeleuro2012training",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark van Bommel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "436 x 656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Mark van Bommel 20120611.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_van_Bommel_20120611.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Mark_van_Bommel_20120611.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 437,
+    "h": 656,
+    "original": true
+   },
+   "original": {
+    "w": 437,
+    "h": 656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Mark_van_Bommel_20120611.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Неймырок",
+   "date": "2012-06-11",
+   "object": "Mark van Bommel 20120611",
+   "desc": "Dutch soccer player Mark van Bommel during a match for the Netherlands.",
+   "cats": [
+    "Association football jerseys of Nike",
+    "Association football players in 2012",
+    "Mark van Bommel",
+    "Netherlands - Denmark, 9 Jun 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark van Bommel"
+    ]
+   ],
+   "photoKey": "markvanbommel20120611",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark van Bommel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "437 x 656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T21:13:20.957Z"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "Q295307",
+ "name": "Salvatore Schillaci",
+ "era": "everyone else",
+ "rank": 240,
+ "category": "Salvatore Schillaci",
+ "categoriesOnRecord": [
+  "Salvatore Schillaci"
+ ],
+ "p18": [
+  "Salvatore Schillac croppedi.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Salvatore Schillaci"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T21:12:45.060Z"
+}

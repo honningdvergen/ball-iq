@@ -1,0 +1,342 @@
+{
+ "id": "Q216140",
+ "name": "Stanley Matthews",
+ "era": "everyone else",
+ "rank": 565,
+ "category": "Stanley Matthews",
+ "categoriesOnRecord": [
+  "Stanley Matthews"
+ ],
+ "p18": [
+  "Stanley Matthews 1962 (crop).jpg",
+  "Stanley Matthews statue1.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "description: another player's last name": 2,
+  "art, by its text or categories": 2,
+  "licence or author": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stanley Matthews"
+   ],
+   "files": 14,
+   "skipped": [
+    [
+     "Stanley Matthews Sculpture, Britannia Stadium, Stoke-on-Trent",
+     "not photographs of him (\"stadium\")"
+    ],
+    [
+     "Stanley Matthews statue, Hanley, Stoke-on-Trent",
+     "art or objects (\"statue\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Zarra y Matthews, Estadio, 1950-07-22 (375).jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Sir Stanley Matthews Port Vale Manager.jpg",
+   "description: another player's last name",
+   "paul"
+  ],
+  [
+   "Voetbal Sparta tegen Blackpool met Stanley Matthews, Bestanddeelnr 908-8707.jpg",
+   "description: another player's last name",
+   "herbert"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Stanley Matthews 1962 (crop).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stanley_Matthews_1962_(crop).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Stanley_Matthews_1962_%28crop%29.jpg/500px-Stanley_Matthews_1962_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 643,
+    "original": false
+   },
+   "original": {
+    "w": 1206,
+    "h": 1550,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Stanley_Matthews_1962_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Harry Pot for Anefo ]] NL-HaNA / neg. stroken, 1945-1989",
+   "date": "1962-04-04",
+   "object": "Stanley Matthews 1962 (crop)",
+   "desc": "Stanley Matthews in 1962",
+   "cats": [
+    "Black and white photographs in the 1960s",
+    "Black and white photographs of the Netherlands",
+    "Photographs by Harry Pot",
+    "Stanley Matthews"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Stanley Matthews"
+    ]
+   ],
+   "photoKey": "stanleymatthews1962",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1962, after he was 15",
+    "1206 x 1550: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "StanleyMatthewsDWV1962.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:StanleyMatthewsDWV1962.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/StanleyMatthewsDWV1962.jpg/500px-StanleyMatthewsDWV1962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 330,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2406,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/StanleyMatthewsDWV1962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Harry Pot",
+   "date": "1962-04-04",
+   "object": "StanleyMatthewsDWV1962",
+   "desc": "Dutch amateur football team DWV (Amsterdam) with guest player Stanley Matthews; match in Olympic Stadium Amsterdam against Volewijckers, 4 April 1962. Shirts DWV: yellow black. Matthews standing, 3rd from left.",
+   "cats": [
+    "ASV DWV",
+    "Association football in the Netherlands in 1962",
+    "Group photographs of association football teams in the Netherlands",
+    "Photographs by Harry Pot in Amsterdam (1962)",
+    "Stanley Matthews"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanley Matthews"
+    ]
+   ],
+   "photoKey": "stanleymatthewsdwv1962",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanley Matthews\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1962, after he was 15",
+    "3648 x 2406: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "StanleyMatthewsRotterdam1957.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:StanleyMatthewsRotterdam1957.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/StanleyMatthewsRotterdam1957.jpg/500px-StanleyMatthewsRotterdam1957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 413,
+    "original": false
+   },
+   "original": {
+    "w": 3312,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/StanleyMatthewsRotterdam1957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Herbert Behrens (ANEFO)",
+   "date": "1957-08-13",
+   "object": "StanleyMatthewsRotterdam1957",
+   "desc": "Aankomst Stanley Matthews op Zestienhoven. Geeft handtekeningen Datum 13 augustus 1957",
+   "cats": [
+    "1957 at Rotterdam The Hague Airport",
+    "Photographs by Herbert Behrens",
+    "Stanley Matthews"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanley Matthews"
+    ]
+   ],
+   "photoKey": "stanleymatthewsrotterdam1957",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanley Matthews\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1957, after he was 15",
+    "3312 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "StanMatthewsJersey.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:StanMatthewsJersey.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/StanMatthewsJersey.jpg/500px-StanMatthewsJersey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2448,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/StanMatthewsJersey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ben Sutherland",
+   "date": "2009-02-22",
+   "object": "StanMatthewsJersey",
+   "desc": "Stanley Matthews's Jersey for FA Cup Final 1953.",
+   "cats": [
+    "Association football kits of England",
+    "Blackpool FC",
+    "Stanley Matthews"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanley Matthews"
+    ]
+   ],
+   "photoKey": "stanmatthewsjersey",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanley Matthews\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2448 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "MatthewsRotterdam1957.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MatthewsRotterdam1957.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/MatthewsRotterdam1957.jpg/500px-MatthewsRotterdam1957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 960,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/MatthewsRotterdam1957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Herbert Behrens (ANEFO)",
+   "date": "1957-08-13",
+   "object": "MatthewsRotterdam1957",
+   "desc": "Stanley Matthews arriving at Zestienhoven Rotterdam Airport, 13 August 1957",
+   "cats": [
+    "1957 at Rotterdam The Hague Airport",
+    "People at Rotterdam The Hague Airport",
+    "Photographs by Herbert Behrens",
+    "Stanley Matthews"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanley Matthews"
+    ]
+   ],
+   "photoKey": "matthewsrotterdam1957",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanley Matthews\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1957, after he was 15",
+    "1280 x 960: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "The Stanley Matthews Cross, Stoke Minster - geograph.org.uk - 4935527.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Stanley_Matthews_Cross,_Stoke_Minster_-_geograph.org.uk_-_4935527.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/The_Stanley_Matthews_Cross%2C_Stoke_Minster_-_geograph.org.uk_-_4935527.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 480,
+    "h": 640,
+    "original": true
+   },
+   "original": {
+    "w": 480,
+    "h": 640,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/The_Stanley_Matthews_Cross%2C_Stoke_Minster_-_geograph.org.uk_-_4935527.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Basher Eyre",
+   "date": "2016-05-01",
+   "object": "The Stanley Matthews Cross, Stoke Minster - geograph.org.uk - 4935527",
+   "desc": "The Stanley Matthews Cross, Stoke Minster",
+   "cats": [
+    "Church of St Peter ad Vincula, Stoke-on-Trent",
+    "Stanley Matthews"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanley Matthews"
+    ]
+   ],
+   "photoKey": "thestanleymatthewscrossstokeminstergeographorguk4935527",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanley Matthews\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "480 x 640: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-02T21:14:19.087Z"
+}

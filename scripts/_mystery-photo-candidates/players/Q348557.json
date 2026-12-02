@@ -1,0 +1,152 @@
+{
+ "id": "Q348557",
+ "name": "Ramón Díaz",
+ "era": "everyone else",
+ "rank": 561,
+ "category": "Ramón Díaz",
+ "categoriesOnRecord": [
+  "Ramón Díaz"
+ ],
+ "p18": [
+  "Ramón Díaz (25383125054) (2) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's last name": 4,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "under 400 px, or very wide": 7,
+  "licence or author": 17,
+  "description: another player's last name": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ramón Díaz"
+   ],
+   "files": 33,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ramón Díaz",
+    "Ramón Díaz on El Gráfico covers"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 38,
+ "someoneElse": [
+  [
+   "Alirio Granadillo con Ramón Diaz.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Argentina vs urss 1979.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Patricio Hernández y Ramón Díaz.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ramon diaz vs ferro.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ramondiaz v gatti 1982.jpg",
+   "another player's last name",
+   "gatti"
+  ],
+  [
+   "Velez v river desempate 1980 02.jpg",
+   "another player's last name",
+   "velez"
+  ],
+  [
+   "Walter gomez ramon diaz.jpg",
+   "another player's last name",
+   "walter"
+  ],
+  [
+   "Elgrafico 3152 carrasco.jpg",
+   "another player's last name",
+   "carrasco"
+  ]
+ ],
+ "doubts": [
+  [
+   "Ramón Díaz (25715299480) (2).jpg",
+   "description: another player's last name",
+   "cesar"
+  ],
+  [
+   "Ramón Díaz (25920994911) (2) (cropped).jpg",
+   "description: another player's last name",
+   "cesar"
+  ],
+  [
+   "Ramón Díaz (3x4).jpg",
+   "description: another player's last name",
+   "cesar"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Argentina u20 ramon diaz festeja final.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Argentina_u20_ramon_diaz_festeja_final.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Argentina_u20_ramon_diaz_festeja_final.jpg/500px-Argentina_u20_ramon_diaz_festeja_final.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 345,
+    "original": false
+   },
+   "original": {
+    "w": 1140,
+    "h": 786,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Argentina_u20_ramon_diaz_festeja_final.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Eduardo Forte and Eduardo Giménez",
+   "date": "1979-09-07",
+   "object": "Argentina u20 ramon diaz festeja final",
+   "desc": "Ramón Díaz celebrating his goal.",
+   "cats": [
+    "Argentina U20 v Soviet Union, 7 September 1979",
+    "Association football goal celebrations",
+    "Ramón Díaz"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ramón Díaz"
+    ]
+   ],
+   "photoKey": "argentinau20ramondiazfestejafinal",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ramón Díaz\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1979, after he was 15",
+    "1140 x 786: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T21:14:11.940Z"
+}

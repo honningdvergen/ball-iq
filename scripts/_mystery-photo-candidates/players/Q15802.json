@@ -1,0 +1,259 @@
+{
+ "id": "Q15802",
+ "name": "Daniel Passarella",
+ "era": "everyone else",
+ "rank": 644,
+ "category": "Daniel Passarella",
+ "categoriesOnRecord": [
+  "Daniel Passarella"
+ ],
+ "p18": [
+  "Daniel passarella en 1985.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 16,
+  "file name: a joining word": 14,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "art, by its name": 1,
+  "licence or author": 28,
+  "his whole name is not in its name or description": 4,
+  "description: another player's last name": 1,
+  "a relative": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daniel Passarella"
+   ],
+   "files": 33,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Daniel Passarella",
+    "Daniel Passarella on El Gráfico covers"
+   ],
+   "files": 35,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 68,
+ "someoneElse": [
+  [
+   "Saludo tarantini videla.jpg",
+   "another player's last name",
+   "tarantini"
+  ],
+  [
+   "Barcelona vs argentina 03.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Jugadores boca y river en mardelplata.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Jugadores boca y river en mdp 1979.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Maradona passarella 1985.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Maradona passarella may1985.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Maradona passarella mexicanos.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Maradona passarella practica argentina.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Maradona vs passarella 1981.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Passarella e islas en estadio olimpico 1986.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Passarella maradona 1979.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Passarella maradona bertoni 1982.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Passarella maradona menotti.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Passarella vs brazil.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Passarella vs krol 1978 final.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Passarella vs outes 1979.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "El grafico 3110 river vs quilmes.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "El grafito 3477 maradona passarella.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Elgrafico 3048 luque menotti passarella.jpg",
+   "another player's last name",
+   "luque"
+  ],
+  [
+   "Elgrafico 3062 bettega passarella.jpg",
+   "another player's last name",
+   "bettega"
+  ],
+  [
+   "Elgrafico 3122 passarella jimenez.jpg",
+   "another player's last name",
+   "jimenez"
+  ],
+  [
+   "Elgrafico 3124 luque passarella.jpg",
+   "another player's last name",
+   "luque"
+  ],
+  [
+   "Elgrafico 3159 lopez passarella.jpg",
+   "another player's last name",
+   "lopez"
+  ],
+  [
+   "Elgrafico 3388 gareca maradona passarella.jpg",
+   "another player's last name",
+   "gareca"
+  ],
+  [
+   "Elgrafico 3422 maradona passarella.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Luque, J. J. López, Passarella, Filliol y Alonso (River) - El Gráfico 2939.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Passarella y Kohli - El Gráfico 2983.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Passarella y Mastrángelo (River y Boca) - El Gráfico 2985.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Passarella, Marchetti y Carranza (River) - El Gráfico 2860.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Scotta y Passarella (San Lorenzo y River) - El Gráfico 2951.jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Passarella 1981.jpg",
+   "description: another player's last name",
+   "oscar"
+  ],
+  [
+   "Passarella hijo sebastian.jpg",
+   "a relative",
+   "\"hijo\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Passarella joven river.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Passarella_joven_river.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Passarella_joven_river.jpg/500px-Passarella_joven_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Passarella_joven_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Humberto Speranza",
+   "date": "1974",
+   "object": "Passarella joven river",
+   "desc": "A young Daniel Passarella in River.",
+   "cats": [
+    "Association football in El Gráfico in 1974",
+    "Daniel Passarella"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniel Passarella"
+    ]
+   ],
+   "photoKey": "passarellajovenriver",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniel Passarella\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1974, after he was 15",
+    "640 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T21:14:53.724Z"
+}

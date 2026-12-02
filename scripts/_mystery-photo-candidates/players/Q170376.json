@@ -1,0 +1,90 @@
+{
+ "id": "Q170376",
+ "name": "Gabriel Batistuta",
+ "era": "everyone else",
+ "rank": 209,
+ "category": "Gabriel Batistuta",
+ "categoriesOnRecord": [
+  "Gabriel Batistuta"
+ ],
+ "p18": [
+  "Gabriel batistuta.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "art, by its text or categories": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gabriel Batistuta"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Batistuta y Franco.png",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gabriel Batistuta en interview avec Florent Torchut.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Batistuta_en_interview_avec_Florent_Torchut.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Gabriel_Batistuta_en_interview_avec_Florent_Torchut.jpg/500px-Gabriel_Batistuta_en_interview_avec_Florent_Torchut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4256,
+    "h": 2832,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Gabriel_Batistuta_en_interview_avec_Florent_Torchut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Florent Torchut",
+   "date": "2012-02-13",
+   "object": "Gabriel Batistuta en interview avec Florent Torchut",
+   "desc": "Interview de Florent Torchut avec Gabriel Batistuta pour France Football en février 2012 à Santa Fé (Argentine).",
+   "cats": [
+    "2012 in Santa Fe Province",
+    "Florent Torchut",
+    "Gabriel Batistuta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Batistuta"
+    ]
+   ],
+   "photoKey": "gabrielbatistutaeninterviewavecflorenttorchut",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Batistuta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "4256 x 2832: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T21:12:28.858Z"
+}

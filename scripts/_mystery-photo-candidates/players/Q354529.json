@@ -1,0 +1,234 @@
+{
+ "id": "Q354529",
+ "name": "Massimiliano Allegri",
+ "era": "everyone else",
+ "rank": 571,
+ "category": "Massimiliano Allegri",
+ "categoriesOnRecord": [
+  "Massimiliano Allegri"
+ ],
+ "p18": [
+  "Incontro con le squadre finaliste della Coppa Italia di calcio Frecciarossa Atalanta - Juventus 01 - Massimiliano Allegri (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 19,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Massimiliano Allegri"
+   ],
+   "files": 27,
+   "skipped": [
+    [
+     "Massimiliano Allegri with people",
+     "other people (\"people\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "Allegri with Milan players (cropped) - 2.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Allegri with Milan players (cropped) - 3.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Allegri with Milan players (cropped).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Allegri with Milan players.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Allegri with Robinho.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Allegri, Milan vs Real Madrid, 2012 2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Allegri, Milan vs Real Madrid, 2012.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 58 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 58.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Incontro con le squadre finaliste della Coppa Italia di calcio Frecciarossa Atalanta - Juventus 01.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Incontro con le squadre finaliste della Coppa Italia di calcio Frecciarossa Atalanta - Juventus 02.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Incontro con le squadre finaliste della Coppa Italia di calcio Frecciarossa Atalanta - Juventus 03.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Incontro con le squadre finaliste della Coppa Italia di calcio Frecciarossa Atalanta - Juventus 04.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Incontro con le squadre finaliste della Coppa Italia di calcio Frecciarossa Atalanta - Juventus 05.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Incontro con le squadre finaliste della Coppa Italia di calcio Frecciarossa Atalanta - Juventus 07.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Incontro con le squadre finaliste della Coppa Italia di calcio Frecciarossa Atalanta - Juventus 15.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Mauro Tassotti & Massimiliano Allegri.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Singapore Selection vs Juventus - 2014 - Marco Motta, Andrea Pirlo, Max Allegri (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Singapore Selection vs Juventus - 2014 - Marco Motta, Andrea Pirlo, Max Allegri.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Massimiliano Allegri 2024.jpg",
+   "description: another player's last name",
+   "sergio"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Massimiliano Allegri USA 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Massimiliano_Allegri_USA_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Massimiliano_Allegri_USA_2012.jpg/500px-Massimiliano_Allegri_USA_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 833,
+    "original": false
+   },
+   "original": {
+    "w": 1363,
+    "h": 2272,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Massimiliano_Allegri_USA_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "https://www.juventus.com/it/news/news/2018/milan-juve--la-conferenza-di-allegri.php",
+   "date": null,
+   "object": "Massimiliano Allegri USA 2012",
+   "desc": "Massimiliano Allegri as manager of A.C. Milan in the 2012 World Football Challenge .",
+   "cats": [
+    "Massimiliano Allegri"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Massimiliano Allegri"
+    ]
+   ],
+   "photoKey": "massimilianoallegriusa2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Massimiliano Allegri\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "1363 x 2272: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "MaxAllegri01.png",
+   "page": "https://commons.wikimedia.org/wiki/File:MaxAllegri01.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/MaxAllegri01.png/500px-MaxAllegri01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 510,
+    "original": false
+   },
+   "original": {
+    "w": 671,
+    "h": 685,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/MaxAllegri01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "TVSEI",
+   "date": "2018-06-11",
+   "object": "MaxAllegri01",
+   "desc": "Ritaglio di video con licenza Creative Commons libera raffigurante Massimiliano Allegri. Immagine ottenuta da ritaglio di video e luminosità corretta via software.",
+   "cats": [
+    "Massimiliano Allegri"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Massimiliano Allegri"
+    ]
+   ],
+   "photoKey": "maxallegri01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Massimiliano Allegri\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "671 x 685: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T21:14:23.004Z"
+}

@@ -1,0 +1,143 @@
+{
+ "id": "Q207457",
+ "name": "Bill Shankly",
+ "era": "everyone else",
+ "rank": 254,
+ "category": "Bill Shankly",
+ "categoriesOnRecord": [
+  "Bill Shankly"
+ ],
+ "p18": [
+  "Bill Shankly statue, Anfield 2018.jpg"
+ ],
+ "removed": {
+  "art, by its name": 1,
+  "file name: a joining word": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "art, by its text or categories": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Bill Shankly"
+   ],
+   "files": 5,
+   "skipped": [
+    [
+     "Bill Shankly statue at Anfield",
+     "art or objects (\"statue\")"
+    ],
+    [
+     "Shankly Gates",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Shankly Memorial and lane to Glenbuck. - geograph.org.uk - 1504678.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Shankly plinth, 96 Avenue.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shankly_plinth,_96_Avenue.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Shankly_plinth%2C_96_Avenue.jpg/500px-Shankly_plinth%2C_96_Avenue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Shankly_plinth%2C_96_Avenue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rodhullandemu",
+   "date": "2018-08-31 10:57:43",
+   "object": "Shankly plinth, 96 Avenue",
+   "desc": "Plinth to Bill Shankly, legendary Liverpool manager, on 96 Avenue.",
+   "cats": [
+    "Bill Shankly",
+    "The Men Who Built Anfield"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bill Shankly"
+    ]
+   ],
+   "photoKey": "shanklyplinth96avenue",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bill Shankly\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Europacup I. Europacup I. Ajax tegen Liverpool 5-1. Links Liverpool manager Bill, Bestanddeelnr 919-8588.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Europacup_I._Europacup_I._Ajax_tegen_Liverpool_5-1._Links_Liverpool_manager_Bill,_Bestanddeelnr_919-8588.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Europacup_I._Europacup_I._Ajax_tegen_Liverpool_5-1._Links_Liverpool_manager_Bill%2C_Bestanddeelnr_919-8588.jpg/500px-Europacup_I._Europacup_I._Ajax_tegen_Liverpool_5-1._Links_Liverpool_manager_Bill%2C_Bestanddeelnr_919-8588.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 758,
+    "original": false
+   },
+   "original": {
+    "w": 2406,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Europacup_I._Europacup_I._Ajax_tegen_Liverpool_5-1._Links_Liverpool_manager_Bill%2C_Bestanddeelnr_919-8588.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Jack de Nijs for Anefo / Anefo",
+   "date": "1966-12-07",
+   "object": "Europacup I. Europacup I. Ajax tegen Liverpool 5-1. Links Liverpool manager Bill, Bestanddeelnr 919-8588",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Europacup I. Europacup I. Ajax tegen Liverpool 5-1. Links Liverpool manager Bill Shankly Annotatie : Befaamde ´Mistwedstrijd´Befaamde ´mistwedstrijd´ in Olympisch Stadion Datum : 7 december 1966 Locatie : Amsterdam Trefwoorden : sport, voetbal Fotograaf : Nijs, Jac. de / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 919-8588",
+   "cats": [
+    "AFC Ajax v Liverpool FC, 7 December 1966",
+    "Bill Shankly",
+    "Photographs by Jack de Nijs in Amsterdam (1966)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bill Shankly"
+    ]
+   ],
+   "photoKey": "europacupieuropacupiajaxtegenliverpool51linksliverpoolmanagerbillbestanddeelnr9198588",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bill Shankly\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1966, after he was 15",
+    "2406 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T21:12:52.917Z"
+}

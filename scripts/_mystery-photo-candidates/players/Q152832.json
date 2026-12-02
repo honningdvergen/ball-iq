@@ -1,0 +1,234 @@
+{
+ "id": "Q152832",
+ "name": "Kevin Keegan",
+ "era": "everyone else",
+ "rank": 176,
+ "category": "Kevin Keegan",
+ "categoriesOnRecord": [
+  "Kevin Keegan"
+ ],
+ "p18": [
+  "Kevin keegan panini card (cropped).jpg"
+ ],
+ "removed": {
+  "art, by its name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "a scene, by its name": 1,
+  "under 400 px, or very wide": 4,
+  "also in another person's category": 2,
+  "his whole name is not in its name or description": 1,
+  "licence or author": 2,
+  "art, by its text or categories": 1,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kevin Keegan"
+   ],
+   "files": 19,
+   "skipped": [
+    [
+     "G-KKEV (aircraft)",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "doubts": [
+  [
+   "FC Zürich against Liverpool - Kevin Keegan (cropped).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Joey Jones\")"
+  ],
+  [
+   "FC Zürich against Liverpool - Kevin Keegan.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Joey Jones\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kevin Keegan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Keegan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Kevin_Keegan.jpg/500px-Kevin_Keegan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 995,
+    "original": false
+   },
+   "original": {
+    "w": 521,
+    "h": 1037,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Kevin_Keegan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "scartinho",
+   "date": "2008-04-26",
+   "object": "Kevin Keegan",
+   "desc": "English football (soccer) manager en:Kevin Keegan",
+   "cats": [
+    "Kevin Keegan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Keegan"
+    ]
+   ],
+   "photoKey": "kevinkeegan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Keegan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "521 x 1037: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "FC Zürich against Liverpool - Kevin Keegan (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Z%C3%BCrich_against_Liverpool_-_Kevin_Keegan_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/FC_Z%C3%BCrich_against_Liverpool_-_Kevin_Keegan_%282%29.jpg/500px-FC_Z%C3%BCrich_against_Liverpool_-_Kevin_Keegan_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3072,
+    "h": 2039,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/FC_Z%C3%BCrich_against_Liverpool_-_Kevin_Keegan_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "ETH-Bibliothek Zürich, Bildarchiv / Fotograf: Comet Photo AG (Zürich) / Com_LC1432-000-007 / CC BY-SA 4.0",
+   "date": "1977-04-06",
+   "object": "FC Zürich against Liverpool - Kevin Keegan (2)",
+   "desc": "Kevin Keegan training for Liverpool",
+   "cats": [
+    "Kevin Keegan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Keegan"
+    ]
+   ],
+   "photoKey": "fczurichagainstliverpoolkevinkeegan2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Keegan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1977, after he was 15",
+    "3072 x 2039: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Azzopardi keegan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Azzopardi_keegan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Azzopardi_keegan.jpg/500px-Azzopardi_keegan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 363,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 435,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Azzopardi_keegan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Titinu1985",
+   "date": "circa 1999 date QS:P,+1999-00-00T00:00:0",
+   "object": "Azzopardi keegan",
+   "desc": "Louis Azzopardi together with former Newcastle Manager Kevin Keegan",
+   "cats": [
+    "Kevin Keegan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Keegan"
+    ]
+   ],
+   "photoKey": "azzopardikeegan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Keegan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1999, after he was 15",
+    "600 x 435: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Kevin Keegan speaks at the 2016 GroceryAid Sporting Heroes Luncheon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Keegan_speaks_at_the_2016_GroceryAid_Sporting_Heroes_Luncheon.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Kevin_Keegan_speaks_at_the_2016_GroceryAid_Sporting_Heroes_Luncheon.jpg/500px-Kevin_Keegan_speaks_at_the_2016_GroceryAid_Sporting_Heroes_Luncheon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Kevin_Keegan_speaks_at_the_2016_GroceryAid_Sporting_Heroes_Luncheon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bingham28",
+   "date": "2016-11-11",
+   "object": "Kevin Keegan speaks at the 2016 GroceryAid Sporting Heroes Luncheon",
+   "desc": "Kevin Keegan speaks at the 2016 GroceryAid Sporting Heroes Luncheon",
+   "cats": [
+    "Charity",
+    "Groceryaid",
+    "Kevin Keegan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Keegan"
+    ]
+   ],
+   "photoKey": "kevinkeeganspeaksatthe2016groceryaidsportingheroesluncheon",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Keegan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1000 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T21:12:21.074Z"
+}

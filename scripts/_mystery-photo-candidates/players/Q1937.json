@@ -1,0 +1,151 @@
+{
+ "id": "Q1937",
+ "name": "William Gallas",
+ "era": "everyone else",
+ "rank": 534,
+ "category": "William Gallas",
+ "categoriesOnRecord": [
+  "William Gallas"
+ ],
+ "p18": [
+  "William Gallas 2018 (2).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 9,
+  "its text names another player": 2,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "William Gallas"
+   ],
+   "files": 28,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "someoneElse": [
+  [
+   "Assou-Ekotto, Song et Gallas.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Gallas vs West Brom.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Gallas, Sagnol Euro 2008.png",
+   "another player's last name",
+   "sagnol"
+  ],
+  [
+   "Kaboul and Gallas 2010.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Kolo Touré Carlos Bocanegra.jpg",
+   "another player's whole name",
+   "kolo toure"
+  ],
+  [
+   "Marouane Chamakh & William Gallas (5194467143).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "William Gallas & Cesc Fabregas.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "William Gallas & Cesc Fàbregas 1 (5195016074).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "William Gallas & Cesc Fàbregas 2 (5195045788).jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "France Irlande William Gallas But.jpg",
+   "its text names another player",
+   "\"kevin kilbane\""
+  ],
+  [
+   "William Gallas.jpg",
+   "description: another player's last name",
+   "henry"
+  ],
+  [
+   "KL 2018 (6).jpg",
+   "its text names another player",
+   "\"stipe pletikosa\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "William Gallas 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Gallas_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/William_Gallas_2018.jpg/500px-William_Gallas_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 605,
+    "h": 908,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/William_Gallas_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-03-26 16:16:39",
+   "object": "William Gallas 2018",
+   "desc": "Черчесов показал Галласу, как тренируется сборная России",
+   "cats": [
+    "People with Adidas Telstar 18",
+    "Russia vs. France, 27 March 2018",
+    "William Gallas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "William Gallas"
+    ]
+   ],
+   "photoKey": "williamgallas2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"William Gallas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "605 x 908: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T21:14:01.029Z"
+}

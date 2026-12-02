@@ -1,0 +1,270 @@
+{
+ "id": "Q126503",
+ "name": "Filippo Inzaghi",
+ "era": "everyone else",
+ "rank": 220,
+ "category": "Filippo Inzaghi",
+ "categoriesOnRecord": [
+  "Filippo Inzaghi"
+ ],
+ "p18": [
+  "Filippo Inzaghi 2011.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 1,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Filippo Inzaghi"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "David Beckham of AC Milan, April 19, 2009.jpg",
+   "another player's whole name",
+   "david beckham"
+  ],
+  [
+   "Brocchi Inzaghi.jpg",
+   "another player's last name",
+   "brocchi"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Filippo Inzaghi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Filippo_Inzaghi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Filippo_Inzaghi.jpg/500px-Filippo_Inzaghi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 556,
+    "original": false
+   },
+   "original": {
+    "w": 538,
+    "h": 598,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Filippo_Inzaghi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Simo82",
+   "date": "06/05/2007, cropped 19/02/2008",
+   "object": "Filippo Inzaghi",
+   "desc": "Filippo Inzaghi",
+   "cats": [
+    "Filippo Inzaghi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Filippo Inzaghi"
+    ]
+   ],
+   "photoKey": "filippoinzaghi",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Filippo Inzaghi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "538 x 598: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Boots of Filippo Inzaghi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Boots_of_Filippo_Inzaghi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Boots_of_Filippo_Inzaghi.jpg/500px-Boots_of_Filippo_Inzaghi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 2322,
+    "h": 4128,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Boots_of_Filippo_Inzaghi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Дмитрий Кошелев",
+   "date": "2018-09-08 14:45:20",
+   "object": "Boots of Filippo Inzaghi",
+   "desc": "Бутсы Филиппо Индзаги (2000 год) в музее Сан-Сиро.",
+   "cats": [
+    "Association football boots",
+    "Diadora",
+    "Filippo Inzaghi",
+    "San Siro museum - Interior"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Filippo Inzaghi"
+    ]
+   ],
+   "photoKey": "bootsoffilippoinzaghi",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Filippo Inzaghi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2322 x 4128: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Pippo Inzaghi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pippo_Inzaghi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Pippo_Inzaghi.jpg/500px-Pippo_Inzaghi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 624,
+    "h": 416,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Pippo_Inzaghi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gaspa",
+   "date": "2007-09-15",
+   "object": "Pippo Inzaghi",
+   "desc": "Filippo Inzaghi , AC Milan footballer",
+   "cats": [
+    "Filippo Inzaghi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Filippo Inzaghi"
+    ]
+   ],
+   "photoKey": "pippoinzaghi",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Filippo Inzaghi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "624 x 416: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Filippo Inzaghi at UniPa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Filippo_Inzaghi_at_UniPa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Filippo_Inzaghi_at_UniPa.jpg/500px-Filippo_Inzaghi_at_UniPa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 537,
+    "original": false
+   },
+   "original": {
+    "w": 773,
+    "h": 830,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Filippo_Inzaghi_at_UniPa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SonoGrazy",
+   "date": "2026-05-11 11:59:44",
+   "object": "Filippo Inzaghi at UniPa",
+   "desc": "L'allenatore Filippo Inzaghi in occasione di un incontro con gli studenti dell'Università degli Studi di Palermo",
+   "cats": [
+    "Filippo Inzaghi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Filippo Inzaghi"
+    ]
+   ],
+   "photoKey": "filippoinzaghiatunipa",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Filippo Inzaghi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "773 x 830: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Filippo Inzaghi 2014.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Filippo_Inzaghi_2014.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Filippo_Inzaghi_2014.JPG/500px-Filippo_Inzaghi_2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 323,
+    "original": false
+   },
+   "original": {
+    "w": 887,
+    "h": 573,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Filippo_Inzaghi_2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Delfort",
+   "date": "2014-08-31 17:26:50",
+   "object": "Filippo Inzaghi 2014",
+   "desc": "Filippo Inzaghi",
+   "cats": [
+    "Filippo Inzaghi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Filippo Inzaghi"
+    ]
+   ],
+   "photoKey": "filippoinzaghi2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Filippo Inzaghi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "887 x 573: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-02T21:12:32.965Z"
+}

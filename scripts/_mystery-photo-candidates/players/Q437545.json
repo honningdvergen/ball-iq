@@ -1,0 +1,43 @@
+{
+ "id": "Q437545",
+ "name": "Owen Hargreaves",
+ "era": "everyone else",
+ "rank": 688,
+ "category": "Owen Hargreaves",
+ "categoriesOnRecord": [
+  "Owen Hargreaves"
+ ],
+ "p18": [
+  "O Hargreaves.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Owen Hargreaves"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Paul Scholes vs Man City.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T21:15:04.928Z"
+}

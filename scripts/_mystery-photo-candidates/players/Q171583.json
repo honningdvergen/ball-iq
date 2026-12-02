@@ -1,0 +1,457 @@
+{
+ "id": "Q171583",
+ "name": "Bobby Charlton",
+ "era": "everyone else",
+ "rank": 97,
+ "category": "Bobby Charlton",
+ "categoriesOnRecord": [
+  "Bobby Charlton"
+ ],
+ "p18": [
+  "Bobby Charlton en 1966 160.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: another player's whole name": 2,
+  "file name: a joining word": 3,
+  "art, by its name": 1,
+  "description: another player's last name": 5,
+  "licence or author": 4,
+  "also in another person's category": 1,
+  "art, by its text or categories": 3,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 5,
+  "its text names another player": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Bobby Charlton"
+   ],
+   "files": 39,
+   "skipped": [
+    [
+     "United Trinity",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 39,
+ "someoneElse": [
+  [
+   "Bobby Charlton en rechts Jimmy Greaves voor het Hiltonhotel te Amsterdam, Bestanddeelnr 917-2183.jpg",
+   "another player's whole name",
+   "jimmy greaves"
+  ],
+  [
+   "Bobby Charlton en rechts Jimmy Greaves voor het Hiltonhotel te Amsterdam, Bestanddeelnr 917-2184.jpg",
+   "another player's whole name",
+   "jimmy greaves"
+  ],
+  [
+   "Jimmy Greaves and Bobby Charlton.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jürgen Klinsmann and Sir Bobby Charlton at Soccerex 1999.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Training Nederlandse en Engelse spelers in Olympisch Stadion vlnr E P Graafland, Bestanddeelnr 917-2188.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "doubts": [
+  [
+   "Aankomst op Schiphol vande voetballer Bobby Charlton en twee Britse mannequins, Bestanddeelnr 919-7142.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Bobby Charlton Aankomst Engelse voetbalelftal op Schiphol, Bestanddeelnr 917-2187 (cropped).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jimmy Greaves\")"
+  ],
+  [
+   "Bobby Charlton in gezelschap van drie mannequins, Bestanddeelnr 919-7193.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Bobby Charlton.jpg",
+   "description: another player's last name",
+   "hall"
+  ],
+  [
+   "CharltonHunter1969.jpg",
+   "its text names another player",
+   "\"norman hunter\""
+  ],
+  [
+   "CharltonRensenbrink1969.jpg",
+   "its text names another player",
+   "\"rob rensenbrink\""
+  ],
+  [
+   "CharltonVanDijk1969.jpg",
+   "description: another player's last name",
+   "dijk"
+  ],
+  [
+   "England national football team, 11 April 1959.jpg",
+   "its text names another player",
+   "\"billy wright\""
+  ],
+  [
+   "England national football team, 28 October 1959.jpg",
+   "its text names another player",
+   "\"ron flowers\""
+  ],
+  [
+   "LondonHouseAmsterdam1966.jpg",
+   "description: another player's last name",
+   "peter"
+  ],
+  [
+   "Manchester United FC 1960.jpg",
+   "its text names another player",
+   "\"bill foulkes\""
+  ],
+  [
+   "WillemIIManchesterUnited1963c.jpg",
+   "its text names another player",
+   "\"harry gregg\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Bobby Charlton (1966).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bobby_Charlton_(1966).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Bobby_Charlton_%281966%29.jpg/500px-Bobby_Charlton_%281966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2242,
+    "h": 2989,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Bobby_Charlton_%281966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Ron Kroon / Anefo",
+   "date": "1966-10-24",
+   "object": "Bobby Charlton (1966)",
+   "desc": "Aankomst op Schiphol van de voetballer Bobby Charlton en twee Britse mannequins, die aanwezig zullen zijn bij de opening van het London-House aan de Vijzelgracht te Amsterdam 24 oktober 1966",
+   "cats": [
+    "1966 at Amsterdam Airport Schiphol",
+    "Bobby Charlton",
+    "Combover",
+    "Double-breasted clothing",
+    "Females wearing fur",
+    "Fur coats",
+    "Fur fashion in 1966",
+    "Hare (clothing)",
+    "Mannequins in England",
+    "Photographs by Ron Kroon in Amsterdam"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bobby Charlton"
+    ]
+   ],
+   "photoKey": "bobbycharlton1966",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bobby Charlton\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1966, after he was 15",
+    "2242 x 2989: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Bobby Charlton Portrait.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bobby_Charlton_Portrait.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bobby_Charlton_Portrait.jpg/500px-Bobby_Charlton_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 926,
+    "h": 1295,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Bobby_Charlton_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "The Centre for School Design",
+   "date": "2010-11-09",
+   "object": "Bobby Charlton Portrait",
+   "desc": "Bobby Charlton Portrait Photo 2010",
+   "cats": [
+    "Bobby Charlton"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bobby Charlton"
+    ]
+   ],
+   "photoKey": "bobbycharltonportrait",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bobby Charlton\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "926 x 1295: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "LondonHouseAmsterdam1966 Bobby Charlton.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LondonHouseAmsterdam1966_Bobby_Charlton.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/LondonHouseAmsterdam1966_Bobby_Charlton.jpg/500px-LondonHouseAmsterdam1966_Bobby_Charlton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 709,
+    "original": false
+   },
+   "original": {
+    "w": 526,
+    "h": 746,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/LondonHouseAmsterdam1966_Bobby_Charlton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "ANEFO",
+   "date": "1966-10-25",
+   "object": "LondonHouseAmsterdam1966 Bobby Charlton",
+   "desc": "Bobby Charlton at the opening of the London House in Amsterdam",
+   "cats": [
+    "1966 in Amsterdam",
+    "Bobby Charlton"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bobby Charlton"
+    ]
+   ],
+   "photoKey": "londonhouseamsterdam1966bobbycharlton",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bobby Charlton\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1966, after he was 15",
+    "526 x 746: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "2015-02-06 Sir Bobby Charlton 0288.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:2015-02-06_Sir_Bobby_Charlton_0288.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2015-02-06_Sir_Bobby_Charlton_0288.JPG/500px-2015-02-06_Sir_Bobby_Charlton_0288.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1066,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/2015-02-06_Sir_Bobby_Charlton_0288.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Michael Lucan",
+   "date": "2015-02-06",
+   "object": "2015-02-06 Sir Bobby Charlton 0288",
+   "desc": "Sir Bobby Charlton, former player of Manchester United, speaking on the podium during the commemoration of the 1958 airplane crash in Munich, where eight players of Manchester United have been killed, at Allianz Arena on February 6, 2015 in Munich, Germany",
+   "cats": [
+    "Bobby Charlton",
+    "Files by Michael Lucan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bobby Charlton"
+    ]
+   ],
+   "photoKey": "20150206sirbobbycharlton0288",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bobby Charlton\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1066 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Bobby2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bobby2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bobby2.jpg/500px-Bobby2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Bobby2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "William Lionheart",
+   "date": "2008-06-12",
+   "object": "Bobby2",
+   "desc": "Sir Bobby Charlton at an explosives demonstration for his project \"There Must Be a Better Way\" to find a new method of clearing antipersonnel landmines.",
+   "cats": [
+    "Bobby Charlton"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bobby Charlton"
+    ]
+   ],
+   "photoKey": "bobby2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bobby Charlton\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1200 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Training Nederlandse en Engelse spelers in Olympisch Stadion Bobby Charlton en K, Bestanddeelnr 917-2189.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Training_Nederlandse_en_Engelse_spelers_in_Olympisch_Stadion_Bobby_Charlton_en_K,_Bestanddeelnr_917-2189.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Training_Nederlandse_en_Engelse_spelers_in_Olympisch_Stadion_Bobby_Charlton_en_K%2C_Bestanddeelnr_917-2189.jpg/500px-Training_Nederlandse_en_Engelse_spelers_in_Olympisch_Stadion_Bobby_Charlton_en_K%2C_Bestanddeelnr_917-2189.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 498,
+    "original": false
+   },
+   "original": {
+    "w": 2646,
+    "h": 2636,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Training_Nederlandse_en_Engelse_spelers_in_Olympisch_Stadion_Bobby_Charlton_en_K%2C_Bestanddeelnr_917-2189.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Jack de Nijs for Anefo",
+   "date": "1964-12-08",
+   "object": "Training Nederlandse en Engelse spelers in Olympisch Stadion Bobby Charlton en K, Bestanddeelnr 917-2189",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Training Nederlandse en Engelse spelers in Olympisch Stadion Bobby Charlton en Klaas Nuninga Datum : 8 december 1964 Trefwoorden : SPELERS, sport, voetbal Persoonsnaam : Bobby Charlton Instellingsnaam : Olympisch Stadion Fotograaf : Nijs, Jac. de / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.03 Bestanddeelnummer : 917-2189",
+   "cats": [
+    "1964-12-08 England national football team open training",
+    "1964-12-08 Netherlands national football team open training",
+    "1964 photographs by Jack de Nijs",
+    "Bobby Charlton",
+    "Klaas Nuninga"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bobby Charlton"
+    ]
+   ],
+   "photoKey": "trainingnederlandseenengelsespelersinolympischstadionbobbycharltonenkbestanddeelnr9172189",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bobby Charlton\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1964, after he was 15",
+    "2646 x 2636: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Sir Bobby Charlton at Lloyds - geograph.org.uk - 2684677.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sir_Bobby_Charlton_at_Lloyds_-_geograph.org.uk_-_2684677.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Sir_Bobby_Charlton_at_Lloyds_-_geograph.org.uk_-_2684677.jpg/500px-Sir_Bobby_Charlton_at_Lloyds_-_geograph.org.uk_-_2684677.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Sir_Bobby_Charlton_at_Lloyds_-_geograph.org.uk_-_2684677.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Peter Barr",
+   "date": "2011-11-01",
+   "object": "Sir Bobby Charlton at Lloyds - geograph.org.uk - 2684677",
+   "desc": "Sir Bobby Charlton at Lloyds",
+   "cats": [
+    "Bobby Charlton",
+    "Lloyd's building",
+    "People in the City of London"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bobby Charlton"
+    ]
+   ],
+   "photoKey": "sirbobbycharltonatlloydsgeographorguk2684677",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bobby Charlton\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-02T21:11:37.104Z"
+}

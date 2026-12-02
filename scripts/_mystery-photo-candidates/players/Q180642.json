@@ -1,0 +1,331 @@
+{
+ "id": "Q180642",
+ "name": "Garrincha",
+ "era": "everyone else",
+ "rank": 115,
+ "category": "Garrincha",
+ "categoriesOnRecord": [
+  "Garrincha"
+ ],
+ "p18": [
+  "Manoel Francisco dos Santos-Garrincha.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "art, by its name": 1,
+  "file name: another player's last name": 6,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "a scene, by its name": 1,
+  "licence or author": 8,
+  "under 400 px, or very wide": 4,
+  "description: another player's last name": 4,
+  "art, by its text or categories": 1,
+  "its date and its subcategory's year disagree": 1,
+  "its text names another player": 3,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Garrincha"
+   ],
+   "files": 8,
+   "skipped": [
+    [
+     "Garrincha in art",
+     "art or objects (\"art\")"
+    ],
+    [
+     "Estádio Mané Garrincha",
+     "its title is about something else"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1958"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1959"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1960"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1962"
+   ],
+   "files": 16,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1964"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1965"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1966"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1969"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1971"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1972"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1975"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 42,
+ "someoneElse": [
+  [
+   "Garrincha e suas fãs, anos 60.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Garrincha, Válter Marciano, Evaristo, Didi y Escurinho, Estadio, 1955-09-24 (645).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Brazilian players Vavá, Gilmar, Garrincha and Moseir.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Garrincha and Vavà 1958 World Cup final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Quarentinha - Seleção Carioca.jpg",
+   "another player's last name",
+   "carioca"
+  ],
+  [
+   "Garrincha e crianças.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Garrincha e fãs nas ruas.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Garrincha e Jango (cropped).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Garrincha e Jango.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Garrincha e o povo.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Werner Haberkorn - Retrato da Seleção Brasileira de Futebol de 1962 1 (cropped).jpg",
+   "another player's last name",
+   "werner"
+  ],
+  [
+   "Werner Haberkorn - Retrato da Seleção Brasileira de Futebol de 1962 1.jpg",
+   "another player's last name",
+   "werner"
+  ],
+  [
+   "Werner Haberkorn - Retrato da Seleção Brasileira de Futebol de 1962 2.jpg",
+   "another player's last name",
+   "werner"
+  ],
+  [
+   "Garrincha in Botafogo 2-0 Barcelona, 1964, Monumental de Núñez.jpg",
+   "another player's last name",
+   "nunez"
+  ],
+  [
+   "Benbella-pele-garrincha.jpg",
+   "another player's last name",
+   "pele"
+  ],
+  [
+   "Castelo Branco, João Havelange e Garrincha (1966).tif",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "doubts": [
+  [
+   "Garrincha (Brasil) - El Gráfico 2233.jpg",
+   "description: another player's last name",
+   "julio"
+  ],
+  [
+   "MFdSantos-Garrincha.jpg",
+   "description: another player's last name",
+   "manoel"
+  ],
+  [
+   "Garrincha no Atletico de Alagoinhas.jpg",
+   "its date and its subcategory's year disagree",
+   "2023 in \"Garrincha in 1972\""
+  ],
+  [
+   "Brasil national football team before unofficial match against Malmö FF in 1960.jpg",
+   "its text names another player",
+   "\"djalma santos\""
+  ],
+  [
+   "CORRUÍRA ( Troglodytes musculus ).jpg",
+   "description: another player's last name",
+   "north"
+  ],
+  [
+   "Brasil - 1958.jpg",
+   "its text names another player",
+   "\"vicente feola\""
+  ],
+  [
+   "Brasil v suecia equipo 1958.jpg",
+   "its text names another player",
+   "\"djalma santos\""
+  ],
+  [
+   "Winning brazilian National team 1958.jpg",
+   "description: another player's last name",
+   "gilmar"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Garrinchabotafogo.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Garrinchabotafogo.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Garrinchabotafogo.JPG/500px-Garrinchabotafogo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 648,
+    "original": false
+   },
+   "original": {
+    "w": 656,
+    "h": 850,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Garrinchabotafogo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Hector Maffuche",
+   "date": "1975",
+   "object": "Garrinchabotafogo",
+   "desc": "Garrincha jugando por Botafogo.",
+   "cats": [
+    "Garrincha in 1975"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Garrincha",
+     "Garrincha by year",
+     "Garrincha in 1975"
+    ]
+   ],
+   "photoKey": "garrinchabotafogo",
+   "photoNumber": null,
+   "passed": [
+    "in \"Garrincha > Garrincha by year > Garrincha in 1975\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1975, after he was 15, agreeing with its subcategory's year",
+    "656 x 850: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T21:12:12.969Z"
+}
