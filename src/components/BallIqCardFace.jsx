@@ -234,7 +234,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
           // `flex: 1` with ellipsis, it costs no layout at all.
           const Row = pickable ? "button" : "div";
           return (
-            <Row key={r.abbr} type={pickable ? "button" : undefined}
+            <Row key={r.abbr} type={pickable ? "button" : undefined} className={pickable ? "bq-pick" : undefined}
               onClick={pickable ? onPickLeague : undefined}
               aria-label={pickable ? t("cf.change", { c: compName(r) }) : undefined}
               style={{
