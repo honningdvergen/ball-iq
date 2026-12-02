@@ -491,10 +491,17 @@ function StadiumBoard({ league, onExit, shareCard }) {
                   border: col ? "none" : "1px solid var(--border)",
                 }}>{clubAbbr(c.club, CLUB_ABBR)}</span>
               )}
-              <div style={{ flex: "0 0 34%", minWidth: 0, fontSize: 13.5, fontWeight: 700, color: "var(--t2)", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
+              {/* Names wrap to a second line, never end in "..." (round 3, 2 Dec 2026:
+                  "Eintracht Frankfurt", "Tottenham Hotspur Stadium" and "Coventry
+                  Building Society Arena" were cut at 393 and 320). The club column
+                  is at least as wide as its longest word, so "Bournemouth" never
+                  splits inside the word at 320; the ground column gives way. A hint
+                  mask ("Cov····· ········ …") is not a name: it stays on one line. */}
+              <div style={{ flex: "0 0 34%", minWidth: "min-content", fontSize: 13.5, lineHeight: 1.25, fontWeight: 700, color: "var(--t2)" }}>
                 {named ? c.club : "•••"}
               </div>
-              <div style={{ flex: 1, minWidth: 0, fontSize: 14, fontWeight: 800, color: isSolved ? "var(--text)" : "var(--t2)", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", letterSpacing: isSolved ? 0 : "1px" }}>
+              <div style={{ flex: 1, minWidth: 0, fontSize: 14, lineHeight: 1.25, fontWeight: 800, color: isSolved ? "var(--text)" : "var(--t2)", letterSpacing: isSolved ? 0 : "1px",
+                ...(isSolved ? { overflowWrap: "break-word" } : { overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }) }}>
                 {isSolved ? c.stadium : (letters > 0 ? mask(c.stadium, letters) : "")}
               </div>
               {!isSolved && showClubs && (
