@@ -1,7 +1,7 @@
 // The Daily 7 and club-quiz review screens — extracted from App.jsx on
 // 2026-09-06 (review E16, brick 10).
 import { dateToYMD } from "../lib/date.js";
-import { Home, Share, Flame } from "lucide-react";
+import { Home, Share, Flame, Check, X } from "lucide-react";
 import { useMemo, useCallback } from "react";
 import { APP_NAME } from "../lib/scoring.js";
 import { computeFootleStreak, getFootleNumber, getWordleAnswerForDayIndex, footleAnswerFor, gradeWordleGuess, footleShareHead } from "../lib/wordle.js";
@@ -11,7 +11,7 @@ import { useT, fmtLocale, fmtLocaleEnglish } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { useQuestionText } from "../i18n/questionText.js";
 import { rich } from "../i18n/rich.jsx";
-import BackArrow from "../components/BackArrow.jsx";
+import GameHeader from "../components/GameHeader.jsx";
 
 export function Mini7Strip({ history, today }) {
   const t = useT();
@@ -85,24 +85,25 @@ export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, daily
     return <><Flame size={14} strokeWidth={2.4} aria-hidden="true" />{rich(t("rw.streakN"), { n: loginStreak })}</>;
   })();
 
+  // THE SHARED KIT (round 3, 2 Dec 2026): the header every game has
+  // (components/GameHeader.jsx) in place of .page-hdr, type on the house set
+  // 11 / 13.5 / 16 / 20 / 24 (the score at 24, the lines at 13.5, no italic),
+  // and lucide marks in place of the text ticks.
   return (
     <div className="screen">
-      <div className="page-hdr">
-        <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>
-        <div className="page-title">{t("rw.title")}</div>
-      </div>
+      <GameHeader title={t("rw.title")} onBack={onBack} />
       <div className="settings-card" style={{padding:"22px 20px", textAlign:"center", marginBottom:18}}>
-        <div style={{fontSize:13, fontWeight:600, color:"var(--t2)", marginBottom:14}}>
+        <div style={{fontSize:13.5, fontWeight:600, color:"var(--t2)", marginBottom:14}}>
           {dateLabel}
         </div>
-        <div style={{fontSize:22, fontWeight:700, color:"var(--t1)", letterSpacing:"-0.4px", marginBottom:6}}>
+        <div style={{fontSize:24, fontWeight:700, color:"var(--t1)", letterSpacing:"-0.4px", marginBottom:6}}>
           {rich(t("rw.scored"), { s: <span style={{color: score >= 5 ? "var(--accent)" : "var(--t1)", fontWeight:800}}>{score}/7</span> })}
         </div>
-        <div style={{fontSize:13, color:"var(--t3)"}}>
+        <div style={{fontSize:13.5, color:"var(--t3)"}}>
           {rich(t("rw.nextIn"), { c: <DailyHeroCountdown /> })}
         </div>
         {streakLine && (
-          <div style={{fontSize:13, color:"var(--t2)", marginTop:12, fontWeight:600}}>
+          <div style={{fontSize:13.5, color:"var(--t2)", marginTop:12, fontWeight:600}}>
             {streakLine}
           </div>
         )}
@@ -134,10 +135,10 @@ export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, daily
                 <div className="wr-q">{w.q}</div>
                 {w.user && (
                   <div className="wr-user">
-                    <span className="wr-x">✗</span>{w.user}
+                    <X className="wr-x" size={12} strokeWidth={3} aria-hidden="true" style={{verticalAlign:"-1px", marginRight:4}} />{w.user}
                   </div>
                 )}
-                <div className="wr-a"><span className="wr-tick">✓</span>{w.correct}</div>
+                <div className="wr-a"><Check className="wr-tick" size={14} strokeWidth={3} aria-hidden="true" style={{verticalAlign:"-1px", marginRight:4}} />{w.correct}</div>
                 {w.hint && <div className="wr-why">{w.hint}</div>}
               </div>
             ); })}
@@ -145,9 +146,8 @@ export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, daily
         </>
       ) : (
         <div style={{
-          fontSize:13,
+          fontSize:13.5,
           color:"var(--t3)",
-          fontStyle:"italic",
           textAlign:"center",
           padding:"4px 16px",
           lineHeight:1.5,
