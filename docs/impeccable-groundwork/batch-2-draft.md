@@ -27,7 +27,7 @@ Draft is not one of the four dailies (Draft.jsx:18 to 23): it sends `biq:draft-c
 | Already played | The day's board saved with `seen: true`: reopening shows all 38 at once (Draft.jsx:207) | Draft.jsx:162, 207 | as the finish, no tick animation | `draft-finish-already-played-<w>` |
 | Long names | Picks with the longest names the board offers | draft.css:102 (pitch: one line, ellipsis), 203 to 219 (list: two balanced lines, never cut) | `.dr-slot.is-on b`, `.dr-xi-who b` | `draft-finish-long-names-<w>` |
 | 320 wide | The finished pitch shares each row (draft.css:112 to 114); rows of four chips are 64 wide at 320 | draft.css:95 to 114 | `.dr-slot` | every `-320` capture |
-| Large text | Root font size at 130 percent | nothing changes: every size is in px | | `draft-finish-large-text-<w>` |
+| Large text | Root font size at 130 percent plus `zoom: 1.3` on html (harness stand-in) | a bigger root size alone changes nothing because every size is in px; under zoom the record wraps to two lines and pitch names cut | | `draft-finish-large-text-<w>` |
 | Spanish | `biq_lang=es`: "Tablero de hoy", "ganados · empatados · perdidos", "Tu once", positions DEL/MED/DEF/POR (es.js:1289 to 1292), "Compartir la temporada" | i18n `dr.*` keys | as above | `draft-finish-es-<w>`, `draft-finish-eleven-es-<w>` |
 | Loading | The squads chunk not yet in: "Loading the squads…" | Draft.jsx:138 to 148 (inline styles) | `.screen.dr[aria-busy="true"]`, `.back-btn` | `draft-loading-<w>` |
 | Load failed | The squads chunk fails: `dr.loadFail` | Draft.jsx:138 to 148 | same | `draft-load-failed-<w>` |
@@ -69,7 +69,7 @@ What this run measured (WebKit on Linux; the Mac run should confirm):
 - **Cut-off text:** the harness reported only the screen-reader copies of each season line (`.sr-only`, 1x1 on purpose): ignore those. It did **not** catch a real cut on the pitch: at 320 the surname "Andersen" shows as "Anders…" in a four-chip row (seen in `draft-finish-top-320`, `draft-season-ticking-320`, `draft-finish-es-320`). Measured by hand: the text needs 56.03 px and the box has 55.50 (`.dr-slot b`, ellipsis, draft.css:102). WebKit reports `scrollWidth` equal to `clientWidth` for this half-pixel overflow, so the harness's scrollWidth test misses it. Which name is cut depends on the board.
 - **Off the right edge:** nothing.
 - **Page height:** about 1690 at 393 and 1720 at 320 (1860 with long names at 320). At 393 the Share button sits at y 590 to 642, inside the first view of 852; at 320 (568 tall) it is below the fold, and the first view is the pitch, the record, the ticker and the start of the points block.
-- **Large text:** no change (identical page heights), because every size is in px.
+- **Large text:** a 130 percent root font size alone changed nothing (identical page heights), because every size is in px. With the harness's zoom stand-in (rerun 2 Dec 2026): at 393, "Andersen" and "Bednarek" are cut on the pitch; at 320, "McArthur" is cut too, and the season record wraps to two lines ("17-9-" then "12"). Small-tap counts are not meaningful under zoom, because zoom scales the boxes up.
 - **Network:** no request from the Draft finish at all.
 
 ## 4. Impeccable rules that bear on it
@@ -112,7 +112,7 @@ Facts only. Contrast is computed from the hexes in the CSS.
 5. **Colours outside the tokens.** Share ink `#2A0B18` (draft.css:61), the draw square `#8A8F9C` (draft.css:188; `--tx4` is `#8A8E99`), the pitch turf `rgba(46, 125, 50, ...)` (draft.css:88) and border `rgba(88, 204, 2, 0.16)` (draft.css:84), the slot fill `rgba(8, 12, 10, 0.35)` (draft.css:98). The fallbacks `#58CC02` and `#FF4747` at draft.css:187 and 189 match tokens.
 6. **The season is told in colour.** The 38 squares are green, grey or red with no mark of their own (draft.css:186 to 189). Green `#58CC02` against red `#FF4747` is 1.61:1. The record above ("17–9–12") gives the totals in text; the order of results is colour only.
 7. **Several loud things at once.** On the first view of the finish: the record at 52px/900 (draft.css:179), 38 coloured squares, the points at 30px/900 in the Draft pink (draft.css:192), and a full-width solid pink Share 52 tall (draft.css:59 to 62). Facts for the "one loud thing" ruling; no verdict here.
-8. **Large text does nothing.** Every size is in px; the 130 percent root size left the layout identical (measured).
+8. **Large text does not reach this screen.** Every size is in px, so a 130 percent root size left the layout identical (measured). Under the zoom stand-in the record wraps and three pitch names are cut at 320; confirm with iOS Larger Text on a phone.
 9. **The licence link is 76x14.** `<a>` inside `.dr-source` (Draft.jsx:516), no padding or hit area.
 10. **Load states use a different header.** Draft.jsx:138 to 148 draws `.back-btn` and inline styles (`marginTop 60`, `fontSize 20`, `fontSize 14`) instead of `GameHeader`: the back tile is at x 40, y 24 there and x 16, y 8 on the game (seen in `draft-load-failed-320`). `14px` is outside the set.
 11. **A failed squads chunk on the web lands on the front door.** See section 2, `load-failed` (`main.jsx:204 to 233`, `299 to 300`; the `?game=` is stripped at App.jsx:5435).

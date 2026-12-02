@@ -29,7 +29,7 @@ Every state below is the finish with all ten found, unless it says otherwise. "P
 | Already played | The day's saved state is `status: "done"`; opening it again draws the same finish and sends `biq:daily-reviewed`, not `biq:daily-completed` | Top10.jsx:276 to 282 | as the finish; confetti runs again (Top10.jsx:525 has no "first time" check) | `top10-perfect-already-played-<w>` |
 | Long names | A list whose names wrap (a 24-letter club name in the past day used) | resultCard.css:124 (`overflow-wrap:anywhere`), 136 (320 sizes) | `.rc-ten li b` | `top10-perfect-long-names-<w>` |
 | 320 wide | Under 360: card padding 18/16, score 60px, name 13.5px, number 11.5px, title 14px | resultCard.css:69, 136 | as above | every `-320` capture |
-| Large text | Root font size at 130 percent | nothing changes: every size on this screen is in px | | `top10-perfect-large-text-<w>` |
+| Large text | Root font size at 130 percent plus `zoom: 1.3` on html (harness stand-in) | a bigger root size alone changes nothing because every size is in px; under zoom nothing is cut | | `top10-perfect-large-text-<w>` |
 | Spanish | `biq_lang=es`: chrome and verdict translate ("Los diez", "Diez de diez", "N.º 47"); the list title, the clue units and the as-of note stay English, because `top10Lists.json` has no Spanish fields (keys: id, kind, title, clueLabel, asOf, source, checked, slots, near) | Top10.jsx:477 to 481 print `list.title` and `s.clue` as stored | `.rc-q`, `.rc-ten li em`, `.t10-about` | `top10-perfect-es-<w>` |
 | Archive list (from the library) | `?game=top10&list=<id>` or a library row: no number in the header, no XP, saved as `biq_top10_list_<id>` with `arc: 1`. Same DailyDone finish component with `isArchive` | Top10.jsx:181, 224 to 225, 513 | as the finish, no `.rc` tag line, no XP | `top10-perfect-archive-list-<w>` |
 | Loading | The lists chunk has not arrived: header and ten skeleton cells | Top10.jsx:186 to 197 | `.t10-board.is-l`, `.t10-cell.is-open.is-skeleton`, `.t10-rank` | `top10-loading-<w>` |
@@ -54,7 +54,7 @@ The way in is `/play?game=top10` (App.jsx:5447). With the clock moved back, the 
 Which past day: the module picks, at run time, the first past day from 4 back whose list is a player list (`PLAYER_DAY`, used by most states) and the first with a name of 20 letters or more (`LONG_DAY`). On 2 Dec 2026 these were 5 and 4 days back (No. 47 and No. 48). The names are read from `src/data/top10Lists.json` when the script runs and are never written to any file.
 
 - **perfect-just-won**: open the game, tap the guess box, then for each of the ten: fill the box with the name and tap the suggestion row whose `.t10-opt-name` matches exactly. Wait 520 ms after each tap (the beat is 380 ms). The finish appears after the tenth.
-- **perfect-already-played, perfect-foot, perfect-es, perfect-large-text**: seed the day's saved state and open the game. Key `biq_top10_<YYYY-MM-DD>` (the page's local date), value `{"id": <list id>, "status": "done", "score": 10, "picks": [{"k": <slot key>, "n": <slot name>} x10], "gaveUp": false, "hints": []}`, built from the list at run time. `perfect-foot` then scrolls to the bottom. `perfect-large-text` sets `html { font-size: 130% }`.
+- **perfect-already-played, perfect-foot, perfect-es, perfect-large-text**: seed the day's saved state and open the game. Key `biq_top10_<YYYY-MM-DD>` (the page's local date), value `{"id": <list id>, "status": "done", "score": 10, "picks": [{"k": <slot key>, "n": <slot name>} x10], "gaveUp": false, "hints": []}`, built from the list at run time. `perfect-foot` then scrolls to the bottom. `perfect-large-text` sets `html { font-size: 130%; zoom: 1.3 }` through the harness's `textScale` option.
 - **perfect-spare-life**: as above with one extra pick inserted second: a key from another list of the same kind that is neither in this list nor a near miss. The grader counts it as a wrong pick, so the finish has two lives left.
 - **perfect-with-hints**: as above with `"hints": [8, 9]`.
 - **perfect-long-names**: as above on `LONG_DAY`.
@@ -75,7 +75,7 @@ What this run measured (WebKit on Linux; the Mac run should confirm):
 - **Cut-off text:** none on the 393 finish. At 320 the harness flags `.dd-stk-w` (the streak chip's word) as 1x1: it is hidden on purpose at that width; only the number shows.
 - **Off the right edge:** nothing.
 - **Page height:** the finish is 1407 tall at 393 and 1450 at 320 (1440 and 1483 with a struck name), so the Share button sits at y 634 to 684 at 393 (in the first view of 852) and below the fold at 320 (568 tall). The Today list starts at y 774 at 393, so the first view at that width ends on its first row.
-- **Large text:** the 130 percent root size changed nothing (identical page height and positions), because every size here is in px.
+- **Large text:** the 130 percent root size alone changed nothing (identical page height and positions), because every size here is in px. With the harness's zoom stand-in (rerun 2 Dec 2026) nothing is cut and nothing runs off the right edge at either width; the page grows to 1957 tall at 393 and 2111 at 320.
 - **Network:** `POST rpc/get_daily_distribution` was answered with `null`; nothing on layout "one" uses it.
 
 ## 4. Impeccable rules that bear on it
@@ -116,7 +116,7 @@ Facts only. Contrast figures are computed from the hexes and alphas in the CSS, 
 4. **Text under 12px.** The clue numbers drop to 11.5px at 320 (`resultCard.css:136`) and the Footle tile letter is 11.88px (measured). `DESIGN.md:208` says nothing under 12px is user-facing.
 5. **Confetti on every open of a perfect finish.** `Top10.jsx:525` renders `<Confetti />` whenever `g.perfect`, with no check that the finish is new. The already-played capture shows it again. (It does respect Reduce Motion: `Confetti.jsx:6 to 8`.)
 6. **The Spanish finish is half English.** The list title, each clue's unit ("goals", "seasons") and the as-of note come from `top10Lists.json` untranslated (`Top10.jsx:477 to 481`, `697`).
-7. **Large text does nothing.** Every size on the finish is in px (resultCard.css, dailyDone.css, top10.css, ResultFoot.jsx inline styles), so browser text scaling and the 130 percent root size leave it unchanged (measured: identical layout).
+7. **Large text does nothing.** Every size on the finish is in px (resultCard.css, dailyDone.css, top10.css, ResultFoot.jsx inline styles), so browser text scaling and the 130 percent root size leave it unchanged (measured: identical layout). Under the zoom stand-in it holds without cuts.
 8. **The two pills are 40 tall.** `ResultFoot.jsx:40` sets `height: 40`; the hit area reaches 44 only through `.rf-pill::after` (`dailyDone.css:243`).
 9. **Load and "soon" states use a different header.** `Top10.jsx:200 to 210` draws `.back-btn` and inline-styled text (`marginTop 60`, `fontSize 20`, `fontSize 14`) instead of `GameHeader`: the back tile sits at x 40, y 24 there and at x 16, y 8 on every other Top 10 state (measured). `14px` is outside the set.
 10. **A failed lists chunk on the web lands on the front door.** See section 2, `load-failed` (`main.jsx:204 to 233`, `299 to 300`; App.jsx:5435).
