@@ -60,6 +60,21 @@
    "Voetbal Sparta tegen Blackpool met Stanley Matthews, Bestanddeelnr 908-8707.jpg",
    "description: another player's last name",
    "herbert"
+  ],
+  [
+   "DWV tegen Volewijckers Erewedstrijd in Olympisch Stadion Stanley Matthews in D, Bestanddeelnr 913-7279.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Voetbal Sparta tegen Blackpool met Stanley Matthews, Bestanddeelnr 908-8708.jpg",
+   "description: another player's last name",
+   "herbert"
+  ],
+  [
+   "DWV tegen Volewijckers Erewedstrijd in Olympisch Stadion Stanley Matthews in D, Bestanddeelnr 913-7280.jpg",
+   "description: another player's last name",
+   "holland"
   ]
  ],
  "candidates": [
@@ -427,5 +442,27 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"stanley matthews\" filetype:bitmap filew:>499"
+  ],
+  "found": 57,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "file name: another player's last name": 9,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "art, by its name": 11,
+   "outside his category: his whole name not in its file name or title": 9,
+   "licence or author": 1,
+   "art, by its text or categories": 8,
+   "outside his category: no football word in its categories or text": 1,
+   "description: another player's last name": 3,
+   "outside his category: no date, or a date outside his playing years": 5,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T23:14:11.833Z"
  }
 }

@@ -581,7 +581,7 @@
      }
     },
     "score": 52,
-    "rank": 2
+    "rank": 3
    }
   },
   {
@@ -783,7 +783,7 @@
      }
     },
     "score": 82,
-    "rank": 1
+    "rank": 2
    }
   },
   {
@@ -1393,7 +1393,45 @@
     "948 x 2232: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 12,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.109,
+     "sharp": 563,
+     "quality": null,
+     "lum": 131,
+     "faceShare": 0.42,
+     "pitch": -18,
+     "faces": 1,
+     "facePx": 107
+    },
+    "face": {
+     "x": 0.4201042652130127,
+     "y": 0.05487927421927452,
+     "w": 0.2145099639892578,
+     "h": 0.09114298224449158,
+     "conf": 0.7666471004486084
+    },
+    "crop": {
+     "x": 0.2505,
+     "y": 0,
+     "s": 0.5107,
+     "side": 484,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 49,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 13,
@@ -1415,5 +1453,15 @@
   },
   "added": 1,
   "at": "2026-12-02T22:35:58.165Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T23:32:38.680Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 12,
+  "pass": 3,
+  "clean": 1,
+  "best": "2017 Confederation Cup - CMRCHI - Arturo Vidal.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

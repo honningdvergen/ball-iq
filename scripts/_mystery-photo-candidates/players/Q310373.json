@@ -98,5 +98,21 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"osvaldo ardiles\" filetype:bitmap filew:>499"
+  ],
+  "found": 22,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 6,
+   "file name: a joining word": 1,
+   "licence or author": 11,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-02T23:14:51.779Z"
  }
 }

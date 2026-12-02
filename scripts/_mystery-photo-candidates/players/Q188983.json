@@ -261,5 +261,21 @@
   "clean": 0,
   "best": "Giorgos Karagounis (November 2020).png",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"giorgos karagounis\" filetype:bitmap filew:>499",
+   "\"georgios karagounis\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 4,
+   "art, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-02T23:15:19.747Z"
  }
 }

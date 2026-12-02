@@ -276,5 +276,28 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"bobby moore\" filetype:bitmap filew:>499"
+  ],
+  "found": 146,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "art, by its name": 57,
+   "file name: a joining word": 5,
+   "file name: another player's last name": 21,
+   "not a picture": 2,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "art, by its text or categories": 14,
+   "licence or author": 2,
+   "a scene, by its text": 6,
+   "under 400 px, or very wide": 3,
+   "outside his category: no date, or a date outside his playing years": 11,
+   "outside his category: his whole name not in its file name or title": 15
+  },
+  "added": 0,
+  "at": "2026-12-02T23:14:35.861Z"
  }
 }
