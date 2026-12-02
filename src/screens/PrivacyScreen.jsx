@@ -68,7 +68,7 @@ export const PrivacyScreen = React.memo(function PrivacyScreen({ onClose }) {
             outline: "none",
           }}
         ><BackArrow /></button>
-        <div style={{fontSize: 17, fontWeight: 800, letterSpacing: "-0.3px"}}>Privacy Policy</div>
+        <div style={{fontSize: 17, fontWeight: 800, letterSpacing: "-0.3px"}}>Privacy policy</div>
       </div>
       <div style={{maxWidth: 680, margin: "0 auto", padding: "28px 20px 80px", lineHeight: 1.7}}>
         <div style={{fontSize: 22, fontWeight: 900, color: "var(--accent)", marginBottom: 8}}>⚽ {APP_NAME}</div>

@@ -411,7 +411,7 @@ export default {
   'ch.yesterdayScore': ' (yesterday\'s score)',
   'ch.yourFriendLc': 'your friend',
   'faq.close': 'Close help',
-  'faq.delete.a': 'Go to Settings → Account → Delete Account. This will permanently remove all your data including your profile, scores, friends, and game history.',
+  'faq.delete.a': 'Go to Settings → Account → Delete account. This will permanently remove all your data including your profile, scores, friends, and game history.',
   'faq.delete.q': 'How do I delete my account?',
   'faq.footle.a': 'Footle is our daily football word game — guess the name a footballer goes by in 6 attempts. Usually a surname, sometimes a one-name legend like Pelé or Xavi. The same player is shown to everyone each day and resets at midnight.',
   'faq.footle.q': 'What is Footle?',
