@@ -2256,7 +2256,7 @@ export default registerEnglish({
   'lu.go': 'Let’s go',
   // The multiplayer picker sheet (App.jsx); its title is tab.online.
   'fp.who': 'Who\'s joining?',
-  'fp.onlineSub': 'Real-time with up to 3 friends',
+  'fp.onlineSub': 'Real-time with up to 7 friends',
   'fp.localSub': 'Pass the phone, same room',
   // The join gate (App.jsx): an invite link opened signed out or as a guest.
   'jg.title': 'Join the game',

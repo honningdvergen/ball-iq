@@ -2207,7 +2207,7 @@ export default {
   'lu.keep': 'Sigue jugando para llegar al siguiente nivel',
   'lu.go': '¡Vamos!',
   'fp.who': '¿Quién se apunta?',
-  'fp.onlineSub': 'En directo, con hasta 3 amigos',
+  'fp.onlineSub': 'En directo, con hasta 7 amigos',
   'fp.localSub': 'Pasaos el móvil, en la misma sala',
   'jg.title': 'Entra en la partida',
   'jg.body': 'El código de tu amigo, {code}, está listo. Te llevamos directo a la sala.',

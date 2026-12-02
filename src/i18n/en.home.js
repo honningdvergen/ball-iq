@@ -429,7 +429,7 @@ export default {
   'faq.sub': 'Quick answers to common questions.',
   'faq.title': 'Help & FAQ',
   'fp.localSub': 'Pass the phone, same room',
-  'fp.onlineSub': 'Real-time with up to 3 friends',
+  'fp.onlineSub': 'Real-time with up to 7 friends',
   'fp.who': 'Who\'s joining?',
   'jg.app': 'Got the app? Open it there',
   'jg.body': 'Your friend’s code {code} is ready. We’ll drop you straight into the room.',

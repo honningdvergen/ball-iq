@@ -825,7 +825,7 @@ export const STEP7_EN = {
   'lu.keep': 'Keep playing to reach the next level',
   'lu.go': 'Let’s go',
   'fp.who': 'Who\'s joining?',
-  'fp.onlineSub': 'Real-time with up to 3 friends',
+  'fp.onlineSub': 'Real-time with up to 7 friends',
   'fp.localSub': 'Pass the phone, same room',
   'jg.title': 'Join the game',
   'jg.body': 'Your friend’s code {code} is ready. We’ll drop you straight into the room.',
