@@ -3896,11 +3896,15 @@ html.biq-cb .fh-tile-yellow{background:#85C0F9;color:#04203A;-webkit-text-fill-c
    title and under the name (taken back as margin, so nothing moves) keeps the descenders inside
    what is drawn. The 12px between lines is what keeps the hidden line out of that padding.
    Home only (.home-screen): the same classes head rows on the Multiplayer tab. */
-.home-screen .t7s-title,.home-screen .lg-home-name{display:flex;flex-wrap:wrap;align-items:baseline;align-content:flex-start;row-gap:12px;box-sizing:content-box;height:1.1em;padding-bottom:3px;margin-bottom:-3px;overflow:hidden;white-space:nowrap;text-overflow:clip;}
-.home-screen .lg-home-name{line-height:1.2;height:1.2em;column-gap:8px;}
+/* LARGER TEXT (2 Dec 2026): each one-line box is one line tall in lh, not em. The phone's text
+   size (lib/textZoom.js, -webkit-text-size-adjust) grows the text and its line height but not an
+   em height, so at 120% the grey line lost the bottoms of its letters. 1lh is the same height at
+   100%; the em value stays first for a WebKit without lh (before iOS 16.4). */
+.home-screen .t7s-title,.home-screen .lg-home-name{display:flex;flex-wrap:wrap;align-items:baseline;align-content:flex-start;row-gap:12px;box-sizing:content-box;height:1.1em;height:1lh;padding-bottom:3px;margin-bottom:-3px;overflow:hidden;white-space:nowrap;text-overflow:clip;}
+.home-screen .lg-home-name{line-height:1.2;height:1.2em;height:1lh;column-gap:8px;}
 .home-screen .t7s-name{flex:none;box-sizing:content-box;max-width:100%;padding-bottom:3px;margin-bottom:-3px;overflow:hidden;text-overflow:ellipsis;}
 .home-screen .t7s-no,.home-screen .lg-home-more{flex:none;}
-.home-screen .t7s-sub,.home-screen .lg-home-line{display:flex;flex-wrap:wrap;align-content:flex-start;row-gap:12px;height:1.3em;line-height:1.3;overflow:hidden;white-space:nowrap;text-overflow:clip;}
+.home-screen .t7s-sub,.home-screen .lg-home-line{display:flex;flex-wrap:wrap;align-content:flex-start;row-gap:12px;height:1.3em;height:1lh;line-height:1.3;overflow:hidden;white-space:nowrap;text-overflow:clip;}
 .home-screen .t7s-p{flex:none;max-width:100%;white-space:pre;overflow:hidden;text-overflow:ellipsis;}
 /* The pill never gives: it keeps its width and its one line, and the text beside it adapts. */
 .home-screen .t7s-cta{white-space:nowrap;}
@@ -3930,7 +3934,7 @@ html.biq-cb .fh-tile-yellow{background:#85C0F9;color:#04203A;-webkit-text-fill-c
   .home-mates .lg-home-ic{width:46px;height:46px;border-radius:13px;box-sizing:border-box;background:rgba(255,170,0,0.10);border:1px solid rgba(255,170,0,0.32);}
   .home-mates .lg-home-ic svg{width:21px;height:21px;}
   .home-mates .lg-home-body{gap:1px;}
-  .home-mates .lg-home-name{font-size:14px;font-weight:900;letter-spacing:-0.2px;line-height:1.1;height:1.1em;}
+  .home-mates .lg-home-name{font-size:14px;font-weight:900;letter-spacing:-0.2px;line-height:1.1;height:1.1em;height:1lh;}
   .home-mates .lg-home-line{font-weight:500;}
   /* Quiet, as drawn: no outline, a softer green and a lighter weight than a Play. Alex on the old
      one in the simulator: "is the invite a mate button a bit big or a bit too loud on the home
