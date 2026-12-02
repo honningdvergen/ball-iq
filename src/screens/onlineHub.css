@@ -86,10 +86,10 @@
 @media (hover: hover){.online-hub .oh-list > .todays-seven-secondary:hover{transform:none;box-shadow:none;}}
 /* One line of title, one grey line (Home's rule, in app.css under "ONE LINE OF TITLE, ONE GREY
    LINE": a row of boxes one line high that wraps, so what does not fit falls to a line never drawn). */
-.online-hub .t7s-title,.online-hub .lg-home-name{display:flex;flex-wrap:wrap;align-items:baseline;align-content:flex-start;row-gap:12px;column-gap:8px;box-sizing:content-box;height:1.1em;padding-bottom:3px;margin-bottom:-3px;overflow:hidden;white-space:nowrap;text-overflow:clip;}
+.online-hub .t7s-title,.online-hub .lg-home-name{display:flex;flex-wrap:wrap;align-items:baseline;align-content:flex-start;row-gap:12px;column-gap:8px;box-sizing:content-box;height:1.1em;height:1lh;padding-bottom:3px;margin-bottom:-3px;overflow:hidden;white-space:nowrap;text-overflow:clip;}
 .online-hub .t7s-name{flex:none;box-sizing:content-box;max-width:100%;padding-bottom:3px;margin-bottom:-3px;overflow:hidden;text-overflow:ellipsis;}
 .online-hub .lg-home-more{flex:none;}
-.online-hub .t7s-sub,.online-hub .lg-home-line{display:flex;flex-wrap:wrap;align-content:flex-start;row-gap:12px;height:1.3em;line-height:1.3;overflow:hidden;white-space:nowrap;text-overflow:clip;}
+.online-hub .t7s-sub,.online-hub .lg-home-line{display:flex;flex-wrap:wrap;align-content:flex-start;row-gap:12px;height:1.3em;height:1lh;line-height:1.3;overflow:hidden;white-space:nowrap;text-overflow:clip;}
 .online-hub .t7s-p{flex:none;max-width:100%;white-space:pre;overflow:hidden;text-overflow:ellipsis;}
 .online-hub .t7s-cta{white-space:nowrap;}
 /* A person's row: a round face the size of a well, on the row itself (it sat in a square green well). */
