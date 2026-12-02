@@ -47,8 +47,8 @@ const PROGRESS = {
 };
 
 const SEL = {
-  head: '.t10-head',
-  title: '.t10-head-title',
+  head: '.gh',
+  title: '.gh-name',
   sections: '.t10lib-h',
   cards: '.t10lib-card',
   groups: '.t10lib-group-head',

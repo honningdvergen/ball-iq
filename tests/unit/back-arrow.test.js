@@ -36,6 +36,9 @@ describe('one back arrow', () => {
         n++;
       }
     }
-    expect(n).toBe(33); // the shared game header's is one more and Draft's own one less (30 Nov 2026); the lobby's connecting screen one more, the Daily 7 review's own one less, now on the shared header (2 Dec 2026)
+    // the shared game header's is one more and Draft's own one less (30 Nov 2026); the lobby's
+    // connecting screen one more, the Daily 7 review's own one less, now on the shared header, and
+    // the Top 10 library's own one less: it draws the shared header (2 Dec 2026)
+    expect(n).toBe(32);
   });
 });

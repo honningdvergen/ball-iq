@@ -318,7 +318,8 @@
 
 /* One card holds a group of rows, separated by hairlines: tidy at forty lists. */
 .t10lib-card{border-radius:16px;background:var(--s1);border:1px solid var(--border);overflow:hidden;}
-.t10lib-card.is-mine{border-color:color-mix(in srgb, var(--club) 55%, transparent);background:linear-gradient(180deg, color-mix(in srgb, var(--club) 14%, var(--s1)), var(--s1) 70%);}
+/* Your club's card is a card like the others (2 Dec 2026): it had a club-coloured border and a
+   gradient wash. The club's colour is its badge, .t10lib-mark, and nothing more. */
 .t10lib-card-head{display:flex;align-items:center;gap:10px;padding:14px 14px 10px;font-size:16px;font-weight:800;}
 .t10lib-card-head em{margin-left:auto;font-style:normal;font-size:13px;font-weight:600;color:var(--t3);}
 
