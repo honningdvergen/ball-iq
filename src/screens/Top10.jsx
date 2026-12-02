@@ -273,6 +273,9 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
   // already finished when the screen opens was announced then; opening it to
   // review paid its XP again every time until 12 Oct 2026.
   const announced = useRef((() => { const saved = loadTop10Day(ymd); return !!saved && saved.id === list.id && saved.status === "done"; })());
+  // Finished before this screen opened: a review, so no confetti. It played on
+  // every reopen of a perfect list (groundwork batch 2, 2 Dec 2026).
+  const reopened = useRef(announced.current);
   // Opened to look at, not to play: tell the app so the visit is not logged as
   // an abandoned game. No XP and no scores row ride on this.
   useEffect(() => {
@@ -522,7 +525,7 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
 
   return (
     <div className={`screen t10${fit.tight ? " is-tight" : ""}`} style={{ ...SKIN, paddingBottom: kbInset ? 20 + kbInset : "var(--foot-clear, 20px)" }}>
-      {g.perfect && Confetti ? <Confetti /> : null}
+      {g.perfect && Confetti && !reopened.current ? <Confetti /> : null}
       {/* A mate's score takes the whole second line; its number is still read out. */}
       <Head number={number} sub={sub} onBack={onBack} embedded={embedded}
         line={isArchive || embedded ? null : (
