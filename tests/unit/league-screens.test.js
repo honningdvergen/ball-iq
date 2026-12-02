@@ -45,8 +45,13 @@ describe('which games score', () => {
     expect(html).toContain('<li>Points from Footle, Daily 7, Transfer Trail and Top 10. Mystery Player is not scored.</li>');
     expect(html).not.toMatch(/four dailies/i);
   });
-  it('and it is true: the app sends the league those four games and never Mystery Player', () => {
-    expect(read('../../src/components/DailyDone.jsx')).toContain('const LEAGUE_GAMES = ["footle", "daily7", "trail", "top10"];');
+  it('and it is true: the app sends the league those four games, and Mystery Player only from 7 Dec (the lib refuses earlier)', () => {
+    const DD = read('../../src/components/DailyDone.jsx');
+    expect(DD).toContain('const LEAGUE_GAMES = ["footle", "daily7", "trail", "top10"];');
+    expect(DD).toContain('const LEAGUE_SEND = [...LEAGUE_GAMES, "mystery"];');
+    expect(DD).toMatch(/if \(LEAGUE_SEND\.includes\(game\)\) \{\s*import\("\.\.\/lib\/leagueResults\.js"\)/);
+    // The league offer (a head-to-head) keeps to the four.
+    expect(DD).toContain('const leagueGame = LEAGUE_GAMES.includes(game) && !isArchive;');
     // "Play today's" on the table never opens a game that does not score.
     const html = renderToStaticMarkup(h(LeagueTableView, { data: table(false), nextUp: [{ key: 'mystery', name: "Today's Mystery Player", short: 'Mystery Player' }] }));
     expect(html).not.toContain('Play today');

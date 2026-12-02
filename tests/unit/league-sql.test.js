@@ -3,7 +3,8 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 /**
- * MATES' LEAGUES, RUN AS REAL SQL (v3_0_mates_leagues.sql).
+ * MATES' LEAGUES, RUN AS REAL SQL (v3_0_mates_leagues.sql, then
+ * v4_0_league_mystery.sql: Mystery Player scores from Monday 7 Dec 2026).
  *
  * The points, the week, the order and the banter labels all live in SQL by
  * design (the client never sends points), so the only honest test of them is
@@ -24,6 +25,7 @@ try {
 
 const read = (p) => readFileSync(fileURLToPath(new URL(p, import.meta.url)), 'utf8');
 const MIG = read('../../supabase/migrations/v3_0_mates_leagues.sql');
+const MIG4 = read('../../supabase/migrations/v4_0_league_mystery.sql');
 const SNAP = read('../../supabase/prod-snapshot/functions.sql');
 const PROFANE = SNAP.slice(SNAP.indexOf('CREATE OR REPLACE FUNCTION public.is_profane_username'));
 const PROFANE_FN = PROFANE.slice(0, PROFANE.indexOf('$function$\n;') + '$function$\n;'.length);
@@ -101,6 +103,7 @@ run('mates leagues in SQL', () => {
     db = new PGlite();
     await db.exec(STUB);
     await db.exec(MIG);
+    await db.exec(MIG4);
     for (const uid of Object.values(U)) {
       await db.query('insert into auth.users (id, is_anonymous) values ($1, $2)', [uid, uid === U.guest]);
     }
@@ -211,6 +214,25 @@ run('mates leagues in SQL', () => {
     expect(await val('select public.record_league_result($1, $2, $3, $4)', ['mystery', 1, 1, true]), 'not a league game').toBeNull();
     await as(null);
     expect(await val('select public.record_league_result($1, $2, $3, $4)', ['top10', today - 20737, 5, true])).toBeNull();
+  });
+
+  it('Mystery Player (v4_0): the Footle scale, from Monday 7 Dec 2026 only, at most 30 guesses', async () => {
+    const pts = async (g, b, w) => val('select public._league_points($1, $2, $3)', [g, b, w]);
+    expect(await pts('mystery', 1, true)).toBe(10);
+    expect(await pts('mystery', 6, true)).toBe(5);
+    expect(await pts('mystery', 30, true)).toBe(5);
+    expect(await pts('mystery', 4, false)).toBe(1);
+    expect(await val('select public._league_day_index($1, $2)', ['mystery', 127])).toBe(20794);
+    const today = await val(`select (now() at time zone 'UTC')::date - date '1970-01-01'`);
+    await as(U.kim);
+    const rec = (ed, b, w = true) => val('select public.record_league_result($1, $2, $3, $4)', ['mystery', ed, b, w]);
+    expect(await rec(126, 2), 'the puzzle of Sun 6 Dec: before the start').toBeNull();
+    expect(await rec(today - 20667, 31), 'over the cap').toBeNull();
+    expect(await rec(today - 20667, 2), 'today').toBe(today >= 20794 ? 9 : null);
+    // The table's check takes a mystery row, and there is one check on the game, not two.
+    await db.query(`insert into public.league_results (user_id, game, edition, day_index, bucket, won, points) values ($1, 'mystery', 500, 21167, 3, true, 8)`, [U.kim]);
+    expect(Number(await val(`select count(*) from pg_constraint where conrelid = 'public.league_results'::regclass and contype = 'c' and pg_get_constraintdef(oid) like '%footle%'`))).toBe(1);
+    await as(null);
   });
 
   it('create, join, the table and a claim, end to end', async () => {

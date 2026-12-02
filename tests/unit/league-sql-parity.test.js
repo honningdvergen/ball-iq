@@ -1,7 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { LEAGUE_DAY_OFFSET, leagueDayIndex, leaguePoints, leagueWeekStart, LEAGUE_BUCKET_MAX } from '../../src/lib/leagueResults.js';
+import { LEAGUE_DAY_OFFSET, leagueDayIndex, leaguePoints, leagueWeekStart, LEAGUE_BUCKET_MAX, LEAGUE_GAMES, MYSTERY_LEAGUE_FROM_DAY, mysteryScoresOn } from '../../src/lib/leagueResults.js';
+import { MYSTERY_ANCHOR_DAY, mysteryNumber } from '../../src/lib/mysteryPlayer.js';
 import { WORDLE_ANCHOR_DAY, getFootleNumber } from '../../src/lib/footleNumber.js';
 import { TRAIL_ANCHOR_DAY, TRAIL_MAX_ATTEMPTS, TRAIL_OPENING_CLUBS, cluesShown, getTrailNumber } from '../../src/lib/trail.js';
 import { TOP10_ANCHOR_DAY } from '../../src/data/top10Meta.js';
@@ -17,11 +18,15 @@ import { dayIndexForDate } from '../../src/lib/date.js';
  * filed under Tuesday and the week's table is quietly wrong. The JS copies in
  * leagueResults.js are for display only, and this pins all three together:
  * the SQL text, the JS copy, and the games' real edition functions.
+ *
+ * 2 Dec 2026: Mystery Player scores from Monday 7 Dec (v4_0_league_mystery.sql
+ * replaces _league_day_index, _league_points and record_league_result). A
+ * function's body is its LAST definition across the migrations, in order.
  */
 const read = (p) => readFileSync(fileURLToPath(new URL(p, import.meta.url)), 'utf8');
-const MIG = read('../../supabase/migrations/v3_0_mates_leagues.sql');
+const MIG = read('../../supabase/migrations/v3_0_mates_leagues.sql') + '\n' + read('../../supabase/migrations/v4_0_league_mystery.sql');
 const fnBody = (name) => {
-  const i = MIG.indexOf(`create or replace function public.${name}(`);
+  const i = MIG.lastIndexOf(`create or replace function public.${name}(`);
   expect(i, `${name} is in the migration`).toBeGreaterThan(-1);
   return MIG.slice(i, MIG.indexOf('$function$;', i));
 };
@@ -33,8 +38,9 @@ describe('edition -> day, SQL and JS and the games agree', () => {
     expect(anchor('footle')).toBe(WORDLE_ANCHOR_DAY - 1);
     expect(anchor('trail')).toBe(TRAIL_ANCHOR_DAY - 1);
     expect(anchor('top10')).toBe(TOP10_ANCHOR_DAY - 1);
+    expect(anchor('mystery')).toBe(MYSTERY_ANCHOR_DAY - 1);
     expect(body).toMatch(/when 'daily7' then p_edition\b/);
-    expect(LEAGUE_DAY_OFFSET).toEqual({ footle: WORDLE_ANCHOR_DAY - 1, trail: TRAIL_ANCHOR_DAY - 1, top10: TOP10_ANCHOR_DAY - 1, daily7: 0 });
+    expect(LEAGUE_DAY_OFFSET).toEqual({ footle: WORDLE_ANCHOR_DAY - 1, trail: TRAIL_ANCHOR_DAY - 1, top10: TOP10_ANCHOR_DAY - 1, daily7: 0, mystery: MYSTERY_ANCHOR_DAY - 1 });
   });
 
   it('every game\'s edition for a date maps back to that date\'s day index', () => {
@@ -46,6 +52,7 @@ describe('edition -> day, SQL and JS and the games agree', () => {
       expect(leagueDayIndex('trail', getTrailNumber(date)), `trail ${ymd}`).toBe(day);
       expect(leagueDayIndex('top10', getTop10Number(date)), `top10 ${ymd}`).toBe(day);
       expect(leagueDayIndex('daily7', day), `daily7 ${ymd}`).toBe(day);
+      expect(leagueDayIndex('mystery', mysteryNumber(date)), `mystery ${ymd}`).toBe(day);
     }
   });
 
@@ -78,6 +85,12 @@ describe('the scale, SQL and its display copy', () => {
     expect(leaguePoints('trail', 0, false)).toBe(1);
     expect([0, 1, 4, 7].map((b) => leaguePoints('daily7', b, true))).toEqual([1, 4, 7, 10]);
     expect([0, 1, 7, 10].map((b) => leaguePoints('top10', b, true))).toEqual([1, 1, 7, 10]);
+    expect([1, 2, 5, 6, 12, 30].map((b) => leaguePoints('mystery', b, true))).toEqual([10, 9, 6, 5, 5, 5]);
+    expect(leaguePoints('mystery', 0, false)).toBe(1);
+    expect(leaguePoints('mystery', 3, false)).toBe(1); // a give-up after three guesses
+  });
+  it('Mystery Player is on the Footle and Trail formula in SQL', () => {
+    expect(fnBody('_league_points')).toMatch(/when p_game in \('footle','trail','mystery'\) then/);
   });
 
   // Trail sends the number of clubs on screen at the solve, and it never opens
@@ -98,11 +111,43 @@ describe('the scale, SQL and its display copy', () => {
     }
   });
 
+  it('every game the client sends, the server takes; the table\'s check allows it', () => {
+    const body = fnBody('record_league_result');
+    const list = /p_game not in \(([^)]*)\)/.exec(body)[1].split(',').map((x) => x.trim().replace(/'/g, ''));
+    expect(list.sort()).toEqual([...LEAGUE_GAMES].sort());
+    expect(read('../../supabase/migrations/v4_0_league_mystery.sql')).toMatch(/check \(game in \('footle','daily7','trail','top10','mystery'\)\)/);
+  });
+
   it('the client never sends points', () => {
     const LIB = read('../../src/lib/leagueResults.js');
     const body = LIB.slice(LIB.indexOf('async function send('), LIB.indexOf('// ⚠️ TWO PANELS'));
     expect(body).toMatch(/p_game: game, p_edition: edition, p_bucket: bucket, p_won: won !== false/);
     expect(body).not.toMatch(/p_points|points:/);
     expect(fnBody('record_league_result')).not.toMatch(/p_points/);
+  });
+});
+
+// 2 Dec 2026: Mystery Player scores from Monday 7 Dec 2026 and never before,
+// so no league changes its rules halfway through the week of 30 Nov.
+describe('Mystery Player\'s start, SQL and JS agree', () => {
+  it('day 20794 is Monday 7 Dec 2026, the first day of a week', () => {
+    expect(MYSTERY_LEAGUE_FROM_DAY).toBe(20794);
+    expect(dayIndexForDate(new Date(2026, 11, 7, 9, 0))).toBe(MYSTERY_LEAGUE_FROM_DAY);
+    expect(leagueWeekStart(MYSTERY_LEAGUE_FROM_DAY)).toBe(MYSTERY_LEAGUE_FROM_DAY);
+    expect(mysteryNumber(new Date(2026, 11, 7, 9, 0))).toBe(127);
+  });
+  it('the SQL guard is the same number, straight after the day is known', () => {
+    const body = fnBody('record_league_result');
+    const m = /if p_game = 'mystery' and v_day < (\d+) then return null; end if;/.exec(body);
+    expect(m, 'the start guard').toBeTruthy();
+    expect(Number(m[1])).toBe(MYSTERY_LEAGUE_FROM_DAY);
+    expect(body.indexOf(m[0])).toBeGreaterThan(body.indexOf('v_day := public._league_day_index(p_game, p_edition);'));
+  });
+  it('the client asks the same question: Sunday 6 Dec no, Monday 7 Dec yes', () => {
+    expect(mysteryScoresOn(dayIndexForDate(new Date(2026, 11, 6, 23, 59)))).toBe(false);
+    expect(mysteryScoresOn(dayIndexForDate(new Date(2026, 11, 7, 0, 1)))).toBe(true);
+    expect(mysteryScoresOn(leagueDayIndex('mystery', 126))).toBe(false);
+    expect(mysteryScoresOn(leagueDayIndex('mystery', 127))).toBe(true);
+    expect(mysteryScoresOn(null)).toBe(false);
   });
 });

@@ -7,7 +7,7 @@
 // ⚠️ THE CLIENT NEVER SENDS POINTS. It sends the game's own result (guesses,
 // clubs used, or the score), the same value daily_results already gets, and
 // SQL turns it into points (supabase/migrations/v3_0_mates_leagues.sql,
-// _league_points). The scale below is a COPY FOR DISPLAY ONLY ("How points
+// _league_points; Mystery Player since v4_0_league_mystery.sql). The scale below is a COPY FOR DISPLAY ONLY ("How points
 // work", the Home card's dots); tests/unit/league-sql-parity.test.js pins it to
 // the SQL so the two cannot drift.
 //
@@ -34,16 +34,32 @@ const AUTH_KEY = 'sb-blcisypmngimqkwxrrdm-auth-token';
 const OUTBOX_KEY = 'biq_league_outbox';
 const OUTBOX_MAX = 16;
 
-export const LEAGUE_GAMES = ['footle', 'daily7', 'trail', 'top10'];
-// The server's limits on the bucket, per game.
-export const LEAGUE_BUCKET_MAX = { footle: 6, trail: 30, daily7: 7, top10: 10 };
+export const LEAGUE_GAMES = ['footle', 'daily7', 'trail', 'top10', 'mystery'];
+// The server's limits on the bucket, per game. Mystery Player has no guess
+// limit, so its bucket (the guesses a solve took) is capped at the Trail's 30,
+// the most the table's column allows; anything from 6 guesses up scores 5, so
+// the cap changes no score (clamped before sending, mysteryBucket below).
+export const LEAGUE_BUCKET_MAX = { footle: 6, trail: 30, daily7: 7, top10: 10, mystery: 30 };
 // edition -> the puzzle's day index (days since 1970-01-01): day = edition + offset.
 // Footle #1 = day 20577 (footleNumber.js), Trail #1 = 20668 (trail.js),
-// Top 10 #1 = 20738 (top10Meta.js); Daily 7's edition IS the day index.
+// Top 10 #1 = 20738 (top10Meta.js), Mystery Player #1 = 20668
+// (mysteryPlayer.js MYSTERY_ANCHOR_DAY); Daily 7's edition IS the day index.
 // Hard-coded rather than imported: trail.js is the whole Trail answer log, and
 // this file rides in the results panel on every island. The parity test
 // imports the real anchors and checks these.
-export const LEAGUE_DAY_OFFSET = { footle: 20576, trail: 20667, top10: 20737, daily7: 0 };
+export const LEAGUE_DAY_OFFSET = { footle: 20576, trail: 20667, top10: 20737, daily7: 0, mystery: 20667 };
+
+// MYSTERY PLAYER SCORES FROM MONDAY 7 DEC 2026 (HQ's brief of 2 Dec; Alex:
+// "Yes, both"), so no league changes its rules halfway through a week. Day
+// 20794 is that Monday. The SQL refuses any mystery result for an earlier
+// puzzle (v4_0_league_mystery.sql, `v_day < 20794`); this is the same test on
+// the same number, so the client never sends one either, and the league page
+// asks it of the phone's own day to say whether Mystery Player scores yet.
+export const MYSTERY_LEAGUE_FROM_DAY = 20794;
+/** Does Mystery Player score on this day index (days since 1970-01-01)? */
+export const mysteryScoresOn = (day) => Number.isInteger(day) && day >= MYSTERY_LEAGUE_FROM_DAY;
+/** Mystery Player's guesses as the league takes them: no limit in the game, 30 at most here. */
+const mysteryBucket = (b) => (Number.isInteger(b) && b > LEAGUE_BUCKET_MAX.mystery ? LEAGUE_BUCKET_MAX.mystery : b);
 
 export function leagueDayIndex(game, edition) {
   const off = LEAGUE_DAY_OFFSET[game];
@@ -54,7 +70,7 @@ export function leagueDayIndex(game, edition) {
 /** Display copy of _league_points. Every played daily is worth 1 to 10. */
 export function leaguePoints(game, bucket, won) {
   const b = Number.isInteger(bucket) ? bucket : 0;
-  if (game === 'footle' || game === 'trail') return won === true && b >= 1 ? Math.max(5, 11 - b) : 1;
+  if (game === 'footle' || game === 'trail' || game === 'mystery') return won === true && b >= 1 ? Math.max(5, 11 - b) : 1;
   if (game === 'daily7') return b <= 0 ? 1 : Math.min(7, b) + 3;
   if (game === 'top10') return Math.max(1, Math.min(10, b));
   return null;
@@ -95,7 +111,9 @@ export async function leagueAccessToken() {
 
 function valid({ game, edition, bucket }) {
   return LEAGUE_GAMES.includes(game) && Number.isInteger(edition) && edition >= 0
-    && Number.isInteger(bucket) && bucket >= 0 && bucket <= LEAGUE_BUCKET_MAX[game];
+    && Number.isInteger(bucket) && bucket >= 0 && bucket <= LEAGUE_BUCKET_MAX[game]
+    // Mystery Player only for a puzzle from 7 Dec 2026 on: the server's start guard, here too.
+    && (game !== 'mystery' || mysteryScoresOn(leagueDayIndex(game, edition)));
 }
 
 const flagKey = (game, edition) => `biq_lr_${game}_${edition}`;
@@ -114,7 +132,8 @@ function writeOutbox(list) {
     else localStorage.setItem(OUTBOX_KEY, JSON.stringify(list.slice(-OUTBOX_MAX)));
   } catch { /* private mode */ }
 }
-export function queueLeagueResult(r) {
+export function queueLeagueResult(r0) {
+  const r = r0 && r0.game === 'mystery' ? { ...r0, bucket: mysteryBucket(r0.bucket) } : r0;
   if (!valid(r)) return;
   const list = readLeagueOutbox().filter((x) => !(x.game === r.game && x.edition === r.edition));
   list.push({ game: r.game, edition: r.edition, bucket: r.bucket, won: r.won !== false });
@@ -139,7 +158,7 @@ const claimed = new Set();
 
 /** Fire-and-forget from the results panel. Resolves true when it was sent (now or before). */
 export async function recordLeagueResult({ game, edition, bucket, won = true }) {
-  const r = { game, edition, bucket, won };
+  const r = { game, edition, bucket: game === 'mystery' ? mysteryBucket(bucket) : bucket, won };
   if (!valid(r)) return false;
   try { if (typeof navigator !== 'undefined' && navigator.webdriver === true) return false; } catch { /* no navigator */ }
   const key = `${game}:${edition}`;
