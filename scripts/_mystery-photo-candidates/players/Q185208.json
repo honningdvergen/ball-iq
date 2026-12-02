@@ -437,7 +437,47 @@
     "600 x 800: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.004,
+     "sharp": 834,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.511,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 255
+    },
+    "face": {
+     "x": 0.2501802444458008,
+     "y": 0.2598114311695099,
+     "w": 0.5107440948486328,
+     "h": 0.3828715980052948,
+     "conf": 0.8630852103233337
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0284,
+     "s": 1,
+     "side": 600,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 59,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 5,
@@ -460,5 +500,15 @@
   },
   "added": 1,
   "at": "2026-12-02T23:00:30.011Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T23:34:31.376Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 1,
+  "clean": 0,
+  "best": "Glen Johnson (goalkeeper).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

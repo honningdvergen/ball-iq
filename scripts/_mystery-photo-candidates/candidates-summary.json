@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T23:32:18.760Z",
+ "generated": "2026-12-02T23:34:47.674Z",
  "data": {
   "ref": "origin/main",
   "commit": "069a35ffd74e750503fa313c7711853cbeb0655e"
@@ -223,8 +223,8 @@
   }
  ],
  "requests": {
-  "lines": 5167,
-  "ok": 5104,
+  "lines": 5218,
+  "ok": 5155,
   "s429": 0,
   "s503": 0,
   "noAnswer": 0
@@ -254,9 +254,9 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 252,
-  "withCleanFrame": 79,
-  "withPassingFrame": 140,
+  "measuredPlayers": 265,
+  "withCleanFrame": 82,
+  "withPassingFrame": 147,
   "noPassingFrame": [
    {
     "id": "Q357984",
@@ -294,6 +294,11 @@
     "candidates": 0
    },
    {
+    "id": "Q228616",
+    "name": "Marta",
+    "candidates": 29
+   },
+   {
     "id": "Q66743376",
     "name": "Ansu Fati",
     "candidates": 1
@@ -322,6 +327,11 @@
     "id": "Q3195361",
     "name": "Kepa Arrizabalaga",
     "candidates": 10
+   },
+   {
+    "id": "Q27694",
+    "name": "Emre Can",
+    "candidates": 4
    },
    {
     "id": "Q28801927",
@@ -357,6 +367,11 @@
     "id": "Q28861547",
     "name": "Raphinha",
     "candidates": 4
+   },
+   {
+    "id": "Q2058682",
+    "name": "Jan Oblak",
+    "candidates": 3
    },
    {
     "id": "Q18924954",
@@ -404,6 +419,11 @@
     "candidates": 4
    },
    {
+    "id": "Q641425",
+    "name": "Fabinho",
+    "candidates": 10
+   },
+   {
     "id": "Q13306",
     "name": "Alexandre Lacazette",
     "candidates": 4
@@ -432,6 +452,11 @@
     "id": "Q483577",
     "name": "Rivaldo",
     "candidates": 0
+   },
+   {
+    "id": "Q483137",
+    "name": "Petr Čech",
+    "candidates": 19
    },
    {
     "id": "Q19518278",
@@ -702,6 +727,11 @@
     "id": "Q44458",
     "name": "Paul Breitner",
     "candidates": 2
+   },
+   {
+    "id": "Q220283",
+    "name": "Rivelino",
+    "candidates": 1
    },
    {
     "id": "Q192749",
@@ -1050,7 +1080,9 @@
    "category": "Arturo Vidal",
    "listed": 127,
    "candidates": 14,
-   "measuredOnMac": 13
+   "measuredOnMac": 13,
+   "cloudPass": 3,
+   "cloudClean": 1
   },
   {
    "id": "Q482947",
@@ -1252,7 +1284,9 @@
    "category": "Marta Vieira da Silva",
    "listed": 4,
    "candidates": 29,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q66743376",
@@ -1358,7 +1392,9 @@
    "category": "Emre Can (footballer)",
    "listed": 28,
    "candidates": 4,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q28801927",
@@ -1380,7 +1416,9 @@
    "category": "Aleksandar Mitrović (footballer)",
    "listed": 32,
    "candidates": 4,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 1,
+   "cloudClean": 1
   },
   {
    "id": "Q1756086",
@@ -1522,7 +1560,9 @@
    "category": "Jan Oblak",
    "listed": 22,
    "candidates": 3,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q18924954",
@@ -1724,7 +1764,9 @@
    "category": "Fábio Henrique Tavares",
    "listed": 30,
    "candidates": 10,
-   "measuredOnMac": 7
+   "measuredOnMac": 7,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q1083432",
@@ -1842,7 +1884,9 @@
    "category": "Ronaldinho Gaúcho",
    "listed": 10,
    "candidates": 11,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 1,
+   "cloudClean": 1
   },
   {
    "id": "Q43729",
@@ -2068,7 +2112,9 @@
    "category": "Robinho",
    "listed": 37,
    "candidates": 9,
-   "measuredOnMac": 8
+   "measuredOnMac": 8,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q124086",
@@ -2126,7 +2172,9 @@
    "category": "David Silva",
    "listed": 65,
    "candidates": 10,
-   "measuredOnMac": 9
+   "measuredOnMac": 9,
+   "cloudPass": 3,
+   "cloudClean": 0
   },
   {
    "id": "Q485697",
@@ -2148,7 +2196,9 @@
    "category": "Petr Čech",
    "listed": 130,
    "candidates": 19,
-   "measuredOnMac": 18
+   "measuredOnMac": 18,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q483417",
@@ -2962,7 +3012,9 @@
    "category": "Glen Johnson (association football player)",
    "listed": 30,
    "candidates": 6,
-   "measuredOnMac": 5
+   "measuredOnMac": 5,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q208025",
@@ -3476,7 +3528,9 @@
    "category": "Javier Zanetti",
    "listed": 46,
    "candidates": 13,
-   "measuredOnMac": 12
+   "measuredOnMac": 12,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q170376",
@@ -3606,7 +3660,9 @@
    "category": "Roberto Rivelino",
    "listed": 9,
    "candidates": 1,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q192749",
