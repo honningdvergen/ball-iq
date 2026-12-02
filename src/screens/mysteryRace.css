@@ -12,6 +12,8 @@
 .mpr .mpr-p { margin: 3px 0 0; }
 .mpr .mpr-rules { margin: 14px 4px 0; }
 .mpr .mpr-wait { min-height: 50vh; }
+/* The failure line's Try again: a hairline pill, the one thing to tap there. */
+.mpr-retry { min-height: 44px; margin-top: 4px; padding: 0 22px; border: 1px solid var(--border2); border-radius: 999px; background: none; font: 700 13.5px/1 var(--font); color: var(--t1); -webkit-text-fill-color: var(--t1); cursor: pointer; -webkit-tap-highlight-color: transparent; }
 
 /* One caption over the chips, in the guess list's label style (.mq-label),
    then the Top 10 in turns chip with the name over the player's best rank
