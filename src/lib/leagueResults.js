@@ -1,4 +1,4 @@
-// Mates' leagues: sending a finished daily to the league table (phase 1, web).
+// Mates' leagues: sending a finished daily to the league table (web and the app).
 //
 // One call, record_league_result(game, edition, bucket, won), by plain fetch so
 // the static islands (/football-wordle/, /transfer-trail/, …) can send it
@@ -21,9 +21,12 @@
 // (biq_league_outbox, last 16) and is sent on join or the next sign-in. The
 // server's time window drops anything stale, so a late flush can never score.
 //
-// ⚠️ NOT ON NATIVE (phase 1). Installed apps carry the web code they were
-// built with; phase 1 ships through Vercel only, and this returns at once in a
-// native shell so a build cut from this code sends nothing until phase 2.
+// THE APP SENDS TOO (phase 2, a34891ff, 29 Oct 2026). Phase 1 returned at once
+// in a native shell; that check is gone from recordLeagueResult,
+// flushLeagueOutbox and the results panel. In the app the token comes from the
+// getter App.jsx registers (the app's session is not in localStorage there).
+// Installed apps carry the code they were built with, so only builds cut after
+// that commit send.
 
 const URL_ = 'https://blcisypmngimqkwxrrdm.supabase.co';
 const KEY_ = (import.meta.env?.VITE_SUPABASE_KEY || '').trim();
