@@ -815,6 +815,9 @@ const CTA_INSET = (() => {
   );
 
   // The leave sheet: the same in both drawings.
+  // Questions answered so far: the one on screen counts once it is answered or
+  // timed out (2 Dec 2026: three answered read "1 right from 2 answered").
+  const doneN = idx + (answered ? 1 : 0);
   const quitSheet = showQuit && (
         <div className="modal-overlay" onClick={() => setShowQuit(false)}>
           <div ref={quitRef} tabIndex={-1} className="modal-box" role="dialog" aria-modal="true" aria-labelledby="quit-title" onClick={e => e.stopPropagation()}>
@@ -824,8 +827,8 @@ const CTA_INSET = (() => {
                 what is actually on the line, one green primary, a quiet exit. */}
             <div className="modal-head">
               <div className="modal-title" id="quit-title">{t("quiz.leave")}</div>
-              <div className="modal-body">{idx > 0
-                ? rich(t("quiz.leaveBody"), { score: <strong>{score}</strong>, n: <strong>{idx}</strong> })
+              <div className="modal-body">{doneN > 0
+                ? rich(t("quiz.leaveBody"), { score: <strong>{score}</strong>, n: <strong>{doneN}</strong> })
                 : t("quiz.leaveLost")}</div>
             </div>
             <div className="modal-btns">
