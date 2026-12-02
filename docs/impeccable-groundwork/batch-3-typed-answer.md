@@ -1,5 +1,7 @@
 # Batch 3: Typed answers in the quiz engine (groundwork for an Impeccable review)
 
+**No ruling needed (Alex, 2 December 2026: "we do not use typed answer quiz like this anymore").** No question in the bank is typed, so no player can reach this screen. The pictures exist only because the capture script swaps one question to typed as test data. Skip it in the review. Whether to delete the dead `TypedInput` path from `QuizEngine.jsx` is HQ's call. The notes below stay as a record.
+
 Source: `src/screens/QuizEngine.jsx` (`TypedInput`, lines 102-177; the phone drawing's use of it, 1423-1436; the verdict, 1440-1455), `src/app.css:868-881` (the input, the suggestions, the Submit button, the "Starts with" note), `src/screens/quizQuestion.css`, `checkTyped` and `getACSuggestions` in `src/App.jsx` (764, 797).
 States script: `lib/batch-3/quiz-engine.mjs` (screen name `quiz-typed`), run by `capture-batch-3.mjs`.
 

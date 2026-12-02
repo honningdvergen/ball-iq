@@ -22,7 +22,7 @@ Nothing here changes the app. Only this folder was added. HQ builds any change l
 | 2 | Top 10 perfect | batch-2-top10.md | 12 | 24 ok |
 | 2 | Draft finish (Season) | batch-2-draft.md | 13 | 26 ok |
 | 3 | True or false after answering | batch-3-true-false.md | 7 | 12 ok, 2 skipped |
-| 3 | Typed answers | batch-3-typed-answer.md | 5 | 10 ok |
+| 3 | Typed answers (not in use: no ruling needed) | batch-3-typed-answer.md | 5 | 10 ok, test data only |
 | 3 | The "Why?" box | batch-3-why-box.md | 5 | 10 ok |
 | 3 | Last question of a round | batch-3-last-question.md | 2 | 4 ok |
 | 3 | Hot Streak | batch-3-hot-streak.md | 15 | 30 ok |
@@ -77,7 +77,7 @@ The harness imports Playwright from the repository's own `node_modules/playwrigh
 - **WebKit here is Playwright's Linux WebKit**, installed into a scratch folder for this session. The Mac has its own WebKit; its run is the one to trust for pixel numbers.
 - **The `dist/` used here was built with `vite build` and a dummy Supabase key,** not the full `npm run build`, which also runs every test and audit. The app code is the same.
 - **Signed-in states are not captured.** The harness signs nobody in. The notes say which states need it and how to fake a session.
-- **Typed answers do not exist in the bank today** (0 typed questions out of 9,397). The typed states swap one question to typed in flight, as test data; nothing on disk changes.
+- **Typed answers are not in use** (Alex, 2 December 2026). The bank has 0 typed questions out of 9,397, so no player can reach that screen. The typed states swap one question to typed in flight, as test data, and need no ruling. Deleting the dead `TypedInput` path is HQ's call.
 - **Some states can only be approached:** the "session expired" banner in sign-in (the heading above it is the wrong one), Apple and Google sign-in errors on the web (the tap leaves the page), and the guest-account upgrade sheet. Each note says so.
 - **Onboarding only shows in an installed app.** The states fake that by making `matchMedia('(display-mode: standalone)')` and `navigator.standalone` true. CSS rules for standalone mode cannot be faked this way.
 - **Mystery Player photos** come from upload.wikimedia.org, which the harness blocks, so the finish always shows the no-photo shirt. The note says how to let photos through.
@@ -95,7 +95,7 @@ These show up in more than one note. Each note has the file:line.
 - **Text not in Inter:** several sign-in buttons, the "?" icon button, "Got it" and the level-up "Let's go" set no font and draw in the browser default.
 - **Contrast under 4.5:** the right-answer tile's white text (3.6 to 4.3; Alex ruled these tiles stay), Trail's green row (4.42), the sign-in terms line (3.08), placeholders (2.62), "tap to skip" (3.68).
 - **Taps under 44:** Footle's "Tell us" link, the typed Submit (43) and suggestion rows (39), several sign-in text links, Hot Streak's "Run it back" (43) and "Back to Home" (37).
-- **Real bugs found on the way**, which are not design calls: Hot Streak never shows its best-score lines (the new best is saved before the finish compares against it), a typed question shows its card two or three times (a shared React key), the easy-question "starts with" note never shows (the difficulty is never passed), and the "already done" toast runs off the screen at 320.
+- **Real bugs found on the way**, which are not design calls: Hot Streak never shows its best-score lines (the new best is saved before the finish compares against it), and the "already done" toast runs off the screen at 320.
 
 ## Noticed in passing, outside these batches
 
