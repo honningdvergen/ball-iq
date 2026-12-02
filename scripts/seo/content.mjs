@@ -408,7 +408,7 @@ export const FOOTLE_PAGE = {
   title: 'Footle: The Free Daily Football Wordle | Ball IQ',
   description:
     "Footle by Ball IQ is the football Wordle — guess the footballer's surname in 6 tries. A new player every day. Free, in your browser, no sign-up.",
-  lede: 'Guess the footballer\'s surname in six tries. A new player every day, free, no account needed.',
+  lede: 'Guess the footballer\'s surname in six tries, free, with a new player every day.',
   how: [
     ["Guess a footballer's surname", "Legends or current stars: type any footballer's surname of the right length and hit enter."],
     ['Read the colours', "Green: right letter, right spot. Yellow: in the name, different spot. Grey: not in the name at all."],

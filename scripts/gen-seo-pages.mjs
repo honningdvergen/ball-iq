@@ -5289,7 +5289,7 @@ function fwExampleHtml() {
 const FOOTLE_CENTRE_CSS = `
   .hero-in{text-align:center}
   .hero .crumbs,.hero .kicker{justify-content:center}
-  .hero-lead{max-width:34em;margin:0 auto;text-wrap:balance}
+  .hero-lead{max-width:none;margin:0 auto}
   .fw-mast{text-align:center}
 `;
 const FW_TODAY_CSS = `
