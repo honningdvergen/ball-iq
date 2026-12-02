@@ -111,7 +111,7 @@ Ball IQ" and give the URL.
 | # | Page | Last updated | Who | Contact shown on the page | Why it fits |
 |---|---|---|---|---|---|
 | 1 | PC Gamer, "Games like Wordle" https://www.pcgamer.com/best-games-like-wordle/ | 6 Jul 2026 | Christopher Livingston | clivingston@pcgamer.com | Each entry is "Wordle, but X"; no footballer game on it; followed links |
-| 2 | Tom's Guide, "Best Wordle alternatives" https://www.tomsguide.com/news/wordle-alternatives | 12 May 2025 | Marc McLaren | marc.mclaren@futurenet.com | Has a football slot (Who Are Ya?) whose link points at a dead address that redirects; followed links |
+| 2 | Tom's Guide, "Best Wordle alternatives" https://www.tomsguide.com/news/wordle-alternatives | 12 May 2025 | Marc McLaren | marc.mclaren@futurenet.com | Has a football slot (Who Are Ya?) whose link points at a dead address that redirects; followed links. **Alex thinks this was emailed on 1 Dec: confirm before sending.** |
 | 3 | Sporting News Brasil, football games roundup | 10 Jun 2026 | Vinícius Perazzini | author page only | A true football daily-games roundup with followed links, but in Portuguese for Brazil |
 
 ### B. Pitch a story (coverage)
