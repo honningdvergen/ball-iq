@@ -152,10 +152,17 @@ export function prunedOn(path) {
   return i >= 0 && DEEP_FROM >= 0 && i >= DEEP_FROM ? PRUNED_DEEP_ON : PRUNED_ON;
 }
 
-/** Mark one built page noindex: replace its robots meta, or add one. */
+/** Mark one built page noindex FOR GOOGLE ONLY (2 Dec 2026). The prune answers Google's
+ *  20 Oct demotion; Bing never demoted us, and Bing's AI Performance report showed Copilot
+ *  citing these very pages (winners lists: ~1,300 of 5,500 citations in Sep-Nov). A
+ *  `googlebot` meta is read by Google exactly like `robots`; Bing, Copilot and the engines
+ *  built on Bing's index ignore it. Same pattern as the /p, /q, /c share pages. Any robots
+ *  meta that says noindex is reset so it cannot override this for everyone. */
 export function noindexHtml(html) {
-  const tag = '<meta name="robots" content="noindex, follow" />';
-  return /<meta name="robots"[^>]*>/.test(html)
-    ? html.replace(/<meta name="robots"[^>]*>/, tag)
-    : html.replace('</head>', `${tag}\n</head>`);
+  const tag = '<meta name="googlebot" content="noindex, follow" />';
+  let out = html.replace(/<meta name="robots" content="[^"]*noindex[^"]*"\s*\/?>\n?/g, '');
+  out = /<meta name="googlebot"[^>]*>/.test(out)
+    ? out.replace(/<meta name="googlebot"[^>]*>/, tag)
+    : out.replace('</head>', `${tag}\n</head>`);
+  return out;
 }

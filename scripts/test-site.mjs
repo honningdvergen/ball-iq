@@ -67,6 +67,7 @@ const canonicalOf = (html) => {
   return tags.map((t) => attr(t, 'href'));
 };
 const robotsOf = (html) => (html.match(/<meta\b[^>]*\bname\s*=\s*"robots"[^>]*>/gi) || []).map((t) => attr(t, 'content') || '');
+const googlebotOf = (html) => (html.match(/<meta\b[^>]*\bname\s*=\s*"googlebot"[^>]*>/gi) || []).map((t) => attr(t, 'content') || '');
 const hreflangHrefs = (html) =>
   (html.match(/<link\b[^>]*\bhreflang\s*=\s*"[^"]*"[^>]*>/gi) || [])
     .filter((t) => /\brel\s*=\s*"alternate"/i.test(t))
@@ -195,8 +196,11 @@ check('Pruned pages are noindex, absent from sitemap and hreflang', (fail) => {
   for (const path of PRUNED) {
     const file = fileOf(path);
     if (!existsSync(file)) { fail(`${path}: pruned (scripts/seo/prune.mjs) but ${rel(file)} was not built`); continue; }
-    const robots = robotsOf(read(file));
-    if (!robots.some((c) => /\bnoindex\b/i.test(c))) fail(`${rel(file)}: pruned page has no robots noindex (robots: ${robots.join(' | ') || 'none'})`);
+    // Google-only noindex since 2 Dec 2026 (scripts/seo/prune.mjs noindexHtml): Bing and Copilot keep these.
+    const html = read(file);
+    const gb = googlebotOf(html), robots = robotsOf(html);
+    if (!gb.some((c) => /\bnoindex\b/i.test(c))) fail(`${rel(file)}: pruned page has no googlebot noindex (googlebot: ${gb.join(' | ') || 'none'})`);
+    if (robots.some((c) => /\bnoindex\b/i.test(c))) fail(`${rel(file)}: pruned page has a robots noindex, which hides it from Bing too (robots: ${robots.join(' | ')})`);
     if (sitemapPaths.has(path)) fail(`sitemap.xml: lists pruned page ${SITE.base}${path}`);
   }
   for (const f of htmlFiles) {
