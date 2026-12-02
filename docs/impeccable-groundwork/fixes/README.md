@@ -174,11 +174,17 @@ Alex, on Hot Streak's header: emoji "looks really bad and not in our design". Th
 - `298a896` The install card, the install banner and the brand lines on Help, Known issues and Privacy: ⚽ becomes the app's own icon, as Settings' About card already has it.
 - `148a6d9` The guest scouting report: 📊 📜 🛡️ ⭐ 🌍 become icons like the other rows. The share card is unchanged.
 
-**Left for a later round:**
-- ⚽ still drawn at 40 to 48px in three more places in `App.jsx`.
-- The face emoji in Profile's league ratings grid.
-- In Multiplayer:
-  - 🔑 in "Join with Code", which is also Title Case
-  - ⚡ after "XP earned"
-  - the podium's medal emoji
-  - two em dashes ("Couldn't create the room", "Good game")
+- `d5a0f0f` Multiplayer results: the podium shows 1, 2, 3 (gold for the winner), not medal emoji; the list shows every place as a number; the finish line reads "You finished 4th" (es "Has quedado 4.º"), not "You finished 4 place".
+- `59d1002` App: the "hit a snag" card, the "Who should we say it's from?" sheet and the rate prompt lose their 40 to 48px ⚽. An alert mark, a share mark in the green well, and the app's own icon.
+- `f9a5ade` Profile, wide window: the league ratings grid draws the same five face icons as the scouting report. Flags stay.
+
+The Multiplayer copy pass (`d82d3c4`) took out 🔑 ⚡ and the two em dashes from the round 4 list, and made "Join with code" sentence case.
+
+**Still emoji, left on purpose or for a ruling:**
+- League flags in the grid and the scouting report: they name a country, so they stay.
+- ballIqCard.js and the share images: the share card is its own design.
+- The 🔍 on the wide scouting report's heading, and "Loving it! 😄" on the rate prompt's button: small, left for Alex's word.
+
+## Round 5: batch 7's bugs and invisible fixes (2 Dec 2026)
+
+Batch 7 (`f66e467`, notes in `batch-7-*.md`) found bugs and invisible problems on Leagues, Stump, Top 10 in turns and the reviews. Round 5 fixes the ones that need no ruling and change nothing at 100%. See the list below once it lands.
