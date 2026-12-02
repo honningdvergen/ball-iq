@@ -204,6 +204,20 @@ export async function measure(page, selectors = {}) {
         cut.push({ text: el.innerText.trim().slice(0, 60), cls: cls(el), box: r(el), scrollW: el.scrollWidth, scrollH: el.scrollHeight, textW: textW ? Math.round(textW * 100) / 100 : undefined });
       }
     }
+    // Spill: a box whose text is taller than the box, while nothing clips it,
+    // so the lines run into whatever sits below (bigger text in a px height).
+    const spill = [];
+    for (const el of document.querySelectorAll('body *')) {
+      if (!visible(el) || el.clientHeight < 4) continue;
+      const hasText = [...el.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim());
+      if (!hasText) continue;
+      const s = getComputedStyle(el);
+      if (s.overflowY !== 'visible' || s.webkitLineClamp !== 'none') continue;
+      if (el.scrollHeight > el.clientHeight + 2) {
+        spill.push({ text: el.innerText.trim().slice(0, 50), cls: cls(el), box: r(el), scrollH: el.scrollHeight });
+        if (spill.length > 20) break;
+      }
+    }
     // Off-screen sideways: anything visible that runs past the right edge.
     const offRight = [];
     for (const el of document.querySelectorAll('body *')) {
@@ -246,7 +260,7 @@ export async function measure(page, selectors = {}) {
     return {
       viewport: { w: innerWidth, h: innerHeight },
       scrollHeight: document.documentElement.scrollHeight,
-      main, cutOff: cut, offRight, smallTaps: small, fontsUsed: fonts, fontSizesUsed: sizes,
+      main, cutOff: cut, spill, offRight, smallTaps: small, fontsUsed: fonts, fontSizesUsed: sizes,
       interLoaded: document.fonts ? [...document.fonts].some((f) => f.family.replace(/["']/g, '') === 'Inter' && f.status === 'loaded') : null,
     };
   }, selectors);
