@@ -570,6 +570,7 @@ export default {
   'ts.mastery': '🎖️ {cat} mastery — {n} in a row',
   'ts.modeFail': '⚠️ Couldn\'t start mode',
   'ts.noClubQs': 'No questions yet for this club',
+  'ts.clubLoadFail': 'The questions did not load. Check your connection and tap the club again.',
   'ts.noCompQs': 'No questions yet for this competition',
   'ts.noDay': 'No questions available for that day',
   'ts.noPack': 'No dedicated pack for that one yet — here\'s a general quiz',

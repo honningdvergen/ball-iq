@@ -2096,6 +2096,7 @@ export default {
   'ts.modeFail': '⚠️ No se ha podido empezar el modo',
   'ts.packDone': 'Te sabes el paquete de {name} de memoria: alguna de estas se repetirá',
   'ts.noClubQs': 'Aún no hay preguntas de este club',
+  'ts.clubLoadFail': 'Las preguntas no se han cargado. Revisa tu conexión y vuelve a tocar el club.',
   'ts.clubFail': '⚠️ No se ha podido empezar el quiz del club',
   'ts.noCompQs': 'Aún no hay preguntas de esta competición',
   'ts.leagueFail': '⚠️ No se ha podido empezar el quiz de la liga',

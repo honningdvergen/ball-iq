@@ -5161,6 +5161,10 @@ function AppInner() {
       if (!pack) return;
       haptic("soft");
       let qs = null;
+      // A download that failed is not an empty pack: offline, or an old app
+      // file, read "No questions yet for this club" for a club with dozens
+      // (found 2 Dec 2026). Each load below records that it failed.
+      let loadFailed = false;
       const qbName = CLUB_PACK_TO_QB[clubKey];
       if (qbName) {
         try {
@@ -5225,16 +5229,17 @@ function AppInner() {
               return { ...q, o: idx.map(i => q.o[i]), a: idx.indexOf(q.a), realCat: q.cat, cat: "ClubQuiz", type: "mcq", _histKey: qbHistKey(q) };
             });
           }
-        } catch {}
+        } catch { loadFailed = true; }
       }
       // Legacy inline fallback, loaded only on this path so its ~20 KB stays
       // off the eager GameRoot chunk (see src/data/legacyClubQuestions.js).
       if (!qs) {
         let legacy = [];
-        try { legacy = (await import("./data/legacyClubQuestions.js")).LEGACY_CLUB_QUESTIONS[clubKey] || []; } catch {}
+        try { legacy = (await import("./data/legacyClubQuestions.js")).LEGACY_CLUB_QUESTIONS[clubKey] || []; } catch { loadFailed = true; }
         qs = shuffle(legacy).slice(0, 10).map(q => ({ ...q, realCat: q.cat, type: "mcq", cat: "ClubQuiz" }));
       }
-      if (!qs.length) { showToast(tl("ts.noClubQs")); return; }
+      // The player stays on the picker, so tapping the club again is the retry.
+      if (!qs.length) { showToast(tl(loadFailed ? "ts.clubLoadFail" : "ts.noClubQs"), loadFailed ? 4200 : undefined); return; }
       setActiveLeague(null);
       setActiveClub(clubKey);
       setMode("classic");
