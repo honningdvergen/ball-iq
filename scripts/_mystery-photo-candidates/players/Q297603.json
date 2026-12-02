@@ -423,7 +423,48 @@
     "653 x 999: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -10,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.041,
+     "sharp": 870,
+     "quality": null,
+     "lum": 124,
+     "faceShare": 0.42,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 70
+    },
+    "face": {
+     "x": 0.36915531754493713,
+     "y": 0.09096818417310715,
+     "w": 0.13962098956108093,
+     "h": 0.09124796837568283,
+     "conf": 0.8264376521110535
+    },
+    "crop": {
+     "x": 0.2855,
+     "y": 0.0165,
+     "s": 0.3324,
+     "side": 217,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 43,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -469,7 +510,19 @@
     "741 x 999: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -514,7 +567,19 @@
     "635 x 985: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -559,9 +624,23 @@
     "443 x 894: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-02T20:16:33.125Z"
+ "at": "2026-12-02T20:16:33.125Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T21:38:34.657Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Nemanja Matić 27 September 2017 cropped.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

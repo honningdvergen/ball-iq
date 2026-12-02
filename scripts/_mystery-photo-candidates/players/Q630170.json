@@ -149,7 +149,45 @@
     "628 x 916: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 11,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.1,
+     "sharp": 768,
+     "quality": null,
+     "lum": 171,
+     "faceShare": 0.603,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 301
+    },
+    "face": {
+     "x": 0.2582327723503113,
+     "y": 0.2118975967168808,
+     "w": 0.6028811931610107,
+     "h": 0.41333407163619995,
+     "conf": 0.841204822063446
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0241,
+     "s": 1,
+     "side": 628,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 4
+   }
   },
   {
    "order": 2,
@@ -193,7 +231,45 @@
     "1747 x 2645: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 23,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.199,
+     "sharp": 3730,
+     "quality": null,
+     "lum": 124,
+     "faceShare": 0.446,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 223
+    },
+    "face": {
+     "x": 0.358646959066391,
+     "y": 0.2029997557401657,
+     "w": 0.445680171251297,
+     "h": 0.2943814992904663,
+     "conf": 0.6979528069496155
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1747,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 62,
+    "rank": 6
+   }
   },
   {
    "order": 3,
@@ -237,7 +313,34 @@
     "700 x 1050: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room above the hair",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 8,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.085,
+     "sharp": 1012,
+     "quality": null,
+     "lum": 80,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 306
+    },
+    "face": {
+     "x": 0.21112564206123352,
+     "y": 0.14352969825267792,
+     "w": 0.611547589302063,
+     "h": 0.40768301486968994,
+     "conf": 0.7465224266052246
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -280,7 +383,45 @@
     "700 x 1050: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 11,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.107,
+     "sharp": 828,
+     "quality": null,
+     "lum": 176,
+     "faceShare": 0.54,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 270
+    },
+    "face": {
+     "x": 0.28264421224594116,
+     "y": 0.15834230184555054,
+     "w": 0.540111243724823,
+     "h": 0.36000752449035645,
+     "conf": 0.7485105395317078
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 700,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 64,
+    "rank": 3
+   }
   },
   {
    "order": 5,
@@ -323,7 +464,47 @@
     "700 x 1050: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 14,
+     "roll": -19,
+     "eyes": 2,
+     "noseOffset": 0.12,
+     "sharp": 376,
+     "quality": null,
+     "lum": 171,
+     "faceShare": 0.421,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.35717058181762695,
+     "y": 0.26544126868247986,
+     "w": 0.18021643161773682,
+     "h": 0.12015604972839355,
+     "conf": 0.9269736409187317
+    },
+    "crop": {
+     "x": 0.211,
+     "y": 0.1675,
+     "s": 0.4291,
+     "side": 300,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 10
+   }
   },
   {
    "order": 6,
@@ -366,7 +547,34 @@
     "1343 x 2440: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.008,
+     "sharp": 114,
+     "quality": null,
+     "lum": 116,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 81
+    },
+    "face": {
+     "x": 0.35066547989845276,
+     "y": 0.09890098124742508,
+     "w": 0.1622215211391449,
+     "h": 0.08933911472558975,
+     "conf": 0.9178517460823059
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 7,
@@ -410,7 +618,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -3,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.035,
+     "sharp": 6573,
+     "quality": null,
+     "lum": 117,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 145
+    },
+    "face": {
+     "x": 0.38539421558380127,
+     "y": 0.14273950457572937,
+     "w": 0.2897716164588928,
+     "h": 0.19320142269134521,
+     "conf": 0.9288479685783386
+    },
+    "crop": {
+     "x": 0.1931,
+     "y": 0,
+     "s": 0.6899,
+     "side": 2300,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 90,
+    "rank": 1
+   }
   },
   {
    "order": 8,
@@ -454,7 +700,34 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.277,
+     "sharp": 1370,
+     "quality": null,
+     "lum": 71,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 77
+    },
+    "face": {
+     "x": 0.40658652782440186,
+     "y": 0.07843243330717087,
+     "w": 0.15498042106628418,
+     "h": 0.10329436510801315,
+     "conf": 0.9199249744415283
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 9,
@@ -497,7 +770,47 @@
     "760 x 1050: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 8,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.081,
+     "sharp": 1074,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 131
+    },
+    "face": {
+     "x": 0.38561996817588806,
+     "y": 0.09779133647680283,
+     "w": 0.2627991735935211,
+     "h": 0.19017359614372253,
+     "conf": 0.8820839524269104
+    },
+    "crop": {
+     "x": 0.1864,
+     "y": 0,
+     "s": 0.6257,
+     "side": 476,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 8
+   }
   },
   {
    "order": 10,
@@ -540,7 +853,45 @@
     "700 x 1050: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 14,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.135,
+     "sharp": 565,
+     "quality": null,
+     "lum": 89,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 101
+    },
+    "face": {
+     "x": 0.3842508792877197,
+     "y": 0.14350289106369019,
+     "w": 0.20217347145080566,
+     "h": 0.13476216793060303,
+     "conf": 0.8691467642784119
+    },
+    "crop": {
+     "x": 0.2205,
+     "y": 0.0336,
+     "s": 0.4814,
+     "side": 337,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 7
+   }
   },
   {
    "order": 11,
@@ -583,7 +934,19 @@
     "1471 x 1050: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 12,
@@ -627,7 +990,34 @@
     "5000 x 3333: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -58,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.685,
+     "sharp": 83,
+     "quality": null,
+     "lum": 101,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 48
+    },
+    "face": {
+     "x": 0.5045614838600159,
+     "y": 0.10650429129600525,
+     "w": 0.09500753879547119,
+     "h": 0.14267772436141968,
+     "conf": 0.7118528485298157
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 13,
@@ -671,7 +1061,34 @@
     "5000 x 3333: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -50,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.554,
+     "sharp": 236,
+     "quality": null,
+     "lum": 124,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 72
+    },
+    "face": {
+     "x": 0.3672160804271698,
+     "y": 0.1717124879360199,
+     "w": 0.1436568796634674,
+     "h": 0.2156902551651001,
+     "conf": 0.8416517376899719
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 14,
@@ -714,7 +1131,34 @@
     "628 x 970: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.219,
+     "sharp": 166,
+     "quality": null,
+     "lum": 135,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 76
+    },
+    "face": {
+     "x": 0.27187490463256836,
+     "y": 0.08736184239387512,
+     "w": 0.15250903367996216,
+     "h": 0.09875860810279846,
+     "conf": 0.8474915623664856
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 15,
@@ -758,7 +1202,47 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.078,
+     "sharp": 636,
+     "quality": null,
+     "lum": 128,
+     "faceShare": 0.42,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.5534899234771729,
+     "y": 0.16680081188678741,
+     "w": 0.10636955499649048,
+     "h": 0.07089552283287048,
+     "conf": 0.8119379281997681
+    },
+    "crop": {
+     "x": 0.47,
+     "y": 0.109,
+     "s": 0.2533,
+     "side": 844,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 9
+   }
   },
   {
    "order": 16,
@@ -802,7 +1286,34 @@
     "5000 x 3333: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -26,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.274,
+     "sharp": 104,
+     "quality": null,
+     "lum": 138,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 43
+    },
+    "face": {
+     "x": 0.4195156991481781,
+     "y": 0.13920044898986816,
+     "w": 0.08555743098258972,
+     "h": 0.1284472644329071,
+     "conf": 0.9210373163223267
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 17,
@@ -846,7 +1357,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 8,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.072,
+     "sharp": 1088,
+     "quality": null,
+     "lum": 129,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 65
+    },
+    "face": {
+     "x": 0.4439268708229065,
+     "y": 0.11672922223806381,
+     "w": 0.1298074722290039,
+     "h": 0.08653820306062698,
+     "conf": 0.8025152087211609
+    },
+    "crop": {
+     "x": 0.3448,
+     "y": 0.0462,
+     "s": 0.3091,
+     "side": 1030,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 2
+   }
   },
   {
    "order": 18,
@@ -890,7 +1439,34 @@
     "5000 x 3333: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -50,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.564,
+     "sharp": 39,
+     "quality": null,
+     "lum": 111,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.505055844783783,
+     "y": 0.11068969964981079,
+     "w": 0.06183534860610962,
+     "h": 0.09281617403030396,
+     "conf": 0.8919195532798767
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 19,
@@ -934,9 +1510,57 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 22,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.197,
+     "sharp": 2990,
+     "quality": null,
+     "lum": 108,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 107
+    },
+    "face": {
+     "x": 0.43480873107910156,
+     "y": 0.12029937654733658,
+     "w": 0.21368557214736938,
+     "h": 0.1424480676651001,
+     "conf": 0.8551053404808044
+    },
+    "crop": {
+     "x": 0.2465,
+     "y": 0.0041,
+     "s": 0.5088,
+     "side": 1696,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 5
+   }
   }
  ],
  "measuredOnMac": 19,
- "at": "2026-12-02T20:17:04.851Z"
+ "at": "2026-12-02T20:17:04.851Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T21:40:28.981Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 19,
+  "pass": 10,
+  "clean": 7,
+  "best": "Leandro Paredes Argentina v Egypt 7 July 2026-186.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

@@ -102,7 +102,19 @@
     "1984 x 2785: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -146,7 +158,34 @@
     "2787 x 1980: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -55,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.685,
+     "sharp": 142,
+     "quality": null,
+     "lum": 101,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.37350714206695557,
+     "y": 0.2223985642194748,
+     "w": 0.11601459980010986,
+     "h": 0.16339440643787384,
+     "conf": 0.657782793045044
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -189,7 +228,34 @@
     "3024 x 4032: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -15,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.142,
+     "sharp": 142,
+     "quality": null,
+     "lum": 171,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 40
+    },
+    "face": {
+     "x": 0.36595314741134644,
+     "y": 0.5161426067352295,
+     "w": 0.07976073026657104,
+     "h": 0.059787869453430176,
+     "conf": 0.7855555415153503
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -233,9 +299,59 @@
     "1398 x 1442: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.094,
+     "sharp": 167,
+     "quality": null,
+     "lum": 87,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.3224555552005768,
+     "y": 0.09190114587545395,
+     "w": 0.1801041066646576,
+     "h": 0.1745503544807434,
+     "conf": 0.8329983353614807
+    },
+    "crop": {
+     "x": 0.1802,
+     "y": 0,
+     "s": 0.4288,
+     "side": 599,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-02T20:16:03.022Z"
+ "at": "2026-12-02T20:16:03.022Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T21:38:28.641Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 0,
+  "best": "Mason Mount - FC Zenit Saint Petersburg v Chelsea F.C. - 2021-12-08.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
