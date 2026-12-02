@@ -5292,6 +5292,37 @@ const FOOTLE_CENTRE_CSS = `
   .hero-lead{max-width:none;margin:0 auto}
   .fw-mast{text-align:center}
 `;
+// Daily-game pages (Footle, Trail, Mystery) only, not the /games hub that also
+// uses FW_TODAY_CSS. Alex, 2 Dec 2026, on the breadcrumb and the "DAILY GAME"
+// label above the board: "does this really add anything? it just pushes the
+// game further down than it should be". Phones already hid both; now every
+// width does. The breadcrumb stays in the page's structured data.
+const DAILY_HERO_CSS = `
+  .hero .crumbs,.hero .kicker{display:none}
+`;
+
+// Footle embedded on another site (dle.games lists it in an iframe, 2 Dec
+// 2026). Alex, on the embed: "the grid is so small here and pushed down so
+// far". Framed, the page shows the game and one credit line only: no site
+// header, title, practice board, articles or footer. The class is set by
+// FW_FRAMED_JS before the first paint; the consent banner (consent.js) is left
+// alone on purpose. Tile caps: what sits around the six rows without the page
+// header and title is about 440px above 700px tall and 390px at or below.
+const FW_FRAMED_JS = `<script>try{if(window.self!==window.top)document.documentElement.classList.add('is-framed')}catch(e){document.documentElement.classList.add('is-framed')}</script>`;
+const FW_FRAMED_CSS = `
+  .fw-credit{display:none}
+  html.is-framed .fd-skip,html.is-framed .fd-head,html.is-framed .fd-foot,
+  html.is-framed main>:not(.fw-today){display:none!important}
+  html.is-framed main{padding-top:6px}
+  html.is-framed .fw-today{padding-top:0;margin-top:0}
+  html.is-framed .fw-mast{display:none}
+  html.is-framed .fw-host{padding:0 8px}
+  html.is-framed .fw-host .wd-grid{--wd-tile-cap:clamp(28px,calc((100dvh - 390px) / 6),64px)}
+  @media (min-height:701px){html.is-framed .fw-host .wd-grid{--wd-tile-cap:clamp(28px,calc((100dvh - 440px) / 6),64px)}}
+  html.is-framed .fw-credit{display:block;text-align:center;margin:6px 0 0;font-size:12px;color:var(--tx3)}
+  html.is-framed .fw-credit a{color:var(--tx2)}
+`;
+
 const FW_TODAY_CSS = `
   /* This page's hero is a masthead, not a pitch: the game is the pitch. On a
      375px phone the shared hero put the board 429px down (measured on the
@@ -5365,8 +5396,10 @@ const FW_TODAY_CSS = `
        five-letter answer ENTER ended 71px below the fold at 375x812 and
        390x844 (review, 12 Oct 2026, measured on the live build; eight-letter
        answers fitted, which is how it was missed). Both numbers include the
-       19px the key-and-clue slot costs (games/footle.css, .wd-slot). */
-    @media (min-height:701px){.fw-host .wd-grid{--wd-tile-cap:clamp(28px,calc((100dvh - 568px) / 6),64px)}}
+       19px the key-and-clue slot costs (games/footle.css, .wd-slot).
+       2 Dec 2026: 568 had drifted, with ENTER 11px below the fold at 393x852
+       in WebKit on a seven-letter day; 584 puts it 5px inside. */
+    @media (min-height:701px){.fw-host .wd-grid{--wd-tile-cap:clamp(28px,calc((100dvh - 584px) / 6),64px)}}
   }
 `;
 
@@ -5686,6 +5719,7 @@ function buildFootlePage(cfg) {
   const bodyHtml = cfg.body.map((p) => `<p>${esc(p)}</p>`).join('\n');
   const html = `${head({ title: cfg.title, description: cfg.description, canonical, ld, extraHead: island.head })}
 <body>
+${FW_FRAMED_JS}
 ${NAV}
 <main id="main">
 ${heroSection({
@@ -5706,12 +5740,15 @@ ${heroSection({
 <style>
 ${FW_CSS}
 ${FW_TODAY_CSS}
+${DAILY_HERO_CSS}
+${FW_FRAMED_CSS}
 ${FOOTLE_CENTRE_CSS}
 </style>
 ${island.styles}\n<section class="sec fw-today" aria-label="Today's Footle">
 <p class="fw-mast" id="footle-masthead" hidden></p>
 <div class="fw-host" id="footle-today"><noscript><p class="fw-ns">Today's Footle needs JavaScript. <a href="${SITE.base}/football-wordle/answer/">Read today's hints</a> instead.</p></noscript></div>
 <p class="fw-toast" id="footle-toast" role="status" aria-live="polite" hidden></p>
+<p class="fw-credit">Footle by <a href="${SITE.base}/football-wordle/" target="_blank" rel="noopener">Ball IQ</a></p>
 </section>
 ${island.script}
 <details class="fw-fold" id="practice-fold">
@@ -5969,6 +6006,7 @@ ${NAV}
 ${heroSection(heroProps)}
 <style>
 ${FW_TODAY_CSS}
+${DAILY_HERO_CSS}
 ${DAILY_ISLAND_CSS}
 </style>
 ${island.styles}\n<section class="sec fw-today" id="today" aria-label="Today's ${esc(cfg.game)}">

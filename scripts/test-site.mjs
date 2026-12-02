@@ -218,6 +218,20 @@ check('Pruned pages are noindex, absent from sitemap and hreflang', (fail) => {
   }
 });
 
+// ── 5b. Footle embedded on other sites (dle.games, 2 Dec 2026) ───────────────
+// Framed, the page must show the game alone: the flag script runs before the
+// site header, and the styles that hide everything but .fw-today are present.
+check('/football-wordle/ has the framed mode for embeds', (fail) => {
+  const f = resolve(DIST, 'football-wordle/index.html');
+  const html = read(f);
+  const flag = html.indexOf("classList.add('is-framed')");
+  const nav = html.indexOf('class="fd-head"');
+  if (flag < 0) fail(`${rel(f)}: no is-framed flag script`);
+  else if (nav >= 0 && flag > nav) fail(`${rel(f)}: the is-framed flag runs after the site header (it would flash)`);
+  if (!html.includes('html.is-framed main>:not(.fw-today)')) fail(`${rel(f)}: framed styles missing`);
+  if (!html.includes('class="fw-credit"')) fail(`${rel(f)}: no "Footle by Ball IQ" credit line`);
+});
+
 // ── 6. /questions/ pages: redirected, not built ─────────────────────────────
 check('/questions/* redirects exist in vercel.json and no /questions/ page is built', (fail) => {
   const redirects = vercel.redirects || [];
