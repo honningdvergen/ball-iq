@@ -332,6 +332,9 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // rules, and the old golden rewritten by them equals the new render byte for byte: the Hot Streak
 // finish's 88px number gains the class "lt-display" beside "numeric"; the Ball IQ card's number
 // (86 or 92px) and its 72px "?" gain class="lt-display"; History's title gains "lt-title".
+// INTENDED CHANGE, 2 Dec 2026 (Larger Text: the Ball IQ card keeps its size). Nineteen entries,
+// every one that draws the card, and only those: the card's outer div gains class="lt-display".
+// The old golden rewritten by that one rule equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

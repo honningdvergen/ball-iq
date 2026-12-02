@@ -91,8 +91,12 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
   const playedRatings = card.ratings.filter(r => r.answered >= MIN_RATED_ANSWERS).map(r => r.rating);
   const best = played && playedRatings.length ? Math.max(...playedRatings) : null;
 
+  // lt-display: under the phone's larger text the card keeps its size, as a
+  // picture of a card would (app.css, LARGER TEXT: TWO TIERS). It is drawn to
+  // match the share image pixel for pixel, and at 120% its seven-letter area
+  // labels ended in "..." on a 375 phone.
   return (
-    <div style={{
+    <div className="lt-display" style={{
       position: "relative", overflow: "hidden",
       background: k(pal.bg, kitGround), border: k(`1.5px solid ${tint(pal.accent, 0.33)}`, 0),
       borderRadius: k(22, 24), padding: k("22px 20px 18px", "var(--bq-pad, 20px)"),
