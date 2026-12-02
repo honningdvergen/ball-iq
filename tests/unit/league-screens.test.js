@@ -290,7 +290,8 @@ describe('the league table', () => {
 
   it('the table: place, name, Today and points; a 0 is "none recorded yet" and only the numbers are tabular', () => {
     const html = renderToStaticMarkup(h(LeagueTableView, { data: table(false), nextUp: [] }));
-    expect(html).toContain('<div class="lg-lab" role="row"><span role="columnheader"></span><span role="columnheader"></span><span role="columnheader">Today</span><span role="columnheader">Points</span></div>');
+    // The first two headers carry screen-reader-only names (2 Dec 2026); nothing shows.
+    expect(html).toContain('<div class="lg-lab" role="row"><span role="columnheader"><span class="sr-only">Position</span></span><span role="columnheader"><span class="sr-only">Player</span></span><span role="columnheader">Today</span><span role="columnheader">Points</span></div>');
     // Friday's figures: Alex 9, Lee (joined Wednesday) none yet.
     expect(html).toContain('<div class="lg-r" role="row"><span class="lg-pl" role="cell">1</span><span class="lg-nm" role="cell">Alex</span><span class="lg-td" role="cell">+9</span><span class="lg-pt is-first" role="cell">41</span></div>');
     expect(html).toContain('<span class="lg-nm" role="cell">Lee</span><span class="lg-td is-z" role="cell">0</span>');

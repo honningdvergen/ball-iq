@@ -575,8 +575,9 @@ function LeaguePitchPage({ meta, rows, card, play, onPlay, days, last, alone, on
       ) : (
         <div className={`lg-tb${showToday ? "" : " no-today"}`} role="table" aria-label={t(final ? "lg.ariaFinal" : "lg.ariaWeek", { name: meta.name })}>
           <div className="lg-lab" role="row">
-            <span role="columnheader" />
-            <span role="columnheader" />
+            {/* Read by screen readers only (2 Dec 2026): the two columns had no name. */}
+            <span role="columnheader"><span className="sr-only">{t("mp.position")}</span></span>
+            <span role="columnheader"><span className="sr-only">{t("pf.player")}</span></span>
             {showToday && <span role="columnheader">{t("lg.today")}</span>}
             <span role="columnheader">{t(final ? "lg.finalPts" : "lg.points")}</span>
           </div>
