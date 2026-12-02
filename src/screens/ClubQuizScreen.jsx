@@ -8,7 +8,6 @@
 // round badge, as on the Quiz screen (DESIGN.md: it never colours a button).
 import { findClubs } from "../lib/clubSearch.js";
 import { prefetchQuestions } from "../questions-loader.js";
-import { useModalA11y } from "../useModalA11y.js";
 import React, { useRef } from "react";
 import BackArrow from "../components/BackArrow.jsx";
 import { ChevronDown, ChevronRight, ChevronUp, Search, X } from "lucide-react";
@@ -28,7 +27,6 @@ const tightDisc = (letters) => letters.length > 3 || /[WM]/.test(letters);
 // cq.sec.<key> (CLUB_LEAGUE_SECTIONS: countries); club names stay as they are.
 export function ClubQuizScreen({ onStart, onBack }) {
   const t = useT();
-  const [showProModal, setShowProModal] = React.useState(false);
   // Each league collapses to a short preview. The Premier League alone filled
   // more than a screen, so La Liga sat below the fold with nothing to suggest it
   // existed — someone looking for Barcelona had no reason to believe scrolling
@@ -64,8 +62,6 @@ export function ClubQuizScreen({ onStart, onBack }) {
     prefetchQuestions();
   }, []);
   // Sprint #68 JJ4: ESC + focus-trap on the upsell modal.
-  const proModalRef = useRef(null);
-  useModalA11y({ isOpen: showProModal, onClose: () => setShowProModal(false), ref: proModalRef });
   // One club: its badge, its name (a long one wraps: .qz-chip, quiz.css), the way in.
   const clubRow = (key, pack) => (
     <button key={key} type="button" className="qz-row qz-chip" onClick={() => { haptic("select"); onStart(key); }}>
@@ -162,16 +158,6 @@ export function ClubQuizScreen({ onStart, onBack }) {
         <p className="cq-missing-h">{t("cq.missing")}</p>
         <p className="cq-missing-p">{t("cq.missingSub")}</p>
       </div>
-      {showProModal && (
-        <div style={{position:"fixed",top:0,right:0,bottom:0,left:0,inset:0,background:"rgba(0,0,0,0.75)",zIndex:999,display:"flex",alignItems:"flex-end"}} onClick={() => setShowProModal(false)}>
-          <div ref={proModalRef} tabIndex={-1} role="dialog" aria-modal="true" aria-label={t("cq.soonAria")} style={{width:"100%",maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderRadius:"20px 20px 0 0",padding:"28px 24px calc(48px + env(safe-area-inset-bottom, 34px))"}} onClick={e => e.stopPropagation()}>
-            <div style={{fontSize:36,textAlign:"center",marginBottom:12}}>🏟️</div>
-            <div style={{fontSize:22,fontWeight:900,textAlign:"center",marginBottom:8}}>{t("cq.soon")}</div>
-            <div style={{fontSize:14,color:"var(--t2)",textAlign:"center",lineHeight:1.7,marginBottom:24}}>{t("cq.soonSub")}</div>
-            <button className="btn btn-p" onClick={() => setShowProModal(false)}>{t("cq.gotIt")}</button>
-          </div>
-        </div>
-      )}
     </div>
   );
 }

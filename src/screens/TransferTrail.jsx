@@ -320,13 +320,13 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
     const picture = (
       <ol className="rc-clubs">
         {career.map((club, i) => {
-          const col = clubColour(club, CLUB_PACK_COLOURS);
-          const paint = col ? crestPaint(col) : null;
           const got = won && i === clubsUsed - 1;
           const off = won && i >= clubsUsed;
           return (
             <li key={i} className={got ? "is-got" : off ? "is-off" : undefined}>
-              <i aria-hidden="true" style={paint ? { background: paint.bg, color: paint.ink, WebkitTextFillColor: paint.ink } : undefined}>{clubAbbr(club, CLUB_PACK_ABBR)}</i>
+              {/* One style for every tag on the card (2 Dec 2026): only the clubs
+                  with a colour pack were painted, so Arsenal was red among greys. */}
+              <i aria-hidden="true">{clubAbbr(club, CLUB_PACK_ABBR)}</i>
               <b>{club}</b>
               {/* A second spell and a loan are said on the card as on the ladder
                   (the ladder's note on return spells says why they must be). */}
@@ -348,7 +348,8 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
       // picture (the XP has the place under the verdict); after a loss the
       // name is the headline and "Out of guesses" stays under it.
       sub: won ? null : t("rc.footleLost"),
-      note: won ? `${t("trail.itWas")} ${name}` : null,
+      // The answer named large, as on Footle and Mystery (2 Dec 2026).
+      note: won ? <span className="rc-answer"><span className="rc-answer-l">{t("rc.answer")}</span><span className="rc-answer-n">{name}</span></span> : null,
       pinSub: true,
       // "3/4" here counts clubs, and fewer is better: on a button it would
       // read as three quarters of something. The button says "Share my

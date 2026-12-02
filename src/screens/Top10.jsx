@@ -479,7 +479,7 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
     picture: (
       <>
         <p className="rc-q">{list.title}</p>
-        <ol className="rc-ten" aria-label={t("top10.theTen")}>
+        <ol className={`rc-ten${g.perfect ? " is-perfect" : ""}`} aria-label={t("top10.theTen")}>
           {list.slots.map((s, i) => (
             <li key={s.key} className={g.found[i] ? undefined : "is-miss"}>
               <i>{i + 1}</i>

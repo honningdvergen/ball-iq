@@ -18,6 +18,13 @@
 //     lucide's CircleAlert at 24, stroke 2.2 (drawn here, as every icon in these tests, without its inner
 //     shapes). The old golden rewritten by that one swap equals the
 //     new render byte for byte.
+//     INTENDED CHANGE, 2 Dec 2026 (the won finishes, design session batch 2; Alex: "yes build them
+//     all"). Twelve entries were replaced, and only those, each proven to equal the old entry with
+//     these rules applied: a won Footle's and Trail's "The answer was X" / "It was X" note became
+//     the block <span class="rc-answer"><span class="rc-answer-l">The answer</span><span
+//     class="rc-answer-n">X</span></span>; every <i> tag inside <ol class="rc-clubs"> lost its
+//     club-paint style attribute; a perfect Top 10's <ol class="rc-ten"> gained " is-perfect".
+//     The file was rewritten after proving it re-serialises byte for byte.
 //     INTENDED CHANGE, 30 Nov 2026, evening (the quiz engine's phone header is the shared one;
 //     app-pass/header/, every part approved). Each part was replaced in its own commit, and only
 //     its entries, by one script: it first proved it re-serialises the old file byte for byte,
@@ -512,7 +519,8 @@ describe('Spanish (biq_lang=es)', () => {
     const won = unq(now['footle: won in 3']);
     expect(won).toContain('>Brillante<');
     // The result card (22 Nov 2026): the answer under the verdict, the count as the score.
-    expect(won).toContain('>La respuesta era Brad Friedel<');
+    // 2 Dec 2026: "La respuesta" as a label over the name (design batch 2).
+    expect(won).toContain('>La respuesta</span><span class="rc-answer-n">Brad Friedel<');
     expect(won).toContain('<b>3</b><span>/6</span>');
     expect(won).toContain('>El reto de hoy<');
     // 24 Nov 2026: the header's "Next" box is gone; the finish says when the next
@@ -557,7 +565,7 @@ describe('Spanish (biq_lang=es)', () => {
     expect(unq(now['trail: one wrong guess'])).toContain('>↩ vuelve<');
     const won = unq(now['trail: won on the first two clubs']);
     // The result card (23 Nov 2026): the club it took as the score, a win word, the name under it.
-    for (const s of ['> · Resuelto<', '>Era Xabi Alonso<', '<b>2</b><span>/6</span>', '>¡Por la escuadra!<']) expect(won).toContain(s);
+    for (const s of ['> · Resuelto<', '>La respuesta</span><span class="rc-answer-n">Xabi Alonso<', '<b>2</b><span>/6</span>', '>¡Por la escuadra!<']) expect(won).toContain(s);
     expect(unq(now['trail: lost'])).toContain('>Sin intentos<');
     expect(unq(now['trail: archive, lost'])).toContain('>Sin intentos<');
     // The static page's H1 and lead say it; the masthead is the number alone (declutter, 26 Oct 2026).

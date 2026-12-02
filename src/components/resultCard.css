@@ -7,7 +7,9 @@
 .rc{position:relative;padding:20px 22px 22px;border-radius:26px;color:#fff;-webkit-text-fill-color:#fff;background:repeating-linear-gradient(90deg,#092B1B 0 46px,#0B3421 46px 92px);box-shadow:0 22px 44px -24px rgba(0,0,0,0.95),inset 0 0 0 1px rgba(255,255,255,0.08);text-align:left;animation:rc-in .42s cubic-bezier(0.22,1,0.36,1) both;}
 @keyframes rc-in{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
 .rc-eye{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;line-height:1.2;font-weight:700;color:rgba(255,255,255,0.72);-webkit-text-fill-color:rgba(255,255,255,0.72);}
-.rc-eye span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+/* Names are never cut (2 Dec 2026, design batch 3): "Borussia Mönchengladbach" and
+   "Champions League" ended in "…" at 320. The name wraps; the site name keeps its place. */
+.rc-eye span:first-child{min-width:0;overflow-wrap:anywhere;text-wrap:balance;}
 .rc-site{flex:none;font-weight:800;color:rgba(255,255,255,0.92);-webkit-text-fill-color:rgba(255,255,255,0.92);}
 .rc-hero{display:flex;align-items:center;gap:16px;margin-top:20px;min-height:72px;}
 .rc-num{flex:none;display:flex;align-items:baseline;font-variant-numeric:tabular-nums;}
@@ -87,7 +89,7 @@
 .rc-kicks.is-many{gap:4px;}
 .rc-kicks.is-many .rc-k{flex:1 1 0;width:auto;max-width:24px;}
 .rc-kicks.is-many .rc-k i{width:100%;height:auto;aspect-ratio:1;}
-.rc-badge{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:18px;margin-right:7px;padding:0 4px;box-sizing:border-box;border-radius:5px;font-size:9px;line-height:1;font-weight:900;letter-spacing:0.02em;vertical-align:1px;}
+.rc-badge{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:18px;margin-right:7px;padding:0 4px;box-sizing:border-box;border-radius:5px;font-size:12px;line-height:1;font-weight:900;letter-spacing:0.02em;vertical-align:1px;height:20px;}/* 12, not 9: nothing under 12 (design batch 3, 2 Dec 2026) */
 /* TWO MORE PICTURES FOR THE CARD (25 Nov 2026): Transfer Trail's clubs and Top
    10's ten. Alex, shown both finishes in the layout Footle has: "Yes, both".
    They live here and not in a game's own stylesheet because Transfer Trail has
@@ -134,3 +136,16 @@
 /* The smallest phones (320 wide): a step down, so "Got him here" and a
    three-figure number still sit beside most names on one line. */
 @media (max-width: 359px){.rc-clubs li{gap:9px;padding-right:10px;}.rc-clubs li b{font-size:15px;}.rc-clubs li em{font-size:11.5px;}.rc-ten li b{font-size:13.5px;}.rc-ten li em{font-size:11.5px;}.rc-q{font-size:14px;}}
+
+/* ── THE WON FINISHES, 2 DEC 2026 (design session batch 2; Alex: "yes build them all").
+   The answer gets its moment on Footle and Transfer Trail: a small label over the
+   name, the name large and white, as Mystery Player already shows it. */
+.rc-answer{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;}
+.rc-answer-l{font-size:12px;line-height:16px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--t2,#E8EAF0);-webkit-text-fill-color:var(--t2,#E8EAF0);}
+.rc-answer-n{font-size:22px;line-height:26px;font-weight:800;letter-spacing:-0.01em;color:#fff;-webkit-text-fill-color:#fff;text-wrap:balance;overflow-wrap:anywhere;}
+/* Transfer Trail: one style for every club tag; dark on the lime "Got him here" row. */
+.rc-clubs li i{background:rgba(255,255,255,0.08);color:#C9CCD6;-webkit-text-fill-color:#C9CCD6;}
+.rc-clubs li.is-got i{background:rgba(0,0,0,0.18);color:#0B1A05;-webkit-text-fill-color:#0B1A05;}
+/* Top 10 perfect: the rank numbers calm, so the 10/10 is the loud thing. A list
+   with misses keeps lime for found and grey for missed: there the colour says which. */
+.rc-ten.is-perfect li i{background:rgba(255,255,255,0.10);color:#E8EAF0;-webkit-text-fill-color:#E8EAF0;}

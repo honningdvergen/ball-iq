@@ -93,17 +93,16 @@ describe('Transfer Trail: the career is on the card', () => {
     expect(rows[1]).toMatch(/^><i aria-hidden="true"[^>]*>[A-Z]{2,4}<\/i><b>Bordeaux<\/b><\/li>$/);
     expect(rows[2]).toMatch(/^ class="is-got"><i aria-hidden="true"[^>]*>JUV<\/i><b>Juventus<\/b><em>Got him here<\/em><\/li>$/);
     expect(rows[3]).toMatch(/^ class="is-off"><i aria-hidden="true"[^>]*>RMA<\/i><b>Real Madrid<\/b><em>Not needed<\/em><\/li>/);
-    // the badge is the app's own: the club's paint from lib/clubColour.js, as on the ladder
-    expect(rows[2]).toMatch(/style="background:#[0-9A-Fa-f]{3,6};color:#[0-9A-Fa-f]{3,6};-webkit-text-fill-color:#[0-9A-Fa-f]{3,6}"/);
-    const src = read('src/screens/TransferTrail.jsx');
-    expect(src).toContain('const col = clubColour(club, CLUB_PACK_COLOURS);');
-    expect(src).toContain('const paint = col ? crestPaint(col) : null;');
-    expect(src).toContain('{clubAbbr(club, CLUB_PACK_ABBR)}');
+    // 2 Dec 2026 (design batch 2): one style for every tag on the card, set in resultCard.css;
+    // the club paint made Arsenal red among greys. The ladder while playing keeps its paint.
+    for (const r of rows) expect(r).not.toMatch(/<i aria-hidden="true" style=/);
+    expect(read('src/components/resultCard.css')).toContain('.rc-clubs li.is-got i{background:rgba(0,0,0,0.18);color:#0B1A05;');
+    expect(read('src/screens/TransferTrail.jsx')).toContain('{clubAbbr(club, CLUB_PACK_ABBR)}');
   });
   it('then "It was <Player>" as one quiet line, and ONE quiet Share button that says "Share my result"', () => {
     trailDay(NOW, WON_ON_3);
     const html = trail();
-    expect(html).toMatch(/<\/ol><\/div><p class="rc-note">It was Zinedine Zidane<\/p><button type="button" class="rc-act"><svg[^>]*class="lucide lucide-share"[^>]*>.*?<\/svg>Share my result<\/button><\/section>/);
+    expect(html).toMatch(/<\/ol><\/div><p class="rc-note"><span class="rc-answer"><span class="rc-answer-l">The answer<\/span><span class="rc-answer-n">Zinedine Zidane<\/span><\/span><\/p><button type="button" class="rc-act"><svg[^>]*class="lucide lucide-share"[^>]*>.*?<\/svg>Share my result<\/button><\/section>/);
     // "3/4" counts clubs and fewer is better: it is not printed on the button
     expect(html).not.toContain('Share my 3/4');
     expect(read('src/screens/TransferTrail.jsx')).toContain('plainShare: true,');
@@ -183,7 +182,7 @@ describe('Transfer Trail: the career is on the card', () => {
     const html = trail({ date: YESTERDAY });
     expect(html).not.toContain('rc-xp');
     expect(html).toContain('<div class="rc-hero"><div class="rc-num"><b>3</b><span>/4</span></div>');   // no XP, so the hero is not footed
-    expect(html).toContain('It was Zinedine Zidane');
+    expect(html).toContain('<span class="rc-answer-n">Zinedine Zidane</span>');
     expect(text(html)).toContain('An old puzzle');
     expect(html).not.toContain('dd-list');
   });
