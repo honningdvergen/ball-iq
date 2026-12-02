@@ -56,7 +56,9 @@ try {
   const n = getFootleNumber();
   if (m && n > 0) {
     const day = new Date().toLocaleDateString(fmtLocaleEnglish(), { weekday: 'long', day: 'numeric', month: 'long' }); // an English page
-    m.innerHTML = `<b>Footle No. ${n}</b> · ${day} · a new name at midnight, the same for everyone`;
+    // The board's own header already says "Footle No. N" right under this line,
+    // so the number is not printed twice (Alex, 2 Dec 2026).
+    m.innerHTML = `<b>${day}</b> · a new player at midnight, the same for everyone`;
     m.hidden = false;
   }
 } catch {}

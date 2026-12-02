@@ -404,15 +404,15 @@ export const LISTICLES = [
 // reads ?game=footle at /play).
 export const FOOTLE_PAGE = {
   slug: 'football-wordle',
-  h1: 'Footle — the Football Wordle',
-  title: 'Footle — The Free Daily Football Wordle | Ball IQ',
+  h1: 'Footle: the Football Wordle',
+  title: 'Footle: The Free Daily Football Wordle | Ball IQ',
   description:
     "Footle by Ball IQ is the football Wordle — guess the footballer's surname in 6 tries. A new player every day. Free, in your browser, no sign-up.",
-  lede: 'Guess the footballer in 6 tries. New player every day — free, no sign-up.',
+  lede: 'Guess the footballer\'s surname in six tries. A new player every day, free, no account needed.',
   how: [
-    ["Guess a footballer's surname", "Legends or current stars — type any footballer's surname of the right length and hit enter."],
+    ["Guess a footballer's surname", "Legends or current stars: type any footballer's surname of the right length and hit enter."],
     ['Read the colours', "Green: right letter, right spot. Yellow: in the name, different spot. Grey: not in the name at all."],
-    ['Solve it in six', "Surnames vary in length — the grid shows how many letters today's player has. You get six guesses."],
+    ['Solve it in six', "Surnames vary in length, and the grid shows how many letters today's player has. You get six guesses."],
     ['Come back tomorrow', 'One Footle per day, the same player for everyone. Share your emoji grid and protect your streak.'],
   ],
   body: [
