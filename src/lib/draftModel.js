@@ -51,13 +51,14 @@ export const shortSeason = (season) => season.slice(2);
 // season at "20th") does not fit the list at 320 wide in English or Spanish:
 // 144 of room in English, 140 in Spanish, beside "38 played" (measured in
 // WebKit, 2 Dec 2026). One name per club in every season, never one that could
-// be another club in the data, and only a name the app already prints for that
-// club: the club quiz's checked list (lib/clubCard.js CLUB_SHORT_NAMES; the
-// test holds the two together), the club quiz's own pack names
-// (data/clubPacks.js), or the question bank's and Transfer Trail's. A club with
-// no such name prints whole and its line may take two lines: Wigan Athletic,
-// Crystal Palace, Southampton, Bournemouth. "Stoke" is the approved drawing's,
-// though "Stoke City" fits. A screen reader is given the full club and season.
+// be another club in the data: the club quiz's checked list where it has the
+// club (lib/clubCard.js CLUB_SHORT_NAMES; the test holds the two together),
+// otherwise the name Sky Sports prints for the club in its match report titles
+// ("Man Utd 0 - 1 Man City", "Bradford 0-3 Huddersfield"; read 2 Dec 2026).
+// Crystal Palace (the approved drawing prints it whole), Southampton and
+// Bournemouth have no such name and print whole: at the foot of the table at
+// 320 their line takes two lines. "Stoke" is the approved drawing's, though
+// "Stoke City" fits. A screen reader is given the full club and season.
 export const DRAFT_SHORT_CLUBS = {
   'Wolverhampton Wanderers': 'Wolves',
   'Brighton & Hove Albion': 'Brighton',
@@ -83,6 +84,7 @@ export const DRAFT_SHORT_CLUBS = {
   'Leeds United': 'Leeds',
   'Norwich City': 'Norwich',
   'Bradford City': 'Bradford',
+  'Wigan Athletic': 'Wigan',
   'Stoke City': 'Stoke',
 };
 export const shortClub = (club) => DRAFT_SHORT_CLUBS[club] || club;
