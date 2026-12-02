@@ -24,8 +24,7 @@
 //                           candidate's thumbnail, at the standard width the
 //                           cloud recorded, never the original file; a file
 //                           too small to have one is left out and counted
-//                           (IMPORT_PAUSE= ms between pictures, 3000). Sent
-//                           with IMPORT_USER_AGENT, which names us and a URL
+//                           (IMPORT_PAUSE= ms between pictures, 3000)
 //     choose                the best picture per player, the crops, sheets and
 //                           lists in <outdir> (OUT=, default <workdir>/../review-set-3)
 //     report                the numbers, again, from the saved state
@@ -80,15 +79,13 @@ const SHOWN = join(AUDIT, '2026-11-26/mystery/review-set');
 const CHOICES = join(AUDIT, '2026-12-01/photo-decisions-d/decisions2');
 const PASS2_STATE = join(AUDIT, '2026-11-26/mystery/photo-work-2/state.json');
 
-// ⚠️ Nothing sent to an outside service may name the project or anyone in it.
+// Every phase (2 Dec 2026, asked for by Ball IQ HQ for the owner): an
+// identifying User-Agent with a contact URL, the same as the cloud candidate
+// list, as Wikimedia's rules ask (a compliant one is allowed 200 requests a
+// minute, an unidentified client 10). It names no person and no email.
 // Refused? Stop and say so. Never swap it for another.
-const USER_AGENT = 'player-photo-research/1.0';
-// "import" (2 Dec 2026, asked for by Ball IQ HQ for the owner): an identifying
-// User-Agent with a contact URL and no person's name or email, as Wikimedia's
-// rules ask (a compliant one is allowed 200 requests a minute, an
-// unidentified client 10). The other phases keep the one above.
-const IMPORT_USER_AGENT = 'BallIQ-photo-candidates/1.0 (+https://balliq.app)';
-const UA = PHASE === 'import' ? IMPORT_USER_AGENT : USER_AGENT;
+const USER_AGENT = 'BallIQ-photo-candidates/1.0 (+https://balliq.app)';
+const UA = USER_AGENT;
 // Goes up when a rule changes: a player searched under older rules is searched
 // again. The pictures he still has as candidates keep their measures.
 // 2: someone else in a file name or description (mystery-photo-people.mjs).
