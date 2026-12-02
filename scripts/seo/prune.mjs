@@ -141,6 +141,17 @@ export const PRUNED = new Set([
   '/club-nicknames/', '/football-quotes/', '/fun-facts/', '/xi/',
 ]);
 
+// The day a pruned page became noindex: the date its line in sitemap-moved.xml
+// carries, so Google sees a change newer than its last crawl. Section 4 (the
+// 28 Nov deep cut) starts at '/quiz/ajax/'; everything before it is 26 Oct.
+// A Set keeps insertion order, so keep new deep-cut lines after that entry.
+const PRUNED_ORDER = [...PRUNED];
+const DEEP_FROM = PRUNED_ORDER.indexOf('/quiz/ajax/');
+export function prunedOn(path) {
+  const i = PRUNED_ORDER.indexOf(path);
+  return i >= 0 && DEEP_FROM >= 0 && i >= DEEP_FROM ? PRUNED_DEEP_ON : PRUNED_ON;
+}
+
 /** Mark one built page noindex: replace its robots meta, or add one. */
 export function noindexHtml(html) {
   const tag = '<meta name="robots" content="noindex, follow" />';

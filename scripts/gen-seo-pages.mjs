@@ -137,7 +137,7 @@ import { STUDY, studyStats } from './seo/study.mjs';
 import { NATIONS } from './seo/nations.mjs';
 import { LEAGUES } from './seo/leagues.mjs';
 import { competitionFor } from './seo/club-competition.mjs';
-import { PRUNED, noindexHtml } from './seo/prune.mjs';
+import { PRUNED, noindexHtml, prunedOn } from './seo/prune.mjs';
 import { lastmodFor, lastmodForHtml, contentKeyOf, flushLastmodStore, niceDate } from './seo/lastmod.mjs';
 // Footle answer schedule + the real grading function, for the playable practice
 // board on /football-wordle/. Importing the GAME's own module is deliberate:
@@ -6499,10 +6499,14 @@ async function main() {
     // made them noindex, so nothing has asked Google to come back and read
     // the noindex. Listed here until Google has seen it; same end date.
     const moved = [
-      ...MOVED_QUESTION_SLUGS.map((s) => `/questions/${s}-quiz-questions-and-answers/`),
-      ...PRUNED,
-    ].map((path) =>
-      `  <url>\n    <loc>${SITE.base}${path}</loc>\n    <lastmod>2026-10-26</lastmod>\n  </url>`).join('\n');
+      ...MOVED_QUESTION_SLUGS.map((s) => [`/questions/${s}-quiz-questions-and-answers/`, '2026-10-26']),
+      // ⚠️ EACH PRUNED PAGE CARRIES THE DAY IT WAS PRUNED (2 Dec 2026). Every
+      // line said 26 Oct, so the 176 pages of the 28 Nov deep cut told Google
+      // nothing had changed since October. URL inspection on 2 Dec: of 32
+      // pruned pages Google knows, 26 were still "Submitted and indexed".
+      ...[...PRUNED].map((path) => [path, prunedOn(path)]),
+    ].map(([path, lastmod]) =>
+      `  <url>\n    <loc>${SITE.base}${path}</loc>\n    <lastmod>${lastmod}</lastmod>\n  </url>`).join('\n');
     writeFileSync(resolve(DIST, 'sitemap-moved.xml'),
       `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${moved}\n</urlset>\n`, 'utf8');
   }
