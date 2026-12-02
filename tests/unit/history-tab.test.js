@@ -428,7 +428,7 @@ describe('what a phone shows', () => {
     const yday = rowOf(swept, 'Yesterday Oct 19');
     expect((yday.match(/<button type="button" class="hs-play is-bare"/g) || []).length).toBe(4);
     expect(yday).not.toContain('class="hs-play"');
-    for (const s of ['aria-label="Play Yesterday&#x27;s Footle"', 'aria-label="Catch up — play yesterday&#x27;s Daily 7"', 'aria-label="Play Yesterday&#x27;s Transfer Trail"', 'aria-label="Play Yesterday&#x27;s Top 10"']) expect(yday, s).toContain(s);
+    for (const s of ['aria-label="Play Yesterday&#x27;s Footle"', 'aria-label="Play yesterday&#x27;s Daily 7"', 'aria-label="Play Yesterday&#x27;s Transfer Trail"', 'aria-label="Play Yesterday&#x27;s Top 10"']) expect(yday, s).toContain(s);
     // Not Mystery Player's: yesterday it was not yet one of this phone's games (history-five.test.js has the day after).
     // Only yesterday replays: no older row holds a button.
     const older = gaps.slice(gaps.indexOf('aria-label="Sun Oct 18'));
@@ -483,7 +483,7 @@ describe('what a phone shows', () => {
   });
   it('the repair card and the shields line are still there, as plain cards with lucide icons', () => {
     expect(text(swept)).toContain("|heart-crack|Your 9-day streak broke|Play one of yesterday's puzzles before midnight to repair it|flame|Footle|flame|Daily 7|flame|Transfer Trail|flame|Top 10|");
-    expect(text(swept)).toContain('|shield|2 streak shields ready|Auto-protects your streak if you miss a day — earn one every 200 XP|');
+    expect(text(swept)).toContain('|shield|2 streak shields ready|Auto-protects your streak if you miss a day. Earn one every 200 XP|');
     expect(text(broke)).toContain("|heart-crack|Your 3-day streak broke|Yesterday's puzzles are all done — the repair will land with your next play|");
     expect(swept).toContain('aria-label="Repair the streak — play yesterday&#x27;s Footle"');
     // The order: the repair card, then the streak card, then the days, then the shields.

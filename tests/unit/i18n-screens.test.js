@@ -373,6 +373,11 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // Effects" becomes "Sound effects", "Privacy Policy" "Privacy policy", "Clear My Stats" "Clear my
 // stats", "Delete Account" "Delete account", "Delete Forever" "Delete forever". The old golden
 // rewritten by them equals the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 3 copy: History's em dashes). Two entries, "history: two weeks
+// with gaps, yesterday open" and "history: all done today, yesterday open, streak broke", and only
+// those. The rules, exact, each applied to every match: "Catch up — play yesterday&#x27;s Daily 7"
+// becomes "Play yesterday&#x27;s Daily 7", and "miss a day — earn one every 200 XP" becomes "miss a
+// day. Earn one every 200 XP". The old golden rewritten by them equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
