@@ -1,0 +1,405 @@
+{
+ "id": "Q19392",
+ "name": "Éver Banega",
+ "era": "playing now",
+ "rank": 717,
+ "category": "Éver Banega",
+ "categoriesOnRecord": [
+  "Éver Banega"
+ ],
+ "p18": [
+  "05-05-2016 - Sevilla FC - FC Shakhtar Donetsk - 3-1 Éver Maximiliano David Banega.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: a joining word": 6,
+  "file name: another player's last name": 2,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 10,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Éver Banega"
+   ],
+   "files": 33,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 33,
+ "someoneElse": [
+  [
+   "Argentina vs France 2018 World Cup 10.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 32.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ever Banega – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hugo Almeida (L), Ever Banega (R) – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Paseo de los Olímpicos Rosario 2019 65.jpg",
+   "another player's last name",
+   "rosario"
+  ],
+  [
+   "Raul Meireles (L), Ever Banega (R) – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "València-Rayo - 19.jpeg",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "doubts": [
+  [
+   "Ever Banega 2012.jpg",
+   "description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Argentina NT team line-up against Uruguay.jpg",
+   "its text names another player",
+   "\"jose maria basanta\""
+  ],
+  [
+   "MessiZabaletaBanega.jpg",
+   "its text names another player",
+   "\"pablo zabaleta\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Éver Banega.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%89ver_Banega.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%C3%89ver_Banega.jpg/500px-%C3%89ver_Banega.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 928,
+    "original": false
+   },
+   "original": {
+    "w": 1525,
+    "h": 2831,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/%C3%89ver_Banega.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ludovic Péron",
+   "date": "2011-02-09 22:20:01",
+   "object": "Éver Banega",
+   "desc": "Éver Banega lors du match amical Argentine-Portugal le 9 février 2011 à Genève.",
+   "cats": [
+    "Portugal - Argentina, 9 February 2011",
+    "Éver Banega"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Éver Banega"
+    ]
+   ],
+   "photoKey": "everbanega",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Éver Banega\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1525 x 2831: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Éver Banega 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%89ver_Banega_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/%C3%89ver_Banega_2017.jpg/500px-%C3%89ver_Banega_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 682,
+    "original": false
+   },
+   "original": {
+    "w": 686,
+    "h": 936,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%C3%89ver_Banega_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-11-08 22:29:39",
+   "object": "Éver Banega 2017",
+   "desc": "Аргентина без Месси провела утреннюю тренировку",
+   "cats": [
+    "Éver Banega"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Éver Banega"
+    ]
+   ],
+   "photoKey": "everbanega2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Éver Banega\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "686 x 936: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Spartak-Sevilla (6) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spartak-Sevilla_(6)_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Spartak-Sevilla_%286%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 428,
+    "h": 602,
+    "original": true
+   },
+   "original": {
+    "w": 428,
+    "h": 602,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Spartak-Sevilla_%286%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2017-10-18 20:46:51",
+   "object": "Spartak-Sevilla (6) (cropped)",
+   "desc": "Éver Banega",
+   "cats": [
+    "Spartak Moscow VS. Sevilla 17 October 2017",
+    "Éver Banega"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Éver Banega"
+    ]
+   ],
+   "photoKey": "spartaksevilla6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Éver Banega\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "428 x 602: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Spartak-Sevilla (24).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spartak-Sevilla_(24).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Spartak-Sevilla_%2824%29.jpg/500px-Spartak-Sevilla_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 597,
+    "original": false
+   },
+   "original": {
+    "w": 604,
+    "h": 721,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Spartak-Sevilla_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2017-10-18 20:45:42",
+   "object": "Spartak-Sevilla (24)",
+   "desc": "Éver Banega",
+   "cats": [
+    "Spartak Moscow VS. Sevilla 17 October 2017",
+    "Éver Banega"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Éver Banega"
+    ]
+   ],
+   "photoKey": "spartaksevilla24",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Éver Banega\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "604 x 721: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Zenit-Sevilla (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Sevilla_(9).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Zenit-Sevilla_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 495,
+    "h": 1090,
+    "original": true
+   },
+   "original": {
+    "w": 495,
+    "h": 1090,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Zenit-Sevilla_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-04-23 23:20:32",
+   "object": "Zenit-Sevilla (9)",
+   "desc": "Éver Banega",
+   "cats": [
+    "Éver Banega"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Éver Banega"
+    ]
+   ],
+   "photoKey": "zenitsevilla9",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Éver Banega\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "495 x 1090: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Spartak-Sevilla (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spartak-Sevilla_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Spartak-Sevilla_%286%29.jpg/500px-Spartak-Sevilla_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 322,
+    "original": false
+   },
+   "original": {
+    "w": 1093,
+    "h": 703,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Spartak-Sevilla_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2017-10-18 20:46:51",
+   "object": "Spartak-Sevilla (6)",
+   "desc": "Éver Banega",
+   "cats": [
+    "Spartak Moscow VS. Sevilla 17 October 2017",
+    "Éver Banega"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Éver Banega"
+    ]
+   ],
+   "photoKey": "spartaksevilla6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Éver Banega\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1093 x 703: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Éver Banega - 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%89ver_Banega_-_2011.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/%C3%89ver_Banega_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 407,
+    "h": 507,
+    "original": true
+   },
+   "original": {
+    "w": 407,
+    "h": 507,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/%C3%89ver_Banega_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ludovic Péron",
+   "date": "2011-02-09 21:59:14",
+   "object": "Éver Banega - 2011",
+   "desc": "Éver Banega",
+   "cats": [
+    "Éver Banega"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Éver Banega"
+    ]
+   ],
+   "photoKey": "everbanega2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Éver Banega\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "407 x 507: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-02T20:17:29.008Z"
+}

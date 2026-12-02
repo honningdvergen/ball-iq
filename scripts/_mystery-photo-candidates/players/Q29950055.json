@@ -1,0 +1,149 @@
+{
+ "id": "Q29950055",
+ "name": "Éder Militão",
+ "era": "playing now",
+ "rank": 725,
+ "category": "Éder Gabriel Militão",
+ "categoriesOnRecord": [
+  "Éder Gabriel Militão"
+ ],
+ "p18": [
+  "Eder Militao 2021.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Éder Gabriel Militão"
+   ],
+   "files": 28,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "someoneElse": [
+  [
+   "2023 05 06 Final de la Copa del Rey - 52879242230 (Éder Militão e Carlo Ancelotti).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-20-L.Millán (52109280046).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-50-L.Millán (52109789010).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Éder Gabriel Militão - Final da Copa América 2019.jpg",
+   "another player's last name",
+   "gabriel"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Éder Militão.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%89der_Milit%C3%A3o.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/%C3%89der_Milit%C3%A3o.jpg/500px-%C3%89der_Milit%C3%A3o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 833,
+    "original": false
+   },
+   "original": {
+    "w": 528,
+    "h": 880,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%C3%89der_Milit%C3%A3o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-10-24 18:04:27",
+   "object": "Éder Militão",
+   "desc": "«Локомотив» терпит очередное поражение в Лиге чемпионов",
+   "cats": [
+    "FC Lokomotiv Moscow vs. FC Porto, 24 October 2018",
+    "Éder Gabriel Militão"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Éder Gabriel Militão"
+    ]
+   ],
+   "photoKey": "edermilitao",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Éder Gabriel Militão\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "528 x 880: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Éder Militão Real Madrid 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%89der_Milit%C3%A3o_Real_Madrid_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%C3%89der_Milit%C3%A3o_Real_Madrid_2019.jpg/500px-%C3%89der_Milit%C3%A3o_Real_Madrid_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 737,
+    "original": false
+   },
+   "original": {
+    "w": 562,
+    "h": 828,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/%C3%89der_Milit%C3%A3o_Real_Madrid_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-08-07 17:49:32",
+   "object": "Éder Militão Real Madrid 2019",
+   "desc": "Preseason match of FC Red Bull Salzburg",
+   "cats": [
+    "FC RB Salzburg gegen Real Madrid (Testspiel, 7. August 2019)",
+    "Éder Gabriel Militão"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Éder Gabriel Militão"
+    ]
+   ],
+   "photoKey": "edermilitaorealmadrid2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Éder Gabriel Militão\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "562 x 828: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T20:17:44.832Z"
+}

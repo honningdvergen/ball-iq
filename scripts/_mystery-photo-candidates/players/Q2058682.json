@@ -1,0 +1,128 @@
+{
+ "id": "Q2058682",
+ "name": "Jan Oblak",
+ "era": "playing now",
+ "rank": 532,
+ "category": "Jan Oblak",
+ "categoriesOnRecord": [
+  "Jan Oblak"
+ ],
+ "p18": [
+  "Jan Oblak 2019.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: another player's whole name": 1,
+  "its text names another player": 2,
+  "under 400 px, or very wide": 2,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jan Oblak"
+   ],
+   "files": 22,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 22,
+ "someoneElse": [
+  [
+   "FC Salzburg vs. Atletico Madrid (2025-01-29 UEFA Championsleague) 81.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Kieran Trippier 2020 Hotelscom.jpg",
+   "another player's whole name",
+   "kieran trippier"
+  ],
+  [
+   "Lokomotiv vs Atletico Madrid 2020-11-08.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lokomotiv vs Atletico Madrid 2020-11-17.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "PSG attacking vs Atletico Madrid Club World Cup.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Jan Oblak 2015.jpg",
+   "its text names another player",
+   "\"antoine griezmann\""
+  ],
+  [
+   "Jan Oblak 2021.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Copa del Rey - Atlético Madrid (16139528600).jpg",
+   "its text names another player",
+   "\"antoine griezmann\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jan Oblak captain of Slovenia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jan_Oblak_captain_of_Slovenia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Jan_Oblak_captain_of_Slovenia.jpg/500px-Jan_Oblak_captain_of_Slovenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Jan_Oblak_captain_of_Slovenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2021-03-27",
+   "object": "Jan Oblak captain of Slovenia",
+   "desc": "Jan Oblak con la nazionale slovena",
+   "cats": [
+    "Jan Oblak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jan Oblak"
+    ]
+   ],
+   "photoKey": "janoblakcaptainofslovenia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jan Oblak\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:15:26.726Z"
+}

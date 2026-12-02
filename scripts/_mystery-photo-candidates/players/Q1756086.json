@@ -1,0 +1,180 @@
+{
+ "id": "Q1756086",
+ "name": "Lorenzo Insigne",
+ "era": "playing now",
+ "rank": 437,
+ "category": "Lorenzo Insigne",
+ "categoriesOnRecord": [
+  "Lorenzo Insigne"
+ ],
+ "p18": [
+  "Lorenzo Insigne 2021.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 8,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: a joining word": 2,
+  "art, by its text or categories": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lorenzo Insigne"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Barça - Napoli - 20140806 - 13 (cropped).jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça - Napoli - 20140806 - 16 (cropped).jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça - Napoli - 20140806 - 13.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça - Napoli - 20140806 - 16.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça - Napoli - 20140806 - 19.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (Championsleague 3. Runde 23. Oktober 2019) 72.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 18.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 22.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 21.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 24.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Insigne 2 Nazionale 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Insigne_2_Nazionale_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Insigne_2_Nazionale_2021.jpg/500px-Insigne_2_Nazionale_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 552,
+    "original": false
+   },
+   "original": {
+    "w": 2202,
+    "h": 2429,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Insigne_2_Nazionale_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-06 21:07:32",
+   "object": "Insigne 2 Nazionale 2021",
+   "desc": "Giocatore Lorenzo Insigne alla semifinale di UEFA Nations League 2021 Italia-Spagna.",
+   "cats": [
+    "Italy - Spain, 6 October 2021 (Italy national association football team)",
+    "Lorenzo Insigne"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lorenzo Insigne"
+    ]
+   ],
+   "photoKey": "insigne2nazionale2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lorenzo Insigne\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2202 x 2429: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Insigne 1 Nazionale 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Insigne_1_Nazionale_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Insigne_1_Nazionale_2021.jpg/500px-Insigne_1_Nazionale_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 419,
+    "original": false
+   },
+   "original": {
+    "w": 2530,
+    "h": 2121,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Insigne_1_Nazionale_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-06 20:51:25",
+   "object": "Insigne 1 Nazionale 2021",
+   "desc": "Giocatore Lorenzo Insigne alla semifinale di UEFA Nations League 2021 Italia-Spagna.",
+   "cats": [
+    "Italy - Spain, 6 October 2021 (Italy national association football team)",
+    "Lorenzo Insigne"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lorenzo Insigne"
+    ]
+   ],
+   "photoKey": "insigne1nazionale2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lorenzo Insigne\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2530 x 2121: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T20:13:20.573Z"
+}

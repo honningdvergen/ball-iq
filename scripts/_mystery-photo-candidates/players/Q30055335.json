@@ -1,0 +1,790 @@
+{
+ "id": "Q30055335",
+ "name": "Rafael Leão",
+ "era": "playing now",
+ "rank": 496,
+ "category": "Rafael Leão",
+ "categoriesOnRecord": [
+  "Rafael Leão"
+ ],
+ "p18": [
+  "Rafael Leao Croatia v Portugal 2 July 2026-187 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "not a picture": 3,
+  "file name: another player's whole name": 4,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: another player's last name": 1,
+  "art, by its text or categories": 2,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 12,
+  "his whole name is not in its name or description": 14
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rafael Leão"
+   ],
+   "files": 56,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 56,
+ "someoneElse": [
+  [
+   "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 31.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 40.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Josip Stanisic Rafael Leao Croatia v Portugal 2 July 2026-069.jpg",
+   "another player's whole name",
+   "josip stanisic"
+  ],
+  [
+   "Luka Modric Rafael Leao Croatia v Portugal 2 July 2026-140.jpg",
+   "another player's whole name",
+   "luka modric"
+  ],
+  [
+   "Nikola Vlasic Rafael Leao Croatia v Portugal 2 July 2026-115.jpg",
+   "another player's whole name",
+   "nikola vlasic"
+  ],
+  [
+   "Nikola Vlasic Rafael Leao Croatia v Portugal 2 July 2026-125.jpg",
+   "another player's whole name",
+   "nikola vlasic"
+  ],
+  [
+   "Vitinha Rafael Leao Croatia v Portugal 2 July 2026-108.jpg",
+   "another player's last name",
+   "vitinha"
+  ]
+ ],
+ "doubts": [
+  [
+   "Rafael Leão Milan Lecce 2023 3 (cropped).jpg",
+   "its text names another player",
+   "\"giuseppe meazza\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rafael Leao Croatia v Portugal 2 July 2026-187 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_Leao_Croatia_v_Portugal_2_July_2026-187_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Rafael_Leao_Croatia_v_Portugal_2_July_2026-187_%28cropped%29.jpg/500px-Rafael_Leao_Croatia_v_Portugal_2_July_2026-187_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2303,
+    "h": 3454,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Rafael_Leao_Croatia_v_Portugal_2_July_2026-187_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 20:07:44",
+   "object": "Rafael Leao Croatia v Portugal 2 July 2026-187 (cropped)",
+   "desc": "Rafael Leao during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Rafael Leão",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Rafael Leão"
+    ]
+   ],
+   "photoKey": "rafaelleaocroatiavportugal2july2026187",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2303 x 3454: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Leao Milan 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leao_Milan_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Leao_Milan_2022.jpg/500px-Leao_Milan_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 674,
+    "original": false
+   },
+   "original": {
+    "w": 1580,
+    "h": 2130,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Leao_Milan_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2022-02-13 13:12:39",
+   "object": "Leao Milan 2022",
+   "desc": "Rafael Leao in Milan-Sampdoria 2021-2022.",
+   "cats": [
+    "A.C. Milan team jerseys (Puma)",
+    "Rafael Leão"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Leão"
+    ]
+   ],
+   "photoKey": "leaomilan2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Leão\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1580 x 2130: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Rafael Leao Croatia v Portugal 2 July 2026-091.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_Leao_Croatia_v_Portugal_2_July_2026-091.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Rafael_Leao_Croatia_v_Portugal_2_July_2026-091.jpg/500px-Rafael_Leao_Croatia_v_Portugal_2_July_2026-091.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Rafael_Leao_Croatia_v_Portugal_2_July_2026-091.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 19:10:22",
+   "object": "Rafael Leao Croatia v Portugal 2 July 2026-091",
+   "desc": "Rafael Leao during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Rafael Leão",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Leão"
+    ]
+   ],
+   "photoKey": "rafaelleaocroatiavportugal2july2026091",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Leão\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Rafael Leao Croatia v Portugal 2 July 2026-123.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_Leao_Croatia_v_Portugal_2_July_2026-123.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Rafael_Leao_Croatia_v_Portugal_2_July_2026-123.jpg/500px-Rafael_Leao_Croatia_v_Portugal_2_July_2026-123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Rafael_Leao_Croatia_v_Portugal_2_July_2026-123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 19:29:23",
+   "object": "Rafael Leao Croatia v Portugal 2 July 2026-123",
+   "desc": "Rafael Leao during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Rafael Leão",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Leão"
+    ]
+   ],
+   "photoKey": "rafaelleaocroatiavportugal2july2026123",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Leão\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Leao Milan-Torino 2021-22.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leao_Milan-Torino_2021-22.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Leao_Milan-Torino_2021-22.jpg/500px-Leao_Milan-Torino_2021-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 461,
+    "original": false
+   },
+   "original": {
+    "w": 2003,
+    "h": 1845,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Leao_Milan-Torino_2021-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-26 22:18:26",
+   "object": "Leao Milan-Torino 2021-22",
+   "desc": "Giocatore Rafael Leao durante la partita Milan-Torino del campionato 2021-2022.",
+   "cats": [
+    "2021-2022 Serie A Milan vs Torino",
+    "A.C. Milan team jerseys (Puma)",
+    "Rafael Leão"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Leão"
+    ]
+   ],
+   "photoKey": "leaomilantorino202122",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Leão\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2003 x 1845: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Milan Rennes 2024 (4).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Milan_Rennes_2024_(4).png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Milan_Rennes_2024_%284%29.png/500px-Milan_Rennes_2024_%284%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 495,
+    "original": false
+   },
+   "original": {
+    "w": 1120,
+    "h": 1108,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Milan_Rennes_2024_%284%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "LHC88",
+   "date": "2024-02-15",
+   "object": "Milan Rennes 2024 (4)",
+   "desc": "Rafael Leão during Europa League game AC Milan v Rennes on February 15, 2024.",
+   "cats": [
+    "AC Milan v Stade rennais FC, 15 February 2024",
+    "Rafael Leão"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Leão"
+    ]
+   ],
+   "photoKey": "milanrennes20244",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Leão\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1120 x 1108: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "RafaelLeaoOff20235.png",
+   "page": "https://commons.wikimedia.org/wiki/File:RafaelLeaoOff20235.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/RafaelLeaoOff20235.png/500px-RafaelLeaoOff20235.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 673,
+    "original": false
+   },
+   "original": {
+    "w": 529,
+    "h": 712,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/RafaelLeaoOff20235.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Off_Samuel",
+   "date": "2023-04-19",
+   "object": "RafaelLeaoOff20235",
+   "desc": "Rafael Leão in a video published on 19 April 2023",
+   "cats": [
+    "Rafael Leão"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Leão"
+    ]
+   ],
+   "photoKey": "rafaelleaooff20235",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Leão\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "529 x 712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "RafaelLeaoOff20232.png",
+   "page": "https://commons.wikimedia.org/wiki/File:RafaelLeaoOff20232.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/RafaelLeaoOff20232.png/500px-RafaelLeaoOff20232.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 631,
+    "original": false
+   },
+   "original": {
+    "w": 514,
+    "h": 649,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/RafaelLeaoOff20232.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Off_Samuel",
+   "date": "2023-04-19",
+   "object": "RafaelLeaoOff20232",
+   "desc": "Rafael Leão in a video published on 19 April 2023",
+   "cats": [
+    "Rafael Leão"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Leão"
+    ]
+   ],
+   "photoKey": "rafaelleaooff20232",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Leão\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "514 x 649: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Rafael Leão February 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_Le%C3%A3o_February_2018.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Rafael_Le%C3%A3o_February_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 484,
+    "h": 541,
+    "original": true
+   },
+   "original": {
+    "w": 484,
+    "h": 541,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Rafael_Le%C3%A3o_February_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-02-07 19:06:03",
+   "object": "Rafael Leão February 2018",
+   "desc": "UEFA Youth League 2017/18 Play off match",
+   "cats": [
+    "FC Salzburg gegen Sporting Lissabon (UEFA Youth League Play off, 7. Februar 2018)",
+    "Rafael Leão"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Leão"
+    ]
+   ],
+   "photoKey": "rafaelleaofebruary2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Leão\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "484 x 541: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "RafaelLeão2425.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:RafaelLe%C3%A3o2425.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/RafaelLe%C3%A3o2425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 419,
+    "h": 589,
+    "original": true
+   },
+   "original": {
+    "w": 419,
+    "h": 589,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/RafaelLe%C3%A3o2425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Saggittarius A",
+   "date": "2025-01-11 21:33:19",
+   "object": "RafaelLeão2425",
+   "desc": "Rafael Leão durante la partita Milan - Cagliari nella stagione 2024-25.",
+   "cats": [
+    "Rafael Leão"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Leão"
+    ]
+   ],
+   "photoKey": "rafaelleao2425",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Leão\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "419 x 589: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Leao 2 Milan-Torino 2021-22.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leao_2_Milan-Torino_2021-22.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Leao_2_Milan-Torino_2021-22.jpg/500px-Leao_2_Milan-Torino_2021-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 398,
+    "original": false
+   },
+   "original": {
+    "w": 2327,
+    "h": 1850,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Leao_2_Milan-Torino_2021-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-26 21:06:36",
+   "object": "Leao 2 Milan-Torino 2021-22",
+   "desc": "Giocatore Rafael Leao durante la partita Milan-Torino del campionato 2021-2022.",
+   "cats": [
+    "2021-2022 Serie A Milan vs Torino",
+    "A.C. Milan team jerseys (Puma)",
+    "Rafael Leão"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Leão"
+    ]
+   ],
+   "photoKey": "leao2milantorino202122",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Leão\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2327 x 1850: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Rafael Leao Croatia v Portugal 2 July 2026-187.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_Leao_Croatia_v_Portugal_2_July_2026-187.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Rafael_Leao_Croatia_v_Portugal_2_July_2026-187.jpg/500px-Rafael_Leao_Croatia_v_Portugal_2_July_2026-187.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Rafael_Leao_Croatia_v_Portugal_2_July_2026-187.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 20:07:44",
+   "object": "Rafael Leao Croatia v Portugal 2 July 2026-187",
+   "desc": "Rafael Leao during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Rafael Leão",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Leão"
+    ]
+   ],
+   "photoKey": "rafaelleaocroatiavportugal2july2026187",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Leão\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Rafael Leao Croatia v Portugal 2 July 2026-076.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_Leao_Croatia_v_Portugal_2_July_2026-076.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Rafael_Leao_Croatia_v_Portugal_2_July_2026-076.jpg/500px-Rafael_Leao_Croatia_v_Portugal_2_July_2026-076.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Rafael_Leao_Croatia_v_Portugal_2_July_2026-076.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 19:04:51",
+   "object": "Rafael Leao Croatia v Portugal 2 July 2026-076",
+   "desc": "Rafael Leao during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Rafael Leão",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Leão"
+    ]
+   ],
+   "photoKey": "rafaelleaocroatiavportugal2july2026076",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Leão\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Rafael Leao Croatia v Portugal 2 July 2026-078.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_Leao_Croatia_v_Portugal_2_July_2026-078.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Rafael_Leao_Croatia_v_Portugal_2_July_2026-078.jpg/500px-Rafael_Leao_Croatia_v_Portugal_2_July_2026-078.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Rafael_Leao_Croatia_v_Portugal_2_July_2026-078.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 19:05:52",
+   "object": "Rafael Leao Croatia v Portugal 2 July 2026-078",
+   "desc": "Rafael Leao during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Rafael Leão",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Leão"
+    ]
+   ],
+   "photoKey": "rafaelleaocroatiavportugal2july2026078",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Leão\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Rafael Leao Croatia v Portugal 2 July 2026-146.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_Leao_Croatia_v_Portugal_2_July_2026-146.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Rafael_Leao_Croatia_v_Portugal_2_July_2026-146.jpg/500px-Rafael_Leao_Croatia_v_Portugal_2_July_2026-146.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Rafael_Leao_Croatia_v_Portugal_2_July_2026-146.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 19:38:51",
+   "object": "Rafael Leao Croatia v Portugal 2 July 2026-146",
+   "desc": "Rafael Leao during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Rafael Leão",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Leão"
+    ]
+   ],
+   "photoKey": "rafaelleaocroatiavportugal2july2026146",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Leão\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Rafael Leao Croatia v Portugal 2 July 2026-159.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_Leao_Croatia_v_Portugal_2_July_2026-159.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Rafael_Leao_Croatia_v_Portugal_2_July_2026-159.jpg/500px-Rafael_Leao_Croatia_v_Portugal_2_July_2026-159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Rafael_Leao_Croatia_v_Portugal_2_July_2026-159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 19:45:44",
+   "object": "Rafael Leao Croatia v Portugal 2 July 2026-159",
+   "desc": "Rafael Leao during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Rafael Leão",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Leão"
+    ]
+   ],
+   "photoKey": "rafaelleaocroatiavportugal2july2026159",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Leão\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 16,
+ "at": "2026-12-02T20:14:36.628Z"
+}

@@ -1,0 +1,448 @@
+{
+ "id": "Q29491",
+ "name": "Chris Smalling",
+ "era": "playing now",
+ "rank": 397,
+ "category": "Chris Smalling",
+ "categoriesOnRecord": [
+  "Chris Smalling"
+ ],
+ "p18": [
+  "CSKA-MU 2017 (15).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 16,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 66,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Chris Smalling"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Chris Smalling",
+    "Chris Smalling by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Chris Smalling",
+    "Chris Smalling by year",
+    "Chris Smalling in 2009"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Chris Smalling",
+    "Chris Smalling by year",
+    "Chris Smalling in 2011"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Chris Smalling",
+    "Chris Smalling by year",
+    "Chris Smalling in 2015"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Chris Smalling",
+    "Chris Smalling by year",
+    "Chris Smalling in 2016"
+   ],
+   "files": 10,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Chris Smalling",
+    "Chris Smalling by year",
+    "Chris Smalling in 2017"
+   ],
+   "files": 66,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Chris Smalling",
+    "Chris Smalling by year",
+    "Chris Smalling in 2018"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Chris Smalling",
+    "Chris Smalling by year",
+    "Chris Smalling in 2023"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 93,
+ "someoneElse": [
+  [
+   "Chris Smalling and Wes Brown cropped.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chris Smalling and Wes Brown.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Smalling + obertan.jpg",
+   "another player's last name",
+   "obertan"
+  ],
+  [
+   "West Ham v Manchester United April 2016 FA Cup.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Chris Smalling 9 March 2017 (cropped).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Chris Smalling vs Rostov 9 March 2017 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (02).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (17).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (18).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (26).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (27).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (31).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (35).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (38).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 28.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 38.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 44 (edited).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 44.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 47.jpg",
+   "another player's last name",
+   "roma"
+  ]
+ ],
+ "doubts": [
+  [
+   "Chris Smalling 2023.jpg",
+   "description: another player's last name",
+   "roma"
+  ],
+  [
+   "CSKA-MU 2017 (10).jpg",
+   "its text names another player",
+   "\"victor lindelof\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Chris Smalling 07-02-2016 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chris_Smalling_07-02-2016_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Chris_Smalling_07-02-2016_1.jpg/500px-Chris_Smalling_07-02-2016_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 729,
+    "original": false
+   },
+   "original": {
+    "w": 1123,
+    "h": 1637,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Chris_Smalling_07-02-2016_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "https://www.flickr.com/photos/cfcunofficial/",
+   "date": "2016-02-07 17:24:24",
+   "object": "Chris Smalling 07-02-2016 1",
+   "desc": "Chris Smalling playing for Manchester United against Chelsea at Stamford Bridge , Fulham on 7 February 2016",
+   "cats": [
+    "Chelsea v Manchester United, 7 February 2016",
+    "Chris Smalling in 2016",
+    "Number 12 on association football kits"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Chris Smalling",
+     "Chris Smalling by year",
+     "Chris Smalling in 2016"
+    ]
+   ],
+   "photoKey": "chrissmalling070220161",
+   "photoNumber": null,
+   "passed": [
+    "in \"Chris Smalling > Chris Smalling by year > Chris Smalling in 2016\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "1123 x 1637: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Smalling.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Smalling.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Smalling.JPG/500px-Smalling.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 973,
+    "original": false
+   },
+   "original": {
+    "w": 586,
+    "h": 1140,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Smalling.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "26 August 2009",
+   "object": "Smalling",
+   "desc": "Chris Smalling training for Fulham F.C.",
+   "cats": [
+    "Chris Smalling in 2009"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Chris Smalling",
+     "Chris Smalling by year",
+     "Chris Smalling in 2009"
+    ]
+   ],
+   "photoKey": "smalling",
+   "photoNumber": null,
+   "passed": [
+    "in \"Chris Smalling > Chris Smalling by year > Chris Smalling in 2009\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15, agreeing with its subcategory's year",
+    "586 x 1140: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Chris Smalling.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Chris_Smalling.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Chris_Smalling.JPG/500px-Chris_Smalling.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 678,
+    "original": false
+   },
+   "original": {
+    "w": 590,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Chris_Smalling.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Vilnietis",
+   "date": "2009-11-17",
+   "object": "Chris Smalling",
+   "desc": "Chris Smalling playing for England U21",
+   "cats": [
+    "Chris Smalling in 2009"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Chris Smalling",
+     "Chris Smalling by year",
+     "Chris Smalling in 2009"
+    ]
+   ],
+   "photoKey": "chrissmalling",
+   "photoNumber": null,
+   "passed": [
+    "in \"Chris Smalling > Chris Smalling by year > Chris Smalling in 2009\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15, agreeing with its subcategory's year",
+    "590 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "CSKA-MU 2017 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSKA-MU_2017_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/CSKA-MU_2017_%288%29.jpg/500px-CSKA-MU_2017_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 719,
+    "original": false
+   },
+   "original": {
+    "w": 616,
+    "h": 886,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/CSKA-MU_2017_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-09-28 11:37:59",
+   "object": "CSKA-MU 2017 (8)",
+   "desc": "Chris Smalling",
+   "cats": [
+    "CSKA Moscow v Manchester United, 27 September 2017",
+    "Chris Smalling in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Chris Smalling",
+     "Chris Smalling by year",
+     "Chris Smalling in 2017"
+    ]
+   ],
+   "photoKey": "cskamu20178",
+   "photoNumber": null,
+   "passed": [
+    "in \"Chris Smalling > Chris Smalling by year > Chris Smalling in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "616 x 886: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Cskamu 30 - копия.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cskamu_30_-_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Cskamu_30_-_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 434,
+    "h": 508,
+    "original": true
+   },
+   "original": {
+    "w": 434,
+    "h": 508,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Cskamu_30_-_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2015-10-23 20:57:51",
+   "object": "Cskamu 30 - копия",
+   "desc": "Chris Smalling",
+   "cats": [
+    "Chris Smalling in 2015"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Chris Smalling",
+     "Chris Smalling by year",
+     "Chris Smalling in 2015"
+    ]
+   ],
+   "photoKey": "cskamu30",
+   "photoNumber": null,
+   "passed": [
+    "in \"Chris Smalling > Chris Smalling by year > Chris Smalling in 2015\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15, agreeing with its subcategory's year",
+    "434 x 508: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-02T20:12:36.963Z"
+}

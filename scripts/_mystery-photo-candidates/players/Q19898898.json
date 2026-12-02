@@ -1,0 +1,45 @@
+{
+ "id": "Q19898898",
+ "name": "Frenkie de Jong",
+ "era": "playing now",
+ "rank": 442,
+ "category": "Frenkie de Jong",
+ "categoriesOnRecord": [
+  "Frenkie de Jong"
+ ],
+ "p18": [
+  "Матч «Динамо» - «Барселона» 0-1. 2 ноября 2021 года. II — 1289671 (cropped).jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "under 400 px, or very wide": 6,
+  "licence or author": 2,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 15
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Frenkie de Jong"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "doubts": [
+  [
+   "Frenkie De Jong (2025)2 (cropped).png",
+   "description: another player's last name",
+   "amiri"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T20:13:24.748Z"
+}

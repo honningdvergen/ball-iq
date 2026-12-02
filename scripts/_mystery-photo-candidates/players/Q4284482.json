@@ -1,0 +1,48 @@
+{
+ "id": "Q4284482",
+ "name": "Yannick Carrasco",
+ "era": "playing now",
+ "rank": 724,
+ "category": "Yannick Carrasco",
+ "categoriesOnRecord": [
+  "Yannick Carrasco"
+ ],
+ "p18": [
+  "Yannick Ferreira Carrasco (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yannick Carrasco"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "2017 RUS v BEL exhibition - Yannick Ferreira Carrasco.jpg",
+   "another player's last name",
+   "ferreira"
+  ],
+  [
+   "Yannick Ferreira Carrasco 3509 2.JPG",
+   "another player's last name",
+   "ferreira"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T20:17:40.696Z"
+}

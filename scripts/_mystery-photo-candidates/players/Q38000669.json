@@ -1,0 +1,241 @@
+{
+ "id": "Q38000669",
+ "name": "Mason Mount",
+ "era": "playing now",
+ "rank": 595,
+ "category": "Mason Mount",
+ "categoriesOnRecord": [
+  "Mason Mount"
+ ],
+ "p18": [
+  "Mountbrightonoct3 2019 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+  "under 400 px, or very wide": 12,
+  "his whole name is not in its name or description": 61,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mason Mount"
+   ],
+   "files": 84,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 84,
+ "someoneElse": [
+  [
+   "2022 FIFA World Cup England 0-0 USA - Adams and Mount.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "2022 FIFA World Cup England 0-0 USA - Adams kicking Mount.jpg",
+   "another player's last name",
+   "adams"
+  ],
+  [
+   "2022 FIFA World Cup England 0-0 USA - Matt Turner in action.jpg",
+   "another player's whole name",
+   "matt turner"
+  ]
+ ],
+ "doubts": [
+  [
+   "Mount's first Chelsea Goal.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Olivier Giroud in 2019\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mountbrightonoct 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mountbrightonoct_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Mountbrightonoct_2019.jpg/500px-Mountbrightonoct_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 702,
+    "original": false
+   },
+   "original": {
+    "w": 1984,
+    "h": 2785,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Mountbrightonoct_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff London-Pixels",
+   "date": "2019-09-28 14:09:58",
+   "object": "Mountbrightonoct 2019",
+   "desc": "Mason Mount Chelsea v Brighton Oct 2019",
+   "cats": [
+    "FA Premier League season 2019-2020",
+    "Mason Mount",
+    "Players of Brighton & Hove Albion FC"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mason Mount"
+    ]
+   ],
+   "photoKey": "mountbrightonoct2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mason Mount\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1984 x 2785: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Mountbrightonoct2 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mountbrightonoct2_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Mountbrightonoct2_2019.jpg/500px-Mountbrightonoct2_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 355,
+    "original": false
+   },
+   "original": {
+    "w": 2787,
+    "h": 1980,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Mountbrightonoct2_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff London-Pixels",
+   "date": "2019-09-28 14:10:15",
+   "object": "Mountbrightonoct2 2019",
+   "desc": "Mason Mount Chelsea v Brighton Oct 2019",
+   "cats": [
+    "FA Premier League season 2019-2020",
+    "Mason Mount"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mason Mount"
+    ]
+   ],
+   "photoKey": "mountbrightonoct22019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mason Mount\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2787 x 1980: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Mason Mount Manchester United Signing Day.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mason_Mount_Manchester_United_Signing_Day.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Mason_Mount_Manchester_United_Signing_Day.jpg/500px-Mason_Mount_Manchester_United_Signing_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Mason_Mount_Manchester_United_Signing_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Colesy2024",
+   "date": "2023-07-04 17:29:16",
+   "object": "Mason Mount Manchester United Signing Day",
+   "desc": "Mount Signing Day 2023",
+   "cats": [
+    "Mason Mount"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mason Mount"
+    ]
+   ],
+   "photoKey": "masonmountmanchesterunitedsigningday",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mason Mount\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Mason Mount - FC Zenit Saint Petersburg v Chelsea F.C. - 2021-12-08.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mason_Mount_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_2021-12-08.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Mason_Mount_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_2021-12-08.jpg/500px-Mason_Mount_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_2021-12-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 516,
+    "original": false
+   },
+   "original": {
+    "w": 1398,
+    "h": 1442,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Mason_Mount_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_2021-12-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Oleg Bkhambri (Voltmetro) derivative work: Py21",
+   "date": "2021-12-08 21:53:20",
+   "object": "Mason Mount - FC Zenit Saint Petersburg v Chelsea F.C. - 2021-12-08",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Mason Mount"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mason Mount"
+    ]
+   ],
+   "photoKey": "masonmountfczenitsaintpetersburgvchelseafc20211208",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mason Mount\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1398 x 1442: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T20:16:03.022Z"
+}

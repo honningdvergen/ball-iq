@@ -1,0 +1,260 @@
+{
+ "id": "Q84086",
+ "name": "Aleksandar Mitrovic",
+ "era": "playing now",
+ "rank": 417,
+ "category": "Aleksandar Mitrović (footballer)",
+ "categoriesOnRecord": [
+  "Aleksandar Mitrović (footballer)"
+ ],
+ "p18": [
+  "Aleksandar Mitrović with a fan.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: a joining word": 15,
+  "not a picture": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 6,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Aleksandar Mitrović (footballer)"
+   ],
+   "files": 32,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 031.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 060.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 064.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 094.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (08).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (10).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (13).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (15).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (16).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (08).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (11).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (13).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (01).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (20).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (21).JPG",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Cos-Serb (1).jpg",
+   "its text names another player",
+   "\"david guzman\""
+  ],
+  [
+   "Cos-Serb (5).jpg",
+   "its text names another player",
+   "\"giancarlo gonzalez\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Aleksandar Mitrović'14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandar_Mitrovi%C4%87%2714.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Aleksandar_Mitrovi%C4%87%2714.JPG/500px-Aleksandar_Mitrovi%C4%87%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 688,
+    "original": false
+   },
+   "original": {
+    "w": 1777,
+    "h": 2445,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Aleksandar_Mitrovi%C4%87%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ultraslansi",
+   "date": "2014-09-16 21:54:45",
+   "object": "Aleksandar Mitrović'14",
+   "desc": "Aleksandar Mitrović vs Galatasaray in 16.09.14",
+   "cats": [
+    "Aleksandar Mitrović (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandar Mitrović (footballer)"
+    ]
+   ],
+   "photoKey": "aleksandarmitrovic14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandar Mitrović (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1777 x 2445: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Aleksandar Mitrović na utakmici protiv Crne Gore 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandar_Mitrovi%C4%87_na_utakmici_protiv_Crne_Gore_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Aleksandar_Mitrovi%C4%87_na_utakmici_protiv_Crne_Gore_2.jpg/500px-Aleksandar_Mitrovi%C4%87_na_utakmici_protiv_Crne_Gore_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Aleksandar_Mitrovi%C4%87_na_utakmici_protiv_Crne_Gore_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Vux33",
+   "date": "2023-03-27 21:46:46",
+   "object": "Aleksandar Mitrović na utakmici protiv Crne Gore 2",
+   "desc": "Aleksandar Mitrović in the Game between Montenegro and Serbia National Football Team, 27. march 2023.",
+   "cats": [
+    "Aleksandar Mitrović (footballer)",
+    "UEFA Euro 2024 qualifier Montenegro v Serbia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandar Mitrović (footballer)"
+    ]
+   ],
+   "photoKey": "aleksandarmitrovicnautakmiciprotivcrnegore2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandar Mitrović (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Aleksandar Mitrović na utakmici protiv Crne Gore.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandar_Mitrovi%C4%87_na_utakmici_protiv_Crne_Gore.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Aleksandar_Mitrovi%C4%87_na_utakmici_protiv_Crne_Gore.jpg/500px-Aleksandar_Mitrovi%C4%87_na_utakmici_protiv_Crne_Gore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Aleksandar_Mitrovi%C4%87_na_utakmici_protiv_Crne_Gore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Vux33",
+   "date": "2023-03-27 20:23:20",
+   "object": "Aleksandar Mitrović na utakmici protiv Crne Gore",
+   "desc": "Aleksandar Mitrović ahead of the Game between Montenegro and Serbia National Football Team, 27. march 2023.",
+   "cats": [
+    "Aleksandar Mitrović (footballer)",
+    "UEFA Euro 2024 qualifier Montenegro v Serbia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandar Mitrović (footballer)"
+    ]
+   ],
+   "photoKey": "aleksandarmitrovicnautakmiciprotivcrnegore",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandar Mitrović (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-02T20:13:16.616Z"
+}

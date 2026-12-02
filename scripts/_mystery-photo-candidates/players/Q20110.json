@@ -1,0 +1,610 @@
+{
+ "id": "Q20110",
+ "name": "Francesco Totti",
+ "era": "stopped in 2015 or later",
+ "rank": 11,
+ "category": "Francesco Totti",
+ "categoriesOnRecord": [
+  "Francesco Totti"
+ ],
+ "p18": [
+  "Francesco Totti Vicario (crop).jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: another player's last name": 10,
+  "file name: a joining word": 8,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: another player's whole name": 4,
+  "under 400 px, or very wide": 4,
+  "dated before he was 15": 3,
+  "his whole name is not in its name or description": 7,
+  "art, by its text or categories": 1,
+  "licence or author": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Francesco Totti"
+   ],
+   "files": 5,
+   "skipped": [
+    [
+     "Graffiti of Francesco Totti",
+     "art or objects (\"graffiti\")"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Francesco Totti",
+    "Francesco Totti by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Francesco Totti",
+    "Francesco Totti by year",
+    "Francesco Totti in 1986"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Francesco Totti",
+    "Francesco Totti by year",
+    "Francesco Totti in 1989"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Francesco Totti",
+    "Francesco Totti by year",
+    "Francesco Totti in 2000"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Francesco Totti",
+    "Francesco Totti by year",
+    "Francesco Totti in 2002"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Francesco Totti",
+    "Francesco Totti by year",
+    "Francesco Totti in 2006"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Francesco Totti",
+    "Francesco Totti by year",
+    "Francesco Totti in 2007"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Francesco Totti",
+    "Francesco Totti by year",
+    "Francesco Totti in 2008"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Francesco Totti",
+    "Francesco Totti by year",
+    "Francesco Totti in 2009"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Francesco Totti",
+    "Francesco Totti by year",
+    "Francesco Totti in 2011"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Francesco Totti",
+    "Francesco Totti by year",
+    "Francesco Totti in 2012"
+   ],
+   "files": 12,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Francesco Totti",
+    "Francesco Totti by year",
+    "Francesco Totti in 2013"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Francesco Totti",
+    "Francesco Totti by year",
+    "Francesco Totti in 2014"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Francesco Totti",
+    "Francesco Totti by year",
+    "Francesco Totti in 2018"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 53,
+ "someoneElse": [
+  [
+   "Panoramica dello Stadio Olimpico (Roma).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Italy vs France - FIFA World Cup 2006 final - Francesco Totti.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Italy vs France 2006 2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Italy vs France 2006.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Alessandro Florenzi training.jpg",
+   "another player's whole name",
+   "alessandro florenzi"
+  ],
+  [
+   "Francesco Totti Alessandro Florenzi.jpg",
+   "another player's whole name",
+   "alessandro florenzi"
+  ],
+  [
+   "Jonatan Lucca and Totti.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jose Angel AS Roma.jpg",
+   "another player's last name",
+   "jose"
+  ],
+  [
+   "Jose Angel Francesco Totti Wrigley Field.jpg",
+   "another player's last name",
+   "jose"
+  ],
+  [
+   "Leandro Castan, Jonatan Lucca, Francesco Totti, Miralem Pjanić, Pablo Osvaldo.jpg",
+   "another player's whole name",
+   "leandro castan"
+  ],
+  [
+   "Leandro Castán, Osvaldo, Lobont, Totti.jpg",
+   "another player's whole name",
+   "leandro castan"
+  ],
+  [
+   "Lopez receiving treatment.jpg",
+   "another player's last name",
+   "lopez"
+  ],
+  [
+   "Marquinho, Jose Angel, Francesco Totti at Wrigley Field.jpg",
+   "another player's last name",
+   "jose"
+  ],
+  [
+   "Totti rests on ball, Roma players stand behind him (cropped).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Totti rests on ball, Roma players stand behind him.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Francesco Totti - 2013 - AS Roma.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Francesco Totti Chelsea vs AS-Roma 10AUG2013.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Totti and Lollichon.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Totti and Terry (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Totti and Terry.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "CSKA-Roma (7).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "CSKA-Roma (8).jpg",
+   "another player's last name",
+   "roma"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Francesco Totti.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Francesco_Totti.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Francesco_Totti.jpg/500px-Francesco_Totti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 712,
+    "original": false
+   },
+   "original": {
+    "w": 1780,
+    "h": 2536,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Francesco_Totti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "md.faisalzaman",
+   "date": "2012-07-25 18:25:23",
+   "object": "Francesco Totti",
+   "desc": "Francesco Totti playing against Liverpool",
+   "cats": [
+    "AS Roma team jerseys (Kappa)",
+    "Francesco Totti in 2012",
+    "Liverpool FC - AS Roma at Fenway Park, 25 July 2012",
+    "Number 10 on association football kits"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Francesco Totti",
+     "Francesco Totti by year",
+     "Francesco Totti in 2012"
+    ]
+   ],
+   "photoKey": "francescototti",
+   "photoNumber": null,
+   "passed": [
+    "in \"Francesco Totti > Francesco Totti by year > Francesco Totti in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "1780 x 2536: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Totti back 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Totti_back_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Totti_back_2011.jpg/500px-Totti_back_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 912,
+    "original": false
+   },
+   "original": {
+    "w": 1344,
+    "h": 2452,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Totti_back_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Tontotti",
+   "date": "2011-04-18",
+   "object": "Totti back 2011",
+   "desc": "Francesco Totti in Rome Derby (13 MAR 2011)",
+   "cats": [
+    "2011 in association football",
+    "AS Roma team jerseys (Kappa)",
+    "Francesco Totti in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Francesco Totti",
+     "Francesco Totti by year",
+     "Francesco Totti in 2011"
+    ]
+   ],
+   "photoKey": "tottiback2011",
+   "photoNumber": null,
+   "passed": [
+    "in \"Francesco Totti > Francesco Totti by year > Francesco Totti in 2011\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1344 x 2452: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Totti 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Totti_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Totti_2011.jpg/500px-Totti_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 373,
+    "original": false
+   },
+   "original": {
+    "w": 2876,
+    "h": 2148,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Totti_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Tontotti",
+   "date": "2011-04-18",
+   "object": "Totti 2011",
+   "desc": "Francesco Totti in Rome Derby (13 MAR 2011)",
+   "cats": [
+    "AS Roma team jerseys (Kappa)",
+    "AS Roma v SS Lazio, 13 March 2011",
+    "Francesco Totti in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Francesco Totti",
+     "Francesco Totti by year",
+     "Francesco Totti in 2011"
+    ]
+   ],
+   "photoKey": "totti2011",
+   "photoNumber": null,
+   "passed": [
+    "in \"Francesco Totti > Francesco Totti by year > Francesco Totti in 2011\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "2876 x 2148: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Totti 2011 crop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Totti_2011_crop.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Totti_2011_crop.jpg/500px-Totti_2011_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 715,
+    "original": false
+   },
+   "original": {
+    "w": 853,
+    "h": 1219,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Totti_2011_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Totti_2011.jpg : Tontotti derivative work: TFCforever ( talk )",
+   "date": "19 April 2011 00:54 (UTC)",
+   "object": "Totti 2011 crop",
+   "desc": "Francesco Totti in Rome Derby (13 MAR 2011)",
+   "cats": [
+    "AS Roma team jerseys (Kappa)",
+    "AS Roma v SS Lazio, 13 March 2011",
+    "Francesco Totti in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Francesco Totti",
+     "Francesco Totti by year",
+     "Francesco Totti in 2011"
+    ]
+   ],
+   "photoKey": "totti2011",
+   "photoNumber": null,
+   "passed": [
+    "in \"Francesco Totti > Francesco Totti by year > Francesco Totti in 2011\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "853 x 1219: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "KL-2018 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:KL-2018_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/KL-2018_%286%29.jpg/500px-KL-2018_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 536,
+    "original": false
+   },
+   "original": {
+    "w": 618,
+    "h": 663,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/KL-2018_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-02-04 10:32:17",
+   "object": "KL-2018 (6)",
+   "desc": "Francesco Totti",
+   "cats": [
+    "Francesco Totti in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Francesco Totti",
+     "Francesco Totti by year",
+     "Francesco Totti in 2018"
+    ]
+   ],
+   "photoKey": "kl20186",
+   "photoNumber": null,
+   "passed": [
+    "in \"Francesco Totti > Francesco Totti by year > Francesco Totti in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "618 x 663: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "KL-2018 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:KL-2018_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/KL-2018_%282%29.jpg/500px-KL-2018_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 559,
+    "original": false
+   },
+   "original": {
+    "w": 564,
+    "h": 630,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/KL-2018_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-02-04 10:30:23",
+   "object": "KL-2018 (2)",
+   "desc": "Francesco Totti",
+   "cats": [
+    "Francesco Totti in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Francesco Totti",
+     "Francesco Totti by year",
+     "Francesco Totti in 2018"
+    ]
+   ],
+   "photoKey": "kl20182",
+   "photoNumber": null,
+   "passed": [
+    "in \"Francesco Totti > Francesco Totti by year > Francesco Totti in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "564 x 630: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "KL-2018 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:KL-2018_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/KL-2018_%287%29.jpg/500px-KL-2018_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 574,
+    "original": false
+   },
+   "original": {
+    "w": 536,
+    "h": 615,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/KL-2018_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-02-04 10:32:45",
+   "object": "KL-2018 (7)",
+   "desc": "Francesco Totti",
+   "cats": [
+    "Francesco Totti in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Francesco Totti",
+     "Francesco Totti by year",
+     "Francesco Totti in 2018"
+    ]
+   ],
+   "photoKey": "kl20187",
+   "photoNumber": null,
+   "passed": [
+    "in \"Francesco Totti > Francesco Totti by year > Francesco Totti in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "536 x 615: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-02T20:18:17.013Z"
+}

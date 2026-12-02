@@ -1,0 +1,49 @@
+{
+ "id": "Q11557367",
+ "name": "Takuma ano",
+ "era": "playing now",
+ "rank": 404,
+ "category": "Takuma Asano",
+ "categoriesOnRecord": [
+  "Takuma Asano"
+ ],
+ "p18": [
+  "Takuma Asano.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Takuma Asano"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "2022 FIFA World Cup Germany 1–2 Japan - (6) (Leon Goretzka).jpg",
+   "another player's whole name",
+   "leon goretzka"
+  ],
+  [
+   "Takuma Asano - JPN vs GER - FIFA WC 2022.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T20:12:40.551Z"
+}

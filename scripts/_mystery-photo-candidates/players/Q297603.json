@@ -1,0 +1,567 @@
+{
+ "id": "Q297603",
+ "name": "Nemanja Matić",
+ "era": "playing now",
+ "rank": 612,
+ "category": "Nemanja Matić",
+ "categoriesOnRecord": [
+  "Nemanja Matić"
+ ],
+ "p18": [
+  "Nemanja Matić 2018 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 14,
+  "file name: a joining word": 11,
+  "file name: another player's last name": 18,
+  "file name: another player's whole name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "under 400 px, or very wide": 6,
+  "description: another player's last name": 2,
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 89
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nemanja Matić"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Nemanja Matić",
+    "Nemanja Matić by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Nemanja Matić",
+    "Nemanja Matić by year",
+    "Nemanja Matić in 2012"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Nemanja Matić",
+    "Nemanja Matić by year",
+    "Nemanja Matić in 2014"
+   ],
+   "files": 15,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Nemanja Matić",
+    "Nemanja Matić by year",
+    "Nemanja Matić in 2015"
+   ],
+   "files": 15,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Nemanja Matić",
+    "Nemanja Matić by year",
+    "Nemanja Matić in 2016"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Nemanja Matić",
+    "Nemanja Matić by year",
+    "Nemanja Matić in 2017"
+   ],
+   "files": 41,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Nemanja Matić",
+    "Nemanja Matić by year",
+    "Nemanja Matić in 2018"
+   ],
+   "files": 15,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Nemanja Matić",
+    "Nemanja Matić by year",
+    "Nemanja Matić in 2019"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Nemanja Matić",
+    "Nemanja Matić by year",
+    "Nemanja Matić in 2021"
+   ],
+   "files": 26,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Nemanja Matić",
+    "Nemanja Matić by year",
+    "Nemanja Matić in 2022"
+   ],
+   "files": 18,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Nemanja Matić",
+    "Nemanja Matić by year",
+    "Nemanja Matić in 2023"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 149,
+ "someoneElse": [
+  [
+   "Chelsea 3 Aston Villa 0 (15372384705).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Nemanja Matić and Artem Kravets - Неманья Матич и Артем Кравец (22326217656).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nemanja Matić and Serhiy Sydorchuk - Неманья Матич и Сергей Сидорчук (22352235605).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nemanja Matić and Yevhen Khacheridi - Неманья Матич и Евгений Хачериди (22326214826).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nemanja Matić, Aleksandar Dragovic and Yevhen Khacheridi - Неманья Матич, Александар Драгович и Евгений Хачериди (22164506768).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Barkley Matic.jpg",
+   "another player's last name",
+   "barkley"
+  ],
+  [
+   "Sunderland 3 Chelsea 2 Cattermole Matic.jpg",
+   "another player's last name",
+   "cattermole"
+  ],
+  [
+   "Jamie Vardy January 2017.jpg",
+   "another player's whole name",
+   "jamie vardy"
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (03).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (16).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (29).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (30).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (33).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Mendy LCFC.jpg",
+   "another player's last name",
+   "mendy"
+  ],
+  [
+   "Press Tren CSKA - MU (4).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 025.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 065.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 066.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 075.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 102.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 112.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 114.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Manchester United v Liverpool, 10 March 2018 (12).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (01).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (07).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (15).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v BSC Young Boys, 8 December 2021 (37).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (03).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (06).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (09).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (18).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (02).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (27).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (28).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (22).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 28.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 38.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 44 (edited).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 44.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 53.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 64.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Lens - Stade Rennais (20-08-2023) 25.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Stade Rennais (20-08-2023) 44.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Stade Rennais (20-08-2023) 47.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "doubts": [
+  [
+   "Nemanja Matic'14.JPG",
+   "description: another player's last name",
+   "soma"
+  ],
+  [
+   "Nemanja Matić - Неманья Матич (22352237365).jpg",
+   "its text names another player",
+   "\"diego costa\""
+  ],
+  [
+   "Nemanja Matić 2022.jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Arsenal 1 Chelsea 0 (20071401648).jpg",
+   "its text names another player",
+   "\"loic remy\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nemanja Matić 27 September 2017 cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nemanja_Mati%C4%87_27_September_2017_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Nemanja_Mati%C4%87_27_September_2017_cropped.jpg/500px-Nemanja_Mati%C4%87_27_September_2017_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 765,
+    "original": false
+   },
+   "original": {
+    "w": 653,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Nemanja_Mati%C4%87_27_September_2017_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-09-27",
+   "object": "Nemanja Matić 27 September 2017 cropped",
+   "desc": "Матч между ЦСКА и «Манчестер Юнайтед» 27 сентября 2017 года",
+   "cats": [
+    "CSKA Moscow v Manchester United, 27 September 2017",
+    "Nemanja Matić in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Nemanja Matić",
+     "Nemanja Matić by year",
+     "Nemanja Matić in 2017"
+    ]
+   ],
+   "photoKey": "nemanjamatic27september2017",
+   "photoNumber": null,
+   "passed": [
+    "in \"Nemanja Matić > Nemanja Matić by year > Nemanja Matić in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "653 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ser-Swi (27).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ser-Swi_(27).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Ser-Swi_%2827%29.jpg/500px-Ser-Swi_%2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 674,
+    "original": false
+   },
+   "original": {
+    "w": 741,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Ser-Swi_%2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "Taken on 24 June 2018, 00:44:00",
+   "object": "Ser-Swi (27)",
+   "desc": "Nemanja Matić",
+   "cats": [
+    "2018 FIFA World Cup Match 26, Serbia v Switzerland",
+    "Nemanja Matić in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Nemanja Matić",
+     "Nemanja Matić by year",
+     "Nemanja Matić in 2018"
+    ]
+   ],
+   "photoKey": "serswi27",
+   "photoNumber": null,
+   "passed": [
+    "in \"Nemanja Matić > Nemanja Matić by year > Nemanja Matić in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "741 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Zenit-Benfica2012 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Benfica2012_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Zenit-Benfica2012_%286%29.jpg/500px-Zenit-Benfica2012_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 776,
+    "original": false
+   },
+   "original": {
+    "w": 635,
+    "h": 985,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Zenit-Benfica2012_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2012-02-15 22:52:31",
+   "object": "Zenit-Benfica2012 (6)",
+   "desc": "Nemanja Matić",
+   "cats": [
+    "Nemanja Matić in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Nemanja Matić",
+     "Nemanja Matić by year",
+     "Nemanja Matić in 2012"
+    ]
+   ],
+   "photoKey": "zenitbenfica20126",
+   "photoNumber": null,
+   "passed": [
+    "in \"Nemanja Matić > Nemanja Matić by year > Nemanja Matić in 2012\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "635 x 985: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Zenit-Benfica2012 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Benfica2012_(2).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Zenit-Benfica2012_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 443,
+    "h": 894,
+    "original": true
+   },
+   "original": {
+    "w": 443,
+    "h": 894,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Zenit-Benfica2012_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2012-02-15 22:25:34",
+   "object": "Zenit-Benfica2012 (2)",
+   "desc": "Nemanja Matić",
+   "cats": [
+    "Nemanja Matić in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Nemanja Matić",
+     "Nemanja Matić by year",
+     "Nemanja Matić in 2012"
+    ]
+   ],
+   "photoKey": "zenitbenfica20122",
+   "photoNumber": null,
+   "passed": [
+    "in \"Nemanja Matić > Nemanja Matić by year > Nemanja Matić in 2012\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "443 x 894: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T20:16:33.125Z"
+}

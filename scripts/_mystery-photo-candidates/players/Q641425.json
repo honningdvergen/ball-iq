@@ -1,0 +1,407 @@
+{
+ "id": "Q641425",
+ "name": "Fabinho",
+ "era": "playing now",
+ "rank": 695,
+ "category": "Fábio Henrique Tavares",
+ "categoriesOnRecord": [
+  "Fábio Henrique Tavares"
+ ],
+ "p18": [
+  "Fabinho Brazil V Morocco 13 June 2026-70.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "file name: a joining word": 5,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: another player's last name": 1,
+  "also in another person's category": 2,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fábio Henrique Tavares"
+   ],
+   "files": 30,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "Ayyoub Bouaddi Brazil V Morocco 13 June 2026-90.jpg",
+   "another player's whole name",
+   "ayyoub bouaddi"
+  ],
+  [
+   "Brazil vs Chile (16837389379).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC RB Salzburg vs. Liverpool FC (2022-07-27, Testspiel) 37.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, 14 August 2019 07.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 13 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 13.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Noussair Mazraoui Fabinho Yassine Bounou Brazil V Morocco 13 June 2026-158.jpg",
+   "another player's whole name",
+   "noussair mazraoui"
+  ],
+  [
+   "Tosun's Back in match situation (2017).jpg",
+   "another player's last name",
+   "tosun"
+  ]
+ ],
+ "doubts": [
+  [
+   "Fabinho 564.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Fabinho (given name)\")"
+  ],
+  [
+   "Fabinho 569.png",
+   "description: another player's last name",
+   "fabio"
+  ],
+  [
+   "Fabinho Brazil V Morocco 13 June 2026-154.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Azzedine Ounahi\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Fabinho (43934382122) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabinho_(43934382122)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Fabinho_%2843934382122%29_%28cropped%29.jpg/500px-Fabinho_%2843934382122%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 714,
+    "original": false
+   },
+   "original": {
+    "w": 1735,
+    "h": 2477,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Fabinho_%2843934382122%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kevin Walsh from Preston Brook, England",
+   "date": "2018-08-07 19:38",
+   "object": "Fabinho (43934382122) (cropped)",
+   "desc": "Fabinho",
+   "cats": [
+    "Fábio Henrique Tavares"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fábio Henrique Tavares"
+    ]
+   ],
+   "photoKey": "fabinho43934382122",
+   "photoNumber": "43934382122",
+   "passed": [
+    "in his own category \"Fábio Henrique Tavares\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1735 x 2477: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Fabinho (43934382122) (cropped) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabinho_(43934382122)_(cropped)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Fabinho_%2843934382122%29_%28cropped%29_%28cropped%29.jpg/500px-Fabinho_%2843934382122%29_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1023,
+    "h": 1364,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Fabinho_%2843934382122%29_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kevin Walsh from Preston Brook, England",
+   "date": "2018-08-07 19:38",
+   "object": "Fabinho (43934382122) (cropped) (cropped)",
+   "desc": "Fabinho",
+   "cats": [
+    "Fábio Henrique Tavares"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fábio Henrique Tavares"
+    ]
+   ],
+   "photoKey": "fabinho43934382122",
+   "photoNumber": "43934382122",
+   "passed": [
+    "in his own category \"Fábio Henrique Tavares\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1023 x 1364: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Fabinho (43934382122).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabinho_(43934382122).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Fabinho_%2843934382122%29.jpg/500px-Fabinho_%2843934382122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5616,
+    "h": 3744,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Fabinho_%2843934382122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kevin Walsh from Preston Brook, England",
+   "date": "2018-08-07 19:38",
+   "object": "Fabinho (43934382122)",
+   "desc": "Fabinho",
+   "cats": [
+    "Fábio Henrique Tavares"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fábio Henrique Tavares"
+    ]
+   ],
+   "photoKey": "fabinho43934382122",
+   "photoNumber": "43934382122",
+   "passed": [
+    "in his own category \"Fábio Henrique Tavares\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "5616 x 3744: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Fabinho UEFA Super Cup 2019(cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabinho_UEFA_Super_Cup_2019(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Fabinho_UEFA_Super_Cup_2019%28cropped%29.jpg/500px-Fabinho_UEFA_Super_Cup_2019%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 775,
+    "original": false
+   },
+   "original": {
+    "w": 720,
+    "h": 1116,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Fabinho_UEFA_Super_Cup_2019%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mehdi Bolourian",
+   "date": "2019-08-14",
+   "object": "Fabinho UEFA Super Cup 2019(cropped)",
+   "desc": "Liverpool vs. Chelsea, 2019 UEFA Super Cup",
+   "cats": [
+    "2019 UEFA Super Cup",
+    "Fábio Henrique Tavares"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fábio Henrique Tavares"
+    ]
+   ],
+   "photoKey": "fabinhouefasupercup2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fábio Henrique Tavares\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "720 x 1116: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "399060 sPICT - копия.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:399060_sPICT_-_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/399060_sPICT_-_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg/500px-399060_sPICT_-_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1036,
+    "original": false
+   },
+   "original": {
+    "w": 507,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/399060_sPICT_-_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2016-07-19 19:31:27",
+   "object": "399060 sPICT - копия",
+   "desc": "Fabinho",
+   "cats": [
+    "Fábio Henrique Tavares"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fábio Henrique Tavares"
+    ]
+   ],
+   "photoKey": "399060spict",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fábio Henrique Tavares\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "507 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Team Brazil at 2026 FIFA World Cup by YantsImages 01 (Fabinho).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Team_Brazil_at_2026_FIFA_World_Cup_by_YantsImages_01_(Fabinho).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Team_Brazil_at_2026_FIFA_World_Cup_by_YantsImages_01_%28Fabinho%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 411,
+    "h": 570,
+    "original": true
+   },
+   "original": {
+    "w": 411,
+    "h": 570,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Team_Brazil_at_2026_FIFA_World_Cup_by_YantsImages_01_%28Fabinho%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-14 02:01:59",
+   "object": "Team Brazil at 2026 FIFA World Cup by YantsImages 01 (Fabinho)",
+   "desc": "EAST RUTHERFORD, UNITED STATES - June 13: Players of Brazil pose for the photo during the FIFA World Cup 2026 Group C match between Brazil and Morocco at New York New Jersey Stadium on June 13, 2026 in East Rutherford, New Jersey.",
+   "cats": [
+    "2026 FIFA World Cup Match 7, Brazil v Morocco",
+    "Fábio Henrique Tavares",
+    "Group photographs of Brazil national association football team",
+    "WikiPortraits at 2026 FIFA World Cup (Brazil v Morocco, 13 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fábio Henrique Tavares"
+    ]
+   ],
+   "photoKey": "teambrazilat2026fifaworldcupbyyantsimages01fabinho",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fábio Henrique Tavares\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "411 x 570: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2071 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2071_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2071_by_Stepro.jpg/500px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2071_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2071_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-21",
+   "object": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2071 by Stepro",
+   "desc": "Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool: Fabinho (FC Liverpool, 3) am Boden",
+   "cats": [
+    "2022-07-21 RB Leipzig - FC Liverpool",
+    "Fábio Henrique Tavares"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fábio Henrique Tavares"
+    ]
+   ],
+   "photoKey": "20220721fussballmannerfreundschaftsspielrbleipzigfcliverpool1dx2071bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fábio Henrique Tavares\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3872 x 2581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-02T20:17:08.799Z"
+}

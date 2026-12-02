@@ -1,0 +1,112 @@
+{
+ "id": "Q39444",
+ "name": "Ronaldinho",
+ "era": "stopped in 2015 or later",
+ "rank": 16,
+ "category": "Ronaldinho Gaúcho",
+ "categoriesOnRecord": [
+  "Ronaldinho Gaúcho"
+ ],
+ "p18": [
+  "Sports Festival 2025 - 4 (cropped).jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "file name: another player's last name": 1,
+  "not a picture": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ronaldinho Gaúcho"
+   ],
+   "files": 9,
+   "skipped": [
+    [
+     "Ronaldinho Gaúcho by year",
+     "its title is about something else"
+    ],
+    [
+     "Ronaldinho Gaúcho in art",
+     "art or objects (\"art\")"
+    ],
+    [
+     "Ronaldinho Gaúcho with people",
+     "other people (\"people\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Milan gaúcho.jpg",
+   "another player's last name",
+   "gaucho"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ronaldinho-fcb-2005-2006-home-shirt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho-fcb-2005-2006-home-shirt.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Ronaldinho-fcb-2005-2006-home-shirt.jpg/500px-Ronaldinho-fcb-2005-2006-home-shirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ronaldinho-fcb-2005-2006-home-shirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Strologoff",
+   "date": "2011-01-10",
+   "object": "Ronaldinho-fcb-2005-2006-home-shirt",
+   "desc": "Maillot domicile de Ronaldinho au FC Barcelone 2005-2006",
+   "cats": [
+    "2005 in association football",
+    "2006 in association football",
+    "Association football jerseys of Nike",
+    "Blue and red clothing",
+    "Diminutive in Portuguese language",
+    "FC Barcelona in 2005",
+    "FC Barcelona in 2006",
+    "FC Barcelona merchandising",
+    "Number 10 on association football kits",
+    "Ronaldinho Gaúcho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ronaldinho Gaúcho"
+    ]
+   ],
+   "photoKey": "ronaldinhofcb20052006homeshirt",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ronaldinho Gaúcho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1200 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:18:20.686Z"
+}

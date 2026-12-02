@@ -1,0 +1,43 @@
+{
+ "id": "Q380703",
+ "name": "Tadanari Lee",
+ "era": "playing now",
+ "rank": 562,
+ "category": "Tadanari Lee",
+ "categoriesOnRecord": [
+  "Tadanari Lee"
+ ],
+ "p18": [
+  "Tadanari Lee.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tadanari Lee"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Júbilo Iwata vs Sanfrecce Hiroshima- huddle.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T20:15:40.662Z"
+}

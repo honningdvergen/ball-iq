@@ -1,0 +1,266 @@
+{
+ "id": "Q27694",
+ "name": "Emre Can",
+ "era": "playing now",
+ "rank": 408,
+ "category": "Emre Can (footballer)",
+ "categoriesOnRecord": [
+  "Emre Can (footballer)"
+ ],
+ "p18": [
+  "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–148 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's last name": 3,
+  "a scene, by its name": 7,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "under 400 px, or very wide": 1,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emre Can (footballer)"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Emre Can (footballer)",
+    "Emre Can (footballer) in 2014"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Emre Can (footballer)",
+    "Emre Can (footballer) in 2015"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Emre Can (footballer)",
+    "Emre Can (footballer) in 2016"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Emre Can (footballer)",
+    "Emre Can (footballer) in 2017"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Emre Can (footballer)",
+    "Emre Can (footballer) in 2018"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Emre Can (footballer)",
+    "Emre Can (footballer) in 2023"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "someoneElse": [
+  [
+   "Emre Can and Seydou Keita.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Liverpool FC warm-up before the game vs Roma 2014 (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Can costa.png",
+   "another player's last name",
+   "costa"
+  ],
+  [
+   "Messi & Can.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Germany VS. Cameroon (3) (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Spartak Moscow VS. Liverpool (10).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Manchester United v Liverpool, 10 March 2018 (18).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Liverpool, 10 March 2018 (29).jpg",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Emre Can (15626303365).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emre_Can_(15626303365).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Emre_Can_%2815626303365%29.jpg/500px-Emre_Can_%2815626303365%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 402,
+    "original": false
+   },
+   "original": {
+    "w": 4637,
+    "h": 3728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Emre_Can_%2815626303365%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Kamran Hussain",
+   "date": "2014-10-25 15:00",
+   "object": "Emre Can (15626303365)",
+   "desc": "Liverpool v Hull City 25-10-14",
+   "cats": [
+    "Emre Can (footballer) in 2014",
+    "Men wearing red T-shirts"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Emre Can (footballer)",
+     "Emre Can (footballer) in 2014"
+    ]
+   ],
+   "photoKey": "emrecan15626303365",
+   "photoNumber": "15626303365",
+   "passed": [
+    "in \"Emre Can (footballer) > Emre Can (footballer) in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "4637 x 3728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Liver-SM 2017 (14).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Liver-SM_2017_(14).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Liver-SM_2017_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 489,
+    "h": 790,
+    "original": true
+   },
+   "original": {
+    "w": 489,
+    "h": 790,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Liver-SM_2017_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "2018-01-07 15:08:28",
+   "object": "Liver-SM 2017 (14)",
+   "desc": "Emre Can",
+   "cats": [
+    "Emre Can (footballer) in 2017",
+    "Liverpool VS. Spartak Moscow 6 December 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Emre Can (footballer)",
+     "Emre Can (footballer) in 2017"
+    ]
+   ],
+   "photoKey": "liversm201714",
+   "photoNumber": null,
+   "passed": [
+    "in \"Emre Can (footballer) > Emre Can (footballer) in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "489 x 790: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "2017 Confederations Cup - Final - Emre Can.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Confederations_Cup_-_Final_-_Emre_Can.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2017_Confederations_Cup_-_Final_-_Emre_Can.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 456,
+    "h": 1326,
+    "original": true
+   },
+   "original": {
+    "w": 456,
+    "h": 1326,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2017_Confederations_Cup_-_Final_-_Emre_Can.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Voltmetro",
+   "date": "2017-07-02 23:03:14",
+   "object": "2017 Confederations Cup - Final - Emre Can",
+   "desc": "Финал Кубка конфедераций 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 16, Chile v Germany",
+    "Emre Can (footballer) in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Emre Can (footballer)",
+     "Emre Can (footballer) in 2017"
+    ]
+   ],
+   "photoKey": "2017confederationscupfinalemrecan",
+   "photoNumber": null,
+   "passed": [
+    "in \"Emre Can (footballer) > Emre Can (footballer) in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "456 x 1326: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-02T20:13:08.610Z"
+}

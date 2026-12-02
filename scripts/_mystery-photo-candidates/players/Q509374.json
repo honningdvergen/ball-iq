@@ -1,0 +1,440 @@
+{
+ "id": "Q509374",
+ "name": "Juan Cuadrado",
+ "era": "playing now",
+ "rank": 639,
+ "category": "Juan Cuadrado",
+ "categoriesOnRecord": [
+  "Juan Cuadrado"
+ ],
+ "p18": [
+  "Juan Cuadrado 2019 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 2,
+  "file name: a joining word": 18,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 37,
+  "also in another person's category": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Juan Cuadrado"
+   ],
+   "files": 74,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 74,
+ "someoneElse": [
+  [
+   "Aston Villa 1 Chelsea 2 (16284227968).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Aston Villa 1 Chelsea 2 (16285683369).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (11).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (15).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (25).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (27).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (4).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (5).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 - Juan Cuadrado.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 40.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 41.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 49.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 60.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Juan Cuadrado, FC Zenit vs Juventus FC (UCL); 20 Oct 2021.png",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Poland vs Colombia 2018 World Cup 11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Poland vs Colombia 2018 World Cup 24.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Poland vs Colombia 2018 World Cup 34.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Poland vs Colombia 2018 World Cup 37.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Policía de Infancia y Adolescencia - Selección Colombia I.jpeg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Argentina - Colombia 2022 (33) - Juan Cuadrado (cropped).jpg",
+   "description: another player's last name",
+   "mario"
+  ],
+  [
+   "FWC 2018 - Round of 16 - COL v ENG - Photo 099.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Wílmar Barrios\")"
+  ],
+  [
+   "FWC 2018 - Round of 16 - COL v ENG - Photo 100.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"John Stones\")"
+  ],
+  [
+   "FWC 2018 - Round of 16 - COL v ENG - Photo 101.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Danny Rose\")"
+  ],
+  [
+   "FWC 2018 - Round of 16 - COL v ENG - Photo 105.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jordan Pickford\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Cuadrado 2017 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuadrado_2017_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Cuadrado_2017_%28cropped%29.jpg/500px-Cuadrado_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 849,
+    "original": false
+   },
+   "original": {
+    "w": 1900,
+    "h": 3226,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Cuadrado_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Original: Leandro Ceruti from Rosta, Italia Derivative work: Dudek1337",
+   "date": "2017-05-21 15:37",
+   "object": "Cuadrado 2017 (cropped)",
+   "desc": "Torino, Juventus Stadium, 21 maggio 2017. Il calciatore della Juventus, Juan Cuadrado, nel corso della vittoriosa sfida interna contro il Crotone (3-0) valevole per la 37ª giornata del campionato italiano di Serie A 2016-17.",
+   "cats": [
+    "2016-17 Serie A - Juventus FC v FC Crotone",
+    "Juan Cuadrado",
+    "Juventus FC team jerseys (Adidas)",
+    "People of Colombia in 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juan Cuadrado"
+    ]
+   ],
+   "photoKey": "cuadrado2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juan Cuadrado\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1900 x 3226: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Cuadrado 2017 (edited).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuadrado_2017_(edited).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Cuadrado_2017_%28edited%29.jpg/500px-Cuadrado_2017_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2525,
+    "h": 3370,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Cuadrado_2017_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Original: Leandro Ceruti from Rosta, Italia / Derivative work: Danyele",
+   "date": "2017-05-21 15:37:53",
+   "object": "Cuadrado 2017 (edited)",
+   "desc": "Torino, Juventus Stadium, 21 maggio 2017. Il calciatore della Juventus, Juan Cuadrado, nel corso della vittoriosa sfida interna contro il Crotone (3-0) valevole per la 37ª giornata del campionato italiano di Serie A 2016-17.",
+   "cats": [
+    "2016-17 Serie A - Juventus FC v FC Crotone",
+    "Juan Cuadrado",
+    "Juventus FC team jerseys (Adidas)",
+    "People of Colombia in 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juan Cuadrado"
+    ]
+   ],
+   "photoKey": "cuadrado2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juan Cuadrado\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2525 x 3370: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Cuadrado 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuadrado_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Cuadrado_2017.jpg/500px-Cuadrado_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5152,
+    "h": 3864,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Cuadrado_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Leandro Ceruti from Rosta, Italia",
+   "date": "2017-05-21 15:37",
+   "object": "Cuadrado 2017",
+   "desc": "Torino, Juventus Stadium, 21 maggio 2017. Il calciatore della Juventus, Juan Cuadrado, nel corso della vittoriosa sfida interna contro il Crotone (3-0) valevole per la 37ª giornata del campionato italiano di Serie A 2016-17.",
+   "cats": [
+    "2016-17 Serie A - Juventus FC v FC Crotone",
+    "Juan Cuadrado",
+    "Juventus FC team jerseys (Adidas)",
+    "People of Colombia in 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juan Cuadrado"
+    ]
+   ],
+   "photoKey": "cuadrado2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juan Cuadrado\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5152 x 3864: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 100 - Juan Cuadrado (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_100_-_Juan_Cuadrado_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_100_-_Juan_Cuadrado_%28cropped%29.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_100_-_Juan_Cuadrado_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 600,
+    "original": false
+   },
+   "original": {
+    "w": 1830,
+    "h": 2195,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_100_-_Juan_Cuadrado_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Original: Oleg Bkhambri (Voltmetro) / Derivative work: Danyele",
+   "date": "Taken on 3 July 2018, 23:57:11",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 100 - Juan Cuadrado (cropped)",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England. Juan Cuadrado before his penalty kick during the shoot-out. This photo was taken from B103 block of Spartak Stadium, Row 1.",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Juan Cuadrado"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juan Cuadrado"
+    ]
+   ],
+   "photoKey": "fwc2018roundof16colvengphoto100juancuadrado",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juan Cuadrado\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1830 x 2195: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 100 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_100_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_100_%28cropped%29.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_100_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 748,
+    "original": false
+   },
+   "original": {
+    "w": 894,
+    "h": 1337,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_100_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Oleg Bkhambri (Voltmetro)",
+   "date": "2018-07-03 23:57:11",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 100 (cropped)",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England. Juan Cuadrado before his penalty kick during the shoot-out",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Juan Cuadrado"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juan Cuadrado"
+    ]
+   ],
+   "photoKey": "fwc2018roundof16colvengphoto100",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juan Cuadrado\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "894 x 1337: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09) 92 - Juan Cuadrado (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Inter_Mailand_(Testspiel_2023-08-09)_92_-_Juan_Cuadrado_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/FC_Salzburg_gegen_Inter_Mailand_%28Testspiel_2023-08-09%29_92_-_Juan_Cuadrado_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 400,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 400,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/FC_Salzburg_gegen_Inter_Mailand_%28Testspiel_2023-08-09%29_92_-_Juan_Cuadrado_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Original: Werner100359 / Derivative work: Danyele",
+   "date": "2023-08-09 18:04:31",
+   "object": "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09) 92 - Juan Cuadrado (cropped)",
+   "desc": "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09): Juan Cuadrado.",
+   "cats": [
+    "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09)",
+    "Juan Cuadrado"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juan Cuadrado"
+    ]
+   ],
+   "photoKey": "fcsalzburggegenintermailandtestspiel2023080992juancuadrado",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juan Cuadrado\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "400 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-02T20:16:43.072Z"
+}

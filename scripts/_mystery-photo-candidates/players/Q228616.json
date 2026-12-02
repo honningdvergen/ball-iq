@@ -1,0 +1,109 @@
+{
+ "id": "Q228616",
+ "name": "Marta",
+ "era": "playing now",
+ "rank": 300,
+ "category": "Marta Vieira da Silva",
+ "categoriesOnRecord": [
+  "Marta Vieira da Silva"
+ ],
+ "p18": [
+  "NC Courage vs Orlando Pride (Jun 2024) 073 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marta Vieira da Silva"
+   ],
+   "files": 3,
+   "skipped": [
+    [
+     "Marta Vieira da Silva by decade",
+     "its title is about something else"
+    ],
+    [
+     "Marta Vieira da Silva by year",
+     "its title is about something else"
+    ],
+    [
+     "Luiz Inácio Lula da Silva and Marta Vieira da Silva",
+     "its title is about something else"
+    ],
+    [
+     "Marta Vieira da Silva and Rosângela Lula da Silva",
+     "someone else too"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Luka Modrić (2018) and Marta Vieira (2013).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "NC Courage vs Orlando Pride (Jul 2026) 07.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "National Football Museum displays 17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:National_Football_Museum_displays_17.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/National_Football_Museum_displays_17.jpg/500px-National_Football_Museum_displays_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/National_Football_Museum_displays_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Hmickey",
+   "date": "2025-07-23",
+   "object": "National Football Museum displays 17",
+   "desc": "A shirt worn by Marta in the 2003 Women’s World Cup",
+   "cats": [
+    "Collection of the National Football Museum",
+    "Marta Vieira da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marta Vieira da Silva"
+    ]
+   ],
+   "photoKey": "nationalfootballmuseumdisplays17",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marta Vieira da Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:11:56.530Z"
+}

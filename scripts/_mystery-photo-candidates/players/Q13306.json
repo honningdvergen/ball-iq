@@ -1,0 +1,271 @@
+{
+ "id": "Q13306",
+ "name": "Alexandre Lacazette",
+ "era": "playing now",
+ "rank": 716,
+ "category": "Alexandre Lacazette",
+ "categoriesOnRecord": [
+  "Alexandre Lacazette"
+ ],
+ "p18": [
+  "Alexandre Lacazette at Baku before 2019 UEFA Europe League Final.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: another player's last name": 1,
+  "file name: a joining word": 6,
+  "also in another person's category": 2,
+  "under 400 px, or very wide": 8,
+  "his whole name is not in its name or description": 19,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alexandre Lacazette"
+   ],
+   "files": 43,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 43,
+ "someoneElse": [
+  [
+   "Aubameyang-Vbet.png",
+   "another player's last name",
+   "aubameyang"
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 17.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 18.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Lacazette vs MHSC 7 May 2023.png",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 13.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 41.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 42.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "1 Alexandre Lacazette 2018.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Eddie Nketiah\")"
+  ],
+  [
+   "Alexandre Lacazette 2018.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Eden Hazard in 2018\")"
+  ],
+  [
+   "RennesLyon110812 OL Echauff.JPG",
+   "its text names another player",
+   "\"anthony reveillere\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "1 Alexandre Lacazette 2018 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_Alexandre_Lacazette_2018_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/1_Alexandre_Lacazette_2018_%28cropped%29.jpg/500px-1_Alexandre_Lacazette_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 722,
+    "original": false
+   },
+   "original": {
+    "w": 1205,
+    "h": 1740,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/1_Alexandre_Lacazette_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2018-07-28 19:22:22",
+   "object": "1 Alexandre Lacazette 2018 (cropped)",
+   "desc": "Alexandre Lacazette Arsenal v PSG International Champions Cup 2018 Singapore National Stadium",
+   "cats": [
+    "Alexandre Lacazette",
+    "Arsenal v Paris Saint-Germain, 28 July 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexandre Lacazette"
+    ]
+   ],
+   "photoKey": "1alexandrelacazette2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexandre Lacazette\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1205 x 1740: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Alexandre Lacazette.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexandre_Lacazette.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Alexandre_Lacazette.jpg/500px-Alexandre_Lacazette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Alexandre_Lacazette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "(:Julien:)",
+   "date": "2011-10-07",
+   "object": "Alexandre Lacazette",
+   "desc": "Alexandre Lacazette, striker of the French U21 national team. Qualifier against Kazakhstan in Clermont-Ferrand.",
+   "cats": [
+    "Alexandre Lacazette",
+    "France national under-21 football team"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexandre Lacazette"
+    ]
+   ],
+   "photoKey": "alexandrelacazette",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexandre Lacazette\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Alexandre Lacazette 2018 May.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexandre_Lacazette_2018_May.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Alexandre_Lacazette_2018_May.jpg/500px-Alexandre_Lacazette_2018_May.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 601,
+    "original": false
+   },
+   "original": {
+    "w": 1089,
+    "h": 1310,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Alexandre_Lacazette_2018_May.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2018-05-06 17:57:50",
+   "object": "Alexandre Lacazette 2018 May",
+   "desc": "Alexandre Lacazette in 2018 May",
+   "cats": [
+    "Alexandre Lacazette"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexandre Lacazette"
+    ]
+   ],
+   "photoKey": "alexandrelacazette2018may",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexandre Lacazette\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1089 x 1310: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Lacazette, Zenit-OL 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lacazette,_Zenit-OL_2015.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Lacazette%2C_Zenit-OL_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 447,
+    "h": 920,
+    "original": true
+   },
+   "original": {
+    "w": 447,
+    "h": 920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Lacazette%2C_Zenit-OL_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-10-20 22:26:15",
+   "object": "Lacazette, Zenit-OL 2015",
+   "desc": "Alexandre Lacazette",
+   "cats": [
+    "Alexandre Lacazette",
+    "Number 10 on sportswear"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexandre Lacazette"
+    ]
+   ],
+   "photoKey": "lacazettezenitol2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexandre Lacazette\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "447 x 920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T20:17:24.887Z"
+}

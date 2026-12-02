@@ -1,0 +1,34 @@
+{
+ "id": "Q108111889",
+ "name": "Gavi",
+ "era": "playing now",
+ "rank": 266,
+ "category": "Gavi (association football player)",
+ "categoriesOnRecord": [
+  "Gavi (association football player)"
+ ],
+ "p18": [
+  "Gavi France v Spain 7.24.26-275 (cropped).jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gavi (association football player)"
+   ],
+   "files": 0,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T20:11:47.581Z"
+}

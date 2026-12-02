@@ -1,0 +1,70 @@
+{
+ "id": "Q26259982",
+ "name": "Matthijs de Ligt",
+ "era": "playing now",
+ "rank": 589,
+ "category": "Matthijs de Ligt",
+ "categoriesOnRecord": [
+  "Matthijs de Ligt"
+ ],
+ "p18": [
+  "Matthijs de Ligt 2018.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: a joining word": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "art, by its name": 1,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 5,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Matthijs de Ligt"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Allianz Arena (25-11-2023) 07.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 02.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 03.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 57.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Netherlands national football team (51100879753).jpg",
+   "its text names another player",
+   "\"bruno martins indi\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T20:15:56.702Z"
+}

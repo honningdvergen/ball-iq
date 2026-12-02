@@ -1,0 +1,213 @@
+{
+ "id": "Q42728914",
+ "name": "Rodrygo",
+ "era": "playing now",
+ "rank": 447,
+ "category": "Rodrygo Goes",
+ "categoriesOnRecord": [
+  "Rodrygo Goes"
+ ],
+ "p18": [
+  "Rodrygo 2023 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: another player's last name": 5,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 5,
+  "art, by its text or categories": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rodrygo Goes"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "2025 04 26 Final de la Copa del Rey - 54482387776 (Vinícius Júnior, Jude Bellingham e Rodrygo Goés) (cropped).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-50-L.Millán (52109789010).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-57-L.Millán (52109310843).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Rodrygo Silva de Goes (cropped).jpg",
+   "another player's last name",
+   "silva"
+  ],
+  [
+   "Santos 0 x 0 São Paulo. Jogo válido pelo Brasileirão 2018, disputado no dia 16 de setembro, na Vila Belmiro (30856653518).jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Santos 0 x 0 São Paulo. Jogo válido pelo Brasileirão 2018, disputado no dia 16 de setembro, na Vila Belmiro (44677814322) (cropped).jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Santos 0 x 0 São Paulo. Jogo válido pelo Brasileirão 2018, disputado no dia 16 de setembro, na Vila Belmiro (44677814322).jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Santos 0 x 0 São Paulo. Jogo válido pelo Brasileirão 2018, disputado no dia 16 de setembro, na Vila Belmiro (44677815362).jpg",
+   "another player's last name",
+   "santos"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rodrygo 2020.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Rodrygo_2020.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Rodrygo_2020.png/500px-Rodrygo_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 523,
+    "original": false
+   },
+   "original": {
+    "w": 883,
+    "h": 924,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Rodrygo_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Real Madrid",
+   "date": "2020-07-29",
+   "object": "Rodrygo 2020",
+   "desc": "Rodrygo in interview with Real Madrid club TV in 2020",
+   "cats": [
+    "Rodrygo Goes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rodrygo Goes"
+    ]
+   ],
+   "photoKey": "rodrygo2020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rodrygo Goes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "883 x 924: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "POST-CARD-MONTAGEM-RODRYGO.png",
+   "page": "https://commons.wikimedia.org/wiki/File:POST-CARD-MONTAGEM-RODRYGO.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/POST-CARD-MONTAGEM-RODRYGO.png/500px-POST-CARD-MONTAGEM-RODRYGO.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1350,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/POST-CARD-MONTAGEM-RODRYGO.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-06-05",
+   "object": "POST-CARD-MONTAGEM-RODRYGO",
+   "desc": "Rodrygo Goes no Sindicato dos Atletas",
+   "cats": [
+    "Brazil national association football team",
+    "Rodrygo Goes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rodrygo Goes"
+    ]
+   ],
+   "photoKey": "postcardmontagemrodrygo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rodrygo Goes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1080 x 1350: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "POST-CARD-MONTAGEM-RODRYGO (cropped).png",
+   "page": "https://commons.wikimedia.org/wiki/File:POST-CARD-MONTAGEM-RODRYGO_(cropped).png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/POST-CARD-MONTAGEM-RODRYGO_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 483,
+    "h": 538,
+    "original": true
+   },
+   "original": {
+    "w": 483,
+    "h": 538,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/POST-CARD-MONTAGEM-RODRYGO_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-06-05",
+   "object": "POST-CARD-MONTAGEM-RODRYGO (cropped)",
+   "desc": "Rodrygo Goes no Sindicato dos Atletas",
+   "cats": [
+    "Brazil national association football team",
+    "Rodrygo Goes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rodrygo Goes"
+    ]
+   ],
+   "photoKey": "postcardmontagemrodrygo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rodrygo Goes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "483 x 538: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-02T20:13:28.653Z"
+}

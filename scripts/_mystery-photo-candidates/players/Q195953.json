@@ -1,0 +1,220 @@
+{
+ "id": "Q195953",
+ "name": "Stefan de Vrij",
+ "era": "playing now",
+ "rank": 656,
+ "category": "Stefan de Vrij",
+ "categoriesOnRecord": [
+  "Stefan de Vrij"
+ ],
+ "p18": [
+  "Stefan de Vrij in 2026.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stefan de Vrij"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "doubts": [
+  [
+   "Stefan De Vrij.JPG",
+   "its text names another player",
+   "\"tim de cler\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Stefan de Vrij in 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stefan_de_Vrij_in_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Stefan_de_Vrij_in_2026.jpg/500px-Stefan_de_Vrij_in_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 676,
+    "original": false
+   },
+   "original": {
+    "w": 572,
+    "h": 773,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Stefan_de_Vrij_in_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Biso",
+   "date": "2026-08-26 06:34:16",
+   "object": "Stefan de Vrij in 2026",
+   "desc": "Stefan de Vrij (Dutch pronunciation: [ˈstefan də ˈfrɛi]; born 5 February 1992) is a Dutch professional footballer who plays as a centre-back for Super League Greece club Panathinaikos and the Netherlands national team.",
+   "cats": [
+    "Stefan de Vrij"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Stefan de Vrij"
+    ]
+   ],
+   "photoKey": "stefandevrijin2026",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "572 x 773: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Stefan de Vrij.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Stefan_de_Vrij.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Stefan_de_Vrij.JPG/500px-Stefan_de_Vrij.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2304,
+    "h": 3072,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Stefan_de_Vrij.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kiekyp",
+   "date": "2010-06-26",
+   "object": "Stefan de Vrij",
+   "desc": "Stefan de Vrij tijdens de eerste training van Feyenoord.",
+   "cats": [
+    "2010-06-27 Feyenoord open training",
+    "Stefan de Vrij"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stefan de Vrij"
+    ]
+   ],
+   "photoKey": "stefandevrij",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stefan de Vrij\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "2304 x 3072: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Stefan de Vrij.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stefan_de_Vrij.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Stefan_de_Vrij.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 437,
+    "h": 560,
+    "original": true
+   },
+   "original": {
+    "w": 437,
+    "h": 560,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Stefan_de_Vrij.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Robert Hertel",
+   "date": "2012-11-22 11:01:08",
+   "object": "Stefan de Vrij",
+   "desc": "Stefan de Vrij training with Feyenoord.",
+   "cats": [
+    "2012-11-22 Feyenoord open training",
+    "Stefan de Vrij"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stefan de Vrij"
+    ]
+   ],
+   "photoKey": "stefandevrij",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stefan de Vrij\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "437 x 560: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "DK-Lazio (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DK-Lazio_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/DK-Lazio_%281%29.jpg/500px-DK-Lazio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 549,
+    "original": false
+   },
+   "original": {
+    "w": 549,
+    "h": 603,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/DK-Lazio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Олег Батрак",
+   "date": "2018-04-06 23:44:18",
+   "object": "DK-Lazio (1)",
+   "desc": "Stefan de Vrij",
+   "cats": [
+    "2018-03-15 Dynamo Kyiv vs Lazio",
+    "Stefan de Vrij"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stefan de Vrij"
+    ]
+   ],
+   "photoKey": "dklazio1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stefan de Vrij\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "549 x 603: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T20:16:54.897Z"
+}

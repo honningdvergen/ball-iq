@@ -1,0 +1,226 @@
+{
+ "id": "Q93563",
+ "name": "Luke Shaw",
+ "era": "playing now",
+ "rank": 257,
+ "category": "Luke Shaw",
+ "categoriesOnRecord": [
+  "Luke Shaw"
+ ],
+ "p18": [
+  "Luke Shaw, Manchester United v Newcastle United, 11 September 2021 (44) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: its name is about a club or a place, not him": 6,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 90,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luke Shaw"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year",
+    "Luke Shaw in 2013"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year",
+    "Luke Shaw in 2015"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year",
+    "Luke Shaw in 2016"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year",
+    "Luke Shaw in 2017"
+   ],
+   "files": 17,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year",
+    "Luke Shaw in 2018"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year",
+    "Luke Shaw in 2019"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year",
+    "Luke Shaw in 2021"
+   ],
+   "files": 47,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year",
+    "Luke Shaw in 2022"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 108,
+ "someoneElse": [
+  [
+   "Shaw vs Arsenal.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Young, Schneiderlin, Shaw - July 2015.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (07).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (14).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (18).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (19).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (20).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v BSC Young Boys, 8 December 2021 (03).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "2022 FIFA World Cup England 0-0 USA - Shaw and Weah.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (17).jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Shaw - July 2015 (cropped).jpg",
+   "its text names another player",
+   "\"ashley young\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Luke Shaw v Cardiff.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luke_Shaw_v_Cardiff.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Luke_Shaw_v_Cardiff.jpg/500px-Luke_Shaw_v_Cardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 662,
+    "original": false
+   },
+   "original": {
+    "w": 1189,
+    "h": 1574,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Luke_Shaw_v_Cardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2013-12-26 15:27:44",
+   "object": "Luke Shaw v Cardiff",
+   "desc": "Luke Shaw playing against Cardiff City on Boxing Day in 2013.",
+   "cats": [
+    "Cardiff City v Southampton, 26 December 2013",
+    "Luke Shaw in 2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Luke Shaw",
+     "Luke Shaw by year",
+     "Luke Shaw in 2013"
+    ]
+   ],
+   "photoKey": "lukeshawvcardiff",
+   "photoNumber": null,
+   "passed": [
+    "in \"Luke Shaw > Luke Shaw by year > Luke Shaw in 2013\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "1189 x 1574: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:11:30.803Z"
+}
