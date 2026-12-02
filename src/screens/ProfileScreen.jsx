@@ -13,7 +13,7 @@ import { MODE_ACCENT, MODE_RGB } from "../lib/accents.js";
 import { rowLine } from "../lib/rowLine.jsx";
 import "./guestProfile.css";
 import "./signedProfile.css";
-import { mateRating, rankMates, badgeCount, nearestBadge, awardableBadges, nextRank, ladder, verdict, faceWord } from "../lib/profileNext.js";
+import { mateRating, rankMates, badgeCount, awardableBadges, nextRank, ladder, verdict, faceWord } from "../lib/profileNext.js";
 import { CALIBRATION } from "../data/cardCalibration.js";
 import { t as tl, useT, fmtLocale } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
@@ -2052,14 +2052,13 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
     // will be back instead.
     const offlineNow = typeof navigator !== "undefined" && navigator.onLine === false;
     const seatNote = loadFailed ? t(offlineNow ? "sp.matesOffline" : "sp.matesFail") : waiting > 0 ? t("sp.reqWaiting", { count: waiting, n: waiting }) : null;
-    // NEXT UP. Three things worth a tap, each from the player's own numbers:
-    // the next rank and what is left to it, the badge nearest to being won,
-    // and the weakest rated area with a quiz in it. A row with nothing true
-    // to say is left out (no weakest before two areas are rated; no badge row
-    // once every badge is held).
+    // NEXT UP. Things worth a tap, each from the player's own numbers: the
+    // next rank and what is left to it, and the weakest rated area with a quiz
+    // in it (left out before two areas are rated). The nearest badge used to
+    // sit here too; Alex, 2 Dec 2026, on "Survivor · Best 10 of 20": "why do we
+    // have the survivor stuff at all there". A collectible read as one of the
+    // player's next steps, so it went; the badges stay one tap away below.
     const nr = nextRank(xp);
-    const nb = nearestBadge({ ids: PHONE_BADGE_IDS, earned, stats, xp, streak: loginStreak });
-    const NbIcon = nb ? PHONE_BADGES.find((b) => b[0] === nb.id)[1] : null;
     const held = badgeCount(earned, PHONE_BADGE_IDS);
     const weak = v.weakest;
     // The area's own colour, lifted until it reads on the card: the Premier
@@ -2104,11 +2103,6 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
         <section className="gp-list">
           <KitRow Icon={Award} ink="#FFC107" rgb="255,193,7" title={levelName(nr.name)}
             sub={nr.top ? t("sp.topRank") : t("pf.toGo", { n: num(nr.toGo) })} onTap={() => openSub("ladder")} />
-          {nb && (
-            <KitRow Icon={NbIcon} ink="#FF9B5A" rgb="255,138,60" title={t(`bd.${nb.id}`)}
-              sub={nb.plain ? t(`bd.${nb.id}.d`) : t(`sp.bd.${nb.kind}`, { n: num(nb.have), m: num(nb.need) })} words={!!nb.plain}
-              onTap={() => { setSelectedBadgeId(nb.id); openSub("badges"); }} />
-          )}
           {weak && (
             // The area as the card six rows up names it ("CLUBS" there, "Clubs"
             // here), in every language, so the two can be matched by eye; and

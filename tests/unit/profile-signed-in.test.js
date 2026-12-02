@@ -74,18 +74,16 @@ describe('what a signed-in player sees on a phone', () => {
     const solo = alone.slice(alone.indexOf('sp-mates'), alone.indexOf('>Next up<'));
     expect(text(solo)).toMatch(/^[^|]*\|Alex\|–\|Add a mate\|Invite\|/);
   });
-  it('next up: the next rank, the nearest badge, the weakest area with a Play; then one Badges row', () => {
+  it('next up: the next rank and the weakest area with a Play, no badge; then one Badges row', () => {
+    // 2 Dec 2026 (Alex, on "Survivor · Best 10 of 20": "why do we have the survivor stuff at all
+    // there"): the nearest badge is no longer one of the next steps. The badges stay one tap away.
     const next = text(rated.slice(rated.indexOf('>Next up<')));
-    // 1,640 XP: Cult Hero is at 3,000. The nearest badge is Veteran (3,000 XP, 55% of the way),
-    // ahead of Obsessed (day 6 of 30) and Faithful (24 of 50 games).
-    expect(next).toMatch(/\|Cult Hero\|1,360 XP to go\|/);
-    expect(next).toMatch(/\|Veteran\|1,640 of 3,000 XP\|/);
-    expect(next).toMatch(/\|Needs work\|Legends · \d+\|Play\|/);
-    expect(next).toMatch(/\|Badges\|4 of 11\|/);
-    // No rating yet: no weakest area is named, so Next up is two rows.
+    expect(next).toMatch(/\|Cult Hero\|1,360 XP to go\|Needs work\|Legends · \d+\|Play\|Badges\|4 of 11\|/);
+    for (const badge of ['Veteran', 'Obsessed', 'Faithful', ' of 3,000 XP']) expect(next.split('|Badges|')[0], badge).not.toContain(badge);
+    // No rating yet: no weakest area is named, so Next up is the rank alone.
     const cold = text(alone.slice(alone.indexOf('>Next up<')));
     expect(cold).not.toContain('Needs work');
-    expect(cold).toMatch(/\|Cult Hero\|1,360 XP to go\|Veteran\|1,640 of 3,000 XP\|Badges\|0 of 11\|/);
+    expect(cold).toMatch(/\|Cult Hero\|1,360 XP to go\|Badges\|0 of 11\|/);
   });
   it('gone from that page: the scouting report, the ladder in full, the friends block, the badge grid', () => {
     for (const p of [rated, alone]) {
@@ -149,7 +147,7 @@ describe('the screens behind its rows', () => {
     expect(PROFILE).toContain('const PHONE_BADGES = (() => { const can = new Set(awardableBadges(BADGE_DEFS.map((b) => b[0]))); return BADGE_DEFS.filter((b) => can.has(b[0])); })();');
     const phoneSrc = PROFILE.slice(PROFILE.indexOf('// ── THE SIGNED-IN PHONE COLUMN'), PROFILE.indexOf('  return (\n    <div className="tab-content profile-screen"'));
     expect(phoneSrc).not.toContain('BADGE_DEFS');
-    expect((phoneSrc.match(/PHONE_BADGE(S|_IDS)\b/g) || []).length).toBeGreaterThanOrEqual(6);
+    expect((phoneSrc.match(/PHONE_BADGE(S|_IDS)\b/g) || []).length).toBeGreaterThanOrEqual(5); // 6 until 2 Dec: Next up's badge row is gone
     // The wide window's grid is as it was: all twelve, Globetrotter among them.
     const g = GOLDEN['profile: signed in, rated, friends and requests'];
     const below = g.slice(g.indexOf('<div class="profile-col-below pd-wide-only">'));
@@ -263,11 +261,6 @@ describe('the words', () => {
       'sp.badges': ['Badges', 'Insignias'],
       'sp.nOfM': ['{n} of {m}', '{n} de {m}'],
       'sp.earned': ['Earned', 'Conseguida'],
-      'sp.bd.day': ['Day {n} of {m}', 'Día {n} de {m}'],
-      'sp.bd.best': ['Best {n} of {m}', 'Mejor marca: {n} de {m}'],
-      'sp.bd.games': ['{n} of {m} games', '{n} de {m} partidas'],
-      'sp.bd.correct': ['{n} of {m} correct', '{n} de {m} aciertos'],
-      'sp.bd.xp': ['{n} of {m} XP', '{n} de {m} XP'],
       'sp.ladder': ['The ladder', 'La escalera'],
       'sp.here': ['You are here', 'Estás aquí'],
       'sp.xpTo': ['{n} XP to {name}', 'Faltan {n} XP para {name}'],
@@ -277,7 +270,7 @@ describe('the words', () => {
     // Every one of them is drawn: a key nothing reads is a key to remove.
     for (const k of Object.keys(want)) {
       const stem = k.replace(/_(one|other)$/, '');
-      const used = PROFILE.includes(`"${stem}"`) || (stem.startsWith('sp.bd.') && PROFILE.includes('`sp.bd.${nb.kind}`'));
+      const used = PROFILE.includes(`"${stem}"`);
       expect(used, k).toBe(true);
     }
     // The Spanish is marked for a native read, the way the file marks it.

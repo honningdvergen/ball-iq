@@ -1572,8 +1572,8 @@ export default registerEnglish({
   'gp.keeps': 'Keeps your card on any phone',
   // The signed-in Profile on a phone (screens/ProfileScreen.jsx, 25 Nov 2026): the card with Share
   // inside it, Mates, Next up, one Badges row, and the screens behind its rows (the ladder, the
-  // badge wall, the mates screen). sp.bd.* is the nearest badge's grey line, by what the badge
-  // counts. pf.noStats and pf.noStatsSub left with the box they named.
+  // badge wall, the mates screen). sp.bd.* (the nearest badge's grey line under Next up) left with
+  // that row on 2 Dec 2026. pf.noStats and pf.noStatsSub left with the box they named.
   'sp.share': 'Share my card',
   'sp.mates': 'Mates',
   'sp.addMate': 'Add a mate',
@@ -1587,11 +1587,6 @@ export default registerEnglish({
   'sp.badges': 'Badges',
   'sp.nOfM': '{n} of {m}',
   'sp.earned': 'Earned',
-  'sp.bd.day': 'Day {n} of {m}',
-  'sp.bd.best': 'Best {n} of {m}',
-  'sp.bd.games': '{n} of {m} games',
-  'sp.bd.correct': '{n} of {m} correct',
-  'sp.bd.xp': '{n} of {m} XP',
   'sp.ladder': 'The ladder',
   'sp.here': 'You are here',
   'sp.xpTo': '{n} XP to {name}',

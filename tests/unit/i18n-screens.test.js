@@ -16,6 +16,10 @@
 //     row for a player's first days: "dd: footle won in 3, everything on,
 //     loading" and the two Daily 7 results. DailyDone.jsx says why. The only
 //     difference in each is that button.)
+// INTENDED CHANGE, 2 Dec 2026 (Profile: no badge under Next up; Alex: "why do we have the survivor stuff
+// at all there"). Eleven entries were replaced, and only those: every signed-in "profile: ..." entry.
+// One rule rewrote each, and the new render matched it byte for byte: the one Next up row styled
+// --mode:#FF9B5A (the nearest badge) is gone. Nothing else in any entry changed.
 // INTENDED CHANGE, 30 Nov 2026 (the app's plain fixes, 3: tap areas). Eleven entries were replaced,
 // and only those: the eleven "results: ..." entries that end on the filled "Back to Home" pill. The
 // new render was dumped with a temporary copy of this test, 90 of 101 entries were byte-identical,
@@ -554,7 +558,7 @@ describe('Spanish (biq_lang=es)', () => {
     // 25 Nov 2026: the signed-in phone column. The scouting report's heading and its quoted verdict
     // left it (the wide window keeps its own "Informe del ojeador"); the verdict is the card's second
     // line, and the Mates card, Next up and the Badges row are under it.
-    for (const s of ['>Nivel europeo · Especialista en Premier League<', 'Compartir mi carta<', '>Colegas<', '>Añadir colega<', '>1 solicitud<', '>Invitar<', '>Ahora toca<', '>Faltan 1360 XP<', '>Veterano<', '>1640 de 3000 XP<', '>Jugar<', '>Insignias<', '>4 de 11<']) expect(p, s).toContain(s);
+    for (const s of ['>Nivel europeo · Especialista en Premier League<', 'Compartir mi carta<', '>Colegas<', '>Añadir colega<', '>1 solicitud<', '>Invitar<', '>Ahora toca<', '>Faltan 1360 XP<', '>Jugar<', '>Insignias<', '>4 de 11<']) expect(p, s).toContain(s);
     expect(p).not.toContain('"Especialista en Premier League"');
     const m = unq(now['profile: signed in, the mates screen with requests and a search']);
     for (const s of ['placeholder="Busca a un colega por su nombre…"', '>Solicitudes recibidas<', '>Aceptar<', 'aria-label="Rechazar"', '>Pendientes<', '>Tus colegas · 2<', '>Retar<']) expect(m, s).toContain(s);
