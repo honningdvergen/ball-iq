@@ -180,9 +180,10 @@ export const states = [
   // A streak that broke a week ago.
   { ...base, state: 'streak-broken', seeds: BROKEN(), run: open },
   // The repair card at the top, with a pill per yesterday's open game (approximate trigger, see REPAIR).
-  { ...base, state: 'streak-repair', seeds: REPAIR(), run: async (p, c) => {
+  // biq_rate_shown: the finish event would otherwise schedule the web rating ask over the card.
+  { ...base, state: 'streak-repair', seeds: { ...REPAIR(), biq_rate_shown: '1' }, run: async (p, c) => {
     await open(p, c);
-    await p.evaluate(() => window.dispatchEvent(new CustomEvent('biq:daily-completed', { detail: { game: 'footle', won: true } })));
+    await p.evaluate(() => window.dispatchEvent(new CustomEvent('biq:daily-completed', { detail: { game: 'trail', won: true } })));
     await p.waitForTimeout(1500);
     // The tick may toast; let it go before the picture.
     await p.waitForTimeout(2500);

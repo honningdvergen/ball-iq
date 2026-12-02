@@ -92,7 +92,8 @@ async function signIn(page, { email, anon = false, username = 'TestPlayer', hold
 // ── Getting there ──────────────────────────────────────────────────────────
 async function openSettings(page, origin, { standalone = false } = {}) {
   await page.goto(`${origin}/play?tab=home`, { waitUntil: 'domcontentloaded' });
-  const gear = standalone ? page.locator('.bn-item').filter({ hasText: /Settings|Ajustes/ }).first() : page.locator('.fd-appbar-settings').first();
+  // An installed app has no app bar: its gear is the icon button at top right.
+  const gear = standalone ? page.locator('button.icon-btn.hdr-ic[aria-label="Settings"]').first() : page.locator('.fd-appbar-settings').first();
   await gear.waitFor({ state: 'visible', timeout: 20000 });
   await page.waitForTimeout(400);
   await gear.click();

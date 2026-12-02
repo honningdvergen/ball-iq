@@ -37,8 +37,9 @@ const NEW_STATS = { gamesPlayed: 0, bestScore: 0, bestStreak: 0, totalAnswered: 
 const PARTWAY_STATS = { gamesPlayed: 1, bestScore: 4, bestStreak: 3, totalAnswered: 6, totalCorrect: 4, catStats: { PL: { s: 3.3, n: 4, c: 3, a: 4 }, UCL: { s: 1.1, n: 2, c: 1, a: 2 } } };
 
 function mate(i, name, scale, extra = {}) {
-  const st = { totalAnswered: 120, catStats: catStats(scale) };
-  return { id: `00000000-0000-4000-8000-00000000010${i}`, username: name, avatar: null, photo: null, total_score: 900 - i * 80, correct_answers: Math.round(120 * 0.66 * scale), stats: st, ...extra };
+  const st = { totalAnswered: 120, gamesPlayed: 17, bestScore: 9, bestStreak: 8, catStats: catStats(scale) };
+  return { id: `00000000-0000-4000-8000-00000000010${i}`, username: name, avatar: null, photo: null, avatar_id: null, avatar_url: null,
+    total_score: 900 - i * 80, games_played: 17, xp: 1900 - i * 150, correct_answers: Math.round(120 * 0.66 * scale), stats: st, ...extra };
 }
 const MATES = [
   mate(1, 'Ingrid S', 1.08),
@@ -193,9 +194,15 @@ export const states = [
   { ...signedBase({ username: 'Kristoffer Haugland-Joh', friendships: [friendship(LONG_MATE), friendship(NEW_MATE), ...MATES.map((m) => friendship(m))] }), state: 'signed-long-names',
     run: (p, c) => openSigned(p, c.origin, {}) },
   { ...signedBase({ friendships: 'fail' }), state: 'signed-mates-failed', run: (p, c) => openSigned(p, c.origin, { friendships: 'fail' }) },
-  { ...signedBase({ friendships: 'fail' }), state: 'signed-offline',
-    run: async (p, c) => { await c.context.setOffline(true); await openSigned(p, c.origin, { friendships: 'fail' }).catch(() => {}); } },
-  { ...signedBase({ friendships: MATES.map((m) => friendship(m)) }), state: 'signed-loading', settle: 100,
+  // Offline: the page loads, the mates load fails, then the phone goes
+  // offline (the harness's `offline` flag, set after run and before the
+  // picture). The app's online listener re-renders the seat's note.
+  { ...signedBase({ friendships: 'fail' }), state: 'signed-offline', offline: true, settle: 1200,
+    run: (p, c) => openSigned(p, c.origin, { friendships: 'fail' }) },
+  // The player's own row held back 20 s. This does NOT draw the card's
+  // "Loading" look: useAuth sets a stand-in profile at once (useAuth.jsx:531),
+  // so authProfile is never empty. The picture shows what the player sees.
+  { ...signedBase({ friendships: MATES.map((m) => friendship(m)) }), state: 'signed-own-row-pending', settle: 100,
     run: async (p, c) => { await signIn(p, { delayProfileMs: 20000 }); await openProfile(p, c.origin); } },
   { ...signedBase({ friendships: MATES.map((m) => friendship(m)) }), state: 'signed-rated-es', lang: 'es', run: (p, c) => openSigned(p, c.origin, {}) },
   { ...signedBase({ friendships: MATES.map((m) => friendship(m)) }), state: 'signed-rated-large-text', textScale: 1.3, run: (p, c) => openSigned(p, c.origin, {}) },
