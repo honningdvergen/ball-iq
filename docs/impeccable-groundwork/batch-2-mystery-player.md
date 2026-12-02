@@ -27,7 +27,7 @@ Player photos come from upload.wikimedia.org, which the harness aborts. Every ca
 | Running streak | `biq_login_streak` at 6 | `MysteryPlayer.jsx:388`, `:447` | `.dd-stk` | `mystery-won-streak-<w>` |
 | Crowd numbers | `get_daily_distribution` with n of 20 or more | `DailyDone.jsx:197`; Mystery's own card draws no verdict, so the crowd changes nothing on the card | | `mystery-won-crowd-<w>` (test numbers, n = 360) |
 | Spanish | `biq_lang` = `es` | i18n | "Defensa · Inglaterra · nacido en 1989" style line, "Compartir mi resultado" | `mystery-won-es-<w>` |
-| Large text | root font size 130% | every size is px; no change | | `mystery-won-large-text-<w>` |
+| Large text | zoom 1.3 (see note in section 2) | the header name is cut at 320; the card grows to 836 (393) and 1017 (320) tall | `.gh-name` | `mystery-won-large-text-<w>` |
 | Card scrolled to its foot | the same win, scrolled so Share is in view | `mystery.css:289-295` | `.mq-fin-career`, `.mq-fin .rc-act` | `mystery-won-scrolled-<w>` (matters at 320, where the card is taller than the screen) |
 | Long name and long career | the longest player name in the last eight weeks (picked at run time) | `mystery.css:283` (`overflow-wrap:anywhere`, `text-wrap:balance`) | `.mq-fin-name` | `mystery-won-long-name-<w>` |
 | 320 wide | every capture at 320 | `dailyDone.css:268` (the chip's slot floor) | | every `-320` file |
@@ -62,6 +62,7 @@ Extra per state:
 - `won-reopen`: win, then open `/play?game=mystery` again.
 - `won-streak`: `biq_login_streak` = `{"streak":6,"lastDay":<day before>,"best":9}`.
 - `won-crowd`: `rpc/get_daily_distribution` = `{ n: 360, won: 316, buckets: {1:3, 2:9, 3:14, 4:22, 5:30, 6:41, 7:38, 8:52, 9:47, 10:60, 0:44} }`. Test numbers.
+- `won-large-text`: Large text is simulated by the harness as CSS zoom 1.3 on `<html>` plus a 130% root font size (the app's sizes are px, so a root font size alone changes nothing). It stands in for iOS Larger Text and Safari's page text size; it is not the same engine path, so the Mac run on a device or simulator should confirm.
 - `won-scrolled`: after the win, `.mq-fin .rc-act` is scrolled into view.
 
 Not captured: hints taken (four guesses, then "Hint ready", then a card in the sheet), signed in, photo, sweep, archive.
@@ -80,6 +81,7 @@ What the run measured (WebKit on Linux; the Mac run should confirm):
 - Taps under 44 on the first screen: none. "Back to Home" (138x40, 44 with its invisible box) is below the first screen in every capture.
 - Positions at 393x852: header 52 tall. The card starts at y 70 and is 621 tall with a six-club career; Share at y 615 to 669. The caption is at y 713 and the list at y 741. For the longest name in the window the card is 797 tall and Share sits at y 791 to 845, the bottom edge of the screen.
 - Positions at 320x568: the card is 643 tall (853 for the longest name), so Share is below the first screen in every capture except `won-scrolled`, where it is at y 257.
+- `won-large-text` (zoom 1.3, rerun with the updated harness): at 393 the card is 836 tall and Share sits at y 828 to 898, past the bottom of the screen. At 320 the card is 1017 tall and the header name is cut to "Myster..." (`.gh-name` text 192px in a 133px box, `app.css:4110`). The player's name and the meta line wrap cleanly; career rows take two lines for long clubs. The streak chip is the flame and number only.
 
 ## 4. Impeccable rules that bear on it
 
@@ -136,4 +138,4 @@ Not tappable but drawn like rows:
 - Career rows are 44px tall with hairlines (`mystery.css:290-291`), the same rhythm as the tappable list rows under the card.
 
 Large text:
-- All sizes are px, so a larger text setting changes nothing.
+- All sizes are px, so only a page zoom makes text larger. Under zoom 1.3 the header name is cut at 320 and Share leaves the first screen at 393 (measured, section 3).

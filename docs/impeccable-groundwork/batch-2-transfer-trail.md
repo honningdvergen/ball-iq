@@ -26,7 +26,7 @@ The pictures show a past day's player. That is allowed by the spoiler rule (a pa
 | Running streak | `biq_login_streak` at 6 | `TransferTrail.jsx:363`, `App.jsx:5683` | `.dd-stk` "Day 7 streak" | `trail-won-streak-<w>` |
 | Crowd numbers | `get_daily_distribution` with n of 20 or more | `DailyDone.jsx:197` (`cardWords`; `pinSub` keeps the name line) | `.rc-v` may read "Top N%" or keep the win word when the player is in the bottom half (`DailyDone.jsx:197-206`, "A HEADLINE MUST NOT RUB IT IN") | `trail-won-crowd-<w>` (test numbers, n = 384) |
 | Spanish | `biq_lang` = `es` | i18n | "Compartir mi resultado", "Jugar" | `trail-won-es-<w>` |
-| Large text | root font size 130% | every size is px; no change | | `trail-won-large-text-<w>` |
+| Large text | zoom 1.3 (see note in section 2) | club names break mid-word beside the labels; the header name is cut at 320 | `.rc-clubs li b` (`overflow-wrap:anywhere`), `.gh-name` (ellipsis) | `trail-won-large-text-<w>` |
 | Longest career | the longest career with the longest club names in the last eight weeks (picked at run time), won on the last attempt | `resultCard.css:100-105` (rows grow, names wrap) | `.rc-clubs li` | `trail-won-long-career-<w>` |
 | 320 wide | every capture at 320 | `resultCard.css:136` (rows tighter, name 15px, "Got him here" 11.5px), `resultCard.css:69`, `dailyDone.css:268` (chip shows the flame and number only) | | every `-320` file |
 | Guest (signed out) | the default here | `DailyDone.jsx:573` | `.dd-xpc.is-guest`, `.dd-xpc-go` | every capture |
@@ -60,7 +60,7 @@ Extra per state:
 - `won-reopen`: win, then open `/play?game=trail` again (a reload lands on the front door, see the Footle notes).
 - `won-streak`: seed `biq_login_streak` = `{"streak":6,"lastDay":<day before>,"best":9}`.
 - `won-crowd`: answer `rpc/get_daily_distribution` with `{ n: 384, won: 323, buckets: {1:0, 2:88, 3:121, 4:74, 5:40, 0:61} }`. Test numbers.
-- `won-es`: `biq_lang` = `es`. `won-large-text`: root font size 130%.
+- `won-es`: `biq_lang` = `es`. `won-large-text`: Large text is simulated by the harness as CSS zoom 1.3 on `<html>` plus a 130% root font size (the app's sizes are px, so a root font size alone changes nothing). It stands in for iOS Larger Text and Safari's page text size; it is not the same engine path, so the Mac run on a device or simulator should confirm.
 - `won-foot`: win with one skip, then scroll to the bottom of the page.
 - After every win the script scrolls back to the top: the guess box pulls the page down while playing (`useKeyboardAwareInput`), so without it the 320 pictures start part-way down the card.
 
@@ -81,6 +81,7 @@ What the run measured (WebKit on Linux; the Mac run should confirm):
 - Positions at 393x852: header 60 tall at the top (the `.gh` with its padding). The card starts at y 66 and is 485 tall for a five-club career; Share at y 479. The list starts at y 615. The XP card is below the first screen. With a six-club career the card is 537 tall and Share is at y 531.
 - Positions at 320x568: Share at y 479 to 529 for a five-club career. For a six-club career it is at y 529 to 579, so its bottom 11px are under the fold. One five-club row is 47 tall at 320 (a name and its label take two lines).
 - Streak chip: 133px with its words at 393, 48px with the flame and number at 320.
+- `won-large-text` (zoom 1.3, rerun with the updated harness): in the green row a short club name breaks one or two letters a line ("Z / e / n / it") because "return" and "Got him here" keep their width (`white-space:nowrap`, `resultCard.css:106`, `:108`) and the name takes what is left (`overflow-wrap:anywhere`, `resultCard.css:105`). A long name breaks inside the word in other rows ("Krasnoda / r"). At 320 the header name is cut to "Transfe..." (`.gh-name` text 169px in a 133px box, `app.css:4110`). The card is 714 tall at 393; Share at y 707. At 320 Share is below the first screen.
 
 ## 4. Impeccable rules that bear on it
 
@@ -144,4 +145,4 @@ Consistency:
 - The header is the shared `.gh` (back tile radius 14, no border, sub line 13.5px), while Footle's finish header is its own (`footle.css:18` back button with a 1px border and radius 10, sub line 12.5px).
 
 Large text:
-- All sizes are px, so a larger text setting changes nothing (`won-large-text` looks like the other one-skip wins).
+- All sizes are px, so only a page zoom makes text larger. Under zoom 1.3, club names on the card break mid-word and the header name is cut at 320 (measured, section 3). Both go against "names never cut" (`resultCard.css:100`).

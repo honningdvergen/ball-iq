@@ -7,7 +7,7 @@ Source files:
 - `src/App.jsx:7829-7843` (the rules sheet behind "?"), `src/App.jsx:2682-2693` (`HOW_TO_PLAY`).
 - Styles: `src/app.css` (`.quiz-wrap` 720, `.q-top` 730, `.prog-wrap` 731, `.q-ctr` 756, `.q-card` 779, `.q-tag` 794, `.q-text` 795 and 265, `.opts` 796, `.opt` 797, `.opt.correct` 828, `.opt.wrong` 834, `.opt-l` 837-839, `.hs-miss` 918, `.new-best` 947, `.ds-eyebrow` 180, `.btn-3d` 197, `.results-actions` 251-254, `.results-row` 255, `.results-exit` 243-246, `.toast` 1657). Most of the playing screen's header row and the Why box are inline styles in `App.jsx`.
 
-Capture status: tested in WebKit (Playwright 1.64.1, WebKit 2370) on Linux on 2 December 2026 against a `vite build` of HEAD with a dummy Supabase key: CAPTURE_LINE
+Capture status: tested in WebKit (Playwright 1.64.1, WebKit 2370) on Linux on 2 December 2026 against a `vite build` of HEAD with a dummy Supabase key: 15 states at 393 and 320 wide, 30 of 30 ok, none skipped. (13 states ran in one pass; the two larger-text states ran in a second pass after the harness gained `textScale`.)
 
 ## 1. States the player can see
 
@@ -35,7 +35,7 @@ Capture status: tested in WebKit (Playwright 1.64.1, WebKit 2370) on Linux on 2 
 | Level-up overlay over the finish | the run's XP (8 per right answer) crosses a rung of `LEVELS` | App.jsx:5864, 8017-8029 | full-screen inline overlay | captured once in `batch-3-results.md` (`results-level-up-overlay`); every Hot Streak state starts at 1000 XP so it does not cover these |
 | Loading | the finish's code is a lazy chunk (`ModeResults`), prefetched while playing | App.jsx:142, 6843-6847, 2516-2560 | `ScreenLoading` ("Loading results", then after 8 s a note and a green "Back to Home") | the stalled version is captured in `batch-3-results.md` (`results-loading-stalled`); the same component serves this finish |
 | 320 wide | every state above at 320 x 568 | | | every `-320` capture |
-| Large text | not applicable to a capture: every size on these screens is in px (app.css has 316 px font sizes and no rem), so a larger root font changes nothing. iOS text size does not reach a web view's px. Browser zoom is the only way a player gets larger text here. | | | none |
+| Large text | `textScale: 1.3`: the harness zooms the page to 130% (the app's sizes are all px, 316 px font sizes and no rem in app.css, so iOS Larger Text does not reach them; zoom is the stand-in) | | same classes | `hotstreak-question-large-text-<w>`, `hotstreak-finish-large-text-<w>` |
 | Offline | not applicable once the round has started: the bank and the finish chunk are already loaded. Offline before the chunk arrives is the loading state above. | | | none |
 | Empty | not applicable: the bank never runs dry (999 questions drawn, `idx % questions.length`, App.jsx:1168) | | | none |
 | Signed out versus signed in | the screens are the same; only the XP and best are stored locally (`biq_hotstreak_best`, `biq_xp`) | App.jsx:3740-3746, 6643-6647 | | all captures are a guest |
@@ -52,6 +52,7 @@ Every state starts a fresh WebKit page on the local build, guest mode, past onbo
 - Long question: answer right until the question is 110+ characters or an option is 34+ characters (at most 35 draws).
 - Rules: tap "?" (`.q-top .icon-btn`).
 - Spanish: localStorage `biq_lang` = `es`.
+- Larger text: the state carries `textScale: 1.3`; the harness sets `zoom` on `<html>` before the app boots.
 - Finish states: answer right N times, then miss until the clock is gone (each miss skipped with Enter), then wait 1.25 s (the number counts up for 900 ms after 250 ms; the best toast comes at 1.4 s).
   - first: no `biq_hotstreak_best`, 3 right.
   - zero: `biq_hotstreak_best` = `6`, 0 right.
@@ -59,13 +60,25 @@ Every state starts a fresh WebKit page on the local build, guest mode, past onbo
   - new best (and 8 or more): `biq_hotstreak_best` = `3`, 9 right.
   - confetti: `biq_hotstreak_best` = `10`, 16 right.
   - Spanish: as new best, with `biq_lang` = `es`.
+  - larger text: as new best, with `textScale: 1.3`.
 - No clock change is needed (`daysBack` 0): nothing here depends on the day.
 
 ## 3. Capture script
 
-`capture-batch-3.mjs` runs `lib/batch-3/hot-streak.mjs`. One screen only: `BIQ_ONLY=hotstreak node docs/impeccable-groundwork/capture-batch-3.mjs`. 13 states at two widths, 26 pictures, plus `measurements-batch-3.json`.
+`capture-batch-3.mjs` runs `lib/batch-3/hot-streak.mjs`. One screen only: `BIQ_ONLY=hotstreak node docs/impeccable-groundwork/capture-batch-3.mjs`. 15 states at two widths, 30 pictures, plus `measurements-batch-3.json`.
 
-MEASURE_BLOCK
+What this run measured (WebKit on Linux; the Mac run should confirm the numbers):
+- Fonts: every visible text is Inter (Inter loaded) except two buttons whose computed font is `-webkit-standard`, the browser default: the "?" in the top bar (`.icon-btn`, app.css:275 sets no `font-family`) and "Got it ✓" on the rules sheet (App.jsx:7838, inline style with no `fontFamily`). On Linux that default happens to be a sans; on a Mac and an iPhone it is Times.
+- Font sizes in use on the playing screen: 11.5, 12, 13, 15, 16, 18, 22 px (10 px with the Why box). On the finish: 11, 13, 14, 15, 17, 88 px. On the rules sheet: 11, 14, 15, 18 px.
+- Taps under 44: "Run it back" is 43 tall (361 x 43 at 393; `.results-actions .btn-3d` sets `min-height: 0` and `padding: 12px 20px`, app.css:252). "Back to Home" (`.results-exit`) is 126 x 37. In a browser the site header adds its own (logo 26 x 26, "Get app" 74 x 34, the five app-bar tabs 26 x 44 at 320 where their labels are hidden); the header is not part of this screen. The back arrow and "?" are 44 x 44; options are 61 tall.
+- Text cut off: none (the only hit was the 1 x 1 screen-reader timer, which the updated harness now skips).
+- Nothing runs off the right edge at 100%. At 130% the site header's app bar runs off the right at 393 (`fd-appbar-tab`, x 316, 90 wide).
+- Positions at 393 x 852: back arrow (16, 20) 44 x 44; timer bar 218 x 3 at y 41; counter at x 298; "?" (333, 20); question card from y 120, 175 to 233 tall; four options 61 tall from y 309 to 367; on a miss the Why box sits at y 590, 82 tall.
+- At 320 x 568 the fourth option is not fully on screen on an ordinary question: options start at y 338 to 367 and end near 609 to 638. On a miss the Why box (and "tap to skip") is below the fold: the player answers with option D and the explanation out of sight (`hotstreak-wrong-why-320`, `hotstreak-long-question-320`, where only the first option and a half show).
+- At 130% on 320 x 568 one option shows above the fold (question card 271 tall, options from y 446, each 78 tall). At 130% on 393 x 852 all four fit, ending near y 830.
+- Finish at 393 x 852: back arrow at (16, 112) under the site header; eyebrow y 132; number y 154, 88 tall; "Run it back" y 376; "Share score" y 427; "Back to Home" y 485. All controls sit in the top 60% of the screen; the bottom 40% is empty. With no XP line (a zero) everything moves up 31.
+- Finish at 320 x 568: everything fits; at 130% on 320 "Back to Home" is below the fold.
+- The best-score toast lands at y 790 (393) and over "Back to Home" at 320 (`hotstreak-finish-new-best-320`).
 
 ## 4. Impeccable rules that bear on it
 
@@ -111,3 +124,6 @@ Facts only.
 11. Emoji in copy: "⚡ Hot Streak record: {n}!" and "⚡ New Hot Streak best: {n}!" (en.js:2166-2167), "🎖️ {cat} mastery" (en.js:2169); "Got it ✓" (en.js:179) on the rules sheet.
 12. "1 pts": the unit is one fixed string (`hs.pts` = "pts", en.js:1098, App.jsx:1287), so a score of 1 reads "1 pts" (`hotstreak-right`).
 13. `fontFamily: "'Inter',sans-serif"` is written inline four times (App.jsx:1286, 1287, 1334, 1339) instead of `var(--font)`. It is still Inter, so nothing renders differently while Inter loads; with Inter missing the fallback is the generic `sans-serif`, not the system stack the token names.
+14. Two buttons do not draw in Inter: `.icon-btn` (app.css:275, the "?" at App.jsx:1280) and the rules sheet's "Got it ✓" (App.jsx:7838). Their computed font is the browser default (`-webkit-standard`, measured), which is Times on Apple devices.
+15. Taps under 44 (measured): "Run it back" 43 tall (app.css:252 sets `min-height: 0`), "Back to Home" (`.results-exit`, app.css:243-245) 37 tall.
+16. At 320 x 568 the fourth option and the whole Why box are below the fold on a normal question (measured, section 3). The mode is a 60-second race and a miss costs 3 seconds.

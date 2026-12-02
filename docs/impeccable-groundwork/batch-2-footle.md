@@ -29,7 +29,7 @@ The "won" finish is the same component for every win. What changes is the number
 | Crowd numbers | `get_daily_distribution` returns n of 20 or more | `DailyDone.jsx:197` (`cardWords`), `dailyResults.js:121` | `.rc-v` reads "Top N%" in place of the win word; the name line stays (`pinSub`) | `footle-won-crowd-<w>` (test numbers, n = 412) |
 | No crowd yet (the default) | fewer than 20 results, or the request fails | `DailyDone.jsx:197` | `.rc-v` is the win word (`footle.win1..6`, `FootballWordle.jsx:122`) | every other capture |
 | Spanish | `biq_lang` = `es` | i18n | same classes; "Compartir mi 3/6", "Nuevos retos en", "Jugar" | `footle-won-es-<w>` |
-| Large text | root font size 130% | nothing changes: every size on this screen is in px (see section 5) | | `footle-won-large-text-<w>` |
+| Large text | zoom 1.3 (see note in section 2) | the card's played rows run past the card's right edge (section 3) | `.rc-pic .wd-cg` container query, `footle.css:330-333` | `footle-won-large-text-<w>` |
 | Long name | the longest answer in the last eight weeks (picked at run time) | `footle.css:330-333` (tiles shrink with `--wd-cols` so the row fits) | `.rc-pic .wd-cg` with a container query | `footle-won-long-name-<w>` |
 | 320 wide | every capture at 320 | `resultCard.css:69` (score 60px, verdict 18px under 360), `footle.css:317`, `dailyDone.css:268` (chip loses its words under 360) | | every `-320` file |
 | Guest (signed out) | the default in this harness | `DailyDone.jsx:583` | `.dd-xpc.is-guest`, `.dd-xpc-go` "Keep it with a free account" | every capture |
@@ -63,7 +63,7 @@ Extra per state:
 - `won-streak`: seed `biq_login_streak` = `{"streak":6,"lastDay":<day before>,"best":9}` (the day number is days since 1970, worked out at run time).
 - `won-crowd`: answer `rpc/get_daily_distribution` with `{ n: 412, won: 364, buckets: {1:6, 2:31, 3:96, 4:118, 5:74, 6:39, 0:48} }`. Test numbers.
 - `won-es`: seed `biq_lang` = `es`, locale `es-ES`.
-- `won-large-text`: root font size set to 130% after load.
+- `won-large-text`: Large text is simulated by the harness as CSS zoom 1.3 on `<html>` plus a 130% root font size (the app's sizes are px, so a root font size alone changes nothing). It stands in for iOS Larger Text and Safari's page text size; it is not the same engine path, so the Mac run on a device or simulator should confirm.
 - `won-foot`: win with two wrong rows, then scroll to the bottom of the page.
 
 Not captured, and how to get them on the Mac:
@@ -87,6 +87,7 @@ What the run measured (WebKit on Linux; the Mac run should confirm):
 - Positions at 393x852: the card starts at y 68. Its Share button sits at y 270 (one row), 362 (three rows), 408 (four rows) and 499 (six rows). The other dailies list starts at y 406 to 635. The XP card is on the first screen for wins of up to four rows (y 668 to 806) and below it for six rows. Page height 1010 to 1239.
 - Positions at 320x568: the card starts at y 54. Share at y 246 to 431, always on the first screen. The XP card is below the first screen in every capture.
 - Streak chip: 133px wide with its words at 393 ("Day 7 streak"), 56px with the flame and number only at 320.
+- `won-large-text` (zoom 1.3, rerun with the updated harness): the seventh tile of every played row runs past the right edge of the screen (rows 382px wide from x 49 at 393; 307px wide from x 42 at 320), so the card's grid does not shrink to fit. The card itself is 463 tall at 393 and Share moves to y 458. The streak chip shows the flame and number only (72px wide). In the list, "Today's Daily 7" breaks onto two lines with "7" alone on the second. Nothing else is cut. Page height 1504 at 393.
 - `won-streak`: a toast ("7-day streak, you're building a habit") sits over the XP card when the picture is taken.
 
 ## 4. Impeccable rules that bear on it
@@ -160,4 +161,4 @@ Contrast (computed from the hexes and alphas, worst stripe):
 - No pair on this screen is under 4.5:1.
 
 Large text:
-- Every size on the finish is in px, so a larger browser text setting changes nothing (the `won-large-text` capture looks the same as the other three-row wins at the same width). iOS Dynamic Type does not reach a web page's px sizes.
+- Every size on the finish is in px (`resultCard.css`, `dailyDone.css`, `footle.css`), so only a zoom of the whole page makes text larger; a larger root font size alone changes nothing. Under zoom 1.3 the played rows overflow the card sideways (measured, section 3): the tile size is `min(48px, (100cqw - 0.5px) / (cols * 1.11 - 0.11))` (`footle.css:331`), and the rows still come out wider than the card.
