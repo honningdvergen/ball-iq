@@ -1096,6 +1096,8 @@ export default registerEnglish({
   // Hot Streak's and True or False's in-game chrome (App.jsx's two engines).
   'hs.header': 'Hot Streak',
   'hs.pts': 'pts',
+  'hs.pts_one': 'pt',
+  'hs.pts_other': 'pts',
   'hs.skip': 'tap to skip →',
   // The install banner and the Footle store badge's caption (App.jsx).
   'ib.label': 'Install Ball IQ',

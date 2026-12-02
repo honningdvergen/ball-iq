@@ -981,6 +981,8 @@ export default {
   // ── i18n step 5 ──
   'hs.header': 'Crono',
   'hs.pts': 'pts',
+  'hs.pts_one': 'pt',
+  'hs.pts_other': 'pts',
   'hs.skip': 'toca para saltar →',
   'ib.label': 'Instalar Ball IQ',
   'ib.title': 'Que no se te pase ni un día',

@@ -163,6 +163,8 @@ describe('the in-game chrome and the banners print through t()', () => {
     const hs = body('function HotStreakEngine(');
     for (const lit of ['⚡🔥 Hot Streak', '>pts<', 'tap to skip', '"30 seconds left"', 'aria-label="Go back"', '> Why?<']) expect(hs, lit).not.toContain(lit);
     for (const k of ['hs.header', 'hs.pts', 'hs.skip', 'quiz.why', 'quiz.secsLeft', 'game.goBack', 'game.howTo']) expect(hs, k).toContain(`t("${k}"`);
+    // A score of 1 reads "1 pt", not "1 pts" (2 Dec 2026): the unit takes the score as its count.
+    expect(hs).toContain('t("hs.pts", { count: score })');
   });
   it('True or False: label, buttons and verdict', () => {
     const tf = body('function TrueFalseEngine(');
