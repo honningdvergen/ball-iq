@@ -327,6 +327,9 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // is said again, or the dot and "still open" for the board left half way on 7 Oct (phone: 7 and 11
 // Oct; wide window: 7, 9, 10 and 11 Oct). Each of those rows' sentences, and the 8 Oct one, is then
 // the one 9368877b's golden had.
+// INTENDED CHANGE, 2 Dec 2026 (buttons that drew in the browser's font). Seven entries were replaced,
+// and only those: every "friend: ..." entry, whose "More options" button gains font-family:inherit
+// in its style. The old golden, rewritten by that one rule, equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
