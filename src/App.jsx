@@ -2077,7 +2077,7 @@ function ResetPasswordOverlay() {
   return (
     <div style={{position:"fixed",top:0,right:0,bottom:0,left:0,inset:0,zIndex:1200,background:"var(--bg)",display:"flex",alignItems:"center",justifyContent:"center",padding:20}}>
       <div style={{width:"100%",maxWidth:360,textAlign:"center"}}>
-        <div style={{fontSize:40,marginBottom:10}}>{done ? "✅" : "🔒"}</div>
+        <span className={`mark-well${done ? " is-grn" : ""}`} style={{marginBottom:14}} aria-hidden="true">{done ? <Check size={24} strokeWidth={2.2} /> : <KeyRound size={24} strokeWidth={2.2} />}</span>
         <div style={{fontSize:20,fontWeight:900,color:"var(--t1)",marginBottom:6}}>{done ? tl("ap.pwUpdated") : tl("ap.pwSet")}</div>
         {done ? (
           <div style={{fontSize:14,color:"var(--t2)"}}>{tl("ap.pwWelcome")}</div>
