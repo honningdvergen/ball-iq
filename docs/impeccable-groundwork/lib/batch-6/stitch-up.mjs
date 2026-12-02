@@ -4,14 +4,18 @@
 // Player) career, so:
 //   - the player picked and played is a Trail answer from a PAST day, 10 to 60
 //     days back, worked out at run time from the app's own source;
+//   - that player is also no daily answer from 3 days ago to 120 days ahead;
 //   - the builder's five random "ideas", and any search result list, are checked
-//     at run time against every daily answer from 3 days ago onward (Trail and
-//     Mystery, the app's own dailyAnswerNames); a list that holds one is
-//     reloaded or the state is skipped, never captured;
+//     at run time against every daily answer from 3 days ago to 30 days ahead
+//     (Trail and Mystery, the app's own dailyAnswerNames), the same month the
+//     app's own Mystery race bars; a list that holds one is reloaded or the
+//     state is skipped, never captured. A wider window cannot be met: the Trail
+//     schedule comes round again, so over 400 days every career in the pool is
+//     some later day's answer (measured 2 Dec 2026: 203 of 203);
 //   - no name is written to any file or printed. Names live in memory only.
 //
 // The app's own modules load through Vite's SSR loader (lib/stitch.js imports
-// JSON), started once and closed when the run's process exits.
+// JSON), started once and closed as soon as the modules are loaded.
 import path from 'node:path';
 import { openApp, SKIP } from '../harness.mjs';
 import { osloDay } from '../batch-2/footle.mjs';
@@ -25,11 +29,9 @@ export async function lib() {
   const tk = await server.ssrLoadModule('/src/lib/stitchToken.js');
   const tr = await server.ssrLoadModule('/src/lib/trail.js');
   const pf = await server.ssrLoadModule('/src/lib/profanity.js');
-  process.once('beforeExit', () => { server.close().catch(() => {}); });
-  // Every daily answer from 3 days ago through the bundled schedule's end.
-  const unsafe = new Set();
-  for (let d = -3; d <= 400; d++) for (const n of st.dailyAnswerNames(new Date(Date.now() + d * 86400000))) unsafe.add(n);
-  ctx = { st, tk, tr, pf, unsafe, server };
+  await server.close();
+  const window = (to) => { const u = new Set(); for (let d = -3; d <= to; d++) for (const n of st.dailyAnswerNames(new Date(Date.now() + d * 86400000))) u.add(n); return u; };
+  ctx = { st, tk, tr, pf, unsafe: window(30), unsafePicked: window(120) };
   return ctx;
 }
 const D = 5; // the page's clock, 5 days back
@@ -37,7 +39,7 @@ const D = 5; // the page's clock, 5 days back
 // The past Trail answer with the longest career (ties: the longest name),
 // 10 to 60 days back, that the builder lists on the page's day.
 async function pastPlayer() {
-  const { st, tr, unsafe } = await lib();
+  const { st, tr, unsafePicked: unsafe } = await lib();
   const list = st.stitchPlayers(osloDay(D).date);
   const listed = new Set(list.map((p) => p.id));
   let best = null;
