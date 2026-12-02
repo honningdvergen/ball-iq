@@ -117,18 +117,454 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "Ronaldinho-7-5-2006.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho-7-5-2006.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ronaldinho-7-5-2006.jpg/500px-Ronaldinho-7-5-2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 693,
+    "h": 866,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ronaldinho-7-5-2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Darz Mol",
+   "date": "2006-05-07",
+   "object": "Ronaldinho-7-5-2006",
+   "desc": "Futbol Club Barcelona 's player Ronaldinho during La Liga 2005-2006 celebration.",
+   "cats": [
+    "Celebrations of FC Barcelona (association football)",
+    "Players of FC Barcelona 2005/2006",
+    "Ronaldinho Gaúcho in 2006"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "ronaldinho752006",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"ronaldinho gaucho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "693 x 866: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ronaldinho olympics-soccer-6 cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_olympics-soccer-6_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Ronaldinho_olympics-soccer-6_cropped.jpg/500px-Ronaldinho_olympics-soccer-6_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 745,
+    "original": false
+   },
+   "original": {
+    "w": 654,
+    "h": 975,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Ronaldinho_olympics-soccer-6_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Andre Kiwitz",
+   "date": "2008-08-19 08:44:25",
+   "object": "Ronaldinho olympics-soccer-6 cropped",
+   "desc": "Ronaldinho",
+   "cats": [
+    "Adidas Teamgeist 2",
+    "Association football at the 2008 Summer Olympics – men's tournament",
+    "Ronaldinho Gaúcho in 2008"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "ronaldinhoolympicssoccer6",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"ronaldinho gaucho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "654 x 975: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Ronaldinho.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Ronaldinho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 500,
+    "h": 750,
+    "original": true
+   },
+   "original": {
+    "w": 500,
+    "h": 750,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Ronaldinho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Darz Mol",
+   "date": "2004-10-03",
+   "object": "Ronaldinho",
+   "desc": "Futbol Club Barcelona 's player Ronaldinho during the match FC Barcelona - Numancia.",
+   "cats": [
+    "Ronaldinho Gaúcho in 2004"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "ronaldinho",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"ronaldinho gaucho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2004, after he was 15",
+    "500 x 750: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Ronaldinho 11feb2007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_11feb2007.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ronaldinho_11feb2007.jpg/500px-Ronaldinho_11feb2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 599,
+    "original": false
+   },
+   "original": {
+    "w": 563,
+    "h": 675,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Ronaldinho_11feb2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.5 es",
+   "author": "Darz Mol",
+   "date": "2007-02-11",
+   "object": "Ronaldinho 11feb2007",
+   "desc": "Ronaldinho , FC Barcelona 's player, during the match FC Barcelona-Racing de Santander.",
+   "cats": [
+    "Players of FC Barcelona 2006/2007",
+    "Ronaldinho Gaúcho in 2007"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "ronaldinho11feb2007",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"ronaldinho gaucho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "563 x 675: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Ronaldinho Barça-Hearts.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_Bar%C3%A7a-Hearts.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Ronaldinho_Bar%C3%A7a-Hearts.jpg/500px-Ronaldinho_Bar%C3%A7a-Hearts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2048,
+    "h": 1536,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Ronaldinho_Bar%C3%A7a-Hearts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Justin Brockie",
+   "date": "2007-07-28",
+   "object": "Ronaldinho Barça-Hearts",
+   "desc": "Ronaldinho xuta un penal al partit Heart of Midlothian-FC Barcelona IMG_0269[1]",
+   "cats": [
+    "FC Barcelona matches in 2007",
+    "Heart of Midlothian F.C.",
+    "Penalty kick (association football)",
+    "Players of FC Barcelona 2007/2008",
+    "Ronaldinho Gaúcho in 2007"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "ronaldinhobarcahearts",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"ronaldinho gaucho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "2048 x 1536: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Ronaldinho - FC Barcelona (30836164).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_-_FC_Barcelona_(30836164).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Ronaldinho_-_FC_Barcelona_%2830836164%29.jpg/500px-Ronaldinho_-_FC_Barcelona_%2830836164%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Ronaldinho_-_FC_Barcelona_%2830836164%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "presidente from Tokyo, Japan",
+   "date": "2005-08-03 15:38",
+   "object": "Ronaldinho - FC Barcelona (30836164)",
+   "desc": "He is really 'mega-crack'.",
+   "cats": [
+    "Ronaldinho Gaúcho in 2005"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "ronaldinhofcbarcelona30836164",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"ronaldinho gaucho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2005, after he was 15",
+    "800 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Barcelona Ronaldinho Free Kick.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_Ronaldinho_Free_Kick.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Barcelona_Ronaldinho_Free_Kick.jpg/500px-Barcelona_Ronaldinho_Free_Kick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 371,
+    "original": false
+   },
+   "original": {
+    "w": 2021,
+    "h": 1501,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Barcelona_Ronaldinho_Free_Kick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "John Lindie",
+   "date": "2006-11-12 22:49:13",
+   "object": "Barcelona Ronaldinho Free Kick",
+   "desc": "Ronnie lines up a free-kick against Real Zaragoza...",
+   "cats": [
+    "Association football matches at Camp Nou",
+    "FC Barcelona matches in 2006",
+    "FC Barcelona matches in La Liga",
+    "La Liga season 2006-2007",
+    "Matches of Real Zaragoza in 2006",
+    "Players of FC Barcelona 2006/2007",
+    "Wall (association football)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "barcelonaronaldinhofreekick",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"ronaldinho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "2021 x 1501: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Ronaldinho Real Madrid-Milan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_Real_Madrid-Milan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ronaldinho_Real_Madrid-Milan.jpg/500px-Ronaldinho_Real_Madrid-Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 801,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Ronaldinho_Real_Madrid-Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jan S0L0",
+   "date": "2010-10-19",
+   "object": "Ronaldinho Real Madrid-Milan",
+   "desc": "Ronaldinho during Real Madrid CF-AC Milan, 2010–11 UEFA Champions League",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "People with Adidas Finale",
+    "Real Madrid CF vs AC Milan, 19 October, 2010",
+    "Ronaldinho Gaúcho in 2010"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "ronaldinhorealmadridmilan",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"ronaldinho gaucho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1200 x 801: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Ronaldinho corner brazil.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_corner_brazil.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Ronaldinho_corner_brazil.jpg/500px-Ronaldinho_corner_brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 373,
+    "original": false
+   },
+   "original": {
+    "w": 716,
+    "h": 534,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Ronaldinho_corner_brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "whistlebettyboop",
+   "date": "2006-06-22 20:20",
+   "object": "Ronaldinho corner brazil",
+   "desc": "Ronaldinho takes a corner kick during the World Cup in Germany",
+   "cats": [
+    "2006 FIFA World Cup Match 43, Japan v Brazil",
+    "Corner kick",
+    "Ronaldinho Gaúcho in 2006"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "ronaldinhocornerbrazil",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"ronaldinho gaucho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "716 x 534: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Penalty Ronaldinho Montreal Impact-AC Milan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Penalty_Ronaldinho_Montreal_Impact-AC_Milan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Penalty_Ronaldinho_Montreal_Impact-AC_Milan.jpg/500px-Penalty_Ronaldinho_Montreal_Impact-AC_Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 1871,
+    "h": 1243,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Penalty_Ronaldinho_Montreal_Impact-AC_Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "abdallahh",
+   "date": "2010-06-02",
+   "object": "Penalty Ronaldinho Montreal Impact-AC Milan",
+   "desc": "Penalty by Ronaldinho , friendly match Montreal Impact-AC Milan",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Ronaldinho Gaúcho in 2010"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "penaltyronaldinhomontrealimpactacmilan",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"ronaldinho gaucho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1871 x 1243: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-02T20:18:20.686Z",
- "faces": {
+ "doubts": [
+  [
+   "Forcejeo de Ronaldinho (5098208088).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Xabi Alonso\")"
+  ]
+ ],
+ "wider": {
   "version": 1,
-  "at": "2026-12-02T21:43:16.753Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"ronaldinho\" filetype:bitmap filew:>499",
+   "\"ronaldinho gaucho\" filetype:bitmap filew:>499"
+  ],
+  "found": 196,
+  "removed": {
+   "a scene, by its name": 3,
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 37,
+   "file name: a joining word": 19,
+   "file name: another player's whole name": 1,
+   "art, by its name": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "outside his category: no date, or a date outside his playing years": 6,
+   "under 400 px, or very wide": 12,
+   "outside his category: his whole name not in its file name or title": 87,
+   "outside his category: no football word in its categories or text": 10,
+   "licence or author": 2,
+   "also in another person's category": 1,
+   "the same photograph twice": 1,
+   "a scene, by its text": 2,
+   "art, by its text or categories": 1
+  },
+  "added": 10,
+  "at": "2026-12-02T22:48:03.822Z"
  }
 }

@@ -99,7 +99,19 @@
     "676 x 974: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -144,7 +156,19 @@
     "1200 x 1600: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -189,9 +213,59 @@
     "1335 x 876: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.119,
+     "sharp": 4388,
+     "quality": null,
+     "lum": 71,
+     "faceShare": 0.535,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 176
+    },
+    "face": {
+     "x": 0.1612716168165207,
+     "y": 0.2993127703666687,
+     "w": 0.35109972953796387,
+     "h": 0.5350168347358704,
+     "conf": 0.8063521385192871
+    },
+    "crop": {
+     "x": 0.0429,
+     "y": 0,
+     "s": 0.6562,
+     "side": 876,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 68,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-02T21:11:40.895Z"
+ "at": "2026-12-02T21:11:40.895Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:29:33.446Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Eric Cantona à Namur pour \"UBU ENCHAINE\".jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

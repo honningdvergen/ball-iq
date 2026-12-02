@@ -257,7 +257,19 @@
     "1025 x 1462: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -304,7 +316,19 @@
     "1015 x 1376: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -347,7 +371,11 @@
     "400 x 647: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 4,
@@ -390,7 +418,34 @@
     "624 x 678: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -56,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.588,
+     "sharp": 45,
+     "quality": null,
+     "lum": 150,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 43
+    },
+    "face": {
+     "x": 0.4351712763309479,
+     "y": 0.17231982946395874,
+     "w": 0.08509674668312073,
+     "h": 0.07838577032089233,
+     "conf": 0.7559292316436768
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 5,
@@ -434,7 +489,47 @@
     "755 x 1187: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 14,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.068,
+     "sharp": 1867,
+     "quality": null,
+     "lum": 137,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 184
+    },
+    "face": {
+     "x": 0.40081191062927246,
+     "y": 0.13861550390720367,
+     "w": 0.36848700046539307,
+     "h": 0.2343597561120987,
+     "conf": 0.8439291715621948
+    },
+    "crop": {
+     "x": 0.103,
+     "y": 0,
+     "s": 0.8774,
+     "side": 662,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 57,
+    "rank": 1
+   }
   },
   {
    "order": 6,
@@ -478,7 +573,11 @@
     "432 x 659: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 7,
@@ -521,7 +620,34 @@
     "1024 x 682: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.247,
+     "sharp": 55,
+     "quality": null,
+     "lum": 120,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 30
+    },
+    "face": {
+     "x": 0.5043860077857971,
+     "y": 0.11720103025436401,
+     "w": 0.05956721305847168,
+     "h": 0.08942845463752747,
+     "conf": 0.8720460534095764
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 8,
@@ -566,9 +692,63 @@
     "1009 x 1242: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -43,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.4,
+     "sharp": 370,
+     "quality": null,
+     "lum": 125,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.423267662525177,
+     "y": 0.11795534193515778,
+     "w": 0.12811529636383057,
+     "h": 0.10414531826972961,
+     "conf": 0.8750486373901367
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 8,
- "at": "2026-12-02T20:26:52.255Z"
+ "at": "2026-12-02T20:26:52.255Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T21:57:16.940Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 1,
+  "clean": 0,
+  "best": "InddelVal-Boca (4).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"carlos tevez\" filetype:bitmap filew:>499"
+  ],
+  "found": 60,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 40,
+   "outside his category: his whole name not in its file name or title": 12,
+   "under 400 px, or very wide": 5,
+   "licence or author": 1,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T22:50:51.559Z"
+ }
 }

@@ -74,7 +74,34 @@
     "604 x 751: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room above the hair",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -16,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.13,
+     "sharp": 1471,
+     "quality": null,
+     "lum": 149,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 224
+    },
+    "face": {
+     "x": 0.22514072060585022,
+     "y": 0.06012134999036789,
+     "w": 0.4489578902721405,
+     "h": 0.36091846227645874,
+     "conf": 0.8834264874458313
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -118,9 +145,67 @@
     "4200 x 2800: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.471,
+     "sharp": 681,
+     "quality": null,
+     "lum": 109,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 124
+    },
+    "face": {
+     "x": 0.3452705442905426,
+     "y": 0.196882426738739,
+     "w": 0.24780866503715515,
+     "h": 0.3719939589500427,
+     "conf": 0.8749078512191772
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-02T20:38:32.761Z"
+ "at": "2026-12-02T20:38:32.761Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:19:29.483Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"walter samuel\" filetype:bitmap filew:>499"
+  ],
+  "found": 106,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 36,
+   "file name: a joining word": 4,
+   "outside his category: his whole name not in its file name or title": 15,
+   "outside his category: no football word in its categories or text": 3,
+   "outside his category: no date, or a date outside his playing years": 2,
+   "art, by its text or categories": 17,
+   "a scene, by its text": 23,
+   "licence or author": 3
+  },
+  "added": 0,
+  "at": "2026-12-02T23:02:21.257Z"
+ }
 }

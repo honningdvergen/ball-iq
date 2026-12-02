@@ -70,9 +70,59 @@
     "679 x 918: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.095,
+     "sharp": 1413,
+     "quality": null,
+     "lum": 82,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 188
+    },
+    "face": {
+     "x": 0.1731613427400589,
+     "y": 0.156257763504982,
+     "w": 0.37649405002593994,
+     "h": 0.2784358263015747,
+     "conf": 0.8600515127182007
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.8964,
+     "side": 609,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 57,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-02T21:13:48.859Z"
+ "at": "2026-12-02T21:13:48.859Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:31:49.679Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Hakan şükür.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

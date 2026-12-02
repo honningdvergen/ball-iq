@@ -40,5 +40,55 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Gavi France v Spain 7.24.26-276 (cropped).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Gavi (footballer)\")"
+  ],
+  [
+   "Gavi France v Spain 7.24.26-276.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Gavi (footballer)\")"
+  ],
+  [
+   "Gavi Argentina v Spain 19 July 2026-013.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Gavi (footballer)\")"
+  ],
+  [
+   "Gavi Argentina v Spain 19 July 2026-329.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Gavi (footballer)\")"
+  ],
+  [
+   "Gavi (footballer).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Gavi (footballer)\")"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"gavi\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "file name: a joining word": 5,
+   "file name: another player's last name": 4,
+   "not a picture": 2,
+   "shown for another player": 1,
+   "outside his category: no date, or a date outside his playing years": 48,
+   "art, by its text or categories": 3,
+   "also in another person's category": 5,
+   "under 400 px, or very wide": 56,
+   "outside his category: no football word in its categories or text": 44,
+   "outside his category: his whole name not in its file name or title": 15,
+   "licence or author": 15
+  },
+  "added": 0,
+  "at": "2026-12-02T22:39:23.964Z"
  }
 }

@@ -301,7 +301,48 @@
     "980 x 876: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 17,
+     "roll": -19,
+     "eyes": 2,
+     "noseOffset": 0.077,
+     "sharp": 376,
+     "quality": null,
+     "lum": 150,
+     "faceShare": 0.42,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.4549209773540497,
+     "y": 0.1258694976568222,
+     "w": 0.13113299012184143,
+     "h": 0.14665763080120087,
+     "conf": 0.7157232165336609
+    },
+    "crop": {
+     "x": 0.3457,
+     "y": 0.0062,
+     "s": 0.3122,
+     "side": 306,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 20,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -360,9 +401,31 @@
     "8435 x 5987: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-02T21:14:47.433Z"
+ "at": "2026-12-02T21:14:47.433Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:33:03.427Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Omar Sívori at barbershop (Turin, 1957).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

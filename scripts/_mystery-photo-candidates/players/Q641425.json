@@ -536,18 +536,146 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 8,
+   "file": "Fabinho F7 exibindo sua camisa 7 no vestiário.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabinho_F7_exibindo_sua_camisa_7_no_vesti%C3%A1rio.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Fabinho_F7_exibindo_sua_camisa_7_no_vesti%C3%A1rio.jpg/500px-Fabinho_F7_exibindo_sua_camisa_7_no_vesti%C3%A1rio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1423,
+    "h": 1423,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Fabinho_F7_exibindo_sua_camisa_7_no_vesti%C3%A1rio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fsete",
+   "date": "2015-09-13",
+   "object": "Fabinho F7 exibindo sua camisa 7 no vestiário",
+   "desc": "Fabinho F7 exibindo sua camisa 7 no vestiário",
+   "cats": [
+    "Association football midfielders"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "fabinhof7exibindosuacamisa7novestiario",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"fabinho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1423 x 1423: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Fabinho F7 jogador do Náutico comemorando seu passe para o gol.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabinho_F7_jogador_do_N%C3%A1utico_comemorando_seu_passe_para_o_gol.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Fabinho_F7_jogador_do_N%C3%A1utico_comemorando_seu_passe_para_o_gol.jpg/500px-Fabinho_F7_jogador_do_N%C3%A1utico_comemorando_seu_passe_para_o_gol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Fabinho_F7_jogador_do_N%C3%A1utico_comemorando_seu_passe_para_o_gol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fsete",
+   "date": "2015-09-13",
+   "object": "Fabinho F7 jogador do Náutico comemorando seu passe para o gol",
+   "desc": "Fabinho F7 jogador do Náutico comemorando seu passe para o gol",
+   "cats": [
+    "Association football midfielders"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "fabinhof7jogadordonauticocomemorandoseupasseparaogol",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"fabinho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1080 x 1920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Fabinho F7 VR.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabinho_F7_VR.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Fabinho_F7_VR.jpg/500px-Fabinho_F7_VR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 480,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Fabinho_F7_VR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "F7christopher",
+   "date": "2011-10-17",
+   "object": "Fabinho F7 VR",
+   "desc": "Fabinho Atacante F7",
+   "cats": [
+    "Fabinho Atacante F7",
+    "Group photographs of association football teams"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "fabinhof7vr",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"fabinho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "640 x 480: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 7,
  "at": "2026-12-02T20:17:08.799Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-02T21:40:41.008Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 6,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"fabinho\" filetype:bitmap filew:>499",
+   "\"fabio henrique tavares\" filetype:bitmap filew:>499"
+  ],
+  "found": 61,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "file name: another player's last name": 11,
+   "file name: a joining word": 6,
+   "outside his category: his whole name not in its file name or title": 13,
+   "outside his category: no football word in its categories or text": 10,
+   "art, by its text or categories": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 3,
+  "at": "2026-12-02T22:46:27.553Z"
  }
 }

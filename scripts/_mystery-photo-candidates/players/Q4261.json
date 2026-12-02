@@ -299,7 +299,19 @@
     "564 x 846: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -344,7 +356,47 @@
     "1024 x 768: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -18,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.143,
+     "sharp": 492,
+     "quality": null,
+     "lum": 130,
+     "faceShare": 0.592,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 222
+    },
+    "face": {
+     "x": 0.23845204710960388,
+     "y": 0.2650220990180969,
+     "w": 0.44429299235343933,
+     "h": 0.5921745300292969,
+     "conf": 0.799018919467926
+    },
+    "crop": {
+     "x": 0.1526,
+     "y": 0,
+     "s": 0.75,
+     "side": 768,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 46,
+    "rank": 2
+   }
   },
   {
    "order": 3,
@@ -387,7 +439,11 @@
     "437 x 466: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 4,
@@ -430,7 +486,47 @@
     "753 x 484: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.083,
+     "sharp": 727,
+     "quality": null,
+     "lum": 81,
+     "faceShare": 0.42,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 94
+    },
+    "face": {
+     "x": 0.30220022797584534,
+     "y": 0.22946283221244812,
+     "w": 0.18784695863723755,
+     "h": 0.29259565472602844,
+     "conf": 0.8908610939979553
+    },
+    "crop": {
+     "x": 0.1551,
+     "y": 0,
+     "s": 0.4473,
+     "side": 337,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 50,
+    "rank": 1
+   }
   },
   {
    "order": 5,
@@ -475,7 +571,19 @@
     "750 x 1334: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"journalist\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 6,
@@ -530,9 +638,52 @@
     "1280 x 864: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"trophy\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 6,
- "at": "2026-12-02T20:46:27.966Z"
+ "at": "2026-12-02T20:46:27.966Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:27:25.495Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 2,
+  "clean": 0,
+  "best": "Michel Platini in Moscow 2.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"michel platini\" filetype:bitmap filew:>499"
+  ],
+  "found": 112,
+  "removed": {
+   "already in his list, or already set aside there": 25,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "art, by its name": 4,
+   "file name: a joining word": 19,
+   "file name: another player's last name": 2,
+   "under 400 px, or very wide": 1,
+   "art, by its text or categories": 3,
+   "outside his category: his whole name not in its file name or title": 43,
+   "outside his category: no date, or a date outside his playing years": 2,
+   "licence or author": 12
+  },
+  "added": 0,
+  "at": "2026-12-02T23:03:06.413Z"
+ }
 }

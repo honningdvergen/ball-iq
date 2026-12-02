@@ -347,5 +347,19 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alexandre lacazette\" filetype:bitmap filew:>499"
+  ],
+  "found": 37,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "outside his category: his whole name not in its file name or title": 20,
+   "under 400 px, or very wide": 5
+  },
+  "added": 0,
+  "at": "2026-12-02T22:46:51.536Z"
  }
 }

@@ -103,7 +103,34 @@
     "2409 x 2297: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 48,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.373,
+     "sharp": 102,
+     "quality": null,
+     "lum": 137,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 39
+    },
+    "face": {
+     "x": 0.4826541244983673,
+     "y": 0.1572268009185791,
+     "w": 0.07783380150794983,
+     "h": 0.08155930042266846,
+     "conf": 0.860895574092865
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -147,7 +174,11 @@
     "488 x 757: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 3,
@@ -190,7 +221,34 @@
     "779 x 1323: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 30,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.206,
+     "sharp": 201,
+     "quality": null,
+     "lum": 120,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 69
+    },
+    "face": {
+     "x": 0.5606919527053833,
+     "y": 0.09063941985368729,
+     "w": 0.13897967338562012,
+     "h": 0.08182964473962784,
+     "conf": 0.7690110802650452
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -233,9 +291,71 @@
     "1920 x 2560: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 4,
+     "quality": null,
+     "lum": 132,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.3465665578842163,
+     "y": 0.29211655259132385,
+     "w": 0.09165102243423462,
+     "h": 0.06867989897727966,
+     "conf": 0.7475271821022034
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-02T20:31:56.751Z"
+ "at": "2026-12-02T20:31:56.751Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:03:40.916Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Yasuhito Endo 2013.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Keisuke Honda\")"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yasuhito endo\" filetype:bitmap filew:>499"
+  ],
+  "found": 24,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "file name: a joining word": 2,
+   "outside his category: his whole name not in its file name or title": 10,
+   "under 400 px, or very wide": 1,
+   "licence or author": 1,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T22:53:31.604Z"
+ }
 }

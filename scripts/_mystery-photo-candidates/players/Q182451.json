@@ -93,7 +93,34 @@
     "656 x 1220: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -9,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.023,
+     "sharp": 139,
+     "quality": null,
+     "lum": 119,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 91
+    },
+    "face": {
+     "x": 0.15242063999176025,
+     "y": 0.2479666918516159,
+     "w": 0.18215936422348022,
+     "h": 0.09794430434703827,
+     "conf": 0.6708549857139587
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -137,9 +164,60 @@
     "780 x 1069: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -14,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.114,
+     "sharp": 68,
+     "quality": null,
+     "lum": 117,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.3643541932106018,
+     "y": 0.103753961622715,
+     "w": 0.11172264814376831,
+     "h": 0.08154665678739548,
+     "conf": 0.7183868885040283
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-02T20:32:00.679Z"
+ "at": "2026-12-02T20:32:00.679Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:03:44.901Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alberto gilardino\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "a scene, by its text": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-02T22:53:35.541Z"
+ }
 }

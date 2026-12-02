@@ -732,5 +732,27 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"daniel alves\" filetype:bitmap filew:>499",
+   "\"dani alves\" filetype:bitmap filew:>499"
+  ],
+  "found": 269,
+  "removed": {
+   "already in his list, or already set aside there": 27,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "a scene, by its name": 6,
+   "file name: another player's last name": 25,
+   "file name: a joining word": 4,
+   "outside his category: his whole name not in its file name or title": 154,
+   "under 400 px, or very wide": 20,
+   "a scene, by its text": 5,
+   "outside his category: no football word in its categories or text": 9,
+   "licence or author": 17
+  },
+  "added": 0,
+  "at": "2026-12-02T22:49:27.896Z"
  }
 }

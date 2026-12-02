@@ -174,7 +174,48 @@
     "624 x 984: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.081,
+     "sharp": 1003,
+     "quality": null,
+     "lum": 56,
+     "faceShare": 0.42,
+     "pitch": -13,
+     "faces": 1,
+     "facePx": 124
+    },
+    "face": {
+     "x": 0.37339678406715393,
+     "y": 0.08995827287435532,
+     "w": 0.24760589003562927,
+     "h": 0.15706658363342285,
+     "conf": 0.8239231705665588
+    },
+    "crop": {
+     "x": 0.2184,
+     "y": 0,
+     "s": 0.5895,
+     "side": 368,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 46,
+    "rank": 2
+   }
   },
   {
    "order": 2,
@@ -218,7 +259,45 @@
     "2183 x 3126: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 21,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.163,
+     "sharp": 157,
+     "quality": null,
+     "lum": 104,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 102
+    },
+    "face": {
+     "x": 0.4502306580543518,
+     "y": 0.12981896102428436,
+     "w": 0.2045096755027771,
+     "h": 0.1427663117647171,
+     "conf": 0.7748675346374512
+    },
+    "crop": {
+     "x": 0.2728,
+     "y": 0.0133,
+     "s": 0.4869,
+     "side": 1063,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 33,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -261,7 +340,11 @@
     "469 x 733: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 4,
@@ -304,9 +387,46 @@
     "3383 x 2549: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 55,
+     "quality": null,
+     "lum": 145,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 34
+    },
+    "face": {
+     "x": 0.3641314208507538,
+     "y": 0.08468535542488098,
+     "w": 0.06837108731269836,
+     "h": 0.0906895250082016,
+     "conf": 0.7198209762573242
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-02T20:30:59.001Z"
+ "at": "2026-12-02T20:30:59.001Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:02:24.904Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 1,
+  "best": "Samuel Umtiti FRA U-19.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

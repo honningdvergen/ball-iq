@@ -642,5 +642,21 @@
   "clean": 0,
   "best": "Nemanja Matić 27 September 2017 cropped.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nemanja matic\" filetype:bitmap filew:>499"
+  ],
+  "found": 148,
+  "removed": {
+   "already in his list, or already set aside there": 52,
+   "file name: a joining word": 2,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 90,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-02T22:46:01.619Z"
  }
 }

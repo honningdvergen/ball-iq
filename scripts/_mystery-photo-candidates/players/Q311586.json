@@ -90,9 +90,61 @@
     "1141 x 1521: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -47,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.387,
+     "sharp": 210,
+     "quality": null,
+     "lum": 114,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 101
+    },
+    "face": {
+     "x": 0.2952094078063965,
+     "y": 0.14257410168647766,
+     "w": 0.201979398727417,
+     "h": 0.15135502815246582,
+     "conf": 0.8901777863502502
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-02T20:37:54.734Z"
+ "at": "2026-12-02T20:37:54.734Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:17:55.553Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"lionel scaloni\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "outside his category: his whole name not in its file name or title": 7,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T23:00:49.800Z"
+ }
 }

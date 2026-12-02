@@ -178,7 +178,47 @@
     "1200 x 1800: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.006,
+     "sharp": 161,
+     "quality": null,
+     "lum": 134,
+     "faceShare": 0.42,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.4335375428199768,
+     "y": 0.1739468276500702,
+     "w": 0.11403250694274902,
+     "h": 0.07600730657577515,
+     "conf": 0.8063438534736633
+    },
+    "crop": {
+     "x": 0.3539,
+     "y": 0.1119,
+     "s": 0.2715,
+     "side": 326,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 29,
+    "rank": 2
+   }
   },
   {
    "order": 2,
@@ -223,7 +263,45 @@
     "1288 x 1288: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 3,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.024,
+     "sharp": 1604,
+     "quality": null,
+     "lum": 114,
+     "faceShare": 0.42,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 142
+    },
+    "face": {
+     "x": 0.2567899823188782,
+     "y": 0.17488792538642883,
+     "w": 0.28489530086517334,
+     "h": 0.284893274307251,
+     "conf": 0.8937493562698364
+    },
+    "crop": {
+     "x": 0.052,
+     "y": 0,
+     "s": 0.6783,
+     "side": 874,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 79,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -268,7 +346,34 @@
     "600 x 900: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 27,
+     "quality": null,
+     "lum": 115,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 35
+    },
+    "face": {
+     "x": 0.6591079831123352,
+     "y": 0.18268384039402008,
+     "w": 0.07006090879440308,
+     "h": 0.04668332636356354,
+     "conf": 0.6977255344390869
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -312,9 +417,23 @@
     "462 x 542: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-02T20:38:28.835Z"
+ "at": "2026-12-02T20:38:28.835Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:19:25.555Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 1,
+  "best": "20130814 AT-GR Sokratis Papastathopoulos 2368.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

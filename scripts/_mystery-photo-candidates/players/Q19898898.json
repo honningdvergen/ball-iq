@@ -51,5 +51,20 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"frenkie de jong\" filetype:bitmap filew:>499"
+  ],
+  "found": 25,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "outside his category: his whole name not in its file name or title": 17,
+   "under 400 px, or very wide": 5,
+   "licence or author": 2
+  },
+  "added": 0,
+  "at": "2026-12-02T22:42:19.508Z"
  }
 }

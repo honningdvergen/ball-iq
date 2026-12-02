@@ -81,9 +81,75 @@
     "1200 x 800: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.008,
+     "sharp": 425,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 83
+    },
+    "face": {
+     "x": 0.10032732039690018,
+     "y": 0.20553934574127197,
+     "w": 0.16567456722259521,
+     "h": 0.2487158477306366,
+     "conf": 0.846251904964447
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.003,
+     "s": 0.3945,
+     "side": 473,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-02T20:34:12.820Z"
+ "at": "2026-12-02T20:34:12.820Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:08:48.864Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Flickr - tpower1978 - World Cup Qualifiers (3).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marcus tulio tanaka\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 2,
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 2,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T22:57:11.689Z"
+ }
 }

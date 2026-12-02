@@ -1267,5 +1267,25 @@
   "clean": 0,
   "best": "Juan Mata 271801a.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"juan mata\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "file name: its name is about a club or a place, not him": 4,
+   "already in his list, or already set aside there": 44,
+   "file name: another player's whole name": 2,
+   "file name: another player's last name": 23,
+   "a scene, by its name": 2,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "outside his category: his whole name not in its file name or title": 50,
+   "outside his category: no football word in its categories or text": 68,
+   "under 400 px, or very wide": 5
+  },
+  "added": 0,
+  "at": "2026-12-02T22:35:46.108Z"
  }
 }

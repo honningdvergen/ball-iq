@@ -451,7 +451,19 @@
     "3063 x 2042: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -496,7 +508,34 @@
     "5184 x 3456: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -16,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.117,
+     "sharp": 15,
+     "quality": null,
+     "lum": 95,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 27
+    },
+    "face": {
+     "x": 0.5333111882209778,
+     "y": 0.07145166397094727,
+     "w": 0.05432605743408203,
+     "h": 0.08157822489738464,
+     "conf": 0.7545570135116577
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -541,7 +580,19 @@
     "5184 x 3456: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -586,7 +637,19 @@
     "5184 x 3456: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 5,
@@ -630,9 +693,57 @@
     "507 x 714: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -4,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.046,
+     "sharp": 242,
+     "quality": null,
+     "lum": 148,
+     "faceShare": 0.51,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 255
+    },
+    "face": {
+     "x": 0.13916893303394318,
+     "y": 0.304174542427063,
+     "w": 0.5101297497749329,
+     "h": 0.36245232820510864,
+     "conf": 0.9511032700538635
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0851,
+     "s": 1,
+     "side": 507,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 5,
- "at": "2026-12-02T20:37:19.050Z"
+ "at": "2026-12-02T20:37:19.050Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:16:25.494Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 1,
+  "best": "Nacho-Monreal.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

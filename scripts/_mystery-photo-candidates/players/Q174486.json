@@ -282,7 +282,47 @@
     "808 x 1031: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -12,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.105,
+     "sharp": 1030,
+     "quality": null,
+     "lum": 137,
+     "faceShare": 0.465,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 232
+    },
+    "face": {
+     "x": 0.2670348882675171,
+     "y": 0.16530418395996094,
+     "w": 0.46495240926742554,
+     "h": 0.36437565088272095,
+     "conf": 0.8608220815658569
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 808,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 62,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -328,9 +368,51 @@
     "3648 x 2736: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-02T20:31:52.822Z"
+ "at": "2026-12-02T20:31:52.822Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:03:34.898Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "AntonioValencia2022.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"antonio valencia\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 26,
+   "file name: a joining word": 5,
+   "file name: another player's last name": 39,
+   "art, by its name": 2,
+   "outside his category: his whole name not in its file name or title": 97,
+   "outside his category: no date, or a date outside his playing years": 14,
+   "under 400 px, or very wide": 13,
+   "art, by its text or categories": 3,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T22:53:25.960Z"
+ }
 }

@@ -129,7 +129,47 @@
     "2016 x 2650: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -8,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.051,
+     "sharp": 500,
+     "quality": null,
+     "lum": 111,
+     "faceShare": 0.42,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 124
+    },
+    "face": {
+     "x": 0.3552687168121338,
+     "y": 0.15914639830589294,
+     "w": 0.24854964017868042,
+     "h": 0.18919450044631958,
+     "conf": 0.8812845945358276
+    },
+    "crop": {
+     "x": 0.2011,
+     "y": 0.005,
+     "s": 0.5918,
+     "side": 1193,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 50,
+    "rank": 2
+   }
   },
   {
    "order": 2,
@@ -176,7 +216,34 @@
     "3888 x 3000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -8,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.055,
+     "sharp": 138,
+     "quality": null,
+     "lum": 127,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 69
+    },
+    "face": {
+     "x": 0.35121041536331177,
+     "y": 0.25389155745506287,
+     "w": 0.13781553506851196,
+     "h": 0.17846804857254028,
+     "conf": 0.9389170408248901
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -220,7 +287,34 @@
     "616 x 1428: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 58,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.524,
+     "sharp": 242,
+     "quality": null,
+     "lum": 87,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 96
+    },
+    "face": {
+     "x": 0.5573381185531616,
+     "y": 0.08341941237449646,
+     "w": 0.19228291511535645,
+     "h": 0.08295771479606628,
+     "conf": 0.8256159424781799
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -264,9 +358,57 @@
     "580 x 803: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 3,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.018,
+     "sharp": 765,
+     "quality": null,
+     "lum": 94,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 175
+    },
+    "face": {
+     "x": 0.3051421344280243,
+     "y": 0.1682194024324417,
+     "w": 0.35026612877845764,
+     "h": 0.2530946731567383,
+     "conf": 0.9252285957336426
+    },
+    "crop": {
+     "x": 0.0551,
+     "y": 0,
+     "s": 0.834,
+     "side": 484,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 64,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-02T20:39:00.900Z"
+ "at": "2026-12-02T20:39:00.900Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:20:07.543Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 1,
+  "best": "20150616 - Portugal - Italie - Genève - Mattia De Sciglio.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

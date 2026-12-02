@@ -136,7 +136,19 @@
     "950 x 1265: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -179,7 +191,19 @@
     "1202 x 1600: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -222,7 +246,34 @@
     "982 x 2059: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 27,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.202,
+     "sharp": 388,
+     "quality": null,
+     "lum": 121,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 99
+    },
+    "face": {
+     "x": 0.4763321280479431,
+     "y": 0.08347518742084503,
+     "w": 0.1975613832473755,
+     "h": 0.09424309432506561,
+     "conf": 0.8958091735839844
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -265,7 +316,34 @@
     "1223 x 3078: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -8,
+     "roll": 15,
+     "eyes": 2,
+     "noseOffset": 0.019,
+     "sharp": 23,
+     "quality": null,
+     "lum": 92,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.4990203380584717,
+     "y": 0.1898820847272873,
+     "w": 0.11292481422424316,
+     "h": 0.04491591453552246,
+     "conf": 0.7666841745376587
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 5,
@@ -308,9 +386,79 @@
     "1024 x 768: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Glen Johnson (goalkeeper).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Glen_Johnson_(goalkeeper).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Glen_Johnson_%28goalkeeper%29.jpg/500px-Glen_Johnson_%28goalkeeper%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Glen_Johnson_%28goalkeeper%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jcalder17",
+   "date": "2010-03-23 10:14:43",
+   "object": "Glen Johnson (goalkeeper)",
+   "desc": "Glen Johnson, photographed by me when he was goalkeeping coach for Crystal Palace Baltimore in 2010.",
+   "cats": [
+    "Coaches of Crystal Palace FC"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "glenjohnsongoalkeeper",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"glen johnson\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "600 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
    ]
   }
  ],
  "measuredOnMac": 5,
- "at": "2026-12-02T20:37:34.943Z"
+ "at": "2026-12-02T20:37:34.943Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"glen johnson\" filetype:bitmap filew:>499"
+  ],
+  "found": 50,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 16,
+   "file name: another player's last name": 3,
+   "file name: a joining word": 2,
+   "outside his category: no football word in its categories or text": 4,
+   "outside his category: his whole name not in its file name or title": 16,
+   "under 400 px, or very wide": 5,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 1,
+  "at": "2026-12-02T23:00:30.011Z"
+ }
 }

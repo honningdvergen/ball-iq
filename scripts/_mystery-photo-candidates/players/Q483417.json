@@ -187,7 +187,47 @@
     "3840 x 5760: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 15,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.145,
+     "sharp": 1248,
+     "quality": null,
+     "lum": 37,
+     "faceShare": 0.445,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 223
+    },
+    "face": {
+     "x": 0.4199404716491699,
+     "y": 0.19008304178714752,
+     "w": 0.4451204538345337,
+     "h": 0.2966364026069641,
+     "conf": 0.807188868522644
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 3840,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 49,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -231,7 +271,34 @@
     "756 x 2157: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 55,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.499,
+     "sharp": 47,
+     "quality": null,
+     "lum": 65,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 127
+    },
+    "face": {
+     "x": 0.7463785409927368,
+     "y": 0.06578361243009567,
+     "w": 0.2536214590072632,
+     "h": 0.11948090046644211,
+     "conf": 0.7452402710914612
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -276,7 +343,34 @@
     "812 x 1646: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.212,
+     "sharp": 324,
+     "quality": null,
+     "lum": 129,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.3955693244934082,
+     "y": 0.06438335031270981,
+     "w": 0.17962771654129028,
+     "h": 0.08861648291349411,
+     "conf": 0.8462038040161133
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -319,7 +413,34 @@
     "530 x 711: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: face at the side edge",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -5,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.06,
+     "sharp": 679,
+     "quality": null,
+     "lum": 91,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 302
+    },
+    "face": {
+     "x": 0.08455902338027954,
+     "y": 0.2388134002685547,
+     "w": 0.6037037968635559,
+     "h": 0.44967544078826904,
+     "conf": 0.8978085517883301
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 5,
@@ -363,7 +484,34 @@
     "3888 x 2592: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 259,
+     "quality": null,
+     "lum": 76,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 78
+    },
+    "face": {
+     "x": 0.25960129499435425,
+     "y": 0.2950662076473236,
+     "w": 0.15688645839691162,
+     "h": 0.235743910074234,
+     "conf": 0.8750648498535156
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 6,
@@ -407,7 +555,34 @@
     "1024 x 683: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -47,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.544,
+     "sharp": 79,
+     "quality": null,
+     "lum": 70,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 54
+    },
+    "face": {
+     "x": 0.48832905292510986,
+     "y": 0.3769141137599945,
+     "w": 0.10727858543395996,
+     "h": 0.16105476021766663,
+     "conf": 0.6242331266403198
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 7,
@@ -451,9 +626,39 @@
     "438 x 571: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 7,
- "at": "2026-12-02T20:27:48.179Z"
+ "at": "2026-12-02T20:27:48.179Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T21:58:37.022Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 1,
+  "clean": 0,
+  "best": "Rio Ferdinand by Walterlan Papetti.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"rio ferdinand\" filetype:bitmap filew:>499"
+  ],
+  "found": 33,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+   "already in his list, or already set aside there": 25,
+   "a scene, by its name": 1,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-02T22:51:29.540Z"
+ }
 }

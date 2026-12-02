@@ -188,7 +188,48 @@
     "929 x 1313: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -24,
+     "roll": 16,
+     "eyes": 2,
+     "noseOffset": 0.145,
+     "sharp": 305,
+     "quality": null,
+     "lum": 135,
+     "faceShare": 0.421,
+     "pitch": 28,
+     "faces": 1,
+     "facePx": 52
+    },
+    "face": {
+     "x": 0.5579326152801514,
+     "y": 0.21660162508487701,
+     "w": 0.10373765230178833,
+     "h": 0.07335050404071808,
+     "conf": 0.8844980001449585
+    },
+    "crop": {
+     "x": 0.5076,
+     "y": 0.1567,
+     "s": 0.247,
+     "side": 229,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 8,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -233,9 +274,45 @@
     "457 x 551: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-02T20:33:33.163Z"
+ "at": "2026-12-02T20:33:33.163Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:07:16.991Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Phil Jones 2017.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"phil jones\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 8,
+   "file name: another player's last name": 32,
+   "file name: a joining word": 11,
+   "art, by its name": 3,
+   "outside his category: his whole name not in its file name or title": 136,
+   "outside his category: no football word in its categories or text": 1,
+   "art, by its text or categories": 2,
+   "under 400 px, or very wide": 4,
+   "a scene, by its text": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T22:55:55.888Z"
+ }
 }

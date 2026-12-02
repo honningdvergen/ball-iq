@@ -49,5 +49,29 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Rivaldo Coetzee.jpg",
+   "its text names another player",
+   "\"robert skov\""
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"rivaldo\" filetype:bitmap filew:>499"
+  ],
+  "found": 81,
+  "removed": {
+   "file name: another player's last name": 11,
+   "file name: a joining word": 45,
+   "its text names another player": 1,
+   "outside his category: no date, or a date outside his playing years": 2,
+   "outside his category: his whole name not in its file name or title": 20,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-02T22:49:37.588Z"
  }
 }

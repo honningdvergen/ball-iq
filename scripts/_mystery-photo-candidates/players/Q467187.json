@@ -71,7 +71,34 @@
     "1102 x 1695: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 36,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.305,
+     "sharp": 365,
+     "quality": null,
+     "lum": 99,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 100
+    },
+    "face": {
+     "x": 0.5292249917984009,
+     "y": 0.0742596909403801,
+     "w": 0.19906187057495117,
+     "h": 0.12940412759780884,
+     "conf": 0.7705177068710327
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -115,9 +142,44 @@
     "1688 x 2240: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-02T20:39:08.694Z"
+ "at": "2026-12-02T20:39:08.694Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:20:11.585Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mike havenaar\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-02T23:02:45.536Z"
+ }
 }

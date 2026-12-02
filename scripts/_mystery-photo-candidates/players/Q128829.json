@@ -118,7 +118,47 @@
     "528 x 672: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -6,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.011,
+     "sharp": 371,
+     "quality": null,
+     "lum": 90,
+     "faceShare": 0.527,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 264
+    },
+    "face": {
+     "x": 0.2408088743686676,
+     "y": 0.2485462874174118,
+     "w": 0.5272183418273926,
+     "h": 0.41445279121398926,
+     "conf": 0.8456326127052307
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0111,
+     "s": 1,
+     "side": 528,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -162,7 +202,19 @@
     "1827 x 2038: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -206,7 +258,19 @@
     "2048 x 1377: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -250,7 +314,11 @@
     "478 x 601: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 5,
@@ -295,7 +363,34 @@
     "640 x 480: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -34,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.219,
+     "sharp": 16,
+     "quality": null,
+     "lum": 99,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 23
+    },
+    "face": {
+     "x": 0.45945897698402405,
+     "y": 0.4749200940132141,
+     "w": 0.04504767060279846,
+     "h": 0.060092151165008545,
+     "conf": 0.6552068591117859
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 6,
@@ -338,9 +433,23 @@
     "478 x 601: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 6,
- "at": "2026-12-02T21:11:44.925Z"
+ "at": "2026-12-02T21:11:44.925Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:29:41.579Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 0,
+  "best": "Michael Owen (Portrait).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

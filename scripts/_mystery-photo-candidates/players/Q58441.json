@@ -197,7 +197,34 @@
     "1539 x 2125: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 66,
+     "quality": null,
+     "lum": 103,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 49
+    },
+    "face": {
+     "x": 0.37066155672073364,
+     "y": 0.17374682426452637,
+     "w": 0.09860032796859741,
+     "h": 0.0714799165725708,
+     "conf": 0.6023927330970764
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -244,7 +271,34 @@
     "809 x 1665: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -26,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.09,
+     "sharp": 67,
+     "quality": null,
+     "lum": 95,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.43443554639816284,
+     "y": 0.12692973017692566,
+     "w": 0.17907243967056274,
+     "h": 0.08701702952384949,
+     "conf": 0.7425044178962708
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -287,7 +341,34 @@
     "1024 x 683: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 53,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.272,
+     "sharp": 37,
+     "quality": null,
+     "lum": 113,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 30
+    },
+    "face": {
+     "x": 0.5183491110801697,
+     "y": 0.14789032936096191,
+     "w": 0.05977606773376465,
+     "h": 0.08972790837287903,
+     "conf": 0.7404754757881165
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -331,7 +412,34 @@
     "546 x 1167: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 8,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.094,
+     "sharp": 10,
+     "quality": null,
+     "lum": 135,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 89
+    },
+    "face": {
+     "x": 0.43765830993652344,
+     "y": 0.10619934648275375,
+     "w": 0.1788792610168457,
+     "h": 0.08367734402418137,
+     "conf": 0.8339537978172302
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 5,
@@ -374,7 +482,34 @@
     "1024 x 682: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -50,
+     "roll": 15,
+     "eyes": 2,
+     "noseOffset": 0.392,
+     "sharp": 15,
+     "quality": null,
+     "lum": 118,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 23
+    },
+    "face": {
+     "x": 0.49435126781463623,
+     "y": 0.1190304160118103,
+     "w": 0.04640054702758789,
+     "h": 0.06963440775871277,
+     "conf": 0.6439234018325806
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 6,
@@ -417,7 +552,34 @@
     "970 x 1602: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 42,
+     "roll": 16,
+     "eyes": 2,
+     "noseOffset": 0.434,
+     "sharp": 26,
+     "quality": null,
+     "lum": 77,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 106
+    },
+    "face": {
+     "x": 0.3687244951725006,
+     "y": 0.0761953592300415,
+     "w": 0.21262487769126892,
+     "h": 0.12870436906814575,
+     "conf": 0.7908725738525391
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 7,
@@ -460,7 +622,34 @@
     "558 x 953: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -14,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.089,
+     "sharp": 62,
+     "quality": null,
+     "lum": 152,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 75
+    },
+    "face": {
+     "x": 0.32529351115226746,
+     "y": 0.06733588129281998,
+     "w": 0.1508878469467163,
+     "h": 0.08830782026052475,
+     "conf": 0.9250602126121521
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 8,
@@ -504,9 +693,86 @@
     "768 x 1024: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Robinho Columbus Crew SC Meet the Team 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robinho_Columbus_Crew_SC_Meet_the_Team_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Robinho_Columbus_Crew_SC_Meet_the_Team_2019.jpg/500px-Robinho_Columbus_Crew_SC_Meet_the_Team_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 593,
+    "original": false
+   },
+   "original": {
+    "w": 1159,
+    "h": 1374,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Robinho_Columbus_Crew_SC_Meet_the_Team_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Jay eyem",
+   "date": "2019-02-26 20:04:11",
+   "object": "Robinho Columbus Crew SC Meet the Team 2019",
+   "desc": "Picture of Robinho at a Columbus Crew SC Meet the Team event in 2019.",
+   "cats": [
+    "Men's association football midfielders from Brazil",
+    "Players of Ceará Sporting Club",
+    "Players of Columbus Crew",
+    "Players of Esporte Clube Novo Hamburgo",
+    "Players of Orlando City SC",
+    "Players of Santa Cruz FC"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "robinhocolumbuscrewscmeettheteam2019",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"robinho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1159 x 1374: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
    ]
   }
  ],
  "measuredOnMac": 8,
- "at": "2026-12-02T20:25:59.370Z"
+ "at": "2026-12-02T20:25:59.370Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"robinho\" filetype:bitmap filew:>499"
+  ],
+  "found": 90,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+   "already in his list, or already set aside there": 29,
+   "file name: another player's last name": 3,
+   "file name: a joining word": 4,
+   "shown for another player": 25,
+   "art, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 19,
+   "outside his category: no date, or a date outside his playing years": 2,
+   "outside his category: no football word in its categories or text": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 1,
+  "at": "2026-12-02T22:50:25.546Z"
+ }
 }

@@ -85,7 +85,19 @@
     "1389 x 2363: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -129,7 +141,19 @@
     "3456 x 3456: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -173,9 +197,87 @@
     "672 x 896: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.046,
+     "sharp": 1513,
+     "quality": null,
+     "lum": 128,
+     "faceShare": 0.42,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 72
+    },
+    "face": {
+     "x": 0.7673130631446838,
+     "y": 0.09773723781108856,
+     "w": 0.1444634199142456,
+     "h": 0.10831786692142487,
+     "conf": 0.7798921465873718
+    },
+    "crop": {
+     "x": 0.656,
+     "y": 0.0094,
+     "s": 0.344,
+     "side": 231,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 57,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-02T20:38:36.862Z"
+ "at": "2026-12-02T20:38:36.862Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:19:35.600Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Danny Rose.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Danny Rose 15-11-2014 1.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Danny Rose (footballer born 1988)\")"
+  ],
+  [
+   "Danny Rose 15-11-2014 2.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Danny Rose (footballer born 1988)\")"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"danny rose\" filetype:bitmap filew:>499"
+  ],
+  "found": 25,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "under 400 px, or very wide": 2,
+   "outside his category: his whole name not in its file name or title": 16,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-02T23:02:28.359Z"
+ }
 }

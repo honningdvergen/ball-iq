@@ -1614,5 +1614,22 @@
   "clean": 0,
   "best": "Andrea Pirlo Dubai 2012.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"andrea pirlo\" filetype:bitmap filew:>499"
+  ],
+  "found": 83,
+  "removed": {
+   "already in his list, or already set aside there": 57,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 18,
+   "under 400 px, or very wide": 4,
+   "licence or author": 2,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T22:48:27.532Z"
  }
 }

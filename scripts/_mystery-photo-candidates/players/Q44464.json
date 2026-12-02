@@ -81,7 +81,45 @@
     "3632 x 5456: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -20,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.153,
+     "sharp": 317,
+     "quality": null,
+     "lum": 91,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 93
+    },
+    "face": {
+     "x": 0.40985193848609924,
+     "y": 0.3960540294647217,
+     "w": 0.18651267886161804,
+     "h": 0.12412583827972412,
+     "conf": 0.9179446697235107
+    },
+    "crop": {
+     "x": 0.3134,
+     "y": 0.2948,
+     "s": 0.4441,
+     "side": 1613,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 44,
+    "rank": 2
+   }
   },
   {
    "order": 2,
@@ -124,7 +162,19 @@
     "2736 x 3648: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -167,7 +217,45 @@
     "1600 x 2134: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -2,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.045,
+     "sharp": 1342,
+     "quality": null,
+     "lum": 126,
+     "faceShare": 0.422,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 211
+    },
+    "face": {
+     "x": 0.2790076732635498,
+     "y": 0.241768941283226,
+     "w": 0.42210209369659424,
+     "h": 0.3164648413658142,
+     "conf": 0.830518901348114
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1600,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 79,
+    "rank": 1
+   }
   },
   {
    "order": 4,
@@ -211,9 +299,60 @@
     "5456 x 3632: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -3,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.027,
+     "sharp": 1690,
+     "quality": null,
+     "lum": 129,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 123
+    },
+    "face": {
+     "x": 0.36100107431411743,
+     "y": 0.31980207562446594,
+     "w": 0.24618029594421387,
+     "h": 0.36966022849082947,
+     "conf": 0.928810715675354
+    },
+    "crop": {
+     "x": 0.1981,
+     "y": 0.0182,
+     "s": 0.5861,
+     "side": 3198,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 74,
+    "rank": 3
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-02T21:13:16.872Z"
+ "at": "2026-12-02T21:13:16.872Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:31:27.756Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 3,
+  "clean": 2,
+  "best": "Rudi-Voeller.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

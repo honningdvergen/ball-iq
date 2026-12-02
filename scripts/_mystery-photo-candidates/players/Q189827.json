@@ -99,7 +99,19 @@
     "960 x 1280: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -142,7 +154,19 @@
     "2032 x 2880: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -185,7 +209,34 @@
     "1200 x 853: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.021,
+     "sharp": 511,
+     "quality": null,
+     "lum": 126,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 256
+    },
+    "face": {
+     "x": 0.2558373212814331,
+     "y": 0.2766847610473633,
+     "w": 0.5119847059249878,
+     "h": 0.7209272980690002,
+     "conf": 0.8021248579025269
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -229,7 +280,34 @@
     "2413 x 3620: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 45,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.442,
+     "sharp": 955,
+     "quality": null,
+     "lum": 143,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 142
+    },
+    "face": {
+     "x": 0.5079953670501709,
+     "y": 0.18707923591136932,
+     "w": 0.2841958999633789,
+     "h": 0.18948416411876678,
+     "conf": 0.8271685838699341
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 5,
@@ -272,7 +350,19 @@
     "1712 x 2288: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 6,
@@ -316,9 +406,46 @@
     "2977 x 1966: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 6,
- "at": "2026-12-02T20:36:44.914Z"
+ "at": "2026-12-02T20:36:44.914Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:15:53.466Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"john arne riise\" filetype:bitmap filew:>499"
+  ],
+  "found": 18,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 9,
+   "outside his category: his whole name not in its file name or title": 2,
+   "outside his category: no date, or a date outside his playing years": 6
+  },
+  "added": 0,
+  "at": "2026-12-02T22:59:57.938Z"
+ }
 }

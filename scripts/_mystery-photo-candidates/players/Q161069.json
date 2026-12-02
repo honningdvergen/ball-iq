@@ -275,7 +275,19 @@
     "2180 x 2332: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -319,7 +331,34 @@
     "1145 x 1724: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -58,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.769,
+     "sharp": 88,
+     "quality": null,
+     "lum": 135,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.38475412130355835,
+     "y": 0.07883023470640182,
+     "w": 0.1156998872756958,
+     "h": 0.07683589309453964,
+     "conf": 0.6375733017921448
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -365,7 +404,47 @@
     "732 x 800: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 19,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.144,
+     "sharp": 712,
+     "quality": null,
+     "lum": 126,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.41115811467170715,
+     "y": 0.07395212352275848,
+     "w": 0.12231335043907166,
+     "h": 0.11198690533638,
+     "conf": 0.846653163433075
+    },
+    "crop": {
+     "x": 0.3071,
+     "y": 0,
+     "s": 0.2912,
+     "side": 213,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 35,
+    "rank": 3
+   }
   },
   {
    "order": 4,
@@ -408,7 +487,48 @@
     "741 x 532: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 9,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.068,
+     "sharp": 1723,
+     "quality": null,
+     "lum": 164,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 125
+    },
+    "face": {
+     "x": 0.4669696092605591,
+     "y": 0.17654219269752502,
+     "w": 0.2508266568183899,
+     "h": 0.3493219316005707,
+     "conf": 0.8577819466590881
+    },
+    "crop": {
+     "x": 0.2741,
+     "y": 0,
+     "s": 0.5972,
+     "side": 443,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 64,
+    "rank": 2
+   }
   },
   {
    "order": 5,
@@ -453,7 +573,47 @@
     "5184 x 3456: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -6,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.063,
+     "sharp": 1027,
+     "quality": null,
+     "lum": 75,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 92
+    },
+    "face": {
+     "x": 0.3670206367969513,
+     "y": 0.35526344180107117,
+     "w": 0.18364211916923523,
+     "h": 0.2757263481616974,
+     "conf": 0.8419364094734192
+    },
+    "crop": {
+     "x": 0.2501,
+     "y": 0.1307,
+     "s": 0.4372,
+     "side": 2267,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 83,
+    "rank": 1
+   }
   },
   {
    "order": 6,
@@ -497,7 +657,19 @@
     "3867 x 2792: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 7,
@@ -542,7 +714,11 @@
     "435 x 656: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 8,
@@ -587,7 +763,34 @@
     "565 x 743: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 43,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.305,
+     "sharp": 120,
+     "quality": null,
+     "lum": 133,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 70
+    },
+    "face": {
+     "x": 0.5957869291305542,
+     "y": 0.08621787279844284,
+     "w": 0.1403658390045166,
+     "h": 0.10665533691644669,
+     "conf": 0.7587588429450989
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 9,
@@ -633,9 +836,100 @@
     "656 x 435: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -21,
+     "roll": -33,
+     "eyes": 2,
+     "noseOffset": 0.216,
+     "sharp": 616,
+     "quality": null,
+     "lum": 89,
+     "pitch": -21,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.3770037293434143,
+     "y": 0.13885894417762756,
+     "w": 0.13366538286209106,
+     "h": 0.20125877857208252,
+     "conf": 0.6430952548980713
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "David Silva 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Silva_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/David_Silva_1.jpg/500px-David_Silva_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1454,
+    "h": 1940,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/David_Silva_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "IA",
+   "date": "2015-08-29",
+   "object": "David Silva 1",
+   "desc": "David Silva, kapverdeläinen jalkapalloilija FF Jaron joukkueessa kaudella 2015.",
+   "cats": [
+    "Association football players from Cape Verde",
+    "Silva (surname)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "davidsilva1",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"david silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1454 x 1940: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
    ]
   }
  ],
  "measuredOnMac": 9,
- "at": "2026-12-02T20:27:00.322Z"
+ "at": "2026-12-02T20:27:00.322Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"david silva\" filetype:bitmap filew:>499"
+  ],
+  "found": 94,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 39,
+   "file name: a joining word": 2,
+   "art, by its name": 1,
+   "file name: another player's last name": 1,
+   "file name: another player's whole name": 2,
+   "a scene, by its name": 2,
+   "outside his category: his whole name not in its file name or title": 33,
+   "outside his category: no date, or a date outside his playing years": 6,
+   "art, by its text or categories": 1,
+   "under 400 px, or very wide": 3,
+   "licence or author": 1,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 1,
+  "at": "2026-12-02T22:51:05.668Z"
+ }
 }

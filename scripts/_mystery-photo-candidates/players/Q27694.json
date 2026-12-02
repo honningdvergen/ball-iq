@@ -294,18 +294,68 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 4,
+   "file": "Emre Can Kara during a handball match.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Emre_Can_Kara_during_a_handball_match.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Emre_Can_Kara_during_a_handball_match.png/500px-Emre_Can_Kara_during_a_handball_match.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 674,
+    "original": false
+   },
+   "original": {
+    "w": 817,
+    "h": 1101,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Emre_Can_Kara_during_a_handball_match.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Karabeyyy",
+   "date": "2017-03-11",
+   "object": "Emre Can Kara during a handball match",
+   "desc": "Emre Can Kara, Turkish handball player, sitting on the bench during a match.",
+   "cats": [
+    "Male handball players from Turkey"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "emrecankaraduringahandballmatch",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"emre can\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "817 x 1101: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-02T20:13:08.610Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-02T21:34:51.837Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"emre can\" filetype:bitmap filew:>499"
+  ],
+  "found": 45,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "a scene, by its name": 7,
+   "already in his list, or already set aside there": 8,
+   "file name: another player's last name": 1,
+   "file name: a joining word": 5,
+   "outside his category: his whole name not in its file name or title": 12,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "outside his category: no football word in its categories or text": 4,
+   "a scene, by its text": 1,
+   "under 400 px, or very wide": 3
+  },
+  "added": 1,
+  "at": "2026-12-02T22:41:55.643Z"
  }
 }

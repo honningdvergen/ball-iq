@@ -104,9 +104,60 @@
     "1016 x 1693: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -53,
+     "roll": -23,
+     "eyes": 2,
+     "noseOffset": 0.476,
+     "sharp": 240,
+     "quality": null,
+     "lum": 135,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 76
+    },
+    "face": {
+     "x": 0.33127886056900024,
+     "y": 0.08232755213975906,
+     "w": 0.15253853797912598,
+     "h": 0.09155567735433578,
+     "conf": 0.9272761940956116
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-02T20:33:36.902Z"
+ "at": "2026-12-02T20:33:36.902Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:07:18.887Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"eiji kawashima\" filetype:bitmap filew:>499"
+  ],
+  "found": 16,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 6,
+   "outside his category: his whole name not in its file name or title": 9
+  },
+  "added": 0,
+  "at": "2026-12-02T22:56:01.611Z"
+ }
 }

@@ -94,5 +94,29 @@
  ],
  "candidates": [],
  "measuredOnMac": 0,
- "at": "2026-12-02T20:31:28.672Z"
+ "at": "2026-12-02T20:31:28.672Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:03:31.081Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marek hamsik\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-02T22:52:49.539Z"
+ }
 }
