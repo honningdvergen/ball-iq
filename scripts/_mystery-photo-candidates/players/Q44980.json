@@ -1,0 +1,544 @@
+{
+ "id": "Q44980",
+ "name": "Alex Ferguson",
+ "era": "everyone else",
+ "rank": 18,
+ "category": "Alex Ferguson",
+ "categoriesOnRecord": [
+  "Alex Ferguson"
+ ],
+ "p18": [
+  "Alex Ferguson.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: a joining word": 5,
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 3,
+  "description: another player's last name": 3,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alex Ferguson"
+   ],
+   "files": 26,
+   "skipped": [
+    [
+     "Sir Alex Ferguson statue, Old Trafford",
+     "art or objects (\"statue\")"
+    ],
+    [
+     "Sir Alex Ferguson Way, Stretford",
+     "its title is about something else"
+    ],
+    [
+     "Statue of Alex Ferguson, Aberdeen",
+     "art or objects (\"statue\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "Ferguson and Queiroz.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "La-Chun and Manchester United elite (Alex Ferguson cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "La-Chun and Manchester United elite.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Old Trafford Dugout.jpg",
+   "another player's last name",
+   "trafford"
+  ],
+  [
+   "Old Trafford Technical Area Alex Ferguson Sam Allardyce.jpg",
+   "another player's whole name",
+   "sam allardyce"
+  ],
+  [
+   "Rafael Serrano with Alex Ferguson.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Rafael Serrano with Sir Alex Ferguson.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "Alex Ferguson 2012.jpg",
+   "description: another player's last name",
+   "serrano"
+  ],
+  [
+   "Sir Alex Ferguson meets NWAA.jpg",
+   "description: another player's last name",
+   "north"
+  ],
+  [
+   "Sir Alex Ferguson Stand.jpg",
+   "description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alex Ferguson 02 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Ferguson_02_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Alex_Ferguson_02_%28cropped%29.jpg/500px-Alex_Ferguson_02_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 675,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Alex_Ferguson_02_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Alex_Ferguson_02.jpg : * Alex_Ferguson.jpg : photo with zoom derivative work: Alex_Ferguson_02.jpg derivative work: César",
+   "date": "2013-05-08 10:42",
+   "object": "Alex Ferguson 02 (cropped)",
+   "desc": "Alex Ferguson , manager of Manchester United F.C.",
+   "cats": [
+    "Alex Ferguson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Ferguson"
+    ]
+   ],
+   "photoKey": "alexferguson02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Ferguson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "675 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Alex Ferguson 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Ferguson_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Alex_Ferguson_02.jpg/500px-Alex_Ferguson_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1440,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Alex_Ferguson_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Alex_Ferguson.jpg : photo with zoom derivative work: Alex_Ferguson_02.jpg",
+   "date": "2011-05-28 22:21",
+   "object": "Alex Ferguson 02",
+   "desc": "Alex Ferguson , manager of Manchester United F.C.",
+   "cats": [
+    "Alex Ferguson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Ferguson"
+    ]
+   ],
+   "photoKey": "alexferguson02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Ferguson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1080 x 1440: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Alex Ferguson 2011 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Ferguson_2011_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Alex_Ferguson_2011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 473,
+    "h": 575,
+    "original": true
+   },
+   "original": {
+    "w": 473,
+    "h": 575,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Alex_Ferguson_2011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Andrea Sartorati",
+   "date": "2011-02-19 19:16",
+   "object": "Alex Ferguson 2011 (cropped)",
+   "desc": "Sir Alex Ferguson",
+   "cats": [
+    "Alex Ferguson",
+    "Manchester United v Crawley Town, 19 February 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Ferguson"
+    ]
+   ],
+   "photoKey": "alexferguson2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Ferguson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "473 x 575: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "SAF CL semi 2009 (cropped 2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SAF_CL_semi_2009_(cropped_2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/SAF_CL_semi_2009_%28cropped_2%29.jpg/500px-SAF_CL_semi_2009_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 659,
+    "original": false
+   },
+   "original": {
+    "w": 1538,
+    "h": 2026,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/SAF_CL_semi_2009_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood",
+   "date": "2009-04-29 19:41:34",
+   "object": "SAF CL semi 2009 (cropped 2)",
+   "desc": "Alex Ferguson",
+   "cats": [
+    "Alex Ferguson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Ferguson"
+    ]
+   ],
+   "photoKey": "safclsemi2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Ferguson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1538 x 2026: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "SAF CL semi 2009 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SAF_CL_semi_2009_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/SAF_CL_semi_2009_%28cropped%29.jpg/500px-SAF_CL_semi_2009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 681,
+    "original": false
+   },
+   "original": {
+    "w": 830,
+    "h": 1130,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/SAF_CL_semi_2009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood",
+   "date": "2009-04-29 19:41:34",
+   "object": "SAF CL semi 2009 (cropped)",
+   "desc": "Alex Ferguson",
+   "cats": [
+    "Alex Ferguson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Ferguson"
+    ]
+   ],
+   "photoKey": "safclsemi2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Ferguson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "830 x 1130: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Alex Ferguson 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Ferguson_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Alex_Ferguson_2011.jpg/500px-Alex_Ferguson_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 417,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 855,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Alex_Ferguson_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Andrea Sartorati",
+   "date": "2011-02-19 19:16",
+   "object": "Alex Ferguson 2011",
+   "desc": "Sir Alex Ferguson",
+   "cats": [
+    "Alex Ferguson",
+    "Manchester United v Crawley Town, 19 February 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Ferguson"
+    ]
+   ],
+   "photoKey": "alexferguson2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Ferguson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 855: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Davide Petrucci, Manchester United 2012 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Davide_Petrucci,_Manchester_United_2012_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Davide_Petrucci%2C_Manchester_United_2012_%28cropped%29.jpg/500px-Davide_Petrucci%2C_Manchester_United_2012_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 579,
+    "original": false
+   },
+   "original": {
+    "w": 1903,
+    "h": 2204,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Davide_Petrucci%2C_Manchester_United_2012_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Saadick Dhansay",
+   "date": "2012-07-20 20:02:43",
+   "object": "Davide Petrucci, Manchester United 2012 (cropped)",
+   "desc": "Davide Petrucci shoots in practice as Alex Ferguson watches",
+   "cats": [
+    "2012 in association football",
+    "Alex Ferguson",
+    "Davide Petrucci"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Ferguson"
+    ]
+   ],
+   "photoKey": "davidepetruccimanchesterunited2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Ferguson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1903 x 2204: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "SAF CL semi 2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SAF_CL_semi_2009.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/SAF_CL_semi_2009.jpg/500px-SAF_CL_semi_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 2035,
+    "h": 3057,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/SAF_CL_semi_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood",
+   "date": "2009-04-29 19:41:34",
+   "object": "SAF CL semi 2009",
+   "desc": "Alex Ferguson",
+   "cats": [
+    "Alex Ferguson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Ferguson"
+    ]
+   ],
+   "photoKey": "safclsemi2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Ferguson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2035 x 3057: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Davide Petrucci, Manchester United 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Davide_Petrucci,_Manchester_United_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Davide_Petrucci%2C_Manchester_United_2012.jpg/500px-Davide_Petrucci%2C_Manchester_United_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 355,
+    "original": false
+   },
+   "original": {
+    "w": 4152,
+    "h": 2945,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Davide_Petrucci%2C_Manchester_United_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Saadick Dhansay",
+   "date": "2012-07-20 20:02:43",
+   "object": "Davide Petrucci, Manchester United 2012",
+   "desc": "Davide Petrucci shoots in practice as Alex Ferguson watches",
+   "cats": [
+    "2012 in association football",
+    "Alex Ferguson",
+    "Davide Petrucci"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Ferguson"
+    ]
+   ],
+   "photoKey": "davidepetruccimanchesterunited2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Ferguson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "4152 x 2945: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Flickr - tpower1978 - UEFA Champions League.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_tpower1978_-_UEFA_Champions_League.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Flickr_-_tpower1978_-_UEFA_Champions_League.jpg/500px-Flickr_-_tpower1978_-_UEFA_Champions_League.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Flickr_-_tpower1978_-_UEFA_Champions_League.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tsutomu Takasu",
+   "date": "2009-04-16 06:32",
+   "object": "Flickr - tpower1978 - UEFA Champions League",
+   "desc": "APRIL 15, 2009 - Football : Manager Sir Alex Ferguson in the press conference after the UEFA Champions League Quarter Final second leg match between FC Porto and Manchester United at the Estadio do Dragao on April 15, 2009 in Porto, Portugal. (Photo by Tsutomu Takasu)",
+   "cats": [
+    "Alex Ferguson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Ferguson"
+    ]
+   ],
+   "photoKey": "flickrtpower1978uefachampionsleague",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Ferguson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-02T20:45:21.824Z"
+}

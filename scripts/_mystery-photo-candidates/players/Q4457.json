@@ -1,0 +1,2148 @@
+{
+ "id": "Q4457",
+ "name": "Franz Beckenbauer",
+ "era": "everyone else",
+ "rank": 15,
+ "category": "Franz Beckenbauer",
+ "categoriesOnRecord": [
+  "Franz Beckenbauer"
+ ],
+ "p18": [
+  "Franz Beckenbauer (1975).jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 27,
+  "a scene, by its name": 11,
+  "file name: another player's whole name": 4,
+  "file name: another player's last name": 30,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "art, by its text or categories": 2,
+  "licence or author": 9,
+  "under 400 px, or very wide": 15,
+  "description: another player's last name": 2,
+  "its text names another player": 5,
+  "his whole name is not in its name or description": 22
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Franz Beckenbauer"
+   ],
+   "files": 10,
+   "skipped": [
+    [
+     "Franz Beckenbauer in art",
+     "art or objects (\"art\")"
+    ],
+    [
+     "Grave of Franz Beckenbauer",
+     "art or objects (\"grave\")"
+    ],
+    [
+     "Franz Beckenbauer monument",
+     "art or objects (\"monument\")"
+    ],
+    [
+     "Signatures of Franz Beckenbauer",
+     "shirts or signatures (\"signatures\")"
+    ],
+    [
+     "Sports jerseys of Franz Beckenbauer",
+     "shirts or signatures (\"jerseys\")"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by location"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by location",
+    "Franz Beckenbauer by city"
+   ],
+   "files": 0,
+   "skipped": [
+    [
+     "Franz Beckenbauer in Amsterdam",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Bonn",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Buenos Aires",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Frankfurt am Main",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Hamburg",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Herbolzheim",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Johannesburg",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Kiel",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Leipzig",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Manchester",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Moscow",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Munich",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Stuttgart",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Tauberbischofsheim",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Tehran",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by location",
+    "Franz Beckenbauer by continent"
+   ],
+   "files": 0,
+   "skipped": [
+    [
+     "Franz Beckenbauer in Africa",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Asia",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Europe",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in North America",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in South America",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by location",
+    "Franz Beckenbauer by country"
+   ],
+   "files": 0,
+   "skipped": [
+    [
+     "Franz Beckenbauer in Argentina",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Costa Rica",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Germany",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Iran",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in the Netherlands",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in Russia",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in South Africa",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in the United Kingdom",
+     "deeper than two levels"
+    ],
+    [
+     "Franz Beckenbauer in the United States",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 1965"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 1966"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 1967"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 1970"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 1972"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 1973"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 1974"
+   ],
+   "files": 22,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 1975"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 1977"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 1978"
+   ],
+   "files": 19,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 1980"
+   ],
+   "files": 9,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 1982"
+   ],
+   "files": 11,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 1983"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 1990"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 2004"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 2006"
+   ],
+   "files": 10,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 2007"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 2008"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 2010"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 2014"
+   ],
+   "files": 20,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Franz Beckenbauer",
+    "Franz Beckenbauer by year",
+    "Franz Beckenbauer in 2019"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 159,
+ "someoneElse": [
+  [
+   "Freiburg im Breisgau- Prominentenfußballspiel- Allstars Freiburg gegen Prominente, u. a. Uwe Seeler, Franz Beckenbauer und Paul Breitner - LABW - Staatsarchiv Freiburg W 140 Nr. 01195.jpeg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Freiburg im Breisgau- Prominentenfußballspiel- Allstars Freiburg gegen Prominente, u. a. Uwe Seeler, Franz Beckenbauer und Paul Breitner - LABW - Staatsarchiv Freiburg W 140 Nr. 01196.jpeg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Freiburg im Breisgau- Prominentenfußballspiel- Allstars Freiburg gegen Prominente, u. a. Uwe Seeler, Franz Beckenbauer und Paul Breitner - LABW - Staatsarchiv Freiburg W 140 Nr. 01199.jpeg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Freiburg im Breisgau- SC Freiburg gegen Hamburger SV (u.a. mit Franz Beckenbauer) - LABW - Staatsarchiv Freiburg W 140 Nr. 00572.jpeg",
+   "a joining word",
+   "mit"
+  ],
+  [
+   "Mallon and Beckenbauer.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Fritz Walter, Franz Beckenbauer, Deutsche Fußballnationalmannschaft in der Sportschule Malente (cropped).jpg",
+   "another player's whole name",
+   "fritz walter"
+  ],
+  [
+   "Trainingslager der Deutschen Fußballnationalmannschaft in der Sportschule Malente. Fritz Walter Franz Beckenbauer (Kiel 77.608) (cropped).jpg",
+   "another player's whole name",
+   "fritz walter"
+  ],
+  [
+   "Weber x artime.JPG",
+   "another player's last name",
+   "weber"
+  ],
+  [
+   "Young Franz Beckenbauer before 1966 Football World Cup.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "Beckenbauer perfumo buenos aires.jpg",
+   "another player's last name",
+   "perfumo"
+  ],
+  [
+   "Madurga beckenbauer perfumo 1970.jpg",
+   "another player's last name",
+   "perfumo"
+  ],
+  [
+   "Madurga y Perfumo (Argentina) y Beckenbauer (Alemania) - El Gráfico 2674 2.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Madurga y Perfumo (Argentina) y Beckenbauer (Alemania) - El Gráfico 2674.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Beckenbauer, Müller, Lattek (Beckenbauer cropped).jpg",
+   "another player's last name",
+   "muller"
+  ],
+  [
+   "Beckenbauer, Müller, Lattek.jpg",
+   "another player's last name",
+   "muller"
+  ],
+  [
+   "Beckenbauer cruyff alfieri.jpg",
+   "another player's last name",
+   "cruyff"
+  ],
+  [
+   "Bundesarchiv Bild 183-N0622-0035, Fußball-Weltmeisterschaft, Spiel DDR-BRD kaiser.jpg",
+   "another player's last name",
+   "kaiser"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3083.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3086.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3089.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3097 (cropped).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3097.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3098.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3101 (cropped).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3101.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3103.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3108.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3111.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Franz Beckenbauer Stanley Rous.jpg",
+   "another player's whole name",
+   "stanley rous"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederland 2-1; Neeskens, Beckenbauer, Rep en Breitner.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Muller, Beckenbauer en trainer Schon 1974.jpg",
+   "another player's last name",
+   "muller"
+  ],
+  [
+   "Krol (rechts) en Beckenbauer na afloop, Bestanddeelnr 927-9333.jpg",
+   "another player's last name",
+   "krol"
+  ],
+  [
+   "West-Duits elftal, Bestanddeelnr 927-9343.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Calberto pele beckenbauer vs santos.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Pele farewell captains.jpg",
+   "another player's last name",
+   "pele"
+  ],
+  [
+   "Badenweiler- Empfang des Fußballclubs Cosmos New York in Badenweiler mit Franz Beckenbauer und Fritz Walter (mit Eugen Keidel) - LABW - Staatsarchiv Freiburg W 140 Nr. 00357.jpeg",
+   "a joining word",
+   "mit"
+  ],
+  [
+   "Badenweiler- Empfang des Fußballclubs Cosmos New York in Badenweiler mit Franz Beckenbauer und Fritz Walter (mit Eugen Keidel) - LABW - Staatsarchiv Freiburg W 140 Nr. 00363.jpeg",
+   "a joining word",
+   "mit"
+  ],
+  [
+   "Badenweiler- Empfang des Fußballclubs Cosmos New York in Badenweiler mit Franz Beckenbauer und Fritz Walter (mit Eugen Keidel) - LABW - Staatsarchiv Freiburg W 140 Nr. 00369.jpeg",
+   "a joining word",
+   "mit"
+  ],
+  [
+   "Beckenbauer and maradona 1978.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Beckenbauer cosmos vs belgrano 1978.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Belgrano vs cosmos beckenbauer 1978.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Beckenbauer maradona 1980.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Beckenbauer v maradona 1980.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Beckenbauer y jugadores cipolletti.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Maradona v beckenbauer 1980.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Maradona y beckenbauer en velez.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Freiburg im Breisgau- Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG mit Manager Schwan - LABW - Staatsarchiv Freiburg W 140 Nr. 01071.jpeg",
+   "a joining word",
+   "mit"
+  ],
+  [
+   "Freiburg im Breisgau- Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG mit Manager Schwan - LABW - Staatsarchiv Freiburg W 140 Nr. 01072.jpeg",
+   "a joining word",
+   "mit"
+  ],
+  [
+   "Freiburg im Breisgau- Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG mit Manager Schwan - LABW - Staatsarchiv Freiburg W 140 Nr. 01073.jpeg",
+   "a joining word",
+   "mit"
+  ],
+  [
+   "Freiburg im Breisgau- Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG mit Manager Schwan - LABW - Staatsarchiv Freiburg W 140 Nr. 01074.jpeg",
+   "a joining word",
+   "mit"
+  ],
+  [
+   "Franz Beckenbauer in Costa Rica.JPG",
+   "another player's last name",
+   "costa"
+  ],
+  [
+   "Franz Beckenbauer y Hermes Navarro.JPG",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Fritz-Walter-Haus Alsenborn Beckenbauer von Hans Buch.JPG",
+   "another player's whole name",
+   "fritz walter"
+  ],
+  [
+   "Kerner und Beckenbauer im ZDF.JPG",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Kurt Beck und Franz Beckenbauer in Alsenborn von Hans Buch.JPG",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Parreira & Beckenbauer at presentation of World Cup semi-final match balls 2010-07-05 1.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Parreira & Beckenbauer at presentation of World Cup semi-final match balls 2010-07-05 3.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Parreira & Beckenbauer at presentation of World Cup semi-final match balls 2010-07-05 4.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Parreira & Beckenbauer at presentation of World Cup semi-final match balls 2010-07-05 5.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Beckenbauer Loew Buchwald Bierhoff 2014 2 amk.jpg",
+   "another player's last name",
+   "buchwald"
+  ],
+  [
+   "Beckenbauer Loew Buchwald Bierhoff 2014 amk.jpg",
+   "another player's last name",
+   "buchwald"
+  ]
+ ],
+ "doubts": [
+  [
+   "Franz Beckenbauer en Costa Rica.JPG",
+   "description: another player's last name",
+   "costa"
+  ],
+  [
+   "14-01-10-tbh-241-franz-beckenbauer.jpg",
+   "description: another player's last name",
+   "thomas"
+  ],
+  [
+   "România - Germania 1967 1.jpg",
+   "its text names another player",
+   "\"willi schulz\""
+  ],
+  [
+   "Fußballmannschaft der Deutschen Fußballnationalmannschaft (Kiel 77.611).jpg",
+   "its text names another player",
+   "\"karl heinz schnellinger\""
+  ],
+  [
+   "Trainingslager der Deutschen Fußballnationalmannschaft in der Sportschule Malente (Kiel 77.608).jpg",
+   "its text names another player",
+   "\"helmut schon\""
+  ],
+  [
+   "Bundesarchiv Bild 183-N0622-0035, Fußball-Weltmeisterschaft, Spiel DDR-BRD.jpg",
+   "its text names another player",
+   "\"martin hoffmann\""
+  ],
+  [
+   "Sportpressefest 1983 in der Ostseehalle (Kiel 74.690).jpg",
+   "its text names another player",
+   "\"uwe seeler\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Beckenbauer Close.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beckenbauer_Close.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Beckenbauer_Close.jpg/500px-Beckenbauer_Close.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2046,
+    "h": 3070,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Beckenbauer_Close.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "DerFalkVonFreyburg",
+   "date": "2008-04-28",
+   "object": "Beckenbauer Close",
+   "desc": "Close Up (Portrait) von Franz Beckenbauer während eines Golfturniers.",
+   "cats": [
+    "Franz Beckenbauer in 2008",
+    "Franz Beckenbauer in Herbolzheim"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 2008"
+    ]
+   ],
+   "photoKey": "beckenbauerclose",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 2008\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15, agreeing with its subcategory's year",
+    "2046 x 3070: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Franz Beckenbauer.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Franz_Beckenbauer.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Franz_Beckenbauer.JPG/500px-Franz_Beckenbauer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 801,
+    "original": false
+   },
+   "original": {
+    "w": 977,
+    "h": 1565,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Franz_Beckenbauer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Florian K",
+   "date": "2006-05-27",
+   "object": "Franz Beckenbauer",
+   "desc": "Franz_Beckenbauer.JPG",
+   "cats": [
+    "Franz Beckenbauer in 2006",
+    "Franz Beckenbauer in Germany"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 2006"
+    ]
+   ],
+   "photoKey": "franzbeckenbauer",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 2006\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15, agreeing with its subcategory's year",
+    "977 x 1565: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Franz Beckenbauer 2006 06 17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Franz_Beckenbauer_2006_06_17.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Franz_Beckenbauer_2006_06_17.jpg/500px-Franz_Beckenbauer_2006_06_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 569,
+    "original": false
+   },
+   "original": {
+    "w": 743,
+    "h": 846,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Franz_Beckenbauer_2006_06_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Immanuel Giel , cropped by afrank99",
+   "date": "Picture taken 2006-06-17, modified 2007-",
+   "object": "Franz Beckenbauer 2006 06 17",
+   "desc": "Franz Beckenbauer",
+   "cats": [
+    "Franz Beckenbauer in 2006",
+    "Franz Beckenbauer in Alsenborn"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 2006"
+    ]
+   ],
+   "photoKey": "franzbeckenbauer20060617",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 2006\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15, agreeing with its subcategory's year",
+    "743 x 846: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "14-01-10-tbh-013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:14-01-10-tbh-013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/14-01-10-tbh-013.jpg/500px-14-01-10-tbh-013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 653,
+    "original": false
+   },
+   "original": {
+    "w": 2733,
+    "h": 3570,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/14-01-10-tbh-013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Ralf Roletschek",
+   "date": "2014-01-10 15:33:40",
+   "object": "14-01-10-tbh-013",
+   "desc": "Franz Beckenbauer, german footballer",
+   "cats": [
+    "Franz Beckenbauer in 2014",
+    "Franz Beckenbauer in Tauberbischofsheim",
+    "Geburtstagsempfang von Thomas Bach am 10. Januar 2014 in Tauberbischofsheim"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 2014"
+    ]
+   ],
+   "photoKey": "140110tbh013",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 2014\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "2733 x 3570: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Beckenbauer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beckenbauer.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Beckenbauer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 460,
+    "h": 446,
+    "original": true
+   },
+   "original": {
+    "w": 460,
+    "h": 446,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Beckenbauer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "3.4.2008",
+   "object": "Beckenbauer",
+   "desc": "Franz Beckenbauer",
+   "cats": [
+    "Franz Beckenbauer in 2008",
+    "Franz Beckenbauer in Moscow"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 2008"
+    ]
+   ],
+   "photoKey": "beckenbauer",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 2008\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15, agreeing with its subcategory's year",
+    "460 x 446: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Beckenbauer Pressefotografen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beckenbauer_Pressefotografen.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Beckenbauer_Pressefotografen.jpg/500px-Beckenbauer_Pressefotografen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3070,
+    "h": 2046,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Beckenbauer_Pressefotografen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "DerFalkVonFreyburg",
+   "date": "2008-04-28",
+   "object": "Beckenbauer Pressefotografen",
+   "desc": "Franz Beckenbauer auf einem Pressefototermin während eines Golfturniers in Tutschfelden (Breisgau)",
+   "cats": [
+    "Franz Beckenbauer in 2008",
+    "Franz Beckenbauer in Herbolzheim"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 2008"
+    ]
+   ],
+   "photoKey": "beckenbauerpressefotografen",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 2008\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15, agreeing with its subcategory's year",
+    "3070 x 2046: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Franz Beckenbauer entregando medallas.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Franz_Beckenbauer_entregando_medallas.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Franz_Beckenbauer_entregando_medallas.JPG/500px-Franz_Beckenbauer_entregando_medallas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 326,
+    "original": false
+   },
+   "original": {
+    "w": 3008,
+    "h": 1960,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Franz_Beckenbauer_entregando_medallas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Francisco Obando",
+   "date": "2006-02",
+   "object": "Franz Beckenbauer entregando medallas",
+   "desc": "Franz Beckenbauer entrega medallas de participacion",
+   "cats": [
+    "2006 in Costa Rica",
+    "Franz Beckenbauer in 2006",
+    "Franz Beckenbauer in Costa Rica"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 2006"
+    ]
+   ],
+   "photoKey": "franzbeckenbauerentregandomedallas",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 2006\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15, agreeing with its subcategory's year",
+    "3008 x 1960: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Franz Beckenbauer in Moscow.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Franz_Beckenbauer_in_Moscow.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Franz_Beckenbauer_in_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 473,
+    "h": 691,
+    "original": true
+   },
+   "original": {
+    "w": 473,
+    "h": 691,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Franz_Beckenbauer_in_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "3.4.2008",
+   "object": "Franz Beckenbauer in Moscow",
+   "desc": "Franz Beckenbauer",
+   "cats": [
+    "Franz Beckenbauer in 2008",
+    "Franz Beckenbauer in Moscow"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 2008"
+    ]
+   ],
+   "photoKey": "franzbeckenbauerinmoscow",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 2008\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15, agreeing with its subcategory's year",
+    "473 x 691: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Beckenbauer von Hans Buch.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beckenbauer_von_Hans_Buch.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Beckenbauer_von_Hans_Buch.jpg/500px-Beckenbauer_von_Hans_Buch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 657,
+    "original": false
+   },
+   "original": {
+    "w": 539,
+    "h": 708,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Beckenbauer_von_Hans_Buch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Immanuel Giel",
+   "date": "17 June 2006 (according to Exif data)",
+   "object": "Beckenbauer von Hans Buch",
+   "desc": "Franz Beckenbauer , Germany",
+   "cats": [
+    "Franz Beckenbauer in 2006",
+    "Franz Beckenbauer in Alsenborn",
+    "Pfälzerwald in June 2006"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 2006"
+    ]
+   ],
+   "photoKey": "beckenbauervonhansbuch",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 2006\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15, agreeing with its subcategory's year",
+    "539 x 708: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Sportpressefest 1983 in der Ostseehalle (Kiel 74.688).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sportpressefest_1983_in_der_Ostseehalle_(Kiel_74.688).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sportpressefest_1983_in_der_Ostseehalle_%28Kiel_74.688%29.jpg/500px-Sportpressefest_1983_in_der_Ostseehalle_%28Kiel_74.688%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 338,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 693,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Sportpressefest_1983_in_der_Ostseehalle_%28Kiel_74.688%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Magnussen, Friedrich (1914-1987)",
+   "date": "1983-01-29",
+   "object": "Sportpressefest 1983 in der Ostseehalle (Kiel 74.688)",
+   "desc": "Fußballspiel zwischen einer Prominentenauswahl ehemaliger Weltklassefußballer (weiße Shirts) gegen eine Auswahl von Holstein Kiel (dunkle Shirts). In der Bildmitte der Fußballspieler Franz Beckenbauer (2.v.l.).",
+   "cats": [
+    "Franz Beckenbauer in 1983",
+    "Franz Beckenbauer in Kiel",
+    "History images from Stadtarchiv Kiel",
+    "History of Holstein Kiel 1983",
+    "Sportpressefest 1983"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1983"
+    ]
+   ],
+   "photoKey": "sportpressefest1983inderostseehallekiel74688",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1983\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1983, after he was 15, agreeing with its subcategory's year",
+    "1024 x 693: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Freiburg im Breisgau- Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG - LABW - Staatsarchiv Freiburg W 140 Nr. 01077.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01077.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01077.jpeg/500px-Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01077.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 1029,
+    "h": 682,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01077.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "25 November 1982 date QS:P571,+1982-11-2",
+   "object": "Freiburg im Breisgau- Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG - LABW - Staatsarchiv Freiburg W 140 Nr. 01077",
+   "desc": "Freiburg im Breisgau: Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG",
+   "cats": [
+    "Franz Beckenbauer in 1982",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1982"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgaufreundschaftsbesuchvonfranzbeckenbauerimcolombihotelaufeinladungdesbfglabwstaatsarchivfreiburgw140nr01077",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1982\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1982, after he was 15, agreeing with its subcategory's year",
+    "1029 x 682: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer während seines Freundschaftsbesuchs im Colombi-Hotel - LABW - Staatsarchiv Freiburg W 140 Nr. 01082.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_w%C3%A4hrend_seines_Freundschaftsbesuchs_im_Colombi-Hotel_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01082.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_w%C3%A4hrend_seines_Freundschaftsbesuchs_im_Colombi-Hotel_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01082.jpeg/500px-thumbnail.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 326,
+    "original": false
+   },
+   "original": {
+    "w": 1038,
+    "h": 676,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_w%C3%A4hrend_seines_Freundschaftsbesuchs_im_Colombi-Hotel_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01082.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "26 November 1982 date QS:P571,+1982-11-2",
+   "object": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer während seines Freundschaftsbesuchs im Colombi-Hotel - LABW - Staatsarchiv Freiburg W 140 Nr. 01082",
+   "desc": "Freiburg im Breisgau: Autogrammstunde von Franz Beckenbauer während seines Freundschaftsbesuchs im Colombi-Hotel",
+   "cats": [
+    "Franz Beckenbauer in 1982",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1982"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgauautogrammstundevonfranzbeckenbauerwahrendseinesfreundschaftsbesuchsimcolombihotellabwstaatsarchivfreiburgw140nr01082",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1982\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1982, after he was 15, agreeing with its subcategory's year",
+    "1038 x 676: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Freiburg im Breisgau- Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG - LABW - Staatsarchiv Freiburg W 140 Nr. 01075.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01075.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01075.jpeg/500px-Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01075.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 328,
+    "original": false
+   },
+   "original": {
+    "w": 1033,
+    "h": 678,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01075.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "25 November 1982 date QS:P571,+1982-11-2",
+   "object": "Freiburg im Breisgau- Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG - LABW - Staatsarchiv Freiburg W 140 Nr. 01075",
+   "desc": "Freiburg im Breisgau: Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG",
+   "cats": [
+    "Franz Beckenbauer in 1982",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1982"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgaufreundschaftsbesuchvonfranzbeckenbauerimcolombihotelaufeinladungdesbfglabwstaatsarchivfreiburgw140nr01075",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1982\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1982, after he was 15, agreeing with its subcategory's year",
+    "1033 x 678: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00387.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00387.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00387.jpeg/500px-Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00387.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 327,
+    "original": false
+   },
+   "original": {
+    "w": 1030,
+    "h": 674,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00387.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "22 September 1978 date QS:P571,+1978-09-",
+   "object": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00387",
+   "desc": "Freiburg im Breisgau: Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter",
+   "cats": [
+    "Franz Beckenbauer in 1978",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1978"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgauautogrammstundevonfranzbeckenbaueraufdemmunsterplatzbeiderfirmaganterlabwstaatsarchivfreiburgw140nr00387",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1978\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15, agreeing with its subcategory's year",
+    "1030 x 674: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00393.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00393.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00393.jpeg/500px-Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00393.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 327,
+    "original": false
+   },
+   "original": {
+    "w": 1030,
+    "h": 674,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00393.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "22 September 1978 date QS:P571,+1978-09-",
+   "object": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00393",
+   "desc": "Freiburg im Breisgau: Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter",
+   "cats": [
+    "Franz Beckenbauer in 1978",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1978"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgauautogrammstundevonfranzbeckenbaueraufdemmunsterplatzbeiderfirmaganterlabwstaatsarchivfreiburgw140nr00393",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1978\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15, agreeing with its subcategory's year",
+    "1030 x 674: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer während seines Freundschaftsbesuchs im Colombi-Hotel - LABW - Staatsarchiv Freiburg W 140 Nr. 01083.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_w%C3%A4hrend_seines_Freundschaftsbesuchs_im_Colombi-Hotel_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01083.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_w%C3%A4hrend_seines_Freundschaftsbesuchs_im_Colombi-Hotel_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01083.jpeg/500px-thumbnail.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 337,
+    "original": false
+   },
+   "original": {
+    "w": 1006,
+    "h": 678,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_w%C3%A4hrend_seines_Freundschaftsbesuchs_im_Colombi-Hotel_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01083.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "26 November 1982 date QS:P571,+1982-11-2",
+   "object": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer während seines Freundschaftsbesuchs im Colombi-Hotel - LABW - Staatsarchiv Freiburg W 140 Nr. 01083",
+   "desc": "Freiburg im Breisgau: Autogrammstunde von Franz Beckenbauer während seines Freundschaftsbesuchs im Colombi-Hotel",
+   "cats": [
+    "Franz Beckenbauer in 1982",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1982"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgauautogrammstundevonfranzbeckenbauerwahrendseinesfreundschaftsbesuchsimcolombihotellabwstaatsarchivfreiburgw140nr01083",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1982\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1982, after he was 15, agreeing with its subcategory's year",
+    "1006 x 678: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Freiburg im Breisgau- Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG - LABW - Staatsarchiv Freiburg W 140 Nr. 01079.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01079.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01079.jpeg/500px-Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01079.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01079.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "25 November 1982 date QS:P571,+1982-11-2",
+   "object": "Freiburg im Breisgau- Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG - LABW - Staatsarchiv Freiburg W 140 Nr. 01079",
+   "desc": "Freiburg im Breisgau: Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG",
+   "cats": [
+    "Franz Beckenbauer in 1982",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1982"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgaufreundschaftsbesuchvonfranzbeckenbauerimcolombihotelaufeinladungdesbfglabwstaatsarchivfreiburgw140nr01079",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1982\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1982, after he was 15, agreeing with its subcategory's year",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00383.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00383.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00383.jpeg/500px-Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00383.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 328,
+    "original": false
+   },
+   "original": {
+    "w": 1028,
+    "h": 674,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00383.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "22 September 1978 date QS:P571,+1978-09-",
+   "object": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00383",
+   "desc": "Freiburg im Breisgau: Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter",
+   "cats": [
+    "Franz Beckenbauer in 1978",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1978"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgauautogrammstundevonfranzbeckenbaueraufdemmunsterplatzbeiderfirmaganterlabwstaatsarchivfreiburgw140nr00383",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1978\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15, agreeing with its subcategory's year",
+    "1028 x 674: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Freiburg im Breisgau- Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG - LABW - Staatsarchiv Freiburg W 140 Nr. 01076.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01076.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01076.jpeg/500px-Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01076.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 678,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01076.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "25 November 1982 date QS:P571,+1982-11-2",
+   "object": "Freiburg im Breisgau- Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG - LABW - Staatsarchiv Freiburg W 140 Nr. 01076",
+   "desc": "Freiburg im Breisgau: Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG",
+   "cats": [
+    "Franz Beckenbauer in 1982",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1982"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgaufreundschaftsbesuchvonfranzbeckenbauerimcolombihotelaufeinladungdesbfglabwstaatsarchivfreiburgw140nr01076",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1982\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1982, after he was 15, agreeing with its subcategory's year",
+    "1024 x 678: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00385.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00385.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00385.jpeg/500px-Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00385.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 328,
+    "original": false
+   },
+   "original": {
+    "w": 1028,
+    "h": 674,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00385.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "22 September 1978 date QS:P571,+1978-09-",
+   "object": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00385",
+   "desc": "Freiburg im Breisgau: Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter",
+   "cats": [
+    "Franz Beckenbauer in 1978",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1978"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgauautogrammstundevonfranzbeckenbaueraufdemmunsterplatzbeiderfirmaganterlabwstaatsarchivfreiburgw140nr00385",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1978\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15, agreeing with its subcategory's year",
+    "1028 x 674: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "Freiburg im Breisgau- Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG - LABW - Staatsarchiv Freiburg W 140 Nr. 01080.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01080.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01080.jpeg/500px-Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01080.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 678,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Freiburg_im_Breisgau-_Freundschaftsbesuch_von_Franz_Beckenbauer_im_Colombi-Hotel_auf_Einladung_des_BfG_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01080.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "25 November 1982 date QS:P571,+1982-11-2",
+   "object": "Freiburg im Breisgau- Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG - LABW - Staatsarchiv Freiburg W 140 Nr. 01080",
+   "desc": "Freiburg im Breisgau: Freundschaftsbesuch von Franz Beckenbauer im Colombi-Hotel auf Einladung des BfG",
+   "cats": [
+    "Franz Beckenbauer in 1982",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1982"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgaufreundschaftsbesuchvonfranzbeckenbauerimcolombihotelaufeinladungdesbfglabwstaatsarchivfreiburgw140nr01080",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1982\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1982, after he was 15, agreeing with its subcategory's year",
+    "1024 x 678: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00382.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00382.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00382.jpeg/500px-Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00382.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 322,
+    "original": false
+   },
+   "original": {
+    "w": 1036,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00382.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "22 September 1978 date QS:P571,+1978-09-",
+   "object": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00382",
+   "desc": "Freiburg im Breisgau: Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter",
+   "cats": [
+    "Franz Beckenbauer in 1978",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1978"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgauautogrammstundevonfranzbeckenbaueraufdemmunsterplatzbeiderfirmaganterlabwstaatsarchivfreiburgw140nr00382",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1978\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15, agreeing with its subcategory's year",
+    "1036 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00392.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00392.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00392.jpeg/500px-Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00392.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 330,
+    "original": false
+   },
+   "original": {
+    "w": 1021,
+    "h": 674,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00392.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "22 September 1978 date QS:P571,+1978-09-",
+   "object": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00392",
+   "desc": "Freiburg im Breisgau: Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter",
+   "cats": [
+    "Franz Beckenbauer in 1978",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1978"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgauautogrammstundevonfranzbeckenbaueraufdemmunsterplatzbeiderfirmaganterlabwstaatsarchivfreiburgw140nr00392",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1978\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15, agreeing with its subcategory's year",
+    "1021 x 674: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00390.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00390.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00390.jpeg/500px-Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00390.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 318,
+    "original": false
+   },
+   "original": {
+    "w": 1037,
+    "h": 659,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00390.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "22 September 1978 date QS:P571,+1978-09-",
+   "object": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00390",
+   "desc": "Freiburg im Breisgau: Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter",
+   "cats": [
+    "Franz Beckenbauer in 1978",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1978"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgauautogrammstundevonfranzbeckenbaueraufdemmunsterplatzbeiderfirmaganterlabwstaatsarchivfreiburgw140nr00390",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1978\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15, agreeing with its subcategory's year",
+    "1037 x 659: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00380.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00380.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00380.jpeg/500px-Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00380.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 326,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00380.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "22 September 1978 date QS:P571,+1978-09-",
+   "object": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00380",
+   "desc": "Freiburg im Breisgau: Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter",
+   "cats": [
+    "Franz Beckenbauer in 1978",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1978"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgauautogrammstundevonfranzbeckenbaueraufdemmunsterplatzbeiderfirmaganterlabwstaatsarchivfreiburgw140nr00380",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1978\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15, agreeing with its subcategory's year",
+    "1024 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 26,
+   "file": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00386.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00386.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00386.jpeg/500px-Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00386.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 320,
+    "original": false
+   },
+   "original": {
+    "w": 1032,
+    "h": 661,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00386.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "22 September 1978 date QS:P571,+1978-09-",
+   "object": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00386",
+   "desc": "Freiburg im Breisgau: Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter",
+   "cats": [
+    "Franz Beckenbauer in 1978",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1978"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgauautogrammstundevonfranzbeckenbaueraufdemmunsterplatzbeiderfirmaganterlabwstaatsarchivfreiburgw140nr00386",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1978\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15, agreeing with its subcategory's year",
+    "1032 x 661: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 27,
+   "file": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00389.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00389.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00389.jpeg/500px-Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00389.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 320,
+    "original": false
+   },
+   "original": {
+    "w": 1028,
+    "h": 658,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00389.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "22 September 1978 date QS:P571,+1978-09-",
+   "object": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00389",
+   "desc": "Freiburg im Breisgau: Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter",
+   "cats": [
+    "Franz Beckenbauer in 1978",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1978"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgauautogrammstundevonfranzbeckenbaueraufdemmunsterplatzbeiderfirmaganterlabwstaatsarchivfreiburgw140nr00389",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1978\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15, agreeing with its subcategory's year",
+    "1028 x 658: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 28,
+   "file": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00384.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00384.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00384.jpeg/500px-Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00384.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 319,
+    "original": false
+   },
+   "original": {
+    "w": 1025,
+    "h": 654,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00384.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "22 September 1978 date QS:P571,+1978-09-",
+   "object": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00384",
+   "desc": "Freiburg im Breisgau: Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter",
+   "cats": [
+    "Franz Beckenbauer in 1978",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1978"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgauautogrammstundevonfranzbeckenbaueraufdemmunsterplatzbeiderfirmaganterlabwstaatsarchivfreiburgw140nr00384",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1978\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15, agreeing with its subcategory's year",
+    "1025 x 654: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 29,
+   "file": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00381.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00381.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00381.jpeg/500px-Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00381.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 315,
+    "original": false
+   },
+   "original": {
+    "w": 1027,
+    "h": 647,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00381.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "22 September 1978 date QS:P571,+1978-09-",
+   "object": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00381",
+   "desc": "Freiburg im Breisgau: Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter",
+   "cats": [
+    "Franz Beckenbauer in 1978",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1978"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgauautogrammstundevonfranzbeckenbaueraufdemmunsterplatzbeiderfirmaganterlabwstaatsarchivfreiburgw140nr00381",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1978\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15, agreeing with its subcategory's year",
+    "1027 x 647: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 30,
+   "file": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00388.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00388.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00388.jpeg/500px-Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00388.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 318,
+    "original": false
+   },
+   "original": {
+    "w": 1021,
+    "h": 649,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Freiburg_im_Breisgau-_Autogrammstunde_von_Franz_Beckenbauer_auf_dem_M%C3%BCnsterplatz_bei_der_Firma_Ganter_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._00388.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "22 September 1978 date QS:P571,+1978-09-",
+   "object": "Freiburg im Breisgau- Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter - LABW - Staatsarchiv Freiburg W 140 Nr. 00388",
+   "desc": "Freiburg im Breisgau: Autogrammstunde von Franz Beckenbauer auf dem Münsterplatz bei der Firma Ganter",
+   "cats": [
+    "Franz Beckenbauer in 1978",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Franz Beckenbauer",
+     "Franz Beckenbauer by year",
+     "Franz Beckenbauer in 1978"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgauautogrammstundevonfranzbeckenbaueraufdemmunsterplatzbeiderfirmaganterlabwstaatsarchivfreiburgw140nr00388",
+   "photoNumber": null,
+   "passed": [
+    "in \"Franz Beckenbauer > Franz Beckenbauer by year > Franz Beckenbauer in 1978\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15, agreeing with its subcategory's year",
+    "1021 x 649: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 30,
+ "at": "2026-12-02T20:45:18.780Z"
+}
