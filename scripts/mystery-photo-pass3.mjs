@@ -21,8 +21,11 @@
 //                           the owner's own decisions here, then measured as
 //                           "search" measures (up to CANDS each, the same
 //                           order). No category is read again: only each
-//                           candidate's thumbnail, at the width the cloud
-//                           recorded (IMPORT_PAUSE= ms between pictures, 3000)
+//                           candidate's thumbnail, at the standard width the
+//                           cloud recorded, never the original file; a file
+//                           too small to have one is left out and counted
+//                           (IMPORT_PAUSE= ms between pictures, 3000). Sent
+//                           with IMPORT_USER_AGENT, which names us and a URL
 //     choose                the best picture per player, the crops, sheets and
 //                           lists in <outdir> (OUT=, default <workdir>/../review-set-3)
 //     report                the numbers, again, from the saved state
@@ -80,6 +83,12 @@ const PASS2_STATE = join(AUDIT, '2026-11-26/mystery/photo-work-2/state.json');
 // ⚠️ Nothing sent to an outside service may name the project or anyone in it.
 // Refused? Stop and say so. Never swap it for another.
 const USER_AGENT = 'player-photo-research/1.0';
+// "import" (2 Dec 2026, asked for by Ball IQ HQ for the owner): an identifying
+// User-Agent with a contact URL and no person's name or email, as Wikimedia's
+// rules ask (a compliant one is allowed 200 requests a minute, an
+// unidentified client 10). The other phases keep the one above.
+const IMPORT_USER_AGENT = 'BallIQ-photo-candidates/1.0 (+https://balliq.app)';
+const UA = PHASE === 'import' ? IMPORT_USER_AGENT : USER_AGENT;
 // Goes up when a rule changes: a player searched under older rules is searched
 // again. The pictures he still has as candidates keep their measures.
 // 2: someone else in a file name or description (mystery-photo-people.mjs).
@@ -179,7 +188,7 @@ let records = null;
 const namesOf = (player) => { records ||= existsSync(PLAN) ? read(PLAN).records : {}; return wholeNames(player, records[player.id]?.cats[0]); };
 const nameDoubt = (f, player) => fileNameDoubt(f, player, namesOf(player), people, known, pass.othersNamed);
 const pass = photoPass({
-  userAgent: USER_AGENT, S, save, work: WORK, portrait: PORTRAIT, pool, careers, cands: CANDS, descMax: 3000, followContinue: true, pause: macReady,
+  userAgent: UA, S, save, work: WORK, portrait: PORTRAIT, pool, careers, cands: CANDS, descMax: 3000, followContinue: true, pause: macReady,
   ...politeHooks({ line: (l) => appendFileSync(`${WORK}/requests.log`, l + '\n'), stop }), exits: { blocked: EXIT.blocked, limited: EXIT.limited },
   othersNamedRule: (f, player) => !!nameDoubt(f, player),
   // judge() hands the crop rule a measured face, which carries its yaw.
@@ -409,6 +418,9 @@ if (PHASE === 'search') {
 const RULE_FILES = ['scripts/lib/mystery-photo-rules.mjs', 'scripts/lib/mystery-photo-identity.mjs', 'scripts/lib/mystery-photo-people.mjs'];
 const IMPORT_PAUSE = Number(process.env.IMPORT_PAUSE || 3000);
 
+/** Is the candidate's thumbnail a Commons thumbnail at this standard width, not the original? */
+const isStandardThumb = (c, w) => !c.thumb?.original && /^https:\/\/(upload|thumb)\.wikimedia\.org\/wikipedia\/commons\/thumb\//.test(c.thumb?.url || '') && (c.thumb.url.includes(`/${w}px-`));
+
 async function importOne(id, man, dir, pass2) {
   const player = byId.get(id);
   const old = existsSync(playerPath(id)) ? read(playerPath(id)) : null;
@@ -422,6 +434,8 @@ async function importOne(id, man, dir, pass2) {
   const no = rejectedFiles(id), theirs = othersFiles(id);
   const metas = [];
   for (const c of man.candidates) {
+    // Only a real thumbnail at the manifest's standard width: never the original file.
+    if (!isStandardThumb(c, man.thumbWidth)) { bump('no standard-width thumbnail (only the original file, 500 px or less)'); continue; }
     if (sameAsAny(c.file, no)) { bump('the owner rejected this photograph'); continue; }
     if (sameAsAny(c.file, theirs)) { bump('shown for another player'); continue; }
     // The record as metaFor() keeps it; the thumbnail is the cloud's standard width.
@@ -462,7 +476,9 @@ if (PHASE === 'import') {
   console.log(`${stamp()} targets ${list.length}: a cloud list for ${has.length}, none for ${list.length - has.length}, already done here ${list.filter(isDone).length}`);
   if (otherHash.length) console.log(`  ⚠️ ${otherHash.length} lists were made with rule files that differ from these (${hash}): ${otherHash.slice(0, 5).join(', ')}…; their rules are older or newer than this branch`);
   if (cloudOnly.length) console.log(`  the cloud listed ${cloudOnly.length} players that are not targets here (approved since, or another target list): ${cloudOnly.slice(0, 8).join(', ')}${cloudOnly.length > 8 ? '…' : ''}`);
-  if (CHECK) { console.log(`User-Agent: ${USER_AGENT} · the Mac now: ${pauseReason(macState()) || 'free'} · nothing was sent`); process.exit(EXIT.done); }
+  const small = has.reduce((n, id) => n + manOf(id).candidates.filter((c) => !isStandardThumb(c, manOf(id).thumbWidth)).length, 0);
+  console.log(`  candidates with no standard-width thumbnail, left out: ${small}`);
+  if (CHECK) { console.log(`User-Agent: ${UA} · the Mac now: ${pauseReason(macState()) || 'free'} · nothing was sent`); process.exit(EXIT.done); }
   if (!existsSync(`${WORK}/pass2-state-copy.json`)) writeFileSync(`${WORK}/pass2-state-copy.json`, readFileSync(PASS2_STATE));
   const p2 = read(`${WORK}/pass2-state-copy.json`);
   const pass2 = { m: p2.m, meta: Object.fromEntries(Object.entries(p2.meta).filter(([, v]) => v).map(([k, v]) => [k, { w: v.w, h: v.h }])) };
