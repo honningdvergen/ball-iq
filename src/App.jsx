@@ -8613,6 +8613,7 @@ function AppInner() {
           <TabErrorBoundary name="stump" onExit={goHome}>
           <StumpScreen
             row={stumpRow}
+            catName={stumpRow.cat ? catLabel(t, stumpRow.cat) : ""}
             onPlayFull={() => { const c = stumpRow?.cat; setStumpRow(null); setScreen("home"); if (c) launchLeagueQuiz(c); }}
             onHome={() => { setStumpRow(null); goHome(); }}
           />
