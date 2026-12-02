@@ -103,16 +103,6 @@ async function submit(page) {
   await page.locator('.biql button[type="submit"]').click();
 }
 
-// Large text: the harness's textScale passes no argument to its init script
-// (font-size becomes "NaN%"), so this sets it here. Login's sizes are inline px,
-// so they are not expected to follow it; the picture shows whether they do.
-const largeText = (s) => {
-  document.addEventListener('DOMContentLoaded', () => {
-    document.documentElement.style.fontSize = `${s * 100}%`;
-    document.documentElement.style.webkitTextSizeAdjust = `${s * 100}%`;
-  });
-};
-
 export const states = [
   // ── The choices sheet ───────────────────────────────────────────────────
   {
@@ -158,8 +148,8 @@ export const states = [
     run: async (page, { origin }) => { await openSave(page, origin); },
   },
   {
-    screen: 'signin', state: 'large-text-save-choices', daysBack: D, selectors: SEL, settle: 800,
-    run: async (page, { origin }) => { await page.addInitScript(largeText, 1.3); await openSave(page, origin); },
+    screen: 'signin', state: 'large-text-save-choices', textScale: 1.3, daysBack: D, selectors: SEL, settle: 800,
+    run: async (page, { origin }) => { await openSave(page, origin); },
   },
   {
     // The 'expired' banner. The real trigger is a SIGNED_OUT event from
@@ -293,7 +283,7 @@ export const states = [
     run: async (page, { origin }) => {
       await mockAuth(page, 'user', { body: FAKE_USER() });
       await page.goto(`${origin}/reset#access_token=${fakeJwt()}&expires_in=3600&expires_at=${Math.floor(Date.now() / 1000) + 3600}&refresh_token=test-refresh&token_type=bearer&type=recovery`, { waitUntil: 'domcontentloaded' });
-      await page.locator('input[type="password"]').first().waitFor({ state: 'visible', timeout: 15000 });
+      await page.locator('input[type="password"]').first().waitFor({ state: 'visible', timeout: 30000 });
     },
   },
   {
@@ -303,7 +293,7 @@ export const states = [
       await mockAuth(page, 'user', { body: FAKE_USER() });
       await page.goto(`${origin}/reset#access_token=${fakeJwt()}&expires_in=3600&expires_at=${Math.floor(Date.now() / 1000) + 3600}&refresh_token=test-refresh&token_type=bearer&type=recovery`, { waitUntil: 'domcontentloaded' });
       const pw = page.locator('input[type="password"]');
-      await pw.first().waitFor({ state: 'visible', timeout: 15000 });
+      await pw.first().waitFor({ state: 'visible', timeout: 30000 });
       await pw.nth(0).fill('secret123');
       await pw.nth(1).fill('secret124');
       await pw.nth(1).press('Enter');

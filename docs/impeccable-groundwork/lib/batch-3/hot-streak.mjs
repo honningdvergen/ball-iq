@@ -86,6 +86,9 @@ const base = [
   { screen: 'hotstreak', state: 'rules', selectors: { sheet: '[role="dialog"]' }, settle: 500,
     run: async (page, ctx) => { await open(page, ctx); await page.locator('.q-top .icon-btn').click(); } },
   { screen: 'hotstreak', state: 'question-es', lang: 'es', selectors: playing, settle: 200, run: open },
+  // Larger text: the harness zooms the page to 130% (the app's sizes are px, so this stands in for iOS Larger Text).
+  { screen: 'hotstreak', state: 'question-large-text', textScale: 1.3, selectors: playing, settle: 200, run: open },
+  { screen: 'hotstreak', state: 'finish-large-text', textScale: 1.3, selectors: finish, settle: 0, seeds: { biq_hotstreak_best: '3' }, run: run(9) },
 
   // The finish (HotStreakResults).
   { screen: 'hotstreak', state: 'finish-first', selectors: finish, settle: 0, run: run(3) },

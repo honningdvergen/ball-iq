@@ -122,7 +122,7 @@ const round = (query, plan, after = null) => async (page, ctx) => {
 const toReview = async (page) => {
   const h = page.locator('.wr-head:visible').first();
   if (!(await h.count())) SKIP('no missed questions on this round');
-  await h.evaluate((el) => window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - 70));
+  await h.evaluate((el) => window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - 124));
   await page.waitForTimeout(300);
 };
 
@@ -150,7 +150,7 @@ const base = [
       await playRound(page, right);
       await waitResults(page);
     }) },
-  // The list of missed questions, scrolled to (one question left to time out, so it has no "You said").
+  // The list of missed questions, scrolled to just under the site header (one question left to time out, so it has no "You said").
   { screen: 'results', state: 'classic-review', selectors: card, settle: 300,
     run: round('?game=classic', (i) => (i === 0 ? 'timeout' : six(i)), toReview) },
   // The way out at the foot of a long review (ten misses).
@@ -173,6 +173,11 @@ const base = [
   // Spanish.
   { screen: 'results', state: 'classic-middling-es', lang: 'es', selectors: card, settle: 300,
     run: round('?game=classic', six) },
+  // Larger text: the page zoomed to 130% by the harness (textScale).
+  { screen: 'results', state: 'classic-middling-large-text', textScale: 1.3, selectors: card, settle: 300,
+    run: round('?game=classic', six) },
+  { screen: 'results', state: 'club-long-name-large-text', textScale: 1.3, selectors: card, settle: 300,
+    run: round('?club=borussia-monchengladbach', six) },
   // The Daily 7, on a past day (four days back). Its own header and finish panel.
   { screen: 'results', state: 'daily7-finish', daysBack: 4, selectors: { ...card, title: '.dd-hd-t', streak: '.dd-hd .streak-chip, .dd-hd [class*="streak"]' }, settle: 300,
     run: round('?game=daily', (i) => i % 2 === 0) },
@@ -196,7 +201,8 @@ const STALLED = { screen: 'results', state: 'loading-stalled', selectors: { home
   run: async (page, ctx) => {
     await ctx.context.route(/\/assets\/ResultsScreen-[^/]*\.js/, () => { /* never answered */ });
     await go('?game=classic')(page, ctx);
-    await playRound(page, right);
+    await playRound(page, right, { max: 10 }); // ten answers; the results never come
+    await page.getByText(/Loading results/).first().waitFor({ timeout: 10000 });
     await page.waitForTimeout(8800);
   } };
 export const states = [...base.map((s) => ({ ...s, seeds: { biq_xp: '1000', ...(s.seeds || {}) } })), LEVEL_UP, STALLED];

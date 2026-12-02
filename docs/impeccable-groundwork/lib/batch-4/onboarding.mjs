@@ -28,17 +28,6 @@ export const fakeStandalone = () => {
   try { Object.defineProperty(navigator, 'standalone', { get: () => true }); } catch {}
 };
 
-// The harness's own textScale option passes no argument to its init script, so
-// it sets font-size to "NaN%". This one works: it scales the root size, which
-// is what rem- and %-based rules follow. Rules in px (most of this screen) do
-// not follow it, which is itself the finding.
-export const largeText = (scale) => (s) => {
-  document.addEventListener('DOMContentLoaded', () => {
-    document.documentElement.style.fontSize = `${s * 100}%`;
-    document.documentElement.style.webkitTextSizeAdjust = `${s * 100}%`;
-  });
-};
-
 const SEEDS = { biq_onboarded: null };
 const SEL = {
   wrap: '.onboard-wrap',
@@ -51,9 +40,8 @@ const SEL = {
   play: '.onboard-btn',
 };
 
-async function open(page, origin, { scale = null } = {}) {
+async function open(page, origin) {
   await page.addInitScript(fakeStandalone);
-  if (scale) await page.addInitScript(largeText(scale), scale);
   await page.goto(`${origin}/play`, { waitUntil: 'domcontentloaded' });
   await page.locator('.onboard-wrap').waitFor({ state: 'visible', timeout: 15000 });
   await page.waitForTimeout(400);
@@ -150,9 +138,9 @@ export const states = [
     },
   },
   {
-    screen: 'onboarding', state: 'large-text-wrong', seeds: SEEDS, selectors: SEL, settle: 900,
+    screen: 'onboarding', state: 'large-text-wrong', textScale: 1.3, seeds: SEEDS, selectors: SEL, settle: 900,
     run: async (page, { origin }) => {
-      await open(page, origin, { scale: 1.3 });
+      await open(page, origin);
       await page.locator('.onboard-sample-opt').nth(0).click();
     },
   },
