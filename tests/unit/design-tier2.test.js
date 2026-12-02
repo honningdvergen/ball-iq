@@ -56,7 +56,9 @@ describe('design review — tier 2', () => {
   it('the answer reveal scrolls the minimum, not to centre', () => {
     expect(APP, 'centring is what pushed the header off-screen')
       .not.toMatch(/scrollIntoView\(\{ block: 'center'/);
-    expect(ENGINE).toMatch(/const overshoot = el\.getBoundingClientRect\(\)\.bottom/);
+    expect(ENGINE).toMatch(/const box = el\.getBoundingClientRect\(\);\s*let overshoot = box\.bottom/);
+    // 2 Dec 2026: a box taller than the room keeps its top on screen instead.
+    expect(ENGINE).toMatch(/if \(box\.top - overshoot < 12\) overshoot = box\.top - 12;/);
     // The inset is why `nearest`/`end` were wrong: both put the panel back
     // under the CTA that sits on the viewport bottom.
     // The inset must be MEASURED from the footer, not a constant: `96` was tuned
