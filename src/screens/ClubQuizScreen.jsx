@@ -91,7 +91,7 @@ export function ClubQuizScreen({ onStart, onBack }) {
                 }}
               />
               {clubQuery && (
-                <button type="button" onClick={() => setClubQuery("")} aria-label={t("tp.clear")}
+                <button type="button" className="hit44" onClick={() => setClubQuery("")} aria-label={t("tp.clear")}
                   style={{ position: "absolute", right: 6, top: "50%", transform: "translateY(-50%)",
                            width: 30, height: 30, borderRadius: 9, background: "transparent",
                            border: "none", color: "var(--t2)", fontSize: 15, cursor: "pointer",
@@ -168,8 +168,11 @@ export function ClubQuizScreen({ onStart, onBack }) {
               })}
             </div>
             {(hidden > 0 || isOpen) && (
+              // .hit44: Show all / Show fewer drew 35 tall, the ✕ above 30 by 30;
+              // each now answers a 44-point touch without moving a pixel.
               <button
                 type="button"
+                className="hit44"
                 onClick={() => { haptic("select"); toggleLeague(section.key); }}
                 style={{ marginTop: 7, width: "100%", background: "transparent", border: "1px solid var(--border)", borderRadius: 11, padding: "9px 12px", color: "var(--t2)", fontSize: 12.5, fontWeight: 700, fontFamily: "inherit", cursor: "pointer" }}
                 aria-expanded={isOpen}
