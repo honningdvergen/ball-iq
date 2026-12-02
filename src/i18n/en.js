@@ -2606,5 +2606,5 @@ export default registerEnglish({
   // Stadiums: a miss, said to a screen reader (round 3, 2 Dec 2026).
   'sg.missSr': 'Not one of these grounds. Try again.',
   // Round 3 fixes (2 Dec 2026).
-  'ts.clubLoadFail': 'The questions did not load. Check your connection and tap the club again.',
+  'ts.clubLoadFail': 'The questions did not load. Check your connection.',
 });

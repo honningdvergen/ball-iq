@@ -5243,7 +5243,10 @@ function AppInner() {
         try { legacy = (await import("./data/legacyClubQuestions.js")).LEGACY_CLUB_QUESTIONS[clubKey] || []; } catch { loadFailed = true; }
         qs = shuffle(legacy).slice(0, 10).map(q => ({ ...q, realCat: q.cat, type: "mcq", cat: "ClubQuiz" }));
       }
-      // The player stays on the picker, so tapping the club again is the retry.
+      // ⚠️ NO "TAP AGAIN" IN THE WORDS. In WebKit a question file that failed
+      // once is not fetched again by this page: a second tap fails with no
+      // request, even after the file is back (checked 2 Dec 2026 with the
+      // server answering 404). The retry belongs in the loader, not here.
       if (!qs.length) { showToast(tl(loadFailed ? "ts.clubLoadFail" : "ts.noClubQs"), loadFailed ? 4200 : undefined); return; }
       setActiveLeague(null);
       setActiveClub(clubKey);
