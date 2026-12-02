@@ -579,7 +579,7 @@ export default {
   'ts.noneFound': 'No questions found — try a different category or difficulty',
   'ts.notEnough': 'Not enough questions available for this mode',
   'ts.notifyFail': 'Couldn\'t notify them — share the invite link instead',
-  'ts.packDone': 'You know the {name} pack inside out — a few of these will come round again',
+  'ts.packDone': 'You know the {name} pack inside out. A few of these will come round again',
   'ts.pb': 'New personal best: {n}/10!',
   'ts.perfect': '🎉 Perfect — every question right',
   'ts.rematchN': 'Rematch sent — {n} players notified',
