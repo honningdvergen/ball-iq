@@ -1,0 +1,312 @@
+{
+ "id": "Q13308",
+ "name": "Samuel Umtiti",
+ "era": "stopped in 2015 or later",
+ "rank": 231,
+ "category": "Samuel Umtiti",
+ "categoriesOnRecord": [
+  "Samuel Umtiti"
+ ],
+ "p18": [
+  "Samuel Umtiti 2018.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 9,
+  "file name: another player's last name": 6,
+  "file name: another player's whole name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+  "a scene, by its name": 1,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 10,
+  "under 400 px, or very wide": 2,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Samuel Umtiti"
+   ],
+   "files": 39,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 39,
+ "someoneElse": [
+  [
+   "Argentina vs France 2018 World Cup 08.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 14.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 42.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Barça Napoli 14.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Clement Grenier, Efrain Juarez & Samuel Umtiti (4867231002).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "France champion of the Football World Cup Russia 2018 (Mabppé, Griezmann, Nabil Fekir, Olivier Giroud)).jpg",
+   "another player's whole name",
+   "nabil fekir"
+  ],
+  [
+   "France U-19 players vs Spain U-19.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Gary Hooper & Dejan Lovren 3 (4867267190).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Gary Hooper and Nicolas Seguin.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mattias Ekström (EKS), Samuel Umtiti (FC Barcelona) (33759153835).jpg",
+   "another player's last name",
+   "ekstrom"
+  ],
+  [
+   "Paulinho calentando Barcelona Chelsea 14-03-2018.jpg",
+   "another player's last name",
+   "paulinho"
+  ],
+  [
+   "RC Lens - Lille OSC (08-10-2023) 46.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (08-10-2023) 48.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (08-10-2023) 49.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Samuel Umtiti & Gary Hooper.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Samuel Umtiti vs Valladolid.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Milan Lecce 2023 Umtiti 1.jpg",
+   "its text names another player",
+   "\"giuseppe meazza\""
+  ],
+  [
+   "Milan Lecce 2023 Umtiti 2.jpg",
+   "its text names another player",
+   "\"giuseppe meazza\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Samuel Umtiti.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samuel_Umtiti.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Samuel_Umtiti.jpg/500px-Samuel_Umtiti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 788,
+    "original": false
+   },
+   "original": {
+    "w": 624,
+    "h": 984,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Samuel_Umtiti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-03-26 16:02:10",
+   "object": "Samuel Umtiti",
+   "desc": "Звёзды сборной Франции готовятся к матчу с Россией",
+   "cats": [
+    "Association football players in 2018",
+    "Russia vs. France, 27 March 2018",
+    "Samuel Umtiti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Samuel Umtiti"
+    ]
+   ],
+   "photoKey": "samuelumtiti",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Samuel Umtiti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "624 x 984: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Samuel Umtiti FRA U-19.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samuel_Umtiti_FRA_U-19.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Samuel_Umtiti_FRA_U-19.jpg/500px-Samuel_Umtiti_FRA_U-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 716,
+    "original": false
+   },
+   "original": {
+    "w": 2183,
+    "h": 3126,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Samuel_Umtiti_FRA_U-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-12 22:44",
+   "object": "Samuel Umtiti FRA U-19",
+   "desc": "U-19 Spain vs France.",
+   "cats": [
+    "France U-19 - Spain U-19, 12 July 2012",
+    "Samuel Umtiti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Samuel Umtiti"
+    ]
+   ],
+   "photoKey": "samuelumtitifrau19",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Samuel Umtiti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2183 x 3126: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Zenit-Lion15 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Lion15_(4).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Zenit-Lion15_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 469,
+    "h": 733,
+    "original": true
+   },
+   "original": {
+    "w": 469,
+    "h": 733,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Zenit-Lion15_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-10-20 22:18:12",
+   "object": "Zenit-Lion15 (4)",
+   "desc": "Samuel Umtiti",
+   "cats": [
+    "Samuel Umtiti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Samuel Umtiti"
+    ]
+   ],
+   "photoKey": "zenitlion154",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Samuel Umtiti\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "469 x 733: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Samuel Umtiti (edited).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samuel_Umtiti_(edited).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Samuel_Umtiti_%28edited%29.jpg/500px-Samuel_Umtiti_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 377,
+    "original": false
+   },
+   "original": {
+    "w": 3383,
+    "h": 2549,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Samuel_Umtiti_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2010-07-31 15:04",
+   "object": "Samuel Umtiti (edited)",
+   "desc": "Samuel Umtiti",
+   "cats": [
+    "Samuel Umtiti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Samuel Umtiti"
+    ]
+   ],
+   "photoKey": "samuelumtiti",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Samuel Umtiti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "3383 x 2549: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T20:30:59.001Z"
+}

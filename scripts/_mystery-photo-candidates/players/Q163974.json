@@ -1,0 +1,754 @@
+{
+ "id": "Q163974",
+ "name": "Rafael van der Vaart",
+ "era": "stopped in 2015 or later",
+ "rank": 236,
+ "category": "Rafael van der Vaart",
+ "categoriesOnRecord": [
+  "Rafael van der Vaart"
+ ],
+ "p18": [
+  "Rafael van der Vaart 2013 (1).jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: another player's whole name": 2,
+  "art, by its name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: another player's last name": 3,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 19
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rafael van der Vaart"
+   ],
+   "files": 47,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 47,
+ "someoneElse": [
+  [
+   "Cristiano Ronaldo (4136443410).jpg",
+   "another player's whole name",
+   "cristiano ronaldo"
+  ],
+  [
+   "Gareth Bale injury (5194451707).jpg",
+   "another player's whole name",
+   "gareth bale"
+  ],
+  [
+   "Rafael van der Vaart Holland crop.jpg",
+   "another player's last name",
+   "holland"
+  ],
+  [
+   "Rafael van der Vaart Holland.jpg",
+   "another player's last name",
+   "holland"
+  ],
+  [
+   "Sneijder VDV.jpg",
+   "another player's last name",
+   "sneijder"
+  ],
+  [
+   "Van der Vaart y Moretti (2795183619).jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rafael van der Vaart 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_van_der_Vaart_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Rafael_van_der_Vaart_2011.jpg/500px-Rafael_van_der_Vaart_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 801,
+    "original": false
+   },
+   "original": {
+    "w": 1141,
+    "h": 1827,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Rafael_van_der_Vaart_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alejandro Ramos",
+   "date": "2011-04-05 21:14:11",
+   "object": "Rafael van der Vaart 2011",
+   "desc": "Dutch football player Rafael van der Vaart while playing for Tottenham Hotspur FC",
+   "cats": [
+    "Association football jerseys of Puma",
+    "Rafael van der Vaart",
+    "Real Madrid v Tottenham Hotspur, 5 April 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael van der Vaart"
+    ]
+   ],
+   "photoKey": "rafaelvandervaart2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael van der Vaart\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1141 x 1827: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Rafael van der Vaart 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_van_der_Vaart_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Rafael_van_der_Vaart_2014.jpg/500px-Rafael_van_der_Vaart_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 676,
+    "original": false
+   },
+   "original": {
+    "w": 632,
+    "h": 854,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Rafael_van_der_Vaart_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kathi Rudminat",
+   "date": "2014-08-14 11:30:29",
+   "object": "Rafael van der Vaart 2014",
+   "desc": "Rafael van der Vaart beim HSV-Training am 14. August 2014.",
+   "cats": [
+    "Association football players in 2014",
+    "August 2014 in Hamburg",
+    "Rafael van der Vaart",
+    "Sportspeople from the Netherlands in 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael van der Vaart"
+    ]
+   ],
+   "photoKey": "rafaelvandervaart2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael van der Vaart\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "632 x 854: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "2000 Portret van Rafael van der Vaart.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2000_Portret_van_Rafael_van_der_Vaart.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2000_Portret_van_Rafael_van_der_Vaart.jpg/500px-2000_Portret_van_Rafael_van_der_Vaart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 657,
+    "original": false
+   },
+   "original": {
+    "w": 2071,
+    "h": 2723,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/2000_Portret_van_Rafael_van_der_Vaart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Kees Blokker",
+   "date": "2000-03-10",
+   "object": "2000 Portret van Rafael van der Vaart",
+   "desc": "Portret van Rafael van der Vaart, 2000",
+   "cats": [
+    "2000 in Heemskerk",
+    "Rafael van der Vaart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael van der Vaart"
+    ]
+   ],
+   "photoKey": "2000portretvanrafaelvandervaart",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael van der Vaart\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2000, after he was 15",
+    "2071 x 2723: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Rafael van der Vaart Spurs.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_van_der_Vaart_Spurs.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Rafael_van_der_Vaart_Spurs.jpg/500px-Rafael_van_der_Vaart_Spurs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 788,
+    "original": false
+   },
+   "original": {
+    "w": 1225,
+    "h": 1931,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Rafael_van_der_Vaart_Spurs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Wonker",
+   "date": "2010-11-20 13:53:51",
+   "object": "Rafael van der Vaart Spurs",
+   "desc": "Rafael van der Vaart",
+   "cats": [
+    "Rafael van der Vaart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael van der Vaart"
+    ]
+   ],
+   "photoKey": "rafaelvandervaartspurs",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael van der Vaart\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1225 x 1931: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Van der Vaart Madrid.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Van_der_Vaart_Madrid.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Van_der_Vaart_Madrid.jpg/500px-Van_der_Vaart_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 638,
+    "original": false
+   },
+   "original": {
+    "w": 1488,
+    "h": 1898,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Van_der_Vaart_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Juan Fernández",
+   "date": "2008-08-24 21:04:11",
+   "object": "Van der Vaart Madrid",
+   "desc": "Rafael van der Vaart",
+   "cats": [
+    "Association football balls on grass",
+    "August 2008 in Madrid",
+    "Men wearing white T-shirts",
+    "Men wearing white shorts",
+    "Men with association football balls",
+    "People wearing white socks",
+    "People with Adidas Europass",
+    "Rafael van der Vaart",
+    "Real Madrid CF team jerseys (adidas)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael van der Vaart"
+    ]
+   ],
+   "photoKey": "vandervaartmadrid",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael van der Vaart\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1488 x 1898: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Van der Vaart Oranje 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Van_der_Vaart_Oranje_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Van_der_Vaart_Oranje_2.jpg/500px-Van_der_Vaart_Oranje_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 966,
+    "original": false
+   },
+   "original": {
+    "w": 1310,
+    "h": 2530,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Van_der_Vaart_Oranje_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Jacoplane",
+   "date": "2007-08-22",
+   "object": "Van der Vaart Oranje 2",
+   "desc": "Rafael van der Vaart",
+   "cats": [
+    "Netherlands national football team kits",
+    "People with Nike association football jerseys",
+    "Rafael van der Vaart",
+    "Switzerland v Netherlands, 22 August 2007",
+    "White male clothing"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael van der Vaart"
+    ]
+   ],
+   "photoKey": "vandervaartoranje2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael van der Vaart\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1310 x 2530: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Rafael van der Vaart Real Madrid.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_van_der_Vaart_Real_Madrid.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Rafael_van_der_Vaart_Real_Madrid.jpg/500px-Rafael_van_der_Vaart_Real_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 891,
+    "original": false
+   },
+   "original": {
+    "w": 1038,
+    "h": 1850,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Rafael_van_der_Vaart_Real_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "KANO PHOTO",
+   "date": "2010-01-10 19:55:57",
+   "object": "Rafael van der Vaart Real Madrid",
+   "desc": "Rafael van der Vaart",
+   "cats": [
+    "January 2010 in Spain",
+    "Men wearing white T-shirts",
+    "Men wearing white shorts",
+    "Men wearing white socks",
+    "Players of Real Madrid CF 2009/2010",
+    "Rafael van der Vaart",
+    "Real Madrid CF team jerseys (adidas)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael van der Vaart"
+    ]
+   ],
+   "photoKey": "rafaelvandervaartrealmadrid",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael van der Vaart\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1038 x 1850: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Van der Vaart Real Madrid celebration 2008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Van_der_Vaart_Real_Madrid_celebration_2008.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Van_der_Vaart_Real_Madrid_celebration_2008.jpg/500px-Van_der_Vaart_Real_Madrid_celebration_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1179,
+    "original": false
+   },
+   "original": {
+    "w": 684,
+    "h": 1613,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Van_der_Vaart_Real_Madrid_celebration_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Juan Fernández",
+   "date": "2008-08-24 23:02:29",
+   "object": "Van der Vaart Real Madrid celebration 2008",
+   "desc": "Rafael van der Vaart",
+   "cats": [
+    "Rafael van der Vaart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael van der Vaart"
+    ]
+   ],
+   "photoKey": "vandervaartrealmadridcelebration2008",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael van der Vaart\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "684 x 1613: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Rafael van der Vaart Real Madrid 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_van_der_Vaart_Real_Madrid_2.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Rafael_van_der_Vaart_Real_Madrid_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 426,
+    "h": 635,
+    "original": true
+   },
+   "original": {
+    "w": 426,
+    "h": 635,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Rafael_van_der_Vaart_Real_Madrid_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alejandro Ramos",
+   "date": "2009-11-25 23:38:13",
+   "object": "Rafael van der Vaart Real Madrid 2",
+   "desc": "Rafael van der Vaart",
+   "cats": [
+    "Men wearing white T-shirts",
+    "Men wearing white shorts",
+    "Men wearing white socks",
+    "Rafael van der Vaart",
+    "Real Madrid CF team jerseys (adidas)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael van der Vaart"
+    ]
+   ],
+   "photoKey": "rafaelvandervaartrealmadrid2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael van der Vaart\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "426 x 635: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Rafael van der Vaart Brighton v Spurs Amex Opening 30711.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_van_der_Vaart_Brighton_v_Spurs_Amex_Opening_30711.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Rafael_van_der_Vaart_Brighton_v_Spurs_Amex_Opening_30711.jpg/500px-Rafael_van_der_Vaart_Brighton_v_Spurs_Amex_Opening_30711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 616,
+    "original": false
+   },
+   "original": {
+    "w": 1727,
+    "h": 2129,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Rafael_van_der_Vaart_Brighton_v_Spurs_Amex_Opening_30711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes",
+   "date": "2011-07-30 14:27:23",
+   "object": "Rafael van der Vaart Brighton v Spurs Amex Opening 30711",
+   "desc": "Rafael van der Vaart of Tottenham Hotspur.",
+   "cats": [
+    "Brighton & Hove Albion FC v Tottenham Hotspur FC, 30 July 2011",
+    "Rafael van der Vaart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael van der Vaart"
+    ]
+   ],
+   "photoKey": "rafaelvandervaartbrightonvspursamexopening30711",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael van der Vaart\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1727 x 2129: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Rafael van der Vaart front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_van_der_Vaart_front.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Rafael_van_der_Vaart_front.jpg/500px-Rafael_van_der_Vaart_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Rafael_van_der_Vaart_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Rafael van der Vaart front",
+   "desc": "Rafael van der Vaart",
+   "cats": [
+    "Rafael van der Vaart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael van der Vaart"
+    ]
+   ],
+   "photoKey": "rafaelvandervaartfront",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael van der Vaart\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Rafael van der Vaart side.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_van_der_Vaart_side.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Rafael_van_der_Vaart_side.jpg/500px-Rafael_van_der_Vaart_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Rafael_van_der_Vaart_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Rafael van der Vaart side",
+   "desc": "Rafael van der Vaart side profile",
+   "cats": [
+    "Rafael van der Vaart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael van der Vaart"
+    ]
+   ],
+   "photoKey": "rafaelvandervaartside",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael van der Vaart\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Rafael van der Vaart.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_van_der_Vaart.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Rafael_van_der_Vaart.jpg/500px-Rafael_van_der_Vaart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Rafael_van_der_Vaart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Wonker",
+   "date": "2010-11-20 13:53:51",
+   "object": "Rafael van der Vaart",
+   "desc": "Rafael van der Vaart of Tottenham against Arsenal.",
+   "cats": [
+    "Arsenal FC v Tottenham Hotspur FC, 20 November 2010",
+    "Rafael van der Vaart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael van der Vaart"
+    ]
+   ],
+   "photoKey": "rafaelvandervaart",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael van der Vaart\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Rafael van der Vaart Real Madrid 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_van_der_Vaart_Real_Madrid_3.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Rafael_van_der_Vaart_Real_Madrid_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 453,
+    "h": 475,
+    "original": true
+   },
+   "original": {
+    "w": 453,
+    "h": 475,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Rafael_van_der_Vaart_Real_Madrid_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alejandro Ramos",
+   "date": "2009-11-25 23:36:27",
+   "object": "Rafael van der Vaart Real Madrid 3",
+   "desc": "Rafael van der Vaart",
+   "cats": [
+    "Men wearing white T-shirts",
+    "Men wearing white shorts",
+    "Men wearing white socks",
+    "Men with association football balls",
+    "Rafael van der Vaart",
+    "Real Madrid CF team jerseys (adidas)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael van der Vaart"
+    ]
+   ],
+   "photoKey": "rafaelvandervaartrealmadrid3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael van der Vaart\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "453 x 475: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Rafael van der Vaart 4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_van_der_Vaart_4.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Rafael_van_der_Vaart_4.jpg/500px-Rafael_van_der_Vaart_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Rafael_van_der_Vaart_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Rafael van der Vaart 4",
+   "desc": "Rafael van der Vaart",
+   "cats": [
+    "Rafael van der Vaart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael van der Vaart"
+    ]
+   ],
+   "photoKey": "rafaelvandervaart4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael van der Vaart\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 15,
+ "at": "2026-12-02T20:31:03.229Z"
+}

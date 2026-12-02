@@ -1,0 +1,2304 @@
+{
+ "id": "Q260725",
+ "name": "Megan Rapinoe",
+ "era": "stopped in 2015 or later",
+ "rank": 210,
+ "category": "Megan Rapinoe",
+ "categoriesOnRecord": [
+  "Megan Rapinoe"
+ ],
+ "p18": [
+  "Megan Rapinoe Stat Sports 2.jpg"
+ ],
+ "removed": {
+  "not a picture": 4,
+  "file name: a joining word": 34,
+  "a scene, by its name": 1,
+  "file name: another player's whole name": 2,
+  "file name: another player's last name": 4,
+  "file name: its name is about a club or a place, not him": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "also in another person's category": 3,
+  "under 400 px, or very wide": 9,
+  "its date and its subcategory's year disagree": 2,
+  "description: another player's last name": 17,
+  "his whole name is not in its name or description": 49,
+  "art, by its text or categories": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Megan Rapinoe"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by decade"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by decade",
+    "Megan Rapinoe in the 2000s"
+   ],
+   "files": 0,
+   "skipped": [
+    [
+     "Megan Rapinoe in 2009",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by decade",
+    "Megan Rapinoe in the 2010s"
+   ],
+   "files": 0,
+   "skipped": [
+    [
+     "Megan Rapinoe in 2011",
+     "deeper than two levels"
+    ],
+    [
+     "Megan Rapinoe in 2012",
+     "deeper than two levels"
+    ],
+    [
+     "Megan Rapinoe in 2013",
+     "deeper than two levels"
+    ],
+    [
+     "Megan Rapinoe in 2014",
+     "deeper than two levels"
+    ],
+    [
+     "Megan Rapinoe in 2015",
+     "deeper than two levels"
+    ],
+    [
+     "Megan Rapinoe in 2016",
+     "deeper than two levels"
+    ],
+    [
+     "Megan Rapinoe in 2017",
+     "deeper than two levels"
+    ],
+    [
+     "Megan Rapinoe in 2018",
+     "deeper than two levels"
+    ],
+    [
+     "Megan Rapinoe in 2019",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by decade",
+    "Megan Rapinoe in the 2020s"
+   ],
+   "files": 1,
+   "skipped": [
+    [
+     "Megan Rapinoe in 2020",
+     "deeper than two levels"
+    ],
+    [
+     "Megan Rapinoe in 2021",
+     "deeper than two levels"
+    ],
+    [
+     "Megan Rapinoe in 2022",
+     "deeper than two levels"
+    ],
+    [
+     "Megan Rapinoe in 2023",
+     "deeper than two levels"
+    ],
+    [
+     "Megan Rapinoe in 2024",
+     "deeper than two levels"
+    ],
+    [
+     "Megan Rapinoe in 2026",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by year",
+    "Megan Rapinoe in 2009"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by year",
+    "Megan Rapinoe in 2011"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by year",
+    "Megan Rapinoe in 2012"
+   ],
+   "files": 12,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by year",
+    "Megan Rapinoe in 2013"
+   ],
+   "files": 20,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by year",
+    "Megan Rapinoe in 2014"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by year",
+    "Megan Rapinoe in 2015"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by year",
+    "Megan Rapinoe in 2016"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by year",
+    "Megan Rapinoe in 2017"
+   ],
+   "files": 27,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by year",
+    "Megan Rapinoe in 2018"
+   ],
+   "files": 13,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by year",
+    "Megan Rapinoe in 2019"
+   ],
+   "files": 31,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by year",
+    "Megan Rapinoe in 2020"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by year",
+    "Megan Rapinoe in 2021"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by year",
+    "Megan Rapinoe in 2022"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by year",
+    "Megan Rapinoe in 2023"
+   ],
+   "files": 14,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by year",
+    "Megan Rapinoe in 2024"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Megan Rapinoe",
+    "Megan Rapinoe by year",
+    "Megan Rapinoe in 2026"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 166,
+ "someoneElse": [
+  [
+   "Megan Rapinoe and Leslie Osborne.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Megan Rapinoe and Sara Huffman.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Megan Rapinoe USA vs Can Sep17.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "U.S. Women's Soccer team in Vancouver with Consul General Anne Callaghan.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "US women's soccer team pileon vs Japan, Olympic gold medal match, August 9, 2012.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Women's Soccer - USA vs Japan (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Women's Soccer - USA vs Japan (6).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Hope Solo Reign FC 2013.jpg",
+   "another player's whole name",
+   "hope solo"
+  ],
+  [
+   "Group selfie of the United States Women's National Soccer Team with Barack Obama.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "USWNT victory parade Mayor De Blasio with Carli Lloyd and Megan Rapinoe.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Estelle Johnson.png",
+   "another player's last name",
+   "johnson"
+  ],
+  [
+   "Estelle-johnson.png",
+   "another player's last name",
+   "johnson"
+  ],
+  [
+   "Seattle Reign Washington Spirit 091116.png",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Seattle Reign Washington Spirit 091116b.png",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Alanna Kennedy vs Megan Rapinoe b.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Alanna Kennedy vs Megan Rapinoe.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ashlyn Harris & Megan Rapinoe (36522377774).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Megan Rapinoe & Becky Sauerbrunn (36519961224).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "United States vs New Zealand, 19 September, 2017 (36536441784).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Yanez Ertz Rapinoe.jpg",
+   "another player's last name",
+   "yanez"
+  ],
+  [
+   "Lionel Messi (2018) and Megan Rapinoe (2018).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mayor, Morgan, Heath & Rapinoe.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Megan Rapinoe & Sam Mewis (41866077875).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "USWNT players postmatch vs China (43632430461).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2019-07-10 Megan Rapinoe and the US Women's Soccer Team during their Broadway Parade.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Alex Morgan & Megan Rapinoe (47957688266).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Megan Rapinoe & Crystal Dunn (46481673745).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Megan Rapinoe & Crystal Dunn - 47299549621.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Megan Rapinoe (L) and Sam Mewis of the U.S. Women's National Soccer Team.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Megan Rapinoe and Alma Adams - 2019.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Megan Rapinoe Crystal Dunn (47288621861).jpg",
+   "another player's whole name",
+   "crystal dunn"
+  ],
+  [
+   "Risa Shimizu & Megan Rapinoe (46586604594).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Team USA stands for the National Anthem before the match with young soccer players (48677558057).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Tobin Heath & Megan Rapinoe (46594227274).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Tobin Heath, Rose Lavelle & Megan Rapinoe (47996735508).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "USWNT group photo pregame vs Japan .jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lindsey Horan & Megan Rapinoe (49629611073).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Jane Hartley and Megan Rapinoe at the Hive Stadium 2022.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Kamala Harris with USWNT players White House Equal Pay Summit 2.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Doug Emhoff meets USWNT and Staff July 2023.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ryan Williams 2023-01.jpg",
+   "another player's last name",
+   "ryan"
+  ],
+  [
+   "USWNT with SGOTUS July 2023.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "Megan Rapinoe celebrates.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Tobin Heath in 2012\")"
+  ],
+  [
+   "Megan Rapinoe - magicJack.jpg",
+   "its date and its subcategory's year disagree",
+   "2011 in \"Megan Rapinoe in 2013\""
+  ],
+  [
+   "Megan Rapinoe Reign FC warmup2.JPG",
+   "description: another player's last name",
+   "washington"
+  ],
+  [
+   "Megan Rapinoe Reign FC.JPG",
+   "description: another player's last name",
+   "washington"
+  ],
+  [
+   "Megan Rapinoe.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "Megan Rapinoe (48675274817) (cropped).jpg",
+   "description: another player's last name",
+   "paul"
+  ],
+  [
+   "Megan Rapinoe (48675274817).jpg",
+   "description: another player's last name",
+   "paul"
+  ],
+  [
+   "Megan Rapinoe 2019 Tour (1).jpg",
+   "description: another player's last name",
+   "paul"
+  ],
+  [
+   "Megan Rapinoe 2019 Tour (2).jpg",
+   "description: another player's last name",
+   "paul"
+  ],
+  [
+   "Megan Rapinoe 2019 Tour.jpg",
+   "description: another player's last name",
+   "paul"
+  ],
+  [
+   "Megan Rapinoe celebration (46522497684).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Kelley O'Hara in 2019\")"
+  ],
+  [
+   "Megan Rapinoe celebration.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Tobin Heath in 2019\")"
+  ],
+  [
+   "Megan Rapinoe (51131108070).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Megan Rapinoe USWNT v Colombia Mar 7 2026-25.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Megantheearlyyears.jpg",
+   "its date and its subcategory's year disagree",
+   "2023 in \"Megan Rapinoe in 2009\""
+  ],
+  [
+   "Rapinoe 1.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "Rapinoe 2.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "Rapinoe 3.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "Carol Anne Chenard referee(cropped).jpg",
+   "its text names another player",
+   "\"alex morgan\""
+  ],
+  [
+   "P20210324AS-1220 (51130105774).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "P20210324AS-1534 (51129996301).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "P20210324AS-1991 (51130105054).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "P20220707AS-1681 (52307494792).jpg",
+   "description: another player's last name",
+   "room"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Megan Rapinoe (31618159508) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(31618159508)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Megan_Rapinoe_%2831618159508%29_%28cropped%29.jpg/500px-Megan_Rapinoe_%2831618159508%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 600,
+    "original": false
+   },
+   "original": {
+    "w": 1397,
+    "h": 1676,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Megan_Rapinoe_%2831618159508%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-10-04 19:32",
+   "object": "Megan Rapinoe (31618159508) (cropped)",
+   "desc": "Megan Rapinoe",
+   "cats": [
+    "Megan Rapinoe in 2018",
+    "United States women vs Mexico, 4 October 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2018"
+    ]
+   ],
+   "photoKey": "meganrapinoe31618159508",
+   "photoNumber": "31618159508",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "1397 x 1676: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Megan Rapinoe (37241322131) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(37241322131)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Megan_Rapinoe_%2837241322131%29_%28cropped%29.jpg/500px-Megan_Rapinoe_%2837241322131%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 692,
+    "original": false
+   },
+   "original": {
+    "w": 1023,
+    "h": 1416,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Megan_Rapinoe_%2837241322131%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2017-09-19 21:56",
+   "object": "Megan Rapinoe (37241322131) (cropped)",
+   "desc": "MeganRapinoe",
+   "cats": [
+    "Megan Rapinoe in 2017",
+    "United States vs New Zealand, 19 September, 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2017"
+    ]
+   ],
+   "photoKey": "meganrapinoe37241322131",
+   "photoNumber": "37241322131",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1023 x 1416: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Megan Rapinoe (May 2019) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(May_2019)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Megan_Rapinoe_%28May_2019%29_%28cropped%29.jpg/500px-Megan_Rapinoe_%28May_2019%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 2616,
+    "h": 3272,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Megan_Rapinoe_%28May_2019%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed",
+   "date": "2019-05-26 12:34:25",
+   "object": "Megan Rapinoe (May 2019) (cropped)",
+   "desc": "Megan Rapinoe in 2019",
+   "cats": [
+    "Megan Rapinoe in 2019"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2019"
+    ]
+   ],
+   "photoKey": "meganrapinoemay2019",
+   "photoNumber": null,
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2019\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15, agreeing with its subcategory's year",
+    "2616 x 3272: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Megan Rapinoe (31618159508).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(31618159508).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Megan_Rapinoe_%2831618159508%29.jpg/500px-Megan_Rapinoe_%2831618159508%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 730,
+    "original": false
+   },
+   "original": {
+    "w": 2021,
+    "h": 2950,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Megan_Rapinoe_%2831618159508%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-10-04 19:32",
+   "object": "Megan Rapinoe (31618159508)",
+   "desc": "Megan Rapinoe",
+   "cats": [
+    "Megan Rapinoe in 2018",
+    "United States women vs Mexico, 4 October 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2018"
+    ]
+   ],
+   "photoKey": "meganrapinoe31618159508",
+   "photoNumber": "31618159508",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "2021 x 2950: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Megan Rapinoe (37241322131).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(37241322131).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Megan_Rapinoe_%2837241322131%29.jpg/500px-Megan_Rapinoe_%2837241322131%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 742,
+    "original": false
+   },
+   "original": {
+    "w": 2450,
+    "h": 3634,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Megan_Rapinoe_%2837241322131%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2017-09-19 21:56",
+   "object": "Megan Rapinoe (37241322131)",
+   "desc": "MeganRapinoe",
+   "cats": [
+    "Megan Rapinoe in 2017",
+    "United States vs New Zealand, 19 September, 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2017"
+    ]
+   ],
+   "photoKey": "meganrapinoe37241322131",
+   "photoNumber": "37241322131",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "2450 x 3634: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Megan Rapinoe on 20 July 2023 - 53058900298 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_on_20_July_2023_-_53058900298_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Megan_Rapinoe_on_20_July_2023_-_53058900298_%28cropped%29.jpg/500px-Megan_Rapinoe_on_20_July_2023_-_53058900298_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1547,
+    "h": 2063,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Megan_Rapinoe_on_20_July_2023_-_53058900298_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "US Embassy New Zealand",
+   "date": "2023-07-20 12:51:31",
+   "object": "Megan Rapinoe on 20 July 2023 - 53058900298 (cropped)",
+   "desc": "United States women's national association football team on 20 July 2023",
+   "cats": [
+    "Megan Rapinoe in 2023"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2023"
+    ]
+   ],
+   "photoKey": "meganrapinoeon20july202353058900298",
+   "photoNumber": "53058900298",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2023\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15, agreeing with its subcategory's year",
+    "1547 x 2063: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Megan Rapinoe (May 2019).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(May_2019).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Megan_Rapinoe_%28May_2019%29.jpg/500px-Megan_Rapinoe_%28May_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 2887,
+    "h": 3608,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Megan_Rapinoe_%28May_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed",
+   "date": "2019-05-26 12:34:25",
+   "object": "Megan Rapinoe (May 2019)",
+   "desc": "Megan Rapinoe in 2019",
+   "cats": [
+    "Megan Rapinoe in 2019",
+    "United States women vs Mexico, 26 May 2019"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2019"
+    ]
+   ],
+   "photoKey": "meganrapinoemay2019",
+   "photoNumber": null,
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2019\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15, agreeing with its subcategory's year",
+    "2887 x 3608: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Mrapinoe-042217.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Mrapinoe-042217.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Mrapinoe-042217.png/500px-Mrapinoe-042217.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 728,
+    "original": false
+   },
+   "original": {
+    "w": 1245,
+    "h": 1812,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Mrapinoe-042217.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Hmlarson",
+   "date": "2017-04-22",
+   "object": "Mrapinoe-042217",
+   "desc": "Megan Rapinoe, Seattle Reign FC vs Houston Dash, April 22, 2017, Memorial Stadium, Seattle, WA",
+   "cats": [
+    "Megan Rapinoe in 2017",
+    "Seattle Reign FC vs Houston Dash, 22 April 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2017"
+    ]
+   ],
+   "photoKey": "mrapinoe042217",
+   "photoNumber": null,
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1245 x 1812: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Rapinoe candlestick.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rapinoe_candlestick.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Rapinoe_candlestick.jpg/500px-Rapinoe_candlestick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 387,
+    "original": false
+   },
+   "original": {
+    "w": 2103,
+    "h": 1626,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Rapinoe_candlestick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Noah Salzman",
+   "date": "2013-10-27 17:07:03",
+   "object": "Rapinoe candlestick",
+   "desc": "Megan Rapinoe, Candlestick Park, 27 October 2013, USA vs New Zealand friendly",
+   "cats": [
+    "2013 United States women's national association football team",
+    "Megan Rapinoe in 2013",
+    "New Zealand women's national association football team",
+    "Rebekah Stott"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2013"
+    ]
+   ],
+   "photoKey": "rapinoecandlestick",
+   "photoNumber": null,
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2013\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "2103 x 1626: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Rapinoe-china.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rapinoe-china.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Rapinoe-china.jpg/500px-Rapinoe-china.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2048,
+    "h": 1366,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Rapinoe-china.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nicole Miller",
+   "date": "2013-01-13 15:58:56",
+   "object": "Rapinoe-china",
+   "desc": "Megan Rapinoe, USWNT vs China - Dec 15, 2012",
+   "cats": [
+    "Megan Rapinoe in 2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2013"
+    ]
+   ],
+   "photoKey": "rapinoechina",
+   "photoNumber": null,
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2013\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "2048 x 1366: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Megan Rapinoe corner kick DYK.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_corner_kick_DYK.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Megan_Rapinoe_corner_kick_DYK.jpg/500px-Megan_Rapinoe_corner_kick_DYK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 754,
+    "h": 754,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Megan_Rapinoe_corner_kick_DYK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Joel Solomon",
+   "date": "2012-08-09 01:11:21",
+   "object": "Megan Rapinoe corner kick DYK",
+   "desc": "Megan Rapinoe taking a corner kick while playing for the United States against Japan",
+   "cats": [
+    "Corner kick",
+    "DYK images",
+    "Megan Rapinoe in 2012",
+    "United States vs Japan, 9 August, 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2012"
+    ]
+   ],
+   "photoKey": "meganrapinoecornerkickdyk",
+   "photoNumber": null,
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "754 x 754: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Megan Rapinoe Stat Sports.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_Stat_Sports.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Megan_Rapinoe_Stat_Sports.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 439,
+    "h": 686,
+    "original": true
+   },
+   "original": {
+    "w": 439,
+    "h": 686,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Megan_Rapinoe_Stat_Sports.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Daniel Nickson",
+   "date": "2022-08-23",
+   "object": "Megan Rapinoe Stat Sports",
+   "desc": "Megan Rapinoe for a Stat Sports ad",
+   "cats": [
+    "Megan Rapinoe in 2022"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2022"
+    ]
+   ],
+   "photoKey": "meganrapinoestatsports",
+   "photoNumber": null,
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2022\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "439 x 686: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Megan Rapinoe, Sue Bird Sundance 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe,_Sue_Bird_Sundance_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Megan_Rapinoe%2C_Sue_Bird_Sundance_2024.jpg/500px-Megan_Rapinoe%2C_Sue_Bird_Sundance_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 7008,
+    "h": 4672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Megan_Rapinoe%2C_Sue_Bird_Sundance_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "ReverendPoppins",
+   "date": "2024-01-21 17:31:06",
+   "object": "Megan Rapinoe, Sue Bird Sundance 2024",
+   "desc": "Megan Rapinoe and Sue Bird at the \"Sue Bird: In the Clutch\" red carpet at the 2024 Sundance Film Festival in Park City, Utah.",
+   "cats": [
+    "Megan Rapinoe in 2024",
+    "Sue Bird at the premiere of Sue Bird: In the Clutch, 2024 Sundance Film Festival"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2024"
+    ]
+   ],
+   "photoKey": "meganrapinoesuebirdsundance2024",
+   "photoNumber": null,
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2024\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15, agreeing with its subcategory's year",
+    "7008 x 4672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Megan Rapinoe allstar match.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_allstar_match.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Megan_Rapinoe_allstar_match.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 500,
+    "h": 400,
+    "original": true
+   },
+   "original": {
+    "w": 500,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Megan_Rapinoe_allstar_match.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Johnmaxmena",
+   "date": "2009-08-30",
+   "object": "Megan Rapinoe allstar match",
+   "desc": "I took this photo sitting behind the players bench at the 2009 WPS All Star Match in Fenton MO.",
+   "cats": [
+    "Megan Rapinoe in 2009"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2009"
+    ]
+   ],
+   "photoKey": "meganrapinoeallstarmatch",
+   "photoNumber": null,
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2009\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15, agreeing with its subcategory's year",
+    "500 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Megan Rapinoe at a Minnesota Lynx game.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_at_a_Minnesota_Lynx_game.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Megan_Rapinoe_at_a_Minnesota_Lynx_game.jpg/500px-Megan_Rapinoe_at_a_Minnesota_Lynx_game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5491,
+    "h": 3661,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Megan_Rapinoe_at_a_Minnesota_Lynx_game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Lorie Shaull from St Paul, United States",
+   "date": "Taken on 1 September 2019",
+   "object": "Megan Rapinoe at a Minnesota Lynx game",
+   "desc": "Minnesota Lynx vs Indiana Fever on 9/1/19 at Target Center in Minneapolis, MN; the Lynx won the game 81-73. Please attribute to Lorie Shaull if used elsewhere.",
+   "cats": [
+    "Clapping",
+    "Female people wearing black blazers",
+    "Gold watches",
+    "Indiana Fever at Minnesota Lynx (September 1, 2019)",
+    "Megan Rapinoe in 2019",
+    "Supreme (brand)",
+    "Women's blazers"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2019"
+    ]
+   ],
+   "photoKey": "meganrapinoeataminnesotalynxgame",
+   "photoNumber": null,
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2019\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15, agreeing with its subcategory's year",
+    "5491 x 3661: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Megan Rapinoe at the 2012 Summer Olympics final.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_at_the_2012_Summer_Olympics_final.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Megan_Rapinoe_at_the_2012_Summer_Olympics_final.jpg/500px-Megan_Rapinoe_at_the_2012_Summer_Olympics_final.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 442,
+    "original": false
+   },
+   "original": {
+    "w": 2515,
+    "h": 2224,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Megan_Rapinoe_at_the_2012_Summer_Olympics_final.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jay Solomon",
+   "date": "2012-08-09",
+   "object": "Megan Rapinoe at the 2012 Summer Olympics final",
+   "desc": "Megan Rapinoe at the 2012 Summer Olympics final",
+   "cats": [
+    "Megan Rapinoe in 2012",
+    "United States vs Japan, 9 August, 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2012"
+    ]
+   ],
+   "photoKey": "meganrapinoeatthe2012summerolympicsfinal",
+   "photoNumber": null,
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "2515 x 2224: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "2nd Gentleman Doug Emhoff meets USWNT Soccer team player Megan Rapinoe on 20 July 2023 - 53058602634.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2nd_Gentleman_Doug_Emhoff_meets_USWNT_Soccer_team_player_Megan_Rapinoe_on_20_July_2023_-_53058602634.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2nd_Gentleman_Doug_Emhoff_meets_USWNT_Soccer_team_player_Megan_Rapinoe_on_20_July_2023_-_53058602634.jpg/500px-2nd_Gentleman_Doug_Emhoff_meets_USWNT_Soccer_team_player_Megan_Rapinoe_on_20_July_2023_-_53058602634.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5477,
+    "h": 3651,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/2nd_Gentleman_Doug_Emhoff_meets_USWNT_Soccer_team_player_Megan_Rapinoe_on_20_July_2023_-_53058602634.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "US Embassy New Zealand",
+   "date": "2023-07-20 12:51:40",
+   "object": "2nd Gentleman Doug Emhoff meets USWNT Soccer team player Megan Rapinoe on 20 July 2023 - 53058602634",
+   "desc": "United States women's national association football team on 20 July 2023",
+   "cats": [
+    "Douglas Emhoff in July 2023",
+    "Douglas Emhoff in New Zealand",
+    "Douglas Emhoff with sportspeople",
+    "Megan Rapinoe in 2023",
+    "United States at the 2023 FIFA Women's World Cup"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2023"
+    ]
+   ],
+   "photoKey": "2ndgentlemandougemhoffmeetsuswntsoccerteamplayermeganrapinoeon20july202353058602634",
+   "photoNumber": "53058602634",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2023\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15, agreeing with its subcategory's year",
+    "5477 x 3651: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "2nd Gentleman Doug Emhoff meets USWNT Soccer team player Megan Rapinoe on 20 July 2023 - 53058900298.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2nd_Gentleman_Doug_Emhoff_meets_USWNT_Soccer_team_player_Megan_Rapinoe_on_20_July_2023_-_53058900298.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/2nd_Gentleman_Doug_Emhoff_meets_USWNT_Soccer_team_player_Megan_Rapinoe_on_20_July_2023_-_53058900298.jpg/500px-2nd_Gentleman_Doug_Emhoff_meets_USWNT_Soccer_team_player_Megan_Rapinoe_on_20_July_2023_-_53058900298.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5477,
+    "h": 3651,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/2nd_Gentleman_Doug_Emhoff_meets_USWNT_Soccer_team_player_Megan_Rapinoe_on_20_July_2023_-_53058900298.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "US Embassy New Zealand",
+   "date": "2023-07-20 12:51:31",
+   "object": "2nd Gentleman Doug Emhoff meets USWNT Soccer team player Megan Rapinoe on 20 July 2023 - 53058900298",
+   "desc": "United States women's national association football team on 20 July 2023",
+   "cats": [
+    "Douglas Emhoff in July 2023",
+    "Douglas Emhoff in New Zealand",
+    "Douglas Emhoff with sportspeople",
+    "Megan Rapinoe in 2023",
+    "United States at the 2023 FIFA Women's World Cup"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2023"
+    ]
+   ],
+   "photoKey": "2ndgentlemandougemhoffmeetsuswntsoccerteamplayermeganrapinoeon20july202353058900298",
+   "photoNumber": "53058900298",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2023\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15, agreeing with its subcategory's year",
+    "5477 x 3651: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Megan Rapinoe warming up before a MagicJack match..jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_warming_up_before_a_MagicJack_match..jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Megan_Rapinoe_warming_up_before_a_MagicJack_match..jpg/500px-Megan_Rapinoe_warming_up_before_a_MagicJack_match..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 359,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Megan_Rapinoe_warming_up_before_a_MagicJack_match..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jacqueline Cassell",
+   "date": "2011-08-17",
+   "object": "Megan Rapinoe warming up before a MagicJack match.",
+   "desc": "Megan Rapinoe warming up before a MagicJack match.",
+   "cats": [
+    "Megan Rapinoe in 2011",
+    "Sports warm-ups"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2011"
+    ]
+   ],
+   "photoKey": "meganrapinoewarmingupbeforeamagicjackmatch",
+   "photoNumber": null,
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1280 x 920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Megan Rapinoe (37248082886).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(37248082886).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Megan_Rapinoe_%2837248082886%29.jpg/500px-Megan_Rapinoe_%2837248082886%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 748,
+    "original": false
+   },
+   "original": {
+    "w": 2585,
+    "h": 3867,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Megan_Rapinoe_%2837248082886%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2017-09-19 20:45",
+   "object": "Megan Rapinoe (37248082886)",
+   "desc": "MeganRapinoe",
+   "cats": [
+    "Megan Rapinoe in 2017",
+    "United States vs New Zealand, 19 September, 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2017"
+    ]
+   ],
+   "photoKey": "meganrapinoe37248082886",
+   "photoNumber": "37248082886",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "2585 x 3867: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "Megan Rapinoe (37564987612).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(37564987612).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Megan_Rapinoe_%2837564987612%29.jpg/500px-Megan_Rapinoe_%2837564987612%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 781,
+    "original": false
+   },
+   "original": {
+    "w": 2900,
+    "h": 4531,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Megan_Rapinoe_%2837564987612%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2017-09-19 20:36",
+   "object": "Megan Rapinoe (37564987612)",
+   "desc": "MeganRapinoe",
+   "cats": [
+    "Megan Rapinoe in 2017",
+    "United States vs New Zealand, 19 September, 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2017"
+    ]
+   ],
+   "photoKey": "meganrapinoe37564987612",
+   "photoNumber": "37564987612",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "2900 x 4531: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "Megan Rapinoe (48029697773).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(48029697773).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Megan_Rapinoe_%2848029697773%29.jpg/500px-Megan_Rapinoe_%2848029697773%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 2299,
+    "h": 2873,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Megan_Rapinoe_%2848029697773%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2019-05-16 20:47",
+   "object": "Megan Rapinoe (48029697773)",
+   "desc": "Megan Rapinoe",
+   "cats": [
+    "Megan Rapinoe in 2019",
+    "United States women vs New Zealand, 16 May 2019"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2019"
+    ]
+   ],
+   "photoKey": "meganrapinoe48029697773",
+   "photoNumber": "48029697773",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2019\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15, agreeing with its subcategory's year",
+    "2299 x 2873: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "Megan Rapinoe (48048715408).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(48048715408).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Megan_Rapinoe_%2848048715408%29.jpg/500px-Megan_Rapinoe_%2848048715408%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 2777,
+    "h": 3472,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Megan_Rapinoe_%2848048715408%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2019-05-16 20:37",
+   "object": "Megan Rapinoe (48048715408)",
+   "desc": "Megan Rapinoe",
+   "cats": [
+    "Megan Rapinoe in 2019",
+    "United States women vs New Zealand, 16 May 2019"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2019"
+    ]
+   ],
+   "photoKey": "meganrapinoe48048715408",
+   "photoNumber": "48048715408",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2019\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15, agreeing with its subcategory's year",
+    "2777 x 3472: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "Megan Rapinoe (48092401341).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(48092401341).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Megan_Rapinoe_%2848092401341%29.jpg/500px-Megan_Rapinoe_%2848092401341%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 2254,
+    "h": 2818,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Megan_Rapinoe_%2848092401341%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2019-05-26 11:56",
+   "object": "Megan Rapinoe (48092401341)",
+   "desc": "Megan Rapinoe",
+   "cats": [
+    "Megan Rapinoe in 2019",
+    "United States women vs Mexico, 26 May 2019"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2019"
+    ]
+   ],
+   "photoKey": "meganrapinoe48092401341",
+   "photoNumber": "48092401341",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2019\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15, agreeing with its subcategory's year",
+    "2254 x 2818: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "Megan Rapinoe (23687535738).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(23687535738).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Megan_Rapinoe_%2823687535738%29.jpg/500px-Megan_Rapinoe_%2823687535738%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 392,
+    "original": false
+   },
+   "original": {
+    "w": 4176,
+    "h": 3273,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Megan_Rapinoe_%2823687535738%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2017-09-19 20:35",
+   "object": "Megan Rapinoe (23687535738)",
+   "desc": "MeganRapinoe",
+   "cats": [
+    "Megan Rapinoe in 2017",
+    "United States vs New Zealand, 19 September, 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2017"
+    ]
+   ],
+   "photoKey": "meganrapinoe23687535738",
+   "photoNumber": "23687535738",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "4176 x 3273: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 26,
+   "file": "Megan Rapinoe (42065967564).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(42065967564).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Megan_Rapinoe_%2842065967564%29.jpg/500px-Megan_Rapinoe_%2842065967564%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 346,
+    "original": false
+   },
+   "original": {
+    "w": 3097,
+    "h": 2145,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Megan_Rapinoe_%2842065967564%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-06-12 19:08",
+   "object": "Megan Rapinoe (42065967564)",
+   "desc": "Megan Rapinoe",
+   "cats": [
+    "Megan Rapinoe in 2018",
+    "Number 15 on sportswear",
+    "United States women vs China, 12 June 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2018"
+    ]
+   ],
+   "photoKey": "meganrapinoe42065967564",
+   "photoNumber": "42065967564",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "3097 x 2145: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 27,
+   "file": "Megan Rapinoe (42752327052).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(42752327052).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Megan_Rapinoe_%2842752327052%29.jpg/500px-Megan_Rapinoe_%2842752327052%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 395,
+    "original": false
+   },
+   "original": {
+    "w": 3834,
+    "h": 3026,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Megan_Rapinoe_%2842752327052%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-06-12 21:09",
+   "object": "Megan Rapinoe (42752327052)",
+   "desc": "Megan Rapinoe",
+   "cats": [
+    "Megan Rapinoe in 2018",
+    "United States women vs China, 12 June 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2018"
+    ]
+   ],
+   "photoKey": "meganrapinoe42752327052",
+   "photoNumber": "42752327052",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "3834 x 3026: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 28,
+   "file": "Megan Rapinoe (44347269890).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(44347269890).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Megan_Rapinoe_%2844347269890%29.jpg/500px-Megan_Rapinoe_%2844347269890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 406,
+    "original": false
+   },
+   "original": {
+    "w": 2196,
+    "h": 1784,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Megan_Rapinoe_%2844347269890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-06-12 19:08",
+   "object": "Megan Rapinoe (44347269890)",
+   "desc": "Megan Rapinoe",
+   "cats": [
+    "Megan Rapinoe in 2018",
+    "United States women vs China, 12 June 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2018"
+    ]
+   ],
+   "photoKey": "meganrapinoe44347269890",
+   "photoNumber": "44347269890",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "2196 x 1784: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 29,
+   "file": "Megan Rapinoe (47264527082).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(47264527082).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Megan_Rapinoe_%2847264527082%29.jpg/500px-Megan_Rapinoe_%2847264527082%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 420,
+    "original": false
+   },
+   "original": {
+    "w": 3668,
+    "h": 3081,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Megan_Rapinoe_%2847264527082%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2019-03-02 17:05",
+   "object": "Megan Rapinoe (47264527082)",
+   "desc": "American soccer player Megan Rapinoe wearing the name of activist Audre Lorde as part of US Soccer's International Women's Day 2019 celebration.",
+   "cats": [
+    "Association football captain armbands",
+    "Audre Lorde",
+    "International Women's Day in 2019",
+    "International Women's Day in the United States",
+    "Megan Rapinoe in 2019",
+    "Number 15 on sportswear",
+    "United States women vs England, 2 March 2019"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2019"
+    ]
+   ],
+   "photoKey": "meganrapinoe47264527082",
+   "photoNumber": "47264527082",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2019\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15, agreeing with its subcategory's year",
+    "3668 x 3081: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 30,
+   "file": "Megan Rapinoe (47368016471).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(47368016471).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Megan_Rapinoe_%2847368016471%29.jpg/500px-Megan_Rapinoe_%2847368016471%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 398,
+    "original": false
+   },
+   "original": {
+    "w": 3286,
+    "h": 2613,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Megan_Rapinoe_%2847368016471%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2019-03-02 18:19",
+   "object": "Megan Rapinoe (47368016471)",
+   "desc": "Megan Rapinoe getting ready to take a corner kick",
+   "cats": [
+    "Corner kick",
+    "Megan Rapinoe in 2019",
+    "United States women vs England, 2 March 2019"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2019"
+    ]
+   ],
+   "photoKey": "meganrapinoe47368016471",
+   "photoNumber": "47368016471",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2019\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15, agreeing with its subcategory's year",
+    "3286 x 2613: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 31,
+   "file": "Megan Rapinoe (48007230387).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(48007230387).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Megan_Rapinoe_%2848007230387%29.jpg/500px-Megan_Rapinoe_%2848007230387%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 400,
+    "original": false
+   },
+   "original": {
+    "w": 4560,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Megan_Rapinoe_%2848007230387%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2019-05-16 20:37",
+   "object": "Megan Rapinoe (48007230387)",
+   "desc": "Processed with VSCO with hb2 preset",
+   "cats": [
+    "Megan Rapinoe in 2019",
+    "United States women vs New Zealand, 16 May 2019"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2019"
+    ]
+   ],
+   "photoKey": "meganrapinoe48007230387",
+   "photoNumber": "48007230387",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2019\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15, agreeing with its subcategory's year",
+    "4560 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 32,
+   "file": "Megan Rapinoe (48201089422).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(48201089422).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Megan_Rapinoe_%2848201089422%29.jpg/500px-Megan_Rapinoe_%2848201089422%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 400,
+    "original": false
+   },
+   "original": {
+    "w": 4233,
+    "h": 3387,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Megan_Rapinoe_%2848201089422%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2019-05-26 12:45",
+   "object": "Megan Rapinoe (48201089422)",
+   "desc": "Megan Rapinoe",
+   "cats": [
+    "Megan Rapinoe in 2019",
+    "United States women vs Mexico, 26 May 2019"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2019"
+    ]
+   ],
+   "photoKey": "meganrapinoe48201089422",
+   "photoNumber": "48201089422",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2019\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15, agreeing with its subcategory's year",
+    "4233 x 3387: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 33,
+   "file": "Megan Rapinoe (48213221576).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(48213221576).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Megan_Rapinoe_%2848213221576%29.jpg/500px-Megan_Rapinoe_%2848213221576%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 400,
+    "original": false
+   },
+   "original": {
+    "w": 4266,
+    "h": 3413,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Megan_Rapinoe_%2848213221576%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2019-05-26 14:06",
+   "object": "Megan Rapinoe (48213221576)",
+   "desc": "Megan Rapinoe",
+   "cats": [
+    "Megan Rapinoe in 2019",
+    "United States women vs Mexico, 26 May 2019"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2019"
+    ]
+   ],
+   "photoKey": "meganrapinoe48213221576",
+   "photoNumber": "48213221576",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2019\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15, agreeing with its subcategory's year",
+    "4266 x 3413: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 34,
+   "file": "Megan Rapinoe 05-06-2017 (39411332741).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_05-06-2017_(39411332741).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Megan_Rapinoe_05-06-2017_%2839411332741%29.jpg/500px-Megan_Rapinoe_05-06-2017_%2839411332741%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5191,
+    "h": 3461,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Megan_Rapinoe_05-06-2017_%2839411332741%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Ray Terrill",
+   "date": "2017-05-06 18:45",
+   "object": "Megan Rapinoe 05-06-2017 (39411332741)",
+   "desc": "34126049710_a6bf422a22_o",
+   "cats": [
+    "Megan Rapinoe in 2017",
+    "Portland Thorns FC vs Seattle Reign FC, 6 May 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2017"
+    ]
+   ],
+   "photoKey": "meganrapinoe0506201739411332741",
+   "photoNumber": "39411332741",
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "5191 x 3461: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 35,
+   "file": "Megan Rapinoe 062817.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_062817.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Megan_Rapinoe_062817.jpg/500px-Megan_Rapinoe_062817.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Megan_Rapinoe_062817.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Hmlarson",
+   "date": "2017-06-28 18:58:00",
+   "object": "Megan Rapinoe 062817",
+   "desc": "Megan Rapinoe during a match between Chicago Red Stars and Seattle Reign, June 28, 2017",
+   "cats": [
+    "Megan Rapinoe in 2017",
+    "Seattle Reign FC vs Chicago Red Stars, 28 June 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2017"
+    ]
+   ],
+   "photoKey": "meganrapinoe062817",
+   "photoNumber": null,
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "3872 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 36,
+   "file": "Megan Rapinoe 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Megan_Rapinoe_3.jpg/500px-Megan_Rapinoe_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 1291,
+    "h": 864,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Megan_Rapinoe_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "[1]",
+   "date": "2012-11-28",
+   "object": "Megan Rapinoe 3",
+   "desc": "The following is the author's description of the photograph quoted directly from the photograph's Flickr page. \" \"",
+   "cats": [
+    "Megan Rapinoe in 2012",
+    "United States women v Republic of Ireland, 28 November 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Megan Rapinoe",
+     "Megan Rapinoe by year",
+     "Megan Rapinoe in 2012"
+    ]
+   ],
+   "photoKey": "meganrapinoe3",
+   "photoNumber": null,
+   "passed": [
+    "in \"Megan Rapinoe > Megan Rapinoe by year > Megan Rapinoe in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "1291 x 864: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 36,
+ "at": "2026-12-02T20:29:19.091Z"
+}

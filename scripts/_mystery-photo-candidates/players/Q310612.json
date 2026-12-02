@@ -1,0 +1,143 @@
+{
+ "id": "Q310612",
+ "name": "Shinji Okazaki",
+ "era": "stopped in 2015 or later",
+ "rank": 223,
+ "category": "Shinji Okazaki",
+ "categoriesOnRecord": [
+  "Shinji Okazaki"
+ ],
+ "p18": [
+  "Shinji okazaki.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Shinji Okazaki"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Claudio Ranieri appeals for a decision (25027423845).jpg",
+   "another player's whole name",
+   "claudio ranieri"
+  ],
+  [
+   "Goal Japan vs Uz 2009.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "The Best Footballer in Asia 2016 Shinji Okazaki.jpg",
+   "another player's last name",
+   "best"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Shinji Okazaki Japan 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shinji_Okazaki_Japan_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Shinji_Okazaki_Japan_2018.jpg/500px-Shinji_Okazaki_Japan_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 833,
+    "original": false
+   },
+   "original": {
+    "w": 714,
+    "h": 1190,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Shinji_Okazaki_Japan_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Endoyatto",
+   "date": "2018-06-08",
+   "object": "Shinji Okazaki Japan 2018",
+   "desc": "Shinji Okazaki at Switzerland vs Japan (June 2018)",
+   "cats": [
+    "Shinji Okazaki"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Shinji Okazaki"
+    ]
+   ],
+   "photoKey": "shinjiokazakijapan2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Shinji Okazaki\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "714 x 1190: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Shinji Okazaki, 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shinji_Okazaki,_2015.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Shinji_Okazaki%2C_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 442,
+    "h": 623,
+    "original": true
+   },
+   "original": {
+    "w": 442,
+    "h": 623,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Shinji_Okazaki%2C_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ольга Степиньш",
+   "date": "2015-02-04 21:13:29",
+   "object": "Shinji Okazaki, 2015",
+   "desc": "Shinji Okazaki",
+   "cats": [
+    "Shinji Okazaki"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Shinji Okazaki"
+    ]
+   ],
+   "photoKey": "shinjiokazaki2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Shinji Okazaki\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "442 x 623: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T20:30:22.716Z"
+}

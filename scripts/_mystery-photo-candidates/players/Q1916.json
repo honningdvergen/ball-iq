@@ -1,0 +1,749 @@
+{
+ "id": "Q1916",
+ "name": "Patrice Evra",
+ "era": "stopped in 2015 or later",
+ "rank": 216,
+ "category": "Patrice Evra",
+ "categoriesOnRecord": [
+  "Patrice Evra"
+ ],
+ "p18": [
+  "Patrice Evra (52472689279) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 11,
+  "file name: another player's whole name": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "a scene, by its name": 4,
+  "description: another player's last name": 47,
+  "his whole name is not in its name or description": 7,
+  "under 400 px, or very wide": 6,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Patrice Evra"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Patrice Evra",
+    "Patrice Evra by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Patrice Evra",
+    "Patrice Evra by year",
+    "Patrice Evra in 2006"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Patrice Evra",
+    "Patrice Evra by year",
+    "Patrice Evra in 2008"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Patrice Evra",
+    "Patrice Evra by year",
+    "Patrice Evra in 2009"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Patrice Evra",
+    "Patrice Evra by year",
+    "Patrice Evra in 2010"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Patrice Evra",
+    "Patrice Evra by year",
+    "Patrice Evra in 2011"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Patrice Evra",
+    "Patrice Evra by year",
+    "Patrice Evra in 2012"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Patrice Evra",
+    "Patrice Evra by year",
+    "Patrice Evra in 2014"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Patrice Evra",
+    "Patrice Evra by year",
+    "Patrice Evra in 2015"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Patrice Evra",
+    "Patrice Evra by year",
+    "Patrice Evra in 2017"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Patrice Evra",
+    "Patrice Evra by year",
+    "Patrice Evra in 2022"
+   ],
+   "files": 41,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Patrice Evra",
+    "Patrice Evra by year",
+    "Patrice Evra in 2023"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Patrice Evra",
+    "Patrice Evra by year",
+    "Patrice Evra in 2024"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 87,
+ "someoneElse": [
+  [
+   "Man U vs Spurs 2006 - Jermain Defoe and Michael Carrick.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Eto'o and Evra, 2009 UEFA Champions League Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gabriel Obertan and Patrice Evra vs Everton 2009.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Patrice Evra postmatch vs Everton 2009.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "20100131 Arsenal vs Manchester United.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "James Milner - Patrice Evra 20120611 (1).jpg",
+   "another player's whole name",
+   "james milner"
+  ],
+  [
+   "James Milner - Patrice Evra 20120611 (2).jpg",
+   "another player's whole name",
+   "james milner"
+  ],
+  [
+   "James Milner - Patrice Evra 20120611.jpg",
+   "another player's whole name",
+   "james milner"
+  ],
+  [
+   "SAFC vs MUFC 10.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "SAFC vs MUFC 9.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Juventus line-up vs Malmoe 2014.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Singapore Selection vs Juventus, 2014, Patrice Evra (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Singapore Selection vs Juventus, 2014, Patrice Evra.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Patrice Evra - FC Salzburg vs Olympique Marseille (28 September 2017).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Patrice Evra 20120611.jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Patrice Evra Euro 2012.jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Patrice Evra (52472953983) (cropped).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Save the Dream at the Supercoppa (30510303705).jpg",
+   "its text names another player",
+   "\"stephan lichtsteiner\""
+  ],
+  [
+   "2022 - Centre Stage RC1 5472 (52472407771).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - Centre Stage RC1 5490 (52472953983).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - Centre Stage RC2 9324 (52472952573).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - Centre Stage RC2 9339 (52471908237).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - Q&A PO1 5047 (52472063481).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - Q&A PO1 5058 (52472523275).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - Q&A PO1 5090 (52472065716).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - Q&A PO1 5104 (52472610438).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - Q&A PO1 5108 (52472065786).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - Q&A PO1 5114 (52472611988).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - Q&A PO1 5115 (52472064746).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - Q&A PO1 5120 (52472524850).jpg",
+   "description: another player's last name",
+   "meijer"
+  ],
+  [
+   "2022 - Q&A PO1 5124 (52472613403).jpg",
+   "description: another player's last name",
+   "meijer"
+  ],
+  [
+   "2022 - Q&A PO1 5126 (52472341704).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - Q&A PO1 5143 (52472346269).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - Q&A PO1 5156 (52471570757).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - Q&A PO2 3985 (52471573522).jpg",
+   "description: another player's last name",
+   "meijer"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 1996 (52472509125).jpg",
+   "description: another player's last name",
+   "mike"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 2001 (52472051006).jpg",
+   "description: another player's last name",
+   "mike"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 2005 (52472050446).jpg",
+   "description: another player's last name",
+   "mike"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 2018 (52472597613).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 2027 (52472509000).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 2031 (52472513130).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 2038 (52472595268).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 2062 (52472048541).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 2079 (52472048816).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 2088 (52472509085).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 2090 (52472508660).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 2097 (52472510615).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 2099 (52472331019).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 8002 (52472325304).jpg",
+   "description: another player's last name",
+   "mike"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 8050 (52472512550).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 8063 (52472594303).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 8077 (52471550292).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 8088 (52472325649).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 8098 (52472330694).jpg",
+   "description: another player's last name",
+   "mike"
+  ],
+  [
+   "2022 - SportsTrade stage SAM 8105 (52471555227).jpg",
+   "description: another player's last name",
+   "mike"
+  ],
+  [
+   "2023 - Stage 3 2674361 (53331556317).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2023 - Stage 3 TMZ 8985 (53332428529).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2023 - Stage 3 TMZ 8986 (53332090836).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2023 - Stage 3 TMZ 9001 (53331213347).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2023 - Stage 3 TMZ 9119 (53332315863).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2023 - Stage 3 TMZ 9132 (53332544170).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2023 - Stage 3 TMZ 9134 (53332316648).jpg",
+   "description: another player's last name",
+   "arena"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Patrice Evra 2008 (cropped).jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrice_Evra_2008_(cropped).jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Patrice_Evra_2008_%28cropped%29.jpeg/500px-Patrice_Evra_2008_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 594,
+    "h": 792,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Patrice_Evra_2008_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood from Trim, Ireland",
+   "date": "2008-02-16 19:06",
+   "object": "Patrice Evra 2008 (cropped)",
+   "desc": "Patrice Evra (Manchester United) face à Arsenal, le 16 février 2008.",
+   "cats": [
+    "Manchester United v Arsenal, 16 February 2008",
+    "Patrice Evra in 2008"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Patrice Evra",
+     "Patrice Evra by year",
+     "Patrice Evra in 2008"
+    ]
+   ],
+   "photoKey": "patriceevra2008",
+   "photoNumber": null,
+   "passed": [
+    "in \"Patrice Evra > Patrice Evra by year > Patrice Evra in 2008\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15, agreeing with its subcategory's year",
+    "594 x 792: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Patrice Evra 2008.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrice_Evra_2008.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Patrice_Evra_2008.jpeg/500px-Patrice_Evra_2008.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 623,
+    "original": false
+   },
+   "original": {
+    "w": 636,
+    "h": 792,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Patrice_Evra_2008.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood from Trim, Ireland",
+   "date": "2008-02-16 19:06",
+   "object": "Patrice Evra 2008",
+   "desc": "Patrice Evra (Manchester United) face à Arsenal, le 16 février 2008.",
+   "cats": [
+    "Manchester United v Arsenal, 16 February 2008",
+    "Patrice Evra in 2008"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Patrice Evra",
+     "Patrice Evra by year",
+     "Patrice Evra in 2008"
+    ]
+   ],
+   "photoKey": "patriceevra2008",
+   "photoNumber": null,
+   "passed": [
+    "in \"Patrice Evra > Patrice Evra by year > Patrice Evra in 2008\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15, agreeing with its subcategory's year",
+    "636 x 792: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Patrice Evra in 2008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrice_Evra_in_2008.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Patrice_Evra_in_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 479,
+    "h": 699,
+    "original": true
+   },
+   "original": {
+    "w": 479,
+    "h": 699,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Patrice_Evra_in_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2008",
+   "object": "Patrice Evra in 2008",
+   "desc": "Patrice Evra in 2008",
+   "cats": [
+    "Patrice Evra in 2008"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Patrice Evra",
+     "Patrice Evra by year",
+     "Patrice Evra in 2008"
+    ]
+   ],
+   "photoKey": "patriceevrain2008",
+   "photoNumber": null,
+   "passed": [
+    "in \"Patrice Evra > Patrice Evra by year > Patrice Evra in 2008\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15, agreeing with its subcategory's year",
+    "479 x 699: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Patrice Evra, Feb. 2008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrice_Evra,_Feb._2008.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Patrice_Evra%2C_Feb._2008.jpg/500px-Patrice_Evra%2C_Feb._2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 636,
+    "original": false
+   },
+   "original": {
+    "w": 508,
+    "h": 646,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Patrice_Evra%2C_Feb._2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood from Trim, Ireland",
+   "date": "2008-02-16 18:57",
+   "object": "Patrice Evra, Feb. 2008",
+   "desc": "Patrice Evra, French football player",
+   "cats": [
+    "Manchester United v Arsenal, 16 February 2008",
+    "Patrice Evra in 2008"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Patrice Evra",
+     "Patrice Evra by year",
+     "Patrice Evra in 2008"
+    ]
+   ],
+   "photoKey": "patriceevrafeb2008",
+   "photoNumber": null,
+   "passed": [
+    "in \"Patrice Evra > Patrice Evra by year > Patrice Evra in 2008\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15, agreeing with its subcategory's year",
+    "508 x 646: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Patriceevramls2011gane.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patriceevramls2011gane.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Patriceevramls2011gane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 435,
+    "h": 495,
+    "original": true
+   },
+   "original": {
+    "w": 435,
+    "h": 495,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Patriceevramls2011gane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "[1]",
+   "date": "2011-07-27",
+   "object": "Patriceevramls2011gane",
+   "desc": "Manchester United footballer Patrice Evra in 2011 MLS all-stars game in the New York, USA.",
+   "cats": [
+    "Aon advertisements",
+    "MLS All-Stars vs Manchester United, July 27 2011",
+    "Patrice Evra in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Patrice Evra",
+     "Patrice Evra by year",
+     "Patrice Evra in 2011"
+    ]
+   ],
+   "photoKey": "patriceevramls2011gane",
+   "photoNumber": null,
+   "passed": [
+    "in \"Patrice Evra > Patrice Evra by year > Patrice Evra in 2011\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "435 x 495: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "2022 - Sports speaker dinner at Benfica Stadium PO1 6147 (52474933263).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_-_Sports_speaker_dinner_at_Benfica_Stadium_PO1_6147_(52474933263).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2022_-_Sports_speaker_dinner_at_Benfica_Stadium_PO1_6147_%2852474933263%29.jpg/500px-2022_-_Sports_speaker_dinner_at_Benfica_Stadium_PO1_6147_%2852474933263%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 351,
+    "original": false
+   },
+   "original": {
+    "w": 4694,
+    "h": 3291,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/2022_-_Sports_speaker_dinner_at_Benfica_Stadium_PO1_6147_%2852474933263%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Web Summit",
+   "date": "2022-11-02 20:11",
+   "object": "2022 - Sports speaker dinner at Benfica Stadium PO1 6147 (52474933263)",
+   "desc": "2 November 2022; Patrice Evra, Footballer Entrepreneur, Sports speaker dinner at the Benfica Stadium after day one of Web Summit 2022 in Lisbon, Portugal. Photo by Piaras Ó Mídheach/Web Summit via Sportsfile",
+   "cats": [
+    "Patrice Evra in 2022",
+    "People in 2022",
+    "Web Summit 2022 - Day 2 - November 2"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Patrice Evra",
+     "Patrice Evra by year",
+     "Patrice Evra in 2022"
+    ]
+   ],
+   "photoKey": "2022sportsspeakerdinneratbenficastadiumpo1614752474933263",
+   "photoNumber": "52474933263",
+   "passed": [
+    "in \"Patrice Evra > Patrice Evra by year > Patrice Evra in 2022\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "4694 x 3291: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-02T20:30:15.637Z"
+}
