@@ -5292,6 +5292,23 @@ const FOOTLE_CENTRE_CSS = `
   .hero-lead{max-width:none;margin:0 auto}
   .fw-mast{text-align:center}
 `;
+// The Footle page only, wider than a phone (phones have their own rules in
+// FW_TODAY_CSS). The game sizes its tiles as if it sat at the top of the
+// screen, but the page puts it about 200px down, so on every laptop and tablet
+// ENTER ended about 86px below the fold whatever the window height (measured
+// 2 Dec 2026 in WebKit at 1280x800, 1366x768, 1440x900 and 768x1024). The cap
+// sizes the six rows for what is left. The masthead line repeated the number
+// and the date the game's own header shows; phones already hid it.
+const FOOTLE_FIT_CSS = `
+  @media (min-width:521px){
+    .fw-mast{display:none}
+    .hero{padding:14px 0 6px}
+    .hero .hero-head h1{font-size:28px;line-height:1.15;margin-bottom:4px}
+    .hero-lead{font-size:14.5px;line-height:1.4}
+    .fw-host .wd-grid{--wd-tile-cap:clamp(28px,calc((100dvh - 564px) / 6),64px)}
+  }
+`;
+
 // Daily-game pages (Footle, Trail, Mystery) only, not the /games hub that also
 // uses FW_TODAY_CSS. Alex, 2 Dec 2026, on the breadcrumb and the "DAILY GAME"
 // label above the board: "does this really add anything? it just pushes the
@@ -5741,6 +5758,7 @@ ${heroSection({
 ${FW_CSS}
 ${FW_TODAY_CSS}
 ${DAILY_HERO_CSS}
+${FOOTLE_FIT_CSS}
 ${FW_FRAMED_CSS}
 ${FOOTLE_CENTRE_CSS}
 </style>
