@@ -54,6 +54,13 @@ const LOGIN_CSS = `
 .biql a { padding:15.1px 5.1px; margin:0 -5.1px; }
 @media (max-width:371px) { .biql a:lang(es) { padding-bottom:1.5px; } .biql a:lang(es) ~ a { padding-top:1.5px; padding-bottom:15.1px; } }
 .biql-icobtn:hover { border-color:#3E4150 !important; }
+/* The same invisible 44 for three text buttons (2 Dec 2026): the log-in or
+   create-account switch (17 tall) and "All sign-in options" (16). "Forgot?"
+   sits in the 35 between the two inputs, so its box fills that gap and no more:
+   14 above the word, 6 below, measured at 393 and 320. */
+.biql-tap, .biql-forgot { position:relative; }
+.biql-tap::after { content:""; position:absolute; top:50%; left:50%; width:100%; min-width:44px; height:44px; transform:translate(-50%,-50%); }
+.biql-forgot::after { content:""; position:absolute; top:-14px; bottom:-6px; left:-8px; right:-8px; }
 .biql-login-top:hover { color:#fff !important; }
 @media (prefers-reduced-motion: reduce) { .biql-glow, .biql-ball { animation:none !important; } }
 /* A NARROW, SHORT PHONE (30 Nov 2026). At 320x568 "Continue as guest" ended at 621
@@ -520,7 +527,7 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
                 <span style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
                   <span style={{ fontSize: 12, fontWeight: 600, color: C.t2 }}>{t('au.password')}</span>
                   {!isSignup && (
-                    <button type="button" onClick={handleForgot} disabled={loading}
+                    <button type="button" className="biql-forgot" onClick={handleForgot} disabled={loading}
                       style={{ border: 'none', background: 'none', padding: 0, fontSize: 12, fontWeight: 700, fontFamily: 'inherit', color: C.greenSoft, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>{t('au.forgot')}</button>
                   )}
                 </span>
@@ -531,7 +538,7 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
                     value={password} onChange={(e) => setPassword(e.target.value)}
                     style={{ ...S.input, paddingRight: 46 }} />
                   <button type="button" onClick={() => setShowPw((s) => !s)} aria-label={showPw ? t('au.pwHide') : t('au.pwShow')}
-                    style={{ position: 'absolute', right: 8, top: '50%', transform: 'translateY(-50%)', width: 32, height: 32, border: 'none', background: 'none', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', color: C.t3, WebkitTapHighlightColor: 'transparent' }}>
+                    style={{ position: 'absolute', right: 2, top: '50%', transform: 'translateY(-50%)', width: 44, height: 44, border: 'none', background: 'none', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', color: C.t3, WebkitTapHighlightColor: 'transparent' }}>
                     {showPw ? (
                       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M2 2l20 20" /><path d="M6.7 6.7A10.4 10.4 0 0 0 1 12s4 7 11 7a10 10 0 0 0 5.3-1.5M9.9 4.2A10.9 10.9 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.2 3.2" /><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2" /></svg>
                     ) : (
@@ -561,14 +568,14 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
 
             <div style={{ textAlign: 'center', marginTop: 16, fontSize: 14, color: C.t2 }}>
               {isSignup ? t('au.haveAccount') : t('au.newHere')}
-              <button type="button" onClick={toggleMode}
+              <button type="button" className="biql-tap" onClick={toggleMode}
                 style={{ border: 'none', background: 'none', padding: 0, fontSize: 14, fontWeight: 800, fontFamily: 'inherit', color: C.green, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>
                 {isSignup ? t('au.login') : t('au.create')}
               </button>
             </div>
 
             <div style={{ marginTop: 22, paddingTop: 18, borderTop: '1px solid #16181F', textAlign: 'center' }}>
-              <button type="button" onClick={backToChoices}
+              <button type="button" className="biql-tap" onClick={backToChoices}
                 style={{ border: 'none', background: 'none', fontSize: 13.5, fontWeight: 700, fontFamily: 'inherit', color: C.t3, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>{t('au.allOptions')}</button>
             </div>
           </>
