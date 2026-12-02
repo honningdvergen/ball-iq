@@ -17,7 +17,7 @@ import { openApp, SKIP } from '../harness.mjs';
 import { osloDay } from '../batch-2/footle.mjs';
 
 let ctx = null;
-async function lib() {
+export async function lib() {
   if (ctx) return ctx;
   const { createServer } = await import(path.resolve('node_modules/vite/dist/node/index.js'));
   const server = await createServer({ root: path.resolve('.'), logLevel: 'silent', server: { middlewareMode: true, hmr: false }, appType: 'custom', optimizeDeps: { noDiscovery: true, include: [] } });
@@ -58,7 +58,7 @@ async function tokenFor({ shown = 2, taunt = 3, name = 'Alex', tally = [0, 0] } 
   return tk.makeStitchToken({ hash: st.stitchHashOf(p), shown, taunt, name, tally });
 }
 // Names on screen must be safe before a picture is taken.
-async function namesSafe(page, sel) {
+export async function namesSafe(page, sel) {
   const { tr, unsafe } = await lib();
   const names = await page.locator(sel).allInnerTexts();
   return names.every((n) => !unsafe.has(tr.normaliseGuess(n)));
