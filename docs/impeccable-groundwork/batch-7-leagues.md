@@ -12,7 +12,7 @@ States script: `lib/batch-7/leagues.mjs` (screen name `leagues`), run by `captur
 
 Capture status: see section 3.
 
-Test data: every league, player name, code and score is made up and served by routing the league RPCs (`get_my_leagues`, `get_league_table`, `join_league`, `create_league`). The signed-in session is the batch-5 recipe (`lib/batch-5/multiplayer.mjs:33-66`); the guest account adds `is_anonymous`. No daily puzzle is opened and no league row holds a daily answer. The page's clock is 5 days back as everywhere in this groundwork; the league's "today" and week are worked out from the same page day, and the Sunday states set `meta.today` to the week's last day instead of moving the clock, so the weekday a run falls on does not change what is drawn. The captures were made on 2 December 2026, before Mystery Player starts scoring (Monday 7 December, `leagueResults.js` `mysteryScoresOn`): the four-game copy is what is captured ("Up to four daily games", "Mystery Player from 7 Dec").
+Test data: every league, player name, code and score is made up and served by routing the league RPCs (`get_my_leagues`, `get_league_table`, `join_league`, `create_league`). The signed-in session is the batch-5 recipe (`lib/batch-5/multiplayer.mjs:33-66`); the guest account adds `is_anonymous`. No daily puzzle is opened and no league row holds a daily answer. The page's clock is 5 days back as everywhere in this groundwork; the league's "today" and week are worked out from the same page day, and the Sunday states set `meta.today` to the week's last day instead of moving the clock, so the weekday a run falls on does not change what is drawn. The captures were made on 2 December 2026 (UTC), before Mystery Player starts scoring (Monday 7 December, `leagueResults.js` `mysteryScoresOn`): the four-game copy is what is captured ("Up to four daily games", "Mystery Player from 7 Dec").
 
 ## What earlier batches already cover
 
@@ -88,7 +88,7 @@ Edge states:
 
 ## 3. Capture script results
 
-The whole batch was run in one go through `capture-batch-7.mjs` on the final build (2 December 2026, WebKit, 393x852 and 320x568): 128 captures, 126 ok, 0 failed, 2 skipped.
+The whole batch was run in one go through `capture-batch-7.mjs` on the final build (2 December 2026 UTC, WebKit, 393x852 and 320x568): 128 captures, 126 ok, 0 failed, 2 skipped.
 
 This screen: 27 states, 54 captures, 54 ok, 0 failed, 0 skipped.
 
@@ -119,16 +119,16 @@ Measurement notes:
 
 Facts only. Measurements are from the captures at 393 and 320 unless a line says otherwise.
 
-1. **The join sheet takes focus into the name field on open.** The join sheet is a `Sheet` without `calm` (LeagueScreen.jsx:873), so `useModalA11y` focuses the first field (643). The capture shows the field with its green focus border before anything is tapped (`leagues-join-sheet-<w>`). On a phone that raises the keyboard over the facts box and the "Join league" button, on the first screen a stranger sees. The create sheet was made calm on 17 Nov for this reason (791-797). Class: bug (behaviour).
-2. **Names are cut at large text.** Each word of a name in the pitch headline is a nowrap span with an ellipsis (`.lg-nw`, league.css:113, LeagueScreen.jsx:407). At the 1.3 stand-in the long surname is cut: a 195 px box against 275 px of text at 320, and 268 against 275 at 393 (`leagues-table-large-text-<w>`). The house rule is that names are never cut. Class: changes the look.
+1. **The join sheet takes focus into the name field on open.** The join sheet is a `Sheet` without `calm` (LeagueScreen.jsx:873), so `useModalA11y` focuses the first field (643). The capture shows the field with its green border, which is the `:focus` style (league.css:52), before anything is tapped (`leagues-join-sheet-<w>`). On a phone that raises the keyboard over the facts box and the "Join league" button, on the first screen a stranger sees. The create sheet was made calm on 17 Nov for this reason (791-797). Class: bug (behaviour).
+2. **Names are cut at large text.** Each word of a name in the pitch headline is a nowrap span with an ellipsis (`.lg-nw`, league.css:113, LeagueScreen.jsx:407). At the 1.3 stand-in the long surname is cut: a 195 px box against 275 px of text at 320, and 268 against 275 at 393 (`leagues-table-large-text-<w>`). The same capture cuts the league name in the page header after three lines ("Five-a-…" at 320). The house rule is that names are never cut. Class: changes the look.
 3. **Home's league row cuts the league name and the race line.** On Home at 393 the name box is 169 px against 223 px of text, and the second line ("· 13 behind" and a name) is 169 against 252 (app.css:3915, 3918; seen behind the join and create sheets). On the league of one card it is 153 px at 393 and 110 px at 320 against 223 (`leagues-home-solo-card-<w>`). Class: changes the look.
 4. **The table's column labels are 11 px in `--t3`** ("Today", "Points", "Final points", league.css:132). DESIGN.md puts the floor at 12 px for user-facing text. Class: changes the look.
 5. **The chevron pill in the rules sheet looks like a button and does nothing.** `.lg-rs-more` is a 44x28 pill on `--s2` with a chevron (league.css:229-230), shown while the sheet can scroll (`leagues-rules-sheet-<w>`). It is `aria-hidden` with no handler (LeagueScreen.jsx:199). A tap on it does nothing. Class: changes the look.
 6. **Two empty column headers.** The label row has two `role="columnheader"` spans with no text for the place and name columns (LeagueScreen.jsx:578-579). A screen reader reads the table with two unnamed columns. Class: invisible at 100%.
 7. **Small taps on the page.** The guest "Save" pill is 60x34 (`.lg-pill` min-height 34, league.css:32; LeagueScreen.jsx:626). In the made sheet, "Send on WhatsApp" is 116x32 and "Open the table" 112x32 (`.lg-link` min-height 32, league.css:19); unlike "Not now" (`.lg-link-c`, league.css:22-23) they get no larger hit area. "Stay" and "Leave" are 46 tall (league.css:29) and pass. Class: invisible at 100%.
-8. **The two links in the made sheet sit on different lines.** "Open the table" sits about 4 px lower than "Send on WhatsApp" with the dot between them (`leagues-create-made-<w>`). Class: changes the look.
-9. **The invite link field cuts the address mid-letter** with no ellipsis or fade (`leagues-create-made-<w>`). Class: changes the look.
-10. **The league name breaks at its own hyphen.** At 320 the 31-character name wraps as "Five-a-" over "Side" in the page header (`leagues-table-mid-week-320`, `.lg-h1`). Class: changes the look.
+8. **The two links in the made sheet sit on different lines.** "Open the table" sits about 4 px lower than "Send on WhatsApp" with the dot between them (`leagues-create-made-<w>`). The dot is the second link's `::before` (league.css:18) on inline-block links with 4 px padding (19). Class: changes the look.
+9. **The invite link field cuts the address mid-letter** with no ellipsis or fade (`.lg-linkbox .lg-input`, league.css:54; LeagueScreen.jsx:817; `leagues-create-made-<w>`). Class: changes the look.
+10. **The league name breaks at its own hyphen.** At 320 the 31-character name wraps as "Five-a-" over "Side" in the page header (`leagues-table-mid-week-320`; `.lg-h1`, league.css:100, sets no hyphen or break rule). Class: changes the look.
 11. **Home's waiting box is a blank card.** While the card's chunk loads, a member sees an empty 68 px box (`.lg-home-wait`, app.css:2474; HomeScreen.jsx:169), with no skeleton lines and `aria-hidden` (`leagues-home-wait-<w>`). This is by design (the comment at HomeScreen.jsx:158-167 explains the jump it prevents); it is recorded here as what the player sees. Class: changes the look.
 
 No page errors in any capture. Nothing else on the page itself is cut or off the edge at 393 or 320.

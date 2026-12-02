@@ -28,14 +28,14 @@ Wrong names typed are safe Trail names (player lists) or clubs from the lists' o
 | Loading the lists | the lists' chunk on its way | Top10Turns.jsx:117-134 | `.pp.pp-page.tt`, `Head` with no list name, `.tt-wait` (a lucide loader, "Loading the lists…" 13.5 `--t2`, `role="status"`) | `top10-turns-loading-<w>` |
 | Lists failed | the chunk fails | same; 76 | `.tt-wait` with a lucide alert and "Couldn't load the lists." Nothing else: no retry | `top10-turns-load-failed-<w>` |
 | No list | the bank is empty | same | "No list to play yet." | not captured: the bank is never empty with this build's lists |
-| The board, first turn | a list drawn | 538-643 | `Head` (`.pp-top`: the 44 px back tile, "Top 10 in turns" 24/800, the list's title 13.5 `--t2`), the pinned block `.tt-pin`: one chip per player (`.tt-sc`: disc, name 15/700, three strike rings, the found count 26/800 in the player's colour), the field (`.tt-in`, 16/600, "Player 1, name one"), the missed line (`.tt-ms`, "Not on the list: none yet"), then the ten rows (`.tt-r`: number tile, the clue 16/500 `#7E828C`) and the rule line | `top10-turns-board-start-<w>` |
+| The board, first turn | a list drawn | 538-643 | `Head` (`.pp-top`: the 44 px back tile, "Top 10 in turns" 24/800, the list's title 13.5 `--t2`), the pinned block `.tt-pin`: one chip per player (`.tt-sc`: disc, name 15/700, three strike rings, the found count 26/800 in the player's colour), the field (`.tt-in`, 16/600, "Player 1, name one"), the missed line (`.tt-ms`, "Not on the list: None yet"), then the ten rows (`.tt-r`: number tile, the clue 16/500 `#7E828C`) and the rule line | `top10-turns-board-start-<w>` |
 | Typing | letters in the field | 600-612 | `.tt-drop` of `.tt-opt` rows (48 tall): the name and a grey birth year (player lists) | `top10-turns-board-typing-<w>` |
 | A right name | picked from the dropdown | 328-352, 456-475 | the name lands on its row in the player's colour with their disc and the clue on the right; the chip's count goes up | `top10-turns-board-after-hit-<w>` |
 | A wrong name | picked from the dropdown | same | struck through in red, then added to "Not on the list"; a strike ring fills red | `top10-turns-board-after-miss-<w>` |
 | Mid game | one right, three wrong | | both chips with strikes, three names on the missed line | `top10-turns-board-mid-game-<w>`, `-foot` |
 | Six players | 6 chosen in setup | 425-454; top10Turns.css:27 | `.tt-scs.is-many`: chips 172 wide in a row that scrolls sideways | `top10-turns-board-six-players-<w>` |
 | A club list | the drawn list is clubs | 189-196 | the same board; the dropdown lists clubs, no year | `top10-turns-club-list-start-<w>` |
-| Everyone out | every player has three strikes | 477-536 | `.pp-end.tt.is-end`: the win or tie card (`.pp-win`, discs, "N found"), "Play another list" (`.pp-go`), "Same list, swap who starts" (`.pp-again`), the chips, and all ten rows shown (`.tt-r.got` or `.tt-r.miss`) | `top10-turns-end-all-out-<w>`, `-foot` |
+| Everyone out | every player has three strikes | 477-536 | `.pp-end.tt.is-end`: the win or draw card (`.pp-win`, discs, "N found"; the capture is a 0-0 draw), "Play another list" (`.pp-go`), "Same list, swap who starts" (`.pp-again`), the chips, and all ten rows shown (`.tt-r.got` or `.tt-r.miss`) | `top10-turns-end-all-out-<w>`, `-foot` |
 | All ten found | the last row filled | same | the same end card | not captured: ten right names in a row from one safe list is long and adds nothing to the end card already captured |
 | Spanish | `biq_lang` es | | the chrome in Spanish; the list's title and clues stay in English (`list.title`, `s.clue` are data) | `top10-turns-board-es-<w>` |
 | Large text | the 1.3 zoom stand-in | | | `top10-turns-board-large-text-<w>`, `top10-turns-end-large-text-<w>` |
@@ -63,7 +63,7 @@ Edge states:
 
 ## 3. Capture script results
 
-The whole batch was run in one go through `capture-batch-7.mjs` on the final build (2 December 2026, WebKit, 393x852 and 320x568): 128 captures, 126 ok, 0 failed, 2 skipped.
+The whole batch was run in one go through `capture-batch-7.mjs` on the final build (2 December 2026 UTC, WebKit, 393x852 and 320x568): 128 captures, 126 ok, 0 failed, 2 skipped.
 
 This screen: 15 states, 30 captures, 30 ok, 0 failed, 0 skipped. Every state drew the list it asked for; no title check failed.
 
@@ -92,4 +92,4 @@ Facts only. Measurements are from the captures at 393 and 320 unless a line says
 4. **The field's focus ring is removed.** `.pp .tt-in input:focus-visible { outline: none; }` (top10Turns.css:57), with nothing in its place for a keyboard user. Class: invisible at 100%.
 5. **The colours are hard-coded, not tokens.** The file holds 34 hex colour values (14 distinct). A strike is `#E5484D` (top10Turns.css:39) where the wrong token is `#FF4747`; the clue, the empty missed line and the rule line are `#7E828C` (48, 98, 111, 112, 133), about 4.66:1 on the `#13151C` chip and field fill. DESIGN.md: the palette is defined once in `tokens.js`. Class: changes the look.
 6. **"Same list, swap who starts" is a 32 px tap.** It measures 190x32 at both widths (`.pp-again`, passPlay.css:168; `top10-turns-end-all-out-<w>`). Class: invisible at 100%.
-7. **The end card's label is 11 px uppercase** ("IT'S A DRAW", `top10-turns-end-all-out-<w>`), under DESIGN's 12 px label. Class: changes the look.
+7. **The end card's label is 11 px uppercase** ("IT'S A DRAW", `.pp-eye`, passPlay.css:107, Top10Turns.jsx:497; `top10-turns-end-all-out-<w>`), under DESIGN's 12 px label. Class: changes the look.

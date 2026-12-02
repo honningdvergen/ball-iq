@@ -53,7 +53,7 @@ Edge states:
 
 ## 3. Capture script results
 
-The whole batch was run in one go through `capture-batch-7.mjs` on the final build (2 December 2026, WebKit, 393x852 and 320x568): 128 captures, 126 ok, 0 failed, 2 skipped.
+The whole batch was run in one go through `capture-batch-7.mjs` on the final build (2 December 2026 UTC, WebKit, 393x852 and 320x568): 128 captures, 126 ok, 0 failed, 2 skipped.
 
 This screen: 10 states, 20 captures, 18 ok, 0 failed, 2 skipped. The two skipped are the Footle review at both widths: no tap reaches `PuzzleReviewScreen` (section 5, item 1).
 
@@ -82,4 +82,5 @@ Facts only. Measurements are from the captures at 393 and 320 unless a line says
 4. **The eyebrow is 11 px uppercase, and so is the count beside it.** "FULL REVIEW" and "4/7 correct" are both 11 px (ReviewScreens.jsx:117-120). Class: changes the look.
 5. **A right answer is not announced as right.** A correct row shows a tick in place of its number, and the number cell is `aria-hidden` (App.jsx:1966). A screen reader hears the question and the answer, and only a missing "Your answer" line tells a right row from a wrong one. Class: invisible at 100%.
 6. **The score-only state gives no next step.** "Full review wasn't recorded for this day." stands alone (ReviewScreens.jsx:146-156; `reviews-d7-score-only-<w>`). harden.md asks an empty state for a clear next action. Class: changes the look.
-7. **The batch-6 description of this screen is stale** (see "What earlier batches already cover"). Its findings 6 and 7 need reading against these captures. Class: docs.
+
+Also: the batch-6 description of this screen is stale (see "What earlier batches already cover"). Its findings 6 and 7 need reading against these captures.

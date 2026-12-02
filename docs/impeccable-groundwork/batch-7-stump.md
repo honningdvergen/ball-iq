@@ -16,11 +16,11 @@ The screen is a plain `.screen` with the older page header (`.page-hdr`, `.page-
 
 | State | Trigger | File:line | What draws it | Capture name |
 |---|---|---|---|---|
-| The question | `?stump=q_…` with an id the bank holds as a multiple-choice question | StumpScreen.jsx:46-61 | title "🥜 Stump a mate" (`sm.title`), the bet line 13/700 `--t2` with the category in brackets (52), the question 19/800 (54), four option buttons, inline: 15/700, padding 14 16, radius 12, 1.5px border (38-40, 56-60) | `stump-question-<w>` |
-| Got it | the right option tapped | 41, 62-64 | the right option green-bordered on a 12% green fill, the rest at 0.55 opacity, "⚽ You got it!" 17/800 green | `stump-got-it-<w>`, `stump-got-it-foot-<w>` |
-| Stumped | a wrong option tapped | 42, 62-64 | the right option green, the pick red-bordered on a 10% red fill, "Stumped! 🥜" 17/800 red | `stump-stumped-<w>`, `stump-stumped-foot-<w>` |
+| The question | `?stump=q_…` with an id the bank holds as a multiple-choice question | StumpScreen.jsx:46-61 | title "Stump a mate" behind a peanut emoji (`sm.title`), the bet line 13/700 `--t2` with the category in brackets (52), the question 19/800 (54), four option buttons, inline: 15/700, padding 14 16, radius 12, 1.5px border (38-40, 56-60) | `stump-question-<w>` |
+| Got it | the right option tapped | 41, 62-64 | the right option green-bordered on a 12% green fill, the rest at 0.55 opacity, "You got it!" behind a football emoji, 17/800 green | `stump-got-it-<w>`, `stump-got-it-foot-<w>` |
+| Stumped | a wrong option tapped | 42, 62-64 | the right option green, the pick red-bordered on a 10% red fill, "Stumped!" with a peanut emoji after it, 17/800 red | `stump-stumped-<w>`, `stump-stumped-foot-<w>` |
 | The why line | answered, and the question has a hint | 65-69 | a card, 14/1.5 `--t2` | in the answered states |
-| The three buttons | answered | 70-75 | "🥜 Pass it on" (`.btn-3d`, solid green, 54 tall, with the glow), "Play the full quiz" and "Explore Ball IQ" (`.btn-3d.ghost`, both 54 tall, the same weight) | the `-foot` states |
+| The three buttons | answered | 70-75 | "Pass it on" behind a peanut emoji (`.btn-3d`, solid green, 54 tall, with the glow), "Play the full quiz" and "Explore Ball IQ" (`.btn-3d.ghost`, both 54 tall, the same weight) | the `-foot` states |
 | A long question | the longest safe question that has a hint | 54 | the question wraps to many lines; the options stay full width | `stump-long-question-<w>`, `stump-long-stumped-foot-<w>` |
 | Spanish | `biq_lang` es | `useLiveQuestion` (9, 14) | the question and options in Spanish where the bank has them; the chrome from es.js | `stump-question-es-<w>`, `stump-stumped-es-<w>` |
 | Large text | the 1.3 zoom stand-in | | | `stump-question-large-text-<w>`, `stump-stumped-large-text-<w>` |
@@ -46,7 +46,7 @@ Edge states:
 
 ## 3. Capture script results
 
-The whole batch was run in one go through `capture-batch-7.mjs` on the final build (2 December 2026, WebKit, 393x852 and 320x568): 128 captures, 126 ok, 0 failed, 2 skipped.
+The whole batch was run in one go through `capture-batch-7.mjs` on the final build (2 December 2026 UTC, WebKit, 393x852 and 320x568): 128 captures, 126 ok, 0 failed, 2 skipped.
 
 This screen: 12 states, 24 captures, 24 ok, 0 failed, 0 skipped.
 
@@ -73,7 +73,7 @@ Facts only. Measurements are from the captures at 393 and 320 unless a line says
 1. **The raw category is printed.** The bet line prints `row.cat` as stored: "(Legends)", and for other questions "(WorldCup)", "(Ligue1)" and so on, untranslated in Spanish (StumpScreen.jsx:52; `stump-question-<w>`, `stump-question-es-<w>`). Class: bug.
 2. **An unknown or removed question id fails in silence.** `?stump=q_zzzzzz` drops the link and leaves the player on Home with no message (App.jsx:5482-5484; `stump-unknown-id-<w>`). The friend who tapped the link is not told the question is gone. Class: bug.
 3. **Emoji stand in for icons.** The title, both result lines and the main button carry emoji (`sm.title`, `sm.got`, `sm.stumped`, `sm.pass`, en.js:1133-1140, es.js:1032-1039; seen in every capture). craft-floor.md bans this. Class: changes the look.
-4. **The screen is outside the round 3 kit.** It uses the old `.page-hdr` and inline styles (StumpScreen.jsx:38-77), not `GameHeader`, and has no back or close control (48-50). In the app only the system back gesture leaves it. Its sizes (19, 17, 15, 14 px) are off the house set of 11 / 13.5 / 16 / 20 / 24. Class: changes the look.
+4. **The screen is outside the round 3 kit.** It uses the old `.page-hdr` and inline styles (StumpScreen.jsx:38-77), not `GameHeader`, and has no back or close control (48-50). Before the player answers, only the system back gesture leaves it in the app; after, "Explore Ball IQ" does. Its sizes (19, 17, 15, 14 px) are off the house set of 11 / 13.5 / 16 / 20 / 24. Class: changes the look.
 5. **The main button has a glow.** "Pass it on" is `.btn-3d` with `var(--btn-glow)` (app.css:202); the green halo is visible under it in `stump-stumped-foot-<w>`. DESIGN.md: no glows behind buttons. Class: changes the look.
 6. **The answer options are not the house answer option.** They have no letter key, a 12 px radius against DESIGN's 14, and no shape for right or wrong besides the border colour (StumpScreen.jsx:38-42, 56-60). Class: changes the look.
 7. **The result is not announced.** "You got it!" or "Stumped!" appears in a plain element, not a live region (StumpScreen.jsx:62-64), and every option is disabled at once. A screen reader user hears nothing after tapping. Class: invisible at 100%.
