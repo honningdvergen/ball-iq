@@ -4,6 +4,12 @@
 
 Written 2026-09-01, off the back of `docs/PARTNERSHIP-TARGETS.md`.
 
+**Re-checked live on 2026-12-02** (all five sites still publish daily, every
+contact route below still appears on the site, none mentions Ball IQ). Drafts
+2 to 5 were corrected that day; what changed is noted above each one. The
+questions are described as researched and fact-checked, never "hand-written":
+that is the wording the site itself is held to.
+
 **Send these from Alex's own inbox, not from balliq.app.** Two reasons, both
 matter:
 
@@ -57,6 +63,11 @@ public, on someone else's website, with our name on it.
 
 ## 1 · The Peoples Person (Manchester United) — `redbilly@mymanunited.com`
 
+*2 Dec: every claim about their site held (EasyPolls credit link on 6 of 6
+articles that day, no quiz since 2015). ⚠️ "Man United questions are the
+most-played thing in it" is our own claim and was not checked: confirm it
+against the play data or change the sentence before sending.*
+
 **Subject:** A free monthly Man United quiz, built and run by me
 
 > Hi,
@@ -82,18 +93,22 @@ public, on someone else's website, with our name on it.
 
 ## 2 · Grand Old Team (Everton) — `hello@grandoldteam.com`
 
-**Subject:** Your /everton/quiz/ page is empty — I'd like to fill it, free
+*2 Dec: the quiz tag holds one post from June 2017, so "empty" became "no new
+quiz since 2017". This year's Fan Survey had 4,002 replies. Their pages sit
+behind a Cloudflare check, so the page itself was read through their feed and API.*
+
+**Subject:** Your Everton quiz section hasn't had a new quiz since 2017 — I'd like to fill it, free
 
 > Hi,
 >
 > I'm Alexander, a developer in Norway. I built a football quiz app called
 > Ball IQ, and I'm an admirer of what you've built at Grand Old Team — the Fan
-> Survey especially; getting three thousand replies out of a fanbase is not
+> Survey especially; getting four thousand replies out of a fanbase is not
 > nothing.
 >
-> Your site has a quiz section wired up at /everton/quiz/ but it's been empty
-> since 2017. I'd like to fill it every month, for free: an Everton quiz,
-> hand-written and fact-checked by me, sent over ready to publish. You keep the
+> Your site has a quiz section wired up at /everton/quiz/ but it hasn't had a
+> new quiz since 2017. I'd like to fill it every month, for free: an Everton
+> quiz, researched and fact-checked by me, sent over ready to publish. You keep the
 > content and the audience and you don't lift a finger. All I'd ask is a normal
 > text link back to balliq.app in the body of the piece — a plain link in the
 > text, not an embedded widget, since embeds tend to break and get stripped.
@@ -111,6 +126,11 @@ public, on someone else's website, with our name on it.
 paragraph** — their parent network sells link inventory, and an early mention
 routes this into a sales conversation.
 
+*2 Dec: David Potter's quizzes ran in December 2019 and spring 2020, not until
+2021, and he has since died (the site ran a tribute in August 2023). The 2021
+series was Liam Kelly's. The sentence about him is rewritten. ⚠️ The draft says
+"long-time reader": keep that only if it is true.*
+
 **Subject:** Bringing back the Celtic quiz
 
 > Hi,
@@ -118,8 +138,9 @@ routes this into a sales conversation.
 > I'm Alexander, a developer in Norway and a long-time reader. I'm not pitching
 > you something new — I want to restart something you already had.
 >
-> You ran a Friday Quiz back in 2018, and David Potter's twenty-question era
-> quizzes ran until 2021. Both stopped. I build football quizzes for a living
+> You ran a Friday Quiz back in 2018, and the late David Potter's
+> twenty-question era quizzes in 2020 were a pleasure to do. There hasn't been
+> a Celtic quiz on the site since 2021. I build football quizzes for a living
 > (Ball IQ, balliq.app), and I'd like to write that Celtic quiz for you again
 > — monthly, free, indefinitely, delivered ready to publish. You'd never have
 > to touch it. Monthly rather than weekly is deliberate: it keeps every
@@ -140,6 +161,9 @@ routes this into a sales conversation.
 
 Use the **"Partnership Opportunities"** dropdown option (verified live).
 
+*2 Dec: "five and a half years" became "nearly six years". Everything else
+held: 21 posts in /quiz/, the last on 12 Feb 2021, Sporcle embeds.*
+
 **Subject:** Your Friday Quiz slot has been empty since February 2021
 
 > Hi,
@@ -148,11 +172,11 @@ Use the **"Partnership Opportunities"** dropdown option (verified live).
 >
 > Your Friday Quiz and Monday Quiz ran on Sporcle embeds and stopped on 12
 > February 2021 — the /quiz/ category is still live with twenty-one posts in
-> it, and the slot has been vacant five and a half years. Given you publish a
+> it, and the slot has been vacant nearly six years. Given you publish a
 > dozen pieces a day, I suspect it stopped because nobody had time to make
 > them, not because they didn't work.
 >
-> I'd like to revive exactly that slot, weekly, for free: hand-written and
+> I'd like to revive exactly that slot, weekly, for free: researched and
 > fact-checked questions rather than user-generated ones, delivered ready to
 > publish. In exchange, one normal text credit to balliq.app in the article —
 > a plain link in the copy, not an embed, because the embeds are what died last
@@ -170,17 +194,27 @@ Use the **"Partnership Opportunities"** dropdown option (verified live).
 ⚠️ **Not** `advertising@` — that routes a free-content offer into a paid-media
 sales funnel.
 
-**Subject:** A free weekly football quiz for Off the Pitch
+*2 Dec: REWRITTEN. The September draft said there was "not a single quiz or
+game anywhere on the site". That was wrong: Sports Mole ran staff-bylined "Can
+you name..." quizzes on Sporcle embeds through 2024 and 2025 (57 quiz URLs in
+its 2025 sitemap, the latest confirmed one dated 25 May 2025) and none in 2026.
+Off the Pitch is celebrity gossip and close to dormant, so it is no longer the
+hook. The pitch is now the same shape as The Football Faithful's: a lapsed
+format, revived.*
+
+**Subject:** Your "Can you name..." quizzes stopped last year — I'd like to bring them back, free
 
 > Hi,
 >
 > I'm Alexander, a developer in Norway, and I build Ball IQ — a football quiz
-> app with hand-written, fact-checked questions.
+> app with researched, fact-checked questions.
 >
-> You run an entire Off the Pitch section for lighter fan content, but there
-> isn't a single quiz or game anywhere on the site. I'd like to fill that gap:
-> a weekly Premier League quiz, written and checked by me, delivered ready to
-> publish, free and ongoing. No work at your end at all.
+> Through 2024 and 2025 you ran "Can you name..." quizzes on Sporcle embeds —
+> the 2005 Champions League final line-ups, the leading scorers in the north
+> London derby. I can't find one from this year. I'd like to bring the format
+> back for you: a weekly Premier League quiz, written and checked by me,
+> delivered ready to publish as plain text, free and ongoing. No embed to
+> maintain and no work at your end.
 >
 > The only ask is a normal text credit back to balliq.app in the body — which
 > is already your house style; you credit Sport Witness and TEAMtalk by name in
