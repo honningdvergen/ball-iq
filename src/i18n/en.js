@@ -712,6 +712,7 @@ export default registerEnglish({
   // The answer review (screens/ReviewScreens.jsx, App.jsx's ReviewQuestionCard).
   'rw.title': 'Daily review',
   'rw.last7': 'Last 7 days',
+  'rw.dayPlayed': 'Played',
   'rw.today': 'Today · {d}',
   'rw.streak1': ' Day 1 of a daily streak',
   'rw.streakN': ' Day {n} of your daily streak',
