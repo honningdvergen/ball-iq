@@ -148,6 +148,7 @@ Each line is one commit. Every commit passed the full unit test run and `eslint 
 - `937217c` History: the catch-up label reads "Play yesterday's Daily 7", like its neighbours; the shield line loses its dash.
 - `147226c` Stadiums: on-screen lines lose their dashes, the finish titles their emoji. The share text is unchanged.
 - `3e24f52` Club pickers: three lines lose their dashes.
+- `609ba22` The other 31 toasts (streaks, games played, rooms, rematches, failures) lose their emoji and em dashes. Spanish only loses its emoji.
 
 **Copy left out:**
 - **Onboarding's `ob.right` and `ob.wrong`:** a test ties them to `index.html`'s pre-boot shell, so they change together with the shell. HQ's call.
@@ -159,5 +160,4 @@ Each line is one commit. Every commit passed the full unit test run and `eslint 
   - the multiplayer trophy and wave
   - the install card's ⚽, and the "⚽" before the brand line on three overlays
 - **Share text:** Stadiums' and Ballpark's share lines.
-- **Toasts the notes did not flag:** `ts.storage`, `ts.syncFail`, `ts.games*`, `ts.repaired` and more still carry emoji or em dashes.
 - **The Privacy screen's own body text** still has em dashes. It is a legal page, so its wording is left as it is.
