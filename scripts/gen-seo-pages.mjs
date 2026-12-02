@@ -6290,7 +6290,10 @@ function buildSitemap(livePages, listPages = [], esPages = [], questionPages = [
 // the SPA rewrite answers 200 for any path, so IndexNow validation would pass
 // HTML otherwise — it must serve the bare key). Re-submitting the same URLs on
 // every deploy is allowed and idempotent per the protocol.
-const INDEXNOW_KEY = '967335a8eed02e9f0e588f735a8e002a';
+// Rotated 2 Dec 2026: every ping with the old key (967335a8…) got HTTP 403
+// "UserForbiddedToAccessSite: verify the site using the key" although its file served
+// 200; Bing had cached a failed key check. Watch the next build log for this line.
+const INDEXNOW_KEY = '6ebe57403dfb793e224ef7dab711ac60';
 async function pingIndexNow(urlList) {
   if (process.env.VERCEL_ENV !== 'production') {
     console.log('[gen-seo] IndexNow: skipped (not a Vercel production build)');
