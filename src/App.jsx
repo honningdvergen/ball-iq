@@ -2282,7 +2282,7 @@ const HelpScreen = React.memo(function HelpScreen({ onClose }) {
         <button
           type="button"
           onClick={onClose}
-          aria-label={tl("faq.close")}
+          className="hit44" aria-label={tl("faq.close")}
           style={{
             width: 36, height: 36, borderRadius: 10,
             background: "var(--s2)", border: "1px solid var(--border2)",
@@ -2357,7 +2357,7 @@ const KnownIssuesScreen = React.memo(function KnownIssuesScreen({ onClose }) {
         <button
           type="button"
           onClick={onClose}
-          aria-label={tl("ki.close")}
+          className="hit44" aria-label={tl("ki.close")}
           style={{
             width: 36, height: 36, borderRadius: 10,
             background: "var(--s2)", border: "1px solid var(--border2)",
@@ -3744,6 +3744,10 @@ function AppInner() {
     } catch {}
     return 0;
   });
+  // The best BEFORE the run that just ended. handleComplete saves a new best
+  // before the finish draws, so the finish compared the score with itself and
+  // never said "New Hot Streak best" or "First Hot Streak run" (found 2 Dec 2026).
+  const [hotstreakPrevBest, setHotstreakPrevBest] = useState(0);
   const [showRatePrompt, setShowRatePrompt] = useState(false);
   const [rateView, setRateView] = useState("ask"); // 'ask' (loving it?) → 'store' (go rate). Unhappy → feedback, never the store.
   const [showFirstQuizTip, setShowFirstQuizTip] = useState(false);
@@ -6641,6 +6645,7 @@ function AppInner() {
 
     // Save hotstreak personal best
     if (mode === "hotstreak") {
+      setHotstreakPrevBest(hotstreakBest);
       if (res.score > hotstreakBest) {
         setHotstreakBest(res.score);
         safeSetItem("biq_hotstreak_best", String(res.score));
@@ -7836,7 +7841,7 @@ function AppInner() {
                   <div style={{fontSize:14,color:"var(--t2)",lineHeight:1.5}}>{step}</div>
                 </div>
               ))}
-              <button onClick={() => setHowToPlay(null)} style={{width:"100%",padding:"14px",background:"var(--s2)",border:"none",borderRadius:14,fontSize:15,fontWeight:700,color:"var(--t1)",marginTop:8,cursor:"pointer"}}>{t("help.gotIt")}</button>
+              <button onClick={() => setHowToPlay(null)} style={{width:"100%",padding:"14px",background:"var(--s2)",border:"none",borderRadius:14,fontSize:15,fontWeight:700,fontFamily:"inherit",color:"var(--t1)",marginTop:8,cursor:"pointer"}}>{t("help.gotIt")}</button>
             </div>
           </div>
         )}
@@ -8025,7 +8030,7 @@ function AppInner() {
               <div style={{fontSize:32,fontWeight:900,color:"#fff",letterSpacing:"-0.5px",marginBottom:12}}>{levelName(levelUpOverlay.name)}</div>
               <div style={{fontSize:14,color:"rgba(255,255,255,0.6)"}}>{t("lu.keep")}</div>
             </div>
-            <button onClick={() => setLevelUpOverlay(null)} style={{marginTop:40,padding:"12px 32px",background:"var(--accent)",color:"var(--grn-ink)",border:"none",borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)",fontSize:15,fontWeight:700,cursor:"pointer"}}>{t("lu.go")}</button>
+            <button onClick={() => setLevelUpOverlay(null)} style={{marginTop:40,padding:"12px 32px",background:"var(--accent)",color:"var(--grn-ink)",border:"none",borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)",fontSize:15,fontWeight:700,fontFamily:"inherit",cursor:"pointer"}}>{t("lu.go")}</button>
           </div>
         )}
         {streakToast && <div className="streak-toast" role="status" aria-live="polite"><Flame size={15} strokeWidth={2.6} aria-hidden="true" /><span>{rich(t("ts.dayStreak"), { s: <strong>{t("ts.dayStreakB", { n: streakToast })}</strong> })}</span></div>}
@@ -8687,7 +8692,7 @@ function AppInner() {
         {screen === "results" && result && mode === "hotstreak" && (
           <HotStreakResults
             result={result}
-            prevBest={hotstreakBest}
+            prevBest={hotstreakPrevBest}
             onRetry={() => startMode("hotstreak")}
             onShare={() => shareScore(result.score, result.total, "hotstreak")}
             onHome={goHome}

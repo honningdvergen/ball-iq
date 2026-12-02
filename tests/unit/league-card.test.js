@@ -25,8 +25,8 @@ const say = (c) => ({ head: plainText(c.head), small: c.facts.map((f) => f.text)
 const EIGHT = [[1, false, 'Maria', 96], [2, false, 'Jonas', 94], [3, true, 'Kristoffer Andreassen', 87], [3, true, 'Ida', 87], [5, false, 'Henrik', 66], [6, false, 'Sam', 62, true], [7, false, 'Bo', 44], [8, false, 'Leo', 12]];
 
 describe('the maxima are the scoring\'s own', () => {
-  it('10, 9 for Transfer Trail, 10, 10', () => {
-    expect(LEAGUE_MAX).toEqual({ footle: 10, trail: 9, daily7: 10, top10: 10 });
+  it('10, 9 for Transfer Trail, 10, 10, and 10 for Mystery Player (it scores from 7 Dec 2026)', () => {
+    expect(LEAGUE_MAX).toEqual({ footle: 10, trail: 9, daily7: 10, top10: 10, mystery: 10 });
     expect(leaguePoints('trail', 2, true)).toBe(9);
   });
 });
@@ -117,9 +117,31 @@ describe('a live week', () => {
     const c = leagueCard(live(EIGHT));
     expect(JSON.stringify(c)).not.toMatch(/pass|overtake|more points/i);
   });
-  it('one member, or no "you", draws no card (the alone page keeps its own)', () => {
-    expect(leagueCard(live([[1, false, 'Sam', 22, true]]))).toBeNull();
+  it('no "you" draws no card', () => {
     expect(leagueCard(live([[1, false, 'Maria', 22], [2, false, 'Jonas', 4]]))).toBeNull();
+  });
+  // Part B (build 208; compose2/rules-table12): a league of one is on the same page.
+  it('a league of one: "Just you so far", the week\'s points when there are some, then the game or "Today\'s games played"', () => {
+    const one = (pts, extra = {}) => leagueCard({ ...live([[1, false, 'Sam', pts, true]]), ...extra });
+    expect(say(one(22))).toEqual({ head: 'Just you so far', small: '22 points this week · Up to 10 points in Daily 7', action: 'alone', won: false });
+    expect(one(22).facts.map((f) => !!f.worth)).toEqual([false, true]);
+    expect(one(22).play).toEqual({ game: 'Daily 7', key: 'daily7' });
+    expect(say(one(1)).small).toBe('1 point this week · Up to 10 points in Daily 7');
+    expect(say(one(0)).small).toBe('Up to 10 points in Daily 7');
+    expect(say(one(0, { play: null })).small).toBe('Today’s games played');
+    expect(say(one(22, { play: null }))).toEqual({ head: 'Just you so far', small: '22 points this week · Today’s games played', action: 'alone', won: false });
+    // Transfer Trail before the day's trail is known promises nothing; on a three-club day, 8.
+    expect(say(one(0, { play: { key: 'trail', max: null } })).small).toBe('');
+    expect(say(one(0, { play: { key: 'trail', max: 8 } })).small).toBe('Up to 8 points in Transfer Trail');
+    // A finished week of one: nothing to play.
+    const fin = leagueCard({ ...final([[1, false, 'Sam', 40, true]]), play: { key: 'daily7' } });
+    expect(say(fin)).toEqual({ head: 'Just you so far', small: '40 points this week · Today’s games played', action: 'alone', won: false });
+    expect(fin.play).toBeNull();
+  });
+  it('Mystery Player, once it scores, is offered as any other game', () => {
+    const c = leagueCard({ ...live(EIGHT), play: { key: 'mystery' } });
+    expect(say(c).small).toBe('6th of 8 · Up to 10 points in Mystery Player');
+    expect(playLabel({ key: 'mystery' })).toBe('Play Mystery Player, up to 10 points');
   });
 });
 

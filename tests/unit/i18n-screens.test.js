@@ -327,6 +327,18 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // is said again, or the dot and "still open" for the board left half way on 7 Oct (phone: 7 and 11
 // Oct; wide window: 7, 9, 10 and 11 Oct). Each of those rows' sentences, and the 8 Oct one, is then
 // the one 9368877b's golden had.
+// INTENDED CHANGE, 2 Dec 2026 (buttons that drew in the browser's font). Seven entries were replaced,
+// and only those: every "friend: ..." entry, whose "More options" button gains font-family:inherit
+// in its style. The old golden, rewritten by that one rule, equals the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (44-point tap areas through .hit44). Eight entries were replaced, and
+// only those: "profile: editing the name" (the tick and the cross gain the class "hit44") and the seven
+// "friend: ..." entries (the "More options" button gains it). The old golden, rewritten by that rule,
+// equals the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (contrast and token colours). Thirteen entries were replaced, and only
+// those: six "history: ..." entries whose streak card's --mode-rgb now matches its #FF9B5A
+// (255,155,90, was 255,138,60), two of them also with the repair card on --wrong (was #FF6B6B), and
+// seven "settings: ..." entries whose signed-in email loses its opacity:0.7. The old golden,
+// rewritten by those rules, equals the new render byte for byte.
 // INTENDED CHANGE, 2 Dec 2026 (Larger Text: two tiers; the classes only act under html.tz-on, so
 // nothing renders differently at 100%). Thirty entries were replaced, and only those, by four
 // rules, and the old golden rewritten by them equals the new render byte for byte: the Hot Streak

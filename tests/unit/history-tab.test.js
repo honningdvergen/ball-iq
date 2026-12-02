@@ -272,7 +272,7 @@ describe('the mark a cell draws', () => {
     expect(rules).toMatch(/\.hs \.hs-c > b\{[^}]*color:var\(--t1\)/);
     expect(rules).toMatch(/\.hs \.hs-c > i\{[^}]*font-size:11px;[^}]*font-weight:600;[^}]*color:var\(--t3\)/);
     expect(rules).toContain('.hs .hs-c .hs-ok{color:var(--accent);}');
-    expect(rules).toContain('.hs .hs-c .hs-x{color:#FF6B6B;}');
+    expect(rules).toContain('.hs .hs-c .hs-x{color:var(--wrong);}');
     // var(--mode) is read by the tile, the play button and the soft pill, and nothing else here.
     const users = [...rules.matchAll(/([^{}]+)\{[^{}]*var\(--mode(-rgb)?\)[^{}]*\}/g)].map((m) => m[1].trim());
     for (const u of users) expect(/hs-tile|hs-play|t7s-cta/.test(u), u).toBe(true);
@@ -440,7 +440,7 @@ describe('what a phone shows', () => {
     for (const [k, p] of Object.entries(ALL)) {
       for (const s of ['Clean sweep', "Today's done", 'Today&#x27;s done', 'Survival', 'Yesterday is still open', 'lucide-check"', 'confetti']) expect(p, `${k}: ${s}`).not.toContain(s);
       // The streak card comes straight after the title's row, or after the repair card alone.
-      expect(p, k).toMatch(/<\/div><\/div>(<section class="gp-list"><div class="todays-seven-secondary is-still" style="--mode:#FF6B6B[^"]*">[\s\S]*?<\/section>)?<section class="gp-list hs-streak"/);
+      expect(p, k).toMatch(/<\/div><\/div>(<section class="gp-list"><div class="todays-seven-secondary is-still" style="--mode:var\(--wrong\)[^"]*">[\s\S]*?<\/section>)?<section class="gp-list hs-streak"/);
     }
     expect(text(swept)).toContain('|Today|check|6|/7|check|7|/10|check|');
     // The only pills left on the screen are the repair card's: there they are the way to repair.

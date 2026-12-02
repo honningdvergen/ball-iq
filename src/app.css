@@ -162,6 +162,11 @@ a{-webkit-tap-highlight-color:transparent;}
 }
 html,#root{background:var(--bg);min-height:100vh;min-height:100dvh;scroll-behavior:smooth;}
 body{font-family:var(--font);background:var(--bg);color:var(--text);min-height:100vh;min-height:100dvh;-webkit-font-smoothing:antialiased;transition:color 0.18s;-webkit-overflow-scrolling:touch;scroll-behavior:smooth;overscroll-behavior-y:contain;}
+/* Form controls draw in the browser's own face unless told otherwise, and one
+   button at a time kept forgetting (sign-in links, "?", "Got it", Settings rows;
+   groundwork batches 3-5, 2 Dec 2026). One rule ends it; a class or inline
+   font still wins. */
+button,input,select,textarea{font-family:inherit;}
 
 /* ── DESIGN-SYSTEM UTILITIES ─────────────────────────────────────────── */
 /* Numeric displays (scores, timers, IQ, streak counters). Tabular-nums prevents
@@ -272,7 +277,7 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
 .hdr-xp-fill{height:100%;background:var(--accent);border-radius:999px;transition:width 0.6s cubic-bezier(0.22,1,0.36,1);will-change:width;}
 .logo em{color:var(--accent);font-style:normal;}
 .hdr-actions{display:flex;align-items:center;gap:8px;}
-.icon-btn{min-width:44px;min-height:44px;width:44px;height:44px;border-radius:10px;border:1px solid var(--border);background:var(--s1);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:16px;color:var(--t2);transition:all 0.15s;flex-shrink:0;}
+.icon-btn{min-width:44px;min-height:44px;width:44px;height:44px;border-radius:10px;border:1px solid var(--border);background:var(--s1);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:inherit;color:var(--t2);transition:all 0.15s;flex-shrink:0;}
 .icon-btn:hover{background:var(--s2);border-color:var(--border2);color:var(--text);}
 .screen{animation:none;opacity:1;-webkit-overflow-scrolling:touch;scroll-behavior:smooth;}
 .tab-content{animation:none;opacity:1;-webkit-overflow-scrolling:touch;scroll-behavior:smooth;}
@@ -1103,7 +1108,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
 /* .settings-section-title — layout-only; visual tokens from .ds-eyebrow. */
 .settings-section-title{margin-bottom:8px;}
 .settings-card{background:var(--s1);border:none;border-radius:var(--r);overflow:hidden;box-shadow:0 2px 16px rgba(0,0,0,0.35);}
-.settings-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-bottom:1px solid var(--border);cursor:pointer;transition:background 0.13s;color:var(--text);}
+.settings-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-bottom:1px solid var(--border);cursor:pointer;transition:background 0.13s;color:var(--text);font-family:inherit;}
 .settings-row:last-child{border-bottom:none;}
 .settings-row:hover{background:var(--s2);}
 .settings-row.danger:hover{background:rgba(248,113,113,0.05);}
@@ -1364,15 +1369,13 @@ html.is-android .tab-bar{ bottom:56px; }
      true pill rather than a rounded rectangle. */
   position:absolute;inset:0 10px;border-radius:24px;
   background:rgba(255,255,255,0.11);display:block;
-  /* THE CAPSULE NEVER CROWDS ITS LABEL (2 Dec 2026). 10px stays the inset
-     wherever "Multiplayer" (58 wide) has 8 each side; where it would not, the
-     inset gives way: a 375 phone (it had 5 each side; Alex: "still looks a bit
-     tight to the edges") and a 320 one (58 of label in a 54.5 capsule). 1lh
-     is the label's 10px line, so 3.7lh is half the label plus 8. Under the
-     phone's larger text the labels keep their size (app.css, LARGER TEXT), and
-     so does this line. */
-  font-size:10px;line-height:10px;
-  inset:0 clamp(2px, calc(50% - 3.7lh), 10px);
+  /* ROOM FOR "MULTIPLAYER" (Alex, 2 Dec 2026, on the tab bar: "multiplayer text
+     BARELY fits into the selected pill design, can we make the lighter shadow
+     slightly bigger?"). The label is 58 wide; at a fixed 10px inset it had 8 each
+     side at 393, 5 at 375 and did not fit at 320. The inset now gives way so the
+     capsule is at least 80 (11 each side), never wider than today's 10px inset
+     where the slot already allows that (440), and never under a 2px inset. */
+  inset:0 clamp(2px, calc(50% - 40px), 10px);
 }
 /* A sliding indicator is vestibular motion. Honour the OS setting: the capsule
    still moves, it just arrives instantly, which is the old behaviour Alex is
@@ -1557,7 +1560,7 @@ html.is-android .tab-bar{ bottom:56px; }
 .journey-sub{font-size:11px;color:var(--t3);margin-top:2px;font-weight:500;}
 /* .journey-badge reuses the .pill tokens (tone variants map: current=green solid, next=pill--green, goal=pill--amber). */
 .journey-badge{display:inline-flex;align-items:center;font-family:var(--font);font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px;white-space:nowrap;flex-shrink:0;}
-.journey-badge.current{background:var(--accent);color:#fff;}
+.journey-badge.current{background:var(--accent);color:var(--grn-ink);} /* white on green was 2.09:1 (2 Dec 2026) */
 .journey-badge.next{background:rgba(88,204,2,0.15);color:var(--green-ink);}
 .journey-badge.goal{background:rgba(255,193,7,0.15);color:var(--gold);}
 
@@ -1663,7 +1666,10 @@ button.friends-lb-row:hover{background:var(--s3);}
    SE (~280px sheet content) gets 5 columns; standard phones 6-7; large phones
    up to 8. Tile padding pushes the tappable area to ~44px (Apple HIG). */
 
-.toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%);background:var(--s2);color:var(--text);border:1px solid var(--border);padding:10px 18px;border-radius:9px;font-size:13px;font-weight:600;z-index:999;white-space:nowrap;box-shadow:var(--sh-lg);}
+/* One line when it fits, wrapped inside the screen when it does not. It was
+   white-space:nowrap with no max width, so "Already done today, 4/7, come
+   back tomorrow" ran off both edges of a 320-wide phone (found 2 Dec 2026). */
+.toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%);background:var(--s2);color:var(--text);border:1px solid var(--border);padding:10px 18px;border-radius:9px;font-size:13px;font-weight:600;z-index:999;width:max-content;max-width:calc(100vw - 32px);box-sizing:border-box;white-space:normal;text-align:center;text-wrap:balance;box-shadow:var(--sh-lg);}
 /* Sprint #27 Y3 F1: at desktop, recenter the toast against the .app column
    instead of the full viewport. Sidebar (220px) + .app left margin (40px)
    + half of .app max-width (440px) = 700px from viewport left. The base
@@ -3468,9 +3474,7 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
   .tab-pill i {
     position: absolute !important;
     inset: 0 10px !important;
-    font-size: 10px !important;
-    line-height: 10px !important;
-    inset: 0 clamp(2px, calc(50% - 3.7lh), 10px) !important;
+    inset: 0 clamp(2px, calc(50% - 40px), 10px) !important;
     border-radius: 24px !important;
     background: rgba(255,255,255,0.11) !important;
     display: block !important;

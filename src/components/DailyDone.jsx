@@ -11,6 +11,11 @@ import { MateNameAsk } from "./MateNameAsk.jsx";
 // demand: a static import here put it in the chunk Home loads eagerly (+4 KB
 // measured against scripts/audit-home-budget.mjs).
 const LEAGUE_GAMES = ["footle", "daily7", "trail", "top10"];
+// The games whose result goes to the league table: the four, and Mystery
+// Player, which scores from Monday 7 Dec 2026 (the lib refuses an earlier
+// puzzle, as the server does). Mystery has no head-to-head, so the league
+// offer below keeps to the four.
+const LEAGUE_SEND = [...LEAGUE_GAMES, "mystery"];
 // Set by lib/leagues.js on this device once the player is in a league. Read
 // here so the finish panel can offer a league to everyone who is not.
 
@@ -297,7 +302,7 @@ export function DailyDone({ game, edition, won, bucket, isArchive = false, strea
         // in, and the lib takes its claim synchronously, before its first
         // await, so the second finds it taken (leagueResults.js). Archive
         // plays never go.
-        if (LEAGUE_GAMES.includes(game)) {
+        if (LEAGUE_SEND.includes(game)) {
           import("../lib/leagueResults.js").then((m) => m.recordLeagueResult({ game, edition, bucket, won })).catch(() => {});
         }
         // Both the record and the play-hour note live behind one synchronous

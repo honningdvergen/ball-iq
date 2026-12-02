@@ -537,8 +537,14 @@ const CTA_INSET = (() => {
   try { const f = document.querySelector('.q-sticky-foot'); return f ? Math.ceil(f.getBoundingClientRect().height) + 8 : 160; }
   catch { return 160; }
 })();
-        const overshoot = el.getBoundingClientRect().bottom
-          - (window.innerHeight - CTA_INSET) + 12;
+        const box = el.getBoundingClientRect();
+        let overshoot = box.bottom - (window.innerHeight - CTA_INSET) + 12;
+        // ⚠️ NEVER PAST THE BOX'S TOP (2 Dec 2026, groundwork batch 3). A box
+        // taller than the room above the foot was scrolled until its bottom
+        // cleared the foot, so its "Why?" and first lines went off the top
+        // (measured at y -233 at 320 with large text). Then the top wins: the
+        // reader starts at the heading and scrolls on for the rest.
+        if (box.top - overshoot < 12) overshoot = box.top - 12;
         if (overshoot > 0) window.scrollBy({ top: overshoot, behavior: 'auto' });
       } catch { /* older WebViews */ }
     });

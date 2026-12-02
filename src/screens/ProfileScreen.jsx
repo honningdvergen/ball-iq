@@ -1008,13 +1008,14 @@ function FriendProfileScreenImpl({ friendId, onBack, onChallenge, onToast }) {
             edge so it doesn't disturb the centered title layout. */}
         <button
           type="button"
+          className="hit44"
           onClick={() => setMenuOpen(true)}
           aria-label={t("pf.more", { name: username })}
           style={{
             position:"absolute", right:12, top:"50%", transform:"translateY(-50%)",
             width:36, height:36, borderRadius:10,
             background:"transparent", border:"1px solid var(--border)",
-            color:"var(--t1)", fontSize:20, lineHeight:1, cursor:"pointer",
+            color:"var(--t1)", fontSize:20, fontFamily:"inherit", lineHeight:1, cursor:"pointer",
             display:"flex", alignItems:"center", justifyContent:"center",
             WebkitTapHighlightColor:"transparent",
           }}
@@ -1534,6 +1535,17 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
   const toast = onToast || ((m) => { try { window.dispatchEvent(new CustomEvent('biq:show-toast', { detail: String(m) })); } catch {} });
   const t = useT();
   const { user, profile: authProfile, isGuest, isAnonUser, uploadAvatar, exitGuestMode, openAuthPrompt } = useAuth();
+  // The mates seat reads navigator.onLine as it draws, and going offline or
+  // back online draws nothing by itself: a load that failed online kept "Could
+  // not load" on a flight (found 2 Dec 2026). Draw again when either happens.
+  // A reducer, not useState: the golden test addresses this component's
+  // useState calls by their order (i18n-screens.scenarios.js).
+  const [, redraw] = React.useReducer((n) => n + 1, 0);
+  useEffect(() => {
+    window.addEventListener("online", redraw);
+    window.addEventListener("offline", redraw);
+    return () => { window.removeEventListener("online", redraw); window.removeEventListener("offline", redraw); };
+  }, []);
   // ── A PLAYER WHO IS NOT SIGNED IN (25 Nov 2026) ────────────────────────────
   // Alex, in the simulator as a guest: "the sign in or profile tab has to make
   // a btter impression for first timers by the way, the green profile default
@@ -2302,7 +2314,7 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 14 }}>
                 <span style={{ fontSize: 10, fontWeight: 900, letterSpacing: 2, color: pal.accent, border: `1px solid ${pal.accent}66`, borderRadius: 999, padding: "3px 9px" }}>{t("pf.EXAMPLE")}</span>
                 <button type="button" onClick={dismissSample} aria-label={t("pf.close")}
-                        style={{ width: 44, height: 44, margin: "-6px -8px -6px 0", borderRadius: 999, border: "none", background: "rgba(255,255,255,0.10)", color: pal.text, fontSize: 16, fontWeight: 800, cursor: "pointer", lineHeight: 1, display: "inline-flex", alignItems: "center", justifyContent: "center" }}>&#10005;</button>
+                        style={{ width: 44, height: 44, margin: "-6px -8px -6px 0", borderRadius: 999, border: "none", background: "rgba(255,255,255,0.10)", color: pal.text, fontSize: 16, fontWeight: 800, fontFamily: "inherit", cursor: "pointer", lineHeight: 1, display: "inline-flex", alignItems: "center", justifyContent: "center" }}>&#10005;</button>
               </div>
               <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
                 <div style={{ flex: 1, minWidth: 0 }}>
@@ -2376,8 +2388,8 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
                   ) : editingName ? (
                     <span className="gp-name-edit">
                       <input className="profile-name-input" value={nameDraft} onChange={e => setNameDraft(e.target.value.slice(0, 24))} onKeyDown={e => { if (e.key === "Enter") saveName(); else if (e.key === "Escape") setEditingName(false); }} onBlur={() => saveName(true)} placeholder={t("pf.yourName")} autoFocus aria-label={t("pf.displayName")} />
-                      <button type="button" className="gp-name-ok" onMouseDown={e => e.preventDefault()} onClick={() => saveName()} aria-label={t("pf.saveName")}><Check size={18} strokeWidth={3} aria-hidden="true" /></button>
-                      <button type="button" className="gp-name-no" onMouseDown={e => e.preventDefault()} onClick={() => setEditingName(false)} aria-label={t("pf.cancelName")}><X size={17} strokeWidth={2.6} aria-hidden="true" /></button>
+                      <button type="button" className="gp-name-ok hit44" onMouseDown={e => e.preventDefault()} onClick={() => saveName()} aria-label={t("pf.saveName")}><Check size={18} strokeWidth={3} aria-hidden="true" /></button>
+                      <button type="button" className="gp-name-no hit44" onMouseDown={e => e.preventDefault()} onClick={() => setEditingName(false)} aria-label={t("pf.cancelName")}><X size={17} strokeWidth={2.6} aria-hidden="true" /></button>
                     </span>
                   ) : (
                     <button type="button" className="gp-name" onClick={startNameEdit} aria-label={t(showNameCTA ? "pf.setName" : "pf.editName")}>
@@ -2430,8 +2442,8 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
         ) : editingName ? (
           <span className="gp-name-edit">
             <input className="profile-name-input" value={nameDraft} onChange={e => setNameDraft(e.target.value.slice(0, 24))} onKeyDown={e => { if (e.key === "Enter") saveName(); else if (e.key === "Escape") setEditingName(false); }} onBlur={() => saveName(true)} placeholder={t("pf.yourName")} autoFocus aria-label={t("pf.displayName")} />
-            <button type="button" className="gp-name-ok" onMouseDown={e => e.preventDefault()} onClick={() => saveName()} aria-label={t("pf.saveName")}><Check size={18} strokeWidth={3} aria-hidden="true" /></button>
-            <button type="button" className="gp-name-no" onMouseDown={e => e.preventDefault()} onClick={() => setEditingName(false)} aria-label={t("pf.cancelName")}><X size={17} strokeWidth={2.6} aria-hidden="true" /></button>
+            <button type="button" className="gp-name-ok hit44" onMouseDown={e => e.preventDefault()} onClick={() => saveName()} aria-label={t("pf.saveName")}><Check size={18} strokeWidth={3} aria-hidden="true" /></button>
+            <button type="button" className="gp-name-no hit44" onMouseDown={e => e.preventDefault()} onClick={() => setEditingName(false)} aria-label={t("pf.cancelName")}><X size={17} strokeWidth={2.6} aria-hidden="true" /></button>
           </span>
         ) : (
           <button type="button" className="gp-name" onClick={startNameEdit} aria-label={t(showNameCTA ? "pf.setName" : "pf.editName")}>
