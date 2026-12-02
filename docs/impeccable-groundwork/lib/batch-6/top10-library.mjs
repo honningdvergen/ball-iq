@@ -3,9 +3,9 @@
 //
 // SPOILER RULE. The page's clock is 5 days back. The library itself shows
 // titles only, never a list's names. Saved progress is seeded with placeholder
-// picks ('x'), never real names, and only for lists that are not dailies. The
-// list opened from the library is a club list that is never scheduled as a
-// daily, opened at its start (nothing found yet).
+// picks ('x'), never real names, and only for club lists whose daily is
+// already past for the page. The list opened from the library is one of
+// those, opened at its start (nothing found yet).
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -15,11 +15,22 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../.
 const DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/top10Lists.json'), 'utf8'));
 const DB = 5;
 
-// Club lists that are never a daily: safe to seed and to open.
-const CLUB_ONLY = Object.values(DATA.lists).filter((l) => l.club && !DATA.log.includes(l.id));
+const META = fs.readFileSync(path.join(ROOT, 'src/data/top10Meta.js'), 'utf8');
+const ANCHOR = Number(META.match(/TOP10_ANCHOR_DAY = (\d+)/)[1]);
+// The page's Top 10 number (its clock is DB days back), as lib/top10.js counts it.
+function pageTop10Number() {
+  const [y, m, d] = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Oslo', year: 'numeric', month: '2-digit', day: '2-digit' })
+    .format(Date.now() - DB * 86400000).split('-').map(Number);
+  return Math.floor(Date.UTC(y, m - 1, d) / 86400000) - ANCHOR + 1;
+}
+const TODAY_N = pageTop10Number();
+const dayOf = (id) => { const i = DATA.log.indexOf(id); return i < 0 ? null : i + 1; };
+// Club lists whose daily is already past for the page (or never scheduled):
+// open in the library, and nothing about today's or a coming daily.
+const PAST_CLUB = Object.values(DATA.lists).filter((l) => l.club && (dayOf(l.id) === null || dayOf(l.id) < TODAY_N));
 // The club with the most such lists: the one to star, open and seed.
 const byClub = {};
-for (const l of CLUB_ONLY) (byClub[l.club] ||= []).push(l);
+for (const l of PAST_CLUB) (byClub[l.club] ||= []).push(l);
 const CLUB = Object.entries(byClub).sort((a, b) => b[1].length - a[1].length)[0][0];
 const LISTS = byClub[CLUB];
 
