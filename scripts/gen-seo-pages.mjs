@@ -5305,8 +5305,17 @@ const FOOTLE_FIT_CSS = `
     .hero{padding:14px 0 6px}
     .hero .hero-head h1{font-size:28px;line-height:1.15;margin-bottom:4px}
     .hero-lead{font-size:14.5px;line-height:1.4}
-    .fw-host .wd-grid{--wd-tile-cap:clamp(28px,calc((100dvh - 564px) / 6),64px)}
+    .fw-host .wd-grid{--wd-tile-cap:clamp(28px,calc((100dvh - 510px) / 6),64px)}
   }
+  /* Alex, 2 Dec 2026, on the game's own "Footle No. 213 / Surname of a
+     footballer" line under the page title: "this part is probably also
+     redundant considering what it says above it". On the page the h1 and lead
+     already say it. A row holding only the "?" looked unfinished, so while you
+     play the row goes: the rules open by themselves for a first-timer and
+     "How to play" sits under the game. It is back once the board is over
+     (number, today's line, the streak chip), and it stays when a friend's
+     challenge line is in it. Embedded (no page title) keeps it all. */
+  html:not(.is-framed) .fw-host .wd-header:not(.is-over):not(:has(.ch-line)){display:none}
 `;
 
 // Daily-game pages (Footle, Trail, Mystery) only, not the /games hub that also
@@ -5407,7 +5416,7 @@ const FW_TODAY_CSS = `
        tall the tiles stayed 44px and ENTER ended 61px below the screen. 497px
        is what sits around the six rows here at 700px tall or less (page
        header, title, the game's header and key-or-clue slot, the keyboard). */
-    .fw-host .wd-grid{--wd-tile-cap:clamp(28px,calc((100dvh - 497px) / 6),64px)}
+    .fw-host .wd-grid{--wd-tile-cap:clamp(28px,calc((100dvh - 443px) / 6),47px)}
     /* ⚠️ "At 812px it changes nothing" was wrong. Above 700px tall the keys are
        56px, not 46, and what sits around the six rows is about 549px: with a
        five-letter answer ENTER ended 71px below the fold at 375x812 and
@@ -5416,7 +5425,7 @@ const FW_TODAY_CSS = `
        19px the key-and-clue slot costs (games/footle.css, .wd-slot).
        2 Dec 2026: 568 had drifted, with ENTER 11px below the fold at 393x852
        in WebKit on a seven-letter day; 584 puts it 5px inside. */
-    @media (min-height:701px){.fw-host .wd-grid{--wd-tile-cap:clamp(28px,calc((100dvh - 584px) / 6),64px)}}
+    @media (min-height:701px){.fw-host .wd-grid{--wd-tile-cap:clamp(28px,calc((100dvh - 530px) / 6),47px)}}
   }
 `;
 
