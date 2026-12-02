@@ -4167,3 +4167,8 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
 .gh.is-tall .gh-sub{display:block;height:auto;line-height:16px;overflow:visible;}
 .gh.is-tall .gh-p{white-space:normal;overflow:visible;overflow-wrap:break-word;}
 @supports (text-wrap:balance){.gh.is-tall .gh-sub{text-wrap:balance;}}
+
+/* The Ball IQ card's league row, the one row that is a button (BallIqCardFace.jsx): 40 tall on the
+   signed-in card, 42 on the others. 44 to the thumb (round 3, 2 Dec 2026), unchanged to the eye. */
+.bq-pick{position:relative;}
+.bq-pick::after{content:"";position:absolute;left:0;right:0;top:50%;min-height:44px;height:100%;transform:translateY(-50%);}
