@@ -176,12 +176,18 @@ export const states = [
     await p.locator('.st-h2h').waitFor({ state: 'visible', timeout: 15000 });
     await bottom(p);
   } },
+  // The five ideas are random, so the whole play is tried again (the saved
+  // play cleared first) until they hold no recent or future daily answer.
   { ...base, state: 'send-back', run: async (p, c) => {
-    await finish(p, c.origin, { win: true, opts: { name: 'Kristoffer', tally: [1, 1] } });
-    await p.locator('.st-link', { hasText: /back/i }).click();
-    await p.locator('.st-screen').waitFor({ state: 'visible', timeout: 5000 });
-    await p.waitForTimeout(400);
-    if (!(await namesSafe(p, '.st-pick-name'))) SKIP('the ideas list held a recent or future daily answer');
+    for (let i = 0; i < 20; i++) {
+      if (i) await p.evaluate(() => { try { localStorage.removeItem('biq_stitch_play'); } catch { /* nothing */ } });
+      await finish(p, c.origin, { win: true, opts: { name: 'Kristoffer', tally: [1, 1] } });
+      await p.locator('.st-link', { hasText: /back/i }).click();
+      await p.locator('.st-screen').waitFor({ state: 'visible', timeout: 5000 });
+      await p.waitForTimeout(400);
+      if (await namesSafe(p, '.st-pick-name')) return;
+    }
+    SKIP('the ideas list held a recent or future daily answer on every try');
   } },
   // ── Broken, edge, language, size ──
   { ...base, state: 'broken', run: async (p, c) => { await p.goto(`${c.origin}/play?stitch=not-a-real-token`, { waitUntil: 'domcontentloaded' }); await p.locator('.st-screen').waitFor({ state: 'visible', timeout: 15000 }); } },

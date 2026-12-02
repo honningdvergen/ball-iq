@@ -5,8 +5,10 @@
 // month on (lib/mysteryRace.js barredDailyIds), but a daily further ahead could
 // be drawn. So every name on screen (the guesses typed here, an open dropdown,
 // the reveal at the end) is checked at run time against every daily answer
-// from 3 days ago onward (the app's own dailyAnswerNames, via stitch-up.mjs);
-// a picture that would show one is not taken. No name is written to a file.
+// from 3 days ago to 30 days on (the app's own dailyAnswerNames, via
+// stitch-up.mjs; a wider window is impossible because the schedules come round
+// again); a picture that would show one is not taken. No name is written to a
+// file.
 import { SKIP } from '../harness.mjs';
 import { lib, namesSafe } from './stitch-up.mjs';
 import { osloDay } from '../batch-2/footle.mjs';
@@ -98,12 +100,24 @@ export const states = [
   } },
   { ...base, state: 'es', lang: 'es', run: (p, c) => start(p, c.origin) },
   { ...base, state: 'large-text', textScale: 1.3, run: (p, c) => start(p, c.origin) },
-  // The pool still loading: the race's data held back, so its wait line shows.
+  // The pool still loading: the race's player pool (a JSON file Vite turns
+  // into its own chunk) held back, so its wait line shows.
   { ...base, state: 'loading', settle: 200, run: async (p, c) => {
-    await p.route(/\/data\/.*\.json/, () => new Promise(() => {}));
+    await p.route(/\/assets\/(mysteryPool|mysteryCareers)-[^/]*\.js$/, () => new Promise(() => {}));
     await openSetup(p, c.origin);
     await p.locator('.pp-row.is-tall', { hasText: /Mystery Player/ }).first().click();
     await p.locator('.pp-go').click();
-    await p.waitForTimeout(2500);
+    await p.locator('.mpr-wait').waitFor({ state: 'visible', timeout: 15000 });
+    await p.waitForTimeout(1500);
+  } },
+  // The pool fails to load: its chunk aborted, with main.jsx's one-time chunk
+  // reload already spent (as in batch 2), so the race's own error line shows.
+  { ...base, state: 'load-fail', settle: 200, run: async (p, c) => {
+    await p.addInitScript(() => { try { sessionStorage.setItem('biq_chunk_reload', String(Date.now())); } catch { /* nothing */ } });
+    await p.route(/\/assets\/(mysteryPool|mysteryCareers)-[^/]*\.js$/, (r) => r.abort());
+    await openSetup(p, c.origin);
+    await p.locator('.pp-row.is-tall', { hasText: /Mystery Player/ }).first().click();
+    await p.locator('.pp-go').click();
+    await p.waitForTimeout(3000);
   } },
 ];
