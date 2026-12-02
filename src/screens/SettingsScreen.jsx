@@ -199,7 +199,7 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
                       @privaterelay.appleid.com address — show a friendly label
                       instead of the raw relay. */}
                   {user.email && (
-                    <div className="sr-desc" style={{marginTop:2,opacity:0.7}}>
+                    <div className="sr-desc" style={{marginTop:2}}>
                       {/@privaterelay\.appleid\.com$/i.test(user.email) ? t("st.hideEmail") : user.email}
                     </div>
                   )}

@@ -569,7 +569,7 @@ function StreakRepairBanner({ repair, open, wide, kit = false }) {
   if (kit) {
     return (
       <section className="gp-list">
-        <div className="todays-seven-secondary is-still" style={{ "--mode": "#FF6B6B", "--mode-rgb": "255,107,107" }}>
+        <div className="todays-seven-secondary is-still" style={{ "--mode": "var(--wrong)", "--mode-rgb": "255,71,71" }}>
           <span className="t7s-icon" aria-hidden="true"><HeartCrack size={20} strokeWidth={2} /></span>
           <span className="t7s-body">
             <span className="t7s-title">{rich(t("hi.broke", { count: repair.fell }), { n: repair.fell })}</span>
@@ -1115,7 +1115,7 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
           the line has somewhere to send its reader. The wide window keeps its
           own gate (hasFormHistory, below). */}
       <section className="gp-list hs-streak" role="status" aria-label={t("hi.streakAria", { count: streak.unbeaten, n: streak.unbeaten, b: streak.bestUnbeaten })}>
-        <div className="todays-seven-secondary is-still" style={{ "--mode": "#FF9B5A", "--mode-rgb": "255,138,60" }}>
+        <div className="todays-seven-secondary is-still" style={{ "--mode": "#FF9B5A", "--mode-rgb": "255,155,90" }}>
           <span className="t7s-icon" aria-hidden="true"><Flame size={20} strokeWidth={2} /></span>
           <span className="t7s-body">
             <span className="t7s-title hs-num">{rich(t("hi.dayStreak", { count: streak.unbeaten }), { n: streak.unbeaten })}</span>

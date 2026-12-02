@@ -108,9 +108,10 @@
    dot. Not played: a short grey dash. Not a game that day: nothing. */
 .hs .hs-c > svg,.hs .hs-c > u,.hs .hs-c > s,.hs .hs-c > .hs-tile{align-self:center;}
 .hs .hs-c .hs-ok{color:var(--accent);}
-.hs .hs-c .hs-x{color:#FF6B6B;}
+.hs .hs-c .hs-x{color:var(--wrong);}
 .hs .hs-c u{width:4px;height:4px;border-radius:50%;background:var(--t3);text-decoration:none;}
-.hs .hs-c s{width:12px;height:2px;border-radius:1px;background:#2E3340;text-decoration:none;}
+/* The only mark for a game not played that day: #2E3340 was 1.44:1 on the card, under the 3:1 a mark needs (2 Dec 2026). */
+.hs .hs-c s{width:12px;height:2px;border-radius:1px;background:var(--t3);text-decoration:none;}
 /* A phone whose own dates are long (.is-long, DailyScreen.jsx: a Norwegian one writes
    "man. 23. nov." where English has "Mon 23 Nov"): under 390 wide such a name does not fit, and
    some days would lose their weekday and some keep it. There every older day is its date alone. */

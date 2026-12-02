@@ -1548,7 +1548,7 @@ html.is-android .tab-bar{ bottom:56px; }
 .journey-sub{font-size:11px;color:var(--t3);margin-top:2px;font-weight:500;}
 /* .journey-badge reuses the .pill tokens (tone variants map: current=green solid, next=pill--green, goal=pill--amber). */
 .journey-badge{display:inline-flex;align-items:center;font-family:var(--font);font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px;white-space:nowrap;flex-shrink:0;}
-.journey-badge.current{background:var(--accent);color:#fff;}
+.journey-badge.current{background:var(--accent);color:var(--grn-ink);} /* white on green was 2.09:1 (2 Dec 2026) */
 .journey-badge.next{background:rgba(88,204,2,0.15);color:var(--green-ink);}
 .journey-badge.goal{background:rgba(255,193,7,0.15);color:var(--gold);}
 
