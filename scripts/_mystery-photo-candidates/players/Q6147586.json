@@ -1,0 +1,355 @@
+{
+ "id": "Q6147586",
+ "name": "Jamie Vardy",
+ "era": "playing now",
+ "rank": 249,
+ "category": "Jamie Vardy",
+ "categoriesOnRecord": [
+  "Jamie Vardy"
+ ],
+ "p18": [
+  "Jamie Vardy 2018.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+  "file name: its name is about a club or a place, not him": 1,
+  "under 400 px, or very wide": 6,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 26,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jamie Vardy"
+   ],
+   "files": 51,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 51,
+ "someoneElse": [
+  [
+   "Leicester City v West Ham United April 2016 - Vardy & Ogbonna.jpeg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Albrighton, Vardy, Drinkwater & Chilwell.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Daniel Amartey and Jamie Vardy (30297726041).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Fulham vs Leicester City 24082024.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Jamie Vardy and family after victory versus Everton at the King Power Stadium. (26831224691).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jamie Vardy celebrating a victory with his family.jpeg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "LCFC players celebrate after victory vs Everton (27859481336).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Leicester City v West Ham United April 2016.jpeg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Jamie Vardy January 2017.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Nemanja Matić in 2017\")"
+  ],
+  [
+   "ENG-BEL (31).jpg",
+   "its text names another player",
+   "\"leander dendoncker\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jamie Vardy 07-04-12 (cropped).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Jamie_Vardy_07-04-12_(cropped).png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Jamie_Vardy_07-04-12_%28cropped%29.png/500px-Jamie_Vardy_07-04-12_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 776,
+    "original": false
+   },
+   "original": {
+    "w": 603,
+    "h": 936,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Jamie_Vardy_07-04-12_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mattythewhite",
+   "date": "2012-04-07",
+   "object": "Jamie Vardy 07-04-12 (cropped)",
+   "desc": "wikipedia:Jamie Vardy",
+   "cats": [
+    "Jamie Vardy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jamie Vardy"
+    ]
+   ],
+   "photoKey": "jamievardy070412",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jamie Vardy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "603 x 936: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jamie Vardy 08 sierpnia 2015 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jamie_Vardy_08_sierpnia_2015_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Jamie_Vardy_08_sierpnia_2015_%28cropped%29.jpg/500px-Jamie_Vardy_08_sierpnia_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 757,
+    "original": false
+   },
+   "original": {
+    "w": 1137,
+    "h": 1722,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Jamie_Vardy_08_sierpnia_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pioeb",
+   "date": "2015-09-10 11:44:28",
+   "object": "Jamie Vardy 08 sierpnia 2015 (cropped)",
+   "desc": "Leicester City vs Sunderland 4:2",
+   "cats": [
+    "Jamie Vardy",
+    "Leicester City v Sunderland, 8 August 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jamie Vardy"
+    ]
+   ],
+   "photoKey": "jamievardy08sierpnia2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jamie Vardy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1137 x 1722: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Jamie Vardy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jamie_Vardy.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Jamie_Vardy.jpg/500px-Jamie_Vardy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 704,
+    "original": false
+   },
+   "original": {
+    "w": 2176,
+    "h": 3064,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Jamie_Vardy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Whassuo",
+   "date": "2013-07-12 18:37:51",
+   "object": "Jamie Vardy",
+   "desc": "Pre-Season 2013 vs Leamington Spa",
+   "cats": [
+    "Jamie Vardy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jamie Vardy"
+    ]
+   ],
+   "photoKey": "jamievardy",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jamie Vardy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2176 x 3064: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Jamie Vardy 07-04-12.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Jamie_Vardy_07-04-12.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Jamie_Vardy_07-04-12.png/500px-Jamie_Vardy_07-04-12.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1196,
+    "original": false
+   },
+   "original": {
+    "w": 602,
+    "h": 1440,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Jamie_Vardy_07-04-12.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mattythewhite",
+   "date": "2012-04-07",
+   "object": "Jamie Vardy 07-04-12",
+   "desc": "wikipedia:Jamie Vardy",
+   "cats": [
+    "Jamie Vardy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jamie Vardy"
+    ]
+   ],
+   "photoKey": "jamievardy070412",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jamie Vardy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "602 x 1440: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Jamie Vardy 08 sierpnia 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jamie_Vardy_08_sierpnia_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Jamie_Vardy_08_sierpnia_2015.jpg/500px-Jamie_Vardy_08_sierpnia_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2176,
+    "h": 2176,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Jamie_Vardy_08_sierpnia_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pioeb",
+   "date": "2015-09-10 11:44:28",
+   "object": "Jamie Vardy 08 sierpnia 2015",
+   "desc": "Leicester City vs Sunderland 4:2",
+   "cats": [
+    "Jamie Vardy",
+    "Leicester City v Sunderland, 8 August 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jamie Vardy"
+    ]
+   ],
+   "photoKey": "jamievardy08sierpnia2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jamie Vardy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2176 x 2176: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Jamie Vardy 18 Ağustos 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jamie_Vardy_18_A%C4%9Fustos_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Jamie_Vardy_18_A%C4%9Fustos_2019.jpg/500px-Jamie_Vardy_18_A%C4%9Fustos_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 874,
+    "original": false
+   },
+   "original": {
+    "w": 2113,
+    "h": 3693,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Jamie_Vardy_18_A%C4%9Fustos_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-18 16:42:43",
+   "object": "Jamie Vardy 18 Ağustos 2019",
+   "desc": "Jamie Vardy 18 Ağustos 2019",
+   "cats": [
+    "Jamie Vardy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jamie Vardy"
+    ]
+   ],
+   "photoKey": "jamievardy18agustos2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jamie Vardy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2113 x 3693: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-02T20:10:40.673Z"
+}

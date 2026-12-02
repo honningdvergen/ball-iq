@@ -1,0 +1,945 @@
+{
+ "id": "Q168740",
+ "name": "Juan Mata",
+ "era": "playing now",
+ "rank": 159,
+ "category": "Juan Mata",
+ "categoriesOnRecord": [
+  "Juan Mata"
+ ],
+ "p18": [
+  "Zarya-MU (10).jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+  "file name: another player's last name": 12,
+  "file name: a joining word": 13,
+  "a scene, by its name": 5,
+  "file name: another player's whole name": 2,
+  "file name: its name is about a club or a place, not him": 9,
+  "its text names another player": 2,
+  "under 400 px, or very wide": 13,
+  "description: another player's last name": 4,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 73
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Juan Mata"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Juan Mata",
+    "Juan Mata in 2009"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Juan Mata",
+    "Juan Mata in 2010"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Juan Mata",
+    "Juan Mata in 2011"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Juan Mata",
+    "Juan Mata in 2012"
+   ],
+   "files": 33,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Juan Mata",
+    "Juan Mata in 2013"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Juan Mata",
+    "Juan Mata in 2014"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Juan Mata",
+    "Juan Mata in 2015"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Juan Mata",
+    "Juan Mata in 2016"
+   ],
+   "files": 12,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Juan Mata",
+    "Juan Mata in 2017"
+   ],
+   "files": 44,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Juan Mata",
+    "Juan Mata in 2018"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Juan Mata",
+    "Juan Mata in 2021"
+   ],
+   "files": 16,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Juan Mata",
+    "Juan Mata in 2022"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Juan Mata",
+    "Juan Mata in 2025"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 150,
+ "someoneElse": [
+  [
+   "Juan Manuel Mata García.jpg",
+   "another player's last name",
+   "garcia"
+  ],
+  [
+   "Casillas besando la Copa del Mundo de fútbol.jpg",
+   "another player's last name",
+   "casillas"
+  ],
+  [
+   "CR7-Mata-Alba.jpg",
+   "another player's last name",
+   "alba"
+  ],
+  [
+   "President Zapatero with FIFA world cup.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Juan Manuel Mata, Adrián López, and Alberto Botía, U21 in 2011.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain national under-21 football team 2011.jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Corinthians players vs Eden Hazard 2012 FIFA Club World Cup.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Didier Drogba & Fernando Torres & Juan Mata.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Fernando Torres shots 2012 FIFA Club World Cup.jpg",
+   "another player's whole name",
+   "fernando torres"
+  ],
+  [
+   "Juan Mata & Jerome Boateng.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Juan Mata Manuel Neuer penalty kick Champions League Final 2012.jpg",
+   "another player's whole name",
+   "manuel neuer"
+  ],
+  [
+   "Juan Mata vs CF Monterrey, 2012 FIFA WOrld Cup.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Mata and Torres goal celebration Euro 2012 final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Paulo Andre vs Fernando Torres 2012.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ribery Mata Boateng.jpg",
+   "another player's last name",
+   "ribery"
+  ],
+  [
+   "Torres with ball Arsenal v Chelsea 04.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Wojciech Szczesny & Juan Mata (6954500822).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Wojciech Szczesny & Juan Mata.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Chelsea Football Club, Stamford Bridge (Ank kumar) 24.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Juan Mata Chelsea vs AS-Roma 10AUG2013.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Juan Mata, Chelsea vs Swansea, January 2013.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Mata, Ibrahimovic, Mkhitaryan 144841.jpg",
+   "another player's last name",
+   "ibrahimovic"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (06).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (07).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (23).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (29).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (02).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (03).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (27).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v BSC Young Boys, 8 December 2021 (33).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (05).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (08).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (20).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (22).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Juan Mata Melbourne Victory Signing Press Conference (cropped).png",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Juan Mata Melbourne Victory Signing Press Conference.png",
+   "another player's last name",
+   "press"
+  ]
+ ],
+ "doubts": [
+  [
+   "Juan Mata - Na reforma del Estatutu, yo doi la cara pola oficialidá.jpg",
+   "its text names another player",
+   "\"david villa\""
+  ],
+  [
+   "Parque Juan Mata.JPG",
+   "description: another player's last name",
+   "oviedo"
+  ],
+  [
+   "Juan Mata 2012 FIFA Club World Cup.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Fábio Santos Romeu\")"
+  ],
+  [
+   "Juan Mata, July 2021 (cropped).jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Juan Mata, July 2021.jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Juan Mata 2022.jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Chelsea FC 2012 Club World Cup Final starting XI.jpg",
+   "its text names another player",
+   "\"victor moses\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "JuanMata (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JuanMata_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/JuanMata_%28cropped%29.jpg/500px-JuanMata_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 652,
+    "original": false
+   },
+   "original": {
+    "w": 1099,
+    "h": 1432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/JuanMata_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kevins79",
+   "date": "2011-08-27",
+   "object": "JuanMata (cropped)",
+   "desc": "Juan Mata",
+   "cats": [
+    "Juan Mata in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Juan Mata",
+     "Juan Mata in 2011"
+    ]
+   ],
+   "photoKey": "juanmata",
+   "photoNumber": null,
+   "passed": [
+    "in \"Juan Mata > Juan Mata in 2011\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1099 x 1432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Juan Mata 20151228.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juan_Mata_20151228.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Juan_Mata_20151228.jpg/500px-Juan_Mata_20151228.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2740,
+    "h": 2740,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Juan_Mata_20151228.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2015-12-28 18:14",
+   "object": "Juan Mata 20151228",
+   "desc": "Man Utd 0 Chelsea 0",
+   "cats": [
+    "Juan Mata in 2015",
+    "Manchester United v Chelsea, 28 December 2015"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Juan Mata",
+     "Juan Mata in 2015"
+    ]
+   ],
+   "photoKey": "juanmata20151228",
+   "photoNumber": null,
+   "passed": [
+    "in \"Juan Mata > Juan Mata in 2015\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15, agreeing with its subcategory's year",
+    "2740 x 2740: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "JuanMata cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JuanMata_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/JuanMata_cropped.jpg/500px-JuanMata_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 688,
+    "original": false
+   },
+   "original": {
+    "w": 917,
+    "h": 1262,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/JuanMata_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "JuanMata.jpg : Kevins79 derivative work: Py21",
+   "date": "2011-08-27",
+   "object": "JuanMata cropped",
+   "desc": "Juan Mata before Chelsea vs. Norwich game",
+   "cats": [
+    "Juan Mata in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Juan Mata",
+     "Juan Mata in 2011"
+    ]
+   ],
+   "photoKey": "juanmata",
+   "photoNumber": null,
+   "passed": [
+    "in \"Juan Mata > Juan Mata in 2011\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "917 x 1262: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Juan Mata 271801a.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juan_Mata_271801a.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Juan_Mata_271801a.jpg/500px-Juan_Mata_271801a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 534,
+    "original": false
+   },
+   "original": {
+    "w": 1405,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Juan_Mata_271801a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Harald Bischoff",
+   "date": "2012-05-21",
+   "object": "Juan Mata 271801a",
+   "desc": "Juan Mata, 2012",
+   "cats": [
+    "Juan Mata in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Juan Mata",
+     "Juan Mata in 2012"
+    ]
+   ],
+   "photoKey": "juanmata271801a",
+   "photoNumber": null,
+   "passed": [
+    "in \"Juan Mata > Juan Mata in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "1405 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Juan Mata – Chelsea.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juan_Mata_%E2%80%93_Chelsea.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Juan_Mata_%E2%80%93_Chelsea.jpg/500px-Juan_Mata_%E2%80%93_Chelsea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 783,
+    "original": false
+   },
+   "original": {
+    "w": 1223,
+    "h": 1916,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Juan_Mata_%E2%80%93_Chelsea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2012-04-21 14:20:57",
+   "object": "Juan Mata – Chelsea",
+   "desc": "Juan Mata playing for Chelsea against Arsenal (cropped from the original image .)",
+   "cats": [
+    "Arsenal v Chelsea, 21 April 2012",
+    "Juan Mata in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Juan Mata",
+     "Juan Mata in 2012"
+    ]
+   ],
+   "photoKey": "juanmatachelsea",
+   "photoNumber": null,
+   "passed": [
+    "in \"Juan Mata > Juan Mata in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "1223 x 1916: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Juan Mata 271801.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Juan_Mata_271801.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Juan_Mata_271801.JPG/500px-Juan_Mata_271801.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3072,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Juan_Mata_271801.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Harald Bischoff",
+   "date": "2012-05-21",
+   "object": "Juan Mata 271801",
+   "desc": "Juan Mata, 2012",
+   "cats": [
+    "Juan Mata in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Juan Mata",
+     "Juan Mata in 2012"
+    ]
+   ],
+   "photoKey": "juanmata271801",
+   "photoNumber": null,
+   "passed": [
+    "in \"Juan Mata > Juan Mata in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "3072 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "JuanMata.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JuanMata.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/JuanMata.jpg/500px-JuanMata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4320,
+    "h": 3240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/JuanMata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kevins79",
+   "date": "2011-08-27",
+   "object": "JuanMata",
+   "desc": "Juan Mata",
+   "cats": [
+    "Juan Mata in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Juan Mata",
+     "Juan Mata in 2011"
+    ]
+   ],
+   "photoKey": "juanmata",
+   "photoNumber": null,
+   "passed": [
+    "in \"Juan Mata > Juan Mata in 2011\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "4320 x 3240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Juan Mata takes a corner (7100597283).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juan_Mata_takes_a_corner_(7100597283).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Juan_Mata_takes_a_corner_%287100597283%29.jpg/500px-Juan_Mata_takes_a_corner_%287100597283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Juan_Mata_takes_a_corner_%287100597283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2012-04-21 14:33",
+   "object": "Juan Mata takes a corner (7100597283)",
+   "desc": "Juan Mata takes a corner",
+   "cats": [
+    "Arsenal v Chelsea, 21 April 2012",
+    "Juan Mata in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Juan Mata",
+     "Juan Mata in 2012"
+    ]
+   ],
+   "photoKey": "juanmatatakesacorner7100597283",
+   "photoNumber": "7100597283",
+   "passed": [
+    "in \"Juan Mata > Juan Mata in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Juan Matas free kick (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juan_Matas_free_kick_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Juan_Matas_free_kick_%282%29.jpg/500px-Juan_Matas_free_kick_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3819,
+    "h": 2546,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Juan_Matas_free_kick_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2013-10-29 22:27",
+   "object": "Juan Matas free kick (2)",
+   "desc": "Juan Mata's free kick",
+   "cats": [
+    "Arsenal v Chelsea, 29 October 2013",
+    "Juan Mata in 2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Juan Mata",
+     "Juan Mata in 2013"
+    ]
+   ],
+   "photoKey": "juanmatasfreekick2",
+   "photoNumber": null,
+   "passed": [
+    "in \"Juan Mata > Juan Mata in 2013\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "3819 x 2546: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Juan Matas free kick.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juan_Matas_free_kick.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Juan_Matas_free_kick.jpg/500px-Juan_Matas_free_kick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Juan_Matas_free_kick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2013-10-29 22:27",
+   "object": "Juan Matas free kick",
+   "desc": "Juan Mata's free kick",
+   "cats": [
+    "Arsenal v Chelsea, 29 October 2013",
+    "Juan Mata in 2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Juan Mata",
+     "Juan Mata in 2013"
+    ]
+   ],
+   "photoKey": "juanmatasfreekick",
+   "photoNumber": null,
+   "passed": [
+    "in \"Juan Mata > Juan Mata in 2013\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Juan Mata tirando penalty.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juan_Mata_tirando_penalty.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Juan_Mata_tirando_penalty.jpg/500px-Juan_Mata_tirando_penalty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 401,
+    "original": false
+   },
+   "original": {
+    "w": 595,
+    "h": 477,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Juan_Mata_tirando_penalty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Elquemegustaerestuu",
+   "date": "2010",
+   "object": "Juan Mata tirando penalty",
+   "desc": "Fotografía de Juan Mata tirando un penalty",
+   "cats": [
+    "Juan Mata in 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Juan Mata",
+     "Juan Mata in 2010"
+    ]
+   ],
+   "photoKey": "juanmatatirandopenalty",
+   "photoNumber": null,
+   "passed": [
+    "in \"Juan Mata > Juan Mata in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "595 x 477: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Juan Mata of Common Goal at 2026 Web Summit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juan_Mata_of_Common_Goal_at_2026_Web_Summit.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Juan_Mata_of_Common_Goal_at_2026_Web_Summit.jpg/500px-Juan_Mata_of_Common_Goal_at_2026_Web_Summit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4672,
+    "h": 7008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Juan_Mata_of_Common_Goal_at_2026_Web_Summit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Runawaymo",
+   "date": "2026-11-12 11:22:13",
+   "object": "Juan Mata of Common Goal at 2026 Web Summit",
+   "desc": "Juan Mata , co-founder at Common Goal at 2026 Web Summit.",
+   "cats": [
+    "Juan Mata"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juan Mata"
+    ]
+   ],
+   "photoKey": "juanmataofcommongoalat2026websummit",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juan Mata\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4672 x 7008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Mata returning to Chelsea's half.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mata_returning_to_Chelsea%27s_half.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Mata_returning_to_Chelsea%27s_half.jpg/500px-Mata_returning_to_Chelsea%27s_half.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 903,
+    "original": false
+   },
+   "original": {
+    "w": 875,
+    "h": 1580,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Mata_returning_to_Chelsea%27s_half.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "[2]",
+   "date": "2012-10-06",
+   "object": "Mata returning to Chelsea's half",
+   "desc": "Mata Winning start for Juan Mata at Manchester United",
+   "cats": [
+    "Chelsea v Norwich City, 6 October 2012",
+    "Juan Mata in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Juan Mata",
+     "Juan Mata in 2012"
+    ]
+   ],
+   "photoKey": "matareturningtochelseashalf",
+   "photoNumber": null,
+   "passed": [
+    "in \"Juan Mata > Juan Mata in 2012\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "875 x 1580: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 13,
+ "at": "2026-12-02T20:06:59.432Z"
+}

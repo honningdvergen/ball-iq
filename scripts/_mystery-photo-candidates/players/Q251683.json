@@ -1,0 +1,644 @@
+{
+ "id": "Q251683",
+ "name": "Ángel Di María",
+ "era": "playing now",
+ "rank": 88,
+ "category": "Ángel Di María",
+ "categoriesOnRecord": [
+  "Ángel Di María"
+ ],
+ "p18": [
+  "NIG-ARG (5).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 31,
+  "file name: another player's last name": 4,
+  "file name: another player's whole name": 3,
+  "not a picture": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 11,
+  "his whole name is not in its name or description": 86,
+  "a scene, by its text": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ángel Di María"
+   ],
+   "files": 41,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ángel Di María",
+    "Ángel Di María by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ángel Di María",
+    "Ángel Di María by year",
+    "Ángel Di María in 2011"
+   ],
+   "files": 14,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ángel Di María",
+    "Ángel Di María by year",
+    "Ángel Di María in 2016"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ángel Di María",
+    "Ángel Di María by year",
+    "Ángel Di María in 2017"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ángel Di María",
+    "Ángel Di María by year",
+    "Ángel Di María in 2018"
+   ],
+   "files": 77,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ángel Di María",
+    "Ángel Di María by year",
+    "Ángel Di María in 2022"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 150,
+ "someoneElse": [
+  [
+   "Argentina 2-0 Perú - Copa América 2024 - Lautaro, Di María y Garnacho celebrando.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "ECUADOR VS ARGENTINA (37592415932).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Messi Podolski Di Maria 2010.jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "Ozil with the ball, Real Madrid vs AC Milan.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Ozil, di Maria and Diarra.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Paseo de los Olímpicos Rosario 2019 66.jpg",
+   "another player's last name",
+   "rosario"
+  ],
+  [
+   "Penalty A Di Maria... pues no, tarjeta amarilla (5275986008).jpg",
+   "another player's last name",
+   "amarilla"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League 10.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League 28.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League 29 (cropped).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League 29.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ángel Di María out, Nico González in - ARG v CAN - 2024-07-09.jpg",
+   "another player's whole name",
+   "nico gonzalez"
+  ],
+  [
+   "Angel di Maria (L), Raul Meireles (R), Portugal - Argentina, 9th February 2011.jpg",
+   "another player's whole name",
+   "raul meireles"
+  ],
+  [
+   "Angel Di Maria – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Angel Di Maria – Portugal vs. Argentina, 9th February 2011 (2).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Angel Di Maria – Portugal vs. Argentina, 9th February 2011 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Angel di Maria-Portugal vs. Argentina.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Angel Di María vs Michael Dawson.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Assou-ekotto tottenham-real.jpg",
+   "another player's last name",
+   "ekotto"
+  ],
+  [
+   "Chut de Cristiano Ronaldo (5353777399).jpg",
+   "another player's whole name",
+   "cristiano ronaldo"
+  ],
+  [
+   "Di Maria al corner - Real Madrd vs Real Mallorca.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fabio Coentrao (L), Angel Di Maria (R) – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Marcos Rojo (L), Nicolás Burdisso (M), Angel di Maria (R) – Portugal vs. Argentina, 9th February 2011.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25037447014).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25041214183).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25041221743).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25367118640).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25367124690).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25367124800).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25549235642).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 10.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 28.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 31.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ARG Line-up - ARG vs MEX for 2022 FIFA WC.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arg vs mex argentina despues del partido.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs mexico festejo gol 02.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs mexico gallardo vs dimaria.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ángel Di María (cropped Benfica).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%81ngel_Di_Mar%C3%ADa_(cropped_Benfica).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/%C3%81ngel_Di_Mar%C3%ADa_%28cropped_Benfica%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 444,
+    "h": 444,
+    "original": true
+   },
+   "original": {
+    "w": 444,
+    "h": 444,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/%C3%81ngel_Di_Mar%C3%ADa_%28cropped_Benfica%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "José Goulão from Lisbon, Portugal",
+   "date": "2007-09-15 22:52",
+   "object": "Ángel Di María (cropped Benfica)",
+   "desc": "Ángel Di María, 15. September 2007, Benfica vs. Naval",
+   "cats": [
+    "Matches of SL Benfica",
+    "Ángel Di María"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ángel Di María"
+    ]
+   ],
+   "photoKey": "angeldimariabenfica",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ángel Di María\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "444 x 444: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ángel Di María 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%81ngel_Di_Mar%C3%ADa_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/%C3%81ngel_Di_Mar%C3%ADa_2017.jpg/500px-%C3%81ngel_Di_Mar%C3%ADa_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 614,
+    "h": 920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/%C3%81ngel_Di_Mar%C3%ADa_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2017-11-11 21:26:42",
+   "object": "Ángel Di María 2017",
+   "desc": "Месси и Ко обыграли сборную России",
+   "cats": [
+    "Russia vs. Argentina, 11 November 2017",
+    "Ángel Di María in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ángel Di María",
+     "Ángel Di María by year",
+     "Ángel Di María in 2017"
+    ]
+   ],
+   "photoKey": "angeldimaria2017",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ángel Di María > Ángel Di María by year > Ángel Di María in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "614 x 920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ángel Di María.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%81ngel_Di_Mar%C3%ADa.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/%C3%81ngel_Di_Mar%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 448,
+    "h": 794,
+    "original": true
+   },
+   "original": {
+    "w": 448,
+    "h": 794,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/%C3%81ngel_Di_Mar%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "José Goulão from Lisbon, Portugal",
+   "date": "2007-09-15 22:52",
+   "object": "Ángel Di María",
+   "desc": "Ángel Di María, 15. September 2007, Benfica vs. Naval",
+   "cats": [
+    "Matches of SL Benfica",
+    "Ángel Di María"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ángel Di María"
+    ]
+   ],
+   "photoKey": "angeldimaria",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ángel Di María\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "448 x 794: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "MariaAngel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MariaAngel.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/MariaAngel.jpg/500px-MariaAngel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/MariaAngel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "https://www.flickr.com/photos/jansolo09/",
+   "date": "2013-04-04 16:43:21",
+   "object": "MariaAngel",
+   "desc": "Angel di Maria taking a corner",
+   "cats": [
+    "Ángel Di María"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ángel Di María"
+    ]
+   ],
+   "photoKey": "mariaangel",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ángel Di María\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "PSG-Shakhter15 (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PSG-Shakhter15_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/PSG-Shakhter15_%2810%29.jpg/500px-PSG-Shakhter15_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/PSG-Shakhter15_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2015-10-01 18:32:55",
+   "object": "PSG-Shakhter15 (10)",
+   "desc": "Ángel Di María",
+   "cats": [
+    "2015-09-30 Shakhtar Donetsk vs Paris Saint-Germain",
+    "Ángel Di María"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ángel Di María"
+    ]
+   ],
+   "photoKey": "psgshakhter1510",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ángel Di María\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "600 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "PSG-Shakhter15 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PSG-Shakhter15_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/PSG-Shakhter15_%282%29.jpg/500px-PSG-Shakhter15_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/PSG-Shakhter15_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2015-10-01 18:31:01",
+   "object": "PSG-Shakhter15 (2)",
+   "desc": "Ángel Di María",
+   "cats": [
+    "2015-09-30 Shakhtar Donetsk vs Paris Saint-Germain",
+    "Ángel Di María"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ángel Di María"
+    ]
+   ],
+   "photoKey": "psgshakhter152",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ángel Di María\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "600 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "FRA-ARG (13).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FRA-ARG_(13).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/FRA-ARG_%2813%29.jpg/500px-FRA-ARG_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 501,
+    "original": false
+   },
+   "original": {
+    "w": 943,
+    "h": 945,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/FRA-ARG_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-02 22:33:47",
+   "object": "FRA-ARG (13)",
+   "desc": "Ángel Di María",
+   "cats": [
+    "2018 FIFA World Cup Match 50, France v Argentina",
+    "Ángel Di María in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ángel Di María",
+     "Ángel Di María by year",
+     "Ángel Di María in 2018"
+    ]
+   ],
+   "photoKey": "fraarg13",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ángel Di María > Ángel Di María by year > Ángel Di María in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "943 x 945: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "2017 FRIENDLY MATCH RUSSIA v ARGENTINA - Ángel Di María.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_FRIENDLY_MATCH_RUSSIA_v_ARGENTINA_-_%C3%81ngel_Di_Mar%C3%ADa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2017_FRIENDLY_MATCH_RUSSIA_v_ARGENTINA_-_%C3%81ngel_Di_Mar%C3%ADa.jpg/500px-2017_FRIENDLY_MATCH_RUSSIA_v_ARGENTINA_-_%C3%81ngel_Di_Mar%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1106,
+    "original": false
+   },
+   "original": {
+    "w": 1208,
+    "h": 2672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/2017_FRIENDLY_MATCH_RUSSIA_v_ARGENTINA_-_%C3%81ngel_Di_Mar%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2017-11-11 17:22:50",
+   "object": "2017 FRIENDLY MATCH RUSSIA v ARGENTINA - Ángel Di María",
+   "desc": "A friendly match between Russia and Argentina in Moscow, Luzhniki stadium, on November 11, 2017.",
+   "cats": [
+    "Russia vs. Argentina, 11 November 2017",
+    "Ángel Di María in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ángel Di María",
+     "Ángel Di María by year",
+     "Ángel Di María in 2017"
+    ]
+   ],
+   "photoKey": "2017friendlymatchrussiavargentinaangeldimaria",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ángel Di María > Ángel Di María by year > Ángel Di María in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1208 x 2672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-02T20:05:51.038Z"
+}

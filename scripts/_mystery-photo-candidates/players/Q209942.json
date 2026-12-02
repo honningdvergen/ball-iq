@@ -1,0 +1,1499 @@
+{
+ "id": "Q209942",
+ "name": "Sadio Mané",
+ "era": "playing now",
+ "rank": 58,
+ "category": "Sadio Mané",
+ "categoriesOnRecord": [
+  "Sadio Mané"
+ ],
+ "p18": [
+  "Sadio Mane France v Senegal 16 June 2026-450.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 12,
+  "file name: a joining word": 150,
+  "a scene, by its name": 13,
+  "file name: another player's last name": 21,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 111,
+  "a scene, by its text": 4,
+  "also in another person's category": 9,
+  "his whole name is not in its name or description": 370,
+  "art, by its text or categories": 2,
+  "its text names another player": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sadio Mané"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sadio Mané",
+    "Sadio Mané in 2012"
+   ],
+   "files": 31,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sadio Mané",
+    "Sadio Mané in 2013"
+   ],
+   "files": 162,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sadio Mané",
+    "Sadio Mané in 2014"
+   ],
+   "files": 351,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sadio Mané",
+    "Sadio Mané in 2015"
+   ],
+   "files": 10,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sadio Mané",
+    "Sadio Mané in 2017"
+   ],
+   "files": 9,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sadio Mané",
+    "Sadio Mané in 2018"
+   ],
+   "files": 15,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sadio Mané",
+    "Sadio Mané in 2019"
+   ],
+   "files": 13,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sadio Mané",
+    "Sadio Mané in 2021"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sadio Mané",
+    "Sadio Mané in 2022"
+   ],
+   "files": 69,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sadio Mané",
+    "Sadio Mané in 2023"
+   ],
+   "files": 10,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sadio Mané",
+    "Sadio Mané in 2025"
+   ],
+   "files": 23,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sadio Mané",
+    "Sadio Mané in 2026"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 707,
+ "someoneElse": [
+  [
+   "Jonathan Sorian0-Valon Berisha.JPG",
+   "another player's whole name",
+   "valon berisha"
+  ],
+  [
+   "Kevin Kampl Sadio Mané.JPG",
+   "another player's whole name",
+   "kevin kampl"
+  ],
+  [
+   "Pape Ndiaye Souaré receives a yellow card Mexico vs Senegal @ London 2012 -15.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Sadio Mané Martin Hinteregger 38.JPG",
+   "another player's whole name",
+   "martin hinteregger"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 05.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 06.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 11.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 13.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 14.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 17.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 18.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 23.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 25.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 32.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 02.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 06.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 07.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 15.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 16.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 21.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 23.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 25.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 27.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 28.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 29.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs Wolfsberger AC 04.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs Wolfsberger AC 05.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs Wolfsberger AC 10.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FK Austria Wien vs. FC Red Bull Salzburg 20131006 (21).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FK Austria Wien vs. FC Red Bull Salzburg 20131006 (33).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FK Austria Wien vs. FC Red Bull Salzburg 20131006 (34).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FK Austria Wien vs. FC Red Bull Salzburg 20131006 (47).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FK Austria Wien vs. FC Red Bull Salzburg 20131006 (54).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Group C FC Salzburg vs. Standard Lüttich 01.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Group C FC Salzburg vs. Standard Lüttich 25.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Group C FC Salzburg vs. Standard Lüttich 47.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Group C FC Salzburg vs. Standard Lüttich 48.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Gruppe C FC Salzburg vs. Standard Lüttich 03.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Gruppe C FC Salzburg vs. Standard Lüttich 04.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Gruppe C FC Salzburg vs. Standard Lüttich 06.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Gruppe C FC Salzburg vs. Standard Lüttich 20.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Gruppe C FC Salzburg vs. Standard Lüttich 27.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (038).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (039).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (040).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (041).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (042).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (043).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (044).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (045).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (046).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (047).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (114).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (115).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (117).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (119).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (125).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (128).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (130).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (131).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (148).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (149).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (156).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (159).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs SC Wiener Neustadt 01.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs SC Wiener Neustadt 14.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs SC Wiener Neustadt 15.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs SC Wiener Neustadt 18.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs SC Wiener Neustadt 26.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs SC Wiener Neustadt 28.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs SC Wiener Neustadt 31.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs SC Wiener Neustadt 32.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs SC Wiener Neustadt 35.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Championsleague Qualifikation Play off FC Salzburg vs. Malmö FF 03.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Championsleague Qualifikation Play off FC Salzburg vs. Malmö FF 12.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Championsleague Qualifikation Play off FC Salzburg vs. Malmö FF 14.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Championsleague Qualifikation Play off FC Salzburg vs. Malmö FF 15.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Championsleague Qualifikation Play off FC Salzburg vs. Malmö FF 31.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Championsleague Qualifikation Play off FC Salzburg vs. Malmö FF 35.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs SV Grödig 02.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SV Grödig 07.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SV Grödig 08.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SV Grödig 26.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SV Grödig 47.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs. SV Grödig 05.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SV Grödig 41.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SV Grödig 43.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SV Grödig 44.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Testspiel RB Salzburg vs. Bern München 05.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Testspiel RB Salzburg vs. Bern München 10.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Testspiel RB Salzburg vs. Bern München 11.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Testspiel RB Salzburg vs. Bern München 14.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Testspiel RB Salzburg vs. Bern München 15.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Testspiel RB Salzburg vs. Bern München 27.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Testspiel RB Salzburg vs. Bern München 34.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Testspiel RB Salzburg vs. Bern München 41.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Testspiel RB Salzburg vs. Bern München 42.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Testspiel RB Salzburg vs. Bern München 45.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Testspiel RB Salzburg vs. Bern München 46.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Testspiel RB Salzburg vs. Bern München 47.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Testspiel RB Salzburg vs. Bern München 48.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 06.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 08.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 11.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 15.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 16.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 27.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 32.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 33.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 40.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 42.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 04.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 05.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 24.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 27.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 30.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 36.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 38.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 43.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 45.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 47.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs AFC Ajax Amsterdam 01.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs AFC Ajax Amsterdam 02.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 09.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 17.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 18.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 19.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 22.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 38.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 40.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 41.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 43.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 44.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 48.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (09).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (10).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (11).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Klopp and Mane (34665528302).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spartak Moscow VS. Liverpool (4).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Spartak Moscow VS. Liverpool (9).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Manchester United v Liverpool, 10 March 2018 (11).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Liverpool vs. Chelsea, 14 August 2019 07.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, 14 August 2019 45.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 09.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 18.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 26.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 29.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Cafouillage entre sénégalais et guinéens.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Célébrations CAN 2021 au Cameroun, Aliou Cissé.jpg",
+   "another player's whole name",
+   "aliou cisse"
+  ],
+  [
+   "Phase de match entre la Guinee Equatoriale et le Senegal.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Phase de match entre le Senegal et la Guinee Equatoriale.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Cristiano Ronaldo in a match against Al-Raed.jpg",
+   "another player's whole name",
+   "cristiano ronaldo"
+  ],
+  [
+   "Cristiano Ronaldo with Al Nassr, 19 September 2023 - 51.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Cristiano Ronaldo with Al Nassr, 19 September 2023 - 55.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Cristiano Ronaldo with Al Nassr, 19 September 2023 - 69.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Esteghlal 0 - 0 Al Nassr, round of 16 of the AFC Elite League, Azadi Stadium, 3 March 2025 0.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal 0 - 0 Al Nassr, round of 16 of the AFC Elite League, Azadi Stadium, 3 March 2025 17.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal 0 - 0 Al Nassr, round of 16 of the AFC Elite League, Azadi Stadium, 3 March 2025 19.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal 0 - 0 Al Nassr, round of 16 of the AFC Elite League, Azadi Stadium, 3 March 2025 21.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 60.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 62.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 29.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 36.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 39.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 40.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 47.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 48.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 49.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 50.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 52.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 54.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 62.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 65.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025, Sadio Mané (cropped).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025, Sadio Mané.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "El Hadji Malick Diouf France v Senegal 16 June 2026-429.jpg",
+   "another player's whole name",
+   "el hadji malick diouf"
+  ],
+  [
+   "Ousmane Dembele Sadio Mane France v Senegal 16 June 2026-379.jpg",
+   "another player's whole name",
+   "ousmane dembele"
+  ],
+  [
+   "Ousmane Dembele Sadio Mane France v Senegal 16 June 2026-380.jpg",
+   "another player's whole name",
+   "ousmane dembele"
+  ],
+  [
+   "Sadio Mane Dayot Upamecano France v Senegal 16 June 2026-322.jpg",
+   "another player's whole name",
+   "dayot upamecano"
+  ],
+  [
+   "Sadio Mane Dayot Upamecano France v Senegal 16 June 2026-432.jpg",
+   "another player's whole name",
+   "dayot upamecano"
+  ],
+  [
+   "Sadio Mane Jules Kounde France v Senegal 16 June 2026-355.jpg",
+   "another player's whole name",
+   "jules kounde"
+  ],
+  [
+   "Sadio Mane Jules Kounde France v Senegal 16 June 2026-382.jpg",
+   "another player's whole name",
+   "jules kounde"
+  ]
+ ],
+ "doubts": [
+  [
+   "Sadio Mané.jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Dribble de Sadio Mane.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Aliou Cissé\")"
+  ],
+  [
+   "Sadio Mané médaillé CAN 2021.jpg",
+   "description: another player's last name",
+   "joseph"
+  ],
+  [
+   "Sadio Mane France v Senegal 16 June 2026-329.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Dayot Upamecano in 2026\")"
+  ],
+  [
+   "Sadio Mané68.JPG",
+   "also in another person's category",
+   "also in a category of another player (\"Roger Schmidt in 2012\")"
+  ],
+  [
+   "Liver-SM 2017 (11 cropped).jpg",
+   "its text names another player",
+   "\"roman zobnin\""
+  ],
+  [
+   "Liver-SM 2017 (11).jpg",
+   "its text names another player",
+   "\"roman zobnin\""
+  ],
+  [
+   "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3208 by Stepro-2.jpg",
+   "its text names another player",
+   "\"willi orban\""
+  ],
+  [
+   "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3208 by Stepro.jpg",
+   "its text names another player",
+   "\"willi orban\""
+  ],
+  [
+   "Contrôle de ballon.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Nampalys Mendy\")"
+  ],
+  [
+   "Contrôle de Mane Sadio.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Aliou Cissé\")"
+  ],
+  [
+   "Débordement de joueur.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Nampalys Mendy\")"
+  ],
+  [
+   "Finales CAN 2021 (50).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Pape Abou Cissé\")"
+  ],
+  [
+   "Finales CAN 2021 (71).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Keita Baldé\")"
+  ],
+  [
+   "Finales CAN 2021 (72).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Keita Baldé\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sadio Mane.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Sadio_Mane.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Sadio_Mane.JPG/500px-Sadio_Mane.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 772,
+    "original": false
+   },
+   "original": {
+    "w": 1114,
+    "h": 1719,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Sadio_Mane.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Werner100359",
+   "date": "2012-09-30 16:23:02",
+   "object": "Sadio Mane",
+   "desc": "midfielder RB salzburg",
+   "cats": [
+    "Christoph Kröpfl in 2012",
+    "RBS-SK Sturm 30.9.2012",
+    "Sadio Mané in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Sadio Mané",
+     "Sadio Mané in 2012"
+    ]
+   ],
+   "photoKey": "sadiomane",
+   "photoNumber": null,
+   "passed": [
+    "in \"Sadio Mané > Sadio Mané in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "1114 x 1719: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Sadio Mane (34665518422).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sadio_Mane_(34665518422).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sadio_Mane_%2834665518422%29.jpg/500px-Sadio_Mane_%2834665518422%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 853,
+    "original": false
+   },
+   "original": {
+    "w": 731,
+    "h": 1247,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Sadio_Mane_%2834665518422%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Ruaraidh Gillies",
+   "date": "2017-05-21 16:10",
+   "object": "Sadio Mane (34665518422)",
+   "desc": "Sadio Mane",
+   "cats": [
+    "Liverpool v Middlesbrough, 21 May 2017",
+    "Sadio Mané in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Sadio Mané",
+     "Sadio Mané in 2017"
+    ]
+   ],
+   "photoKey": "sadiomane34665518422",
+   "photoNumber": "34665518422",
+   "passed": [
+    "in \"Sadio Mané > Sadio Mané in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "731 x 1247: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Sadio Mane France v Senegal 16 June 2026-451.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sadio_Mane_France_v_Senegal_16_June_2026-451.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Sadio_Mane_France_v_Senegal_16_June_2026-451.jpg/500px-Sadio_Mane_France_v_Senegal_16_June_2026-451.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Sadio_Mane_France_v_Senegal_16_June_2026-451.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 16:36:47",
+   "object": "Sadio Mane France v Senegal 16 June 2026-451",
+   "desc": "Sadio Mane during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Sadio Mané in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Sadio Mané",
+     "Sadio Mané in 2026"
+    ]
+   ],
+   "photoKey": "sadiomanefrancevsenegal16june2026451",
+   "photoNumber": null,
+   "passed": [
+    "in \"Sadio Mané > Sadio Mané in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Sadio Mane N*10 du Senegal (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sadio_Mane_N*10_du_Senegal_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Sadio_Mane_N%2A10_du_Senegal_%28cropped%29.jpg/500px-Sadio_Mane_N%2A10_du_Senegal_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 653,
+    "original": false
+   },
+   "original": {
+    "w": 2390,
+    "h": 3122,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Sadio_Mane_N%2A10_du_Senegal_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-30 19:55:34",
+   "object": "Sadio Mane N*10 du Senegal (cropped)",
+   "desc": "Sadio Mane N*10 du Senegal",
+   "cats": [
+    "Sadio Mané in 2022",
+    "Senegal vs. Equatorial Guinea, 30 January 2022"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Sadio Mané",
+     "Sadio Mané in 2022"
+    ]
+   ],
+   "photoKey": "sadiomanen10dusenegal",
+   "photoNumber": null,
+   "passed": [
+    "in \"Sadio Mané > Sadio Mané in 2022\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "2390 x 3122: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Joueur du Senegal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joueur_du_Senegal.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Joueur_du_Senegal.jpg/500px-Joueur_du_Senegal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Joueur_du_Senegal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-02-02 20:53:13",
+   "object": "Joueur du Senegal",
+   "desc": "Sadio Mane entre sur l'air de jeu",
+   "cats": [
+    "Burkina Faso vs Senegal, 2 February 2022",
+    "Sadio Mané in 2022"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Sadio Mané",
+     "Sadio Mané in 2022"
+    ]
+   ],
+   "photoKey": "joueurdusenegal",
+   "photoNumber": null,
+   "passed": [
+    "in \"Sadio Mané > Sadio Mané in 2022\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "3000 x 4500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Sadio Mane N*10 du Senegal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sadio_Mane_N*10_du_Senegal.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sadio_Mane_N%2A10_du_Senegal.jpg/500px-Sadio_Mane_N%2A10_du_Senegal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Sadio_Mane_N%2A10_du_Senegal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-30 19:55:34",
+   "object": "Sadio Mane N*10 du Senegal",
+   "desc": "Sadio Mane N*10 du Senegal",
+   "cats": [
+    "Sadio Mané in 2022",
+    "Senegal vs. Equatorial Guinea, 30 January 2022"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Sadio Mané",
+     "Sadio Mané in 2022"
+    ]
+   ],
+   "photoKey": "sadiomanen10dusenegal",
+   "photoNumber": null,
+   "passed": [
+    "in \"Sadio Mané > Sadio Mané in 2022\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "3000 x 4500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Avancée de Mane.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Avanc%C3%A9e_de_Mane.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Avanc%C3%A9e_de_Mane.jpg/500px-Avanc%C3%A9e_de_Mane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4500,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Avanc%C3%A9e_de_Mane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-30 20:09:51",
+   "object": "Avancée de Mane",
+   "desc": "Sadio Mane déborde un joueur guinéen",
+   "cats": [
+    "José Machín",
+    "Sadio Mané in 2022",
+    "Senegal vs. Equatorial Guinea, 30 January 2022"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Sadio Mané",
+     "Sadio Mané in 2022"
+    ]
+   ],
+   "photoKey": "avanceedemane",
+   "photoNumber": null,
+   "passed": [
+    "in \"Sadio Mané > Sadio Mané in 2022\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "4500 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Sadio Mané - Persepolis F.C. v Al Nassr FC, 19 September 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sadio_Man%C3%A9_-_Persepolis_F.C._v_Al_Nassr_FC,_19_September_2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Sadio_Man%C3%A9_-_Persepolis_F.C._v_Al_Nassr_FC%2C_19_September_2023.jpg/500px-Sadio_Man%C3%A9_-_Persepolis_F.C._v_Al_Nassr_FC%2C_19_September_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 683,
+    "original": false
+   },
+   "original": {
+    "w": 584,
+    "h": 798,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Sadio_Man%C3%A9_-_Persepolis_F.C._v_Al_Nassr_FC%2C_19_September_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Mehrdad Esfahani/SNN",
+   "date": "Taken on 19 September 2023",
+   "object": "Sadio Mané - Persepolis F.C. v Al Nassr FC, 19 September 2023",
+   "desc": "Sadio Mané - Persepolis F.C. v Al Nassr FC, 19 September 2023",
+   "cats": [
+    "Persepolis F.C. v Al Nassr FC, 19 September 2023",
+    "Sadio Mané in 2023"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Sadio Mané",
+     "Sadio Mané in 2023"
+    ]
+   ],
+   "photoKey": "sadiomanepersepolisfcvalnassrfc19september2023",
+   "photoNumber": null,
+   "passed": [
+    "in \"Sadio Mané > Sadio Mané in 2023\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15, agreeing with its subcategory's year",
+    "584 x 798: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-02T20:03:27.607Z"
+}

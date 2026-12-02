@@ -1,0 +1,707 @@
+{
+ "id": "Q152377",
+ "name": "Marco Reus",
+ "era": "playing now",
+ "rank": 125,
+ "category": "Marco Reus",
+ "categoriesOnRecord": [
+  "Marco Reus"
+ ],
+ "p18": [
+  "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–126.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "a scene, by its name": 6,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 7,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marco Reus"
+   ],
+   "files": 42,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 42,
+ "someoneElse": [
+  [
+   "FIFA WC-qualification 2014 - Austria vs. Germany 2012-09-11 (03).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Alessandro Schöpf scoring 850 1182.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Marco Reus 850 0626.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 04.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 05.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FIFA WC-qualification 2014 - Austria vs. Germany 2012-09-11 - Marco Reus 01.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Gdansk PGE Arena GER-GRE Euro 2012 08 Reus.jpg",
+   "another player's last name",
+   "arena"
+  ],
+  [
+   "South Korea vs Germany 2018 World Cup 30.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1529 by Stepro.jpg",
+   "its text names another player",
+   "\"tyler adams\""
+  ],
+  [
+   "Gdansk MOSiR GER trening 16.jpg",
+   "its text names another player",
+   "\"philipp lahm\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2019-06-11 Marco Reus (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-06-11_Marco_Reus_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2019-06-11_Marco_Reus_%28cropped%29.jpg/500px-2019-06-11_Marco_Reus_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 650,
+    "original": false
+   },
+   "original": {
+    "w": 2165,
+    "h": 2814,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/2019-06-11_Marco_Reus_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-06-11",
+   "object": "2019-06-11 Marco Reus (cropped)",
+   "desc": "UEFA Euro 2020 qualifier Germany-Estonia",
+   "cats": [
+    "Marco Reus",
+    "UEFA Euro 2020 qualifier Germany-Estonia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Reus"
+    ]
+   ],
+   "photoKey": "20190611marcoreus",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marco Reus\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2165 x 2814: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Marco Reus (16204330530) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Reus_(16204330530)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Marco_Reus_%2816204330530%29_%28cropped%29.jpg/500px-Marco_Reus_%2816204330530%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 844,
+    "original": false
+   },
+   "original": {
+    "w": 1471,
+    "h": 2484,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Marco_Reus_%2816204330530%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tim Reckmann from Hamm, Deutschland",
+   "date": "2015-01-24 16:08",
+   "object": "Marco Reus (16204330530) (cropped)",
+   "desc": "Dieses Bild von Tim Reckmann kann frei unter der angegebenen Creative Commons Lizenz genutzt werden. Viele Tausend weitere Fotos findest Du auch auf a href=\" http://www.ccnull.de \" rel=\"noreferrer nofollow\" www.ccnull.de /a . Darüber hinausgehende Lizenzen (z.B. Nutzung ohne Kennzeichnung oder Social Media Nutzung) werden exklusiv auf a href=\" http://www.a59.de \" rel=\"noreferrer nofollow\" www.a59.de /a angeboten.",
+   "cats": [
+    "Marco Reus",
+    "Photographs by Tim Reckmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Reus"
+    ]
+   ],
+   "photoKey": "marcoreus16204330530",
+   "photoNumber": "16204330530",
+   "passed": [
+    "in his own category \"Marco Reus\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1471 x 2484: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Marco Reus (16204747340).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Reus_(16204747340).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Marco_Reus_%2816204747340%29.jpg/500px-Marco_Reus_%2816204747340%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2484,
+    "h": 3727,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Marco_Reus_%2816204747340%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tim Reckmann from Hamm, Deutschland",
+   "date": "2015-01-24 17:02",
+   "object": "Marco Reus (16204747340)",
+   "desc": "Dieses Bild von Tim Reckmann kann frei unter der angegebenen Creative Commons Lizenz genutzt werden. Viele Tausend weitere Fotos findest Du auch auf a href=\" http://www.ccnull.de \" rel=\"noreferrer nofollow\" www.ccnull.de /a . Darüber hinausgehende Lizenzen (z.B. Nutzung ohne Kennzeichnung oder Social Media Nutzung) werden exklusiv auf a href=\" http://www.a59.de \" rel=\"noreferrer nofollow\" www.a59.de /a angeboten.",
+   "cats": [
+    "Marco Reus",
+    "Photographs by Tim Reckmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Reus"
+    ]
+   ],
+   "photoKey": "marcoreus16204747340",
+   "photoNumber": "16204747340",
+   "passed": [
+    "in his own category \"Marco Reus\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2484 x 3727: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Marco Reus (16205809369).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Reus_(16205809369).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Marco_Reus_%2816205809369%29.jpg/500px-Marco_Reus_%2816205809369%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2320,
+    "h": 3480,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Marco_Reus_%2816205809369%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tim Reckmann from Hamm, Deutschland",
+   "date": "2015-01-24 16:40",
+   "object": "Marco Reus (16205809369)",
+   "desc": "Dieses Bild von Tim Reckmann kann frei unter der angegebenen Creative Commons Lizenz genutzt werden. Viele Tausend weitere Fotos findest Du auch auf a href=\" http://www.ccnull.de \" rel=\"noreferrer nofollow\" www.ccnull.de /a . Darüber hinausgehende Lizenzen (z.B. Nutzung ohne Kennzeichnung oder Social Media Nutzung) werden exklusiv auf a href=\" http://www.a59.de \" rel=\"noreferrer nofollow\" www.a59.de /a angeboten.",
+   "cats": [
+    "Marco Reus",
+    "Photographs by Tim Reckmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Reus"
+    ]
+   ],
+   "photoKey": "marcoreus16205809369",
+   "photoNumber": "16205809369",
+   "passed": [
+    "in his own category \"Marco Reus\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2320 x 3480: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Marco Reus'14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Reus%2714.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Marco_Reus%2714.JPG/500px-Marco_Reus%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 776,
+    "original": false
+   },
+   "original": {
+    "w": 1454,
+    "h": 2256,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Marco_Reus%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ultraslansi",
+   "date": "2014-10-22 23:17:57",
+   "object": "Marco Reus'14",
+   "desc": "Marco Reus'14",
+   "cats": [
+    "Marco Reus"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Reus"
+    ]
+   ],
+   "photoKey": "marcoreus14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marco Reus\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1454 x 2256: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "BVBvsLeipzig MarcoReus 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BVBvsLeipzig_MarcoReus_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/BVBvsLeipzig_MarcoReus_2021.jpg/500px-BVBvsLeipzig_MarcoReus_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 580,
+    "original": false
+   },
+   "original": {
+    "w": 1892,
+    "h": 2195,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/BVBvsLeipzig_MarcoReus_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "BVBvsLeipzig MarcoReus 2021",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Marco Reus",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Marco Reus"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Reus"
+    ]
+   ],
+   "photoKey": "bvbvsleipzigmarcoreus2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marco Reus\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1892 x 2195: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Marco reusbmg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_reusbmg.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Marco_reusbmg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 420,
+    "h": 495,
+    "original": true
+   },
+   "original": {
+    "w": 420,
+    "h": 495,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Marco_reusbmg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Borusse86 at de.wikipedia",
+   "date": "2011-03-18",
+   "object": "Marco reusbmg",
+   "desc": "Marco Reus vor dem Spiel gegen Kaiserslautern",
+   "cats": [
+    "Marco Reus"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Reus"
+    ]
+   ],
+   "photoKey": "marcoreusbmg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marco Reus\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "420 x 495: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "090712-P-TS BergischGladbach-Marco Reus-0431.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:090712-P-TS_BergischGladbach-Marco_Reus-0431.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/090712-P-TS_BergischGladbach-Marco_Reus-0431.jpg/500px-090712-P-TS_BergischGladbach-Marco_Reus-0431.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/090712-P-TS_BergischGladbach-Marco_Reus-0431.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "O!af (Olaf Kozany)",
+   "date": "2009-07-12",
+   "object": "090712-P-TS BergischGladbach-Marco Reus-0431",
+   "desc": "Marco Reus - Mittelfeldspieler von Borussia Mönchengladbach",
+   "cats": [
+    "Marco Reus"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Reus"
+    ]
+   ],
+   "photoKey": "090712ptsbergischgladbachmarcoreus0431",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marco Reus\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "600 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Marco Reus 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Reus_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Marco_Reus_2014.jpg/500px-Marco_Reus_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2207,
+    "h": 3310,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Marco_Reus_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Tim Reckmann",
+   "date": "2014-08-09",
+   "object": "Marco Reus 2014",
+   "desc": "Marco Reus bei der Saisoneröffnung 2014 in Dortmund.",
+   "cats": [
+    "Marco Reus",
+    "Photographs by Tim Reckmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Reus"
+    ]
+   ],
+   "photoKey": "marcoreus2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marco Reus\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2207 x 3310: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Marco Reus (16204330530).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Reus_(16204330530).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Marco_Reus_%2816204330530%29.jpg/500px-Marco_Reus_%2816204330530%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4086,
+    "h": 2724,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Marco_Reus_%2816204330530%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tim Reckmann from Hamm, Deutschland",
+   "date": "2015-01-24 16:08",
+   "object": "Marco Reus (16204330530)",
+   "desc": "Dieses Bild von Tim Reckmann kann frei unter der angegebenen Creative Commons Lizenz genutzt werden. Viele Tausend weitere Fotos findest Du auch auf a href=\" http://www.ccnull.de \" rel=\"noreferrer nofollow\" www.ccnull.de /a . Darüber hinausgehende Lizenzen (z.B. Nutzung ohne Kennzeichnung oder Social Media Nutzung) werden exklusiv auf a href=\" https://www.a59.de \" rel=\"noreferrer nofollow\" www.a59.de /a angeboten.",
+   "cats": [
+    "Marco Reus",
+    "Photographs by Tim Reckmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Reus"
+    ]
+   ],
+   "photoKey": "marcoreus16204330530",
+   "photoNumber": "16204330530",
+   "passed": [
+    "in his own category \"Marco Reus\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4086 x 2724: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Marco Reus (16389947731).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Reus_(16389947731).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Marco_Reus_%2816389947731%29.jpg/500px-Marco_Reus_%2816389947731%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2808,
+    "h": 1872,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Marco_Reus_%2816389947731%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tim Reckmann from Hamm, Deutschland",
+   "date": "2015-01-24 15:56",
+   "object": "Marco Reus (16389947731)",
+   "desc": "Dieses Bild von Tim Reckmann kann frei unter der angegebenen Creative Commons Lizenz genutzt werden. Viele Tausend weitere Fotos findest Du auch auf a href=\" http://www.ccnull.de \" rel=\"noreferrer nofollow\" www.ccnull.de /a . Darüber hinausgehende Lizenzen (z.B. Nutzung ohne Kennzeichnung oder Social Media Nutzung) werden exklusiv auf a href=\" http://www.a59.de \" rel=\"noreferrer nofollow\" www.a59.de /a angeboten.",
+   "cats": [
+    "Marco Reus",
+    "Photographs by Tim Reckmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Reus"
+    ]
+   ],
+   "photoKey": "marcoreus16389947731",
+   "photoNumber": "16389947731",
+   "passed": [
+    "in his own category \"Marco Reus\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2808 x 1872: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Marco Reus (16390921262).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Reus_(16390921262).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Marco_Reus_%2816390921262%29.jpg/500px-Marco_Reus_%2816390921262%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4602,
+    "h": 3068,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Marco_Reus_%2816390921262%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tim Reckmann from Hamm, Deutschland",
+   "date": "2015-01-24 16:09",
+   "object": "Marco Reus (16390921262)",
+   "desc": "Dieses Bild von Tim Reckmann kann frei unter der angegebenen Creative Commons Lizenz genutzt werden. Viele Tausend weitere Fotos findest Du auch auf a href=\" http://www.ccnull.de \" rel=\"noreferrer nofollow\" www.ccnull.de /a . Darüber hinausgehende Lizenzen (z.B. Nutzung ohne Kennzeichnung oder Social Media Nutzung) werden exklusiv auf a href=\" https://www.a59.de \" rel=\"noreferrer nofollow\" www.a59.de /a angeboten.",
+   "cats": [
+    "Marco Reus",
+    "Photographs by Tim Reckmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Reus"
+    ]
+   ],
+   "photoKey": "marcoreus16390921262",
+   "photoNumber": "16390921262",
+   "passed": [
+    "in his own category \"Marco Reus\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4602 x 3068: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Marco Reus (16391226132).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Reus_(16391226132).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Marco_Reus_%2816391226132%29.jpg/500px-Marco_Reus_%2816391226132%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3732,
+    "h": 2488,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Marco_Reus_%2816391226132%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tim Reckmann from Hamm, Deutschland",
+   "date": "2015-01-24 17:05",
+   "object": "Marco Reus (16391226132)",
+   "desc": "Dieses Bild von Tim Reckmann kann frei unter der angegebenen Creative Commons Lizenz genutzt werden. Viele Tausend weitere Fotos findest Du auch auf a href=\" http://www.ccnull.de \" rel=\"noreferrer nofollow\" www.ccnull.de /a . Darüber hinausgehende Lizenzen (z.B. Nutzung ohne Kennzeichnung oder Social Media Nutzung) werden exklusiv auf a href=\" https://www.a59.de \" rel=\"noreferrer nofollow\" www.a59.de /a angeboten.",
+   "cats": [
+    "Marco Reus",
+    "Photographs by Tim Reckmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Reus"
+    ]
+   ],
+   "photoKey": "marcoreus16391226132",
+   "photoNumber": "16391226132",
+   "passed": [
+    "in his own category \"Marco Reus\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3732 x 2488: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Marco Reus 2013.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Reus_2013.jpeg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Marco_Reus_2013.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 439,
+    "h": 672,
+    "original": true
+   },
+   "original": {
+    "w": 439,
+    "h": 672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Marco_Reus_2013.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Eastfrisian",
+   "date": "2013-08-03",
+   "object": "Marco Reus 2013",
+   "desc": "Marco Reus during a match 2013 in Wilhelmshaven",
+   "cats": [
+    "Marco Reus"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Reus"
+    ]
+   ],
+   "photoKey": "marcoreus2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marco Reus\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "439 x 672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 14,
+ "at": "2026-12-02T20:05:57.084Z"
+}

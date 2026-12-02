@@ -1,0 +1,844 @@
+{
+ "id": "Q22951255",
+ "name": "Marcus Rashford",
+ "era": "playing now",
+ "rank": 80,
+ "category": "Marcus Rashford",
+ "categoriesOnRecord": [
+  "Marcus Rashford"
+ ],
+ "p18": [
+  "Marcus Rashford England v Panama 27 June 26-047.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 22,
+  "file name: its name is about a club or a place, not him": 15,
+  "file name: a joining word": 5,
+  "file name: another player's whole name": 5,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "licence or author": 1,
+  "under 400 px, or very wide": 10,
+  "art, by its text or categories": 1,
+  "description: another player's last name": 1,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 122,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marcus Rashford"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Marcus Rashford",
+    "Marcus Rashford by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Marcus Rashford",
+    "Marcus Rashford by year",
+    "Marcus Rashford in 2016"
+   ],
+   "files": 14,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Marcus Rashford",
+    "Marcus Rashford by year",
+    "Marcus Rashford in 2017"
+   ],
+   "files": 58,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Marcus Rashford",
+    "Marcus Rashford by year",
+    "Marcus Rashford in 2018"
+   ],
+   "files": 26,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Marcus Rashford",
+    "Marcus Rashford by year",
+    "Marcus Rashford in 2019"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Marcus Rashford",
+    "Marcus Rashford by year",
+    "Marcus Rashford in 2021"
+   ],
+   "files": 22,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Marcus Rashford",
+    "Marcus Rashford by year",
+    "Marcus Rashford in 2022"
+   ],
+   "files": 47,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Marcus Rashford",
+    "Marcus Rashford by year",
+    "Marcus Rashford in 2023"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Marcus Rashford",
+    "Marcus Rashford by year",
+    "Marcus Rashford in 2026"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 195,
+ "someoneElse": [
+  [
+   "Manchester United v Bournemouth, March 2017 (40).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (12).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (14).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (17).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (18).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (25).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (08).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (20).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (21).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Press Tren CSKA - MU (1).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Press Tren CSKA - MU (3).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Press Tren CSKA - MU (7).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Manchester United v Liverpool, 10 March 2018 (13).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Sevilla FC, 13 March 2018 (22).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Jesse Lingard and Jadon Sancho in training.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (27).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (32).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (34).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 15 February 2022 (35).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 15 February 2022 (37).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (17).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (32).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Southampton, 12 February 2022 (23) (Tino Livramento cropped).jpg",
+   "another player's whole name",
+   "tino livramento"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (11).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (12).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (13).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (27).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (30).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (31).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (01).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (20).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (22).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (27).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (32).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (33) (cropped).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (33).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "The Prime Minister visits St George's Park - 53248276328.jpg",
+   "another player's last name",
+   "george"
+  ],
+  [
+   "The Prime Minister visits St George's Park - 53248339219 (cropped2).jpg",
+   "another player's last name",
+   "george"
+  ],
+  [
+   "The Prime Minister visits St George's Park - 53248339219.jpg",
+   "another player's last name",
+   "george"
+  ],
+  [
+   "The Prime Minister visits St George's Park - 53248339379.jpg",
+   "another player's last name",
+   "george"
+  ],
+  [
+   "The Prime Minister visits St George's Park - 53248339464.jpg",
+   "another player's last name",
+   "george"
+  ],
+  [
+   "The Prime Minister visits St George's Park on October 10, 2023.jpg",
+   "another player's last name",
+   "george"
+  ],
+  [
+   "Amir Murillo Marcus Rashford England v Panama 27 June 26-079.jpg",
+   "another player's whole name",
+   "amir murillo"
+  ],
+  [
+   "Amir Murillo Marcus Rashford England v Panama 27 June 26-081.jpg",
+   "another player's whole name",
+   "amir murillo"
+  ],
+  [
+   "Amir Murillo Marcus Rashford England v Panama 27 June 26-137.jpg",
+   "another player's whole name",
+   "amir murillo"
+  ],
+  [
+   "Marcus Rashford Caleb Yirenkyi England v Ghana 23 June 2026-311.jpg",
+   "another player's whole name",
+   "caleb yirenkyi"
+  ],
+  [
+   "Marcus Rashford Cristian Martinez England v Panama 27 June 26-077.jpg",
+   "another player's last name",
+   "martinez"
+  ]
+ ],
+ "doubts": [
+  [
+   "Marcus Rashford September 2016 (cropped).jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Marcus Rashford in 2023.jpg",
+   "its text names another player",
+   "\"gareth southgate\""
+  ],
+  [
+   "FWC 2018 - Round of 16 - COL v ENG - Photo 108.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"David Ospina\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marcus Rashford.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Marcus_Rashford.jpg/500px-Marcus_Rashford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 598,
+    "original": false
+   },
+   "original": {
+    "w": 742,
+    "h": 888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Marcus_Rashford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Egghead06",
+   "date": "2016-05-10 19:59:59",
+   "object": "Marcus Rashford",
+   "desc": "Manchester United player, Marcus Rashford, warming up before their game against West Ham United at the Boleyn Ground, the final first class game to be played at the stadium.",
+   "cats": [
+    "Aon advertisements",
+    "Marcus Rashford in 2016",
+    "West Ham United v Manchester United, 10 May 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Marcus Rashford",
+     "Marcus Rashford by year",
+     "Marcus Rashford in 2016"
+    ]
+   ],
+   "photoKey": "marcusrashford",
+   "photoNumber": null,
+   "passed": [
+    "in \"Marcus Rashford > Marcus Rashford by year > Marcus Rashford in 2016\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "742 x 888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Marcus Rashford England v Ghana 23 June 2026-036.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Ghana_23_June_2026-036.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Marcus_Rashford_England_v_Ghana_23_June_2026-036.jpg/500px-Marcus_Rashford_England_v_Ghana_23_June_2026-036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Marcus_Rashford_England_v_Ghana_23_June_2026-036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 15:26:40",
+   "object": "Marcus Rashford England v Ghana 23 June 2026-036",
+   "desc": "Marcus Rashford during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Marcus Rashford in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Marcus Rashford",
+     "Marcus Rashford by year",
+     "Marcus Rashford in 2026"
+    ]
+   ],
+   "photoKey": "marcusrashfordenglandvghana23june2026036",
+   "photoNumber": null,
+   "passed": [
+    "in \"Marcus Rashford > Marcus Rashford by year > Marcus Rashford in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Marcus Rashford England v Ghana 23 June 2026-072.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Ghana_23_June_2026-072.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Marcus_Rashford_England_v_Ghana_23_June_2026-072.jpg/500px-Marcus_Rashford_England_v_Ghana_23_June_2026-072.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Marcus_Rashford_England_v_Ghana_23_June_2026-072.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 15:36:09",
+   "object": "Marcus Rashford England v Ghana 23 June 2026-072",
+   "desc": "Marcus Rashford during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Marcus Rashford in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Marcus Rashford",
+     "Marcus Rashford by year",
+     "Marcus Rashford in 2026"
+    ]
+   ],
+   "photoKey": "marcusrashfordenglandvghana23june2026072",
+   "photoNumber": null,
+   "passed": [
+    "in \"Marcus Rashford > Marcus Rashford by year > Marcus Rashford in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Marcus Rashford England v Panama 27 June 26-087.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Panama_27_June_26-087.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Marcus_Rashford_England_v_Panama_27_June_26-087.jpg/500px-Marcus_Rashford_England_v_Panama_27_June_26-087.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Marcus_Rashford_England_v_Panama_27_June_26-087.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 17:10:01",
+   "object": "Marcus Rashford England v Panama 27 June 26-087",
+   "desc": "Marcus Rashford during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Marcus Rashford in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Marcus Rashford",
+     "Marcus Rashford by year",
+     "Marcus Rashford in 2026"
+    ]
+   ],
+   "photoKey": "marcusrashfordenglandvpanama27june26087",
+   "photoNumber": null,
+   "passed": [
+    "in \"Marcus Rashford > Marcus Rashford by year > Marcus Rashford in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Marcus Rashford 2018-06-28 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_2018-06-28_1.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Marcus_Rashford_2018-06-28_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 414,
+    "h": 660,
+    "original": true
+   },
+   "original": {
+    "w": 414,
+    "h": 660,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Marcus_Rashford_2018-06-28_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "Taken on 28 June 2018",
+   "object": "Marcus Rashford 2018-06-28 1",
+   "desc": "Marcus Rashford playing for England against Belgium at the 2018 FIFA World Cup",
+   "cats": [
+    "2018 FIFA World Cup Match 45, England v Belgium",
+    "Marcus Rashford in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Marcus Rashford",
+     "Marcus Rashford by year",
+     "Marcus Rashford in 2018"
+    ]
+   ],
+   "photoKey": "marcusrashford201806281",
+   "photoNumber": null,
+   "passed": [
+    "in \"Marcus Rashford > Marcus Rashford by year > Marcus Rashford in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "414 x 660: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "A54i7100.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A54i7100.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/A54i7100.jpg/500px-A54i7100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/A54i7100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "Taken on 28 June 2018",
+   "object": "A54i7100",
+   "desc": "Marcus Rashford playing for England against Belgium at the 2018 FIFA World Cup",
+   "cats": [
+    "2018 FIFA World Cup Match 45, England v Belgium",
+    "Marcus Rashford in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Marcus Rashford",
+     "Marcus Rashford by year",
+     "Marcus Rashford in 2018"
+    ]
+   ],
+   "photoKey": "a54i7100",
+   "photoNumber": null,
+   "passed": [
+    "in \"Marcus Rashford > Marcus Rashford by year > Marcus Rashford in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Marcus Rashford, FWC 2018 - Round of 16 - COL v ENG - Photo 106 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford,_FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_106_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Marcus_Rashford%2C_FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_106_%28cropped%29.jpg/500px-Marcus_Rashford%2C_FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_106_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 631,
+    "original": false
+   },
+   "original": {
+    "w": 1042,
+    "h": 1316,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Marcus_Rashford%2C_FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_106_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Oleg Bkhambri (Voltmetro)",
+   "date": "2018-07-03 23:58:22",
+   "object": "Marcus Rashford, FWC 2018 - Round of 16 - COL v ENG - Photo 106 (cropped)",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England. Marcus Rashford before his penalty kick during the shoot-out",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Marcus Rashford in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Marcus Rashford",
+     "Marcus Rashford by year",
+     "Marcus Rashford in 2018"
+    ]
+   ],
+   "photoKey": "marcusrashfordfwc2018roundof16colvengphoto106",
+   "photoNumber": null,
+   "passed": [
+    "in \"Marcus Rashford > Marcus Rashford by year > Marcus Rashford in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "1042 x 1316: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 106.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_106.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_106.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-03 23:58:22",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 106",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England. Marcus Rashford before his penalty kick during the shoot-out",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Marcus Rashford in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Marcus Rashford",
+     "Marcus Rashford by year",
+     "Marcus Rashford in 2018"
+    ]
+   ],
+   "photoKey": "fwc2018roundof16colvengphoto106",
+   "photoNumber": null,
+   "passed": [
+    "in \"Marcus Rashford > Marcus Rashford by year > Marcus Rashford in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 107.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_107.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_107.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-03 23:58:23",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 107",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England. Marcus Rashford before his penalty kick during the shoot-out",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Marcus Rashford in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Marcus Rashford",
+     "Marcus Rashford by year",
+     "Marcus Rashford in 2018"
+    ]
+   ],
+   "photoKey": "fwc2018roundof16colvengphoto107",
+   "photoNumber": null,
+   "passed": [
+    "in \"Marcus Rashford > Marcus Rashford by year > Marcus Rashford in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Marcus Rashford England v Ghana 23 June 2026-073.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Ghana_23_June_2026-073.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Marcus_Rashford_England_v_Ghana_23_June_2026-073.jpg/500px-Marcus_Rashford_England_v_Ghana_23_June_2026-073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Marcus_Rashford_England_v_Ghana_23_June_2026-073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 15:36:13",
+   "object": "Marcus Rashford England v Ghana 23 June 2026-073",
+   "desc": "Marcus Rashford during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Marcus Rashford in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Marcus Rashford",
+     "Marcus Rashford by year",
+     "Marcus Rashford in 2026"
+    ]
+   ],
+   "photoKey": "marcusrashfordenglandvghana23june2026073",
+   "photoNumber": null,
+   "passed": [
+    "in \"Marcus Rashford > Marcus Rashford by year > Marcus Rashford in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-02T20:05:31.102Z"
+}

@@ -1,0 +1,579 @@
+{
+ "id": "Q482947",
+ "name": "Nani",
+ "era": "playing now",
+ "rank": 164,
+ "category": "Nani",
+ "categoriesOnRecord": [
+  "Nani"
+ ],
+ "p18": [
+  "New Zealand-Portugal Nani.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's whole name": 3,
+  "file name: another player's last name": 4,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 8,
+  "its text names another player": 4,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 14,
+  "also in another person's category": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nani"
+   ],
+   "files": 52,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 52,
+ "someoneElse": [
+  [
+   "2010-11 Manchester United vs Arsenal.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "20100131 Arsenal vs Manchester United.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentine - Portugal - Portugal et enfants.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Gilberto Silva Nani.jpg",
+   "another player's whole name",
+   "gilberto silva"
+  ],
+  [
+   "Loco-Fener (14) (Kjaer, Souza, Gonul).jpg",
+   "another player's last name",
+   "kjaer"
+  ],
+  [
+   "Loco-Fener (Josef de Souza Dias) (cropped).jpg",
+   "another player's last name",
+   "souza"
+  ],
+  [
+   "Luis Nani (5144220626).jpg",
+   "another player's last name",
+   "luis"
+  ],
+  [
+   "Lukas Podolski - Nani 20120609.jpg",
+   "another player's whole name",
+   "lukas podolski"
+  ],
+  [
+   "Nani - Philipp Lahm 20120609.jpg",
+   "another player's whole name",
+   "philipp lahm"
+  ],
+  [
+   "Nani and Pepe.png",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nani and Ronaldo.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Portugal 2-3 Denmark, Agger.jpg",
+   "another player's last name",
+   "agger"
+  ]
+ ],
+ "doubts": [
+  [
+   "Nani goal celebration.jpg",
+   "its text names another player",
+   "\"javier hernandez\""
+  ],
+  [
+   "Portugal 2-3 Denmark, Andreasen, Nani.jpg",
+   "description: another player's last name",
+   "leon"
+  ],
+  [
+   "Loco-Fener (14).jpg",
+   "its text names another player",
+   "\"robin van persie\""
+  ],
+  [
+   "Man Utd V Arsenal.jpg",
+   "its text names another player",
+   "\"cesc fabregas\""
+  ],
+  [
+   "Naniandmacheda.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Federico Macheda\")"
+  ],
+  [
+   "Players of Manchester United FC Prematch Warmup.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Carlos Tévez\")"
+  ],
+  [
+   "Shaktar - Fenerbahçe 05 August 2015 CL Q3 14.jpg",
+   "its text names another player",
+   "\"simon kjaer\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Portugal 2-3 Denmark, Nani.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portugal_2-3_Denmark,_Nani.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Portugal_2-3_Denmark%2C_Nani.jpg/500px-Portugal_2-3_Denmark%2C_Nani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1557,
+    "h": 2336,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Portugal_2-3_Denmark%2C_Nani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "José Goulão from Lisbon, Portugal",
+   "date": "2008-09-10 22:19",
+   "object": "Portugal 2-3 Denmark, Nani",
+   "desc": "Nani (7), Portugal 2-3 Denmark, Lisbon September 10 2008",
+   "cats": [
+    "Nani",
+    "Number 7 on association football kits",
+    "Portugal - Denmark, 10 September 2008"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nani"
+    ]
+   ],
+   "photoKey": "portugal23denmarknani",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nani\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1557 x 2336: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Nani.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nani.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Nani.jpg/500px-Nani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Nani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood from Trim, Ireland",
+   "date": "2008-10-21 19:47",
+   "object": "Nani",
+   "desc": "Portuguese Man Utd footballer Nani",
+   "cats": [
+    "Nani"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nani"
+    ]
+   ],
+   "photoKey": "nani",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nani\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Shaht-Fener (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shaht-Fener_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Shaht-Fener_%284%29.jpg/500px-Shaht-Fener_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 486,
+    "original": false
+   },
+   "original": {
+    "w": 617,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Shaht-Fener_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2015-08-06",
+   "object": "Shaht-Fener (4)",
+   "desc": "Nani 2015",
+   "cats": [
+    "2015-08-05 Shakhtar Donetsk vs Fenerbahçe",
+    "Nani"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nani"
+    ]
+   ],
+   "photoKey": "shahtfener4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nani\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "617 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Nani Portugal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nani_Portugal.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Nani_Portugal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 447,
+    "h": 663,
+    "original": true
+   },
+   "original": {
+    "w": 447,
+    "h": 663,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Nani_Portugal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "José Goulão",
+   "date": "2008-09-10 22:31:34",
+   "object": "Nani Portugal",
+   "desc": "Nani playing for Portugal",
+   "cats": [
+    "Nani"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nani"
+    ]
+   ],
+   "photoKey": "naniportugal",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nani\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "447 x 663: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Nani - Oct 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nani_-_Oct_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Nani_-_Oct_2010.jpg/500px-Nani_-_Oct_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Nani_-_Oct_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood from Trim, Ireland",
+   "date": "2010-10-16 15:24",
+   "object": "Nani - Oct 2010",
+   "desc": "Nani vs West Brom",
+   "cats": [
+    "Manchester United FC vs West Bromwich Albion FC, 16 October, 2010",
+    "Nani"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nani"
+    ]
+   ],
+   "photoKey": "nanioct2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nani\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Nani Fenerbahce.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nani_Fenerbahce.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Nani_Fenerbahce.jpg/500px-Nani_Fenerbahce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 601,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Nani_Fenerbahce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2015-08-05",
+   "object": "Nani Fenerbahce",
+   "desc": "Nani warming up for Fenerbahce in 2015",
+   "cats": [
+    "2015-08-05 Shakhtar Donetsk vs Fenerbahçe",
+    "Nani"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nani"
+    ]
+   ],
+   "photoKey": "nanifenerbahce",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nani\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "900 x 601: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Nani at wembley.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Nani_at_wembley.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Nani_at_wembley.JPG/500px-Nani_at_wembley.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Nani_at_wembley.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Aloba",
+   "date": "2007-08-06",
+   "object": "Nani at wembley",
+   "desc": "Manchester United vs Chelsea 1-1 (3-0 after panalties) - Community Shield at Wembley",
+   "cats": [
+    "2007 FA Community Shield",
+    "Nani"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nani"
+    ]
+   ],
+   "photoKey": "naniatwembley",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nani\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Nani in October 2008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nani_in_October_2008.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Nani_in_October_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 463,
+    "h": 695,
+    "original": true
+   },
+   "original": {
+    "w": 463,
+    "h": 695,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Nani_in_October_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood from Trim, Ireland",
+   "date": "2008-10-21 19:46",
+   "object": "Nani in October 2008",
+   "desc": "Portuguese footballer Nani",
+   "cats": [
+    "Nani"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nani"
+    ]
+   ],
+   "photoKey": "naniinoctober2008",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nani\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "463 x 695: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Shaht-Fener (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shaht-Fener_(5).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Shaht-Fener_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 429,
+    "h": 567,
+    "original": true
+   },
+   "original": {
+    "w": 429,
+    "h": 567,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Shaht-Fener_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2015-08-06",
+   "object": "Shaht-Fener (5)",
+   "desc": "Nani 2015",
+   "cats": [
+    "2015-08-05 Shakhtar Donetsk vs Fenerbahçe",
+    "Nani"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nani"
+    ]
+   ],
+   "photoKey": "shahtfener5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nani\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "429 x 567: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Photos-Nani-snapped-promoting-Dasara-in-Andheri-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Photos-Nani-snapped-promoting-Dasara-in-Andheri-1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Photos-Nani-snapped-promoting-Dasara-in-Andheri-1.jpg/500px-Photos-Nani-snapped-promoting-Dasara-in-Andheri-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 651,
+    "original": false
+   },
+   "original": {
+    "w": 585,
+    "h": 762,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Photos-Nani-snapped-promoting-Dasara-in-Andheri-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "https://www.bollywoodhungama.com/",
+   "date": "2023-03-23",
+   "object": "Photos-Nani-snapped-promoting-Dasara-in-Andheri-1",
+   "desc": "Photos-Nani-snapped-promoting-Dasara-in-Andheri-1",
+   "cats": [
+    "Nani"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nani"
+    ]
+   ],
+   "photoKey": "photosnanisnappedpromotingdasarainandheri1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nani\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "585 x 762: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-02T20:07:09.019Z"
+}
