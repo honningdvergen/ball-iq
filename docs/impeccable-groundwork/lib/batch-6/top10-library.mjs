@@ -31,8 +31,12 @@ const PAST_CLUB = Object.values(DATA.lists).filter((l) => l.club && (dayOf(l.id)
 // The club with the most such lists: the one to star, open and seed.
 const byClub = {};
 for (const l of PAST_CLUB) (byClub[l.club] ||= []).push(l);
-const CLUB = Object.entries(byClub).sort((a, b) => b[1].length - a[1].length)[0][0];
+const CLUB = Object.entries(byClub).sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]))[0][0];
+export const PICKED = CLUB;
 const LISTS = byClub[CLUB];
+// The club's name as the library prints it (the app's own index: {n, s, ...}).
+const IDX = fs.readFileSync(path.join(ROOT, 'src/marketing/clubIndex.js'), 'utf8');
+const CLUB_NAME = (IDX.match(new RegExp(`n:"([^"]+)",s:"${CLUB}"`)) || [])[1] || CLUB.replace(/-/g, ' ');
 
 // Saved progress for this phone, as lib/top10Library.js listStatus reads it
 // (biq_top10_list_<id>): one finished on 7, one begun on 3. Placeholder picks.
@@ -77,7 +81,7 @@ export const states = [
   // One club opened: its lists, played and not (seeded progress), and any coming daily locked.
   { ...base, state: 'club-open', seeds: PROGRESS, run: async (p, c) => {
     await library(p, c.origin);
-    await openGroup(p, new RegExp(CLUB.split('-')[0], 'i'));
+    await openGroup(p, new RegExp(`${CLUB_NAME.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'i'));
   } },
   // The club starred: its lists sit at the top, in their own card.
   { ...base, state: 'club-starred', seeds: { ...PROGRESS, biq_top10_club: CLUB }, run: (p, c) => library(p, c.origin) },
