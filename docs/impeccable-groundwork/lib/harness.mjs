@@ -188,8 +188,20 @@ export async function measure(page, selectors = {}) {
       const s = getComputedStyle(el);
       const clips = s.overflow !== 'visible' || s.overflowX !== 'visible' || s.textOverflow === 'ellipsis' || s.webkitLineClamp !== 'none';
       if (!clips) continue;
-      if (el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1) {
-        cut.push({ text: el.innerText.trim().slice(0, 60), cls: cls(el), box: r(el), scrollW: el.scrollWidth, scrollH: el.scrollHeight });
+      const b = el.getBoundingClientRect();
+      // Screen-reader-only text (a 1x1 clipped box) is hidden on purpose.
+      if (b.width <= 2 || b.height <= 2) continue;
+      // WebKit reports scrollWidth == clientWidth when an ellipsis cut is
+      // under one pixel, so also measure the text itself against the box.
+      let textW = 0;
+      if (s.textOverflow === 'ellipsis') {
+        const range = document.createRange();
+        range.selectNodeContents(el);
+        textW = range.getBoundingClientRect().width;
+      }
+      const padX = parseFloat(s.paddingLeft) + parseFloat(s.paddingRight) + parseFloat(s.borderLeftWidth) + parseFloat(s.borderRightWidth);
+      if (el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1 || (textW && textW > b.width - padX + 0.25)) {
+        cut.push({ text: el.innerText.trim().slice(0, 60), cls: cls(el), box: r(el), scrollW: el.scrollWidth, scrollH: el.scrollHeight, textW: textW ? Math.round(textW * 100) / 100 : undefined });
       }
     }
     // Off-screen sideways: anything visible that runs past the right edge.
