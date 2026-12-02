@@ -394,6 +394,12 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // var(--t1) (the row's colour), then </div>. The league ratings grid above keeps its emoji, and
 // ballIqCard.js keeps them for the share card. The old golden rewritten by it equals the new
 // render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 4: the desktop league ratings grid draws the same line
+// icons as the scouting report for the five faces; league flags stay). The rule, exact: every
+// class="pd-league-flag">X</span> becomes class="pd-league-flag" aria-hidden="true">Y</span>,
+// where Y is X for a flag, and for ⭐ 🌍 🛡️ 📜 📊 lucide's trophy, globe, shield, scroll-text
+// and bar-chart svg at 20, stroke 2, as the test renders it. The old golden rewritten by it
+// equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

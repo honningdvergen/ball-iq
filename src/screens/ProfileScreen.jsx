@@ -159,6 +159,11 @@ import { loopEvent } from '../lib/funnel.js';
 const avatarFrame = (accent) => ({ border: "3px solid rgba(6,8,14,0.78)", boxShadow: `0 0 0 1.5px ${accent}, 0 12px 26px -12px ${accent}` });
 import BallIqCardFace from '../components/BallIqCardFace.jsx';
 import BackArrow from "../components/BackArrow.jsx";
+
+// The faces (Records, Legends, Clubs, UCL, International) draw a line icon on this
+// screen, not their emoji; the league flags stay (2 Dec 2026). ballIqCard.js keeps
+// the emoji for the share card.
+const FACE_ICONS = { RECORDS: BarChart3, LEGENDS: ScrollText, CLUBS: Shield, UCL: Trophy, NATIONS: Globe };
 export { ProfilePic };
 
 // The one row a player who is not signed in gets under their card: today's
@@ -2244,7 +2249,7 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
               <div className="pd-leagues-grid">
                 {card.ratings.map(r => (
                   <div key={r.abbr} className="pd-league">
-                    <span className="pd-league-flag">{r.icon}</span>
+                    <span className="pd-league-flag" aria-hidden="true">{FACE_ICONS[r.abbr] ? (() => { const I = FACE_ICONS[r.abbr]; return <I size={20} strokeWidth={2} />; })() : r.icon}</span>
                     <span className="pd-league-name">{r.abbr === "UCL" ? t("pf.ucl") : compName(r)}</span>
                     <span className={`pd-league-rating${r.abbr === strongestAbbr ? " is-top" : ""}`}>{hasPlayed ? r.rating : "—"}</span>
                   </div>
@@ -2647,7 +2652,6 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
           // Legends, 🛡️ Clubs, ⭐ UCL, 🌍 International) stood in a column of
           // line icons. The screen draws a line icon for those; the league
           // flags stay. ballIqCard.js keeps its emoji: the share card uses them.
-          const FACE_ICONS = { RECORDS: BarChart3, LEGENDS: ScrollText, CLUBS: Shield, UCL: Trophy, NATIONS: Globe };
           const faceMark = (f) => (FACE_ICONS[f.abbr] ? { Icon: FACE_ICONS[f.abbr] } : { icon: f.icon });
           // The code, not the name: "Premier League · 63" plus a label plus a
           // pill wraps twice at 375. The card above spells the codes out.

@@ -3314,7 +3314,7 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
   .pd-leagues-title { font-size: 12px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #6E7180; margin-bottom: 12px; }
   .pd-leagues-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .pd-league { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 14px; background: var(--s1); border: 1px solid var(--border); min-width: 0; }
-  .pd-league-flag { font-size: 22px; flex: 0 0 auto; }
+  .pd-league-flag { font-size: 22px; flex: 0 0 auto; width: 26px; display: inline-flex; justify-content: center; color: var(--t2); }
   .pd-league-name { flex: 1; min-width: 0; font-size: 14px; font-weight: 700; color: #E8EAF0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .pd-league-rating { font-family: var(--font); font-size: 18px; font-weight: 800; color: #fff; font-variant-numeric: tabular-nums; flex: 0 0 auto; }
   .pd-league-rating.is-top { color: #8AE042; }
