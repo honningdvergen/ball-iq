@@ -408,6 +408,15 @@ function MultiplayerLobby({ code, onExit, defaultName, defaultAvatar, onRematch,
     onExit();
   }, [actions, onExit, room, isHost, players]);
 
+  // The connecting screen's back button leaves at once and sends leave_room on
+  // its way (2 Dec 2026). A room that never answers is most often a network that
+  // does not, and handleLeave waits for leave_room first: with it held, the
+  // button did nothing. There is no room yet, so there is nothing to log.
+  const leaveWhileConnecting = useCallback(() => {
+    try { Promise.resolve(actions.leave()).catch(() => {}); } catch {}
+    onExit();
+  }, [actions, onExit]);
+
   const handleCopy = useCallback(async () => {
     // Copying the six-letter code is the other way to invite someone, so it
     // counts the same as the share sheet — otherwise a host who read the code
@@ -525,7 +534,7 @@ function MultiplayerLobby({ code, onExit, defaultName, defaultAvatar, onRematch,
   // with error=null before the next render shows LobbyLoading. Safari's
   // paint timing made the flash visible.
   if (error) return <LobbyError error={error} kind={errorKind} onExit={onExit} onRetry={actions.retry} onPlayDaily={onPlayDaily} />;
-  if (loading || !room) return <LobbyLoading onLeave={handleLeave} />;
+  if (loading || !room) return <LobbyLoading onLeave={leaveWhileConnecting} />;
   if (room.state === "ended") return <LobbyEnded players={players} myPlayer={myPlayer} onExit={onExit} room={room} onRematch={onRematch} onReport={onReport} defaultAvatar={defaultAvatar} onPlayDaily={onPlayDaily} />;
   if (room.state === "playing") {
     return (
@@ -948,9 +957,9 @@ function LobbyView({ room, players, isHost, isMe, onCopy, onShareInvite, onStart
 }
 
 // A back button while it connects (2 Dec 2026): a room that never answered
-// left only the site's own navigation. It leaves the room as the lobby's own
-// Leave does (the player has already joined by the time this draws), in the
-// same header the error screens use.
+// left only the site's own navigation. It sends leave_room as the lobby's own
+// Leave does (the player has already joined by the time this draws), without
+// waiting for it, in the same header the error screens use.
 function LobbyLoading({ onLeave }) {
   useT();
   return (
