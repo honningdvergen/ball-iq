@@ -353,6 +353,24 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // attribute: background:var(--red);color:#fff;<rest>-webkit-text-fill-color:#fff becomes
 // background:var(--red);color:var(--bg);<rest>-webkit-text-fill-color:var(--bg). The old golden
 // rewritten by it equals the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 3: the Daily 7 review moves onto the shared kit). Four entries,
+// the ones named "review: daily 7 ...", and only those. The rules, exact, each applied to every match
+// in those four:
+//   <div class="page-hdr"><button class="back-btn" aria-label="Back">SVG</button><div class="page-title">
+//   Daily review</div></div> becomes <div class="gh"><button type="button" class="gh-tile"
+//   aria-label="Back">SVG</button><div class="gh-t"><div class="gh-name">Daily review</div></div></div>,
+//   SVG unchanged;
+//   font-size:13px;font-weight:600;color:var(--t2);margin-bottom:14px takes font-size:13.5px;
+//   font-size:22px;font-weight:700;color:var(--t1);letter-spacing:-0.4px;margin-bottom:6px takes 24px;
+//   style="font-size:13px;color:var(--t3)" takes 13.5px;
+//   font-size:13px;color:var(--t2);margin-top:12px;font-weight:600 takes 13.5px;
+//   font-size:13px;color:var(--t3);font-style:italic;text-align:center;padding:4px 16px;line-height:1.5
+//   becomes font-size:13.5px;color:var(--t3);text-align:center;padding:4px 16px;line-height:1.5;
+//   <span class="wr-x">✗</span> becomes <svg ... width="12" height="12" ... stroke-width="3" ...
+//   class="lucide lucide-x wr-x" aria-hidden="true" style="vertical-align:-1px;margin-right:4px"></svg>
+//   and <span class="wr-tick">✓</span> the same with width and height 14 and class
+//   "lucide lucide-check wr-tick" (the ... are lucide's own attributes, as on every icon here).
+// The old golden rewritten by them equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
