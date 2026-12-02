@@ -25,12 +25,6 @@ import { leaguePoints } from './leagueResults.js';
  *  clubs, 8 on three (TRAIL_OPEN_THREE, trail.js), so its value rides on `play.max` from the day's
  *  real trail, and without it nothing is promised (never a point the player cannot get; review
  *  2 Dec 2026). The other three are fixed. */
-export function playMax(play) {
-  if (!play) return null;
-  if (play.key === 'trail') return Number.isInteger(play.max) ? play.max : null;
-  return LEAGUE_MAX[play.key] || null;
-}
-
 export const LEAGUE_MAX = {
   footle: leaguePoints('footle', 1, true),
   trail: leaguePoints('trail', 2, true),
@@ -38,9 +32,18 @@ export const LEAGUE_MAX = {
   top10: leaguePoints('top10', 10, true),
 };
 
+export function playMax(play) {
+  if (!play) return null;
+  if (play.key === 'trail') return Number.isInteger(play.max) ? play.max : null;
+  return LEAGUE_MAX[play.key] || null;
+}
+
 /** Each scored game's own name, the product's, in every language. From the key, never from the
  *  results panel's row: a Footle already started is "Continue today's Footle" there. */
 export const LEAGUE_GAME = { footle: 'Footle', daily7: 'Daily 7', trail: 'Transfer Trail', top10: 'Top 10' };
+
+/** A game's name: the product's own for the four scored games. */
+export const gameName = (play) => LEAGUE_GAME[play?.key] || play?.game || '';
 
 // Far enough behind that the gap is no longer the news: your place leads, the gap goes small.
 export const FAR_BEHIND = 40;
@@ -143,8 +146,6 @@ export function leagueCard({ rows = [], meta = {}, play = null, canSeeWeek = fal
   return { kind: 'live', head, headShort: null, won: false, facts, action };
 }
 
-/** A game's name: the product's own for the four scored games. */
-export const gameName = (play) => LEAGUE_GAME[play?.key] || play?.game || '';
 /** The Play button's printed words. */
 export const playText = (play) => t('lg.playGame', { game: gameName(play) });
 /** Its spoken name: the printed words, then the points once. */
