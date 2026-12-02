@@ -16,12 +16,16 @@ import { loopEvent } from '../lib/funnel.js';
 import { topicMeta, TopicPickerSheet } from '../components/TopicPickerSheet.jsx';
 import { maybeRequestReview } from '../lib/review.js';
 import { ProfilePic } from '../components/ProfilePic.jsx';
+import { ordinalText } from '../i18n/names.js';
 import { Dices, Flag, Gamepad2, Link2, Pencil, Skull, Target, Zap } from 'lucide-react';
 // The invite and result share texts are in the sharer's language (i18n step
 // 6), and since step 7 the whole lobby, game and podium (the mp.* keys; each
 // component subscribes with useT and prints through tNow). The questions are
 // the server's, and stay English.
 import '../i18n/en.js'; // the full English table: not on Home's eager path
+
+// 1st, 2nd, 3rd, 4th: the English place after a game (Spanish takes ord.n, "3.º").
+const enOrdinal = (n) => { const v = n % 100; return `${n}${v >= 11 && v <= 13 ? 'th' : ({ 1: 'st', 2: 'nd', 3: 'rd' }[n % 10] || 'th')}`; };
 import { t as tNow, useT, getLang } from '../i18n/index.js';
 import { rich } from '../i18n/rich.jsx';
 import BackArrow from "../components/BackArrow.jsx";
@@ -1644,11 +1648,9 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
     } : {};
   };
 
-  // Medal emoji for podium positions; numeric rank thereafter.
+  // The place as a number in the results list (was medal emoji for the top three, 2 Dec 2026:
+  // emoji drawn as pictures are off the house rules; the podium above shows the places too).
   function rankBadge(idx) {
-    if (idx === 0) return '🥇';
-    if (idx === 1) return '🥈';
-    if (idx === 2) return '🥉';
     return String(idx + 1);
   }
 
@@ -1821,7 +1823,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
             </div>
           ) : myRank > 0 && !isWinner && (
             <div className="mp-go-sub" style={{ fontSize: 13, color: 'var(--t2)' }}>
-              {tNow(myRank >= 4 ? 'mp.finishedPlace' : 'mp.finished', { r: rankBadge(myRank - 1) })}
+              {tNow('mp.finished', { r: ordinalText(myRank, enOrdinal) })}
             </div>
           )}
           {/* The progression payoff every other ending has and this one did
@@ -1904,7 +1906,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
                         {isSurvival ? metricText(p) : podiumCounts[rank]}
                       </span>
                     </div>
-                    <div className="mp-podium-block">{['🥇', '🥈', '🥉'][rank]}</div>
+                    <div className="mp-podium-block">{rank + 1}</div>
                   </div>
                 );
               })}
@@ -1925,10 +1927,10 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
             return (
               <div key={`${p.room_id}:${p.user_id}`} {...cardProps(p)} style={{ ...rowStyle(p, idx), ...(cardProps(p).style || {}) }}>
                 <div style={{
-                  fontSize: idx < 3 ? 24 : 14,
-                  fontWeight: 700,
+                  fontFamily: MONO, fontSize: 15,
+                  fontWeight: 800, fontVariantNumeric: 'tabular-nums',
                   width: 32, textAlign: 'center',
-                  color: 'var(--text)',
+                  color: idx === 0 && !survivalDraw ? 'var(--gold)' : 'var(--t2)',
                 }}>
                   {rankBadge(idx)}
                 </div>

@@ -3673,6 +3673,9 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
 .mp-podium-1 .mp-podium-block { height:92px; background:linear-gradient(180deg, rgba(234,179,8,0.30), rgba(234,179,8,0.08)); border:1px solid rgba(234,179,8,0.45); border-bottom:none; animation-delay:0.65s; }
 .mp-podium-2 .mp-podium-block { height:64px; background:linear-gradient(180deg, rgba(148,163,184,0.26), rgba(148,163,184,0.07)); border:1px solid rgba(148,163,184,0.4); border-bottom:none; animation-delay:0.42s; }
 .mp-podium-3 .mp-podium-block { height:46px; background:linear-gradient(180deg, rgba(196,132,72,0.26), rgba(196,132,72,0.07)); border:1px solid rgba(196,132,72,0.4); border-bottom:none; animation-delay:0.22s; }
+/* The place as a number, not a medal emoji (2 Dec 2026): gold for the winner, quiet for the rest. */
+.mp-podium-block { font-size:20px; font-weight:800; color:var(--t2); font-variant-numeric:tabular-nums; }
+.mp-podium-1 .mp-podium-block { color:var(--gold); }
 .mp-podium-1 .mp-podium-who { animation-delay:0.82s; }
 .mp-podium-2 .mp-podium-who { animation-delay:0.58s; }
 .mp-podium-3 .mp-podium-who { animation-delay:0.38s; }
