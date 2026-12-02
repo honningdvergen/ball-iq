@@ -1369,6 +1369,13 @@ html.is-android .tab-bar{ bottom:56px; }
      true pill rather than a rounded rectangle. */
   position:absolute;inset:0 10px;border-radius:24px;
   background:rgba(255,255,255,0.11);display:block;
+  /* ROOM FOR "MULTIPLAYER" (Alex, 2 Dec 2026, on the tab bar: "multiplayer text
+     BARELY fits into the selected pill design, can we make the lighter shadow
+     slightly bigger?"). The label is 58 wide; at a fixed 10px inset it had 8 each
+     side at 393, 5 at 375 and did not fit at 320. The inset now gives way so the
+     capsule is at least 80 (11 each side), never wider than today's 10px inset
+     where the slot already allows that (440), and never under a 2px inset. */
+  inset:0 clamp(2px, calc(50% - 40px), 10px);
 }
 /* A sliding indicator is vestibular motion. Honour the OS setting: the capsule
    still moves, it just arrives instantly, which is the old behaviour Alex is
@@ -3467,6 +3474,7 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
   .tab-pill i {
     position: absolute !important;
     inset: 0 10px !important;
+    inset: 0 clamp(2px, calc(50% - 40px), 10px) !important;
     border-radius: 24px !important;
     background: rgba(255,255,255,0.11) !important;
     display: block !important;
