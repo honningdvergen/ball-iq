@@ -309,3 +309,36 @@ email is one reply that tells us whether a budget exists at all.
 - **Silence from all of them** — the honest answer is that there is no
   licensing market at our door, and the money has to come from growing players
   instead. That is worth knowing in a week rather than assuming for a year.
+
+---
+
+# 7 · PC Gamer — `clivingston@pcgamer.com` (added 2 Dec 2026)
+
+A different kind of ask: not a quiz offer, a request to be considered for a list
+they already maintain. "Games like Wordle: Here's 16 more daily games"
+(https://www.pcgamer.com/best-games-like-wordle/), by Christopher Livingston,
+last updated 6 July 2026. Checked on 2 Dec: every entry is framed "Wordle, but
+X", the only football-adjacent one is Scrandle (football food), the game links
+are normal links, and his address is printed in the author box on the article.
+
+Keep it this short. He owes us nothing, and the game either earns the slot or
+it does not. One email, one follow-up after 7 to 10 days, then leave it.
+
+**Subject:** A football one for your "Games like Wordle" list
+
+> Hi Christopher,
+>
+> Your Wordle-alikes list covers geography, films and even football food with
+> Scrandle, but there's no game on it for guessing footballers. I make one.
+>
+> Footle by Ball IQ is Wordle where the answer is always a footballer's
+> surname. Six guesses, the usual green and yellow tiles. The twist is that
+> surnames aren't locked to five letters, so the length of the grid is your
+> first clue: SALAH is a very different puzzle from LEWANDOWSKI. There's a new
+> one every midnight, the same for everyone, free in the browser with no
+> account: https://balliq.app/football-wordle/
+>
+> I'm a solo developer in Oslo. If it earns a place the next time you update
+> the list, wonderful. Either way, thanks for keeping that page going.
+>
+> Alexander

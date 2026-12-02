@@ -49,9 +49,14 @@ Football Park is a betting-tips site. Do not contact it unless Alex says yes.
 - One email per target, one polite follow-up after 7 to 10 days, then stop.
 - Keep a log: target, date sent, reply, link live or not. Add it to this file.
 
+## Ready to use (added later on 2 Dec)
+
+- **The two quizzes for the first club emails are built:** docs/outreach/quiz-manchester-united.md (The Peoples Person) and docs/outreach/quiz-premier-league.md (The Football Faithful). Ten questions each from the bank, easy to hard, with the explained answers. Paste them into the email as plain text.
+- **The PC Gamer email is drafted:** docs/OUTREACH-EMAILS.md, section 7. It needs no player numbers.
+
 ## What still needs Alex
 
-The PC Gamer and Norwegian pitches are not drafted yet. They need three things only Alex can supply:
+The Norwegian pitches (digi.no, kode24) and the mobilegamer.biz and Balls.ie ones are not drafted yet. They need three things only Alex can supply:
 
 1. Roughly how many people play, per day or per week.
 2. The angle: one person in Oslo, built with AI tools (several of these writers are covering exactly that this year), or both.
