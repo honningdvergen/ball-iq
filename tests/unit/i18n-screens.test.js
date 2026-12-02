@@ -345,6 +345,11 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // align-items:center;gap: becomes <button type="button" class="bq-pick" aria-label="X" style="display:
 // flex;align-items:center;gap: where X ends in "change your league" (or "cambiar tu liga"). The old
 // golden rewritten by it equals the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 3: the red confirm buttons in Settings reach 4.5:1). Four
+// entries, the Settings sheets that draw one, and only those. The rule, exact, inside one style
+// attribute: background:var(--red);color:#fff;<rest>-webkit-text-fill-color:#fff becomes
+// background:var(--red);color:var(--bg);<rest>-webkit-text-fill-color:var(--bg). The old golden
+// rewritten by it equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

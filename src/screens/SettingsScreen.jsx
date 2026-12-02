@@ -562,9 +562,11 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
               {[1, 2, 3, 4, 5, 6].map((i) => <li key={i}>{t(`st.r${i}`)}</li>)}
             </ul>
             <div style={{fontSize:13,color:"var(--t3)",marginBottom:18}}>{t("st.resetKept")}</div>
+            {/* The red confirm buttons take the page's dark ink on --wrong, 5.81:1, as green takes green-ink;
+                white on --wrong was 3.36:1 (round 3, 2 Dec 2026). */}
             <button
               onClick={() => { setConfirmClearStats(false); onClearStats?.(); }}
-              style={{width:"100%",padding:14,background:"var(--red)",color:"#fff",border:"none",borderRadius:12,fontFamily:"inherit",fontSize:15,fontWeight:800,cursor:"pointer",marginBottom:8,WebkitTextFillColor:"#fff"}}
+              style={{width:"100%",padding:14,background:"var(--red)",color:"var(--bg)",border:"none",borderRadius:12,fontFamily:"inherit",fontSize:15,fontWeight:800,cursor:"pointer",marginBottom:8,WebkitTextFillColor:"var(--bg)"}}
             >
               {t("st.reset")}
             </button>
@@ -596,7 +598,7 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
             <div style={{fontSize:14,color:"var(--t2)",lineHeight:1.5,marginBottom:18}}>{rich(t("st.signOutBody"), { app: APP_NAME })}</div>
             <button
               onClick={async () => { setConfirmSignOut(false); await signOut(); }}
-              style={{width:"100%",padding:14,background:"var(--red)",color:"#fff",border:"none",borderRadius:12,fontFamily:"inherit",fontSize:15,fontWeight:800,cursor:"pointer",marginBottom:8,WebkitTextFillColor:"#fff"}}
+              style={{width:"100%",padding:14,background:"var(--red)",color:"var(--bg)",border:"none",borderRadius:12,fontFamily:"inherit",fontSize:15,fontWeight:800,cursor:"pointer",marginBottom:8,WebkitTextFillColor:"var(--bg)"}}
             >
               {t("st.signOut")}
             </button>
@@ -630,7 +632,7 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
             <button
               onClick={performDelete}
               disabled={deleting}
-              style={{width:"100%",padding:14,background:"var(--red)",color:"#fff",border:"none",borderRadius:12,fontFamily:"inherit",fontSize:15,fontWeight:800,cursor:deleting?"default":"pointer",marginBottom:8,opacity:deleting?0.7:1,WebkitTextFillColor:"#fff"}}
+              style={{width:"100%",padding:14,background:"var(--red)",color:"var(--bg)",border:"none",borderRadius:12,fontFamily:"inherit",fontSize:15,fontWeight:800,cursor:deleting?"default":"pointer",marginBottom:8,opacity:deleting?0.7:1,WebkitTextFillColor:"var(--bg)"}}
             >
               {t(deleting ? "st.deleting" : "st.deleteForever")}
             </button>
