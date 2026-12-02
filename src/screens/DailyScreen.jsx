@@ -591,7 +591,7 @@ function StreakRepairBanner({ repair, open, wide, kit = false }) {
   return (
     <div style={{ borderRadius: 16, padding: wide ? "16px 20px" : "14px 16px", background: "rgba(255,107,107,0.07)", border: "1px solid rgba(255,107,107,0.30)", display: "flex", flexDirection: "column", gap: 10 }}>
       <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-        <span style={{ fontSize: 22 }} aria-hidden="true">💔</span>
+        <HeartCrack size={22} strokeWidth={2} color="var(--wrong)" aria-hidden="true" style={{ flex: "none" }} />
         <div style={{ flex: 1, minWidth: 0 }}>
           <div style={{ fontSize: wide ? 15.5 : 14.5, fontWeight: 800, color: "var(--t1)" }}>{rich(t("hi.broke", { count: repair.fell }), { n: repair.fell })}</div>
           <div style={{ fontSize: 12.5, color: "var(--t2)" }}>
