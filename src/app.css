@@ -1654,7 +1654,10 @@ button.friends-lb-row:hover{background:var(--s3);}
    SE (~280px sheet content) gets 5 columns; standard phones 6-7; large phones
    up to 8. Tile padding pushes the tappable area to ~44px (Apple HIG). */
 
-.toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%);background:var(--s2);color:var(--text);border:1px solid var(--border);padding:10px 18px;border-radius:9px;font-size:13px;font-weight:600;z-index:999;white-space:nowrap;box-shadow:var(--sh-lg);}
+/* One line when it fits, wrapped inside the screen when it does not. It was
+   white-space:nowrap with no max width, so "Already done today, 4/7, come
+   back tomorrow" ran off both edges of a 320-wide phone (found 2 Dec 2026). */
+.toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%);background:var(--s2);color:var(--text);border:1px solid var(--border);padding:10px 18px;border-radius:9px;font-size:13px;font-weight:600;z-index:999;width:max-content;max-width:calc(100vw - 32px);box-sizing:border-box;white-space:normal;text-align:center;text-wrap:balance;box-shadow:var(--sh-lg);}
 /* Sprint #27 Y3 F1: at desktop, recenter the toast against the .app column
    instead of the full viewport. Sidebar (220px) + .app left margin (40px)
    + half of .app max-width (440px) = 700px from viewport left. The base
