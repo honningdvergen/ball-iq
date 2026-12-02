@@ -64,17 +64,17 @@ public, on someone else's website, with our name on it.
 ## 1 · The Peoples Person (Manchester United) — `redbilly@mymanunited.com`
 
 *2 Dec: every claim about their site held (EasyPolls credit link on 6 of 6
-articles that day, no quiz since 2015). ⚠️ "Man United questions are the
-most-played thing in it" is our own claim and was not checked: confirm it
-against the play data or change the sentence before sending.*
+articles that day, no quiz since 2015). The line "Man United questions are the
+most-played thing in it" was removed: Alex, 2 Dec, the dailies are the most
+played, not the United questions.*
 
 **Subject:** A free monthly Man United quiz, built and run by me
 
 > Hi,
 >
 > I'm Alexander — I'm a Norwegian developer and I built Ball IQ, a football
-> quiz app. Man United questions are the most-played thing in it, which is why
-> I'm writing to you rather than anyone else.
+> quiz app. It has a Manchester United quiz among its club quizzes, which is
+> why I'm writing to you.
 >
 > I noticed you run EasyPolls on your articles and credit them with a link in
 > the piece. I'd like to offer you the same arrangement, one level up: a
@@ -128,14 +128,14 @@ routes this into a sales conversation.
 
 *2 Dec: David Potter's quizzes ran in December 2019 and spring 2020, not until
 2021, and he has since died (the site ran a tribute in August 2023). The 2021
-series was Liam Kelly's. The sentence about him is rewritten. ⚠️ The draft says
-"long-time reader": keep that only if it is true.*
+series was Liam Kelly's. The sentence about him is rewritten. "Long-time reader" was
+removed: Alex, 2 Dec, it is not true.*
 
 **Subject:** Bringing back the Celtic quiz
 
 > Hi,
 >
-> I'm Alexander, a developer in Norway and a long-time reader. I'm not pitching
+> I'm Alexander, a developer in Norway. I'm not pitching
 > you something new — I want to restart something you already had.
 >
 > You ran a Friday Quiz back in 2018, and the late David Potter's
