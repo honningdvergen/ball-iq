@@ -161,3 +161,24 @@ Each line is one commit. Every commit passed the full unit test run and `eslint 
   - the install card's ⚽, and the "⚽" before the brand line on three overlays
 - **Share text:** Stadiums' and Ballpark's share lines.
 - **The Privacy screen's own body text** still has em dashes. It is a legal page, so its wording is left as it is.
+
+## Round 4: emoji drawn as pictures become drawn icons (2 Dec 2026)
+
+Alex, on Hot Streak's header: emoji "looks really bad and not in our design". The craft floor: "Icons are drawn, from a real library or authored SVG, in one consistent stroke and weight." Each commit changes the 100% look, so each needs Alex's yes. Pictures are in `fixes/round4/`, before on the left. Each commit passes the unit tests and `eslint src` on its own.
+
+- `1d78a06` Quiz, failed load: the 36px football becomes an alert mark in a new shared round well (`.mark-well`, with green, red and gold forms).
+- `759686d` Reset password: 🔒 becomes a key, and ✅ a tick in a green well.
+- `952840f` Username sheet: the 88px football with its shadow becomes a person mark in the well.
+- `d2e5e52` History, wide window: 💔 in the repair banner becomes a broken-heart icon. The phone banner already drew it.
+- `c21f78f` Multiplayer: ⚔️ on the entry screen, and 🏆 🏅 🤝 👋 on the finish, become drawn marks in the well.
+- `298a896` The install card, the install banner and the brand lines on Help, Known issues and Privacy: ⚽ becomes the app's own icon, as Settings' About card already has it.
+- `148a6d9` The guest scouting report: 📊 📜 🛡️ ⭐ 🌍 become icons like the other rows. The share card is unchanged.
+
+**Left for a later round:**
+- ⚽ still drawn at 40 to 48px in three more places in `App.jsx`.
+- The face emoji in Profile's league ratings grid.
+- In Multiplayer:
+  - 🔑 in "Join with Code", which is also Title Case
+  - ⚡ after "XP earned"
+  - the podium's medal emoji
+  - two em dashes ("Couldn't create the room", "Good game")
