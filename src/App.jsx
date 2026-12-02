@@ -3744,6 +3744,10 @@ function AppInner() {
     } catch {}
     return 0;
   });
+  // The best BEFORE the run that just ended. handleComplete saves a new best
+  // before the finish draws, so the finish compared the score with itself and
+  // never said "New Hot Streak best" or "First Hot Streak run" (found 2 Dec 2026).
+  const [hotstreakPrevBest, setHotstreakPrevBest] = useState(0);
   const [showRatePrompt, setShowRatePrompt] = useState(false);
   const [rateView, setRateView] = useState("ask"); // 'ask' (loving it?) → 'store' (go rate). Unhappy → feedback, never the store.
   const [showFirstQuizTip, setShowFirstQuizTip] = useState(false);
@@ -6641,6 +6645,7 @@ function AppInner() {
 
     // Save hotstreak personal best
     if (mode === "hotstreak") {
+      setHotstreakPrevBest(hotstreakBest);
       if (res.score > hotstreakBest) {
         setHotstreakBest(res.score);
         safeSetItem("biq_hotstreak_best", String(res.score));
@@ -8687,7 +8692,7 @@ function AppInner() {
         {screen === "results" && result && mode === "hotstreak" && (
           <HotStreakResults
             result={result}
-            prevBest={hotstreakBest}
+            prevBest={hotstreakPrevBest}
             onRetry={() => startMode("hotstreak")}
             onShare={() => shareScore(result.score, result.total, "hotstreak")}
             onHome={goHome}
