@@ -2478,4 +2478,6 @@ export default {
   'lg.f1b': 'Puntúan Footle, Daily 7, Transfer Trail, Top 10 y Mystery Player.',
   // 2 Dec 2026, NOT YET READ BY A NATIVE REVIEWER.
   'rc.answer': 'La respuesta',
+  // El panel del veredicto del quiz, una respuesta escrita fallada (2 Dec 2026). Not yet read by a native reviewer.
+  'quiz.theAnswer': 'La respuesta: {answer}',
 };

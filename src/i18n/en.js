@@ -2610,4 +2610,6 @@ export default registerEnglish({
   // Stitch-up: a whole link whose player has left the list (round 3, 2 Dec 2026).
   'su.gone': 'This player is no longer in the game',
   'su.goneSub': 'The footballer in this stitch-up has left Ball IQ\'s list, so it can\'t be played. Ask your mate for another, or make one of your own.',
+  // The quiz's verdict panel, a typed answer missed (2 Dec 2026, screens/QuizEngine.jsx).
+  'quiz.theAnswer': 'The answer: {answer}',
 });
