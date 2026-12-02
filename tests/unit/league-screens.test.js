@@ -364,15 +364,67 @@ describe('the results panel', () => {
   });
 });
 
+// 2 Dec 2026: the page's fetches moved into lib/leagueWeeks.js, so a refresh
+// can no longer undo a newer answer (league-weeks.test.js drives that with
+// real answers in any order). This used to pin getLeagueTable and setData in
+// the handler's text; it now pins that the page still refreshes on return.
 describe('the open table keeps up (10 Nov 2026)', () => {
   it('reads the table again when the app comes back to the foreground, without a loading flash', () => {
     const src = read('../../src/screens/LeagueScreen.jsx');
-    const m = src.match(/const onVis = \(\) => \{[\s\S]*?\};\n/);
+    const m = src.match(/const onVis = \(\) => \{[^\n]*\};\n/);
     expect(m, 'a visibility handler in LeagueScreen').toBeTruthy();
-    expect(m[0]).toContain('document.visibilityState !== "visible"');
-    expect(m[0]).toContain('getLeagueTable(leagueId)');
-    expect(m[0]).toContain('setData(t)');
-    expect(m[0]).not.toContain('setState("loading")');
+    expect(m[0]).toContain('document.visibilityState === "visible"');
+    expect(m[0]).toContain('w.load()');
+    expect(m[0]).not.toContain('setView(undefined)');
     expect(src).toContain('document.removeEventListener("visibilitychange", onVis)');
+    expect(src).toContain('w.stop();');
+    // The page never asks for a table behind the helper's back.
+    expect(src).not.toContain('getLeagueTable');
+  });
+});
+
+// 2 Dec 2026: last week's final opens once, with a quiet way on to this week.
+describe('a finished week on the page', () => {
+  const SRC = read('../../src/screens/LeagueScreen.jsx');
+  it('a quiet "This week\'s table" under the one solid button, its printed words its name', () => {
+    const html = renderToStaticMarkup(h(LeagueTableView, { data: table(true), nextUp: [], onThisWeek: () => {} }));
+    expect(solids(html)).toBe(1);
+    expect(html).toMatch(/Share final table<\/button><button type="button" class="lg-ghost">This week’s table<\/button>/);
+    expect(read('../../src/screens/league.css')).toMatch(/\.lg-ghost\{[^}]*min-height:46px/);
+    // "Last week" on last week's own page would be the week before it.
+    expect(html).not.toContain('Last week: ');
+  });
+  it('an early Sunday final and a live week have no such button, and keep the line about last week', () => {
+    for (const final of [true, false]) {
+      const html = renderToStaticMarkup(h(LeagueTableView, { data: table(final), nextUp: [] }));
+      expect(html).not.toContain('lg-ghost');
+      expect(html).toContain('Last week: Alex won on 214');
+    }
+    expect(SRC).toContain('onThisWeek={view.past ? () => weeks.current?.thisWeek() : undefined}');
+  });
+  it('the button in Spanish, marked as not yet read', async () => {
+    const es = (await import('../../src/i18n/es.js')).default;
+    expect(es['lg.thisWeek']).toBe('Clasificación de esta semana');
+    expect(read('../../src/i18n/es.js')).toMatch(/Not yet read by a native reviewer\.\n  'lg\.thisWeek': /);
+  });
+  it('the week on screen is said: its line can take the focus, and does when the week changes, not on opening', () => {
+    const html = renderToStaticMarkup(h(LeagueTableView, { data: table(true), nextUp: [], onThisWeek: () => {} }));
+    expect(html).toContain('<p class="lg-sub lg-week" tabindex="-1">Week of 12 Oct · Final table</p>');
+    expect(read('../../src/screens/league.css')).toContain('.lg-week:focus{outline:none;}');
+    expect(SRC).toMatch(/const drawnWeek = useRef\(meta\?\.week_start\);/);
+    expect(SRC).toMatch(/if \(drawnWeek\.current === meta\?\.week_start\) return;\s*drawnWeek\.current = meta\?\.week_start;\s*weekLine\.current\?\.focus\(\);/);
+  });
+  it('sharing uses the table on screen: its own week, names and points', async () => {
+    const { finalShareText } = await import('../../src/lib/leagues.js');
+    const past = table(true);
+    past.meta.week_start = MON - 7;
+    expect(finalShareText(past.meta, past.rows)).toMatch(/^The Lads, week of 5 Oct: Alex wins on 41\./);
+    expect(SRC).toContain('data={view.table}');
+    expect(SRC).toContain('const text = finalShareText(meta, rows);');
+    expect(SRC).toContain('weekOfLabelEnglish(meta.week_start)');
+  });
+  it('league-table-view is still counted once, for the first table drawn', () => {
+    expect(SRC.match(/"league-table-view"/g)).toHaveLength(1);
+    expect(SRC).toContain('if (v && !viewed.current) { viewed.current = true; track?.("league-table-view", { final: !!v.table.meta.is_final, members_bucket: membersBucket(v.table.rows.length) }); }');
   });
 });

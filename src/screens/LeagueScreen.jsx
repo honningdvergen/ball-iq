@@ -3,11 +3,12 @@ import { ChevronLeft, ChevronDown, Copy, Check, Crown, TrendingDown, Ghost, Trop
 import { MODE_ACCENT, MODE_RGB } from "../lib/accents.js";
 import "./league.css";
 import {
-  getLeagueTable, createLeague, joinLeague, leaveLeague, leagueInviteUrl, parseLeagueInviteToken,
+  createLeague, joinLeague, leaveLeague, leagueInviteUrl, parseLeagueInviteToken,
   inviteShareText, h2hShareText, finalShareText, whistleLine, rankText, weekOfLabelEnglish, DAY_LETTERS,
-  LABEL_COPY, labelText, errorText, membersBucket, markFinalSeen, clearLeagueInvite, h2hLeagueName,
+  LABEL_COPY, labelText, errorText, membersBucket, clearLeagueInvite, h2hLeagueName,
   saveLeagueUi, readLeagueUi, announceLeagueOpen, leagueDays,
 } from "../lib/leagues.js";
+import { leagueWeeks } from "../lib/leagueWeeks.js";
 import { isProfaneUsername } from "../lib/profanity.js";
 import { useModalA11y } from "../useModalA11y.js";
 import { useKeyboardAwareInput, visibleBottom, keyboardCover } from "../lib/useKeyboardAwareInput.js";
@@ -95,40 +96,35 @@ function LabelChip({ label, joint }) {
 // from fixtures (tests/unit/league-screens.test.js).
 export default function LeagueScreen({ leagueId, onBack, track, ...rest }) {
   useT();
-  const [data, setData] = useState(null);
-  const [state, setState] = useState("loading");
+  // undefined: loading. null: nothing loaded. { table, past }: the week on
+  // screen, and whether it is a finished one with a newer week to go on to.
+  // Which week, and in what order the answers may land: lib/leagueWeeks.js
+  // (2 Dec 2026; the first open after a finished week shows its final).
+  const [view, setView] = useState(undefined);
   const viewed = useRef(false);
-
-  useEffect(() => {
-    let alive = true;
-    setState("loading");
-    getLeagueTable(leagueId).then((t) => {
-      if (!alive) return;
-      if (!t || !t.meta) { setState("missing"); return; }
-      setData(t); setState("ready");
-      if (t.meta.is_final) markFinalSeen(t.meta.id, t.meta.week_start);
-      if (!viewed.current) { viewed.current = true; track?.("league-table-view", { final: !!t.meta.is_final, members_bucket: membersBucket(t.rows.length) }); }
-    });
-    return () => { alive = false; };
-  }, [leagueId, track]);
+  const weeks = useRef(null);
 
   // Back from another app (the invite was just sent, a mate has just joined):
-  // read the table again, quietly. Until 10 Nov 2026 it stayed as it was first
-  // drawn, "Just you so far" with two in the league, until the screen was reopened.
+  // read the week on screen again, quietly. Until 10 Nov 2026 it stayed as it
+  // was first drawn, "Just you so far" with two in the league, until the screen
+  // was reopened.
   useEffect(() => {
-    let alive = true;
-    const onVis = () => {
-      if (document.visibilityState !== "visible") return;
-      getLeagueTable(leagueId).then((t) => { if (alive && t && t.meta) setData(t); }).catch(() => {});
-    };
+    setView(undefined);
+    const w = leagueWeeks(leagueId, (v) => {
+      setView(v);
+      if (v && !viewed.current) { viewed.current = true; track?.("league-table-view", { final: !!v.table.meta.is_final, members_bucket: membersBucket(v.table.rows.length) }); }
+    });
+    weeks.current = w;
+    w.load();
+    const onVis = () => { if (document.visibilityState === "visible") w.load(); };
     document.addEventListener("visibilitychange", onVis);
-    return () => { alive = false; document.removeEventListener("visibilitychange", onVis); };
-  }, [leagueId]);
+    return () => { w.stop(); document.removeEventListener("visibilitychange", onVis); };
+  }, [leagueId, track]);
 
-  if (state === "loading") {
+  if (view === undefined) {
     return <div className="lg-screen" aria-busy="true"><div className="lg-top"><button type="button" className="lg-back" onClick={onBack} aria-label={t("game.back")}><ChevronLeft size={22} strokeWidth={2.4} /></button></div><div className="lg-skel" /></div>;
   }
-  if (state === "missing") {
+  if (view === null) {
     return (
       <div className="lg-screen">
         <div className="lg-top"><button type="button" className="lg-back" onClick={onBack} aria-label={t("game.back")}><ChevronLeft size={22} strokeWidth={2.4} /></button></div>
@@ -136,10 +132,12 @@ export default function LeagueScreen({ leagueId, onBack, track, ...rest }) {
       </div>
     );
   }
-  return <LeagueTableView data={data} leagueId={leagueId} onBack={onBack} track={track} {...rest} />;
+  return <LeagueTableView data={view.table} leagueId={leagueId} onBack={onBack} track={track} onThisWeek={view.past ? () => weeks.current?.thisWeek() : undefined} {...rest} />;
 }
 
-export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = false, onSave, track, inviter = "" }) {
+// onThisWeek: given only on a finished week with a newer one after it (its
+// final, opened once after the whistle); it is the quiet way on.
+export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = false, onSave, track, inviter = "", onThisWeek }) {
   useT();
   const [help, setHelp] = useState(false);
   const [confirmLeave, setConfirmLeave] = useState(false);
@@ -147,6 +145,16 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
   const [busy, setBusy] = useState(false);
   const meta = data?.meta;
   const rows = useMemo(() => data?.rows || [], [data]);
+  // When the week on screen changes (the quiet button, or a week that ended
+  // while it was open), the focus goes to the line that says which week it is.
+  // Not on opening: the page starts as every other page does.
+  const weekLine = useRef(null);
+  const drawnWeek = useRef(meta?.week_start);
+  useEffect(() => {
+    if (drawnWeek.current === meta?.week_start) return;
+    drawnWeek.current = meta?.week_start;
+    weekLine.current?.focus();
+  }, [meta?.week_start]);
   const url = meta ? leagueInviteUrl(meta.code, meta.name, inviter || meta.my_name) : null;
   const flash = (s) => { setNote(s); setTimeout(() => setNote(""), 2200); };
   const playable = nextUp.filter((n) => ["footle", "daily7", "trail", "top10"].includes(n.key === "daily" ? "daily7" : n.key));
@@ -233,7 +241,7 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
       </div>
       <header className="lg-head">
         <h1 className="lg-title">{meta.name}</h1>
-        <p className="lg-sub">{whistleLine(meta)}</p>
+        <p ref={weekLine} className="lg-sub lg-week" tabIndex={-1}>{whistleLine(meta)}</p>
       </header>
 
       <div className="lg-table" role="table" aria-label={t(final ? "lg.ariaFinal" : "lg.ariaWeek", { name: meta.name })}>
@@ -268,6 +276,7 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
 
       <div className="lg-actions">
         {solid}
+        {onThisWeek && <button type="button" className="lg-ghost" onClick={onThisWeek}>{t("lg.thisWeek")}</button>}
         {alone && playable.length > 0 && <button type="button" className="lg-ghost" onClick={() => playable[0].onTap?.()}>{t("lg.playToday")}</button>}
         {/* Two quiet buttons a thumb can hit (they were three grey words in a
             row, 32 px tall, with Leave beside the two you actually want). */}
@@ -300,7 +309,8 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
       </div>
 
       <footer className="lg-foot">
-        {last && last.winners?.length > 0 && (
+        {/* On last week's own final, "Last week" would be the week before it. */}
+        {last && last.winners?.length > 0 && !onThisWeek && (
           <p className="lg-sub"><Trophy size={13} strokeWidth={2.4} aria-hidden="true" /> {t(last.winners.length > 1 ? "lg.lastShared" : "lg.lastWon", { names: last.winners.join(t("lg.andJoin")), n: last.points })}</p>
         )}
         {isAnon && onSave && (

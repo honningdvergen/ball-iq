@@ -2417,4 +2417,6 @@ export default {
   // La liga: el reto de Hoy que no puntúa (1 Dec 2026). Not yet read by a native reviewer.
   'lg.help.6': 'Mystery Player',
   'lg.help.6.d': 'No puntúa.',
+  // La liga: el botón bajo la clasificación final de la semana pasada (2 Dec 2026). Not yet read by a native reviewer.
+  'lg.thisWeek': 'Clasificación de esta semana',
 };

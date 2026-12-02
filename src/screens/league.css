@@ -8,6 +8,9 @@
 .lg-head{display:flex;flex-direction:column;gap:6px;margin-top:-4px;}
 .lg-title{margin:0;font-size:30px;line-height:1.1;font-weight:900;letter-spacing:-0.8px;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow-wrap:anywhere;}
 .lg-sub{margin:0;font-size:13px;line-height:1.4;font-weight:500;color:var(--t2);-webkit-text-fill-color:var(--t2);display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
+/* The week line takes the focus when the week changes (LeagueScreen), to be
+   read out; it is not a control, so it draws no ring. */
+.lg-week:focus{outline:none;}
 .lg-quiet{color:var(--t3);-webkit-text-fill-color:var(--t3);}
 .lg-c{justify-content:center;text-align:center;}
 .lg-skel{height:260px;border-radius:14px;background:var(--s1);border:1px solid var(--border);}

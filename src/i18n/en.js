@@ -2539,4 +2539,6 @@ export default registerEnglish({
   // The league's "How points work" (1 Dec 2026, screens/LeagueScreen.jsx): the game of Today that is not scored.
   'lg.help.6': 'Mystery Player',
   'lg.help.6.d': 'Not scored.',
+  // The quiet button under last week's final, opened once after the whistle (2 Dec 2026, screens/LeagueScreen.jsx).
+  'lg.thisWeek': 'This week’s table',
 });

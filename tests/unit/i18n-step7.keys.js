@@ -1179,4 +1179,6 @@ export const STEP7_EN = {
   // The league's "How points work": the game that is not scored (1 Dec 2026).
   'lg.help.6': 'Mystery Player',
   'lg.help.6.d': 'Not scored.',
+  // The quiet button under last week's final (2 Dec 2026).
+  'lg.thisWeek': 'This week’s table',
 };
