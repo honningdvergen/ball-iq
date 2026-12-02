@@ -129,7 +129,7 @@ function Group({ mark, name, lists, open, onToggle, onPlay, prefixOf, onStar }) 
 
 export default function Top10Library({ onBack, onPlay, clubInfo }) {
   useT();
-  const { data, failed } = useTop10Data(new Date(), null, { library: true });
+  const { data, failed, retry } = useTop10Data(new Date(), null, { library: true });
   const [mine, setMine] = useState(myTop10Club);
   const [openKey, setOpenKey] = useState(() => readPlace().open || null);
   const rootRef = useRef(null);
@@ -164,7 +164,13 @@ export default function Top10Library({ onBack, onPlay, clubInfo }) {
         </div>
       </div>
 
-      {failed && <p className="t10lib-empty">{t("tl.fail")}</p>}
+      {/* The line says "try again": the button is that (found 2 Dec 2026). */}
+      {failed && (
+        <>
+          <p className="t10lib-empty">{t("tl.fail")}</p>
+          <button type="button" className="t10-ghost t10lib-retry" onClick={retry}>{t("pf.retry")}</button>
+        </>
+      )}
       {!data && !failed && <p className="t10lib-empty">{t("tl.loading")}</p>}
 
       {groups && (
