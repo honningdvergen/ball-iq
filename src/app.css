@@ -4128,6 +4128,10 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
    WebKit: the name was cut). So the name may come 4 closer to the chip than the gap; nothing moves
    where there is room. */
 .gh.is-over .gh-t{flex:0 1 auto;margin-right:-4px;}
+/* THE LEAGUE PAGE'S NAME (2 Dec 2026, GameHeader wrapName; screens/LeagueScreen.jsx): a league's own
+   name runs to three balanced lines, then "…". Only that page opts in; every other name stays one line.
+   The tiles are already held to the top (.gh > .gh-tile), so a taller name grows downwards beside them. */
+.gh.is-wrap .gh-name{white-space:normal;text-overflow:clip;overflow-wrap:anywhere;text-wrap:balance;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;}
 /* A Stitch-up alone (HQ's ruling, 30 Nov 2026): its line says who set the puzzle, so it is never cut
    ("Johannes stitched you up" is 166 wide, 320pt has 147; in Spanish it is longer still). It wraps
    on whole words, a name that fits no line breaks as the last resort, and only the room under it
