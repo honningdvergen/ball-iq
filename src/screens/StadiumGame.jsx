@@ -398,9 +398,9 @@ function StadiumBoard({ league, onExit, shareCard }) {
                 onBlur={() => setConfirmReset(false)}
                 aria-label={confirmReset ? t("sg.confirmAria", { league: league.name }) : t("sg.startAria", { league: league.name })}
                 style={{ padding: "9px 12px", borderRadius: 11, marginRight: 8,
-                  background: confirmReset ? "rgba(239,68,68,0.14)" : "transparent",
-                  border: `1px solid ${confirmReset ? "rgba(239,68,68,0.5)" : "var(--border)"}`,
-                  color: confirmReset ? "#ef4444" : "var(--t2)", fontFamily: "inherit",
+                  background: confirmReset ? "rgba(255,71,71,0.14)" : "transparent",
+                  border: `1px solid ${confirmReset ? "rgba(255,71,71,0.5)" : "var(--border)"}`,
+                  color: confirmReset ? "var(--wrong)" : "var(--t2)", fontFamily: "inherit",
                   fontSize: 12.5, fontWeight: 700, cursor: "pointer", whiteSpace: "nowrap" }}>
                 {confirmReset ? t("sg.tapAgain") : t("sg.startOver")}
               </button>
@@ -423,7 +423,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
           </div>
           <div style={{ display: "flex", gap: 8, justifyContent: "center", marginTop: 14, flexWrap: "wrap" }}>
             {!state.gaveUp && (
-              <button className="hit44" onClick={share} style={{ padding: "12px 22px", borderRadius: 999, background: "var(--accent)", border: "none", color: "#0a1a00", fontFamily: "inherit", fontSize: 14, fontWeight: 800, cursor: "pointer" }}>
+              <button className="hit44" onClick={share} style={{ padding: "12px 22px", borderRadius: 999, background: "var(--accent)", border: "none", color: "var(--grn-ink)", fontFamily: "inherit", fontSize: 14, fontWeight: 800, cursor: "pointer" }}>
                 {t("sg.shareBtn")}
               </button>
             )}
