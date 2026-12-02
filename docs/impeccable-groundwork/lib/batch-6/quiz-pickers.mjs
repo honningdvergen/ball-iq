@@ -29,10 +29,10 @@ for (const q of QB) if (q && q.id) ALL_SEEN[`q:${q.id}`] = seenTs;
 
 // ── Selectors measured on each state ───────────────────────────────────────
 const CLUB_SEL = {
-  header: '.page-hdr',
-  title: '.page-hdr .page-title',
-  search: '.screen input[type="text"]',
-  rows: '.mode-list .mode-item',
+  header: '.cq-screen .qz-top',
+  title: '.cq-screen .qz-title',
+  search: '.cq-screen .qz-in',
+  rows: '.cq-screen .qz-row',
   showAll: '.screen button[aria-expanded]',
 };
 const QUIZ_SEL = {
@@ -49,11 +49,11 @@ const QUIZ_SEL = {
 // ── Helpers ────────────────────────────────────────────────────────────────
 async function openClubs(page, origin) {
   await openApp(page, origin, '?game=clubquiz');
-  await page.locator('.screen .mode-item').first().waitFor({ state: 'visible', timeout: 15000 });
+  await page.locator('.cq-screen .qz-row.qz-chip').first().waitFor({ state: 'visible', timeout: 15000 });
   await page.waitForTimeout(400);
 }
 async function clubSearch(page, text) {
-  const input = page.locator('.screen input[type="text"]').first();
+  const input = page.locator('.cq-screen .qz-in').first();
   await input.fill(text);
   await page.waitForTimeout(400);
   // The phone keyboard is not drawn in a headless browser; blur so the
@@ -124,12 +124,12 @@ export const states = [
   } },
   { ...club, state: 'first-question', run: async (p, c) => {
     await openClubs(p, c.origin);
-    await p.locator('.screen .mode-item').first().click();
+    await p.locator('.cq-screen .qz-row.qz-chip').first().click();
     await waitFirstQuestion(p);
   } },
   { ...club, state: 'thin-pack-toast', settle: 300, seeds: { biq_seen_history_v2: JSON.stringify(ALL_SEEN), biq_pack_thin_notice: null }, run: async (p, c) => {
     await openClubs(p, c.origin);
-    await p.locator('.screen .mode-item').first().click();
+    await p.locator('.cq-screen .qz-row.qz-chip').first().click();
     await waitFirstQuestion(p);
     await p.locator('.toast').first().waitFor({ state: 'visible', timeout: 5000 });
   } },
@@ -140,7 +140,7 @@ export const states = [
     // says "No questions yet for this club" (App.jsx:5236).
     await c.context.route(/\/assets\/(questions|legacyClubQuestions)-[^/]+\.js$/, (r) => r.abort());
     await openClubs(p, c.origin);
-    await p.locator('.screen .mode-item').first().click();
+    await p.locator('.cq-screen .qz-row.qz-chip').first().click();
     await p.locator('.toast').first().waitFor({ state: 'visible', timeout: 8000 });
   } },
 
