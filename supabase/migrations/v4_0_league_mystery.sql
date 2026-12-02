@@ -1,6 +1,6 @@
 -- v4_0_league_mystery — Mystery Player scores in Mates' leagues, from Monday 7 Dec 2026.
 --
--- NOT APPLIED. Written 2 Dec 2026 for build 208 (HQ's brief
+-- APPLIED to production by HQ on 2 Dec 2026 (~19:25 Oslo), after review, PGlite tests and the gate. Written for build 208 (HQ's brief
 -- ball-iq-audit/2026-12-02/league/MYSTERY-SCORING-BRIEF.md; Alex: "Yes, both").
 -- HQ applies it to production after review, BEFORE the app code that sends
 -- 'mystery' is pushed. The order is safe either way: the functions it replaces

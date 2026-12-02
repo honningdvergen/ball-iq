@@ -1188,6 +1188,7 @@ as $function$
     when 'footle' then p_edition + 20576
     when 'trail'  then p_edition + 20667
     when 'top10'  then p_edition + 20737
+    when 'mystery' then p_edition + 20667
     when 'daily7' then p_edition
     else null
   end;
@@ -1203,7 +1204,7 @@ returns smallint
 language sql immutable set search_path to 'public'
 as $function$
   select (case
-    when p_game in ('footle','trail') then
+    when p_game in ('footle','trail','mystery') then
       case when p_won is not true or p_bucket is null or p_bucket < 1 then 1
            else greatest(5, 11 - p_bucket) end
     when p_game = 'daily7' then
@@ -1352,7 +1353,8 @@ begin
       select 1 from public.league_members lm
       where lm.league_id = p_league_id and lm.left_at is null and lm.joined_day <= v_sunday
         and (select count(distinct lr.game) from public.league_results lr
-             where lr.user_id = lm.user_id and lr.day_index = v_sunday and lr.recorded_at < v_whistle) < 4
+             where lr.user_id = lm.user_id and lr.day_index = v_sunday and lr.recorded_at < v_whistle)
+            < case when v_sunday >= 20794 then 5 else 4 end
     );
 end;
 $function$;
@@ -1426,15 +1428,18 @@ declare
   v_pts smallint;
 begin
   if v_uid is null then return null; end if;
-  if p_game is null or p_game not in ('footle','daily7','trail','top10') then return null; end if;
+  if p_game is null or p_game not in ('footle','daily7','trail','top10','mystery') then return null; end if;
   if p_edition is null or p_edition < 0 or p_edition > 100000 then return null; end if;
   if p_bucket is null or p_bucket < 0 then return null; end if;
   if (p_game = 'footle' and p_bucket > 6) or (p_game = 'trail' and p_bucket > 30)
-     or (p_game = 'daily7' and p_bucket > 7) or (p_game = 'top10' and p_bucket > 10) then
+     or (p_game = 'daily7' and p_bucket > 7) or (p_game = 'top10' and p_bucket > 10)
+     or (p_game = 'mystery' and p_bucket > 30) then
     return null;
   end if;
   v_day := public._league_day_index(p_game, p_edition);
   if v_day is null then return null; end if;
+  -- Mystery Player scores from Monday 7 Dec 2026 (day 20794), never earlier.
+  if p_game = 'mystery' and v_day < 20794 then return null; end if;
   -- Live somewhere on Earth: from UTC+14's midnight to UTC-12's end of the day.
   if v_now < v_day::double precision * 86400 - 14 * 3600
      or v_now > (v_day + 1)::double precision * 86400 + 12 * 3600 then
