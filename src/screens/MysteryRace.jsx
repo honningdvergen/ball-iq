@@ -126,8 +126,10 @@ export default function MysteryRace({ players, onExit, onChange }) {
 
   if (!round || !rules || !careers) {
     const empty = ready && rules && !bank.length;
+    // `.tt`: the wait block is Top 10 in turns' (.tt .tt-wait, top10Turns.css),
+    // centred, in 13.5. Without it the line sat unstyled at the top left.
     return (
-      <div className="pp pp-page mq mpr">
+      <div className="pp pp-page mq mpr tt">
         <Head onExit={onExit} />
         <div className="tt-wait mpr-wait" role="status">
           {failed || empty
