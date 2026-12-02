@@ -225,10 +225,14 @@ html.is-android .dr-take { padding-bottom: var(--foot-clear); }
    this "an 8"; brief ball-iq-audit/2026-12-02/impeccable/draft-finish/BUILD-BRIEF.md).
    One pink thing (Share), Inter not monospace on the position tags, nothing under
    12, no line across the finished pitch, and the points as the hero once the
-   season has played. The pink stays while drafting. Left open: the pitch names
-   (a long single surname cannot fit a 320 chip at 12; the ruling is pending). */
+   season has played. The pink stays while drafting. The pitch names: see the
+   rule below and Pitch in Draft.jsx (never cut, two lines at most). */
 .dr.is-done .dr-slot.is-on { border-color: rgba(255, 255, 255, 0.16); }
 .dr.is-done .dr-slot.is-on i { font-size: 12px; color: var(--t2); }
+/* Names never cut on the finished pitch (2 Dec 2026, rulings above in Draft.jsx):
+   two lines at most, the row's chips as tall as the tallest, 1 px inside. */
+.dr.is-done .dr-slot.is-on { height: auto; min-height: 32px; padding: 3px 1px; }
+.dr.is-done .dr-slot.is-on b { font-size: 12px; line-height: 1.1; white-space: normal; overflow: visible; text-overflow: clip; text-align: center; overflow-wrap: normal; word-break: normal; -webkit-hyphens: manual; hyphens: manual; max-width: 100%; }
 .dr.is-done .dr-pitch::before { display: none; }
 .dr-xi-pos { font: 700 12px/1 var(--font, Inter, system-ui, sans-serif); letter-spacing: 0.02em; color: var(--t2); }
 .dr-xi-who i, .dr-xi-num small, .dr-source { font-size: 12px; }
