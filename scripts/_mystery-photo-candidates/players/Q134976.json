@@ -1,0 +1,1687 @@
+{
+ "id": "Q134976",
+ "name": "Lukas Podolski",
+ "era": "stopped in 2015 or later",
+ "rank": 57,
+ "category": "Lukas Podolski",
+ "categoriesOnRecord": [
+  "Lukas Podolski"
+ ],
+ "p18": [
+  "Lukas Podolski 2023 (cropped).jpg"
+ ],
+ "removed": {
+  "art, by its name": 1,
+  "file name: a joining word": 36,
+  "file name: another player's last name": 11,
+  "file name: another player's whole name": 10,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "under 400 px, or very wide": 8,
+  "licence or author": 2,
+  "description: another player's last name": 2,
+  "a scene, by its text": 3,
+  "its text names another player": 1,
+  "also in another person's category": 1,
+  "a relative": 2,
+  "his whole name is not in its name or description": 32,
+  "art, by its text or categories": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lukas Podolski"
+   ],
+   "files": 4,
+   "skipped": [
+    [
+     "Mangal-Döner Restaurants",
+     "its title does not name him"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Lukas Podolski",
+    "Lukas Podolski by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lukas Podolski",
+    "Lukas Podolski by year",
+    "Lukas Podolski in 2004"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lukas Podolski",
+    "Lukas Podolski by year",
+    "Lukas Podolski in 2005"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lukas Podolski",
+    "Lukas Podolski by year",
+    "Lukas Podolski in 2006"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lukas Podolski",
+    "Lukas Podolski by year",
+    "Lukas Podolski in 2007"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lukas Podolski",
+    "Lukas Podolski by year",
+    "Lukas Podolski in 2009"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lukas Podolski",
+    "Lukas Podolski by year",
+    "Lukas Podolski in 2010"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lukas Podolski",
+    "Lukas Podolski by year",
+    "Lukas Podolski in 2011"
+   ],
+   "files": 16,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lukas Podolski",
+    "Lukas Podolski by year",
+    "Lukas Podolski in 2012"
+   ],
+   "files": 21,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lukas Podolski",
+    "Lukas Podolski by year",
+    "Lukas Podolski in 2013"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lukas Podolski",
+    "Lukas Podolski by year",
+    "Lukas Podolski in 2014"
+   ],
+   "files": 22,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lukas Podolski",
+    "Lukas Podolski by year",
+    "Lukas Podolski in 2015"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lukas Podolski",
+    "Lukas Podolski by year",
+    "Lukas Podolski in 2016"
+   ],
+   "files": 25,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lukas Podolski",
+    "Lukas Podolski by year",
+    "Lukas Podolski in 2017"
+   ],
+   "files": 13,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lukas Podolski",
+    "Lukas Podolski by year",
+    "Lukas Podolski in 2018"
+   ],
+   "files": 0,
+   "skipped": [
+    [
+     "Eröffnung Mangal Döner Köln",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Lukas Podolski",
+    "Lukas Podolski by year",
+    "Lukas Podolski in 2019"
+   ],
+   "files": 9,
+   "skipped": [
+    [
+     "Lukas Podolski - Champions for Charity 2019",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Lukas Podolski",
+    "Lukas Podolski by year",
+    "Lukas Podolski in 2023"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 137,
+ "someoneElse": [
+  [
+   "Lukas Podolski, friendly match Germany vs South Africa - by Tsutomu Takasu.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Messi Podolski Boateng bench 2010.jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "Messi Podolski Di Maria 2010.jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "Podolski Bolatti 2010.jpg",
+   "another player's last name",
+   "bolatti"
+  ],
+  [
+   "Özil podolski.JPG",
+   "another player's last name",
+   "ozil"
+  ],
+  [
+   "UEFA Euro 2012 qualifying - Austria vs Germany 2011-06-03 (15).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro 2012 qualifying - Austria vs Germany 2011-06-03 (26).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro 2012 qualifying - Austria vs Germany 2011-06-03 (04).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro 2012 qualifying - Austria vs Germany 2011-06-03 (11).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro 2012 qualifying - Austria vs Germany 2011-06-03 (12).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro 2012 qualifying - Austria vs Germany 2011-06-03 (16).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FIFA WC-qualification 2014 - Austria vs. Germany 2012-09-11 -Lukas Podolski 01.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Flickr - Ronnie Macdonald - Lee Cattermole, Jack Colback ^ Lukas Podolski.jpg",
+   "another player's whole name",
+   "lee cattermole"
+  ],
+  [
+   "Flickr - Ronnie Macdonald - Lukas Podolski ^ John O'Shea.jpg",
+   "another player's whole name",
+   "john o shea"
+  ],
+  [
+   "Flickr - Ronnie Macdonald - Lukas Podolski ^ Theo Walcott attack.jpg",
+   "another player's whole name",
+   "theo walcott"
+  ],
+  [
+   "Flickr - Ronnie Macdonald - Lukas Podolski, Santi Cazorla, John O'Shea ^ Gervinho.jpg",
+   "another player's whole name",
+   "john o shea"
+  ],
+  [
+   "Flickr - Ronnie Macdonald - Mikel Arteta ^ Lukas Podolski.jpg",
+   "another player's whole name",
+   "mikel arteta"
+  ],
+  [
+   "Lukas Podolski - João Pedro da Silva Pereira 20120609.jpg",
+   "another player's whole name",
+   "joao pedro"
+  ],
+  [
+   "Lukas Podolski - Nani 20120609.jpg",
+   "another player's last name",
+   "nani"
+  ],
+  [
+   "Santi Cazorla & Lukas Podolski.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Arsenal vs Fenerbahce (9611226325).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal vs Fenerbahce (9611226933).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal vs Fenerbahce (9611227081).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal vs Fenerbahce (9611227483).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal vs Fenerbahce (9614462514).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2014–15 Süper Lig Cup & 2014–15 Turkish Cup.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Lukas Podolski has words with Tony Pulis (12320487033).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Lukas Podolski x Serge Gnabry warm up v Sunderland - 22 Feb 2014 (cropped).jpg",
+   "another player's whole name",
+   "serge gnabry"
+  ],
+  [
+   "Lukas Podolski x Serge Gnabry warm up v Sunderland - 22 Feb 2014.jpg",
+   "another player's whole name",
+   "serge gnabry"
+  ],
+  [
+   "Philipp Lahm lifts the 2014 FIFA World Cup.jpg",
+   "another player's whole name",
+   "philipp lahm"
+  ],
+  [
+   "Podolski scores, 2014 FA Cup 4th rd, Arsenal vs Coventry.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Roman Weidenfeller & Lukas Podolski - The 2014 FIFA World Cup Final - 140713-9724-jikatu (14463174390).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-6943.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-6944.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-6955.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-6960.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-6961.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-6962.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-6965.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-6966.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-6967.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-6968.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-6969.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-6970.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-6974.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-6983.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-7002.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-7006.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-7013.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Pressetermin Lukas Podolski und Nico Rosberg, Airport Köln-Bonn-7032.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Genta Miura Gamba Osaka 2017.jpg",
+   "another player's whole name",
+   "genta miura"
+  ],
+  [
+   "Training Kölner Haie, DEL Winter Game 2019. Rheinenergiestadion Köln-3132.jpg",
+   "another player's last name",
+   "winter"
+  ],
+  [
+   "Training Kölner Haie, DEL Winter Game 2019. Rheinenergiestadion Köln-3134.jpg",
+   "another player's last name",
+   "winter"
+  ],
+  [
+   "Training Kölner Haie, DEL Winter Game 2019. Rheinenergiestadion Köln-3138.jpg",
+   "another player's last name",
+   "winter"
+  ],
+  [
+   "Training Kölner Haie, DEL Winter Game 2019. Rheinenergiestadion Köln-3143.jpg",
+   "another player's last name",
+   "winter"
+  ],
+  [
+   "Training Kölner Haie, DEL Winter Game 2019. Rheinenergiestadion Köln-3201.jpg",
+   "another player's last name",
+   "winter"
+  ],
+  [
+   "Training Kölner Haie, DEL Winter Game 2019. Rheinenergiestadion Köln-3209.jpg",
+   "another player's last name",
+   "winter"
+  ]
+ ],
+ "doubts": [
+  [
+   "Lukas Podolski 20120609.jpg",
+   "description: another player's last name",
+   "gomez"
+  ],
+  [
+   "Lukas Podolski celebrates his goal 3.jpg",
+   "its text names another player",
+   "\"per mertesacker\""
+  ],
+  [
+   "Lukas Podolski celebrates his goal 4 (8012694006).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Mikel Arteta\")"
+  ],
+  [
+   "Lukas Podolski Arka Fundacja Dzieci IMG 0013.jpg",
+   "a relative",
+   "\"children\""
+  ],
+  [
+   "Lukas Podolski Arka Fundacja Dzieci IMG 9978.jpg",
+   "a relative",
+   "\"children\""
+  ],
+  [
+   "Pressekonferenz Kölner Sportjahr 2019-3161.jpg",
+   "description: another player's last name",
+   "winter"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lukas Podolski (37322776096) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_(37322776096)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Lukas_Podolski_%2837322776096%29_%28cropped%29.jpg/500px-Lukas_Podolski_%2837322776096%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1693,
+    "h": 2259,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Lukas_Podolski_%2837322776096%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2017-09-09 20:08",
+   "object": "Lukas Podolski (37322776096) (cropped)",
+   "desc": "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-44.jpg",
+   "cats": [
+    "Gamba Osaka vs Vissel Kobe, 9 September 2017",
+    "Lukas Podolski in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2017"
+    ]
+   ],
+   "photoKey": "lukaspodolski37322776096",
+   "photoNumber": "37322776096",
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1693 x 2259: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Lukas Podolski, 2012-08-18.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski,_2012-08-18.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Lukas_Podolski%2C_2012-08-18.jpg/500px-Lukas_Podolski%2C_2012-08-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 958,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 3450,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Lukas_Podolski%2C_2012-08-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2012-08-18",
+   "object": "Lukas Podolski, 2012-08-18",
+   "desc": "Lukas Podolski against Sunderland.",
+   "cats": [
+    "Arsenal FC vs Sunderland AFC, 18 August, 2012",
+    "Lukas Podolski in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2012"
+    ]
+   ],
+   "photoKey": "lukaspodolski20120818",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "1800 x 3450: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Lukas-Podolski-2014-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas-Podolski-2014-1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lukas-Podolski-2014-1.jpg/500px-Lukas-Podolski-2014-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Lukas-Podolski-2014-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Michael Schilling",
+   "date": "2014-08-06 19:26:08",
+   "object": "Lukas-Podolski-2014-1",
+   "desc": "Lukas Podolski attend the German premiere of the film \"The Expendables 3\" at Residenz cinema on August 6, 2014 in Cologne, Germany.",
+   "cats": [
+    "Lukas Podolski in 2014",
+    "The Expendables 3"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2014"
+    ]
+   ],
+   "photoKey": "lukaspodolski20141",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1200 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Lukas-Podolski-2014-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas-Podolski-2014-3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Lukas-Podolski-2014-3.jpg/500px-Lukas-Podolski-2014-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Lukas-Podolski-2014-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Michael Schilling",
+   "date": "2014-08-06 19:26:08",
+   "object": "Lukas-Podolski-2014-3",
+   "desc": "Lukas Podolski attend the German premiere of the film \"The Expendables 3\" at Residenz cinema on August 6, 2014 in Cologne, Germany.",
+   "cats": [
+    "Lukas Podolski in 2014",
+    "The Expendables 3"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2014"
+    ]
+   ],
+   "photoKey": "lukaspodolski20143",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1200 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Lukas Podolski celebrates his goal 2 (8012686865).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_celebrates_his_goal_2_(8012686865).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Lukas_Podolski_celebrates_his_goal_2_%288012686865%29.jpg/500px-Lukas_Podolski_celebrates_his_goal_2_%288012686865%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 5184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Lukas_Podolski_celebrates_his_goal_2_%288012686865%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2012-09-15 15:31",
+   "object": "Lukas Podolski celebrates his goal 2 (8012686865)",
+   "desc": "Lukas Podolski celbrates his goal 2",
+   "cats": [
+    "Lukas Podolski in 2012",
+    "Southampton F.C."
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2012"
+    ]
+   ],
+   "photoKey": "lukaspodolskicelebrateshisgoal28012686865",
+   "photoNumber": "8012686865",
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "3456 x 5184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Lukas Podolski Goal (12150356253).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_Goal_(12150356253).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Lukas_Podolski_Goal_%2812150356253%29.jpg/500px-Lukas_Podolski_Goal_%2812150356253%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 975,
+    "h": 650,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Lukas_Podolski_Goal_%2812150356253%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kieran Clarke",
+   "date": "2014-01-24 21:00",
+   "object": "Lukas Podolski Goal (12150356253)",
+   "desc": "Lukas Podolski Goal - Arsenal vs Coventry City",
+   "cats": [
+    "Association football matches at Emirates Stadium",
+    "FA Cup 2013-2014",
+    "Lukas Podolski in 2014",
+    "Matches of Arsenal F.C. in 2014",
+    "Matches of Coventry City FC"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2014"
+    ]
+   ],
+   "photoKey": "lukaspodolskigoal12150356253",
+   "photoNumber": "12150356253",
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "975 x 650: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Poldi kommt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Poldi_kommt.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Poldi_kommt.jpg/500px-Poldi_kommt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3008,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Poldi_kommt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "StagiaireMGIMO",
+   "date": "2014-07-16 18:19:48",
+   "object": "Poldi kommt",
+   "desc": "Empfang von Lukas Podolski im Kölner Rathaus nach dem Gewinn der Fussball Weltmeisterschaft 2014",
+   "cats": [
+    "Empfang für Fußball-Weltmeister 2014 im Kölner Rathaus",
+    "Lukas Podolski in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2014"
+    ]
+   ],
+   "photoKey": "poldikommt",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2014\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "3008 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Lukas Podolski, Germany national football team (01).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski,_Germany_national_football_team_(01).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Lukas_Podolski%2C_Germany_national_football_team_%2801%29.jpg/500px-Lukas_Podolski%2C_Germany_national_football_team_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Lukas_Podolski%2C_Germany_national_football_team_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 13:44, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Lukas Podolski, Germany national football team (01)",
+   "desc": "Lukas Podolski ( 1. FC Köln ), german national football team",
+   "cats": [
+    "Lukas Podolski in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2011"
+    ]
+   ],
+   "photoKey": "lukaspodolskigermanynationalfootballteam01",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1200 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Lukas Podolski, Germany national football team (02).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski,_Germany_national_football_team_(02).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Lukas_Podolski%2C_Germany_national_football_team_%2802%29.jpg/500px-Lukas_Podolski%2C_Germany_national_football_team_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Lukas_Podolski%2C_Germany_national_football_team_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 13:44, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Lukas Podolski, Germany national football team (02)",
+   "desc": "Lukas Podolski ( 1. FC Köln ), german national football team",
+   "cats": [
+    "Lukas Podolski in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2011"
+    ]
+   ],
+   "photoKey": "lukaspodolskigermanynationalfootballteam02",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1600 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Lukas Podolski Germany 2006.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_Germany_2006.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Lukas_Podolski_Germany_2006.jpg/500px-Lukas_Podolski_Germany_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 403,
+    "original": false
+   },
+   "original": {
+    "w": 621,
+    "h": 500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Lukas_Podolski_Germany_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Tikin",
+   "date": "2006-03",
+   "object": "Lukas Podolski Germany 2006",
+   "desc": "Imagen de Podolski golpeando el balón",
+   "cats": [
+    "Lukas Podolski in 2006"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2006"
+    ]
+   ],
+   "photoKey": "lukaspodolskigermany2006",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2006\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15, agreeing with its subcategory's year",
+    "621 x 500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Alter Markt jubelt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alter_Markt_jubelt.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Alter_Markt_jubelt.jpg/500px-Alter_Markt_jubelt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3008,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Alter_Markt_jubelt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "StagiaireMGIMO",
+   "date": "2014-07-16 18:51:44",
+   "object": "Alter Markt jubelt",
+   "desc": "Empfang von Lukas Podolski im Kölner Rathaus nach dem Gewinn der Fussball Weltmeisterschaft 2014",
+   "cats": [
+    "Empfang für Fußball-Weltmeister 2014 im Kölner Rathaus",
+    "Jürgen Roters in 2014",
+    "Lukas Podolski in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2014"
+    ]
+   ],
+   "photoKey": "altermarktjubelt",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2014\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "3008 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Autogramm vom Weltmeister.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Autogramm_vom_Weltmeister.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Autogramm_vom_Weltmeister.jpg/500px-Autogramm_vom_Weltmeister.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 431,
+    "original": false
+   },
+   "original": {
+    "w": 2269,
+    "h": 1954,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Autogramm_vom_Weltmeister.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "StagiaireMGIMO",
+   "date": "2014-07-16 18:49:22",
+   "object": "Autogramm vom Weltmeister",
+   "desc": "Empfang von Lukas Podolski im Kölner Rathaus nach dem Gewinn der Fussball Weltmeisterschaft 2014",
+   "cats": [
+    "Empfang für Fußball-Weltmeister 2014 im Kölner Rathaus",
+    "Lukas Podolski in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2014"
+    ]
+   ],
+   "photoKey": "autogrammvomweltmeister",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2014\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "2269 x 1954: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Das Goldene Buch.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Das_Goldene_Buch.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Das_Goldene_Buch.jpg/500px-Das_Goldene_Buch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3008,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Das_Goldene_Buch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "StagiaireMGIMO",
+   "date": "2014-07-16 18:30:50",
+   "object": "Das Goldene Buch",
+   "desc": "Empfang von Lukas Podolski im Kölner Rathaus nach dem Gewinn der Fussball Weltmeisterschaft 2014",
+   "cats": [
+    "Empfang für Fußball-Weltmeister 2014 im Kölner Rathaus",
+    "Gästebuch der Stadt Köln",
+    "Jürgen Roters in 2014",
+    "Lukas Podolski in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2014"
+    ]
+   ],
+   "photoKey": "dasgoldenebuch",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2014\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "3008 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Flickr - Ronnie Macdonald - Lukas Podolski.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Ronnie_Macdonald_-_Lukas_Podolski.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Flickr_-_Ronnie_Macdonald_-_Lukas_Podolski.jpg/500px-Flickr_-_Ronnie_Macdonald_-_Lukas_Podolski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Flickr_-_Ronnie_Macdonald_-_Lukas_Podolski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2012-08-18 15:46",
+   "object": "Flickr - Ronnie Macdonald - Lukas Podolski",
+   "desc": "Lukas Podolski",
+   "cats": [
+    "Arsenal FC vs Sunderland AFC, 18 August, 2012",
+    "Lukas Podolski in 2012",
+    "People with Adidas association football shoes",
+    "People with Nike association football jerseys"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2012"
+    ]
+   ],
+   "photoKey": "flickrronniemacdonaldlukaspodolski",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "ICMB Łukasiewicz, Instytut Ceramiki i Materiałów Budowlanych, Warsaw, Navee, Lukas Podolski.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ICMB_%C5%81ukasiewicz,_Instytut_Ceramiki_i_Materia%C5%82%C3%B3w_Budowlanych,_Warsaw,_Navee,_Lukas_Podolski.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/ICMB_%C5%81ukasiewicz%2C_Instytut_Ceramiki_i_Materia%C5%82%C3%B3w_Budowlanych%2C_Warsaw%2C_Navee%2C_Lukas_Podolski.jpg/500px-ICMB_%C5%81ukasiewicz%2C_Instytut_Ceramiki_i_Materia%C5%82%C3%B3w_Budowlanych%2C_Warsaw%2C_Navee%2C_Lukas_Podolski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 393,
+    "original": false
+   },
+   "original": {
+    "w": 3442,
+    "h": 2706,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/ICMB_%C5%81ukasiewicz%2C_Instytut_Ceramiki_i_Materia%C5%82%C3%B3w_Budowlanych%2C_Warsaw%2C_Navee%2C_Lukas_Podolski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Wistula",
+   "date": "2026-06-03 14:36:09",
+   "object": "ICMB Łukasiewicz, Instytut Ceramiki i Materiałów Budowlanych, Warsaw, Navee, Lukas Podolski",
+   "desc": "ICMB Łukasiewicz, Instytut Ceramiki i Materiałów Budowlanych, Warsaw, Navee, Lukas Podolski",
+   "cats": [
+    "Institute of Ceramics and Building Materials in Warsaw",
+    "June 2026 in Warsaw",
+    "Lukas Podolski",
+    "Navee scooter",
+    "Outdoor advertising in Warsaw"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lukas Podolski"
+    ]
+   ],
+   "photoKey": "icmblukasiewiczinstytutceramikiimaterialowbudowlanychwarsawnaveelukaspodolski",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lukas Podolski\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3442 x 2706: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Lukas Podolski.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Lukas_Podolski.JPG/500px-Lukas_Podolski.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1007,
+    "original": false
+   },
+   "original": {
+    "w": 704,
+    "h": 1418,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lukas_Podolski.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "MKBN",
+   "date": "8 April 2006, 15:29:16 (according to Exi",
+   "object": "Lukas Podolski",
+   "desc": "Lukas Podolski during the game FC Cologne vs. VfL Wolfsburg.",
+   "cats": [
+    "Lukas Podolski in 2006",
+    "People with Adidas association football jerseys"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2006"
+    ]
+   ],
+   "photoKey": "lukaspodolski",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2006\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15, agreeing with its subcategory's year",
+    "704 x 1418: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Lukas Podolski, Germany national football team (04).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski,_Germany_national_football_team_(04).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Lukas_Podolski%2C_Germany_national_football_team_%2804%29.jpg/500px-Lukas_Podolski%2C_Germany_national_football_team_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Lukas_Podolski%2C_Germany_national_football_team_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 13:44, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Lukas Podolski, Germany national football team (04)",
+   "desc": "Lukas Podolski ( 1. FC Köln ), german national football team",
+   "cats": [
+    "Lukas Podolski in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2011"
+    ]
+   ],
+   "photoKey": "lukaspodolskigermanynationalfootballteam04",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1600 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Lukas-Podolski-2014-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas-Podolski-2014-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Lukas-Podolski-2014-2.jpg/500px-Lukas-Podolski-2014-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Lukas-Podolski-2014-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Michael Schilling",
+   "date": "2014-08-06 19:26:08",
+   "object": "Lukas-Podolski-2014-2",
+   "desc": "Lukas Podolski attend the German premiere of the film \"The Expendables 3\" at Residenz cinema on August 6, 2014 in Cologne, Germany.",
+   "cats": [
+    "Lukas Podolski in 2014",
+    "The Expendables 3",
+    "The Expendables films"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2014"
+    ]
+   ],
+   "photoKey": "lukaspodolski20142",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Lukas Podolski, Germany national football team (06).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski,_Germany_national_football_team_(06).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Lukas_Podolski%2C_Germany_national_football_team_%2806%29.jpg/500px-Lukas_Podolski%2C_Germany_national_football_team_%2806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Lukas_Podolski%2C_Germany_national_football_team_%2806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 13:44, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Lukas Podolski, Germany national football team (06)",
+   "desc": "Lukas Podolski ( 1. FC Köln ), german national football team",
+   "cats": [
+    "Lukas Podolski in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2011"
+    ]
+   ],
+   "photoKey": "lukaspodolskigermanynationalfootballteam06",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1600 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Lukas Podolski 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Lukas_Podolski_2.jpg/500px-Lukas_Podolski_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 470,
+    "original": false
+   },
+   "original": {
+    "w": 567,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Lukas_Podolski_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Новикова Юлия",
+   "date": "2009-10-10",
+   "object": "Lukas Podolski 2",
+   "desc": "Lukas Podolski",
+   "cats": [
+    "Lukas Podolski in 2009",
+    "Russia - Germany, 10 Oct 2009"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2009"
+    ]
+   ],
+   "photoKey": "lukaspodolski2",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2009\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15, agreeing with its subcategory's year",
+    "567 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "Lukas Podolski, Germany national football team (07).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski,_Germany_national_football_team_(07).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Lukas_Podolski%2C_Germany_national_football_team_%2807%29.jpg/500px-Lukas_Podolski%2C_Germany_national_football_team_%2807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Lukas_Podolski%2C_Germany_national_football_team_%2807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 13:44, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Lukas Podolski, Germany national football team (07)",
+   "desc": "Lukas Podolski ( 1. FC Köln ), german national football team",
+   "cats": [
+    "Germany national football team jersey (2010, home)",
+    "Lukas Podolski in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2011"
+    ]
+   ],
+   "photoKey": "lukaspodolskigermanynationalfootballteam07",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1600 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "Lukas Podolski (12714785385).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_(12714785385).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Lukas_Podolski_%2812714785385%29.jpg/500px-Lukas_Podolski_%2812714785385%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 939,
+    "h": 626,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Lukas_Podolski_%2812714785385%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kieran Clarke",
+   "date": "2014-02-22 15:58",
+   "object": "Lukas Podolski (12714785385)",
+   "desc": "Lukas Podolski",
+   "cats": [
+    "FA Premier League season 2013-2014",
+    "Lukas Podolski in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2014"
+    ]
+   ],
+   "photoKey": "lukaspodolski12714785385",
+   "photoNumber": "12714785385",
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "939 x 626: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "Lukas Podolski, Germany national football team (08).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski,_Germany_national_football_team_(08).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Lukas_Podolski%2C_Germany_national_football_team_%2808%29.jpg/500px-Lukas_Podolski%2C_Germany_national_football_team_%2808%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Lukas_Podolski%2C_Germany_national_football_team_%2808%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 13:44, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Lukas Podolski, Germany national football team (08)",
+   "desc": "Lukas Podolski ( 1. FC Köln ), german national football team",
+   "cats": [
+    "Germany national football team jersey (2010, home)",
+    "Lukas Podolski in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2011"
+    ]
+   ],
+   "photoKey": "lukaspodolskigermanynationalfootballteam08",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1600 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "Lukas Podolski, Germany national football team (03).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski,_Germany_national_football_team_(03).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lukas_Podolski%2C_Germany_national_football_team_%2803%29.jpg/500px-Lukas_Podolski%2C_Germany_national_football_team_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Lukas_Podolski%2C_Germany_national_football_team_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 13:44, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Lukas Podolski, Germany national football team (03)",
+   "desc": "Lukas Podolski ( 1. FC Köln ), german national football team",
+   "cats": [
+    "Lukas Podolski in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2011"
+    ]
+   ],
+   "photoKey": "lukaspodolskigermanynationalfootballteam03",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "Lukas Podolski, Germany national football team (05).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski,_Germany_national_football_team_(05).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lukas_Podolski%2C_Germany_national_football_team_%2805%29.jpg/500px-Lukas_Podolski%2C_Germany_national_football_team_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Lukas_Podolski%2C_Germany_national_football_team_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 13:44, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Lukas Podolski, Germany national football team (05)",
+   "desc": "Lukas Podolski ( 1. FC Köln ), german national football team",
+   "cats": [
+    "Lukas Podolski in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lukas Podolski",
+     "Lukas Podolski by year",
+     "Lukas Podolski in 2011"
+    ]
+   ],
+   "photoKey": "lukaspodolskigermanynationalfootballteam05",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lukas Podolski > Lukas Podolski by year > Lukas Podolski in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 25,
+ "at": "2026-12-02T20:23:28.040Z"
+}

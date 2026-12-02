@@ -1,0 +1,1514 @@
+{
+ "id": "Q129027",
+ "name": "Paul Pogba",
+ "era": "stopped in 2015 or later",
+ "rank": 49,
+ "category": "Paul Pogba",
+ "categoriesOnRecord": [
+  "Paul Pogba"
+ ],
+ "p18": [
+  "Paul Pogba Cannes 2025.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 4,
+  "file name: a joining word": 33,
+  "file name: another player's last name": 18,
+  "file name: its name is about a club or a place, not him": 20,
+  "file name: another player's whole name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "description: another player's last name": 1,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 10,
+  "its date and its subcategory's year disagree": 2,
+  "his whole name is not in its name or description": 152,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Paul Pogba"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Paul Pogba",
+    "Paul Pogba by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Paul Pogba",
+    "Paul Pogba by year",
+    "Paul Pogba in 2012"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Paul Pogba",
+    "Paul Pogba by year",
+    "Paul Pogba in 2013"
+   ],
+   "files": 17,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Paul Pogba",
+    "Paul Pogba by year",
+    "Paul Pogba in 2014"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Paul Pogba",
+    "Paul Pogba by year",
+    "Paul Pogba in 2016"
+   ],
+   "files": 29,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Paul Pogba",
+    "Paul Pogba by year",
+    "Paul Pogba in 2017"
+   ],
+   "files": 61,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Paul Pogba",
+    "Paul Pogba by year",
+    "Paul Pogba in 2018"
+   ],
+   "files": 34,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Paul Pogba",
+    "Paul Pogba by year",
+    "Paul Pogba in 2019"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Paul Pogba",
+    "Paul Pogba by year",
+    "Paul Pogba in 2021"
+   ],
+   "files": 60,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Paul Pogba",
+    "Paul Pogba by year",
+    "Paul Pogba in 2022"
+   ],
+   "files": 34,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Paul Pogba",
+    "Paul Pogba by year",
+    "Paul Pogba in 2025"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 266,
+ "someoneElse": [
+  [
+   "France U-19 players vs Spain U-19.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League - Álvaro Arbeloa & Paul Pogba.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League 14 (cropped).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League 14.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League 27.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League A 07.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League B 04.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League B 07.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League B 08.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League B 10.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League B 11.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League B 12.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League B 16.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League B 17.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League B 18.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Juventus line-up vs Malmoe 2014.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Singapore Selection vs Juventus, 2014, Paul Pogba.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Frosinone Calcio - Stadio Matusa - vs Juventus 7 2 2016 0-2 - DSC 8749 - Paul Pogba (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Frosinone Calcio - Stadio Matusa - vs Juventus 7 2 2016 0-2 - DSC 8749.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Frosinone Calcio - Stadio Matusa - vs Juventus 7 2 2016 0-2 - DSC 8907.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Manchester United v Bournemouth, March 2017 (13).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Bournemouth, March 2017 (15).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (06).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (07).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (09).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (15).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (16).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (24).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (25).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (12).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (14).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (16).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (22).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (33).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paul Pogba 9 March 2017 (cropped).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 08.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 13.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 14.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 15.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 28.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 33.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 35.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 39.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "France champion of the Football World Cup Russia 2018 (Mabppé, Griezmann, Nabil Fekir, Olivier Giroud)).jpg",
+   "another player's whole name",
+   "nabil fekir"
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (02).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (06).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (07).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (10).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (13).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (16).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (17).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (18).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (21).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (22).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (23).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (24).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (26).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (27).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (29).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (02).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (34).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 15 February 2022 (31).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 15 February 2022 (36).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 15 February 2022 (39).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 15 February 2022 (42).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 15 February 2022 (43).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (11).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (22).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (24).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (30).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Match au Stade Général Lansana Conté de Nongo.jpg",
+   "another player's last name",
+   "conte"
+  ],
+  [
+   "Stade Général Lansana Conté de Nongo 11.jpg",
+   "another player's last name",
+   "conte"
+  ]
+ ],
+ "doubts": [
+  [
+   "Manchester United v Zorya Luhansk, September 2016 (07) - Paul Pogba (edited).jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Paul Pogba, Hull City v Man Utd 20160827.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Tom Huddlestone\")"
+  ],
+  [
+   "Adidas Predator 18 Firm Ground (Paul Pogba) 01.jpg",
+   "its date and its subcategory's year disagree",
+   "2024 in \"Paul Pogba in 2018\""
+  ],
+  [
+   "Adidas Predator 18 Firm Ground (Paul Pogba) 02.jpg",
+   "its date and its subcategory's year disagree",
+   "2024 in \"Paul Pogba in 2018\""
+  ],
+  [
+   "Save the Dream at the Supercoppa (29878345153).jpg",
+   "its text names another player",
+   "\"arturo vidal\""
+  ],
+  [
+   "Save the Dream at the Supercoppa (30510310485).jpg",
+   "its text names another player",
+   "\"leonardo bonucci\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Paul Pogba Cannes 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Pogba_Cannes_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Paul_Pogba_Cannes_2025.jpg/500px-Paul_Pogba_Cannes_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 631,
+    "original": false
+   },
+   "original": {
+    "w": 2852,
+    "h": 3600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Paul_Pogba_Cannes_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gilzetbase",
+   "date": "2025-05-21 20:18:44",
+   "object": "Paul Pogba Cannes 2025",
+   "desc": "Paul Pogba à Cannes 2025 par Gil Zetbase",
+   "cats": [
+    "Men wearing glasses in France",
+    "Paul Pogba in 2025",
+    "Photographs by Gil Zetbase"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2025"
+    ]
+   ],
+   "photoKey": "paulpogbacannes2025",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2852 x 3600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "FRA-ARG (11) - Paul Pogba (cropped 2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FRA-ARG_(11)_-_Paul_Pogba_(cropped_2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/FRA-ARG_%2811%29_-_Paul_Pogba_%28cropped_2%29.jpg/500px-FRA-ARG_%2811%29_-_Paul_Pogba_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 667,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/FRA-ARG_%2811%29_-_Paul_Pogba_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "Taken on 2 July 2018, 22:32:27",
+   "object": "FRA-ARG (11) - Paul Pogba (cropped 2)",
+   "desc": "French footballer Paul Pogba with national team at the 2018 FIFA World Cup.",
+   "cats": [
+    "2018 FIFA World Cup Match 50, France v Argentina",
+    "2018 portrait photographs of men",
+    "Paul Pogba in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2018"
+    ]
+   ],
+   "photoKey": "fraarg11paulpogba",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "667 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Paul Pogba 2017-03-09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Pogba_2017-03-09.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Paul_Pogba_2017-03-09.jpg/500px-Paul_Pogba_2017-03-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 652,
+    "original": false
+   },
+   "original": {
+    "w": 1127,
+    "h": 1469,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Paul_Pogba_2017-03-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2017-03-09",
+   "object": "Paul Pogba 2017-03-09",
+   "desc": "Manchester United footballer Paul Pogba in 2017 UEFA Europa league match in Rostov, Russia.",
+   "cats": [
+    "FC Rostov v Manchester United, 9 March 2017",
+    "Paul Pogba in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2017"
+    ]
+   ],
+   "photoKey": "paulpogba20170309",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1127 x 1469: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Paul Pogba'13.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Pogba%2713.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Paul_Pogba%2713.JPG/500px-Paul_Pogba%2713.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 724,
+    "original": false
+   },
+   "original": {
+    "w": 1515,
+    "h": 2194,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Paul_Pogba%2713.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2013-12-10 21:56:12",
+   "object": "Paul Pogba'13",
+   "desc": "Paul Pogba",
+   "cats": [
+    "Galatasaray SK vs Juventus FC, 10/11 December 2013 Champions League",
+    "Juventus FC team jerseys (Nike)",
+    "Paul Pogba in 2013",
+    "Scudetto on association football jerseys"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2013"
+    ]
+   ],
+   "photoKey": "paulpogba13",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2013\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "1515 x 2194: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Paul Bogda 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Bogda_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Paul_Bogda_2025.jpg/500px-Paul_Bogda_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 6336,
+    "h": 9520,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Paul_Bogda_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gilzetbase",
+   "date": "2025-05-21 20:18:26",
+   "object": "Paul Bogda 2025",
+   "desc": "Paul Pogba à Cannes 2025 par Gil Zetbase",
+   "cats": [
+    "Men wearing glasses in France",
+    "Paul Pogba in 2025",
+    "Photographs by Gil Zetbase"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2025"
+    ]
+   ],
+   "photoKey": "paulbogda2025",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2025\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "6336 x 9520: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "FRA-ARG (11) - Paul Pogba (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FRA-ARG_(11)_-_Paul_Pogba_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/FRA-ARG_%2811%29_-_Paul_Pogba_%28cropped%29.jpg/500px-FRA-ARG_%2811%29_-_Paul_Pogba_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 571,
+    "original": false
+   },
+   "original": {
+    "w": 875,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/FRA-ARG_%2811%29_-_Paul_Pogba_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Original: Антон Зайцев / Derivative work: Danyele , Bogomolov.PL",
+   "date": "2018-07-02 22:32:27",
+   "object": "FRA-ARG (11) - Paul Pogba (cropped)",
+   "desc": "French footballer Paul Pogba with national team at the 2018 FIFA World Cup.",
+   "cats": [
+    "2018 FIFA World Cup Match 50, France v Argentina",
+    "Paul Pogba in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2018"
+    ]
+   ],
+   "photoKey": "fraarg11paulpogba",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "875 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Paul Pogba 144858cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Pogba_144858cropped.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Paul_Pogba_144858cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 432,
+    "h": 621,
+    "original": true
+   },
+   "original": {
+    "w": 432,
+    "h": 621,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Paul_Pogba_144858cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Станислав Ведмидь",
+   "date": "2016-12-08",
+   "object": "Paul Pogba 144858cropped",
+   "desc": "Paul Pogba celebrating a goal with his Manchester United team-mates during Europa League clash against Zorya Lugansk on 8 December 2016",
+   "cats": [
+    "2016-12-08 Zorya Luhansk vs Manchester United",
+    "Paul Pogba in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2016"
+    ]
+   ],
+   "photoKey": "paulpogba144858cropped",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2016\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "432 x 621: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Paul Pogba 20140816.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Pogba_20140816.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Paul_Pogba_20140816.jpg/500px-Paul_Pogba_20140816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4896,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Paul_Pogba_20140816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Muhammad Ashiq from Singapore, Singapore",
+   "date": "Taken on 16 August 2014, 19:31",
+   "object": "Paul Pogba 20140816",
+   "desc": "Paul Pogba playing for Juventus FC in a pre-season friendly against Singapore Selection, August 2014.",
+   "cats": [
+    "Juventus FC team jerseys (Nike)",
+    "Paul Pogba in 2014",
+    "Singapore Selection vs Juventus FC, 16 August 2014, Exhibition Game"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2014"
+    ]
+   ],
+   "photoKey": "paulpogba20140816",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "4896 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Paul Pogba - 2013 - France.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Pogba_-_2013_-_France.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Paul_Pogba_-_2013_-_France.jpg/500px-Paul_Pogba_-_2013_-_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 541,
+    "original": false
+   },
+   "original": {
+    "w": 735,
+    "h": 796,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Paul_Pogba_-_2013_-_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Original: Shory~commonswiki / Derivative work: Danyele",
+   "date": "2013-03-22 21:05:13",
+   "object": "Paul Pogba - 2013 - France",
+   "desc": "Paul Pogba avec la France face à la Georgie, le 22 mars 2013.",
+   "cats": [
+    "Paul Pogba in 2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2013"
+    ]
+   ],
+   "photoKey": "paulpogba2013france",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2013\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "735 x 796: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Paul Pogba in 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Pogba_in_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Paul_Pogba_in_2018.jpg/500px-Paul_Pogba_in_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 736,
+    "original": false
+   },
+   "original": {
+    "w": 628,
+    "h": 924,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Paul_Pogba_in_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-15 19:00:31",
+   "object": "Paul Pogba in 2018",
+   "desc": "Франция - чемпион! Дождливая церемония награждения в «Лужниках»",
+   "cats": [
+    "Final of the 2018 FIFA World Cup",
+    "Paul Pogba in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2018"
+    ]
+   ],
+   "photoKey": "paulpogbain2018",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "628 x 924: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Paul Bogda cannes 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Bogda_cannes_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Paul_Bogda_cannes_2025.jpg/500px-Paul_Bogda_cannes_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 6336,
+    "h": 9520,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Paul_Bogda_cannes_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gilzetbase",
+   "date": "2025-05-21 20:18:44",
+   "object": "Paul Bogda cannes 2025",
+   "desc": "Paul Pogba à Cannes 2025 par Gil Zetbase",
+   "cats": [
+    "Men wearing glasses in France",
+    "Paul Pogba in 2025",
+    "Photographs by Gil Zetbase"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2025"
+    ]
+   ],
+   "photoKey": "paulbogdacannes2025",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2025\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "6336 x 9520: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Paul Pogba Juventus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Pogba_Juventus.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Paul_Pogba_Juventus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 433,
+    "h": 568,
+    "original": true
+   },
+   "original": {
+    "w": 433,
+    "h": 568,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Paul_Pogba_Juventus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Валерий Дудуш",
+   "date": "2012-12-06 01:57:38",
+   "object": "Paul Pogba Juventus",
+   "desc": "paul pogba ex manchester united",
+   "cats": [
+    "2012-12-05 Shakhtar Donetsk vs Juventus",
+    "Juventus FC team jerseys (Nike)",
+    "Paul Pogba in 2012",
+    "Scudetto on association football jerseys"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2012"
+    ]
+   ],
+   "photoKey": "paulpogbajuventus",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "433 x 568: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Paul Pogba Juventus (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Pogba_Juventus_(2).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Paul_Pogba_Juventus_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 453,
+    "h": 517,
+    "original": true
+   },
+   "original": {
+    "w": 453,
+    "h": 517,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Paul_Pogba_Juventus_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Станислав Ведмидь",
+   "date": "2012-12-06 12:20:21",
+   "object": "Paul Pogba Juventus (2)",
+   "desc": "Paul Pogba",
+   "cats": [
+    "2012-12-05 Shakhtar Donetsk vs Juventus",
+    "Juventus FC team jerseys (Nike)",
+    "Paul Pogba in 2012",
+    "Scudetto on association football jerseys"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2012"
+    ]
+   ],
+   "photoKey": "paulpogbajuventus2",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "453 x 517: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Paul Pogba at the 2025 Cannes Film Festival 04 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Pogba_at_the_2025_Cannes_Film_Festival_04_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Paul_Pogba_at_the_2025_Cannes_Film_Festival_04_%28cropped%29.jpg/500px-Paul_Pogba_at_the_2025_Cannes_Film_Festival_04_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 663,
+    "original": false
+   },
+   "original": {
+    "w": 1070,
+    "h": 1419,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Paul_Pogba_at_the_2025_Cannes_Film_Festival_04_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gabriel Hutchinson",
+   "date": "2025-05-19 18:34:36",
+   "object": "Paul Pogba at the 2025 Cannes Film Festival 04 (cropped)",
+   "desc": "Paul Pogba attends the premiere for \"Highest 2 Lowest\" at the 2025 Cannes Film Festival",
+   "cats": [
+    "2025 Cannes Film Festival Premiere of Highest 2 Lowest",
+    "Paul Pogba in 2025"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2025"
+    ]
+   ],
+   "photoKey": "paulpogbaatthe2025cannesfilmfestival04",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2025\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "1070 x 1419: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "FRA-ARG (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FRA-ARG_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/FRA-ARG_%2811%29.jpg/500px-FRA-ARG_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 403,
+    "original": false
+   },
+   "original": {
+    "w": 1241,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/FRA-ARG_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-02 22:32:27",
+   "object": "FRA-ARG (11)",
+   "desc": "Paul Pogba",
+   "cats": [
+    "2018 FIFA World Cup Match 50, France v Argentina",
+    "Paul Pogba in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2018"
+    ]
+   ],
+   "photoKey": "fraarg11",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "1241 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Zarya-MU (12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zarya-MU_(12).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Zarya-MU_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 402,
+    "h": 429,
+    "original": true
+   },
+   "original": {
+    "w": 402,
+    "h": 429,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Zarya-MU_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Станислав Ведмидь",
+   "date": "2016-12-11 16:18:25",
+   "object": "Zarya-MU (12)",
+   "desc": "Paul Pogba",
+   "cats": [
+    "2016-12-08 Zorya Luhansk vs Manchester United",
+    "Paul Pogba in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2016"
+    ]
+   ],
+   "photoKey": "zaryamu12",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2016\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "402 x 429: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Paul Pogba at the 2025 Cannes Film Festival 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Pogba_at_the_2025_Cannes_Film_Festival_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Paul_Pogba_at_the_2025_Cannes_Film_Festival_03.jpg/500px-Paul_Pogba_at_the_2025_Cannes_Film_Festival_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 5504,
+    "h": 8256,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Paul_Pogba_at_the_2025_Cannes_Film_Festival_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gabriel Hutchinson",
+   "date": "2025-05-19 18:33:49",
+   "object": "Paul Pogba at the 2025 Cannes Film Festival 03",
+   "desc": "Paul Pogba attends the premiere for \"Highest 2 Lowest\" at the 2025 Cannes Film Festival",
+   "cats": [
+    "2025 Cannes Film Festival Premiere of Highest 2 Lowest",
+    "Paul Pogba in 2025"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2025"
+    ]
+   ],
+   "photoKey": "paulpogbaatthe2025cannesfilmfestival03",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2025\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "5504 x 8256: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Paul Pogba at the 2025 Cannes Film Festival 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Pogba_at_the_2025_Cannes_Film_Festival_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Paul_Pogba_at_the_2025_Cannes_Film_Festival_01.jpg/500px-Paul_Pogba_at_the_2025_Cannes_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 8256,
+    "h": 5504,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Paul_Pogba_at_the_2025_Cannes_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gabriel Hutchinson",
+   "date": "2025-05-19 18:33:43",
+   "object": "Paul Pogba at the 2025 Cannes Film Festival 01",
+   "desc": "Paul Pogba attends the premiere for \"Highest 2 Lowest\" at the 2025 Cannes Film Festival",
+   "cats": [
+    "2025 Cannes Film Festival Premiere of Highest 2 Lowest",
+    "Paul Pogba in 2025"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2025"
+    ]
+   ],
+   "photoKey": "paulpogbaatthe2025cannesfilmfestival01",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2025\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "8256 x 5504: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Paul Pogba 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Pogba_2018.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Paul_Pogba_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 421,
+    "h": 659,
+    "original": true
+   },
+   "original": {
+    "w": 421,
+    "h": 659,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Paul_Pogba_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-03-27 19:51:39",
+   "object": "Paul Pogba 2018",
+   "desc": "Сборная России проиграла французам",
+   "cats": [
+    "Paul Pogba in 2018",
+    "Russia vs. France, 27 March 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2018"
+    ]
+   ],
+   "photoKey": "paulpogba2018",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "421 x 659: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Paul Pogba at the 2025 Cannes Film Festival 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Pogba_at_the_2025_Cannes_Film_Festival_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Paul_Pogba_at_the_2025_Cannes_Film_Festival_04.jpg/500px-Paul_Pogba_at_the_2025_Cannes_Film_Festival_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4256,
+    "h": 2832,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Paul_Pogba_at_the_2025_Cannes_Film_Festival_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gabriel Hutchinson",
+   "date": "2025-05-19 18:34:36",
+   "object": "Paul Pogba at the 2025 Cannes Film Festival 04",
+   "desc": "Paul Pogba attends the premiere for \"Highest 2 Lowest\" at the 2025 Cannes Film Festival",
+   "cats": [
+    "2025 Cannes Film Festival Premiere of Highest 2 Lowest",
+    "Paul Pogba in 2025"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2025"
+    ]
+   ],
+   "photoKey": "paulpogbaatthe2025cannesfilmfestival04",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2025\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "4256 x 2832: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "Paul Pogba 144858.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Pogba_144858.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Paul_Pogba_144858.jpg/500px-Paul_Pogba_144858.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 345,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 621,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Paul_Pogba_144858.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Станислав Ведмидь",
+   "date": "2016-12-08",
+   "object": "Paul Pogba 144858",
+   "desc": "Paul Pogba celebrating a goal with his Manchester United team-mates during Europa League clash against Zorya Lugansk on 8 December 2016",
+   "cats": [
+    "2016-12-08 Zorya Luhansk vs Manchester United",
+    "Paul Pogba in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Paul Pogba",
+     "Paul Pogba by year",
+     "Paul Pogba in 2016"
+    ]
+   ],
+   "photoKey": "paulpogba144858",
+   "photoNumber": null,
+   "passed": [
+    "in \"Paul Pogba > Paul Pogba by year > Paul Pogba in 2016\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "900 x 621: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 21,
+ "at": "2026-12-02T20:22:15.324Z"
+}

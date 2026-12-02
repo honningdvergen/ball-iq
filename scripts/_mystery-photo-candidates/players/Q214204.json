@@ -1,0 +1,1426 @@
+{
+ "id": "Q214204",
+ "name": "Eden Hazard",
+ "era": "stopped in 2015 or later",
+ "rank": 50,
+ "category": "Eden Hazard",
+ "categoriesOnRecord": [
+  "Eden Hazard"
+ ],
+ "p18": [
+  "Eden Hazard at Baku before 2019 UEFA Europe League Final.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "a scene, by its name": 2,
+  "file name: a joining word": 36,
+  "file name: another player's last name": 7,
+  "file name: another player's whole name": 2,
+  "file name: its name is about a club or a place, not him": 4,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "description: another player's last name": 2,
+  "its text names another player": 9,
+  "under 400 px, or very wide": 15,
+  "his whole name is not in its name or description": 129,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Eden Hazard"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Eden Hazard",
+    "Eden Hazard in 2011"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Eden Hazard",
+    "Eden Hazard in 2012"
+   ],
+   "files": 10,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Eden Hazard",
+    "Eden Hazard in 2013"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Eden Hazard",
+    "Eden Hazard in 2014"
+   ],
+   "files": 47,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Eden Hazard",
+    "Eden Hazard in 2015"
+   ],
+   "files": 47,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Eden Hazard",
+    "Eden Hazard in 2016"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Eden Hazard",
+    "Eden Hazard in 2017"
+   ],
+   "files": 23,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Eden Hazard",
+    "Eden Hazard in 2018"
+   ],
+   "files": 58,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Eden Hazard",
+    "Eden Hazard in 2019"
+   ],
+   "files": 29,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Eden Hazard",
+    "Eden Hazard in 2022"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 231,
+ "someoneElse": [
+  [
+   "Corinthians players vs Eden Hazard 2012 FIFA Club World Cup.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Hazard vs Norwich (crop).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Hazard vs Norwich.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Eden Hazard Chelsea vs AS-Roma 10AUG2013.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Eden Hazard v Roma 2013.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Aurélien Chedjou - Eden Hazard.JPG",
+   "another player's whole name",
+   "aurelien chedjou"
+  ],
+  [
+   "Chelsea 3 Aston Villa 0 (15185659929).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea 3 Aston Villa 0 (15372379075).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea 3 Aston Villa 0 (15372417215).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (3).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Hajrovic Hazard.JPG",
+   "another player's last name",
+   "hajrovic"
+  ],
+  [
+   "Chelsea Vs Maccabi Tel-Aviv (21306117739).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea Vs Maccabi Tel-Aviv (21466757336).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Eden Hazard and Yevhen Khacheridi - Эден Азар и Евгений Хачериди (21729468394).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Eden Hazard vs Arsenal 2015.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (07).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (14).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "West Ham United v Chelsea March 2015.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25041221743).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25367118640).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25641807866).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Eden Hazard and Kyle Walker 20161126.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mbemba and Hazard (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mbemba and Hazard.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "West Ham 1 Chelsea 0 (24075965217).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "West Ham 1 Chelsea 0 (24075965557).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "West Ham 1 Chelsea 0 (25069532828).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Alexandre Lacazette 2018.jpg",
+   "another player's whole name",
+   "alexandre lacazette"
+  ],
+  [
+   "Brazil vs Belgium 2018 World Cup 08.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea 2 Fulham 0 (Jean Michaël Seri).jpg",
+   "another player's last name",
+   "jean"
+  ],
+  [
+   "Hazard and Xhaka.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 02.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 07.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 09.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 10 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 10.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 13.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 14.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 19.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 25.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 27.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 30 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 30.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 31.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 32.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 23.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-30-L.Millán (52109789625).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-50-L.Millán (52109789010) (Eden Hazard).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-50-L.Millán (52109789010).jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Ümit Karaal ve Eden Hazard.JPG",
+   "description: another player's last name",
+   "soma"
+  ],
+  [
+   "Eden Hazard - Эден Азар (22164204920).jpg",
+   "its text names another player",
+   "\"diego costa\""
+  ],
+  [
+   "Eden Hazard - Эден Азар (22164215540).jpg",
+   "its text names another player",
+   "\"diego costa\""
+  ],
+  [
+   "Eden Hazard - Эден Азар (22164222410).jpg",
+   "its text names another player",
+   "\"diego costa\""
+  ],
+  [
+   "Eden Hazard - Эден Азар (22326199726).jpg",
+   "its text names another player",
+   "\"diego costa\""
+  ],
+  [
+   "Eden Hazard - Эден Азар (22326219196).jpg",
+   "its text names another player",
+   "\"diego costa\""
+  ],
+  [
+   "Eden Hazard - Эден Азар (22352230895).jpg",
+   "its text names another player",
+   "\"diego costa\""
+  ],
+  [
+   "Eden Hazard - Эден Азар (22362922491).jpg",
+   "its text names another player",
+   "\"diego costa\""
+  ],
+  [
+   "Eden Hazard na Copa do Mundo de 2018.jpg",
+   "description: another player's last name",
+   "courtois"
+  ],
+  [
+   "Chelsea FC 2012 Club World Cup Final starting XI.jpg",
+   "its text names another player",
+   "\"juan mata\""
+  ],
+  [
+   "Hazard v Newcastle Jan 28th 2018.jpg",
+   "its text names another player",
+   "\"chancel mbemba\""
+  ],
+  [
+   "Hazard v Newcastle.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Dwight Gayle\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Eden Hazard 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eden_Hazard_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Eden_Hazard_2017.jpg/500px-Eden_Hazard_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 3093,
+    "h": 3865,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Eden_Hazard_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2017-01-31 19:42:26",
+   "object": "Eden Hazard 2017",
+   "desc": "Liverpool 1:1 Chelsea",
+   "cats": [
+    "Eden Hazard in 2017",
+    "Liverpool v Chelsea, 31 January 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2017"
+    ]
+   ],
+   "photoKey": "edenhazard2017",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "3093 x 3865: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Eden Hazard'13-14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Eden_Hazard%2713-14.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Eden_Hazard%2713-14.JPG/500px-Eden_Hazard%2713-14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 693,
+    "original": false
+   },
+   "original": {
+    "w": 1416,
+    "h": 1963,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Eden_Hazard%2713-14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-02-26 22:05:08",
+   "object": "Eden Hazard'13-14",
+   "desc": "Eden Hazard",
+   "cats": [
+    "Eden Hazard in 2014",
+    "Galatasaray v Chelsea, 26 February 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2014"
+    ]
+   ],
+   "photoKey": "edenhazard1314",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1416 x 1963: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Eden Hazard.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eden_Hazard.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Eden_Hazard.jpg/500px-Eden_Hazard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 602,
+    "original": false
+   },
+   "original": {
+    "w": 3410,
+    "h": 4104,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Eden_Hazard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Christopher Johnson",
+   "date": "2012-12-16 20:27:52",
+   "object": "Eden Hazard",
+   "desc": "Eden Hazard during the Club World Cup.",
+   "cats": [
+    "Eden Hazard in 2012",
+    "Final of the 2012 FIFA Club World Cup",
+    "Jorge Henrique",
+    "Players of Chelsea F.C. 2012/2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2012"
+    ]
+   ],
+   "photoKey": "edenhazard",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "3410 x 4104: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Hazard 2018.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Hazard_2018.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Hazard_2018.png/500px-Hazard_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 854,
+    "original": false
+   },
+   "original": {
+    "w": 1094,
+    "h": 1868,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Hazard_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "https://www.flickr.com/people/121676765@N07",
+   "date": "2018-01-10",
+   "object": "Hazard 2018",
+   "desc": "Chelsea F.C. player Eden Hazard",
+   "cats": [
+    "Eden Hazard in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2018"
+    ]
+   ],
+   "photoKey": "hazard2018",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "1094 x 1868: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "EdenHazardDecember 2016 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EdenHazardDecember_2016_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/EdenHazardDecember_2016_%28cropped%29.jpg/500px-EdenHazardDecember_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 721,
+    "original": false
+   },
+   "original": {
+    "w": 673,
+    "h": 971,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/EdenHazardDecember_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff-London Pixels",
+   "date": "2016-12-11 13:18:58",
+   "object": "EdenHazardDecember 2016 (cropped)",
+   "desc": "Eden Hazard, Stamford Bridge, December 2016",
+   "cats": [
+    "Chelsea v West Bromwich Albion, 11 December 2016",
+    "Eden Hazard in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2016"
+    ]
+   ],
+   "photoKey": "edenhazarddecember2016",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2016\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "673 x 971: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Eden Hazard at Samsung (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eden_Hazard_at_Samsung_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Eden_Hazard_at_Samsung_%28cropped%29.jpg/500px-Eden_Hazard_at_Samsung_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 652,
+    "original": false
+   },
+   "original": {
+    "w": 2262,
+    "h": 2950,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Eden_Hazard_at_Samsung_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Samsung Belgium",
+   "date": "2012-02-15 22:08:50",
+   "object": "Eden Hazard at Samsung (cropped)",
+   "desc": "Red Devils visit Samsung Showroom",
+   "cats": [
+    "Eden Hazard in 2012",
+    "Samsung Electronics"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2012"
+    ]
+   ],
+   "photoKey": "edenhazardatsamsung",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "2262 x 2950: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "EdenHazardDecember 2016 (cropped2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EdenHazardDecember_2016_(cropped2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/EdenHazardDecember_2016_%28cropped2%29.jpg/500px-EdenHazardDecember_2016_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 871,
+    "original": false
+   },
+   "original": {
+    "w": 1425,
+    "h": 2481,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/EdenHazardDecember_2016_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff-London Pixels",
+   "date": "2016-12-11 13:18:58",
+   "object": "EdenHazardDecember 2016 (cropped2)",
+   "desc": "Eden Hazard, Stamford Bridge, December 2016",
+   "cats": [
+    "Chelsea v West Bromwich Albion, 11 December 2016",
+    "Eden Hazard in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2016"
+    ]
+   ],
+   "photoKey": "edenhazarddecember2016cropped2",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2016\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "1425 x 2481: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "EdenHazardDecember 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EdenHazardDecember_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/EdenHazardDecember_2016.jpg/500px-EdenHazardDecember_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 568,
+    "original": false
+   },
+   "original": {
+    "w": 2303,
+    "h": 2614,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/EdenHazardDecember_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff-London Pixels",
+   "date": "2016-12-11 13:18:58",
+   "object": "EdenHazardDecember 2016",
+   "desc": "Eden Hazard, Stamford Bridge, December 2016",
+   "cats": [
+    "Chelsea v West Bromwich Albion, 11 December 2016",
+    "Eden Hazard in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2016"
+    ]
+   ],
+   "photoKey": "edenhazarddecember2016",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2016\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "2303 x 2614: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Eden Hazard at Samsung.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eden_Hazard_at_Samsung.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Eden_Hazard_at_Samsung.jpg/500px-Eden_Hazard_at_Samsung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 5472,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Eden_Hazard_at_Samsung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Samsung Belgium",
+   "date": "2012-02-15 22:08:50",
+   "object": "Eden Hazard at Samsung",
+   "desc": "Red Devils visit Samsung Showroom",
+   "cats": [
+    "Eden Hazard in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2012"
+    ]
+   ],
+   "photoKey": "edenhazardatsamsung",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "3648 x 5472: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "ENG-BEL (17).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ENG-BEL_(17).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/ENG-BEL_%2817%29.jpg/500px-ENG-BEL_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 465,
+    "original": false
+   },
+   "original": {
+    "w": 1076,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/ENG-BEL_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "Taken on 29 June 2018, 21:59:01",
+   "object": "ENG-BEL (17)",
+   "desc": "Eden Hazard",
+   "cats": [
+    "2018 FIFA World Cup Match 45, England v Belgium",
+    "Eden Hazard in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2018"
+    ]
+   ],
+   "photoKey": "engbel17",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "1076 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Hazard penalty.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Hazard_penalty.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Hazard_penalty.JPG/500px-Hazard_penalty.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 378,
+    "original": false
+   },
+   "original": {
+    "w": 1920,
+    "h": 1452,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Hazard_penalty.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2018-06-23",
+   "object": "Hazard penalty",
+   "desc": "Eden Hazard",
+   "cats": [
+    "2018 FIFA World Cup Match 29, Belgium v Tunisia",
+    "Eden Hazard in 2018",
+    "Jair Marrufo"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2018"
+    ]
+   ],
+   "photoKey": "hazardpenalty",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "1920 x 1452: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Eden Hazard Belgium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eden_Hazard_Belgium.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Eden_Hazard_Belgium.jpg/500px-Eden_Hazard_Belgium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 736,
+    "original": false
+   },
+   "original": {
+    "w": 560,
+    "h": 824,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Eden_Hazard_Belgium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-07-13 18:52:59",
+   "object": "Eden Hazard Belgium",
+   "desc": "Сборная Бельгии впервые в истории завоевала бронзу ЧМ",
+   "cats": [
+    "2018 FIFA World Cup Match 63, Belgium v England",
+    "Eden Hazard in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2018"
+    ]
+   ],
+   "photoKey": "edenhazardbelgium",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "560 x 824: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Bel-Tun (20).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bel-Tun_(20).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Bel-Tun_%2820%29.jpg/500px-Bel-Tun_%2820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 544,
+    "original": false
+   },
+   "original": {
+    "w": 639,
+    "h": 695,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Bel-Tun_%2820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2018-06-23 23:13:09",
+   "object": "Bel-Tun (20)",
+   "desc": "Eden Hazard",
+   "cats": [
+    "2018 FIFA World Cup Match 29, Belgium v Tunisia",
+    "Eden Hazard in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2018"
+    ]
+   ],
+   "photoKey": "beltun20",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "639 x 695: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Edenhazardv arsenalOct 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edenhazardv_arsenalOct_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Edenhazardv_arsenalOct_2014.jpg/500px-Edenhazardv_arsenalOct_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 350,
+    "original": false
+   },
+   "original": {
+    "w": 1833,
+    "h": 1282,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Edenhazardv_arsenalOct_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff-London Pixels",
+   "date": "2014-10-05 16:45:17",
+   "object": "Edenhazardv arsenalOct 2014",
+   "desc": "Eden Hazard playing at Stamford Bridge against Arsenal Oct 2014",
+   "cats": [
+    "Chelsea v Arsenal, 5 October 2014",
+    "Eden Hazard in 2014",
+    "Photographs by Chelsea Debs in October 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2014"
+    ]
+   ],
+   "photoKey": "edenhazardvarsenaloct2014",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2014\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1833 x 1282: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "DK-Chel15 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DK-Chel15_(8).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/DK-Chel15_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 485,
+    "h": 629,
+    "original": true
+   },
+   "original": {
+    "w": 485,
+    "h": 629,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/DK-Chel15_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov",
+   "date": "2015-10-25 16:19:14",
+   "object": "DK-Chel15 (8)",
+   "desc": "Eden Hazard",
+   "cats": [
+    "2015-10-20 Dynamo Kyiv vs Chelsea",
+    "Eden Hazard in 2015"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2015"
+    ]
+   ],
+   "photoKey": "dkchel158",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2015\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15, agreeing with its subcategory's year",
+    "485 x 629: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Eden Hazard - DK-Chel15 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eden_Hazard_-_DK-Chel15_(6).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Eden_Hazard_-_DK-Chel15_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 457,
+    "h": 567,
+    "original": true
+   },
+   "original": {
+    "w": 457,
+    "h": 567,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Eden_Hazard_-_DK-Chel15_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov",
+   "date": "2015-10-25 16:20:30",
+   "object": "Eden Hazard - DK-Chel15 (6)",
+   "desc": "Eden Hazard",
+   "cats": [
+    "2015-10-20 Dynamo Kyiv vs Chelsea",
+    "Eden Hazard in 2015"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2015"
+    ]
+   ],
+   "photoKey": "edenhazarddkchel156",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2015\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15, agreeing with its subcategory's year",
+    "457 x 567: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Eden Hazard Real Madrid.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eden_Hazard_Real_Madrid.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Eden_Hazard_Real_Madrid.jpg/500px-Eden_Hazard_Real_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 351,
+    "original": false
+   },
+   "original": {
+    "w": 918,
+    "h": 644,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Eden_Hazard_Real_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Real Madrid",
+   "date": "2020-10-31",
+   "object": "Eden Hazard Real Madrid",
+   "desc": "Eden Hazard after Real Madrid's 4–1 victory over Huesca",
+   "cats": [
+    "Eden Hazard in 2019"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2019"
+    ]
+   ],
+   "photoKey": "edenhazardrealmadrid",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2019\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15, agreeing with its subcategory's year",
+    "918 x 644: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Hazard fouled v Newcastle.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hazard_fouled_v_Newcastle.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hazard_fouled_v_Newcastle.jpg/500px-Hazard_fouled_v_Newcastle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 373,
+    "original": false
+   },
+   "original": {
+    "w": 3460,
+    "h": 2580,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Hazard_fouled_v_Newcastle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff-London Pixels",
+   "date": "2018-01-28 14:50:14",
+   "object": "Hazard fouled v Newcastle",
+   "desc": "Eden Hazard lies injured after a foul during the Chelsea v Newcastle FA Cup tie January 28th 2018",
+   "cats": [
+    "Chelsea v Newcastle United, 28 January 2018",
+    "Eden Hazard in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2018"
+    ]
+   ],
+   "photoKey": "hazardfouledvnewcastle",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "3460 x 2580: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Eden Hazard 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eden_Hazard_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Eden_Hazard_2012.jpg/500px-Eden_Hazard_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Eden_Hazard_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker",
+   "date": "2012-09-29 13:17:41",
+   "object": "Eden Hazard 2012",
+   "desc": "Eden Hazard playing for Chelsea against Arsenal in 2012.",
+   "cats": [
+    "Arsenal v Chelsea, 29 September 2012",
+    "Eden Hazard in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2012"
+    ]
+   ],
+   "photoKey": "edenhazard2012",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Eden Hazard 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eden_Hazard_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Eden_Hazard_2018.jpg/500px-Eden_Hazard_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 970,
+    "original": false
+   },
+   "original": {
+    "w": 596,
+    "h": 1156,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Eden_Hazard_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-07-02 03:12:34",
+   "object": "Eden Hazard 2018",
+   "desc": "Потрясающий камбэк сборной Бельгии в матче с Японией",
+   "cats": [
+    "2018 FIFA World Cup Match 54, Belgium v Japan",
+    "Eden Hazard in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2018"
+    ]
+   ],
+   "photoKey": "edenhazard2018",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "596 x 1156: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "Eden Hazard 3552.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Eden_Hazard_3552.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Eden_Hazard_3552.JPG/500px-Eden_Hazard_3552.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 652,
+    "original": false
+   },
+   "original": {
+    "w": 582,
+    "h": 759,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Eden_Hazard_3552.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2018-06-23",
+   "object": "Eden Hazard 3552",
+   "desc": "Eden Hazard",
+   "cats": [
+    "2018 FIFA World Cup Match 29, Belgium v Tunisia",
+    "Eden Hazard in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2018"
+    ]
+   ],
+   "photoKey": "edenhazard3552",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "582 x 759: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "Eden Hazard 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eden_Hazard_2011.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Eden_Hazard_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 471,
+    "h": 800,
+    "original": true
+   },
+   "original": {
+    "w": 471,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Eden_Hazard_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Владимир Майоров/Vladimir Mayorov/Władimir Majorow",
+   "date": "2011-11-22",
+   "object": "Eden Hazard 2011",
+   "desc": "Belgian football player Eden Hazard during 2011/2012 Champions League match between CSKA Moscow and Lille OSC",
+   "cats": [
+    "CSKA Moscow v Lille OSC, 22 November 2011",
+    "Eden Hazard in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Eden Hazard",
+     "Eden Hazard in 2011"
+    ]
+   ],
+   "photoKey": "edenhazard2011",
+   "photoNumber": null,
+   "passed": [
+    "in \"Eden Hazard > Eden Hazard in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "471 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 22,
+ "at": "2026-12-02T20:22:47.717Z"
+}
