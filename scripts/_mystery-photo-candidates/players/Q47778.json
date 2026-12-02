@@ -1,0 +1,127 @@
+{
+ "id": "Q47778",
+ "name": "Gary Lineker",
+ "era": "everyone else",
+ "rank": 66,
+ "category": "Gary Lineker",
+ "categoriesOnRecord": [
+  "Gary Lineker"
+ ],
+ "p18": [
+  "Gary Lineker (cropped).jpg",
+  "Prime Minister Keir Starmer hosts St George's Day Reception (54470857860) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's last name": 5,
+  "a scene, by its name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "art, by its name": 2,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gary Lineker"
+   ],
+   "files": 16,
+   "skipped": [
+    [
+     "Scarecrows of Gary Lineker",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Danielle Lineker and Gary Lineker.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "EK voetbal in West Duitsland Engeland tegen Nederland 1-3, Bestanddeelnr 934-2662.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Gazza and Gary Lineker's Spitting Image puppets.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Prime Minister Keir Starmer hosts St George's Day Reception (54470701019) (cropped).jpg",
+   "another player's last name",
+   "george"
+  ],
+  [
+   "Prime Minister Keir Starmer hosts St George's Day Reception (54470701019).jpg",
+   "another player's last name",
+   "george"
+  ],
+  [
+   "Prime Minister Keir Starmer hosts St George's Day Reception (54470857860) (cropped).jpg",
+   "another player's last name",
+   "george"
+  ],
+  [
+   "Prime Minister Keir Starmer hosts St George's Day Reception (54470857860).jpg",
+   "another player's last name",
+   "george"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gary Linekar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gary_Linekar.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Gary_Linekar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 400,
+    "h": 556,
+    "original": true
+   },
+   "original": {
+    "w": 400,
+    "h": 556,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Gary_Linekar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Damien Everett from Southampton, UK",
+   "date": "2009-04-26 17:36",
+   "object": "Gary Linekar",
+   "desc": "Gary Lineker",
+   "cats": [
+    "2009 BAFTA Television Awards",
+    "Gary Lineker"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gary Lineker"
+    ]
+   ],
+   "photoKey": "garylinekar",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gary Lineker\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "400 x 556: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:47:11.806Z"
+}

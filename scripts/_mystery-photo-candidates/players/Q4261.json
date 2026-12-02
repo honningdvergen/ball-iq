@@ -1,0 +1,538 @@
+{
+ "id": "Q4261",
+ "name": "Michel Platini",
+ "era": "everyone else",
+ "rank": 26,
+ "category": "Michel Platini",
+ "categoriesOnRecord": [
+  "Michel Platini"
+ ],
+ "p18": [
+  "Michel Platini 2010 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 9,
+  "file name: another player's last name": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+  "art, by its name": 3,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 7,
+  "art, by its text or categories": 3,
+  "description: another player's last name": 6,
+  "licence or author": 15,
+  "his whole name is not in its name or description": 11,
+  "its text names another player": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Michel Platini"
+   ],
+   "files": 18,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Michel Platini",
+    "Michel Platini by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Michel Platini",
+    "Michel Platini by year",
+    "Michel Platini in 1975"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Michel Platini",
+    "Michel Platini by year",
+    "Michel Platini in 1978"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Michel Platini",
+    "Michel Platini by year",
+    "Michel Platini in 1983"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Michel Platini",
+    "Michel Platini by year",
+    "Michel Platini in 1985"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Michel Platini",
+    "Michel Platini by year",
+    "Michel Platini in 1986"
+   ],
+   "files": 9,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Michel Platini",
+    "Michel Platini by year",
+    "Michel Platini in 1998"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Michel Platini",
+    "Michel Platini by year",
+    "Michel Platini in 2009"
+   ],
+   "files": 9,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Michel Platini",
+    "Michel Platini by year",
+    "Michel Platini in 2010"
+   ],
+   "files": 13,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Michel Platini",
+    "Michel Platini by year",
+    "Michel Platini in 2011"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Michel Platini",
+    "Michel Platini by year",
+    "Michel Platini in 2012"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Michel Platini",
+    "Michel Platini by year",
+    "Michel Platini in 2015"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 69,
+ "someoneElse": [
+  [
+   "Jerseys of Platini, Yashin & Kahn.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Maradona platini napoli juventus.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Michel Platini with Lincoln Red Imps, 2014.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Seth Galia is known as the best and youngest referee the world has ever seen- At the age of 14 Seth tried out to be a referee and by 15 he's already met Platini (EUFA president), refereed almost 300 matches an 2014-06-17 21-40.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "1978 FIFA World Cup - Italy v France - Giancarlo Antognoni shooting.jpg",
+   "another player's whole name",
+   "giancarlo antognoni"
+  ],
+  [
+   "Papin platini france national team.jpg",
+   "another player's last name",
+   "papin"
+  ],
+  [
+   "Platini vs canada (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Platini vs canada.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Michel Platini and Bronisław Komorowski 01.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Michel Platini and Bronisław Komorowski 02.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Michel Platini and Bronisław Komorowski 03.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Alain Giresse et Michel Platini en 2012.JPG",
+   "a joining word",
+   "et"
+  ]
+ ],
+ "doubts": [
+  [
+   "Michel Platini in Wroclaw by Klearchos Kapoutsis tight crop.jpg",
+   "description: another player's last name",
+   "under"
+  ],
+  [
+   "Michel Platini in Wroclaw by Klearchos Kapoutsis wide crop.jpg",
+   "description: another player's last name",
+   "under"
+  ],
+  [
+   "Michel Platinis visit (3760710179).jpg",
+   "description: another player's last name",
+   "under"
+  ],
+  [
+   "Michel Platinis visit (3760717339).jpg",
+   "description: another player's last name",
+   "under"
+  ],
+  [
+   "Michel Platinis visit (3760721123).jpg",
+   "its text names another player",
+   "\"grzegorz lato\""
+  ],
+  [
+   "Michel Platinis visit (3761514092).jpg",
+   "description: another player's last name",
+   "under"
+  ],
+  [
+   "Michel Platinis visit (3761530808).jpg",
+   "its text names another player",
+   "\"grzegorz lato\""
+  ],
+  [
+   "Michel Platinis, stadium of Wroclaw, Poland 01.jpg",
+   "description: another player's last name",
+   "under"
+  ],
+  [
+   "Nogometni savez BiH.jpg",
+   "its text names another player",
+   "\"ivica osim\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Platini entrevista.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Platini_entrevista.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Platini_entrevista.jpg/500px-Platini_entrevista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 564,
+    "h": 846,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Platini_entrevista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Eduardo Giménez",
+   "date": "1986",
+   "object": "Platini entrevista",
+   "desc": "Michel Platini during an interview at the 1986 World Cup.",
+   "cats": [
+    "France at the 1986 FIFA World Cup",
+    "Michel Platini in 1986"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Michel Platini",
+     "Michel Platini by year",
+     "Michel Platini in 1986"
+    ]
+   ],
+   "photoKey": "platinientrevista",
+   "photoNumber": null,
+   "passed": [
+    "in \"Michel Platini > Michel Platini by year > Michel Platini in 1986\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1986, after he was 15, agreeing with its subcategory's year",
+    "564 x 846: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Michael Platini 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Platini_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Michael_Platini_2011.jpg/500px-Michael_Platini_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Michael_Platini_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik",
+   "date": "2011-10-13 13:42:10",
+   "object": "Michael Platini 2011",
+   "desc": "UEFA President Michel Platini. Photo taken during unofficial meeting of european ministers of sports in Kraków.",
+   "cats": [
+    "Michel Platini in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Michel Platini",
+     "Michel Platini by year",
+     "Michel Platini in 2011"
+    ]
+   ],
+   "photoKey": "michaelplatini2011",
+   "photoNumber": null,
+   "passed": [
+    "in \"Michel Platini > Michel Platini by year > Michel Platini in 2011\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Michel Platini in Moscow.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michel_Platini_in_Moscow.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Michel_Platini_in_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 437,
+    "h": 466,
+    "original": true
+   },
+   "original": {
+    "w": 437,
+    "h": 466,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Michel_Platini_in_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "3.4.2008",
+   "object": "Michel Platini in Moscow",
+   "desc": "Michel Platini",
+   "cats": [
+    "Michel Platini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michel Platini"
+    ]
+   ],
+   "photoKey": "michelplatiniinmoscow",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michel Platini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "437 x 466: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Michel Platini in Moscow 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michel_Platini_in_Moscow_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Michel_Platini_in_Moscow_2.jpg/500px-Michel_Platini_in_Moscow_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 321,
+    "original": false
+   },
+   "original": {
+    "w": 753,
+    "h": 484,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Michel_Platini_in_Moscow_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "3.4.2008",
+   "object": "Michel Platini in Moscow 2",
+   "desc": "Michel Platini",
+   "cats": [
+    "Michel Platini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michel Platini"
+    ]
+   ],
+   "photoKey": "michelplatiniinmoscow2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michel Platini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "753 x 484: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Frédéric Jaillant Jaillant - Michel Platini - Variété Club de France.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fr%C3%A9d%C3%A9ric_Jaillant_Jaillant_-_Michel_Platini_-_Vari%C3%A9t%C3%A9_Club_de_France.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Fr%C3%A9d%C3%A9ric_Jaillant_Jaillant_-_Michel_Platini_-_Vari%C3%A9t%C3%A9_Club_de_France.jpg/500px-Fr%C3%A9d%C3%A9ric_Jaillant_Jaillant_-_Michel_Platini_-_Vari%C3%A9t%C3%A9_Club_de_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 750,
+    "h": 1334,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Fr%C3%A9d%C3%A9ric_Jaillant_Jaillant_-_Michel_Platini_-_Vari%C3%A9t%C3%A9_Club_de_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rome320",
+   "date": "2022-03-11",
+   "object": "Frédéric Jaillant Jaillant - Michel Platini - Variété Club de France",
+   "desc": "Frédéric Jaillant lors d'un match d'exhibition du Variété Club de France aux cotés de Michel Platini",
+   "cats": [
+    "Michel Platini",
+    "Sports journalists from France",
+    "TF1 people"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michel Platini"
+    ]
+   ],
+   "photoKey": "fredericjaillantjaillantmichelplatinivarieteclubdefrance",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michel Platini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "750 x 1334: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Tribune présidentielle finale France Brésil football 12 juillet 1998.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tribune_pr%C3%A9sidentielle_finale_France_Br%C3%A9sil_football_12_juillet_1998.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Tribune_pr%C3%A9sidentielle_finale_France_Br%C3%A9sil_football_12_juillet_1998.jpg/500px-Tribune_pr%C3%A9sidentielle_finale_France_Br%C3%A9sil_football_12_juillet_1998.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 338,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 864,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Tribune_pr%C3%A9sidentielle_finale_France_Br%C3%A9sil_football_12_juillet_1998.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Archives nationales",
+   "date": "1998-07-12",
+   "object": "Tribune présidentielle finale France Brésil football 12 juillet 1998",
+   "desc": "Photographie de la tribune présidentielle lors de la victoire de l'équipe de France de football contre le Brésil le 12 juillet 1998, avec le président Jacques Chirac et Michel Platini. Archives nationales, cote : AG/5(5)/01I_2010018/21/1428 (Planche 4 photo 11A) (service photographique de la Présidence).",
+   "cats": [
+    "20th-century documents in the Archives nationales (France)",
+    "Archives nationales (France) - sous-série AG/5(5)",
+    "Final of the 1998 FIFA World Cup",
+    "Jacques Chirac in 1998",
+    "Le foot une affaire d'État - Archives nationales",
+    "Media contributed by the Archives Nationales (France)/17",
+    "Michel Platini in 1998",
+    "People in Archives nationales (France)",
+    "People with FIFA World Cup trophy",
+    "Photographs in the Archives Nationales (France)",
+    "À vos marques… Prêts. Cherchez ! Les archives du sport aux Archives nationales"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Michel Platini",
+     "Michel Platini by year",
+     "Michel Platini in 1998"
+    ]
+   ],
+   "photoKey": "tribunepresidentiellefinalefrancebresilfootball12juillet1998",
+   "photoNumber": null,
+   "passed": [
+    "in \"Michel Platini > Michel Platini by year > Michel Platini in 1998\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1998, after he was 15, agreeing with its subcategory's year",
+    "1280 x 864: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-02T20:46:27.966Z"
+}

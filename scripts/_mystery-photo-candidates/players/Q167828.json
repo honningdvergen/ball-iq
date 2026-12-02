@@ -1,0 +1,647 @@
+{
+ "id": "Q167828",
+ "name": "Lev Yashin",
+ "era": "everyone else",
+ "rank": 71,
+ "category": "Lev Yashin",
+ "categoriesOnRecord": [
+  "Lev Yashin"
+ ],
+ "p18": [
+  "Lev Yashin 1966.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 3,
+  "file name: a joining word": 4,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 7,
+  "art, by its text or categories": 4,
+  "licence or author": 3,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lev Yashin"
+   ],
+   "files": 36,
+   "skipped": [
+    [
+     "3442 Yashin",
+     "its title does not name him"
+    ],
+    [
+     "Lev Yashin in art",
+     "art or objects (\"art\")"
+    ],
+    [
+     "Amadeo Carrizo and Lev Yashin meeting, 1969",
+     "another player (\"amadeo carrizo\")"
+    ],
+    [
+     "Lev Yashin Cup",
+     "its title is about something else"
+    ],
+    [
+     "RA-73785 (aircraft)",
+     "its title does not name him"
+    ],
+    [
+     "VQ-BPI (aircraft)",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 36,
+ "someoneElse": [
+  [
+   "Aankomst Russische voetballers op Schiphol Lev Jasjin (rechts) en Igor Netto in, Bestanddeelnr 912-1800.jpg",
+   "another player's whole name",
+   "igor netto"
+  ],
+  [
+   "Aankomst Russische voetballers op Schiphol. Lev Yashin (rechts) en Igor Netto in, Bestanddeelnr 912-1799.jpg",
+   "another player's whole name",
+   "igor netto"
+  ],
+  [
+   "Igor Netto and Lev Yashin 1961.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Igor Netto, Sergei Salnikov, Lev Yashin 1958.jpg",
+   "another player's whole name",
+   "igor netto"
+  ],
+  [
+   "Jerseys of Platini, Yashin & Kahn.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Lev Yashin vs Cor van der Gijp 1960.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Yashin and Dynamo Moscow in Tallinn, 1960.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Aankomst Russische voetballers op Schiphol, Bestanddeelnr 912-1797.jpg",
+   "description: another player's last name",
+   "holland"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lev Yashin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lev_Yashin.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Lev_Yashin.jpg/500px-Lev_Yashin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 684,
+    "original": false
+   },
+   "original": {
+    "w": 1236,
+    "h": 1692,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Lev_Yashin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Kroon, Ron for Anefo",
+   "date": "1965-11-15",
+   "object": "Lev Yashin",
+   "desc": "Lev Yashin",
+   "cats": [
+    "1965 black and white portrait photographs of men",
+    "Lev Yashin",
+    "Photographs by Ron Kroon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lev Yashin"
+    ]
+   ],
+   "photoKey": "levyashin",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lev Yashin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1965, after he was 15",
+    "1236 x 1692: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "LevYashin.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:LevYashin.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/LevYashin.JPG/500px-LevYashin.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 747,
+    "h": 996,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/LevYashin.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Kroon, Ron for Anefo",
+   "date": "15 November 1965",
+   "object": "LevYashin",
+   "desc": "Lev Yashin",
+   "cats": [
+    "1965 black and white portrait photographs of men",
+    "Lev Yashin",
+    "Photographs by Ron Kroon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lev Yashin"
+    ]
+   ],
+   "photoKey": "levyashin",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lev Yashin\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1965, after he was 15",
+    "747 x 996: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Lev Yashin 1960.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lev_Yashin_1960.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Lev_Yashin_1960.jpg/500px-Lev_Yashin_1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 501,
+    "original": false
+   },
+   "original": {
+    "w": 2597,
+    "h": 2603,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Lev_Yashin_1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Lindeboom, Henk / Anefo",
+   "date": "1960-03-15",
+   "object": "Lev Yashin 1960",
+   "desc": "Russische voetballers training voor de wedstrijd tegen Feyenoord, keeper Yashin in actie",
+   "cats": [
+    "Football photography by Henk Lindeboom",
+    "Lev Yashin"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lev Yashin"
+    ]
+   ],
+   "photoKey": "levyashin1960",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lev Yashin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1960, after he was 15",
+    "2597 x 2603: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Lev Yashin 1960d.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lev_Yashin_1960d.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Lev_Yashin_1960d.jpg/500px-Lev_Yashin_1960d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 501,
+    "original": false
+   },
+   "original": {
+    "w": 2597,
+    "h": 2603,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Lev_Yashin_1960d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Lindeboom, Henk / Anefo",
+   "date": "1960-03-15",
+   "object": "Lev Yashin 1960d",
+   "desc": "Russische voetballers training voor de wedstrijd tegen Feyenoord, keeper Yashin in actie",
+   "cats": [
+    "Football photography by Henk Lindeboom",
+    "Lev Yashin"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lev Yashin"
+    ]
+   ],
+   "photoKey": "levyashin1960d",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lev Yashin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1960, after he was 15",
+    "2597 x 2603: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Lev Yashin 1961c.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lev_Yashin_1961c.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Lev_Yashin_1961c.jpg/500px-Lev_Yashin_1961c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 501,
+    "original": false
+   },
+   "original": {
+    "w": 2583,
+    "h": 2589,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Lev_Yashin_1961c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Lindeboom, Henk / Anefo",
+   "date": "1961-03-06",
+   "object": "Lev Yashin 1961c",
+   "desc": "Aankomst Russische voetballers op Schiphol. Lev Yashin en [?] in gesprek",
+   "cats": [
+    "Lev Yashin",
+    "Photographs by Henk Lindeboom at Schiphol Airport (1961)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lev Yashin"
+    ]
+   ],
+   "photoKey": "levyashin1961c",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lev Yashin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1961, after he was 15",
+    "2583 x 2589: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Lev Yashin 1961d.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lev_Yashin_1961d.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Lev_Yashin_1961d.jpg/500px-Lev_Yashin_1961d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 501,
+    "original": false
+   },
+   "original": {
+    "w": 2583,
+    "h": 2589,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Lev_Yashin_1961d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Lindeboom, Henk / Anefo",
+   "date": "1961-03-06",
+   "object": "Lev Yashin 1961d",
+   "desc": "Aankomst Russische voetballers op Schiphol. Doelman Lev Yashin (in donkere jas) in gesprek",
+   "cats": [
+    "Lev Yashin",
+    "Photographs by Henk Lindeboom at Schiphol Airport (1961)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lev Yashin"
+    ]
+   ],
+   "photoKey": "levyashin1961d",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lev Yashin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1961, after he was 15",
+    "2583 x 2589: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Lev Yashin 1960b.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lev_Yashin_1960b.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Lev_Yashin_1960b.jpg/500px-Lev_Yashin_1960b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 797,
+    "original": false
+   },
+   "original": {
+    "w": 843,
+    "h": 1344,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Lev_Yashin_1960b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Lindeboom, Henk / Anefo",
+   "date": "1960-03-15",
+   "object": "Lev Yashin 1960b",
+   "desc": "Russische voetballers training voor de wedstrijd tegen Feyenoord, keeper Yashin in actie",
+   "cats": [
+    "Football photography by Henk Lindeboom",
+    "Lev Yashin"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lev Yashin"
+    ]
+   ],
+   "photoKey": "levyashin1960b",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lev Yashin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1960, after he was 15",
+    "843 x 1344: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Lev Yashin 1960c.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lev_Yashin_1960c.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Lev_Yashin_1960c.jpg/500px-Lev_Yashin_1960c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 959,
+    "original": false
+   },
+   "original": {
+    "w": 660,
+    "h": 1266,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Lev_Yashin_1960c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Lindeboom, Henk / Anefo",
+   "date": "1960-03-15",
+   "object": "Lev Yashin 1960c",
+   "desc": "Russische voetballers training voor de wedstrijd tegen Feyenoord, keeper Yashin in actie",
+   "cats": [
+    "Football photography by Henk Lindeboom",
+    "Lev Yashin"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lev Yashin"
+    ]
+   ],
+   "photoKey": "levyashin1960c",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lev Yashin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1960, after he was 15",
+    "660 x 1266: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Lev Yashin 1961b.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lev_Yashin_1961b.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Lev_Yashin_1961b.jpg/500px-Lev_Yashin_1961b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 671,
+    "original": false
+   },
+   "original": {
+    "w": 602,
+    "h": 808,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Lev_Yashin_1961b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Lindeboom, Henk / Anefo",
+   "date": "1961-03-06",
+   "object": "Lev Yashin 1961b",
+   "desc": "In het midden de bekende doelman Lev Yashin. Betreft voetbalselectie uit Moskou die een toernee door Nederland zou maken en zou spelen tegen Feyenoord, GVAV en een Enschedees elftal.",
+   "cats": [
+    "Feyenoord v USSR, 9 March 1961",
+    "Lev Yashin",
+    "Photographs by Henk Lindeboom at Schiphol Airport (1961)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lev Yashin"
+    ]
+   ],
+   "photoKey": "levyashin1961b",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lev Yashin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1961, after he was 15",
+    "602 x 808: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Lev Yashin, fails to stop a goal during the soccer match agains Israel, 1958 D448-092.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lev_Yashin,_fails_to_stop_a_goal_during_the_soccer_match_agains_Israel,_1958_D448-092.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Lev_Yashin%2C_fails_to_stop_a_goal_during_the_soccer_match_agains_Israel%2C_1958_D448-092.jpg/500px-Lev_Yashin%2C_fails_to_stop_a_goal_during_the_soccer_match_agains_Israel%2C_1958_D448-092.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3072,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Lev_Yashin%2C_fails_to_stop_a_goal_during_the_soccer_match_agains_Israel%2C_1958_D448-092.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Moshe Pridan",
+   "date": "1956-07-31",
+   "object": "Lev Yashin, fails to stop a goal during the soccer match agains Israel, 1958 D448-092",
+   "desc": "Russian Golaie Lev Yashin, fails to stop a goal during the soccer match held at the Ramat Gan stadium between Israel USSR.",
+   "cats": [
+    "1956 in international relations of Israel",
+    "1956 in international relations of the Soviet Union",
+    "Lev Yashin",
+    "Ramat Gan Stadium",
+    "Relations of Israel and the Soviet Union"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lev Yashin"
+    ]
+   ],
+   "photoKey": "levyashinfailstostopagoalduringthesoccermatchagainsisrael1958d448092",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lev Yashin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1956, after he was 15",
+    "3072 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Lev Yashin 1961.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lev_Yashin_1961.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Lev_Yashin_1961.jpg/500px-Lev_Yashin_1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 501,
+    "original": false
+   },
+   "original": {
+    "w": 2583,
+    "h": 2589,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Lev_Yashin_1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Lindeboom, Henk / Anefo",
+   "date": "1961-03-06",
+   "object": "Lev Yashin 1961",
+   "desc": "Lev Yashin with teammates at Schiphol, the Netherlands",
+   "cats": [
+    "Lev Yashin",
+    "Photographs by Henk Lindeboom at Schiphol Airport (1961)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lev Yashin"
+    ]
+   ],
+   "photoKey": "levyashin1961",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lev Yashin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1961, after he was 15",
+    "2583 x 2589: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Lev Yashin 1962.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lev_Yashin_1962.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Lev_Yashin_1962.jpg/500px-Lev_Yashin_1962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 707,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 2263,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Lev_Yashin_1962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Главархив Москвы",
+   "date": "1962-10-28",
+   "object": "Lev Yashin 1962",
+   "desc": "Вратарь Л. Яшин парирует мяч в матче на первенство страны по футболу между московскими командами «Динамо» и ЦСКА, закончившемся вничью — 0:0. Фото В. Ун Да-сина. 28 октября 1962 года. Главархив Москвы",
+   "cats": [
+    "Lev Yashin",
+    "Luzhniki Stadium",
+    "October 1962 in Moscow",
+    "Sports in Moscow"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lev Yashin"
+    ]
+   ],
+   "photoKey": "levyashin1962",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lev Yashin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1962, after he was 15",
+    "1600 x 2263: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-02T20:47:16.013Z"
+}
