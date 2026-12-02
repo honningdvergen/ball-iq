@@ -4,7 +4,7 @@ For Ball IQ HQ (the local chat on Alex's Mac). Written by a cloud session that h
 
 ## 1. Where things stand
 
-- Clicks are still about 10 a day against about 100 before 20 October. Impressions went from 2,807 on 19 Oct to 41 on 20 Oct, in every country and on mobile and desktop alike.
+- Clicks are still about 10 a day against about 100 before 20 October. Impressions went from 4,380 on 19 Oct to 196 on 20 Oct (corrected later on 2 Dec: the first version of this file said 2,807 to 41, which came from a per-country export cut off at 1,000 rows; the per-device split and HQ's own read both give 4,380 and 196), in every country and on mobile and desktop alike.
 - Manual actions: "No issues detected". Security issues: "No issues detected". Alex opened both pages on 2 Dec. The demotion is algorithmic.
 - Nothing is broken in what the site serves. `/`, `/quiz/`, `/quiz/arsenal/`, `/quiz/liverpool/` and `/football-wordle/` are "Submitted and indexed", Google's canonical is ours, last crawls 27 Nov to 1 Dec. Rendered as Googlebot smartphone, the Arsenal page has the same title, canonical and content as for a visitor, with no redirect.
 - A crawl of every linked URL on the live site found 647 pages: 86 indexable, 561 noindex. The 86 are exactly the 86 in sitemap.xml.
