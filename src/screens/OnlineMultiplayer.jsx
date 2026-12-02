@@ -727,6 +727,7 @@ function LobbyView({ room, players, isHost, isMe, onCopy, onShareInvite, onStart
               path-captures /join/CODE into the same pendingJoinCode flow. */}
           <button
             type="button"
+            className="hit44"
             onClick={onShareInvite}
             style={{
               marginTop: 10,
@@ -861,7 +862,7 @@ function LobbyView({ room, players, isHost, isMe, onCopy, onShareInvite, onStart
                   <span style={{fontSize:15,fontWeight:800,color:"var(--t1)",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{t.label}</span>
                   <span style={{fontSize:12,color:"var(--t3)"}}>{t.sub}</span>
                 </div>
-                <button onClick={() => setTopicOpen(true)} disabled={starting} style={{border:"1px solid var(--border2)",borderRadius:999,padding:"8px 15px",fontSize:13,fontWeight:800,color:"var(--t1)",WebkitTextFillColor:"var(--t1)",background:"var(--s2)",cursor:"pointer",fontFamily:"inherit",flexShrink:0}}>{tNow("mp.change")}</button>
+                <button className="hit44" onClick={() => setTopicOpen(true)} disabled={starting} style={{border:"1px solid var(--border2)",borderRadius:999,padding:"8px 15px",fontSize:13,fontWeight:800,color:"var(--t1)",WebkitTextFillColor:"var(--t1)",background:"var(--s2)",cursor:"pointer",fontFamily:"inherit",flexShrink:0}}>{tNow("mp.change")}</button>
               </div>
             </>
           );
@@ -1025,6 +1026,7 @@ function LobbyError({ error, kind, onExit, onRetry, onPlayDaily }) {
             </button>
           )}
           <button
+            className="hit44"
             onClick={onExit}
             style={{
               padding: "10px 24px", minWidth: 180,
@@ -1281,6 +1283,7 @@ function AddFriendRow({ players, myUserId, isAnonUser, openAuthPrompt }) {
               </span>
               <button
                 type="button"
+                className="hit44"
                 onClick={() => send(p)}
                 disabled={done || busy.has(p.user_id)}
                 aria-label={done ? tNow('mp.sentTo', { name: p.name || tNow('mp.playerLc') }) : tNow('mp.addAria', { name: p.name || tNow('mp.playerLc') })}
