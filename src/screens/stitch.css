@@ -24,7 +24,8 @@
 .st-list{border:1px solid var(--border);border-radius:14px;overflow:hidden;background:var(--s1);}
 .st-pick{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:10px 14px;border:0;border-top:1px solid var(--border);background:none;font-family:inherit;text-align:left;cursor:pointer;color:var(--t1);-webkit-text-fill-color:var(--t1);-webkit-tap-highlight-color:transparent;}
 .st-pick:first-child{border-top:0;}
-.st-pick-name{flex:1;min-width:0;font-size:15px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+/* Names are never cut: a long one takes two balanced lines (draft.css:207). */
+.st-pick-name{flex:1;min-width:0;font-size:15px;font-weight:800;overflow-wrap:break-word;text-wrap:balance;}
 .st-pick-meta{flex-shrink:0;font-size:12px;font-weight:700;color:var(--t3);-webkit-text-fill-color:var(--t3);font-variant-numeric:tabular-nums;}
 .st-pick svg{flex-shrink:0;color:var(--t3);}
 .st-empty{margin:0;padding:14px;font-size:13px;color:var(--t3);-webkit-text-fill-color:var(--t3);}
@@ -40,7 +41,7 @@
 .st-club.is-hidden .st-club-name{font-weight:600;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 .st-club-n{width:14px;flex-shrink:0;font-size:11px;font-weight:700;color:var(--t3);-webkit-text-fill-color:var(--t3);font-variant-numeric:tabular-nums;}
 .st-crest{width:28px;height:28px;flex-shrink:0;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:800;}
-.st-club-name{flex:1;min-width:0;font-size:15px;font-weight:700;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.st-club-name{flex:1;min-width:0;font-size:15px;line-height:1.25;font-weight:700;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow-wrap:break-word;text-wrap:balance;}
 .st-club-tag{flex-shrink:0;display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 .st-cut{display:flex;align-items:center;gap:8px;margin:2px 0;font-size:11.5px;font-weight:700;color:var(--st);-webkit-text-fill-color:var(--st);}
 .st-cut::before,.st-cut::after{content:"";flex:1;height:1px;background:rgba(var(--st-rgb),0.45);}
