@@ -1,0 +1,271 @@
+{
+ "id": "Q213002",
+ "name": "Samir Handanović",
+ "era": "stopped in 2015 or later",
+ "rank": 629,
+ "category": "Samir Handanović",
+ "categoriesOnRecord": [
+  "Samir Handanović"
+ ],
+ "p18": [
+  "Samir Handanović Slovenia.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "file name: another player's last name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Samir Handanović"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "Incontro con le squadre finaliste della Coppa Italia di calcio Freccia Rossa Fiorentina - Inter 03.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Neftchi Baku - Inter Milan (19).jpg",
+   "another player's last name",
+   "baku"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (03).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (25).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (26).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (27).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (28) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (28).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (29).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (40).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Samir Handanović and Alessandro Nista.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Samir Handanovič Inter 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samir_Handanovi%C4%8D_Inter_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Samir_Handanovi%C4%8D_Inter_2014.jpg/500px-Samir_Handanovi%C4%8D_Inter_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 453,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 816,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Samir_Handanovi%C4%8D_Inter_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2014-09-21 20:16:30",
+   "object": "Samir Handanovič Inter 2014",
+   "desc": "Samir Handanovič",
+   "cats": [
+    "2014-09-18 Dnipro Dnipropetrovsk vs Internazionale Milano",
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Samir Handanović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Samir Handanović"
+    ]
+   ],
+   "photoKey": "samirhandanovicinter2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Samir Handanović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "900 x 816: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Samir Handanovic (Udinese) - cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samir_Handanovic_(Udinese)_-_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Samir_Handanovic_%28Udinese%29_-_cropped.jpg/500px-Samir_Handanovic_%28Udinese%29_-_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 412,
+    "original": false
+   },
+   "original": {
+    "w": 538,
+    "h": 443,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Samir_Handanovic_%28Udinese%29_-_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Samir_Handanovic_(Udinese).jpg : Fuzu. Original uploader was Fuzu at it.wikipedia derivative work: SoccerFan1987 ( talk )",
+   "date": "2011-12-18 02:58",
+   "object": "Samir Handanovic (Udinese) - cropped",
+   "desc": "Samir Handanovic in allenamento",
+   "cats": [
+    "People of Slovenia in 2011",
+    "Samir Handanović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Samir Handanović"
+    ]
+   ],
+   "photoKey": "samirhandanovicudinese",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Samir Handanović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "538 x 443: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Samir Handanovič Inter 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samir_Handanovi%C4%8D_Inter_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Samir_Handanovi%C4%8D_Inter_2012.jpg/500px-Samir_Handanovi%C4%8D_Inter_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 370,
+    "original": false
+   },
+   "original": {
+    "w": 1010,
+    "h": 748,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Samir_Handanovi%C4%8D_Inter_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Samir_Handanović_and_Alessandro_Nista.jpg : Roberta Accettulli derivative work: Ciapz",
+   "date": "2014-02-02 22:47",
+   "object": "Samir Handanovič Inter 2012",
+   "desc": "Samir Handanovic in allenamento con l'Inter nell'estate 2012",
+   "cats": [
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Samir Handanović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Samir Handanović"
+    ]
+   ],
+   "photoKey": "samirhandanovicinter2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Samir Handanović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1010 x 748: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Samir Handanovic (Udinese).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samir_Handanovic_(Udinese).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Samir_Handanovic_%28Udinese%29.jpg/500px-Samir_Handanovic_%28Udinese%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 317,
+    "original": false
+   },
+   "original": {
+    "w": 852,
+    "h": 540,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Samir_Handanovic_%28Udinese%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Fuzu",
+   "date": "2011-07-14",
+   "object": "Samir Handanovic (Udinese)",
+   "desc": "Samir Handanovic in allenamento",
+   "cats": [
+    "Samir Handanović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Samir Handanović"
+    ]
+   ],
+   "photoKey": "samirhandanovicudinese",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Samir Handanović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "852 x 540: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T20:38:02.809Z"
+}

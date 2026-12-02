@@ -1,0 +1,510 @@
+{
+ "id": "Q208638",
+ "name": "Simon Kjær",
+ "era": "stopped in 2015 or later",
+ "rank": 604,
+ "category": "Simon Kjær",
+ "categoriesOnRecord": [
+  "Simon Kjær"
+ ],
+ "p18": [
+  "Simon Kjær 2017 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "file name: a joining word": 3,
+  "file name: another player's whole name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 15,
+  "its text names another player": 5,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Simon Kjær"
+   ],
+   "files": 46,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 46,
+ "someoneElse": [
+  [
+   "20231107 110839 Leao (Simon Kjaer, 24).jpg",
+   "another player's last name",
+   "leao"
+  ],
+  [
+   "20231107 110839 Leao.jpg",
+   "another player's last name",
+   "leao"
+  ],
+  [
+   "Iceland vs Denmark 4.6.2011 (5799962607).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Iceland vs Denmark 4.6.2011 (5801036432).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Loco-Fener (14) (Kjaer, Souza, Gonul).jpg",
+   "another player's last name",
+   "souza"
+  ],
+  [
+   "Loco-Fener (Josef de Souza Dias) (cropped).jpg",
+   "another player's last name",
+   "souza"
+  ],
+  [
+   "LOSC Lille vs Everton FC (Europa League 2014-2015).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Robin van Persie scored his second goal against Galatasaray (Intercontinental Derby - November 2016).png",
+   "another player's whole name",
+   "robin van persie"
+  ]
+ ],
+ "doubts": [
+  [
+   "Loco-Fener (14).jpg",
+   "its text names another player",
+   "\"robin van persie\""
+  ],
+  [
+   "Milan Rennes 2024 (5).png",
+   "also in another person's category",
+   "also in a category of another player (\"Alessandro Florenzi\")"
+  ],
+  [
+   "NED-DEN Euro 2012 (07).jpg",
+   "its text names another player",
+   "\"dennis rommedahl\""
+  ],
+  [
+   "Sevilla-SM (4) (cropped).jpg",
+   "its text names another player",
+   "\"quincy promes\""
+  ],
+  [
+   "Sevilla-SM (4).jpg",
+   "its text names another player",
+   "\"quincy promes\""
+  ],
+  [
+   "Shaktar - Fenerbahçe 05 August 2015 CL Q3 14.jpg",
+   "its text names another player",
+   "\"bruno alves\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kjaer Milan-Torino 2021-22 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kjaer_Milan-Torino_2021-22_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Kjaer_Milan-Torino_2021-22_%28cropped%29.jpg/500px-Kjaer_Milan-Torino_2021-22_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 848,
+    "original": false
+   },
+   "original": {
+    "w": 890,
+    "h": 1509,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Kjaer_Milan-Torino_2021-22_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-26 22:21:05",
+   "object": "Kjaer Milan-Torino 2021-22 (cropped)",
+   "desc": "Giocatore Simon Kjaer durante la partita Milan-Torino del campionato 2021-2022.",
+   "cats": [
+    "2021-2022 Serie A Milan vs Torino",
+    "Simon Kjær"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Simon Kjær"
+    ]
+   ],
+   "photoKey": "kjaermilantorino202122",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Simon Kjær\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "890 x 1509: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Simon Kjær (LOSC Lille) (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Simon_Kj%C3%A6r_(LOSC_Lille)_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Simon_Kj%C3%A6r_%28LOSC_Lille%29_%28cropped%29.JPG/500px-Simon_Kj%C3%A6r_%28LOSC_Lille%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 700,
+    "original": false
+   },
+   "original": {
+    "w": 745,
+    "h": 1043,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Simon_Kj%C3%A6r_%28LOSC_Lille%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Liondartois",
+   "date": "2014-05-10 20:24:19",
+   "object": "Simon Kjær (LOSC Lille) (cropped)",
+   "desc": "Simon Kjær (LOSC Lille)",
+   "cats": [
+    "Simon Kjær"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Simon Kjær"
+    ]
+   ],
+   "photoKey": "simonkjaerlosclille",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Simon Kjær\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "745 x 1043: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Simon Kjær (LOSC Lille).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Simon_Kj%C3%A6r_(LOSC_Lille).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Simon_Kj%C3%A6r_%28LOSC_Lille%29.JPG/500px-Simon_Kj%C3%A6r_%28LOSC_Lille%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1161,
+    "original": false
+   },
+   "original": {
+    "w": 745,
+    "h": 1730,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Simon_Kj%C3%A6r_%28LOSC_Lille%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Liondartois",
+   "date": "2014-05-10 20:24:19",
+   "object": "Simon Kjær (LOSC Lille)",
+   "desc": "Simon Kjær (LOSC Lille)",
+   "cats": [
+    "Simon Kjær"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Simon Kjær"
+    ]
+   ],
+   "photoKey": "simonkjaerlosclille",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Simon Kjær\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "745 x 1730: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Fener train 2016 (12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fener_train_2016_(12).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Fener_train_2016_%2812%29.jpg/500px-Fener_train_2016_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 542,
+    "original": false
+   },
+   "original": {
+    "w": 927,
+    "h": 1004,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Fener_train_2016_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-02-27 01:32:12",
+   "object": "Fener train 2016 (12)",
+   "desc": "Simon Kjær",
+   "cats": [
+    "FC Lokomotiv Moscow v Fenerbahçe SK, 26 February 2016",
+    "Simon Kjær"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Simon Kjær"
+    ]
+   ],
+   "photoKey": "fenertrain201612",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Simon Kjær\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "927 x 1004: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Loco-Fener (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-Fener_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Loco-Fener_%287%29.jpg/500px-Loco-Fener_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1031,
+    "original": false
+   },
+   "original": {
+    "w": 666,
+    "h": 1373,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Loco-Fener_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2016-02-26 23:23:01",
+   "object": "Loco-Fener (7)",
+   "desc": "Simon Kjær",
+   "cats": [
+    "FC Lokomotiv Moscow v Fenerbahçe SK, 26 February 2016",
+    "Simon Kjær"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Simon Kjær"
+    ]
+   ],
+   "photoKey": "locofener7",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Simon Kjær\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "666 x 1373: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Kjaer Milan-Torino 2021-22.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kjaer_Milan-Torino_2021-22.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Kjaer_Milan-Torino_2021-22.jpg/500px-Kjaer_Milan-Torino_2021-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 435,
+    "original": false
+   },
+   "original": {
+    "w": 2736,
+    "h": 2378,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Kjaer_Milan-Torino_2021-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-26 22:21:05",
+   "object": "Kjaer Milan-Torino 2021-22",
+   "desc": "Giocatore Simon Kjaer durante la partita Milan-Torino del campionato 2021-2022.",
+   "cats": [
+    "2021-2022 Serie A Milan vs Torino",
+    "Simon Kjær"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Simon Kjær"
+    ]
+   ],
+   "photoKey": "kjaermilantorino202122",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Simon Kjær\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2736 x 2378: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Kjaer arriva in albergo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kjaer_arriva_in_albergo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Kjaer_arriva_in_albergo.jpg/500px-Kjaer_arriva_in_albergo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 549,
+    "original": false
+   },
+   "original": {
+    "w": 923,
+    "h": 1014,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Kjaer_arriva_in_albergo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Saggittarius A",
+   "date": "2024-02-15 13:59:02",
+   "object": "Kjaer arriva in albergo",
+   "desc": "Simon Kjaer, calciatore del Milan, durante la stagione 2023-24.",
+   "cats": [
+    "Simon Kjær"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Simon Kjær"
+    ]
+   ],
+   "photoKey": "kjaerarrivainalbergo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Simon Kjær\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "923 x 1014: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Loco-Fener (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-Fener_(4).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Loco-Fener_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 404,
+    "h": 878,
+    "original": true
+   },
+   "original": {
+    "w": 404,
+    "h": 878,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Loco-Fener_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2016-02-26 23:23:50",
+   "object": "Loco-Fener (4)",
+   "desc": "Simon Kjær",
+   "cats": [
+    "FC Lokomotiv Moscow v Fenerbahçe SK, 26 February 2016",
+    "Simon Kjær"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Simon Kjær"
+    ]
+   ],
+   "photoKey": "locofener4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Simon Kjær\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "404 x 878: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Simon Kjær La Gazzetta dello Sport 2025.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Simon_Kj%C3%A6r_La_Gazzetta_dello_Sport_2025.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Simon_Kj%C3%A6r_La_Gazzetta_dello_Sport_2025.png/500px-Simon_Kj%C3%A6r_La_Gazzetta_dello_Sport_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 920,
+    "h": 920,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Simon_Kj%C3%A6r_La_Gazzetta_dello_Sport_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "La Gazzetta dello Sport",
+   "date": "2025-11-15",
+   "object": "Simon Kjær La Gazzetta dello Sport 2025",
+   "desc": "Danish footballer Simon Kjær interviewed by La Gazzetta dello Sport in 2025",
+   "cats": [
+    "Interviews in Italy",
+    "La Gazzetta dello Sport",
+    "Simon Kjær"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Simon Kjær"
+    ]
+   ],
+   "photoKey": "simonkjaerlagazzettadellosport2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Simon Kjær\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "920 x 920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-02T20:37:43.222Z"
+}

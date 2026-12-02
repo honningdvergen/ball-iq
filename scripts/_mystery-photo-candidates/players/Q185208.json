@@ -1,0 +1,316 @@
+{
+ "id": "Q185208",
+ "name": "Glen Johnson",
+ "era": "stopped in 2015 or later",
+ "rank": 596,
+ "category": "Glen Johnson (association football player)",
+ "categoriesOnRecord": [
+  "Glen Johnson (association football player)"
+ ],
+ "p18": [
+  "Glen Johnson 20111226 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's last name": 2,
+  "file name: another player's whole name": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 6,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Glen Johnson (association football player)"
+   ],
+   "files": 30,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "Spain vs England.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Borini, Segura, Gerrard, Johnson, Carroll, Robinson, Henderson, Kelly, Downing.jpg",
+   "another player's last name",
+   "borini"
+  ],
+  [
+   "Fabio Borini, Pep Segura, Steven Gerrard, Glen Johnson, Andy Carroll, Jack Robinson, Jordan Henderson, Martin Kelly, Stewart Downing.jpg",
+   "another player's whole name",
+   "fabio borini"
+  ],
+  [
+   "Jean Beausejour (10888029965).jpg",
+   "another player's whole name",
+   "jean beausejour"
+  ],
+  [
+   "Lucas, Shelvey, Carroll, Henderson, Johnson, Eccleston, Borini.jpg",
+   "another player's last name",
+   "lucas"
+  ],
+  [
+   "Mario Balotelli Euro 2012 vs England 03.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Teams head out for England & USA World Cup match 2010-06-12.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Uruguay and England match at the FIFA World Cup 2014-06-19 - jikatu (14307138939).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Glen Johnson v Cardiff 2014.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Steven Caulker\")"
+  ],
+  [
+   "LFC players warming up.jpg",
+   "its text names another player",
+   "\"fabio borini\""
+  ],
+  [
+   "Liverpool FC team v FC Gomel.jpg",
+   "its text names another player",
+   "\"stewart downing\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Glen Johnson England (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Glen_Johnson_England_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Glen_Johnson_England_%28cropped%29.jpg/500px-Glen_Johnson_England_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 950,
+    "h": 1265,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Glen_Johnson_England_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "p_a_h",
+   "date": "2009-09-05 15:59:59",
+   "object": "Glen Johnson England (cropped)",
+   "desc": "Glen Johnson",
+   "cats": [
+    "Glen Johnson (association football player)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Glen Johnson (association football player)"
+    ]
+   ],
+   "photoKey": "glenjohnsonengland",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Glen Johnson (association football player)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "950 x 1265: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Glen Johnson England.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Glen_Johnson_England.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Glen_Johnson_England.jpg/500px-Glen_Johnson_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 1202,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Glen_Johnson_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "p_a_h",
+   "date": "2009-09-05 15:59:59",
+   "object": "Glen Johnson England",
+   "desc": "Glen Johnson",
+   "cats": [
+    "Glen Johnson (association football player)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Glen Johnson (association football player)"
+    ]
+   ],
+   "photoKey": "glenjohnsonengland",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Glen Johnson (association football player)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1202 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "GlenJohnson.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:GlenJohnson.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/GlenJohnson.JPG/500px-GlenJohnson.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1048,
+    "original": false
+   },
+   "original": {
+    "w": 982,
+    "h": 2059,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/GlenJohnson.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Elemaki",
+   "date": "2009-08-02",
+   "object": "GlenJohnson",
+   "desc": "Glen Johnson con la camiseta del Liverpool en el partido de presentación del Estadio de Cornella-El Prat disputado ante el RCD Español de Barcelona.",
+   "cats": [
+    "Glen Johnson (association football player)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Glen Johnson (association football player)"
+    ]
+   ],
+   "photoKey": "glenjohnson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Glen Johnson (association football player)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "982 x 2059: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Glen Johnson v PNE.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Glen_Johnson_v_PNE.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Glen_Johnson_v_PNE.jpg/500px-Glen_Johnson_v_PNE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1258,
+    "original": false
+   },
+   "original": {
+    "w": 1223,
+    "h": 3078,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Glen_Johnson_v_PNE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ross Bradley",
+   "date": "2013-07-13 15:05:00",
+   "object": "Glen Johnson v PNE",
+   "desc": "Glen Johnson heading the ball in a friendly game against Preston North End",
+   "cats": [
+    "Glen Johnson (association football player)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Glen Johnson (association football player)"
+    ]
+   ],
+   "photoKey": "glenjohnsonvpne",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Glen Johnson (association football player)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1223 x 3078: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Glen Johnson v Utrecht.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Glen_Johnson_v_Utrecht.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Glen_Johnson_v_Utrecht.jpg/500px-Glen_Johnson_v_Utrecht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Glen_Johnson_v_Utrecht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Stephan .",
+   "date": "2010-09-30 17:46",
+   "object": "Glen Johnson v Utrecht",
+   "desc": "Glen Johnson against FC Utrecht in Europa League",
+   "cats": [
+    "Glen Johnson (association football player)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Glen Johnson (association football player)"
+    ]
+   ],
+   "photoKey": "glenjohnsonvutrecht",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Glen Johnson (association football player)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-02T20:37:34.943Z"
+}

@@ -1,0 +1,205 @@
+{
+ "id": "Q969520",
+ "name": "Michael Essien",
+ "era": "stopped in 2015 or later",
+ "rank": 290,
+ "category": "Michael Essien",
+ "categoriesOnRecord": [
+  "Michael Essien"
+ ],
+ "p18": [
+  "Chelsea Legends 1 Inter Forever 4 (28453496098) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: another player's last name": 3,
+  "under 400 px, or very wide": 10,
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Michael Essien"
+   ],
+   "files": 32,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "Arsenal vs Chelsea.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea starters vs Arsenal 2012.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 19.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "CR7 Y ESSIEN.JPG",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ilham Aliyev watched UEFA Europa League \"Baku 2019- Stars Final\" 11.jpg",
+   "another player's last name",
+   "aliyev"
+  ],
+  [
+   "Ilham Aliyev watched UEFA Europa League \"Baku 2019- Stars Final\" 12.jpg",
+   "another player's last name",
+   "aliyev"
+  ],
+  [
+   "Ilham Aliyev watched UEFA Europa League \"Baku 2019- Stars Final\" 13.jpg",
+   "another player's last name",
+   "aliyev"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Michaelessienfull.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michaelessienfull.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Michaelessienfull.jpg/500px-Michaelessienfull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 960,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Michaelessienfull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Mark Freeman from Hornchurch, UK",
+   "date": "2007-02-20 17:47",
+   "object": "Michaelessienfull",
+   "desc": "Michael Essien",
+   "cats": [
+    "Michael Essien"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Essien"
+    ]
+   ],
+   "photoKey": "michaelessienfull",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Essien\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "960 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Michael Essien 4645.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Essien_4645.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Michael_Essien_4645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 402,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 402,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Michael_Essien_4645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-10-19",
+   "object": "Michael Essien 4645",
+   "desc": "Michael Essien",
+   "cats": [
+    "Michael Essien"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Essien"
+    ]
+   ],
+   "photoKey": "michaelessien4645",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Essien\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "402 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Essien.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Essien.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Essien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 441,
+    "h": 465,
+    "original": true
+   },
+   "original": {
+    "w": 441,
+    "h": 465,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Essien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "John Dobson",
+   "date": "2008-02-24 14:29",
+   "object": "Essien",
+   "desc": "Michael Essien , football (soccer) player",
+   "cats": [
+    "Michael Essien"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Essien"
+    ]
+   ],
+   "photoKey": "essien",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Essien\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "441 x 465: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-02T20:32:08.828Z"
+}

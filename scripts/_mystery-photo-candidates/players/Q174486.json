@@ -1,0 +1,336 @@
+{
+ "id": "Q174486",
+ "name": "Antonio Valencia",
+ "era": "stopped in 2015 or later",
+ "rank": 277,
+ "category": "Antonio Valencia",
+ "categoriesOnRecord": [
+  "Antonio Valencia"
+ ],
+ "p18": [
+  "Antonio Valencia cropped.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 9,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: another player's last name": 7,
+  "file name: its name is about a club or a place, not him": 9,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 51
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Antonio Valencia"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Antonio Valencia",
+    "Antonio Valencia in 2006"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Antonio Valencia",
+    "Antonio Valencia in 2008"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Antonio Valencia",
+    "Antonio Valencia in 2009"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Antonio Valencia",
+    "Antonio Valencia in 2010"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Antonio Valencia",
+    "Antonio Valencia in 2012"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Antonio Valencia",
+    "Antonio Valencia in 2015"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Antonio Valencia",
+    "Antonio Valencia in 2016"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Antonio Valencia",
+    "Antonio Valencia in 2017"
+   ],
+   "files": 63,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Antonio Valencia",
+    "Antonio Valencia in 2018"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 85,
+ "someoneElse": [
+  [
+   "2010-11 Manchester United vs Arsenal.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Antonio Valencia Ecu vs. Col.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Antonio Valencia vs Gael Clichy.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Anderson, Berbatov and Valencia.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Antonio Valencia and Shinji Kagawa, 2012.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "SAFC vs MUFC 8.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ECUADOR VS PERU - RUSIA 2018 (36882677122).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ECUADOR VS PERÚ - RUSIA 2018 (36912282531) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ECUADOR VS PERÚ - RUSIA 2018 (36912282531).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Manchester United v Bournemouth, March 2017 (17).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Bournemouth, March 2017 (30).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (22).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (24).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (30).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (31).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (35).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (03).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (06).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (11).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (12).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (14).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (15).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (04).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (05).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (07).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Manchester United training 2012, Cape Town.jpg",
+   "its text names another player",
+   "\"shinji kagawa\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "AntonioValencia2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AntonioValencia2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/AntonioValencia2022.jpg/500px-AntonioValencia2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 638,
+    "original": false
+   },
+   "original": {
+    "w": 808,
+    "h": 1031,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/AntonioValencia2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Damian (El Champ)",
+   "date": "2022-06-05",
+   "object": "AntonioValencia2022",
+   "desc": "Antonio Valencia during the presentation of his club AV25. June 2022",
+   "cats": [
+    "Antonio Valencia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonio Valencia"
+    ]
+   ],
+   "photoKey": "antoniovalencia2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonio Valencia\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "808 x 1031: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Antonio Valencia corner kick.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Valencia_corner_kick.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Antonio_Valencia_corner_kick.jpg/500px-Antonio_Valencia_corner_kick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Antonio_Valencia_corner_kick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Magnus D",
+   "date": "2010-08-22 15:22:58",
+   "object": "Antonio Valencia corner kick",
+   "desc": "Antonio Valencia takes a corner kick against Fulham F.C. at Craven Cottage, London.",
+   "cats": [
+    "Antonio Valencia in 2010",
+    "Corner kick",
+    "Fulham v Manchester United, 22 August 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Antonio Valencia",
+     "Antonio Valencia in 2010"
+    ]
+   ],
+   "photoKey": "antoniovalenciacornerkick",
+   "photoNumber": null,
+   "passed": [
+    "in \"Antonio Valencia > Antonio Valencia in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T20:31:52.822Z"
+}

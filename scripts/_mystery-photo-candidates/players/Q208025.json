@@ -1,0 +1,315 @@
+{
+ "id": "Q208025",
+ "name": "Gervinho",
+ "era": "stopped in 2015 or later",
+ "rank": 603,
+ "category": "Gervinho",
+ "categoriesOnRecord": [
+  "Gervinho"
+ ],
+ "p18": [
+  "Colombia and Ivory Coast match at the FIFA World Cup 2014-06-19 (15).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: another player's last name": 5,
+  "file name: another player's whole name": 3,
+  "also in another person's category": 5,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 4,
+  "his whole name is not in its name or description": 11,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gervinho"
+   ],
+   "files": 44,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 44,
+ "someoneElse": [
+  [
+   "Alan Hutton, Gervinho and Kieran Gibbs (6867554850).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Alan Hutton, Gervinho and Stiliyan Petrov (6867571990).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Arsenal free kick vs Sunderland.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal vs Sunderland, 18 August 2012, Pre match 7.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "CSKA-Roma (6) (Gervinho).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Fernando Torres, Laurent Koscielny & Gervinho (6954523436).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Fernando Torres, Laurent Koscielny & Gervinho.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Fernando Torres, Laurent Koscielny, Gervinho & Aaaron Ramsey (7100588501).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Flickr - Ronnie Macdonald - Gervinho ^ Kieran Richardson.jpg",
+   "another player's whole name",
+   "kieran richardson"
+  ],
+  [
+   "Flickr - Ronnie Macdonald - Lukas Podolski, Santi Cazorla, John O'Shea ^ Gervinho.jpg",
+   "another player's whole name",
+   "john o shea"
+  ],
+  [
+   "Gervinho - AS Roma - Ritiro 2014 (Bad Waltersdorf) - Edited (2).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Gervinho - AS Roma - Ritiro 2014 (Bad Waltersdorf) - Edited.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Gervinho - AS Roma - Ritiro 2014 (Bad Waltersdorf).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Gervinho and Alan Hutton (7013669883).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Seb Larsson & Gervinho.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Tomas Rosicky on a run (6867618646).jpg",
+   "another player's whole name",
+   "tomas rosicky"
+  ],
+  [
+   "Torres with ball Arsenal v Chelsea 04.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Van Persie Goal Celebrations 05 (6270650036).jpg",
+   "another player's last name",
+   "persie"
+  ]
+ ],
+ "doubts": [
+  [
+   "Flickr - Ronnie Macdonald - Gervinho on the wing.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jack Colback\")"
+  ],
+  [
+   "Gervinho (6867654156).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Alex Song\")"
+  ],
+  [
+   "Gervinho dribbling (7013686289).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Emile Heskey\")"
+  ],
+  [
+   "Gervinho on the attack 1.jpg",
+   "its text names another player",
+   "\"nathaniel clyne\""
+  ],
+  [
+   "Gervinho on the attack 2.jpg",
+   "its text names another player",
+   "\"nathaniel clyne\""
+  ],
+  [
+   "Gervinho shielding the ball (7013678675).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Alan Hutton\")"
+  ],
+  [
+   "Gervinho's goal celebrations.jpg",
+   "its text names another player",
+   "\"carl jenkinson\""
+  ],
+  [
+   "Gervinhos goal celebrations 2 (8012698656).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Francis Coquelin\")"
+  ],
+  [
+   "Ivory Coast players 2013-01-10 001.jpg",
+   "its text names another player",
+   "\"yaya toure\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gervinho 27.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gervinho_27.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Gervinho_27.jpg/500px-Gervinho_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1126,
+    "original": false
+   },
+   "original": {
+    "w": 1140,
+    "h": 2568,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Gervinho_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2011-10-17",
+   "object": "Gervinho 27",
+   "desc": "Жервиньо.",
+   "cats": [
+    "Afro-textured hair",
+    "Arsenal v Sunderland, 16 October 2011",
+    "Gervinho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gervinho"
+    ]
+   ],
+   "photoKey": "gervinho27",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gervinho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1140 x 2568: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Gervinho 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gervinho_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Gervinho_2010.jpg/500px-Gervinho_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 886,
+    "h": 1184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Gervinho_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Roger Gorączniak",
+   "date": "2010-11-17",
+   "object": "Gervinho 2010",
+   "desc": "Ivorian football player Gervinho",
+   "cats": [
+    "Afro-textured hair",
+    "Gervinho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gervinho"
+    ]
+   ],
+   "photoKey": "gervinho2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gervinho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "886 x 1184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Gervinho (8483630278).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gervinho_(8483630278).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Gervinho_%288483630278%29.jpg/500px-Gervinho_%288483630278%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Gervinho_%288483630278%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2013-02-16 15:43",
+   "object": "Gervinho (8483630278)",
+   "desc": "Gervinho",
+   "cats": [
+    "Arsenal v Blackburn Rovers, 16 February 2013",
+    "Gervinho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gervinho"
+    ]
+   ],
+   "photoKey": "gervinho8483630278",
+   "photoNumber": "8483630278",
+   "passed": [
+    "in his own category \"Gervinho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-02T20:37:38.847Z"
+}

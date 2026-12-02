@@ -1,0 +1,957 @@
+{
+ "id": "Q19497",
+ "name": "Oscar",
+ "era": "stopped in 2015 or later",
+ "rank": 373,
+ "category": "Oscar (footballer born 1991)",
+ "categoriesOnRecord": [
+  "Oscar (footballer born 1991)"
+ ],
+ "p18": [
+  "20141118 AUTBRA 5023.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: a joining word": 23,
+  "file name: its name is about a club or a place, not him": 31,
+  "file name: another player's last name": 4,
+  "under 400 px, or very wide": 4,
+  "also in another person's category": 2,
+  "its text names another player": 8,
+  "his whole name is not in its name or description": 39,
+  "art, by its text or categories": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Oscar (footballer born 1991)"
+   ],
+   "files": 126,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 126,
+ "someoneElse": [
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (17).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (26).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (41).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (25).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (27).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (32).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (38).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (41).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (56).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Mexico match at the FIFA World Cup 2014-06-17 (21).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil vs Germany, in Belo Horizonte 13.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 29.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 33.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea 2 West Brom 0 The Blues go marching on (15672617458).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea 2 West Brom 0 The Blues go marching on (15672795200).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea 3 Aston Villa 0 (15185714830).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea 3 Aston Villa 0 (15185887067).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea 3 Aston Villa 0 (15349410556).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea 3 Aston Villa 0 (15372087352).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (11).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (19).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (22).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (23).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (24).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (26).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (27).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (28).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (29).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (3).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (30).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (33).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (34).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (36).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (37).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (38).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (39).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (40).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (41).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (42).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (43).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (48).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (52).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (57).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (61).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25041212703).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25575298101).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Juan Mata vs CF Monterrey, 2012 FIFA WOrld Cup.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (10).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Oscar chedjou.JPG",
+   "another player's last name",
+   "chedjou"
+  ],
+  [
+   "Oscar Chelsea vs AS-Roma 10AUG2013.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Oscar dos Santos 2012 CL.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Oscar v Roma 2013.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Oscar with Chelsea (cropped).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Oscar with Chelsea.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Oscar, Mason 2015.jpg",
+   "another player's last name",
+   "mason"
+  ],
+  [
+   "Treino são paulo 22-09. na foto hernanes e oscar.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "doubts": [
+  [
+   "Oscar v PSG 2014.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Lucas Moura\")"
+  ],
+  [
+   "20141118 1914 AUTBRA 5196.jpg",
+   "its text names another player",
+   "\"zlatko junuzovic\""
+  ],
+  [
+   "20141118 1914 AUTBRA 5198.jpg",
+   "its text names another player",
+   "\"filipe luis\""
+  ],
+  [
+   "20141118 1923 AUTBRA 5274.jpg",
+   "its text names another player",
+   "\"filipe luis\""
+  ],
+  [
+   "20141118 1923 AUTBRA 5275.jpg",
+   "its text names another player",
+   "\"florian klein\""
+  ],
+  [
+   "20141118 2013 AUTBRA 5569.jpg",
+   "its text names another player",
+   "\"marcel sabitzer\""
+  ],
+  [
+   "20141118 AUTBRA 5463.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Marko Arnautović in 2014\")"
+  ],
+  [
+   "20141118 AUTBRA 5594.jpg",
+   "its text names another player",
+   "\"martin harnik\""
+  ],
+  [
+   "Saopaulo worldcup players event tavener - 21.jpg",
+   "its text names another player",
+   "\"daniel alves\""
+  ],
+  [
+   "SP worldcup players event tavener.jpg",
+   "its text names another player",
+   "\"daniel alves\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Oscar (8944751784) (cropped).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Oscar_(8944751784)_(cropped).png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Oscar_%288944751784%29_%28cropped%29.png/500px-Oscar_%288944751784%29_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 657,
+    "original": false
+   },
+   "original": {
+    "w": 684,
+    "h": 899,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Oscar_%288944751784%29_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Fryta 73",
+   "date": "2013-06-03 21:18",
+   "object": "Oscar (8944751784) (cropped)",
+   "desc": "Oscar",
+   "cats": [
+    "Oscar (footballer born 1991)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oscar (footballer born 1991)"
+    ]
+   ],
+   "photoKey": "oscar8944751784",
+   "photoNumber": "8944751784",
+   "passed": [
+    "in his own category \"Oscar (footballer born 1991)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "684 x 899: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "20141118 AUTBRA 5040.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5040.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/20141118_AUTBRA_5040.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 456,
+    "h": 685,
+    "original": true
+   },
+   "original": {
+    "w": 456,
+    "h": 685,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/20141118_AUTBRA_5040.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 AUTBRA 5040",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Oscar",
+   "cats": [
+    "Austria vs. Brazil 20141118 - Portraits",
+    "Oscar (footballer born 1991)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oscar (footballer born 1991)"
+    ]
+   ],
+   "photoKey": "20141118autbra5040",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oscar (footballer born 1991)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "456 x 685: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "20141118 AUTBRA 5075.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5075.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/20141118_AUTBRA_5075.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 456,
+    "h": 685,
+    "original": true
+   },
+   "original": {
+    "w": 456,
+    "h": 685,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/20141118_AUTBRA_5075.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 AUTBRA 5075",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Oscar",
+   "cats": [
+    "Austria vs. Brazil 20141118 - Portraits",
+    "Oscar (footballer born 1991)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oscar (footballer born 1991)"
+    ]
+   ],
+   "photoKey": "20141118autbra5075",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oscar (footballer born 1991)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "456 x 685: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Oscar (8944751784).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Oscar_(8944751784).png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Oscar_%288944751784%29.png/500px-Oscar_%288944751784%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 447,
+    "original": false
+   },
+   "original": {
+    "w": 2549,
+    "h": 2279,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Oscar_%288944751784%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Fryta 73",
+   "date": "2013-06-03 21:18",
+   "object": "Oscar (8944751784)",
+   "desc": "Oscar",
+   "cats": [
+    "Oscar (footballer born 1991)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oscar (footballer born 1991)"
+    ]
+   ],
+   "photoKey": "oscar8944751784",
+   "photoNumber": "8944751784",
+   "passed": [
+    "in his own category \"Oscar (footballer born 1991)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2549 x 2279: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Eva Carneiro2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eva_Carneiro2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Eva_Carneiro2.jpg/500px-Eva_Carneiro2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 688,
+    "original": false
+   },
+   "original": {
+    "w": 1710,
+    "h": 2354,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Eva_Carneiro2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff-London Pixels",
+   "date": "2014-10-05",
+   "object": "Eva Carneiro2",
+   "desc": "Eva Carneiro tends to an injured Oscar at Stamford Bridge, October 2014",
+   "cats": [
+    "Eva Carneiro",
+    "Oscar (footballer born 1991)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oscar (footballer born 1991)"
+    ]
+   ],
+   "photoKey": "evacarneiro2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oscar (footballer born 1991)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1710 x 2354: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "NYRB-Chelsea (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NYRB-Chelsea_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/NYRB-Chelsea_%282%29.jpg/500px-NYRB-Chelsea_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 618,
+    "original": false
+   },
+   "original": {
+    "w": 1535,
+    "h": 1898,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/NYRB-Chelsea_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Arturo Pardavila III",
+   "date": "2015-07-22 20:22:21",
+   "object": "NYRB-Chelsea (2)",
+   "desc": "Oscar",
+   "cats": [
+    "Oscar (footballer born 1991)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oscar (footballer born 1991)"
+    ]
+   ],
+   "photoKey": "nyrbchelsea2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oscar (footballer born 1991)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1535 x 1898: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "20141118 AUTBRA 5063.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5063.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/20141118_AUTBRA_5063.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 444,
+    "h": 667,
+    "original": true
+   },
+   "original": {
+    "w": 444,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/20141118_AUTBRA_5063.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 AUTBRA 5063",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Oscar",
+   "cats": [
+    "Austria vs. Brazil 20141118 - Portraits",
+    "Oscar (footballer born 1991)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oscar (footballer born 1991)"
+    ]
+   ],
+   "photoKey": "20141118autbra5063",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oscar (footballer born 1991)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "444 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "20141118 AUTBRA 5062.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5062.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/20141118_AUTBRA_5062.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 442,
+    "h": 664,
+    "original": true
+   },
+   "original": {
+    "w": 442,
+    "h": 664,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/20141118_AUTBRA_5062.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 AUTBRA 5062",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Oscar",
+   "cats": [
+    "Austria vs. Brazil 20141118 - Portraits",
+    "Oscar (footballer born 1991)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oscar (footballer born 1991)"
+    ]
+   ],
+   "photoKey": "20141118autbra5062",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oscar (footballer born 1991)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "442 x 664: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "20141118 AUTBRA 5022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5022.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/20141118_AUTBRA_5022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 435,
+    "h": 653,
+    "original": true
+   },
+   "original": {
+    "w": 435,
+    "h": 653,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/20141118_AUTBRA_5022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 AUTBRA 5022",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Oscar",
+   "cats": [
+    "Austria vs. Brazil 20141118 - Portraits",
+    "Oscar (footballer born 1991)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oscar (footballer born 1991)"
+    ]
+   ],
+   "photoKey": "20141118autbra5022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oscar (footballer born 1991)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "435 x 653: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "20141118 1935 AUTBRA 5352.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_1935_AUTBRA_5352.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/20141118_1935_AUTBRA_5352.jpg/500px-20141118_1935_AUTBRA_5352.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 1675,
+    "h": 2517,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/20141118_1935_AUTBRA_5352.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 1935 AUTBRA 5352",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Oscar",
+   "cats": [
+    "Austria vs. Brazil 20141118",
+    "Oscar (footballer born 1991)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oscar (footballer born 1991)"
+    ]
+   ],
+   "photoKey": "201411181935autbra5352",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oscar (footballer born 1991)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1675 x 2517: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "20141118 1931 AUTBRA 5303.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_1931_AUTBRA_5303.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/20141118_1931_AUTBRA_5303.jpg/500px-20141118_1931_AUTBRA_5303.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2014,
+    "h": 1340,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/20141118_1931_AUTBRA_5303.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 1931 AUTBRA 5303",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Oscar",
+   "cats": [
+    "Austria vs. Brazil 20141118",
+    "Oscar (footballer born 1991)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oscar (footballer born 1991)"
+    ]
+   ],
+   "photoKey": "201411181931autbra5303",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oscar (footballer born 1991)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2014 x 1340: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "20141118 1932 AUTBRA 5317.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_1932_AUTBRA_5317.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/20141118_1932_AUTBRA_5317.jpg/500px-20141118_1932_AUTBRA_5317.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2090,
+    "h": 1391,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/20141118_1932_AUTBRA_5317.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 1932 AUTBRA 5317",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Oscar, Veli Kavlak",
+   "cats": [
+    "Austria vs. Brazil 20141118",
+    "Oscar (footballer born 1991)",
+    "Veli Kavlak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oscar (footballer born 1991)"
+    ]
+   ],
+   "photoKey": "201411181932autbra5317",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oscar (footballer born 1991)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2090 x 1391: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "20141118 AUTBRA 5315.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5315.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/20141118_AUTBRA_5315.jpg/500px-20141118_AUTBRA_5315.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1492,
+    "h": 993,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/20141118_AUTBRA_5315.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 AUTBRA 5315",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Oscar",
+   "cats": [
+    "Austria vs. Brazil 20141118",
+    "Oscar (footballer born 1991)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oscar (footballer born 1991)"
+    ]
+   ],
+   "photoKey": "20141118autbra5315",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oscar (footballer born 1991)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1492 x 993: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 13,
+ "at": "2026-12-02T20:33:57.173Z"
+}

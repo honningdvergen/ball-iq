@@ -1,0 +1,518 @@
+{
+ "id": "Q295797",
+ "name": "Kasper Schmeichel",
+ "era": "stopped in 2015 or later",
+ "rank": 303,
+ "category": "Kasper Schmeichel",
+ "categoriesOnRecord": [
+  "Kasper Schmeichel"
+ ],
+ "p18": [
+  "Kasper Schmeichel Celtic-20240722 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 7,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kasper Schmeichel"
+   ],
+   "files": 30,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "Costa, Schmeichel, Moore.jpg",
+   "another player's last name",
+   "costa"
+  ],
+  [
+   "Kasper Schmeichel & Wes Morgan (14997463076).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Kasper Schmeichel 2021 vs Spartak Moscow.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Leicester City vs Chelsea 2012.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Leicester players vs Chelsea.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Schmeichel vs Cardiff.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Schmeichel vs Chelsea.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Spartak Moscow vs. Leicester City, 2021-10-20 062 10.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20140904 - Kasper Schmeichel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20140904_-_Kasper_Schmeichel.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/20140904_-_Kasper_Schmeichel.jpg/500px-20140904_-_Kasper_Schmeichel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 3264,
+    "h": 4928,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/20140904_-_Kasper_Schmeichel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Chris 0023 from Lyngby, Denmark",
+   "date": "2014-09-04 18:23",
+   "object": "20140904 - Kasper Schmeichel",
+   "desc": "Kasper Schmeichel in training with Denmark national football team.",
+   "cats": [
+    "2014-09-04 Denmark national football team open training",
+    "Kasper Schmeichel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kasper Schmeichel"
+    ]
+   ],
+   "photoKey": "20140904kasperschmeichel",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kasper Schmeichel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3264 x 4928: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kasper Schmeichel 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kasper_Schmeichel_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Kasper_Schmeichel_2016.jpg/500px-Kasper_Schmeichel_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3343,
+    "h": 3343,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Kasper_Schmeichel_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2016-05-15 15:41",
+   "object": "Kasper Schmeichel 2016",
+   "desc": "Chelsea 1 Leicester 1",
+   "cats": [
+    "Chelsea v Leicester City, 15 May 2016",
+    "Kasper Schmeichel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kasper Schmeichel"
+    ]
+   ],
+   "photoKey": "kasperschmeichel2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kasper Schmeichel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3343 x 3343: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Kasper SchmeichelAug 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kasper_SchmeichelAug_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Kasper_SchmeichelAug_2014.jpg/500px-Kasper_SchmeichelAug_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 620,
+    "original": false
+   },
+   "original": {
+    "w": 1412,
+    "h": 1750,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Kasper_SchmeichelAug_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff-London Pixels",
+   "date": "2014-08-23 16:43:24",
+   "object": "Kasper SchmeichelAug 2014",
+   "desc": "Kasper Schmeichel away to Chelsea,August 2014",
+   "cats": [
+    "Chelsea v Leicester City, 23 August 2014",
+    "Kasper Schmeichel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kasper Schmeichel"
+    ]
+   ],
+   "photoKey": "kasperschmeichelaug2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kasper Schmeichel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1412 x 1750: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Kasper Schmeichel lcfc 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kasper_Schmeichel_lcfc_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Kasper_Schmeichel_lcfc_02.jpg/500px-Kasper_Schmeichel_lcfc_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Kasper_Schmeichel_lcfc_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ben Sutherland from Crystal Palace, London, UK",
+   "date": "2014-08-23 15:19",
+   "object": "Kasper Schmeichel lcfc 02",
+   "desc": "Kasper Schmeichel playing for Leicester City",
+   "cats": [
+    "Chelsea v Leicester City, 23 August 2014",
+    "Kasper Schmeichel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kasper Schmeichel"
+    ]
+   ],
+   "photoKey": "kasperschmeichellcfc02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kasper Schmeichel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Kasper Schmeichel, Leicester City.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kasper_Schmeichel,_Leicester_City.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Kasper_Schmeichel%2C_Leicester_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 460,
+    "h": 890,
+    "original": true
+   },
+   "original": {
+    "w": 460,
+    "h": 890,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Kasper_Schmeichel%2C_Leicester_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2011-09-25 13:27",
+   "object": "Kasper Schmeichel, Leicester City",
+   "desc": "25/09/11 Cardiff V Leicester, Championship, Cardiff City Stadium, Cardiff, Wales [Image cropped from original at Flickr]",
+   "cats": [
+    "Kasper Schmeichel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kasper Schmeichel"
+    ]
+   ],
+   "photoKey": "kasperschmeichelleicestercity",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kasper Schmeichel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "460 x 890: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Local derby at Gigg Lane - geograph.org.uk - 1747093.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Local_derby_at_Gigg_Lane_-_geograph.org.uk_-_1747093.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Local_derby_at_Gigg_Lane_-_geograph.org.uk_-_1747093.jpg/500px-Local_derby_at_Gigg_Lane_-_geograph.org.uk_-_1747093.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 377,
+    "original": false
+   },
+   "original": {
+    "w": 2272,
+    "h": 1712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Local_derby_at_Gigg_Lane_-_geograph.org.uk_-_1747093.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Bill Boaden",
+   "date": "2006-03-25",
+   "object": "Local derby at Gigg Lane - geograph.org.uk - 1747093",
+   "desc": "Local derby at Gigg Lane. Bury beat local rivals Rochdale 2-1. Kasper Schmeichel is in goal for Bury.",
+   "cats": [
+    "Gigg Lane",
+    "Kasper Schmeichel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kasper Schmeichel"
+    ]
+   ],
+   "photoKey": "localderbyatgigglanegeographorguk1747093",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kasper Schmeichel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "2272 x 1712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Kasper Schmeichel 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kasper_Schmeichel_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Kasper_Schmeichel_2021.jpg/500px-Kasper_Schmeichel_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 510,
+    "original": false
+   },
+   "original": {
+    "w": 981,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Kasper_Schmeichel_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2021-10-20",
+   "object": "Kasper Schmeichel 2021",
+   "desc": "Болельщики просили футболку Варди, Джикия опекал Ихеаначо, Дака оформил рекордный покер. «Спартак» в огненном матче уступил «Лестеру» в Лиге Европы",
+   "cats": [
+    "Kasper Schmeichel",
+    "Spartak Moscow vs. Leicester City, 20 October 2021"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kasper Schmeichel"
+    ]
+   ],
+   "photoKey": "kasperschmeichel2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kasper Schmeichel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "981 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Kasper Schmeichel (1240546579).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kasper_Schmeichel_(1240546579).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Kasper_Schmeichel_%281240546579%29.jpg/500px-Kasper_Schmeichel_%281240546579%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Kasper_Schmeichel_%281240546579%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Wonker Wonker from London, United Kingdom",
+   "date": "2007-08-20 16:20",
+   "object": "Kasper Schmeichel (1240546579)",
+   "desc": "Kasper Schmeichel",
+   "cats": [
+    "Kasper Schmeichel",
+    "Men standing"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kasper Schmeichel"
+    ]
+   ],
+   "photoKey": "kasperschmeichel1240546579",
+   "photoNumber": "1240546579",
+   "passed": [
+    "in his own category \"Kasper Schmeichel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1600 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Kasper Schmeichel (24731884340).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kasper_Schmeichel_(24731884340).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Kasper_Schmeichel_%2824731884340%29.jpg/500px-Kasper_Schmeichel_%2824731884340%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4144,
+    "h": 2761,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Kasper_Schmeichel_%2824731884340%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford and Largs, United Kingdom",
+   "date": "2016-02-14 13:28",
+   "object": "Kasper Schmeichel (24731884340)",
+   "desc": "Kasper Schmeichel",
+   "cats": [
+    "Kasper Schmeichel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kasper Schmeichel"
+    ]
+   ],
+   "photoKey": "kasperschmeichel24731884340",
+   "photoNumber": "24731884340",
+   "passed": [
+    "in his own category \"Kasper Schmeichel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "4144 x 2761: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Kasper Schmeichel 2006.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kasper_Schmeichel_2006.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Kasper_Schmeichel_2006.jpg/500px-Kasper_Schmeichel_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Kasper_Schmeichel_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "David Ingham from Bury, Lancashire, England",
+   "date": "2006-09-23 13:26",
+   "object": "Kasper Schmeichel 2006",
+   "desc": "Bury FC's goalkeeper Kasper Schmeichel at Gigg Lane football ground, home of Bury FC. Saturday 23rd September 2006",
+   "cats": [
+    "Kasper Schmeichel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kasper Schmeichel"
+    ]
+   ],
+   "photoKey": "kasperschmeichel2006",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kasper Schmeichel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-02T20:32:23.216Z"
+}

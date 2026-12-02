@@ -1,0 +1,1680 @@
+{
+ "id": "Q10520",
+ "name": "David Beckham",
+ "era": "everyone else",
+ "rank": 8,
+ "category": "David Beckham",
+ "categoriesOnRecord": [
+  "David Beckham"
+ ],
+ "p18": [
+  "David Beckham UNICEF (cropped).jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 3,
+  "not a picture": 3,
+  "file name: another player's last name": 10,
+  "file name: a joining word": 6,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: its name is about a club or a place, not him": 3,
+  "under 400 px, or very wide": 11,
+  "a scene, by its text": 1,
+  "description: another player's last name": 5,
+  "its text names another player": 1,
+  "a relative": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 19
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "David Beckham"
+   ],
+   "files": 8,
+   "skipped": [
+    [
+     "David Beckham in art",
+     "art or objects (\"art\")"
+    ],
+    [
+     "David Beckham Academy, London",
+     "not photographs of him (\"academy\")"
+    ],
+    [
+     "Scarecrows of David Beckham",
+     "its title is about something else"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 1999"
+   ],
+   "files": 12,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2002"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2003"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2005"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2006"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2007"
+   ],
+   "files": 12,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2008"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2009"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2010"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2011"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2012"
+   ],
+   "files": 12,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2013"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2014"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2015"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2017"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2019"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2021"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2022"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Beckham",
+    "David Beckham by year",
+    "David Beckham in 2024"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 93,
+ "someoneElse": [
+  [
+   "Football items signed by famous players, at Soccer Shop Kamo in Harajuku (40028).jpg",
+   "another player's last name",
+   "kamo"
+  ],
+  [
+   "1999 FA Cup Final Scholes goal celeb (cropped).jpg",
+   "another player's last name",
+   "scholes"
+  ],
+  [
+   "1999 FA Cup Final Scholes goal celeb.jpg",
+   "another player's last name",
+   "scholes"
+  ],
+  [
+   "1999 FA Cup Final Solano free kick (cropped).jpg",
+   "another player's last name",
+   "solano"
+  ],
+  [
+   "1999 FA Cup Final Solano free kick.jpg",
+   "another player's last name",
+   "solano"
+  ],
+  [
+   "Beckham zidane team.jpg",
+   "another player's last name",
+   "zidane"
+  ],
+  [
+   "Beckham zidane.jpg",
+   "another player's last name",
+   "zidane"
+  ],
+  [
+   "Nigel Cumberland and David Beckham.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "David y Victoria Beckham.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Spain vs England.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "David Beckham in Doha photo by Hanson K Joseph.jpg",
+   "another player's last name",
+   "joseph"
+  ],
+  [
+   "Ronaldinho, Beckham, Kaka, Ancelotti.jpg",
+   "another player's last name",
+   "ronaldinho"
+  ],
+  [
+   "Michelle Obama with David Beckham 2012.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Calen Carr lies injured at 2012 MLS Cup.jpg",
+   "another player's last name",
+   "carr"
+  ],
+  [
+   "Andy Gardiner speaking with David Beckham and Mark Abbott.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Anitere Flores speaking with David Beckham.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "20240204 Hong Kong v Inter Miami 03.png",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "20240204 Hong Kong v Inter Miami 06 (cropped).png",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "20240204 Hong Kong v Inter Miami 06.png",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "David Beckham, 2008 (cropped).jpg",
+   "description: another player's last name",
+   "rooney"
+  ],
+  [
+   "David Beckham, 2008.jpg",
+   "description: another player's last name",
+   "rooney"
+  ],
+  [
+   "David Beckham of AC Milan, April 19, 2009.jpg",
+   "its text names another player",
+   "\"filippo inzaghi\""
+  ],
+  [
+   "David Beckham 120630-F-NA343-022.jpg",
+   "description: another player's last name",
+   "robert"
+  ],
+  [
+   "David Beckham UNICEF (cropped2).jpg",
+   "a relative",
+   "\"children\""
+  ],
+  [
+   "Beckamold.JPG",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "1999 FA Cup Final Beckham corner.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Duncan Ferguson\")"
+  ],
+  [
+   "Vinfast-Mondial Paris 2018.jpg",
+   "description: another player's last name",
+   "james"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Beckham LA Galaxy cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beckham_LA_Galaxy_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Beckham_LA_Galaxy_cropped.jpg/500px-Beckham_LA_Galaxy_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 674,
+    "original": false
+   },
+   "original": {
+    "w": 1388,
+    "h": 1872,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Beckham_LA_Galaxy_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Raj Patel",
+   "date": "2008-03-30 10:49",
+   "object": "Beckham LA Galaxy cropped",
+   "desc": "David Beckham in LA Galaxy cropped from original Image:Beckham LA Galaxy.jpg by myself",
+   "cats": [
+    "David Beckham in 2008"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2008"
+    ]
+   ],
+   "photoKey": "beckhamlagalaxy",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2008\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15, agreeing with its subcategory's year",
+    "1388 x 1872: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "David Beckham 2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Beckham_2009.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/David_Beckham_2009.jpg/500px-David_Beckham_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 716,
+    "original": false
+   },
+   "original": {
+    "w": 644,
+    "h": 922,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/David_Beckham_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "The Democratic Alliance",
+   "date": "4 December 2009",
+   "object": "David Beckham 2009",
+   "desc": "Cup final with David Beckham in 2009.",
+   "cats": [
+    "David Beckham in 2009"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2009"
+    ]
+   ],
+   "photoKey": "davidbeckham2009",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2009\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15, agreeing with its subcategory's year",
+    "644 x 922: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Beckswimbledon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beckswimbledon.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Beckswimbledon.jpg/500px-Beckswimbledon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 642,
+    "original": false
+   },
+   "original": {
+    "w": 1548,
+    "h": 1988,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Beckswimbledon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Brian MInkoff-London Pixels",
+   "date": "Taken on 28 June 2014, 13:55:21",
+   "object": "Beckswimbledon",
+   "desc": "David Beckham in the royal box, Wimbledon 2014",
+   "cats": [
+    "2014 Wimbledon Championships",
+    "Cottagecore",
+    "David Beckham in 2014",
+    "Pompadour (male hairstyle)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2014"
+    ]
+   ],
+   "photoKey": "beckswimbledon",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2014\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1548 x 1988: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "David Beckham 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Beckham_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/David_Beckham_2012.jpg/500px-David_Beckham_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 428,
+    "original": false
+   },
+   "original": {
+    "w": 1817,
+    "h": 1554,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/David_Beckham_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kunal Shah",
+   "date": "13 May 2012 16:47:52",
+   "object": "David Beckham 2012",
+   "desc": "David Beckham waits to take a corner kick.",
+   "cats": [
+    "2012 Los Angeles Galaxy season",
+    "2012 Montreal Impact season",
+    "2012 in sports in Canada",
+    "Association football supporters of Canada",
+    "David Beckham in 2012",
+    "May 2012 in Montreal",
+    "Undercut"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2012"
+    ]
+   ],
+   "photoKey": "davidbeckham2012",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "1817 x 1554: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "David Beckham at Al Saad (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Beckham_at_Al_Saad_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/David_Beckham_at_Al_Saad_%28cropped%29.jpg/500px-David_Beckham_at_Al_Saad_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 746,
+    "original": false
+   },
+   "original": {
+    "w": 1120,
+    "h": 1672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/David_Beckham_at_Al_Saad_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "David_Beckham_at_Al_Saad.JPG : Photo by Waqar A Majid derivative work: Simo82 ( talk )",
+   "date": "2009-03-04",
+   "object": "David Beckham at Al Saad (cropped)",
+   "desc": "David Beckham at Al Saad Sports stadium. Al Saad versus AC Milan",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Bwin",
+    "David Beckham in 2009"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2009"
+    ]
+   ],
+   "photoKey": "davidbeckhamatalsaad",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2009\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15, agreeing with its subcategory's year",
+    "1120 x 1672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "David Beckham 2010 LA Galaxy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Beckham_2010_LA_Galaxy.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/David_Beckham_2010_LA_Galaxy.jpg/500px-David_Beckham_2010_LA_Galaxy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 1719,
+    "h": 2574,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/David_Beckham_2010_LA_Galaxy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Regular Daddy",
+   "date": "2010-10-03",
+   "object": "David Beckham 2010 LA Galaxy",
+   "desc": "David Beckham plays a competitive match for Los Angeles Galaxy.",
+   "cats": [
+    "2010 Los Angeles Galaxy season",
+    "David Beckham in 2010",
+    "Herbalife logos",
+    "People with Adidas association football jerseys"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2010"
+    ]
+   ],
+   "photoKey": "davidbeckham2010lagalaxy",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "1719 x 2574: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Vinfast-D.Beckham-cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vinfast-D.Beckham-cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Vinfast-D.Beckham-cropped.jpg/500px-Vinfast-D.Beckham-cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 565,
+    "original": false
+   },
+   "original": {
+    "w": 2552,
+    "h": 2883,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Vinfast-D.Beckham-cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Y.Leclercq",
+   "date": "2017-10-02 09:57:06",
+   "object": "Vinfast-D.Beckham-cropped",
+   "desc": "David Beckham at Vinfast Mondial Paris Motor Show 2018",
+   "cats": [
+    "Buzz cut",
+    "David Beckham in 2017",
+    "Men with beards",
+    "Mondial de l’Automobile de Paris 2018 - people"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2017"
+    ]
+   ],
+   "photoKey": "vinfastdbeckham",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "2552 x 2883: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Beckham warmingup.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beckham_warmingup.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Beckham_warmingup.jpg/500px-Beckham_warmingup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 581,
+    "original": false
+   },
+   "original": {
+    "w": 558,
+    "h": 648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Beckham_warmingup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jesse Michael Nix",
+   "date": "2006-08-12",
+   "object": "Beckham warmingup",
+   "desc": "David Beckham: Real Madrid vs Real Salt Lake Futbol Game",
+   "cats": [
+    "David Beckham in 2006"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2006"
+    ]
+   ],
+   "photoKey": "beckhamwarmingup",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2006\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15, agreeing with its subcategory's year",
+    "558 x 648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Beckswimbledon (blurred background).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beckswimbledon_(blurred_background).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Beckswimbledon_%28blurred_background%29.jpg/500px-Beckswimbledon_%28blurred_background%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 642,
+    "original": false
+   },
+   "original": {
+    "w": 1548,
+    "h": 1988,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Beckswimbledon_%28blurred_background%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Brian MInkoff-London Pixels",
+   "date": "Taken on 28 June 2014, 13:55:21",
+   "object": "Beckswimbledon (blurred background)",
+   "desc": "David Beckham in the royal box, Wimbledon 2014",
+   "cats": [
+    "2014 Wimbledon Championships",
+    "David Beckham in 2014",
+    "Patterned neckties"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2014"
+    ]
+   ],
+   "photoKey": "beckswimbledonblurredbackground",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2014\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1548 x 1988: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Beckham 70 yards goal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beckham_70_yards_goal.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Beckham_70_yards_goal.jpg/500px-Beckham_70_yards_goal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2576,
+    "h": 1932,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Beckham_70_yards_goal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Manutdglory ( talk )",
+   "date": "2008-05-24",
+   "object": "Beckham 70 yards goal",
+   "desc": "David Beckham's 70-yard goal.",
+   "cats": [
+    "David Beckham in 2008"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2008"
+    ]
+   ],
+   "photoKey": "beckham70yardsgoal",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2008\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15, agreeing with its subcategory's year",
+    "2576 x 1932: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "1999 FA Cup Final Beckham corner (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1999_FA_Cup_Final_Beckham_corner_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/1999_FA_Cup_Final_Beckham_corner_%28cropped%29.jpg/500px-1999_FA_Cup_Final_Beckham_corner_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 438,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/1999_FA_Cup_Final_Beckham_corner_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Original: Michael Cairns Derivative work: Danyele",
+   "date": "1999-05-22",
+   "object": "1999 FA Cup Final Beckham corner (cropped)",
+   "desc": "David Beckham prepares to take a corner kick for Manchester United in the 1999 FA Cup Final against Newcastle United at Wembley Stadium on 22 May 1999.",
+   "cats": [
+    "Corner flags",
+    "Corner kick",
+    "David Beckham in 1999",
+    "FA Cup Final 1999"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 1999"
+    ]
+   ],
+   "photoKey": "1999facupfinalbeckhamcorner",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 1999\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1999, after he was 15, agreeing with its subcategory's year",
+    "1600 x 1400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "David Beckham at US Embassy in London (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Beckham_at_US_Embassy_in_London_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/David_Beckham_at_US_Embassy_in_London_%28cropped%29.jpg/500px-David_Beckham_at_US_Embassy_in_London_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 740,
+    "original": false
+   },
+   "original": {
+    "w": 967,
+    "h": 1432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/David_Beckham_at_US_Embassy_in_London_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "US EMbassy London",
+   "date": "2012-07-26 11:32:28",
+   "object": "David Beckham at US Embassy in London (cropped)",
+   "desc": "David Beckham at US Embassy in London",
+   "cats": [
+    "David Beckham in 2012",
+    "July 2012 in London"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2012"
+    ]
+   ],
+   "photoKey": "davidbeckhamatusembassyinlondon",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "967 x 1432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Beckhamtakesfreekick.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beckhamtakesfreekick.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Beckhamtakesfreekick.jpg/500px-Beckhamtakesfreekick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 344,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 413,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Beckhamtakesfreekick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "The original uploader was GWP at English Wikipedia .",
+   "date": "2007-05-26",
+   "object": "Beckhamtakesfreekick",
+   "desc": "David Beckham takes free kick.",
+   "cats": [
+    "David Beckham in 2007",
+    "Wembley Stadium"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2007"
+    ]
+   ],
+   "photoKey": "beckhamtakesfreekick",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2007\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15, agreeing with its subcategory's year",
+    "600 x 413: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Adidas Predator Touch 96 (David Beckham) 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adidas_Predator_Touch_96_(David_Beckham)_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Adidas_Predator_Touch_96_%28David_Beckham%29_01.jpg/500px-Adidas_Predator_Touch_96_%28David_Beckham%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4363,
+    "h": 6545,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Adidas_Predator_Touch_96_%28David_Beckham%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pangalau",
+   "date": "2024-04-05 17:16:41",
+   "object": "Adidas Predator Touch 96 (David Beckham) 01",
+   "desc": "David Beckham's Adidas Predator Touch 96 at Orchard Weston Corp Singapore on 5 April 2024.",
+   "cats": [
+    "Adidas Predator",
+    "David Beckham"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "David Beckham"
+    ]
+   ],
+   "photoKey": "adidaspredatortouch96davidbeckham01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"David Beckham\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "4363 x 6545: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Beckham outside Wellington Airport.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Beckham_outside_Wellington_Airport.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Beckham_outside_Wellington_Airport.JPG/500px-Beckham_outside_Wellington_Airport.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2304,
+    "h": 1728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Beckham_outside_Wellington_Airport.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "The original uploader was Hamedog at English Wikipedia .",
+   "date": "2007-11-29",
+   "object": "Beckham outside Wellington Airport",
+   "desc": "David Beckham signing autographs outside Wellington International Airport , following his arrival from Sydney . Beckham plays the Wellington Phoenix whilst in Wellington (New Zealand), having played Sydney FC whilst in Sydney.",
+   "cats": [
+    "2007 at Wellington International Airport",
+    "Brush cut",
+    "David Beckham in 2007",
+    "November 2007 in Wellington"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2007"
+    ]
+   ],
+   "photoKey": "beckhamoutsidewellingtonairport",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2007\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15, agreeing with its subcategory's year",
+    "2304 x 1728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Beckham shirt Real Madrid.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beckham_shirt_Real_Madrid.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Beckham_shirt_Real_Madrid.jpg/500px-Beckham_shirt_Real_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2112,
+    "h": 2816,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Beckham_shirt_Real_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Chris Brown",
+   "date": null,
+   "object": "Beckham shirt Real Madrid",
+   "desc": "David Beckham's shirt at Real Madrid",
+   "cats": [
+    "David Beckham",
+    "Number 23 on sportswear",
+    "White male clothing"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "David Beckham"
+    ]
+   ],
+   "photoKey": "beckhamshirtrealmadrid",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"David Beckham\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "2112 x 2816: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "David Beckham MLS All Stars 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Beckham_MLS_All_Stars_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/David_Beckham_MLS_All_Stars_2011.jpg/500px-David_Beckham_MLS_All_Stars_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5616,
+    "h": 3744,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/David_Beckham_MLS_All_Stars_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Ian C",
+   "date": "2011-07-27 21:17:17",
+   "object": "David Beckham MLS All Stars 2011",
+   "desc": "Manchester United vs MLS All Stars",
+   "cats": [
+    "David Beckham in 2011",
+    "MLS All-Stars vs Manchester United, July 27 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2011"
+    ]
+   ],
+   "photoKey": "davidbeckhammlsallstars2011",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "5616 x 3744: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "David Beckham at Al Saad.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Beckham_at_Al_Saad.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/David_Beckham_at_Al_Saad.JPG/500px-David_Beckham_at_Al_Saad.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3008,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/David_Beckham_at_Al_Saad.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Photo by Waqar A Majid",
+   "date": "4 March 2009",
+   "object": "David Beckham at Al Saad",
+   "desc": "David Beckham at Al Saad Sports stadium. Al Saad versus AC Milan",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Bwin",
+    "David Beckham in 2009"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2009"
+    ]
+   ],
+   "photoKey": "davidbeckhamatalsaad",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2009\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15, agreeing with its subcategory's year",
+    "3008 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "David Beckham Real Madrid-LA Galaxy 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Beckham_Real_Madrid-LA_Galaxy_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/David_Beckham_Real_Madrid-LA_Galaxy_2011.jpg/500px-David_Beckham_Real_Madrid-LA_Galaxy_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 722,
+    "original": false
+   },
+   "original": {
+    "w": 709,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/David_Beckham_Real_Madrid-LA_Galaxy_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Anna Enriquez",
+   "date": "2013-05-08 16:51:58",
+   "object": "David Beckham Real Madrid-LA Galaxy 2011",
+   "desc": "David Beckham during friendly match Real Madrid-Los Angeles Galaxy",
+   "cats": [
+    "David Beckham in 2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2013"
+    ]
+   ],
+   "photoKey": "davidbeckhamrealmadridlagalaxy2011",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2013\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "709 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Beckham Vancouver Whitecaps-LA Galaxy 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beckham_Vancouver_Whitecaps-LA_Galaxy_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Beckham_Vancouver_Whitecaps-LA_Galaxy_2012.jpg/500px-Beckham_Vancouver_Whitecaps-LA_Galaxy_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2217,
+    "h": 1663,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Beckham_Vancouver_Whitecaps-LA_Galaxy_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Mafue",
+   "date": "2012-07-19 15:59:58",
+   "object": "Beckham Vancouver Whitecaps-LA Galaxy 2012",
+   "desc": "David Beckham during 2012 MLS match Vancouver Whitecaps-LA Galaxy",
+   "cats": [
+    "David Beckham in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2012"
+    ]
+   ],
+   "photoKey": "beckhamvancouverwhitecapslagalaxy2012",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2012\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "2217 x 1663: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "New York Red Bull 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_Red_Bull_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/New_York_Red_Bull_3.jpg/500px-New_York_Red_Bull_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1656,
+    "h": 1242,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/New_York_Red_Bull_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Alexisrael",
+   "date": "2007-08-18",
+   "object": "New York Red Bull 3",
+   "desc": "L.A. Galaxy's David Beckham Takes A Free Kick Against New York Red Bulls",
+   "cats": [
+    "2007 in Major League Soccer",
+    "August 2007 in New Jersey",
+    "David Beckham in 2007",
+    "Free kick",
+    "Giants Stadium",
+    "Los Angeles Galaxy",
+    "New York Red Bulls"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2007"
+    ]
+   ],
+   "photoKey": "newyorkredbull3",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2007\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15, agreeing with its subcategory's year",
+    "1656 x 1242: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "Adidas Predator Touch 96 (David Beckham) 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adidas_Predator_Touch_96_(David_Beckham)_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Adidas_Predator_Touch_96_%28David_Beckham%29_02.jpg/500px-Adidas_Predator_Touch_96_%28David_Beckham%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5858,
+    "h": 3905,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Adidas_Predator_Touch_96_%28David_Beckham%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pangalau",
+   "date": "2024-04-05 17:16:51",
+   "object": "Adidas Predator Touch 96 (David Beckham) 02",
+   "desc": "David Beckham's Adidas Predator Touch 96 at Orchard Weston Corp Singapore on 5 April 2024.",
+   "cats": [
+    "Adidas Predator",
+    "David Beckham"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "David Beckham"
+    ]
+   ],
+   "photoKey": "adidaspredatortouch96davidbeckham02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"David Beckham\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "5858 x 3905: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "David Beckham Victoria Beckham 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Beckham_Victoria_Beckham_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/David_Beckham_Victoria_Beckham_2019.jpg/500px-David_Beckham_Victoria_Beckham_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 414,
+    "original": false
+   },
+   "original": {
+    "w": 641,
+    "h": 531,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/David_Beckham_Victoria_Beckham_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Mike Fanshawe",
+   "date": "2019-06-28",
+   "object": "David Beckham Victoria Beckham 2019",
+   "desc": "David Beckham and Victoria Beckham in 2019",
+   "cats": [
+    "David Beckham in 2019",
+    "Victoria Beckham in 2019"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2019"
+    ]
+   ],
+   "photoKey": "davidbeckhamvictoriabeckham2019",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2019\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15, agreeing with its subcategory's year",
+    "641 x 531: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "David Beckham at US Embassy in London.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Beckham_at_US_Embassy_in_London.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/David_Beckham_at_US_Embassy_in_London.jpg/500px-David_Beckham_at_US_Embassy_in_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 417,
+    "original": false
+   },
+   "original": {
+    "w": 3518,
+    "h": 2933,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/David_Beckham_at_US_Embassy_in_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "US EMbassy London",
+   "date": "2012-07-26 11:32:28",
+   "object": "David Beckham at US Embassy in London",
+   "desc": "David Beckham at US Embassy in London",
+   "cats": [
+    "David Beckham in 2012",
+    "July 2012 in London"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2012"
+    ]
+   ],
+   "photoKey": "davidbeckhamatusembassyinlondon",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "3518 x 2933: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "David Beckham, Montreal Impact v LA Galaxy 01 May 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Beckham,_Montreal_Impact_v_LA_Galaxy_01_May_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/David_Beckham%2C_Montreal_Impact_v_LA_Galaxy_01_May_2012.jpg/500px-David_Beckham%2C_Montreal_Impact_v_LA_Galaxy_01_May_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 4928,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/David_Beckham%2C_Montreal_Impact_v_LA_Galaxy_01_May_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kunal Shah",
+   "date": "2012-05-13 16:47:52",
+   "object": "David Beckham, Montreal Impact v LA Galaxy 01 May 2012",
+   "desc": "David Beckham waits to take a corner kick.",
+   "cats": [
+    "2012 Los Angeles Galaxy season",
+    "2012 Montreal Impact season",
+    "2012 in sports in Canada",
+    "Association football supporters of Canada",
+    "David Beckham in 2012",
+    "May 2012 in Montreal"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2012"
+    ]
+   ],
+   "photoKey": "davidbeckhammontrealimpactvlagalaxy01may2012",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "4928 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 26,
+   "file": "David Beckham taking a free kick - geograph.org.uk - 7626153.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Beckham_taking_a_free_kick_-_geograph.org.uk_-_7626153.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/David_Beckham_taking_a_free_kick_-_geograph.org.uk_-_7626153.jpg/500px-David_Beckham_taking_a_free_kick_-_geograph.org.uk_-_7626153.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 367,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 563,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/David_Beckham_taking_a_free_kick_-_geograph.org.uk_-_7626153.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Paul Foster",
+   "date": "1999-12-05",
+   "object": "David Beckham taking a free kick - geograph.org.uk - 7626153",
+   "desc": "David Beckham taking a free kick",
+   "cats": [
+    "David Beckham in 1999",
+    "Old Trafford"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 1999"
+    ]
+   ],
+   "photoKey": "davidbeckhamtakingafreekickgeographorguk7626153",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 1999\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1999, after he was 15, agreeing with its subcategory's year",
+    "768 x 563: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 27,
+   "file": "David Beckham.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Beckham.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/David_Beckham.jpg/500px-David_Beckham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2816,
+    "h": 2112,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/David_Beckham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "ger1axg",
+   "date": "2006-06-06",
+   "object": "David Beckham",
+   "desc": "David Beckham, England, own work (by ger1axg ).",
+   "cats": [
+    "David Beckham in 2006"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2006"
+    ]
+   ],
+   "photoKey": "davidbeckham",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2006\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15, agreeing with its subcategory's year",
+    "2816 x 2112: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 28,
+   "file": "David Beckham 2005.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Beckham_2005.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/David_Beckham_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 431,
+    "h": 678,
+    "original": true
+   },
+   "original": {
+    "w": 431,
+    "h": 678,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/David_Beckham_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2005",
+   "object": "David Beckham 2005",
+   "desc": "David Beckham",
+   "cats": [
+    "David Beckham in 2005"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Beckham",
+     "David Beckham by year",
+     "David Beckham in 2005"
+    ]
+   ],
+   "photoKey": "davidbeckham2005",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Beckham > David Beckham by year > David Beckham in 2005\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2005, after he was 15, agreeing with its subcategory's year",
+    "431 x 678: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 28,
+ "at": "2026-12-02T20:44:17.195Z"
+}

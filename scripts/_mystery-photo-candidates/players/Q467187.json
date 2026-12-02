@@ -1,0 +1,123 @@
+{
+ "id": "Q467187",
+ "name": "Mike Havenaar",
+ "era": "stopped in 2015 or later",
+ "rank": 690,
+ "category": "Mike Havenaar",
+ "categoriesOnRecord": [
+  "Mike Havenaar"
+ ],
+ "p18": [
+  "Mike Havenaar - 2010.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mike Havenaar"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mike Havenaar - 2011 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mike_Havenaar_-_2011_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mike_Havenaar_-_2011_%28cropped%29.jpg/500px-Mike_Havenaar_-_2011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 769,
+    "original": false
+   },
+   "original": {
+    "w": 1102,
+    "h": 1695,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Mike_Havenaar_-_2011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Hayato from Tokyo",
+   "date": "2011-02-05 13:05",
+   "object": "Mike Havenaar - 2011 (cropped)",
+   "desc": "Mike HAVENAAR",
+   "cats": [
+    "Mike Havenaar"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mike Havenaar"
+    ]
+   ],
+   "photoKey": "mikehavenaar2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mike Havenaar\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1102 x 1695: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Mike Havenaar - 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mike_Havenaar_-_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Mike_Havenaar_-_2011.jpg/500px-Mike_Havenaar_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 664,
+    "original": false
+   },
+   "original": {
+    "w": 1688,
+    "h": 2240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Mike_Havenaar_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Hayato from Tokyo",
+   "date": "2011-02-05 13:05",
+   "object": "Mike Havenaar - 2011",
+   "desc": "Mike HAVENAAR",
+   "cats": [
+    "Mike Havenaar",
+    "School advertising in Japan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mike Havenaar"
+    ]
+   ],
+   "photoKey": "mikehavenaar2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mike Havenaar\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1688 x 2240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T20:39:08.694Z"
+}

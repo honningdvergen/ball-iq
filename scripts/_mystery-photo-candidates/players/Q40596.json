@@ -1,0 +1,617 @@
+{
+ "id": "Q40596",
+ "name": "Łukasz Fabiański",
+ "era": "stopped in 2015 or later",
+ "rank": 624,
+ "category": "Łukasz Fabiański",
+ "categoriesOnRecord": [
+  "Łukasz Fabiański"
+ ],
+ "p18": [
+  "Łukasz Fabiański, 2021 (cropped).jpeg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 6,
+  "file name: another player's whole name": 1,
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: another player's last name": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "under 400 px, or very wide": 7,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Łukasz Fabiański"
+   ],
+   "files": 36,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 36,
+ "someoneElse": [
+  [
+   "Arsenal vs Fenerbahce (9611227779).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal Vs Liverpool - 18399701731.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ben Foster (5092218685).jpg",
+   "another player's whole name",
+   "ben foster"
+  ],
+  [
+   "Gortat Team vs Wojsko Polskie - Fabiański, Pluta and Włodarczyk.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Gortat Team vs Wojsko Polskie - Piszczek and Fabiański chatting.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Pitch invader, Arsenal vs Coventry, 2014 FA Cup.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "West Ham United v Fulham April 2024.jpeg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "West Ham v Leverkusen April 2024.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "West Ham v TSC Bačka Topola.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Łukasz Fabiański Arsenal vs Birmingham 2010-11.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Łukasz Fabiański (5194379173).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Fabia%C5%84ski_(5194379173).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/%C5%81ukasz_Fabia%C5%84ski_%285194379173%29.jpg/500px-%C5%81ukasz_Fabia%C5%84ski_%285194379173%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 5184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%C5%81ukasz_Fabia%C5%84ski_%285194379173%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2010-11-20 12:49",
+   "object": "Łukasz Fabiański (5194379173)",
+   "desc": "Łukasz Fabiański",
+   "cats": [
+    "Łukasz Fabiański"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Fabiański"
+    ]
+   ],
+   "photoKey": "lukaszfabianski5194379173",
+   "photoNumber": "5194379173",
+   "passed": [
+    "in his own category \"Łukasz Fabiański\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "3456 x 5184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Łukasz Fabiański 14092024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Fabia%C5%84ski_14092024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/%C5%81ukasz_Fabia%C5%84ski_14092024.jpg/500px-%C5%81ukasz_Fabia%C5%84ski_14092024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 906,
+    "original": false
+   },
+   "original": {
+    "w": 1293,
+    "h": 2342,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/%C5%81ukasz_Fabia%C5%84ski_14092024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-09-14 14:14:06",
+   "object": "Łukasz Fabiański 14092024",
+   "desc": "Łukasz Fabiański warms up prior to the Premier League match between Fulham FC and West Ham United FC at Craven Cottage",
+   "cats": [
+    "Fulham v West Ham United, 14 September 2024",
+    "Photographs by Timmy96 in September 2024",
+    "Łukasz Fabiański"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Fabiański"
+    ]
+   ],
+   "photoKey": "lukaszfabianski14092024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Łukasz Fabiański\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1293 x 2342: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Łukasz Fabiański in 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Fabia%C5%84ski_in_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%C5%81ukasz_Fabia%C5%84ski_in_2016.jpg/500px-%C5%81ukasz_Fabia%C5%84ski_in_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 2638,
+    "h": 3686,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/%C5%81ukasz_Fabia%C5%84ski_in_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2016-07-01 03:21:14",
+   "object": "Łukasz Fabiański in 2016",
+   "desc": "Lukasz Fabiankski playing for Poland at the Euro 2016",
+   "cats": [
+    "2016 UEFA European Championship Match 45, Poland v Portugal",
+    "Number 22 on association football kits",
+    "Łukasz Fabiański"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Fabiański"
+    ]
+   ],
+   "photoKey": "lukaszfabianskiin2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Łukasz Fabiański\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "2638 x 3686: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Łukasz Fabiański in 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Fabia%C5%84ski_in_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/%C5%81ukasz_Fabia%C5%84ski_in_2011.jpg/500px-%C5%81ukasz_Fabia%C5%84ski_in_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/%C5%81ukasz_Fabia%C5%84ski_in_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker",
+   "date": "2011-08-16 19:37:25",
+   "object": "Łukasz Fabiański in 2011",
+   "desc": "Lukasz Fabianski11",
+   "cats": [
+    "Łukasz Fabiański"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Fabiański"
+    ]
+   ],
+   "photoKey": "lukaszfabianskiin2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Łukasz Fabiański\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "JAP-POL (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JAP-POL_(9).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/JAP-POL_%289%29.jpg/500px-JAP-POL_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 610,
+    "original": false
+   },
+   "original": {
+    "w": 984,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/JAP-POL_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-30 23:24:03",
+   "object": "JAP-POL (9)",
+   "desc": "Łukasz Fabiański",
+   "cats": [
+    "2018 FIFA World Cup Match 47, Japan v Poland",
+    "Łukasz Fabiański"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Fabiański"
+    ]
+   ],
+   "photoKey": "jappol9",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Łukasz Fabiański\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "984 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Fab&Wenger.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fab%26Wenger.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Fab%26Wenger.jpg/500px-Fab%26Wenger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Fab%26Wenger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker",
+   "date": "2009-05-24 18:05:53",
+   "object": "Fab&Wenger",
+   "desc": "Lukasz Fabianski and Arsene Wenger",
+   "cats": [
+    "Arsène Wenger",
+    "Łukasz Fabiański"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Fabiański"
+    ]
+   ],
+   "photoKey": "fabwenger",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Łukasz Fabiański\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Łukasz Fabiański goal kick (5195033250).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Fabia%C5%84ski_goal_kick_(5195033250).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/%C5%81ukasz_Fabia%C5%84ski_goal_kick_%285195033250%29.jpg/500px-%C5%81ukasz_Fabia%C5%84ski_goal_kick_%285195033250%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/%C5%81ukasz_Fabia%C5%84ski_goal_kick_%285195033250%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2010-11-20 13:11",
+   "object": "Łukasz Fabiański goal kick (5195033250)",
+   "desc": "Łukasz Fabiański goal kick",
+   "cats": [
+    "Łukasz Fabiański"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Fabiański"
+    ]
+   ],
+   "photoKey": "lukaszfabianskigoalkick5195033250",
+   "photoNumber": "5195033250",
+   "passed": [
+    "in his own category \"Łukasz Fabiański\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Łukasz Fabiański in November 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Fabia%C5%84ski_in_November_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/%C5%81ukasz_Fabia%C5%84ski_in_November_2010.jpg/500px-%C5%81ukasz_Fabia%C5%84ski_in_November_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%C5%81ukasz_Fabia%C5%84ski_in_November_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker",
+   "date": "2010-11-20 14:19:55",
+   "object": "Łukasz Fabiański in November 2010",
+   "desc": "Can't really be blamed for much, but then again all the goals went in the other end and I won watch it again. With the 2 ben chords in front og him, I would feel sorry for myself.",
+   "cats": [
+    "Łukasz Fabiański"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Fabiański"
+    ]
+   ],
+   "photoKey": "lukaszfabianskiinnovember2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Łukasz Fabiański\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Swansea players prepare 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Swansea_players_prepare_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Swansea_players_prepare_2.jpg/500px-Swansea_players_prepare_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2547,
+    "h": 1698,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Swansea_players_prepare_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2015-05-11 20:00:58",
+   "object": "Swansea players prepare 2",
+   "desc": "Łukasz Fabiański z drużyną Swansea (2015)",
+   "cats": [
+    "Łukasz Fabiański"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Fabiański"
+    ]
+   ],
+   "photoKey": "swanseaplayersprepare2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Łukasz Fabiański\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2547 x 1698: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Łukasz Fabiański 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Fabia%C5%84ski_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/%C5%81ukasz_Fabia%C5%84ski_2.jpg/500px-%C5%81ukasz_Fabia%C5%84ski_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 5184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/%C5%81ukasz_Fabia%C5%84ski_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2012-04-21 12:31",
+   "object": "Łukasz Fabiański 2",
+   "desc": "Lukasz Fabianski 2",
+   "cats": [
+    "Łukasz Fabiański"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Fabiański"
+    ]
+   ],
+   "photoKey": "lukaszfabianski2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Łukasz Fabiański\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3456 x 5184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Łukasz Fabiański 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Fabia%C5%84ski_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/%C5%81ukasz_Fabia%C5%84ski_3.jpg/500px-%C5%81ukasz_Fabia%C5%84ski_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 5184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/%C5%81ukasz_Fabia%C5%84ski_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2012-04-21 12:31:36",
+   "object": "Łukasz Fabiański 3",
+   "desc": "Arsenal goalkeeper Lukasz Fabianski training before a match against Chelsea.",
+   "cats": [
+    "Arsenal v Chelsea, 21 April 2012",
+    "Łukasz Fabiański"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Fabiański"
+    ]
+   ],
+   "photoKey": "lukaszfabianski3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Łukasz Fabiański\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3456 x 5184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Łukasz Fabiański 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Fabia%C5%84ski_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/%C5%81ukasz_Fabia%C5%84ski_1.jpg/500px-%C5%81ukasz_Fabia%C5%84ski_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/%C5%81ukasz_Fabia%C5%84ski_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2012-04-21 12:31",
+   "object": "Łukasz Fabiański 1",
+   "desc": "Lukasz Fabianski 1",
+   "cats": [
+    "Łukasz Fabiański"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Fabiański"
+    ]
+   ],
+   "photoKey": "lukaszfabianski1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Łukasz Fabiański\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-02T20:37:59.531Z"
+}

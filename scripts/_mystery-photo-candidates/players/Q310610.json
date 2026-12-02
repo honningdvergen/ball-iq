@@ -1,0 +1,112 @@
+{
+ "id": "Q310610",
+ "name": "Eiji Kawashima",
+ "era": "stopped in 2015 or later",
+ "rank": 340,
+ "category": "Eiji Kawashima",
+ "categoriesOnRecord": [
+  "Eiji Kawashima"
+ ],
+ "p18": [
+  "Eiji Kawashima press conference.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 2,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Eiji Kawashima"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Eiji-Kawashima-Japan-Frank-Lampard-England-2010.jpg",
+   "another player's whole name",
+   "frank lampard"
+  ],
+  [
+   "UEFA Euro League Group C FC Salzburg vs. Standard Lüttich 28.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Gruppe C FC Salzburg vs. Standard Lüttich 18.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Gruppe C FC Salzburg vs. Standard Lüttich 27.JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Eiji Kawashima 2026.jpg",
+   "description: another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Eiji Kawashima Japan 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eiji_Kawashima_Japan_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Eiji_Kawashima_Japan_2018.jpg/500px-Eiji_Kawashima_Japan_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 833,
+    "original": false
+   },
+   "original": {
+    "w": 1016,
+    "h": 1693,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Eiji_Kawashima_Japan_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Endoyatto",
+   "date": "2018-06-08",
+   "object": "Eiji Kawashima Japan 2018",
+   "desc": "Eiji Kawashima at Switzerland vs Japan (June 2018)",
+   "cats": [
+    "Eiji Kawashima"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eiji Kawashima"
+    ]
+   ],
+   "photoKey": "eijikawashimajapan2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eiji Kawashima\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1016 x 1693: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:33:36.902Z"
+}

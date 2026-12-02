@@ -1,0 +1,204 @@
+{
+ "id": "Q150947",
+ "name": "Martín Demichelis",
+ "era": "stopped in 2015 or later",
+ "rank": 553,
+ "category": "Martín Demichelis",
+ "categoriesOnRecord": [
+  "Martín Demichelis"
+ ],
+ "p18": [
+  "Demichelis Man City 1.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 9,
+  "file name: another player's last name": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 4,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 4,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Martín Demichelis"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 25,
+ "someoneElse": [
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 05.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 12.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Benzema (5496938216).jpg",
+   "another player's last name",
+   "benzema"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (12).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (45).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (6).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Götze kicks the match winning goal (cropped).jpg",
+   "another player's last name",
+   "gotze"
+  ],
+  [
+   "Götze kicks the match winning goal.jpg",
+   "another player's last name",
+   "gotze"
+  ],
+  [
+   "Persepolis VS Bayern Munich in 13 January 2006 Tehran 3.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "West Ham United Vs Manchester City (24107132153).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "West Ham United Vs Manchester City (24640477381).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "West Ham United Vs Manchester City (24707717516).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Martin Demichelis (24107132153) (cropped).jpg",
+   "its text names another player",
+   "\"raheem sterling\""
+  ],
+  [
+   "DemichelisWellington.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Cristiano Ronaldo in 2011\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Martín Demichelis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mart%C3%ADn_Demichelis.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Mart%C3%ADn_Demichelis.jpg/500px-Mart%C3%ADn_Demichelis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2592,
+    "h": 1944,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Mart%C3%ADn_Demichelis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "One Spor",
+   "date": "2010-04-11 21:48:02",
+   "object": "Martín Demichelis",
+   "desc": "Martín Demichelis",
+   "cats": [
+    "Martín Demichelis",
+    "Men with ponytails",
+    "Players of FC Bayern München 2009/2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Martín Demichelis"
+    ]
+   ],
+   "photoKey": "martindemichelis",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Martín Demichelis\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "2592 x 1944: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Martín Demichelis 2012.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mart%C3%ADn_Demichelis_2012.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Mart%C3%ADn_Demichelis_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 400,
+    "h": 1000,
+    "original": true
+   },
+   "original": {
+    "w": 400,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Mart%C3%ADn_Demichelis_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mess",
+   "date": "2012-08-04",
+   "object": "Martín Demichelis 2012",
+   "desc": "Martín Demichelis during the friendly match Juventus-Málaga played in Salerno",
+   "cats": [
+    "Juventus FC vs Málaga CF, 4 August 2012, Exhibition Game",
+    "Martín Demichelis"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Martín Demichelis"
+    ]
+   ],
+   "photoKey": "martindemichelis2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Martín Demichelis\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "400 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T20:36:48.750Z"
+}

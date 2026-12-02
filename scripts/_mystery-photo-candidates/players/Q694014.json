@@ -1,0 +1,67 @@
+{
+ "id": "Q694014",
+ "name": "Shkodran Mustafi",
+ "era": "stopped in 2015 or later",
+ "rank": 312,
+ "category": "Shkodran Mustafi",
+ "categoriesOnRecord": [
+  "Shkodran Mustafi"
+ ],
+ "p18": [
+  "1 Shkodran Mustafi 2018 (cropped).jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: a joining word": 3,
+  "a scene, by its name": 1,
+  "file name: another player's last name": 2,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 3,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Shkodran Mustafi"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (14).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ludogorets (2) vs Arsenal (3) (51099979913).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ludogorets (2) vs Arsenal (3) (51100251460).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Valencia-Zenit (5).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Valencia-Zenit (8).jpg",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T20:32:26.677Z"
+}

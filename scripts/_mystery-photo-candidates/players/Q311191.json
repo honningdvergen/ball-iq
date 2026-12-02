@@ -1,0 +1,79 @@
+{
+ "id": "Q311191",
+ "name": "Junichi Inamoto",
+ "era": "stopped in 2015 or later",
+ "rank": 513,
+ "category": "Junichi Inamoto",
+ "categoriesOnRecord": [
+  "Junichi Inamoto"
+ ],
+ "p18": [
+  "Junichi Inamoto.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Junichi Inamoto"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Junichi Inamoto - 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Junichi_Inamoto_-_2.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Junichi_Inamoto_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 439,
+    "h": 939,
+    "original": true
+   },
+   "original": {
+    "w": 439,
+    "h": 939,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Junichi_Inamoto_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2010-09-25 19:20",
+   "object": "Junichi Inamoto - 2",
+   "desc": "Junichi_Inamoto cropped from Kawasaki Frontale vs Gamba Osaka_228",
+   "cats": [
+    "Junichi Inamoto",
+    "Kawasaki Frontale vs Gamba Osaka 25092010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Junichi Inamoto"
+    ]
+   ],
+   "photoKey": "junichiinamoto2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Junichi Inamoto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "439 x 939: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:36:36.675Z"
+}

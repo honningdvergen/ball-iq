@@ -1,0 +1,241 @@
+{
+ "id": "Q206641",
+ "name": "Phil Jones",
+ "era": "stopped in 2015 or later",
+ "rank": 330,
+ "category": "Phil Jones",
+ "categoriesOnRecord": [
+  "Phil Jones"
+ ],
+ "p18": [
+  "Phil Jones - July 2015 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's whole name": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: another player's last name": 2,
+  "file name: its name is about a club or a place, not him": 3,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 31
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Phil Jones"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Phil Jones",
+    "Phil Jones by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Phil Jones",
+    "Phil Jones by year",
+    "Phil Jones in 2011"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Phil Jones",
+    "Phil Jones by year",
+    "Phil Jones in 2015"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Phil Jones",
+    "Phil Jones by year",
+    "Phil Jones in 2016"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Phil Jones",
+    "Phil Jones by year",
+    "Phil Jones in 2017"
+   ],
+   "files": 22,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Phil Jones",
+    "Phil Jones by year",
+    "Phil Jones in 2018"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Phil Jones",
+    "Phil Jones by year",
+    "Phil Jones in 2022"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 47,
+ "someoneElse": [
+  [
+   "Phil Jones Thierry Henry Manchester United vs MLS All Stars.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Thierry Henry Manchester United vs MLS All Stars.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Memphis Depay - July 2015.jpg",
+   "another player's whole name",
+   "memphis depay"
+  ],
+  [
+   "Michael Carrick - July 2015.jpg",
+   "another player's whole name",
+   "michael carrick"
+  ],
+  [
+   "Manchester United v Bournemouth, March 2017 (15).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (38).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (02).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (05).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (16).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Phil Jones 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Phil_Jones_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Phil_Jones_2017.jpg/500px-Phil_Jones_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 707,
+    "original": false
+   },
+   "original": {
+    "w": 929,
+    "h": 1313,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Phil_Jones_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2017-03-09",
+   "object": "Phil Jones 2017",
+   "desc": "Manchester United footballer Phil Jones in 2017 UEFA Europa league match in Rostov, Russia.",
+   "cats": [
+    "FC Rostov v Manchester United, 9 March 2017",
+    "Phil Jones in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Phil Jones",
+     "Phil Jones by year",
+     "Phil Jones in 2017"
+    ]
+   ],
+   "photoKey": "philjones2017",
+   "photoNumber": null,
+   "passed": [
+    "in \"Phil Jones > Phil Jones by year > Phil Jones in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "929 x 1313: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Cskamu 43.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cskamu_43.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cskamu_43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 457,
+    "h": 551,
+    "original": true
+   },
+   "original": {
+    "w": 457,
+    "h": 551,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cskamu_43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2015-10-23 20:58:11",
+   "object": "Cskamu 43",
+   "desc": "Phil Jones",
+   "cats": [
+    "Phil Jones in 2015"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Phil Jones",
+     "Phil Jones by year",
+     "Phil Jones in 2015"
+    ]
+   ],
+   "photoKey": "cskamu43",
+   "photoNumber": null,
+   "passed": [
+    "in \"Phil Jones > Phil Jones by year > Phil Jones in 2015\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15, agreeing with its subcategory's year",
+    "457 x 551: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T20:33:33.163Z"
+}

@@ -1,0 +1,394 @@
+{
+ "id": "Q30148558",
+ "name": "Jadon Sancho",
+ "era": "stopped in 2015 or later",
+ "rank": 413,
+ "category": "Jadon Sancho",
+ "categoriesOnRecord": [
+  "Jadon Sancho"
+ ],
+ "p18": [
+  "Manchester United v Liverpool, 22 August 2022 (33) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 7,
+  "file name: a joining word": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 59,
+  "under 400 px, or very wide": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jadon Sancho"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Jadon Sancho",
+    "Jadon Sancho by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Jadon Sancho",
+    "Jadon Sancho by year",
+    "Jadon Sancho in 2017"
+   ],
+   "files": 10,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Jadon Sancho",
+    "Jadon Sancho by year",
+    "Jadon Sancho in 2020"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Jadon Sancho",
+    "Jadon Sancho by year",
+    "Jadon Sancho in 2021"
+   ],
+   "files": 42,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Jadon Sancho",
+    "Jadon Sancho by year",
+    "Jadon Sancho in 2022"
+   ],
+   "files": 31,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Jadon Sancho",
+    "Jadon Sancho by year",
+    "Jadon Sancho in 2025"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 87,
+ "someoneElse": [
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (01).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (07).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (15).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (05).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (06).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (19).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (20).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (14).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Southampton, 12 February 2022 (23) (Tino Livramento cropped).jpg",
+   "another player's whole name",
+   "tino livramento"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (44).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Jadon Sancho warming up pitchside vs Southampton.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Jadon Sancho 2021.jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Jadon Sancho 2022.jpg",
+   "description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jadon Sancho 20042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jadon_Sancho_20042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Jadon_Sancho_20042025_%281%29.jpg/500px-Jadon_Sancho_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 864,
+    "original": false
+   },
+   "original": {
+    "w": 1055,
+    "h": 1823,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Jadon_Sancho_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:34:17",
+   "object": "Jadon Sancho 20042025 (1)",
+   "desc": "Jadon Sancho arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Jadon Sancho in 2025"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Jadon Sancho",
+     "Jadon Sancho by year",
+     "Jadon Sancho in 2025"
+    ]
+   ],
+   "photoKey": "jadonsancho200420251",
+   "photoNumber": null,
+   "passed": [
+    "in \"Jadon Sancho > Jadon Sancho by year > Jadon Sancho in 2025\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "1055 x 1823: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jadon Sancho 20042025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jadon_Sancho_20042025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Jadon_Sancho_20042025_%282%29.jpg/500px-Jadon_Sancho_20042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 927,
+    "original": false
+   },
+   "original": {
+    "w": 1066,
+    "h": 1976,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Jadon_Sancho_20042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:34:18",
+   "object": "Jadon Sancho 20042025 (2)",
+   "desc": "Jadon Sancho arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Jadon Sancho in 2025"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Jadon Sancho",
+     "Jadon Sancho by year",
+     "Jadon Sancho in 2025"
+    ]
+   ],
+   "photoKey": "jadonsancho200420252",
+   "photoNumber": null,
+   "passed": [
+    "in \"Jadon Sancho > Jadon Sancho by year > Jadon Sancho in 2025\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "1066 x 1976: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "FC Salzburg gegen Manchester City FC (U19 8. Februar 2017) 09 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Manchester_City_FC_(U19_8._Februar_2017)_09_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_09_%28cropped%29.jpg/500px-FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_09_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 774,
+    "original": false
+   },
+   "original": {
+    "w": 789,
+    "h": 1221,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_09_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-02-08 18:46:43",
+   "object": "FC Salzburg gegen Manchester City FC (U19 8. Februar 2017) 09 (cropped)",
+   "desc": "UEFA Youth League play off match. Jadon Sancho (right)",
+   "cats": [
+    "FC Salzburg gegen Manchester City FC (UEFA Youth League U19)",
+    "Jadon Sancho in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Jadon Sancho",
+     "Jadon Sancho by year",
+     "Jadon Sancho in 2017"
+    ]
+   ],
+   "photoKey": "fcsalzburggegenmanchestercityfcu198februar201709",
+   "photoNumber": null,
+   "passed": [
+    "in \"Jadon Sancho > Jadon Sancho by year > Jadon Sancho in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "789 x 1221: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "FC Salzburg gegen Manchester City FC (U19 8. Februar 2017) 09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Manchester_City_FC_(U19_8._Februar_2017)_09.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_09.jpg/500px-FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 446,
+    "original": false
+   },
+   "original": {
+    "w": 2202,
+    "h": 1964,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-02-08 18:46:43",
+   "object": "FC Salzburg gegen Manchester City FC (U19 8. Februar 2017) 09",
+   "desc": "UEFA Youth League play off match. Jadon Sancho (right)",
+   "cats": [
+    "Aaron Nemane",
+    "FC Salzburg gegen Manchester City FC (UEFA Youth League U19)",
+    "Jadon Sancho in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Jadon Sancho",
+     "Jadon Sancho by year",
+     "Jadon Sancho in 2017"
+    ]
+   ],
+   "photoKey": "fcsalzburggegenmanchestercityfcu198februar201709",
+   "photoNumber": null,
+   "passed": [
+    "in \"Jadon Sancho > Jadon Sancho by year > Jadon Sancho in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "2202 x 1964: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Jadon Sancho 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jadon_Sancho_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Jadon_Sancho_2020.jpg/500px-Jadon_Sancho_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 712,
+    "original": false
+   },
+   "original": {
+    "w": 728,
+    "h": 1037,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Jadon_Sancho_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2020-10-28 23:05:05",
+   "object": "Jadon Sancho 2020",
+   "desc": "28.10.2020.Германия, Дортмунд, «Сигнал Идуна Парк». Лига Чемпионов УЕФА 2020/21, группа F, «Боруссия» — «Зенит».",
+   "cats": [
+    "Jadon Sancho in 2020"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Jadon Sancho",
+     "Jadon Sancho by year",
+     "Jadon Sancho in 2020"
+    ]
+   ],
+   "photoKey": "jadonsancho2020",
+   "photoNumber": null,
+   "passed": [
+    "in \"Jadon Sancho > Jadon Sancho by year > Jadon Sancho in 2020\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15, agreeing with its subcategory's year",
+    "728 x 1037: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-02T20:34:55.224Z"
+}

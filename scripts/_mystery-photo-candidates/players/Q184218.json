@@ -1,0 +1,439 @@
+{
+ "id": "Q184218",
+ "name": "Ryan Babel",
+ "era": "stopped in 2015 or later",
+ "rank": 518,
+ "category": "Ryan Babel",
+ "categoriesOnRecord": [
+  "Ryan Babel"
+ ],
+ "p18": [
+  "Ryan-babel-6.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 4,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ryan Babel"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "doubts": [
+  [
+   "Ryan Babel 2010.jpg",
+   "its text names another player",
+   "\"jamie carragher\""
+  ],
+  [
+   "Beşiktaş footballteam photo (November 2017).jpg",
+   "its text names another player",
+   "\"dusko tosic\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ryan Babel 2018 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Babel_2018_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Ryan_Babel_2018_%28cropped%29.jpg/500px-Ryan_Babel_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 606,
+    "original": false
+   },
+   "original": {
+    "w": 726,
+    "h": 880,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Ryan_Babel_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Maciej Brencz from Poznań, Poland",
+   "date": "Taken on 26 July 2018, 20:35:09 (accordi",
+   "object": "Ryan Babel 2018 (cropped)",
+   "desc": "IMG_4480",
+   "cats": [
+    "B36 Tórshavn - Besiktas JK, 26 July 2018",
+    "Ryan Babel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Babel"
+    ]
+   ],
+   "photoKey": "ryanbabel2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Babel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "726 x 880: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ryan Babel'14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Babel%2714.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Ryan_Babel%2714.JPG/500px-Ryan_Babel%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 612,
+    "original": false
+   },
+   "original": {
+    "w": 1604,
+    "h": 1963,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Ryan_Babel%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-02-16 19:15:57",
+   "object": "Ryan Babel'14",
+   "desc": "Ryan Babel FB match",
+   "cats": [
+    "Ryan Babel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Babel"
+    ]
+   ],
+   "photoKey": "ryanbabel14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Babel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1604 x 1963: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Babel Oranje.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Babel_Oranje.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Babel_Oranje.jpg/500px-Babel_Oranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 752,
+    "original": false
+   },
+   "original": {
+    "w": 1647,
+    "h": 2476,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Babel_Oranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Jacoplane",
+   "date": "2007-08-22",
+   "object": "Babel Oranje",
+   "desc": "Ryan Babel",
+   "cats": [
+    "Ryan Babel",
+    "Switzerland v Netherlands, 22 August 2007"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Babel"
+    ]
+   ],
+   "photoKey": "babeloranje",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Babel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1647 x 2476: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Babel sırt.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Babel_s%C4%B1rt.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Babel_s%C4%B1rt.JPG/500px-Babel_s%C4%B1rt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 526,
+    "original": false
+   },
+   "original": {
+    "w": 2076,
+    "h": 2184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Babel_s%C4%B1rt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-02-16 19:02:10",
+   "object": "Babel sırt",
+   "desc": "Ryan babel with 8 kit",
+   "cats": [
+    "Ryan Babel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Babel"
+    ]
+   ],
+   "photoKey": "babelsirt",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Babel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2076 x 2184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "BabelRyan.png",
+   "page": "https://commons.wikimedia.org/wiki/File:BabelRyan.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/BabelRyan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 470,
+    "h": 545,
+    "original": true
+   },
+   "original": {
+    "w": 470,
+    "h": 545,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/BabelRyan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Zimbruggink",
+   "date": "2016-12-24",
+   "object": "BabelRyan",
+   "desc": "Ryan Babel",
+   "cats": [
+    "Ryan Babel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Babel"
+    ]
+   ],
+   "photoKey": "babelryan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Babel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "470 x 545: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Ryan Babel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Babel.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Ryan_Babel.jpg/500px-Ryan_Babel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Ryan_Babel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Ryan Babel",
+   "desc": "Ryan Babel",
+   "cats": [
+    "Ryan Babel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Babel"
+    ]
+   ],
+   "photoKey": "ryanbabel",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Babel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Ryan Babel thinking.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Babel_thinking.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ryan_Babel_thinking.jpg/500px-Ryan_Babel_thinking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Ryan_Babel_thinking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Ryan Babel thinking",
+   "desc": "Ryan Babel",
+   "cats": [
+    "Men thinking",
+    "Ryan Babel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Babel"
+    ]
+   ],
+   "photoKey": "ryanbabelthinking",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Babel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Ryan babel4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_babel4.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ryan_babel4.jpg/500px-Ryan_babel4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Ryan_babel4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Ryan babel4",
+   "desc": "Ryan Babel",
+   "cats": [
+    "Ryan Babel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Babel"
+    ]
+   ],
+   "photoKey": "ryanbabel4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Babel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Ryan Babel in club shirt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Babel_in_club_shirt.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Ryan_Babel_in_club_shirt.jpg/500px-Ryan_Babel_in_club_shirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Ryan_Babel_in_club_shirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Ryan Babel in club shirt",
+   "desc": "Ryan Babel",
+   "cats": [
+    "Ryan Babel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Babel"
+    ]
+   ],
+   "photoKey": "ryanbabelinclubshirt",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Babel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-02T20:36:40.933Z"
+}

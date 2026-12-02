@@ -1,0 +1,125 @@
+{
+ "id": "Q208550",
+ "name": "Yoshikatsu Kawaguchi",
+ "era": "stopped in 2015 or later",
+ "rank": 451,
+ "category": "Yoshikatsu Kawaguchi",
+ "categoriesOnRecord": [
+  "Yoshikatsu Kawaguchi"
+ ],
+ "p18": [
+  "Yoshikatsu Kawaguchi.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 1,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yoshikatsu Kawaguchi"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yoshikatsu Kawaguchi - 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yoshikatsu_Kawaguchi_-_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Yoshikatsu_Kawaguchi_-_3.jpg/500px-Yoshikatsu_Kawaguchi_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1731,
+    "h": 2597,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Yoshikatsu_Kawaguchi_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-11-03 16:12",
+   "object": "Yoshikatsu Kawaguchi - 3",
+   "desc": "DSC_7734",
+   "cats": [
+    "Júbilo Iwata vs Sanfrecce Hiroshima 3 November 2010 - J League Cup Final",
+    "Yoshikatsu Kawaguchi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yoshikatsu Kawaguchi"
+    ]
+   ],
+   "photoKey": "yoshikatsukawaguchi3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yoshikatsu Kawaguchi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1731 x 2597: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Yoshikatsu Kawaguchi - ji kick.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yoshikatsu_Kawaguchi_-_ji_kick.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Yoshikatsu_Kawaguchi_-_ji_kick.jpg/500px-Yoshikatsu_Kawaguchi_-_ji_kick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 437,
+    "original": false
+   },
+   "original": {
+    "w": 1933,
+    "h": 1690,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Yoshikatsu_Kawaguchi_-_ji_kick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-11-03 15:24",
+   "object": "Yoshikatsu Kawaguchi - ji kick",
+   "desc": "DSC_7709",
+   "cats": [
+    "Júbilo Iwata vs Sanfrecce Hiroshima 3 November 2010 - J League Cup Final",
+    "Yoshikatsu Kawaguchi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yoshikatsu Kawaguchi"
+    ]
+   ],
+   "photoKey": "yoshikatsukawaguchijikick",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yoshikatsu Kawaguchi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1933 x 1690: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T20:35:58.683Z"
+}

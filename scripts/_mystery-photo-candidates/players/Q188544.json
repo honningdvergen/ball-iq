@@ -1,0 +1,89 @@
+{
+ "id": "Q188544",
+ "name": "Dida",
+ "era": "stopped in 2015 or later",
+ "rank": 650,
+ "category": "Dida",
+ "categoriesOnRecord": [
+  "Dida"
+ ],
+ "p18": [
+  "Dida-wikipedia (cropped 2).png"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's last name": 2,
+  "file name: another player's whole name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dida"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "AC Milan vs Ajax 2003-07-21.png",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "AC Milan vs Ajax 2003-07-21default.png",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Amigos de Neymar vs. Seleção Baiana 05.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Amigos de Neymar vs. Seleção Baiana 10.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Amigos de Neymar vs. Seleção Baiana 13.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Buffon Dida 2026.png",
+   "another player's last name",
+   "buffon"
+  ],
+  [
+   "Dida, Christian Panucci, Cristian Zaccardo, Serginho visits National Olympic Commitee of Uzbekistan.jpg",
+   "another player's whole name",
+   "christian panucci"
+  ],
+  [
+   "Nelson Dida AC Milan Glorie 2011.jpg",
+   "another player's last name",
+   "nelson"
+  ]
+ ],
+ "doubts": [
+  [
+   "Dida 06052007.jpg",
+   "description: another player's last name",
+   "nelson"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T20:38:20.717Z"
+}

@@ -1,0 +1,88 @@
+{
+ "id": "Q380698",
+ "name": "Seiichiro Maki",
+ "era": "stopped in 2015 or later",
+ "rank": 684,
+ "category": "Seiichiro Maki",
+ "categoriesOnRecord": [
+  "Seiichiro Maki"
+ ],
+ "p18": [
+  "Seiichiro Maki 3571.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 1,
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Seiichiro Maki"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Japan national team anthem vs Paraguay.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Seiichiro Maki in national team of Japan.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Seiichiro_Maki_in_national_team_of_Japan.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Seiichiro_Maki_in_national_team_of_Japan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 414,
+    "h": 999,
+    "original": true
+   },
+   "original": {
+    "w": 414,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Seiichiro_Maki_in_national_team_of_Japan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "ジダネ",
+   "date": "2008-01-30",
+   "object": "Seiichiro Maki in national team of Japan",
+   "desc": "Seiichiro Maki is japanese football player.",
+   "cats": [
+    "Seiichiro Maki"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Seiichiro Maki"
+    ]
+   ],
+   "photoKey": "seiichiromakiinnationalteamofjapan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Seiichiro Maki\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "414 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:39:04.727Z"
+}

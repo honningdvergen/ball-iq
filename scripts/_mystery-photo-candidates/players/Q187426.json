@@ -1,0 +1,60 @@
+{
+ "id": "Q187426",
+ "name": "Fernando Gago",
+ "era": "stopped in 2015 or later",
+ "rank": 498,
+ "category": "Fernando Gago",
+ "categoriesOnRecord": [
+  "Fernando Gago"
+ ],
+ "p18": [
+  "Ricardo Quaresma (L), Fernando Gago (R) – Portugal vs. Argentina, 9th February 2011 (1) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fernando Gago"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "Albiol, Gago.jpg",
+   "another player's last name",
+   "albiol"
+  ],
+  [
+   "Enzo-Copetti, Fernando-Gago and Insúa.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Iran vs. Argentina match, 2014 FIFA World Cup 06.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Iran vs. Argentina match, 2014 FIFA World Cup 09.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T20:36:14.816Z"
+}

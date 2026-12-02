@@ -1,0 +1,324 @@
+{
+ "id": "Q189827",
+ "name": "John Arne Riise",
+ "era": "stopped in 2015 or later",
+ "rank": 542,
+ "category": "John Arne Riise",
+ "categoriesOnRecord": [
+  "John Arne Riise"
+ ],
+ "p18": [
+  "John Arne Riise2.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "a relative": 1,
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "John Arne Riise"
+   ],
+   "files": 14,
+   "skipped": [
+    [
+     "Football Camp, 28 January 2024",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "CSKA's Spas Delev vs. AS Roma's John Arne Riise.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Norway starting XI vs England May 2012.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "2016-6 J A Riise.jpg",
+   "a relative",
+   "\"wife\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "John Arne Riise (9589419).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Arne_Riise_(9589419).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/John_Arne_Riise_%289589419%29.jpg/500px-John_Arne_Riise_%289589419%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 960,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/John_Arne_Riise_%289589419%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "color line from Norway",
+   "date": "2005-04-16 15:37",
+   "object": "John Arne Riise (9589419)",
+   "desc": "Riise plays for Liverpool and is a former Aafk from the city of Ålesund",
+   "cats": [
+    "Color Line Stadion",
+    "John Arne Riise"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John Arne Riise"
+    ]
+   ],
+   "photoKey": "johnarneriise9589419",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John Arne Riise\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2005, after he was 15",
+    "960 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "J.RIISE.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:J.RIISE.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/J.RIISE.jpg/500px-J.RIISE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 709,
+    "original": false
+   },
+   "original": {
+    "w": 2032,
+    "h": 2880,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/J.RIISE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "RJ Photos UK",
+   "date": "2013-02-23 14:58:16",
+   "object": "J.RIISE",
+   "desc": "John Arne Riise, 2013.",
+   "cats": [
+    "John Arne Riise"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John Arne Riise"
+    ]
+   ],
+   "photoKey": "jriise",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John Arne Riise\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2032 x 2880: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "John Arne Riise.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Arne_Riise.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/John_Arne_Riise.JPG/500px-John_Arne_Riise.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 355,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 853,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/John_Arne_Riise.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jarvin",
+   "date": "2009-08-17",
+   "object": "John Arne Riise",
+   "desc": "John Arne Riise, Norwegian footballer.",
+   "cats": [
+    "John Arne Riise"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John Arne Riise"
+    ]
+   ],
+   "photoKey": "johnarneriise",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John Arne Riise\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1200 x 853: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "John Arne Riise - 53493099485 (original).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Arne_Riise_-_53493099485_(original).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/John_Arne_Riise_-_53493099485_%28original%29.jpg/500px-John_Arne_Riise_-_53493099485_%28original%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2413,
+    "h": 3620,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/John_Arne_Riise_-_53493099485_%28original%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Chin Yu Chu",
+   "date": "2024-01-28 09:52:50",
+   "object": "John Arne Riise - 53493099485 (original)",
+   "desc": "Taken at Top Bins Football Camp on 28 January 2024.",
+   "cats": [
+    "Football Camp, 28 January 2024",
+    "John Arne Riise"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John Arne Riise"
+    ]
+   ],
+   "photoKey": "johnarneriise53493099485original",
+   "photoNumber": "53493099485",
+   "passed": [
+    "in his own category \"John Arne Riise\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2413 x 3620: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Riise in Liverpool FC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Riise_in_Liverpool_FC.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Riise_in_Liverpool_FC.jpg/500px-Riise_in_Liverpool_FC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 1712,
+    "h": 2288,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Riise_in_Liverpool_FC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "stella_gonzales2003",
+   "date": "2007-04-13",
+   "object": "Riise in Liverpool FC",
+   "desc": "John Arne Riise , Liverpool F.C. footballer",
+   "cats": [
+    "John Arne Riise"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John Arne Riise"
+    ]
+   ],
+   "photoKey": "riiseinliverpoolfc",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John Arne Riise\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1712 x 2288: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "John Arne Riise Fulham v WBA 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Arne_Riise_Fulham_v_WBA_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/John_Arne_Riise_Fulham_v_WBA_2012.jpg/500px-John_Arne_Riise_Fulham_v_WBA_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 330,
+    "original": false
+   },
+   "original": {
+    "w": 2977,
+    "h": 1966,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/John_Arne_Riise_Fulham_v_WBA_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick",
+   "date": "2012-09-15 15:02:43",
+   "object": "John Arne Riise Fulham v WBA 2012",
+   "desc": "John Arne Riise of Fulham, September 2012",
+   "cats": [
+    "FA Premier League season 2012-2013",
+    "John Arne Riise"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John Arne Riise"
+    ]
+   ],
+   "photoKey": "johnarneriisefulhamvwba2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John Arne Riise\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2977 x 1966: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-02T20:36:44.914Z"
+}

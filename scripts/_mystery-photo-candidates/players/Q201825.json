@@ -1,0 +1,98 @@
+{
+ "id": "Q201825",
+ "name": "Marek Hamšík",
+ "era": "stopped in 2015 or later",
+ "rank": 272,
+ "category": "Marek Hamšík",
+ "categoriesOnRecord": [
+  "Marek Hamšík"
+ ],
+ "p18": [
+  "Hamsik 2016.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 5,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "description: another player's last name": 3,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marek Hamšík"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Barça vs Napoli - 2014 - Marek Hamšík.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Barça - Napoli - 20140806 - 10.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Champions Napoli.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Dinamo-Napoli (7) (cropped).jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Dinamo-Napoli (7).jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "EURO 2020 Slovakia vs Poland.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Marek Hamšík - FC Utrecht v SSC Napoli - UEFA Europa League 2010-11 (cropped).jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Marek Hamšík - FC Utrecht vs SSC Napoli - UEFA Europa League 2010-11.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Marek Hamšík - SSC Neapel (1).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Marek Hamšík - SSC Neapel (2).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Marek Hamšík - SSC Neapel (4).jpg",
+   "description: another player's last name",
+   "napoli"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T20:31:28.672Z"
+}

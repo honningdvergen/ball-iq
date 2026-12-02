@@ -1,0 +1,2151 @@
+{
+ "id": "Q17515",
+ "name": "Diego Maradona",
+ "era": "everyone else",
+ "rank": 5,
+ "category": "Diego Maradona",
+ "categoriesOnRecord": [
+  "Diego Maradona"
+ ],
+ "p18": [
+  "Argentina celebrando copa (cropped).jpg"
+ ],
+ "removed": {
+  "not a picture": 3,
+  "file name: another player's last name": 58,
+  "file name: a joining word": 45,
+  "file name: another player's whole name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+  "a scene, by its name": 1,
+  "art, by its name": 2,
+  "under 400 px, or very wide": 9,
+  "licence or author": 125,
+  "its date and its subcategory's year disagree": 2,
+  "art, by its text or categories": 2,
+  "description: another player's last name": 4,
+  "his whole name is not in its name or description": 17,
+  "dated before he was 15": 1,
+  "a relative": 1,
+  "a scene, by its text": 1,
+  "its text names another player": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Diego Maradona"
+   ],
+   "files": 5,
+   "skipped": [
+    [
+     "Diego Maradona football cards",
+     "art or objects (\"cards\")"
+    ],
+    [
+     "Maradona (given name)",
+     "its title does not name him"
+    ],
+    [
+     "Diego Maradona shirts",
+     "shirts or signatures (\"shirts\")"
+    ],
+    [
+     "Signatures of Diego Maradona",
+     "shirts or signatures (\"signatures\")"
+    ],
+    [
+     "Things named after Diego Maradona",
+     "not photographs of him (\"named after\")"
+    ],
+    [
+     "Tributes to Diego Maradona",
+     "art or objects (\"tributes\")"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona on El Gráfico covers"
+   ],
+   "files": 61,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona with FIFA World Cup trophy"
+   ],
+   "files": 18,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1970"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1971"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1972"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1973"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1976"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1977"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1978"
+   ],
+   "files": 9,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1979"
+   ],
+   "files": 30,
+   "skipped": [
+    [
+     "Diego Maradona at the 1979 FIFA U20 Championship",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé and Diego Maradona meeting, 1979",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1980"
+   ],
+   "files": 22,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1981"
+   ],
+   "files": 54,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1982"
+   ],
+   "files": 12,
+   "skipped": [
+    [
+     "Diego Maradona at the 1982 FIFA World Cup",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1983"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1984"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1985"
+   ],
+   "files": 10,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1986"
+   ],
+   "files": 9,
+   "skipped": [
+    [
+     "Diego Maradona at the 1986 FIFA World Cup",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1987"
+   ],
+   "files": 18,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1988"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1989"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1990"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1991"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1994"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 1995"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 2003"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 2004"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 2005"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 2006"
+   ],
+   "files": 10,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 2007"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 2009"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 2010"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 2011"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 2012"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 2013"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 2014"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 2017"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 2018"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 2019"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Maradona",
+    "Diego Maradona by year",
+    "Diego Maradona in 2020"
+   ],
+   "files": 0,
+   "skipped": [
+    [
+     "Death of Diego Maradona",
+     "deeper than two levels"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 302,
+ "someoneElse": [
+  [
+   "El grafico 3385 maradona alonso.jpg",
+   "another player's last name",
+   "alonso"
+  ],
+  [
+   "El grafito 3477 maradona passarella.jpg",
+   "another player's last name",
+   "passarella"
+  ],
+  [
+   "Elgrafico 3128 merlo valencia.jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Elgrafico 3185 alonso.jpg",
+   "another player's last name",
+   "alonso"
+  ],
+  [
+   "Elgrafico 3206 maradona kempes.jpg",
+   "another player's last name",
+   "kempes"
+  ],
+  [
+   "Elgrafico 3212 maradona brindisi.jpg",
+   "another player's last name",
+   "brindisi"
+  ],
+  [
+   "Elgrafico 3221 maradona killer.jpg",
+   "another player's last name",
+   "killer"
+  ],
+  [
+   "Elgrafico 3222 maradona fillol.jpg",
+   "another player's last name",
+   "fillol"
+  ],
+  [
+   "Elgrafico 3259 maradona vs briegel.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Elgrafico 3353 sabella maradona.jpg",
+   "another player's last name",
+   "sabella"
+  ],
+  [
+   "Elgrafico 3388 gareca maradona passarella.jpg",
+   "another player's last name",
+   "gareca"
+  ],
+  [
+   "Elgrafico 3421 diego hugo maradona.jpg",
+   "another player's whole name",
+   "hugo maradona"
+  ],
+  [
+   "Elgrafico 3422 maradona passarella.jpg",
+   "another player's last name",
+   "passarella"
+  ],
+  [
+   "Elgrafico 3423 fillol maradona.jpg",
+   "another player's last name",
+   "fillol"
+  ],
+  [
+   "Elgrafico 3534 maradona batista.jpg",
+   "another player's last name",
+   "batista"
+  ],
+  [
+   "Elgrafico 3537 menotti maradona.jpg",
+   "another player's last name",
+   "menotti"
+  ],
+  [
+   "Giusti maradona copa andas.jpg",
+   "another player's last name",
+   "giusti"
+  ],
+  [
+   "Maradona-Mundial 86 con la copa.JPG",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Maradona con equipo argentinos jrs 1972.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Maradona vs talleres.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Valencia maradona.jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Diego y raul maradona.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Alonso y maradona seleccion 1978.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Argentinos Juniors vs Estudiantes 1978.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Beckenbauer and maradona 1978.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Maradona sivori.jpg",
+   "another player's last name",
+   "sivori"
+  ],
+  [
+   "Sivori maradona 1978.jpg",
+   "another player's last name",
+   "sivori"
+  ],
+  [
+   "Maradona ruben paz.jpg",
+   "another player's last name",
+   "ruben"
+  ],
+  [
+   "Duchini maradona menotti.jpg",
+   "another player's last name",
+   "menotti"
+  ],
+  [
+   "Maradona argentinos vs velez.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Maradona festejo vs resto mundo.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Menotti y maradona sudamericano 1979.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Passarella maradona 1979.jpg",
+   "another player's last name",
+   "passarella"
+  ],
+  [
+   "Passarella maradona menotti.jpg",
+   "another player's last name",
+   "passarella"
+  ],
+  [
+   "Beckenbauer maradona 1980.jpg",
+   "another player's last name",
+   "beckenbauer"
+  ],
+  [
+   "Beckenbauer v maradona 1980.jpg",
+   "another player's last name",
+   "beckenbauer"
+  ],
+  [
+   "Gatti maradona 1980.jpg",
+   "another player's last name",
+   "gatti"
+  ],
+  [
+   "Gol maradona argentinos vs cosmos.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Maradona giusti argentinos.jpg",
+   "another player's last name",
+   "giusti"
+  ],
+  [
+   "Maradona v beckenbauer 1980.jpg",
+   "another player's last name",
+   "beckenbauer"
+  ],
+  [
+   "Maradona vs huracan.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Maradona y beckenbauer en velez.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Brindisi maradona.jpg",
+   "another player's last name",
+   "brindisi"
+  ],
+  [
+   "Marzolini maradona 1981.jpg",
+   "another player's last name",
+   "marzolini"
+  ],
+  [
+   "Boca talleres brindisi maradona.jpg",
+   "another player's last name",
+   "brindisi"
+  ],
+  [
+   "Bochini maradona cambian camisetas.jpg",
+   "another player's last name",
+   "bochini"
+  ],
+  [
+   "Brindisi maradona celebran.jpg",
+   "another player's last name",
+   "brindisi"
+  ],
+  [
+   "Brindisi maradona gatti.jpg",
+   "another player's last name",
+   "brindisi"
+  ],
+  [
+   "Freddie Mercury and Diego Maradona.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Maradona celebra gol vs river.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Maradona gol a fillol.jpg",
+   "another player's last name",
+   "fillol"
+  ],
+  [
+   "Maradona kempes camisetas.jpg",
+   "another player's last name",
+   "kempes"
+  ],
+  [
+   "Maradona sale a cancha vs talleres.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Maradona vs fiorentina 1981.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Maradona vs independiente 1981.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Maradona vs passarella 1981.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Maradona vs talleres 1981.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Marzolini maradona practica 1981.jpg",
+   "another player's last name",
+   "marzolini"
+  ],
+  [
+   "Rummenigge maradona.jpg",
+   "another player's last name",
+   "rummenigge"
+  ],
+  [
+   "Zico maradona fillol.jpg",
+   "another player's last name",
+   "zico"
+  ],
+  [
+   "Zico y maradona en argentina 1981.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Maradona kempes spain.jpg",
+   "another player's last name",
+   "kempes"
+  ],
+  [
+   "Maradona v passarella y gallego 1982.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Maradona vs racing torneoverano.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Passarella maradona bertoni 1982.jpg",
+   "another player's last name",
+   "passarella"
+  ],
+  [
+   "Maradona presentacion napoli.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Maradona vs river 1984.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Presentacion maradona napoli.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Bochini maradona coliseum.jpg",
+   "another player's last name",
+   "bochini"
+  ],
+  [
+   "Maradona passarella 1985.jpg",
+   "another player's last name",
+   "passarella"
+  ],
+  [
+   "Maradona passarella may1985.jpg",
+   "another player's last name",
+   "passarella"
+  ],
+  [
+   "Maradona companeros napoli.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Maradona con la 10 de belgrano.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Maradona napoli fotografos.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Jorge Díaz, Maradona y Galloni.JPG",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Maradona entrenando napoli.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Maradona platini napoli juventus.jpg",
+   "another player's last name",
+   "platini"
+  ],
+  [
+   "Maradona y Bochini 1987.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Maradona y dalma 1987.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Napoli calcio team champion 1987.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Valderrama maradona saludo.jpg",
+   "another player's last name",
+   "valderrama"
+  ],
+  [
+   "Maradona napoli uefa cup.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Maradona y la Raulito.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Maradona libertad bajo fianza abr1991.jpg",
+   "another player's last name",
+   "bajo"
+  ],
+  [
+   "Heber Mastrangelo-Diego Maradona-Fabian Bazan.jpg",
+   "another player's last name",
+   "fabian"
+  ],
+  [
+   "Néstor Kirchner y Diego Maradona-Buenos Aires-12 de agosto 2004.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Falsetti e Maradona.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Lula e Maradona em 2005 (2).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Lula e Maradona em 2005 (3).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Lula e Maradona em 2005.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "ANDRES FELIPE CASTILLO HENAO APACHE DESPUES DEL JUEGO CON MARADONA.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "ANDRES FELIPE CASTILLO HENAO CON MARADONA.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Maradona at Davis Cup final, 2006.jpg",
+   "another player's last name",
+   "davis"
+  ],
+  [
+   "Maradona y Bochini.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Acto de la firma del acuerdo para la televisación y comercialización del fútbol argentino.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Cristina Fernandez Maradona AFA.jpg",
+   "another player's last name",
+   "fernandez"
+  ],
+  [
+   "Legendary Footballer Diego -Maradona at -bahrainairport last year . Have you encountered any celebrities @bahrainairport before? Who and when? If you took pictures then please share (13105733925).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 01.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 02.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 03.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Danilo Carando.jpg",
+   "another player's last name",
+   "danilo"
+  ],
+  [
+   "Alberto Fernández recibe a Diego Maradona.jpg",
+   "another player's last name",
+   "alberto"
+  ],
+  [
+   "Martín Guzmán con Alberto Fernández y Maradona (cropped).jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Martín Guzmán con Alberto Fernández y Maradona.jpg",
+   "a joining word",
+   "con"
+  ]
+ ],
+ "doubts": [
+  [
+   "DIEGO MARADONA (49693255461).jpg",
+   "its date and its subcategory's year disagree",
+   "2020 in \"Diego Maradona in 1987\""
+  ],
+  [
+   "Diego maradona 28 09 2006.jpg",
+   "description: another player's last name",
+   "alberto"
+  ],
+  [
+   "Diego Maradona cropped.jpg",
+   "its date and its subcategory's year disagree",
+   "2010 in \"Diego Maradona in 2006\""
+  ],
+  [
+   "Diego Maradona in Venezuela.jpg",
+   "description: another player's last name",
+   "maduro"
+  ],
+  [
+   "Diego hugo lalo maradona.jpg",
+   "a relative",
+   "\"brothers\""
+  ],
+  [
+   "Camiseta Belgrano usada por Maradona.jpg",
+   "its text names another player",
+   "\"mario kempes\""
+  ],
+  [
+   "Distefano maradona napoles.jpg",
+   "its text names another player",
+   "\"alfredo di stefano\""
+  ],
+  [
+   "Buenos Aires - Presentación Canal 7 - presidenciagovar.jpg",
+   "description: another player's last name",
+   "rosario"
+  ],
+  [
+   "Maradona as Coach 2010.jpg",
+   "its text names another player",
+   "\"nicolas otamendi\""
+  ],
+  [
+   "Inauguración de la Galería de los Ídolos Populares 02.jpg",
+   "description: another player's last name",
+   "fernandez"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Diego Maradona 2017 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Maradona_2017_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Diego_Maradona_2017_%28cropped%29.jpg/500px-Diego_Maradona_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 615,
+    "original": false
+   },
+   "original": {
+    "w": 611,
+    "h": 751,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Diego_Maradona_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2017-12-01 15:50:24",
+   "object": "Diego Maradona 2017 (cropped)",
+   "desc": "Лопырева, Роналдиньо и Марадона. В Москве прошла жеребьевка ЧМ-2018",
+   "cats": [
+    "Diego Maradona in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 2017"
+    ]
+   ],
+   "photoKey": "diegomaradona2017",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "611 x 751: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Diego Maradona 2012 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Maradona_2012_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Diego_Maradona_2012_1.jpg/500px-Diego_Maradona_2012_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 691,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 2488,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Diego_Maradona_2012_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Doha Stadium Plus Qatar",
+   "date": "2012-05-30 21:27:39",
+   "object": "Diego Maradona 2012 1",
+   "desc": "Al Wasl's Argentinian coach Diego Maradona during his team's GCC Champions League semifinal match against Al Khor. Picture by Vinod Divakaran http://www.dohastadiumplusqatar.com",
+   "cats": [
+    "Diego Maradona in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 2012"
+    ]
+   ],
+   "photoKey": "diegomaradona20121",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "1800 x 2488: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Diego Maradona 2012 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Maradona_2012_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Diego_Maradona_2012_2.jpg/500px-Diego_Maradona_2012_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 617,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 2221,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Diego_Maradona_2012_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Doha Stadium Plus Qatar",
+   "date": "2012-05-30 21:28:08",
+   "object": "Diego Maradona 2012 2",
+   "desc": "Al Wasl's Argentinian coach Diego Maradona during his team's GCC Champions League semifinal match against Al Khor. Picture by Vinod Divakaran http://www.dohastadiumplusqatar.com",
+   "cats": [
+    "Diego Maradona in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 2012"
+    ]
+   ],
+   "photoKey": "diegomaradona20122",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "1800 x 2221: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "El grafico 3481 maradona.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:El_grafico_3481_maradona.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/El_grafico_3481_maradona.jpg/500px-El_grafico_3481_maradona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 655,
+    "original": false
+   },
+   "original": {
+    "w": 2284,
+    "h": 2994,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/El_grafico_3481_maradona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Dani Yako",
+   "date": "1986-06-22",
+   "object": "El grafico 3481 maradona",
+   "desc": "Diego Maradona celebrating the goal of the century",
+   "cats": [
+    "1986 covers of El Gráfico",
+    "Argentina v England, 22 June 1986",
+    "Association football goal celebrations",
+    "Diego Maradona at the 1986 FIFA World Cup",
+    "Diego Maradona on El Gráfico covers"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona on El Gráfico covers"
+    ]
+   ],
+   "photoKey": "elgrafico3481maradona",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona on El Gráfico covers\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1986, after he was 15, agreeing with its subcategory's year",
+    "2284 x 2994: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Diego Maradona 2017 (headshot).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Maradona_2017_(headshot).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Diego_Maradona_2017_%28headshot%29.jpg/500px-Diego_Maradona_2017_%28headshot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 455,
+    "original": false
+   },
+   "original": {
+    "w": 611,
+    "h": 556,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Diego_Maradona_2017_%28headshot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2017-12-01 15:50:24",
+   "object": "Diego Maradona 2017 (headshot)",
+   "desc": "Лопырева, Роналдиньо и Марадона. В Москве прошла жеребьевка ЧМ-2018",
+   "cats": [
+    "Diego Maradona in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 2017"
+    ]
+   ],
+   "photoKey": "diegomaradona2017headshot",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "611 x 556: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Maradona boca 1981.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maradona_boca_1981.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Maradona_boca_1981.jpg/500px-Maradona_boca_1981.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 710,
+    "original": false
+   },
+   "original": {
+    "w": 563,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Maradona_boca_1981.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Gerardo Prego",
+   "date": "1981-02-24",
+   "object": "Maradona boca 1981",
+   "desc": "Diego Maradona celebrating a goal scored against Talleres de Córdoba during his debut match at Boca Juniors, played in La Bombonera.",
+   "cats": [
+    "1981 covers of El Gráfico",
+    "Association football goal celebrations",
+    "Boca Juniors v Talleres (Córdoba), 22 February 1981",
+    "Diego Maradona in 1981",
+    "Diego Maradona on El Gráfico covers"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona on El Gráfico covers"
+    ],
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 1981"
+    ]
+   ],
+   "photoKey": "maradonaboca1981",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona on El Gráfico covers\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1981, after he was 15, agreeing with its subcategory's year",
+    "563 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Maradona eg 3203.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maradona_eg_3203.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Maradona_eg_3203.jpg/500px-Maradona_eg_3203.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 609,
+    "original": false
+   },
+   "original": {
+    "w": 563,
+    "h": 686,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Maradona_eg_3203.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Gerardo Prego",
+   "date": "1981-02-22",
+   "object": "Maradona eg 3203",
+   "desc": "Diego Maradona celebrating a goal scored against Talleres de Córdoba during his debut match at Boca Juniors, played in La Bombonera . This photo would be cover on El Gráfico , the most important sports magazine of Argentina.",
+   "cats": [
+    "Association football goal celebrations",
+    "Boca Juniors celebrations",
+    "Boca Juniors v Talleres (Córdoba), 22 February 1981",
+    "Diego Maradona in 1981",
+    "Diego Maradona on El Gráfico covers"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona on El Gráfico covers"
+    ],
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 1981"
+    ]
+   ],
+   "photoKey": "maradonaeg3203",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona on El Gráfico covers\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1981, after he was 15, agreeing with its subcategory's year",
+    "563 x 686: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Maradona 2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maradona_2009.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Maradona_2009.jpg/500px-Maradona_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 643,
+    "original": false
+   },
+   "original": {
+    "w": 584,
+    "h": 751,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Maradona_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Alexandr Mysyakin",
+   "date": "12.8.2009",
+   "object": "Maradona 2009",
+   "desc": "Diego Maradona",
+   "cats": [
+    "Diego Maradona in 2009"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 2009"
+    ]
+   ],
+   "photoKey": "maradona2009",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 2009\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15, agreeing with its subcategory's year",
+    "584 x 751: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Maradona 2010-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maradona_2010-1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Maradona_2010-1.jpg/500px-Maradona_2010-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 682,
+    "original": false
+   },
+   "original": {
+    "w": 532,
+    "h": 726,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Maradona_2010-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Alexandr Mysyakin",
+   "date": "12.8.2009",
+   "object": "Maradona 2010-1",
+   "desc": "Diego Maradona",
+   "cats": [
+    "Diego Maradona in 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 2010"
+    ]
+   ],
+   "photoKey": "maradona20101",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 2010\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15, agreeing with its subcategory's year",
+    "532 x 726: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Mikhail Degtyarev Diego Maradona.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mikhail_Degtyarev_Diego_Maradona.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Mikhail_Degtyarev_Diego_Maradona.jpg/500px-Mikhail_Degtyarev_Diego_Maradona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Mikhail_Degtyarev_Diego_Maradona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Екатерина Колязина",
+   "date": "2017",
+   "object": "Mikhail Degtyarev Diego Maradona",
+   "desc": "Михаил Дегтярёв с легендарным Диего Марадоной",
+   "cats": [
+    "Diego Maradona in 2017",
+    "Mikhail Degtyarev in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 2017"
+    ]
+   ],
+   "photoKey": "mikhaildegtyarevdiegomaradona",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1080 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Maradona cano debut.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maradona_cano_debut.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Maradona_cano_debut.jpg/500px-Maradona_cano_debut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 315,
+    "original": false
+   },
+   "original": {
+    "w": 1033,
+    "h": 651,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Maradona_cano_debut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Humberto Speranza",
+   "date": "1976-10-20",
+   "object": "Maradona cano debut",
+   "desc": "Diego Maradona making his famous nutmeg in his debut with Argentinos Juniors vs. Talleres de Córdoba.",
+   "cats": [
+    "Argentinos Juniors v Talleres de Córdoba, 20 October 1976",
+    "Diego Maradona in 1976",
+    "Number 7 on association football kits",
+    "Number 8 on association football kits"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 1976"
+    ]
+   ],
+   "photoKey": "maradonacanodebut",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 1976\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1976, after he was 15, agreeing with its subcategory's year",
+    "1033 x 651: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Diego grito gol boca.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_grito_gol_boca.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Diego_grito_gol_boca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 449,
+    "h": 737,
+    "original": true
+   },
+   "original": {
+    "w": 449,
+    "h": 737,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Diego_grito_gol_boca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Gerardo Prego",
+   "date": "1981-02-22",
+   "object": "Diego grito gol boca",
+   "desc": "Diego Maradona celebrating",
+   "cats": [
+    "Boca Juniors v Talleres (Córdoba), 22 February 1981",
+    "Diego Maradona in 1981"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 1981"
+    ]
+   ],
+   "photoKey": "diegogritogolboca",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 1981\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1981, after he was 15, agreeing with its subcategory's year",
+    "449 x 737: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Maradona Russia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maradona_Russia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maradona_Russia.jpg/500px-Maradona_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1499,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Maradona_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-22",
+   "object": "Maradona Russia",
+   "desc": "Diego Maradona during Argentina clash with Croatia",
+   "cats": [
+    "2018 FIFA World Cup Match 23, Argentina v Croatia",
+    "Diego Maradona in 2018",
+    "Supporters of Argentina at the 2018 FIFA World Cup"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 2018"
+    ]
+   ],
+   "photoKey": "maradonarussia",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "1499 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Maradona cup azteca AP scan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maradona_cup_azteca_AP_scan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Maradona_cup_azteca_AP_scan.jpg/500px-Maradona_cup_azteca_AP_scan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 322,
+    "original": false
+   },
+   "original": {
+    "w": 2744,
+    "h": 1768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Maradona_cup_azteca_AP_scan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Carlo Fumagalli",
+   "date": "1986-06-29",
+   "object": "Maradona cup azteca AP scan",
+   "desc": "Diego Maradona holding the FIFA World Cup at the Estadio Azteca of Mexico, celebrating the 2nd. title won by Argentina.",
+   "cats": [
+    "Celebrations of Argentina at the 1986 FIFA World Cup",
+    "Diego Maradona at the 1986 FIFA World Cup",
+    "Diego Maradona with FIFA World Cup trophy",
+    "Final of the 1986 FIFA World Cup",
+    "Man sitting on other man's shoulders",
+    "People carrying sportspeople",
+    "Photographs distributed by Associated Press"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona with FIFA World Cup trophy"
+    ]
+   ],
+   "photoKey": "maradonacupaztecaapscan",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona with FIFA World Cup trophy\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1986, after he was 15, agreeing with its subcategory's year",
+    "2744 x 1768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Maradona in Russia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maradona_in_Russia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Maradona_in_Russia.jpg/500px-Maradona_in_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Maradona_in_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-22",
+   "object": "Maradona in Russia",
+   "desc": "Diego Maradona during Argentina clash with Croatia",
+   "cats": [
+    "2018 FIFA World Cup Match 23, Argentina v Croatia",
+    "Diego Maradona in 2018",
+    "Supporters of Argentina at the 2018 FIFA World Cup"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 2018"
+    ]
+   ],
+   "photoKey": "maradonainrussia",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "2017 Confederations Cup - Final - Diego Maradona.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Confederations_Cup_-_Final_-_Diego_Maradona.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2017_Confederations_Cup_-_Final_-_Diego_Maradona.jpg/500px-2017_Confederations_Cup_-_Final_-_Diego_Maradona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1330,
+    "original": false
+   },
+   "original": {
+    "w": 564,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/2017_Confederations_Cup_-_Final_-_Diego_Maradona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Voltmetro",
+   "date": "2017-07-02 23:23:23",
+   "object": "2017 Confederations Cup - Final - Diego Maradona",
+   "desc": "Финал Кубка конфедераций 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 16, Chile v Germany",
+    "Diego Maradona in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 2017"
+    ]
+   ],
+   "photoKey": "2017confederationscupfinaldiegomaradona",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "564 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Maradona at 2012 GCC Champions League final.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Maradona_at_2012_GCC_Champions_League_final.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Maradona_at_2012_GCC_Champions_League_final.JPG/500px-Maradona_at_2012_GCC_Champions_League_final.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 526,
+    "original": false
+   },
+   "original": {
+    "w": 2021,
+    "h": 2125,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Maradona_at_2012_GCC_Champions_League_final.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Neogeolegend",
+   "date": null,
+   "object": "Maradona at 2012 GCC Champions League final",
+   "desc": "Diego Maradona at 2012 GCC Champions League final",
+   "cats": [
+    "Diego Maradona in 2012",
+    "Photographs by Neogeolegend"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 2012"
+    ]
+   ],
+   "photoKey": "maradonaat2012gccchampionsleaguefinal",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 2012\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "2021 x 2125: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Diego Maradona celebrando la obtención del Torneo Metropolitano de 1981.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Maradona_celebrando_la_obtenci%C3%B3n_del_Torneo_Metropolitano_de_1981.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Diego_Maradona_celebrando_la_obtenci%C3%B3n_del_Torneo_Metropolitano_de_1981.jpg/500px-Diego_Maradona_celebrando_la_obtenci%C3%B3n_del_Torneo_Metropolitano_de_1981.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 380,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 760,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Diego_Maradona_celebrando_la_obtenci%C3%B3n_del_Torneo_Metropolitano_de_1981.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "El Grafico",
+   "date": "1981",
+   "object": "Diego Maradona celebrando la obtención del Torneo Metropolitano de 1981",
+   "desc": "Diego Maradona celebrando la obtención del Torneo Metropolitano de 1981 en La Bombonera",
+   "cats": [
+    "Association football in El Gráfico in 1981",
+    "Association football matches at La Bombonera",
+    "CA Boca Juniors matches in 1981",
+    "Diego Maradona in 1981"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 1981"
+    ]
+   ],
+   "photoKey": "diegomaradonacelebrandolaobtenciondeltorneometropolitanode1981",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 1981\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1981, after he was 15, agreeing with its subcategory's year",
+    "1000 x 760: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Diego Maradona 2012 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Maradona_2012_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Diego_Maradona_2012_3.jpg/500px-Diego_Maradona_2012_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 965,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 3475,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Diego_Maradona_2012_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Doha Stadium Plus Qatar",
+   "date": "2012-05-30 21:38:13",
+   "object": "Diego Maradona 2012 3",
+   "desc": "Al Wasl's Argentinian coach Diego Maradona during his team's GCC Champions League semifinal match against Al Khor. Picture by Vinod Divakaran http://www.dohastadiumplusqatar.com",
+   "cats": [
+    "Diego Maradona in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 2012"
+    ]
+   ],
+   "photoKey": "diegomaradona20123",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "1800 x 3475: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Diego Maradona 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Maradona_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Diego_Maradona_2012.jpg/500px-Diego_Maradona_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 719,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 2587,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Diego_Maradona_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Doha Stadium Plus",
+   "date": "2012-05-29",
+   "object": "Diego Maradona 2012",
+   "desc": "Диего Марадона",
+   "cats": [
+    "Diego Maradona in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 2012"
+    ]
+   ],
+   "photoKey": "diegomaradona2012",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "1800 x 2587: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "Diego Maradona 2013 4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Maradona_2013_4.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Diego_Maradona_2013_4.jpg/500px-Diego_Maradona_2013_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 837,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 3014,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Diego_Maradona_2013_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Doha Stadium Plus Qatar",
+   "date": "2012-05-30 23:15:55",
+   "object": "Diego Maradona 2013 4",
+   "desc": "Al Wasl's Argentinian coach Diego Maradona during his team's GCC Champions League semifinal match against Al Khor. Picture by Vinod Divakaran http://www.dohastadiumplusqatar.com",
+   "cats": [
+    "Diego Maradona in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 2012"
+    ]
+   ],
+   "photoKey": "diegomaradona20134",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "1800 x 3014: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "Diego Maradona 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Maradona_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Diego_Maradona_2017.jpg/500px-Diego_Maradona_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 611,
+    "h": 917,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Diego_Maradona_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2017-12-01 15:50:24",
+   "object": "Diego Maradona 2017",
+   "desc": "Лопырева, Роналдиньо и Марадона. В Москве прошла жеребьевка ЧМ-2018",
+   "cats": [
+    "Diego Maradona in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 2017"
+    ]
+   ],
+   "photoKey": "diegomaradona2017",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "611 x 917: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "Diego Maradona 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Maradona_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Diego_Maradona_2010.jpg/500px-Diego_Maradona_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 709,
+    "original": false
+   },
+   "original": {
+    "w": 523,
+    "h": 742,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Diego_Maradona_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Maradona_as_Coach_2010.jpg : babasteve derivative work: Vssun ( talk )",
+   "date": "2010-11-11 03:23",
+   "object": "Diego Maradona 2010",
+   "desc": "Argentina's national coach, Diego Maradona, warms up with a team member before the Argentina-Mexico match that Argentina won.",
+   "cats": [
+    "Diego Maradona in 2010",
+    "Sports warm-ups"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 2010"
+    ]
+   ],
+   "photoKey": "diegomaradona2010",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "523 x 742: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "Diego Maradona.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Maradona.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Diego_Maradona.jpg/500px-Diego_Maradona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Diego_Maradona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Armando Tovar from Mexico City, MX",
+   "date": "2006-06-24 18:19",
+   "object": "Diego Maradona",
+   "desc": "Diego Maradona watching the Germany-Sweden quarterfinal match of the 2006 FIFA World Cup on television. Leipzig, Germany, June 2006.",
+   "cats": [
+    "Diego Maradona in 2006",
+    "FIFA World Cup 2006, Leipzig"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Maradona",
+     "Diego Maradona by year",
+     "Diego Maradona in 2006"
+    ]
+   ],
+   "photoKey": "diegomaradona",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Maradona > Diego Maradona by year > Diego Maradona in 2006\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15, agreeing with its subcategory's year",
+    "800 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 24,
+ "at": "2026-12-02T20:42:45.309Z"
+}

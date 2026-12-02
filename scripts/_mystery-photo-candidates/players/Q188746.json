@@ -1,0 +1,478 @@
+{
+ "id": "Q188746",
+ "name": "Jermain Defoe",
+ "era": "stopped in 2015 or later",
+ "rank": 499,
+ "category": "Jermain Defoe",
+ "categoriesOnRecord": [
+  "Jermain Defoe"
+ ],
+ "p18": [
+  "Jermain-Defoe.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 4,
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 5,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jermain Defoe"
+   ],
+   "files": 26,
+   "skipped": [
+    [
+     "Wall of Honour (BMO Field)",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "Adil Rami - Jermain Defoe 20120611.jpg",
+   "another player's whole name",
+   "adil rami"
+  ],
+  [
+   "Flickr - law keven - Spurs v West Ham - Sunday March 9th 2008..jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Man U vs Spurs 2006 - Jermain Defoe and Michael Carrick.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Man U vs Spurs 2006, Jenas taking a corner kick.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Miazga Defends Defoe.jpg",
+   "another player's last name",
+   "miazga"
+  ],
+  [
+   "Mido Training.jpg",
+   "another player's last name",
+   "mido"
+  ]
+ ],
+ "doubts": [
+  [
+   "Defoe 2017.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"David Luiz in 2017\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jermain Defoe of Sunderland.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jermain_Defoe_of_Sunderland.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Jermain_Defoe_of_Sunderland.jpg/500px-Jermain_Defoe_of_Sunderland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1057,
+    "original": false
+   },
+   "original": {
+    "w": 801,
+    "h": 1694,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Jermain_Defoe_of_Sunderland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Egghead06",
+   "date": "2015-03-21",
+   "object": "Jermain Defoe of Sunderland",
+   "desc": "Sunderland player, Jermain Defoe warming-up before their Premier League defeat to West Ham United at the Boleyn Ground.",
+   "cats": [
+    "2015 in the London Borough of Newham",
+    "Boleyn Ground",
+    "Jermain Defoe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jermain Defoe"
+    ]
+   ],
+   "photoKey": "jermaindefoeofsunderland",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jermain Defoe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "801 x 1694: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Defoe England.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Defoe_England.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Defoe_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 466,
+    "h": 924,
+    "original": true
+   },
+   "original": {
+    "w": 466,
+    "h": 924,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Defoe_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "p_a_h",
+   "date": "2009-09-05 16:09:13",
+   "object": "Defoe England",
+   "desc": "Jermain Defoe",
+   "cats": [
+    "Jermain Defoe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jermain Defoe"
+    ]
+   ],
+   "photoKey": "defoeengland",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jermain Defoe\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "466 x 924: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Jermain Defoe ' Laslovarga 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jermain_Defoe_%27_Laslovarga_3.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Jermain_Defoe_%27_Laslovarga_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 422,
+    "h": 504,
+    "original": true
+   },
+   "original": {
+    "w": 422,
+    "h": 504,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Jermain_Defoe_%27_Laslovarga_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Laslovarga",
+   "date": "2014-08-04 18:46:59",
+   "object": "Jermain Defoe ' Laslovarga 3",
+   "desc": "Jermain Defoe in Toronto Canada",
+   "cats": [
+    "Jermain Defoe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jermain Defoe"
+    ]
+   ],
+   "photoKey": "jermaindefoelaslovarga3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jermain Defoe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "422 x 504: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Jermain Defoe ' Laslovarga 4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jermain_Defoe_%27_Laslovarga_4.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Jermain_Defoe_%27_Laslovarga_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 422,
+    "h": 504,
+    "original": true
+   },
+   "original": {
+    "w": 422,
+    "h": 504,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Jermain_Defoe_%27_Laslovarga_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Laslovarga",
+   "date": "2014-08-04 18:46:59",
+   "object": "Jermain Defoe ' Laslovarga 4",
+   "desc": "Jermain Defoe in Toronto Canada",
+   "cats": [
+    "Jermain Defoe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jermain Defoe"
+    ]
+   ],
+   "photoKey": "jermaindefoelaslovarga4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jermain Defoe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "422 x 504: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Jermain Defoe Brighton v Spurs Amex Opening 30711 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jermain_Defoe_Brighton_v_Spurs_Amex_Opening_30711_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Jermain_Defoe_Brighton_v_Spurs_Amex_Opening_30711_%28cropped%29.jpg/500px-Jermain_Defoe_Brighton_v_Spurs_Amex_Opening_30711_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 587,
+    "original": false
+   },
+   "original": {
+    "w": 1622,
+    "h": 1904,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Jermain_Defoe_Brighton_v_Spurs_Amex_Opening_30711_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes",
+   "date": "2011-07-30 16:25:54",
+   "object": "Jermain Defoe Brighton v Spurs Amex Opening 30711 (cropped)",
+   "desc": "Jermain Defoe of Tottenham in July 2011.",
+   "cats": [
+    "Brighton & Hove Albion FC v Tottenham Hotspur FC, 30 July 2011",
+    "Jermain Defoe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jermain Defoe"
+    ]
+   ],
+   "photoKey": "jermaindefoebrightonvspursamexopening30711",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jermain Defoe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1622 x 1904: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Jermain Defoe Brighton v Spurs Amex Opening 30711 2 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jermain_Defoe_Brighton_v_Spurs_Amex_Opening_30711_2_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Jermain_Defoe_Brighton_v_Spurs_Amex_Opening_30711_2_%28cropped%29.jpg/500px-Jermain_Defoe_Brighton_v_Spurs_Amex_Opening_30711_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 879,
+    "original": false
+   },
+   "original": {
+    "w": 1039,
+    "h": 1826,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Jermain_Defoe_Brighton_v_Spurs_Amex_Opening_30711_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes",
+   "date": "2011-07-30 16:13:37",
+   "object": "Jermain Defoe Brighton v Spurs Amex Opening 30711 2 (cropped)",
+   "desc": "Jermaine Defoe of Tottenham Hotspur",
+   "cats": [
+    "Brighton & Hove Albion FC v Tottenham Hotspur FC, 30 July 2011",
+    "Jermain Defoe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jermain Defoe"
+    ]
+   ],
+   "photoKey": "jermaindefoebrightonvspursamexopening307112",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jermain Defoe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1039 x 1826: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Defoe for england.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Defoe_for_england.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Defoe_for_england.png/500px-Defoe_for_england.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 933,
+    "original": false
+   },
+   "original": {
+    "w": 544,
+    "h": 1015,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Defoe_for_england.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "http://en.wikipedia.org/wiki/User:Kidstylez",
+   "date": "2010-09-09",
+   "object": "Defoe for england",
+   "desc": "Jermain Defoe for England",
+   "cats": [
+    "Jermain Defoe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jermain Defoe"
+    ]
+   ],
+   "photoKey": "defoeforengland",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jermain Defoe\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "544 x 1015: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Jermain Defoe Brighton v Spurs Amex Opening 30711 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jermain_Defoe_Brighton_v_Spurs_Amex_Opening_30711_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Jermain_Defoe_Brighton_v_Spurs_Amex_Opening_30711_2.jpg/500px-Jermain_Defoe_Brighton_v_Spurs_Amex_Opening_30711_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Jermain_Defoe_Brighton_v_Spurs_Amex_Opening_30711_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes",
+   "date": "2011-07-30 16:13:37",
+   "object": "Jermain Defoe Brighton v Spurs Amex Opening 30711 2",
+   "desc": "Jermaine Defoe of Tottenham Hotspur",
+   "cats": [
+    "Brighton & Hove Albion FC v Tottenham Hotspur FC, 30 July 2011",
+    "Jermain Defoe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jermain Defoe"
+    ]
+   ],
+   "photoKey": "jermaindefoebrightonvspursamexopening307112",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jermain Defoe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Jermain Defoe Brighton v Spurs Amex Opening 30711.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jermain_Defoe_Brighton_v_Spurs_Amex_Opening_30711.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Jermain_Defoe_Brighton_v_Spurs_Amex_Opening_30711.jpg/500px-Jermain_Defoe_Brighton_v_Spurs_Amex_Opening_30711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Jermain_Defoe_Brighton_v_Spurs_Amex_Opening_30711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes",
+   "date": "2011-07-30 16:25:54",
+   "object": "Jermain Defoe Brighton v Spurs Amex Opening 30711",
+   "desc": "Jermain Defoe of Tottenham in July 2011.",
+   "cats": [
+    "Brighton & Hove Albion FC v Tottenham Hotspur FC, 30 July 2011",
+    "Jermain Defoe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jermain Defoe"
+    ]
+   ],
+   "photoKey": "jermaindefoebrightonvspursamexopening30711",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jermain Defoe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-02T20:36:18.796Z"
+}

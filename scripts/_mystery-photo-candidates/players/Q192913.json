@@ -1,0 +1,486 @@
+{
+ "id": "Q192913",
+ "name": "Martin Škrtel",
+ "era": "stopped in 2015 or later",
+ "rank": 653,
+ "category": "Martin Škrtel",
+ "categoriesOnRecord": [
+  "Martin Škrtel"
+ ],
+ "p18": [
+  "Martin Škrtel 2019.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "file name: another player's whole name": 5,
+  "file name: another player's last name": 10,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 3,
+  "licence or author": 1,
+  "his whole name is not in its name or description": 18,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Martin Škrtel"
+   ],
+   "files": 56,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 56,
+ "someoneElse": [
+  [
+   "2009-3-14 ManUtd vs LFC Ronaldo Freekick Back.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brad Jones organizes his defense (2).jpg",
+   "another player's whole name",
+   "brad jones"
+  ],
+  [
+   "Carra, Skrtel, Enrique, Sterling.jpg",
+   "another player's last name",
+   "enrique"
+  ],
+  [
+   "Carragher, Gulacsi, Cole, Skrtel.jpg",
+   "another player's last name",
+   "carragher"
+  ],
+  [
+   "Cole, Skrtel, McLaughlin, Sterling, Spearing, Eccleston, Aquilani.jpg",
+   "another player's last name",
+   "cole"
+  ],
+  [
+   "Costa Martin Škrtel.jpg",
+   "another player's last name",
+   "costa"
+  ],
+  [
+   "Flanagan, Skrtel, Robinson, Wilson, Ibe US Tour 2012.jpg",
+   "another player's last name",
+   "flanagan"
+  ],
+  [
+   "LFC vs Roma @ Fenway Park (Boston, Massachusetts) (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "LFC vs Roma @ Fenway Park (Boston, Massachusetts).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Martin Skrtel and Martin Kelly 2014.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Martin Skrtel Diego Costa.jpg",
+   "another player's whole name",
+   "diego costa"
+  ],
+  [
+   "Martin Skrtel, Daniel Agger, Alessandro Florenzi, Osvaldo.jpg",
+   "another player's whole name",
+   "daniel agger"
+  ],
+  [
+   "Osvaldo shoots.jpg",
+   "another player's last name",
+   "osvaldo"
+  ],
+  [
+   "Robin van Persie celebrated his goal against Galatasaray (Intercontinental Derby - November 2016).png",
+   "another player's whole name",
+   "robin van persie"
+  ],
+  [
+   "Robin van Persie scored his second goal against Galatasaray (Intercontinental Derby - November 2016).png",
+   "another player's whole name",
+   "robin van persie"
+  ],
+  [
+   "Skrtel and Aquilani.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Skrtel and Carra.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Skrtel, Bojan, Agger, Suso, Enrique, Osvaldo, Spearing, Adam.jpg",
+   "another player's last name",
+   "agger"
+  ],
+  [
+   "Spearing, McLaughlin, Aquilani, Skrtel, Enrique, Carragher.jpg",
+   "another player's last name",
+   "spearing"
+  ],
+  [
+   "Spearing, McLaughlin, Carragher, Aquilani, Cole, Shelvey, Skrtel.jpg",
+   "another player's last name",
+   "spearing"
+  ],
+  [
+   "Stevie Gerrard celebrates scoring a goal.jpg",
+   "another player's last name",
+   "gerrard"
+  ],
+  [
+   "Wisdom, Suso, Eccleston, Skrtel & Aquilani walk off after the game..jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Martin Skrtel 2014 (cropped).jpg",
+   "description: another player's last name",
+   "roma"
+  ],
+  [
+   "Martin Skrtel 2014.jpg",
+   "description: another player's last name",
+   "roma"
+  ],
+  [
+   "Liverpool FC team v FC Gomel.jpg",
+   "its text names another player",
+   "\"stewart downing\""
+  ],
+  [
+   "Liverpool players in training.jpg",
+   "its text names another player",
+   "\"jay spearing\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Martin Škrtel (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Martin_%C5%A0krtel_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Martin_%C5%A0krtel_%28cropped%29.jpg/500px-Martin_%C5%A0krtel_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1514,
+    "h": 2019,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Martin_%C5%A0krtel_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Badudoy",
+   "date": "2011-12-05",
+   "object": "Martin Škrtel (cropped)",
+   "desc": "Škrtel warming up before the Fulham vs Liverpool game",
+   "cats": [
+    "Martin Škrtel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Martin Škrtel"
+    ]
+   ],
+   "photoKey": "martinskrtel",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Martin Škrtel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1514 x 2019: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Martin Skrtel 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Martin_Skrtel_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Martin_Skrtel_2015.jpg/500px-Martin_Skrtel_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 1531,
+    "h": 2721,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Martin_Skrtel_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFCUnofficial (Chelsea Debs)",
+   "date": "2015-01-27 21:22",
+   "object": "Martin Skrtel 2015",
+   "desc": "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley!",
+   "cats": [
+    "Association football players from Slovakia in 2015",
+    "Chelsea v Liverpool, 27 January 2015",
+    "Martin Škrtel",
+    "Photographs by Chelsea Debs in January 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Martin Škrtel"
+    ]
+   ],
+   "photoKey": "martinskrtel2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Martin Škrtel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1531 x 2721: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Martin Škrtel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Martin_%C5%A0krtel.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Martin_%C5%A0krtel.jpg/500px-Martin_%C5%A0krtel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 611,
+    "original": false
+   },
+   "original": {
+    "w": 2826,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Martin_%C5%A0krtel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Badudoy",
+   "date": "2011-12-05",
+   "object": "Martin Škrtel",
+   "desc": "Škrtel warming up before the Fulham vs Liverpool game",
+   "cats": [
+    "Martin Škrtel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Martin Škrtel"
+    ]
+   ],
+   "photoKey": "martinskrtel",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Martin Škrtel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "2826 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Martin Škrtel-2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Martin_%C5%A0krtel-2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Martin_%C5%A0krtel-2013.jpg/500px-Martin_%C5%A0krtel-2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Martin_%C5%A0krtel-2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kev Ruscoe from Sandbach, UK",
+   "date": "2013-08-05 11:16",
+   "object": "Martin Škrtel-2013",
+   "desc": "Martin Škrtel during open training session at Anfield in August 2013.",
+   "cats": [
+    "Martin Škrtel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Martin Škrtel"
+    ]
+   ],
+   "photoKey": "martinskrtel2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Martin Škrtel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Škrtel Slovakia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%A0krtel_Slovakia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/%C5%A0krtel_Slovakia.jpg/500px-%C5%A0krtel_Slovakia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 801,
+    "original": false
+   },
+   "original": {
+    "w": 754,
+    "h": 1208,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%C5%A0krtel_Slovakia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Stefan Heinisch",
+   "date": "2010-05-24 09:32:39",
+   "object": "Škrtel Slovakia",
+   "desc": "Martin Škrtel",
+   "cats": [
+    "Association football players from Slovakia in 2010",
+    "Martin Škrtel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Martin Škrtel"
+    ]
+   ],
+   "photoKey": "skrtelslovakia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Martin Škrtel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "754 x 1208: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Martin Skrtel Liverpool ch.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Martin_Skrtel_Liverpool_ch.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Martin_Skrtel_Liverpool_ch.jpg/500px-Martin_Skrtel_Liverpool_ch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Martin_Skrtel_Liverpool_ch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFCUnofficial (Chelsea Debs)",
+   "date": "27 בינואר 2015",
+   "object": "Martin Skrtel Liverpool ch",
+   "desc": "מרטין שקרטל במדי ליברפול",
+   "cats": [
+    "Association football players from Slovakia in 2015",
+    "Chelsea v Liverpool, 27 January 2015",
+    "Martin Škrtel",
+    "Photographs by Chelsea Debs in January 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Martin Škrtel"
+    ]
+   ],
+   "photoKey": "martinskrtelliverpoolch",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Martin Škrtel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "MartinSkrtel-August2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MartinSkrtel-August2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/MartinSkrtel-August2017.jpg/500px-MartinSkrtel-August2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 396,
+    "original": false
+   },
+   "original": {
+    "w": 1476,
+    "h": 1170,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/MartinSkrtel-August2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Original: Sakhalinio Derivative work: FootyBystander",
+   "date": "2017-08",
+   "object": "MartinSkrtel-August2017",
+   "desc": "Martin Škrtel, soccer player of Fenerbahçe Sports Club in test match from august 2017 – cropped",
+   "cats": [
+    "Fenerbahçe - Cagliari Calcio 20170807",
+    "Martin Škrtel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Martin Škrtel"
+    ]
+   ],
+   "photoKey": "martinskrtelaugust2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Martin Škrtel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1476 x 1170: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-02T20:38:25.063Z"
+}

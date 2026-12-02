@@ -1,0 +1,340 @@
+{
+ "id": "Q187184",
+ "name": "Joe Hart",
+ "era": "stopped in 2015 or later",
+ "rank": 322,
+ "category": "Joe Hart",
+ "categoriesOnRecord": [
+  "Joe Hart"
+ ],
+ "p18": [
+  "Joe Hart 69775.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: a joining word": 8,
+  "a scene, by its name": 1,
+  "file name: its name is about a club or a place, not him": 2,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 11,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 8,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joe Hart"
+   ],
+   "files": 42,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 42,
+ "someoneElse": [
+  [
+   "Gol Suarez!! - Luis was on a weelchair 28 days before this game! - 140619-6442-jikatu (14319448420).jpg",
+   "another player's last name",
+   "suarez"
+  ],
+  [
+   "Joe Hart and Kolo Toure cropped.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joe Hart Euro 2012 vs Italy 01.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Joe Hart Euro 2012 vs Italy 02.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Joe Hart Euro 2012 vs Italy penalty 01.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Joe Hart Euro 2012 vs Italy penalty 02.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (04).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (13).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Milner, Kolo, Hart - Premier League parade 2011-12.jpg",
+   "another player's last name",
+   "milner"
+  ],
+  [
+   "Uruguay and England match at the FIFA World Cup 2014-06-19 - jikatu (14307138939).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "West Ham United Vs Manchester City (24642418901).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "West Ham United Vs Manchester City (24707717516).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Joe Hart 20120611 (1).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Joe Hart 20120611.jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "City defend.jpg",
+   "its text names another player",
+   "\"stefan savic\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Joe Hart.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Hart.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Joe_Hart.JPG/500px-Joe_Hart.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Joe_Hart.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Яковлев",
+   "date": "2012-06-11",
+   "object": "Joe Hart",
+   "desc": "Футбольный Матч Англия-Франция. Штрафная площадь Англичан.",
+   "cats": [
+    "2012 UEFA European Championship Match 7, France v England",
+    "Joe Hart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Hart"
+    ]
+   ],
+   "photoKey": "joehart",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Hart\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Joe Hart 2012.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Hart_2012.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Joe_Hart_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 435,
+    "h": 656,
+    "original": true
+   },
+   "original": {
+    "w": 435,
+    "h": 656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Joe_Hart_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2012-07-06",
+   "object": "Joe Hart 2012",
+   "desc": "Джо Харт.",
+   "cats": [
+    "2012 UEFA European Championship Match 16, Sweden v England",
+    "Joe Hart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Hart"
+    ]
+   ],
+   "photoKey": "joehart2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Hart\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "435 x 656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "JoeHart Augsburg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JoeHart_Augsburg.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/JoeHart_Augsburg.jpg/500px-JoeHart_Augsburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 634,
+    "original": false
+   },
+   "original": {
+    "w": 1345,
+    "h": 1705,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/JoeHart_Augsburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Struway",
+   "date": "2009-07-23",
+   "object": "JoeHart Augsburg",
+   "desc": "England international footballer Joe Hart , on loan from Manchester City to Birmingham City F.C. , enjoys an ice-bath after the pre-season friendly against FC Augsburg in Westendorf, Austria",
+   "cats": [
+    "Joe Hart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Hart"
+    ]
+   ],
+   "photoKey": "joehartaugsburg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Hart\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1345 x 1705: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "CSKA-MC (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSKA-MC_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/CSKA-MC_%287%29.jpg/500px-CSKA-MC_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 519,
+    "original": false
+   },
+   "original": {
+    "w": 505,
+    "h": 524,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/CSKA-MC_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2014-10-22 10:06:55",
+   "object": "CSKA-MC (7)",
+   "desc": "Joe Hart",
+   "cats": [
+    "Joe Hart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Hart"
+    ]
+   ],
+   "photoKey": "cskamc7",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Hart\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "505 x 524: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Joehart.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joehart.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Joehart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 409,
+    "h": 597,
+    "original": true
+   },
+   "original": {
+    "w": 409,
+    "h": 597,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Joehart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Hst20",
+   "date": null,
+   "object": "Joehart",
+   "desc": "Manchester City FC goalkeeper Joe Hart during a football match in October 2008.",
+   "cats": [
+    "Joe Hart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Hart"
+    ]
+   ],
+   "photoKey": "joehart",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Hart\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "409 x 597: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-02T20:32:59.044Z"
+}

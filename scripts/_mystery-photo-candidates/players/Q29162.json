@@ -1,0 +1,452 @@
+{
+ "id": "Q29162",
+ "name": "Tomáš Rosický",
+ "era": "stopped in 2015 or later",
+ "rank": 409,
+ "category": "Tomáš Rosický",
+ "categoriesOnRecord": [
+  "Tomáš Rosický"
+ ],
+ "p18": [
+  "Arsenal Vs Burnley (24618630252).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 11,
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 4,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "also in another person's category": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 12
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tomáš Rosický"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Tomáš Rosický",
+    "Tomáš Rosický in 2006"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Tomáš Rosický",
+    "Tomáš Rosický in 2007"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Tomáš Rosický",
+    "Tomáš Rosický in 2010"
+   ],
+   "files": 11,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Tomáš Rosický",
+    "Tomáš Rosický in 2012"
+   ],
+   "files": 14,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Tomáš Rosický",
+    "Tomáš Rosický in 2013"
+   ],
+   "files": 9,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Tomáš Rosický",
+    "Tomáš Rosický in 2016"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 38,
+ "someoneElse": [
+  [
+   "Alexander Hleb, Samir Nasri, Tomáš Rosický and Stephen Carr (5092245427).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Alexander Hleb, Tomáš Rosický and Stephen Carr (1) (5092860536).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Alexander Hleb, Tomáš Rosický and Stephen Carr (2) (5092857922).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Alexander Hleb, Tomáš Rosický and Stephen Carr (5092236409).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Alexander Hleb, Tomáš Rosický and Stephen Carr (5092239267).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Alexander Hleb, Tomáš Rosický and Stephen Carr (5092242241).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chamakh Scores.jpg",
+   "another player's last name",
+   "chamakh"
+  ],
+  [
+   "Roger Johnson, Tomas Rosicky and Sebastian Larsson.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Rosicky, Sagna, Vela vs West Ham.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stephen Carr and Tomas Rosicky.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tomáš Rosický, Stephen Carr and Gaël Clichy (5092897108).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Alex McLeish admires Theo Walcotts skills (7013690215).jpg",
+   "another player's whole name",
+   "alex mcleish"
+  ],
+  [
+   "Alex Oxlade-Chamberlain 1.jpg",
+   "another player's whole name",
+   "alex oxlade chamberlain"
+  ],
+  [
+   "Tomas Rosicky tracks Jose Bosingwa.jpg",
+   "another player's whole name",
+   "jose bosingwa"
+  ],
+  [
+   "Arsenal vs Fenerbahce (9611227779).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Laurent Koscielny (9614464676).jpg",
+   "another player's whole name",
+   "laurent koscielny"
+  ]
+ ],
+ "doubts": [
+  [
+   "Tomas Rosicky attacks.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"José Bosingwa\")"
+  ],
+  [
+   "Tomas Rosicky on a run (6867618646).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Alan Hutton\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tomas Rosicky 2007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomas_Rosicky_2007.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Tomas_Rosicky_2007.jpg/500px-Tomas_Rosicky_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 501,
+    "original": false
+   },
+   "original": {
+    "w": 1824,
+    "h": 1826,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Tomas_Rosicky_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2007-08-12 13:35:48",
+   "object": "Tomas Rosicky 2007",
+   "desc": "Czech football player Tomáš Rosický while playing for Arsenal F.C.",
+   "cats": [
+    "Arsenal FC v Fulham FC, 12 August 2007",
+    "Tomáš Rosický in 2007"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Tomáš Rosický",
+     "Tomáš Rosický in 2007"
+    ]
+   ],
+   "photoKey": "tomasrosicky2007",
+   "photoNumber": null,
+   "passed": [
+    "in \"Tomáš Rosický > Tomáš Rosický in 2007\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15, agreeing with its subcategory's year",
+    "1824 x 1826: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Rosicky.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rosicky.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Rosicky.jpg/500px-Rosicky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 881,
+    "original": false
+   },
+   "original": {
+    "w": 658,
+    "h": 1159,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Rosicky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Northwood09",
+   "date": "Spring 2006 date QS:P,+2006-00-00T00:00:",
+   "object": "Rosicky",
+   "desc": "Tomas Rosicky beim Training am \"Rabenloh\"",
+   "cats": [
+    "Tomáš Rosický in 2006"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Tomáš Rosický",
+     "Tomáš Rosický in 2006"
+    ]
+   ],
+   "photoKey": "rosicky",
+   "photoNumber": null,
+   "passed": [
+    "in \"Tomáš Rosický > Tomáš Rosický in 2006\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15, agreeing with its subcategory's year",
+    "658 x 1159: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Tomáš Rosickýs corner 3 (8482536441).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom%C3%A1%C5%A1_Rosick%C3%BDs_corner_3_(8482536441).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Tom%C3%A1%C5%A1_Rosick%C3%BDs_corner_3_%288482536441%29.jpg/500px-Tom%C3%A1%C5%A1_Rosick%C3%BDs_corner_3_%288482536441%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1298,
+    "h": 1947,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Tom%C3%A1%C5%A1_Rosick%C3%BDs_corner_3_%288482536441%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2013-02-16 15:17",
+   "object": "Tomáš Rosickýs corner 3 (8482536441)",
+   "desc": "Tomáš Rosický's corner 3",
+   "cats": [
+    "Arsenal v Blackburn Rovers, 16 February 2013",
+    "Tomáš Rosický in 2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Tomáš Rosický",
+     "Tomáš Rosický in 2013"
+    ]
+   ],
+   "photoKey": "tomasrosickyscorner38482536441",
+   "photoNumber": "8482536441",
+   "passed": [
+    "in \"Tomáš Rosický > Tomáš Rosický in 2013\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "1298 x 1947: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Tomáš Rosickýs corner 1 (8482534597).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom%C3%A1%C5%A1_Rosick%C3%BDs_corner_1_(8482534597).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Tom%C3%A1%C5%A1_Rosick%C3%BDs_corner_1_%288482534597%29.jpg/500px-Tom%C3%A1%C5%A1_Rosick%C3%BDs_corner_1_%288482534597%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2655,
+    "h": 1770,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Tom%C3%A1%C5%A1_Rosick%C3%BDs_corner_1_%288482534597%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2013-02-16 15:13",
+   "object": "Tomáš Rosickýs corner 1 (8482534597)",
+   "desc": "Tomáš Rosický's corner 1",
+   "cats": [
+    "Arsenal v Blackburn Rovers, 16 February 2013",
+    "Tomáš Rosický in 2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Tomáš Rosický",
+     "Tomáš Rosický in 2013"
+    ]
+   ],
+   "photoKey": "tomasrosickyscorner18482534597",
+   "photoNumber": "8482534597",
+   "passed": [
+    "in \"Tomáš Rosický > Tomáš Rosický in 2013\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "2655 x 1770: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Tomáš Rosický on the wing (8483624346).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom%C3%A1%C5%A1_Rosick%C3%BD_on_the_wing_(8483624346).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Tom%C3%A1%C5%A1_Rosick%C3%BD_on_the_wing_%288483624346%29.jpg/500px-Tom%C3%A1%C5%A1_Rosick%C3%BD_on_the_wing_%288483624346%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3691,
+    "h": 2459,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Tom%C3%A1%C5%A1_Rosick%C3%BD_on_the_wing_%288483624346%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2013-02-16 15:07",
+   "object": "Tomáš Rosický on the wing (8483624346)",
+   "desc": "Tomáš Rosický on the wing",
+   "cats": [
+    "Arsenal v Blackburn Rovers, 16 February 2013",
+    "Tomáš Rosický in 2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Tomáš Rosický",
+     "Tomáš Rosický in 2013"
+    ]
+   ],
+   "photoKey": "tomasrosickyonthewing8483624346",
+   "photoNumber": "8483624346",
+   "passed": [
+    "in \"Tomáš Rosický > Tomáš Rosický in 2013\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "3691 x 2459: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Tomáš Rosickýs corner 1 (8483628016).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom%C3%A1%C5%A1_Rosick%C3%BDs_corner_1_(8483628016).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Tom%C3%A1%C5%A1_Rosick%C3%BDs_corner_1_%288483628016%29.jpg/500px-Tom%C3%A1%C5%A1_Rosick%C3%BDs_corner_1_%288483628016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2940,
+    "h": 1960,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Tom%C3%A1%C5%A1_Rosick%C3%BDs_corner_1_%288483628016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2013-02-16 15:13",
+   "object": "Tomáš Rosickýs corner 1 (8483628016)",
+   "desc": "Tomáš Rosický's corner 1",
+   "cats": [
+    "Arsenal v Blackburn Rovers, 16 February 2013",
+    "Tomáš Rosický in 2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Tomáš Rosický",
+     "Tomáš Rosický in 2013"
+    ]
+   ],
+   "photoKey": "tomasrosickyscorner18483628016",
+   "photoNumber": "8483628016",
+   "passed": [
+    "in \"Tomáš Rosický > Tomáš Rosický in 2013\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "2940 x 1960: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-02T20:34:36.995Z"
+}

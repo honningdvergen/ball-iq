@@ -1,0 +1,412 @@
+{
+ "id": "Q247965",
+ "name": "Mark Milligan",
+ "era": "stopped in 2015 or later",
+ "rank": 556,
+ "category": "Mark Milligan",
+ "categoriesOnRecord": [
+  "Mark Milligan"
+ ],
+ "p18": [
+  "20180601 FIFA Friendly Match Czech Republic vs. Australia Mark Milligan 850 0206.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: a joining word": 3,
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mark Milligan"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "20180601 FIFA Friendly Match Czech Republic vs. Australia Team Australien 850 0291.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Mark Milligan and Andy Harper behind AFC Asian Cup.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mark Milligan and Andy Harper.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mark Milligan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Milligan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mark_Milligan.jpg/500px-Mark_Milligan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 821,
+    "original": false
+   },
+   "original": {
+    "w": 731,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Mark_Milligan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "2012-09-17 15:50:27",
+   "object": "Mark Milligan",
+   "desc": "Mark Milligan playing in a pre-season game between the Central Coast Mariners and Melbourne Victory on 16/09/2012.",
+   "cats": [
+    "2012–13 A-League",
+    "Mark Milligan",
+    "Number 5 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark Milligan"
+    ]
+   ],
+   "photoKey": "markmilligan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark Milligan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "731 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Mark Milligan Training.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Milligan_Training.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Mark_Milligan_Training.JPG/500px-Mark_Milligan_Training.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 884,
+    "original": false
+   },
+   "original": {
+    "w": 1316,
+    "h": 2328,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Mark_Milligan_Training.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Olidaman",
+   "date": "2013-09-24 10:38:39",
+   "object": "Mark Milligan Training",
+   "desc": "Mark Milligan training for Melbourne Victory at Gosches Paddock.",
+   "cats": [
+    "Mark Milligan",
+    "Number 5 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark Milligan"
+    ]
+   ],
+   "photoKey": "markmilligantraining",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark Milligan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1316 x 2328: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Mark Milligan Training (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Milligan_Training_(cropped).JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Mark_Milligan_Training_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 486,
+    "h": 873,
+    "original": true
+   },
+   "original": {
+    "w": 486,
+    "h": 873,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Mark_Milligan_Training_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Olidaman",
+   "date": "2013-09-24 10:38:39",
+   "object": "Mark Milligan Training (cropped)",
+   "desc": "Mark Milligan training for Melbourne Victory at Gosches Paddock.",
+   "cats": [
+    "Mark Milligan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark Milligan"
+    ]
+   ],
+   "photoKey": "markmilligantraining",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark Milligan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "486 x 873: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Mark Milligan 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Milligan_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Mark_Milligan_01.jpg/500px-Mark_Milligan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3072,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Mark_Milligan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SuperJew",
+   "date": "2014-12-08 12:27:12",
+   "object": "Mark Milligan 01",
+   "desc": "Mark Milligan during the 2015 AFC Asian Cup tour at Federation Square , Melbourne .",
+   "cats": [
+    "AFC Asian Cup 2015",
+    "Events on Federation Square",
+    "Mark Milligan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark Milligan"
+    ]
+   ],
+   "photoKey": "markmilligan01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark Milligan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3072 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Mark Milligan 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Milligan_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Mark_Milligan_02.jpg/500px-Mark_Milligan_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4288,
+    "h": 3216,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Mark_Milligan_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SuperJew",
+   "date": "2014-12-08 12:28:23",
+   "object": "Mark Milligan 02",
+   "desc": "Mark Milligan during the 2015 AFC Asian Cup tour at Federation Square , Melbourne .",
+   "cats": [
+    "AFC Asian Cup 2015",
+    "Events on Federation Square",
+    "Mark Milligan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark Milligan"
+    ]
+   ],
+   "photoKey": "markmilligan02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark Milligan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4288 x 3216: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Mark Milligan 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Milligan_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Mark_Milligan_03.jpg/500px-Mark_Milligan_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4288,
+    "h": 3216,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Mark_Milligan_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SuperJew",
+   "date": "2014-12-08 12:30:13",
+   "object": "Mark Milligan 03",
+   "desc": "Mark Milligan during the 2015 AFC Asian Cup tour at Federation Square , Melbourne .",
+   "cats": [
+    "AFC Asian Cup 2015",
+    "Events on Federation Square",
+    "Mark Milligan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark Milligan"
+    ]
+   ],
+   "photoKey": "markmilligan03",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark Milligan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4288 x 3216: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Mark Milligan 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Milligan_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Mark_Milligan_04.jpg/500px-Mark_Milligan_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4288,
+    "h": 3216,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Mark_Milligan_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SuperJew",
+   "date": "2014-12-08 12:31:55",
+   "object": "Mark Milligan 04",
+   "desc": "Mark Milligan during the 2015 AFC Asian Cup tour at Federation Square , Melbourne .",
+   "cats": [
+    "AFC Asian Cup 2015",
+    "Events on Federation Square",
+    "Mark Milligan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark Milligan"
+    ]
+   ],
+   "photoKey": "markmilligan04",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark Milligan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4288 x 3216: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Mark Milligan 05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Milligan_05.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Mark_Milligan_05.jpg/500px-Mark_Milligan_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4288,
+    "h": 3216,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Mark_Milligan_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SuperJew",
+   "date": "2014-12-08 12:33:34",
+   "object": "Mark Milligan 05",
+   "desc": "Mark Milligan during the 2015 AFC Asian Cup tour at Federation Square , Melbourne .",
+   "cats": [
+    "AFC Asian Cup 2015",
+    "Events on Federation Square",
+    "Mark Milligan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark Milligan"
+    ]
+   ],
+   "photoKey": "markmilligan05",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark Milligan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4288 x 3216: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-02T20:36:52.802Z"
+}

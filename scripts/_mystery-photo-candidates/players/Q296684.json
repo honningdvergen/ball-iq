@@ -1,0 +1,694 @@
+{
+ "id": "Q296684",
+ "name": "Ezequiel Garay",
+ "era": "stopped in 2015 or later",
+ "rank": 611,
+ "category": "Ezequiel Garay",
+ "categoriesOnRecord": [
+  "Ezequiel Garay"
+ ],
+ "p18": [
+  "Zenit-KS (7).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 6,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ezequiel Garay"
+   ],
+   "files": 32,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (12).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 12.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 17.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Argentina substitute bench – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Ezequiel Garay (L), Granit Xhaka (R) - Switzerland vs. Argentina, 29th February 2012 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Ezequiel Garay (L), Granit Xhaka (R) - Switzerland vs. Argentina, 29th February 2012.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Lionel Messi celebrating after scoring a goal against Iran at the 2014 FIFA World Cup.jpg",
+   "another player's whole name",
+   "lionel messi"
+  ],
+  [
+   "Paseo de los Olímpicos Rosario 2019 111.jpg",
+   "another player's last name",
+   "rosario"
+  ]
+ ],
+ "doubts": [
+  [
+   "Ezequiel Garay on Benfica.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Axel Witsel\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ezequiel Garay Benfica.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ezequiel_Garay_Benfica.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Ezequiel_Garay_Benfica.jpg/500px-Ezequiel_Garay_Benfica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 741,
+    "original": false
+   },
+   "original": {
+    "w": 945,
+    "h": 1401,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Ezequiel_Garay_Benfica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Alface",
+   "date": "2011-12-16",
+   "object": "Ezequiel Garay Benfica",
+   "desc": "Ezequiel Garay",
+   "cats": [
+    "Ezequiel Garay",
+    "SL Benfica vs Rio Ave FC, 16 December, 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezequiel Garay"
+    ]
+   ],
+   "photoKey": "ezequielgaraybenfica",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezequiel Garay\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "945 x 1401: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "ZenitSPB2015 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ZenitSPB2015_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/ZenitSPB2015_%283%29.jpg/500px-ZenitSPB2015_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 692,
+    "original": false
+   },
+   "original": {
+    "w": 733,
+    "h": 1014,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/ZenitSPB2015_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Михаил Разуваев",
+   "date": "2015-08-20 13:12:34",
+   "object": "ZenitSPB2015 (3)",
+   "desc": "Ezequiel Garay",
+   "cats": [
+    "Ezequiel Garay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezequiel Garay"
+    ]
+   ],
+   "photoKey": "zenitspb20153",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezequiel Garay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "733 x 1014: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ezequiel Garay.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ezequiel_Garay.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ezequiel_Garay.jpg/500px-Ezequiel_Garay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 668,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Ezequiel_Garay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jan S0L0",
+   "date": "2011-02-06 20:44",
+   "object": "Ezequiel Garay",
+   "desc": "Real Madrid 4 - Real Sociedad 1 6 de febrero de 2011 La Liga",
+   "cats": [
+    "Ezequiel Garay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezequiel Garay"
+    ]
+   ],
+   "photoKey": "ezequielgaray",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezequiel Garay\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1000 x 668: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Zenit-Mordov2015 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Mordov2015_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Zenit-Mordov2015_%288%29.jpg/500px-Zenit-Mordov2015_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 686,
+    "original": false
+   },
+   "original": {
+    "w": 802,
+    "h": 1100,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Zenit-Mordov2015_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-10-31 17:29:24",
+   "object": "Zenit-Mordov2015 (8)",
+   "desc": "Ezequiel Garay",
+   "cats": [
+    "Ezequiel Garay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezequiel Garay"
+    ]
+   ],
+   "photoKey": "zenitmordov20158",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezequiel Garay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "802 x 1100: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Zen-Brondb (12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-Brondb_(12).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Zen-Brondb_%2812%29.jpg/500px-Zen-Brondb_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 782,
+    "h": 1100,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Zen-Brondb_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2016-02-01 23:23:23",
+   "object": "Zen-Brondb (12)",
+   "desc": "Ezequiel Garay",
+   "cats": [
+    "Ezequiel Garay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezequiel Garay"
+    ]
+   ],
+   "photoKey": "zenbrondb12",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezequiel Garay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "782 x 1100: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Z-L2016 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Z-L2016_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Z-L2016_%285%29.jpg/500px-Z-L2016_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 655,
+    "original": false
+   },
+   "original": {
+    "w": 802,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Z-L2016_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2016-07-30 18:56:35",
+   "object": "Z-L2016 (5)",
+   "desc": "Ezequiel Garay",
+   "cats": [
+    "Ezequiel Garay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezequiel Garay"
+    ]
+   ],
+   "photoKey": "zl20165",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezequiel Garay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "802 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Zen-SporLis (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-SporLis_(9).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Zen-SporLis_%289%29.jpg/500px-Zen-SporLis_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 697,
+    "original": false
+   },
+   "original": {
+    "w": 753,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Zen-SporLis_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2016-07-16 20:01:16",
+   "object": "Zen-SporLis (9)",
+   "desc": "Ezequiel Garay",
+   "cats": [
+    "Ezequiel Garay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezequiel Garay"
+    ]
+   ],
+   "photoKey": "zensporlis9",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezequiel Garay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "753 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Zenit-Dinamo2015 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Dinamo2015_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Zenit-Dinamo2015_%285%29.jpg/500px-Zenit-Dinamo2015_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 670,
+    "original": false
+   },
+   "original": {
+    "w": 748,
+    "h": 1003,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Zenit-Dinamo2015_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-07-19 14:46:44",
+   "object": "Zenit-Dinamo2015 (5)",
+   "desc": "Ezequiel Garay",
+   "cats": [
+    "Ezequiel Garay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezequiel Garay"
+    ]
+   ],
+   "photoKey": "zenitdinamo20155",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezequiel Garay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "748 x 1003: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Zenit-Benfica2012 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Benfica2012_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Zenit-Benfica2012_%283%29.jpg/500px-Zenit-Benfica2012_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 729,
+    "original": false
+   },
+   "original": {
+    "w": 691,
+    "h": 1007,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Zenit-Benfica2012_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2012-02-15 22:34:18",
+   "object": "Zenit-Benfica2012 (3)",
+   "desc": "Ezequiel Garay",
+   "cats": [
+    "Ezequiel Garay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezequiel Garay"
+    ]
+   ],
+   "photoKey": "zenitbenfica20123",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezequiel Garay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "691 x 1007: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Spar-Zen (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spar-Zen_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Spar-Zen_%282%29.jpg/500px-Spar-Zen_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 747,
+    "original": false
+   },
+   "original": {
+    "w": 664,
+    "h": 992,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Spar-Zen_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-05-02 13:35:04",
+   "object": "Spar-Zen (2)",
+   "desc": "Ezequiel Garay",
+   "cats": [
+    "Ezequiel Garay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezequiel Garay"
+    ]
+   ],
+   "photoKey": "sparzen2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezequiel Garay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "664 x 992: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Gent-Zenit (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gent-Zenit_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Gent-Zenit_%281%29.jpg/500px-Gent-Zenit_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 892,
+    "original": false
+   },
+   "original": {
+    "w": 595,
+    "h": 1062,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Gent-Zenit_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-12-09 22:51:59",
+   "object": "Gent-Zenit (1)",
+   "desc": "Ezequiel Garay",
+   "cats": [
+    "AA Gent - Zenit St.Petersburg, 9 Dec 2015",
+    "Ezequiel Garay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezequiel Garay"
+    ]
+   ],
+   "photoKey": "gentzenit1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezequiel Garay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "595 x 1062: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Zenit-Monako (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Monako_(8).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Zenit-Monako_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 415,
+    "h": 780,
+    "original": true
+   },
+   "original": {
+    "w": 415,
+    "h": 780,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Zenit-Monako_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2014-10-02 23:21:48",
+   "object": "Zenit-Monako (8)",
+   "desc": "Ezequiel Garay",
+   "cats": [
+    "Ezequiel Garay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezequiel Garay"
+    ]
+   ],
+   "photoKey": "zenitmonako8",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezequiel Garay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "415 x 780: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Rostov-Zenit (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rostov-Zenit_(7).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Rostov-Zenit_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 445,
+    "h": 568,
+    "original": true
+   },
+   "original": {
+    "w": 445,
+    "h": 568,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Rostov-Zenit_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2014-09-27 15:59:23",
+   "object": "Rostov-Zenit (7)",
+   "desc": "Ezequiel Garay",
+   "cats": [
+    "Ezequiel Garay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezequiel Garay"
+    ]
+   ],
+   "photoKey": "rostovzenit7",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezequiel Garay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "445 x 568: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "AEL Zenit (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AEL_Zenit_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/AEL_Zenit_%281%29.jpg/500px-AEL_Zenit_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 343,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 480,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/AEL_Zenit_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2014-08-15 23:13:34",
+   "object": "AEL Zenit (1)",
+   "desc": "Ezequiel Garay 2014",
+   "cats": [
+    "Ezequiel Garay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezequiel Garay"
+    ]
+   ],
+   "photoKey": "aelzenit1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezequiel Garay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "700 x 480: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 14,
+ "at": "2026-12-02T20:37:50.898Z"
+}

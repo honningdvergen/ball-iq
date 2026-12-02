@@ -1,0 +1,272 @@
+{
+ "id": "Q379805",
+ "name": "Mattia De Sciglio",
+ "era": "stopped in 2015 or later",
+ "rank": 682,
+ "category": "Mattia De Sciglio",
+ "categoriesOnRecord": [
+  "Mattia De Sciglio"
+ ],
+ "p18": [
+  "20150616 - Portugal - Italie - Genève - Mattia De Sciglio 1.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: a joining word": 7,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 2,
+  "his whole name is not in its name or description": 8,
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mattia De Sciglio"
+   ],
+   "files": 28,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "someoneElse": [
+  [
+   "20150616 - Portugal - Italie - Genève - Mattia De Sciglio et Danilo Pereira.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "20150616 - Portugal - Italie - Genève - Mattia De Sciglio, Andrea Ranocchia et Eder.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 37 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 37.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 38.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 53.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Icc-28 43156863514 o (50121473076) (Marco Asensio).jpg",
+   "another player's whole name",
+   "marco asensio"
+  ],
+  [
+   "Milan-Juventus 2018-2019 Juve players warming up.jpg",
+   "another player's last name",
+   "juve"
+  ],
+  [
+   "Vinicius Jr 2018.jpg",
+   "another player's last name",
+   "vinicius"
+  ],
+  [
+   "Yepes and De Sciglio, August 2012.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mattia De Sciglio, Milan 2012 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mattia_De_Sciglio,_Milan_2012_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Mattia_De_Sciglio%2C_Milan_2012_%28cropped%29.jpg/500px-Mattia_De_Sciglio%2C_Milan_2012_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 657,
+    "original": false
+   },
+   "original": {
+    "w": 2016,
+    "h": 2650,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Mattia_De_Sciglio%2C_Milan_2012_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "goatling",
+   "date": "2012-08-08 20:11:48",
+   "object": "Mattia De Sciglio, Milan 2012 (cropped)",
+   "desc": "Mattia De Sciglio stretching before he enters the field against Real Madrid in August 2012.",
+   "cats": [
+    "Fly Emirates",
+    "Mattia De Sciglio",
+    "Real Madrid C.F. vs A.C. Milan, August 8, 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mattia De Sciglio"
+    ]
+   ],
+   "photoKey": "mattiadescigliomilan2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mattia De Sciglio\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2016 x 2650: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Mattia De Sciglio, Milan 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mattia_De_Sciglio,_Milan_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Mattia_De_Sciglio%2C_Milan_2012.jpg/500px-Mattia_De_Sciglio%2C_Milan_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 386,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Mattia_De_Sciglio%2C_Milan_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "goatling",
+   "date": "2012-08-08 20:11:48",
+   "object": "Mattia De Sciglio, Milan 2012",
+   "desc": "Mattia De Sciglio stretching before he enters the field against Real Madrid in August 2012.",
+   "cats": [
+    "Fly Emirates",
+    "Mattia De Sciglio",
+    "People stretching",
+    "Real Madrid C.F. vs A.C. Milan, August 8, 2012",
+    "Sports warm-ups"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mattia De Sciglio"
+    ]
+   ],
+   "photoKey": "mattiadescigliomilan2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mattia De Sciglio\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3888 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Mattia De Sciglio – A.C. Milan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mattia_De_Sciglio_%E2%80%93_A.C._Milan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Mattia_De_Sciglio_%E2%80%93_A.C._Milan.jpg/500px-Mattia_De_Sciglio_%E2%80%93_A.C._Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1159,
+    "original": false
+   },
+   "original": {
+    "w": 616,
+    "h": 1428,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Mattia_De_Sciglio_%E2%80%93_A.C._Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "goatling",
+   "date": "20 October 2012 (original upload date)",
+   "object": "Mattia De Sciglio – A.C. Milan",
+   "desc": "Mattia De Sciglio of A.C. Milan .",
+   "cats": [
+    "Mattia De Sciglio",
+    "Real Madrid C.F. vs A.C. Milan, August 8, 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mattia De Sciglio"
+    ]
+   ],
+   "photoKey": "mattiadesciglioacmilan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mattia De Sciglio\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "616 x 1428: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "20150616 - Portugal - Italie - Genève - Mattia De Sciglio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Mattia_De_Sciglio.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Mattia_De_Sciglio.jpg/500px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Mattia_De_Sciglio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 692,
+    "original": false
+   },
+   "original": {
+    "w": 580,
+    "h": 803,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Mattia_De_Sciglio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-06-16 19:22:50",
+   "object": "20150616 - Portugal - Italie - Genève - Mattia De Sciglio",
+   "desc": "20150616 - Portugal - Italie - Genève - Mattia De Sciglio",
+   "cats": [
+    "Friendly association football match Italy vs Portugal (2015)",
+    "Mattia De Sciglio"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mattia De Sciglio"
+    ]
+   ],
+   "photoKey": "20150616portugalitaliegenevemattiadesciglio",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mattia De Sciglio\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "580 x 803: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T20:39:00.900Z"
+}

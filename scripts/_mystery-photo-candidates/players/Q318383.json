@@ -1,0 +1,221 @@
+{
+ "id": "Q318383",
+ "name": "Bryan Ruiz",
+ "era": "stopped in 2015 or later",
+ "rank": 673,
+ "category": "Bryan Ruiz",
+ "categoriesOnRecord": [
+  "Bryan Ruiz"
+ ],
+ "p18": [
+  "Bryan Ruiz González 2015.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: a joining word": 3,
+  "its text names another player": 1,
+  "also in another person's category": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Bryan Ruiz"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Bryan Ruiz González 2015 (full).jpg",
+   "another player's last name",
+   "gonzalez"
+  ],
+  [
+   "Bryan Ruiz González 2018 Bra-Cos (14).jpg",
+   "another player's last name",
+   "gonzalez"
+  ],
+  [
+   "Bryan Ruiz González 2018, Bra-Cos (11).jpg",
+   "another player's last name",
+   "gonzalez"
+  ],
+  [
+   "Bryan Ruiz vs Reading 2013.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Clint Dempsey and Bryan Ruiz Fulham v Norwich, March 2012.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Costa Rica vs. Holanda, 05 de julio - Mundial de Brasil 2014 06.JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Bryan Ruiz Fulham.jpg",
+   "its text names another player",
+   "\"clint dempsey\""
+  ],
+  [
+   "Bryan Ruiz, Fulham FC (15389971648).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Alexander Tettey\")"
+  ],
+  [
+   "CRI ENG 24 06 2014 9589.JPG",
+   "description: another player's last name",
+   "costa"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "BryanRuiz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BryanRuiz.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/BryanRuiz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 408,
+    "h": 488,
+    "original": true
+   },
+   "original": {
+    "w": 408,
+    "h": 488,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/BryanRuiz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fakwes",
+   "date": "2010-07-18",
+   "object": "BryanRuiz",
+   "desc": "FC Twente player Bryan Ruiz",
+   "cats": [
+    "Bryan Ruiz"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bryan Ruiz"
+    ]
+   ],
+   "photoKey": "bryanruiz",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bryan Ruiz\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "408 x 488: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Bryan Ruiz, Fulham FC (15389311409).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bryan_Ruiz,_Fulham_FC_(15389311409).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bryan_Ruiz%2C_Fulham_FC_%2815389311409%29.jpg/500px-Bryan_Ruiz%2C_Fulham_FC_%2815389311409%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 361,
+    "original": false
+   },
+   "original": {
+    "w": 3108,
+    "h": 2246,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Bryan_Ruiz%2C_Fulham_FC_%2815389311409%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick from Bristol, UK",
+   "date": "2014-10-18 03:10",
+   "object": "Bryan Ruiz, Fulham FC (15389311409)",
+   "desc": "Bryan Ruiz, Fulham FC",
+   "cats": [
+    "Bryan Ruiz",
+    "Elsad Zverotić",
+    "Fulham FC v Norwich City FC, 18 October 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bryan Ruiz"
+    ]
+   ],
+   "photoKey": "bryanruizfulhamfc15389311409",
+   "photoNumber": "15389311409",
+   "passed": [
+    "in his own category \"Bryan Ruiz\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3108 x 2246: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Bryan-Ruiz-Gonzales.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bryan-Ruiz-Gonzales.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Bryan-Ruiz-Gonzales.jpg/500px-Bryan-Ruiz-Gonzales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Bryan-Ruiz-Gonzales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Bryan-Ruiz-Gonzales",
+   "desc": "Bryan Ruiz",
+   "cats": [
+    "Bryan Ruiz"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bryan Ruiz"
+    ]
+   ],
+   "photoKey": "bryanruizgonzales",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bryan Ruiz\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-02T20:38:44.821Z"
+}

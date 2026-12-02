@@ -1,0 +1,118 @@
+{
+ "id": "Q167281",
+ "name": "Antonio Di Natale",
+ "era": "stopped in 2015 or later",
+ "rank": 393,
+ "category": "Antonio Di Natale",
+ "categoriesOnRecord": [
+  "Antonio Di Natale"
+ ],
+ "p18": [
+  "Antonio di natale.JPG"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: a joining word": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Antonio Di Natale"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Arsenal vs Udinese.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Di Natale vs Casillas.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Di Natale, Torres and Balotelli Euro 2012 final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Italy vs Belgium - Antonio Di Natale.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Sergio Ramos and Antonio Di Natale Euro 2012 final 01.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergio Ramos and Antonio Di Natale Euro 2012 final 02.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain vs Italy (7382107326).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Dinatale v Arsenal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinatale_v_Arsenal.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Dinatale_v_Arsenal.jpg/500px-Dinatale_v_Arsenal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 803,
+    "h": 1204,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Dinatale_v_Arsenal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker",
+   "date": "2011-08-16 20:03:46",
+   "object": "Dinatale v Arsenal",
+   "desc": "London (England), Emirates Stadium, August 16, 2011. Arsenal F.C. v Udinese Calcio 1-0, 2011–12 UEFA Champions League play-off, 1st leg: Udinese's captain Antonio Di Natale.",
+   "cats": [
+    "Antonio Di Natale",
+    "Arsenal FC v Udinese, 16 August 2011",
+    "Number 10 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonio Di Natale"
+    ]
+   ],
+   "photoKey": "dinatalevarsenal",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonio Di Natale\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "803 x 1204: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:34:08.789Z"
+}

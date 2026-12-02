@@ -1,0 +1,359 @@
+{
+ "id": "Q168029",
+ "name": "Roman Pavlyuchenko",
+ "era": "stopped in 2015 or later",
+ "rank": 455,
+ "category": "Roman Pavlyuchenko",
+ "categoriesOnRecord": [
+  "Roman Pavlyuchenko"
+ ],
+ "p18": [
+  "Roman Pavlyuchenko 2017.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's last name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Roman Pavlyuchenko"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Kaboul and Gallas 2010.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Pavlyuchenko Livermore Brighton v Spurs Amex Opening 30711.jpg",
+   "another player's last name",
+   "livermore"
+  ],
+  [
+   "Tottenham Hotspur and Alex Smith.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "KL-2018 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:KL-2018_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/KL-2018_%288%29.jpg/500px-KL-2018_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 512,
+    "original": false
+   },
+   "original": {
+    "w": 611,
+    "h": 626,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/KL-2018_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-02-04 10:33:13",
+   "object": "KL-2018 (8)",
+   "desc": "Roman Pavlyuchenko",
+   "cats": [
+    "Roman Pavlyuchenko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roman Pavlyuchenko"
+    ]
+   ],
+   "photoKey": "kl20188",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roman Pavlyuchenko\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "611 x 626: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Roman Pavlyuchenko 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_Pavlyuchenko_2012.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Roman_Pavlyuchenko_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 420,
+    "h": 741,
+    "original": true
+   },
+   "original": {
+    "w": 420,
+    "h": 741,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Roman_Pavlyuchenko_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Рыбакова Елена",
+   "date": "2012-03-03",
+   "object": "Roman Pavlyuchenko 2012",
+   "desc": "Roman Pavlyuchenko playing for FC Lokomotiv Moscow in 2012.",
+   "cats": [
+    "Roman Pavlyuchenko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roman Pavlyuchenko"
+    ]
+   ],
+   "photoKey": "romanpavlyuchenko2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roman Pavlyuchenko\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "420 x 741: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Loco 24.07.14 8.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco_24.07.14_8.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Loco_24.07.14_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 415,
+    "h": 495,
+    "original": true
+   },
+   "original": {
+    "w": 415,
+    "h": 495,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Loco_24.07.14_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2014-07-28 22:31:19",
+   "object": "Loco 24.07.14 8",
+   "desc": "Roman Pavlyuchenko 14",
+   "cats": [
+    "Roman Pavlyuchenko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roman Pavlyuchenko"
+    ]
+   ],
+   "photoKey": "loco2407148",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roman Pavlyuchenko\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "415 x 495: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Pav-in-Tot.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Pav-in-Tot.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Pav-in-Tot.JPG/500px-Pav-in-Tot.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 589,
+    "original": false
+   },
+   "original": {
+    "w": 1620,
+    "h": 1908,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Pav-in-Tot.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Pavlyuchenko_Livermore_Brighton_v_Spurs_Amex_Opening_30711.jpg : James Boyes derivative work: Sidik iz PTU ( talk )",
+   "date": "30 July 2011",
+   "object": "Pav-in-Tot",
+   "desc": "Roman Pavlyuchenko as a player of Tottenham Hotspur",
+   "cats": [
+    "Brighton & Hove Albion FC v Tottenham Hotspur FC, 30 July 2011",
+    "Roman Pavlyuchenko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roman Pavlyuchenko"
+    ]
+   ],
+   "photoKey": "pavintot",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roman Pavlyuchenko\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1620 x 1908: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "CSKA-Loco (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSKA-Loco_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/CSKA-Loco_%282%29.jpg/500px-CSKA-Loco_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 499,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/CSKA-Loco_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2014-09-27 16:17:21",
+   "object": "CSKA-Loco (2)",
+   "desc": "Roman Pavlyuchenko",
+   "cats": [
+    "Roman Pavlyuchenko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roman Pavlyuchenko"
+    ]
+   ],
+   "photoKey": "cskaloco2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roman Pavlyuchenko\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "534 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Loco-Zenit (12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-Zenit_(12).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Loco-Zenit_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 460,
+    "h": 558,
+    "original": true
+   },
+   "original": {
+    "w": 460,
+    "h": 558,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Loco-Zenit_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2014-09-03 19:09:41",
+   "object": "Loco-Zenit (12)",
+   "desc": "Roman Pavlyuchenko",
+   "cats": [
+    "Roman Pavlyuchenko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roman Pavlyuchenko"
+    ]
+   ],
+   "photoKey": "locozenit12",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roman Pavlyuchenko\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "460 x 558: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Roman Pavlyuchenko Brighton v Spurs Amex Opening 30711.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_Pavlyuchenko_Brighton_v_Spurs_Amex_Opening_30711.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Roman_Pavlyuchenko_Brighton_v_Spurs_Amex_Opening_30711.jpg/500px-Roman_Pavlyuchenko_Brighton_v_Spurs_Amex_Opening_30711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Roman_Pavlyuchenko_Brighton_v_Spurs_Amex_Opening_30711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes",
+   "date": "2011-07-30 16:55:14",
+   "object": "Roman Pavlyuchenko Brighton v Spurs Amex Opening 30711",
+   "desc": "Roman Pavlyuchenko of Tottenham Hotspur",
+   "cats": [
+    "Brighton & Hove Albion FC v Tottenham Hotspur FC, 30 July 2011",
+    "Roman Pavlyuchenko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roman Pavlyuchenko"
+    ]
+   ],
+   "photoKey": "romanpavlyuchenkobrightonvspursamexopening30711",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roman Pavlyuchenko\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-02T20:36:03.096Z"
+}

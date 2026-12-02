@@ -1,0 +1,1632 @@
+{
+ "id": "Q202237",
+ "name": "Landon Donovan",
+ "era": "stopped in 2015 or later",
+ "rank": 504,
+ "category": "Landon Donovan",
+ "categoriesOnRecord": [
+  "Landon Donovan"
+ ],
+ "p18": [
+  "WikiLando (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "file name: a joining word": 14,
+  "art, by its name": 1,
+  "not a picture": 13,
+  "a scene, by its name": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 1,
+  "a relative": 1,
+  "his whole name is not in its name or description": 12,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Landon Donovan"
+   ],
+   "files": 33,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Landon Donovan",
+    "Landon Donovan in 2010"
+   ],
+   "files": 34,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Landon Donovan",
+    "Landon Donovan in 2014"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 84,
+ "someoneElse": [
+  [
+   "Landon Donavan at White House as part of 2012 MLS Cup winning Los Angeles Galaxy team in 2013.jpg",
+   "another player's last name",
+   "white"
+  ],
+  [
+   "Obama with soccer ball, 2012 MLS Cup winning Los Angeles Galaxy team in 2013.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Beckham warm up.jpg",
+   "another player's last name",
+   "beckham"
+  ],
+  [
+   "Landon Donovan vs Jamaica.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "NC Courage vs SD Wave (Oct 2024) 014.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "NC Courage vs SD Wave (Oct 2024) 045.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Sounders vs Galaxy 2011 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Sounders vs Galaxy 2011.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Goodson Donovan South Africa 2010.jpg",
+   "another player's last name",
+   "goodson"
+  ],
+  [
+   "Landon Donovan - USA vs Algeria.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Landon Donovan and Brad Guzan.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Landon Donovan Everton vs Arsenal 2010.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Landon Donovan vs Algeria.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Landon donovan warming up MLS All-Stars vs MUFC.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Landon Donovan argues with referee's assistant.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Landon Donovan header vs Seattle Sounders 1.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Landon Donovan header vs Seattle Sounders 2.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Landon Donovan throw shirt (cropped).jpg",
+   "description: another player's last name",
+   "carson"
+  ],
+  [
+   "Landon Donovan throw shirt.jpg",
+   "description: another player's last name",
+   "carson"
+  ],
+  [
+   "2004 MLS ALl Star Game.jpg",
+   "a relative",
+   "\"brother\""
+  ],
+  [
+   "LandonDonovan1.jpg",
+   "its text names another player",
+   "\"carlos bocanegra\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Landon Donovan shirtless (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_shirtless_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Landon_Donovan_shirtless_%28cropped%29.jpg/500px-Landon_Donovan_shirtless_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 437,
+    "original": false
+   },
+   "original": {
+    "w": 2636,
+    "h": 2303,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Landon_Donovan_shirtless_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Linny Heng",
+   "date": "2009-05-02 21:34:05",
+   "object": "Landon Donovan shirtless (cropped)",
+   "desc": "Landon Donovan after a match",
+   "cats": [
+    "Association football players in 2009",
+    "Front views of topless men",
+    "Landon Donovan",
+    "Male humans walking",
+    "Male sixpacks",
+    "Men facing left and looking right",
+    "Men wearing white shorts",
+    "Sportspeople from the United States in 2009",
+    "Topless male association football players",
+    "Topless men in the United States",
+    "Topless men wearing shorts",
+    "White male clothing"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Landon Donovan"
+    ]
+   ],
+   "photoKey": "landondonovanshirtless",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Landon Donovan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2636 x 2303: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "LandonDonovan 20060410 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LandonDonovan_20060410_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/LandonDonovan_20060410_%28cropped%29.jpg/500px-LandonDonovan_20060410_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 483,
+    "original": false
+   },
+   "original": {
+    "w": 552,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/LandonDonovan_20060410_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jarrett Campbell from Cary, North Carolina, USA",
+   "date": "2006-04-10",
+   "object": "LandonDonovan 20060410 (cropped)",
+   "desc": "Landon Donovan , during USMNT practice IMG_0342",
+   "cats": [
+    "Landon Donovan",
+    "United States men's national association football team in training"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Landon Donovan"
+    ]
+   ],
+   "photoKey": "landondonovan20060410",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Landon Donovan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "552 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "LandonDonovan 20060410.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LandonDonovan_20060410.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/LandonDonovan_20060410.jpg/500px-LandonDonovan_20060410.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 953,
+    "h": 1436,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/LandonDonovan_20060410.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jarrett Campbell from Cary, North Carolina, USA",
+   "date": "2006-04-10",
+   "object": "LandonDonovan 20060410",
+   "desc": "Landon Donovan , during USMNT practice IMG_0342",
+   "cats": [
+    "Landon Donovan",
+    "United States men's national association football team in training"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Landon Donovan"
+    ]
+   ],
+   "photoKey": "landondonovan20060410",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Landon Donovan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "953 x 1436: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Landon Donovan shirtless.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_shirtless.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Landon_Donovan_shirtless.jpg/500px-Landon_Donovan_shirtless.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Landon_Donovan_shirtless.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Linny Heng",
+   "date": "2009-05-02 21:34:05",
+   "object": "Landon Donovan shirtless",
+   "desc": "Landon Donovan after a match",
+   "cats": [
+    "Association football players in 2009",
+    "Front views of topless men",
+    "Landon Donovan",
+    "Male humans walking",
+    "Male sixpacks",
+    "Men facing left and looking right",
+    "Men wearing white shorts",
+    "Red male clothing",
+    "Sportspeople from the United States in 2009",
+    "Topless male association football players",
+    "Topless men in the United States",
+    "Topless men wearing shorts",
+    "White male clothing"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Landon Donovan"
+    ]
+   ],
+   "photoKey": "landondonovanshirtless",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Landon Donovan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Landon Donovan warmup.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_warmup.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Landon_Donovan_warmup.jpg/500px-Landon_Donovan_warmup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3477,
+    "h": 2317,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Landon_Donovan_warmup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Noelle Noble",
+   "date": "2011-07-13 18:27:03",
+   "object": "Landon Donovan warmup",
+   "desc": "Landon Donovan of Los Angeles Galaxy.",
+   "cats": [
+    "Herbalife",
+    "Landon Donovan",
+    "Sports warm-ups"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Landon Donovan"
+    ]
+   ],
+   "photoKey": "landondonovanwarmup",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Landon Donovan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3477 x 2317: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Landon Donovan 2004 MLS All-Star.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_2004_MLS_All-Star.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Landon_Donovan_2004_MLS_All-Star.jpg/500px-Landon_Donovan_2004_MLS_All-Star.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 693,
+    "original": false
+   },
+   "original": {
+    "w": 1074,
+    "h": 1488,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Landon_Donovan_2004_MLS_All-Star.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Sgt. Lorie Jewell/United States Army",
+   "date": "2004-07-31",
+   "object": "Landon Donovan 2004 MLS All-Star",
+   "desc": "Landon Donovan, then of San Jose Earthquakes, at the 2004 Major League Soccer All-Star game.",
+   "cats": [
+    "2004 MLS All-Star Game",
+    "Landon Donovan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Landon Donovan"
+    ]
+   ],
+   "photoKey": "landondonovan2004mlsallstar",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Landon Donovan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2004, after he was 15",
+    "1074 x 1488: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Landon Donovan corner kick.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_corner_kick.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Landon_Donovan_corner_kick.jpg/500px-Landon_Donovan_corner_kick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Landon_Donovan_corner_kick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Linny Heng",
+   "date": "2009-05-02 21:16:10",
+   "object": "Landon Donovan corner kick",
+   "desc": "Landon Donovan sending in a corner kick.",
+   "cats": [
+    "Corner kick",
+    "Landon Donovan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Landon Donovan"
+    ]
+   ],
+   "photoKey": "landondonovancornerkick",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Landon Donovan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Landon Donovan dribbles 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_dribbles_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Landon_Donovan_dribbles_2014.jpg/500px-Landon_Donovan_dribbles_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 960,
+    "h": 720,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Landon_Donovan_dribbles_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Paul Bailey from los angeles, usa",
+   "date": "2014-11-23 14:35",
+   "object": "Landon Donovan dribbles 2014",
+   "desc": "Olympus digital camera",
+   "cats": [
+    "Landon Donovan in 2014",
+    "Los Angeles Galaxy vs Seattle Sounders, 23 November 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2014"
+    ]
+   ],
+   "photoKey": "landondonovandribbles2014",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "960 x 720: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Nike Hero Donovan shirt front.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Nike_Hero_Donovan_shirt_front.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Nike_Hero_Donovan_shirt_front.JPG/500px-Nike_Hero_Donovan_shirt_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Nike_Hero_Donovan_shirt_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-07-04",
+   "object": "Nike Hero Donovan shirt front",
+   "desc": "A Nike Hero Landon Donovan shirt.",
+   "cats": [
+    "Association football products of Nike, Inc.",
+    "FIFA World Cup 2010 merchandise",
+    "Landon Donovan",
+    "Nike clothing"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Landon Donovan"
+    ]
+   ],
+   "photoKey": "nikeherodonovanshirtfront",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Landon Donovan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "3000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Landon Donovan, Gold Cup 2013 final in Chicago (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan,_Gold_Cup_2013_final_in_Chicago_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Landon_Donovan%2C_Gold_Cup_2013_final_in_Chicago_%28cropped%29.JPG/500px-Landon_Donovan%2C_Gold_Cup_2013_final_in_Chicago_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 660,
+    "original": false
+   },
+   "original": {
+    "w": 636,
+    "h": 840,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Landon_Donovan%2C_Gold_Cup_2013_final_in_Chicago_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Khvmty",
+   "date": "28 July 2013 15:37:18",
+   "object": "Landon Donovan, Gold Cup 2013 final in Chicago (cropped)",
+   "desc": "Landon Donovan, USA vs Panama, Gold Cup 2013 final at Soldier Field in Chicago, July 28, 2013",
+   "cats": [
+    "2013 CONCACAF Gold Cup",
+    "Association football matches at Soldier Field",
+    "Landon Donovan",
+    "Soldier Field in 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Landon Donovan"
+    ]
+   ],
+   "photoKey": "landondonovangoldcup2013finalinchicago",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Landon Donovan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "636 x 840: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "U.S. soccer icon Landon Donovan makes his T-Mobile -HRDerby pick - Corey Seager. (28411133166) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._soccer_icon_Landon_Donovan_makes_his_T-Mobile_-HRDerby_pick_-_Corey_Seager._(28411133166)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/U.S._soccer_icon_Landon_Donovan_makes_his_T-Mobile_-HRDerby_pick_-_Corey_Seager._%2828411133166%29_%28cropped%29.jpg/500px-U.S._soccer_icon_Landon_Donovan_makes_his_T-Mobile_-HRDerby_pick_-_Corey_Seager._%2828411133166%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 464,
+    "original": false
+   },
+   "original": {
+    "w": 3187,
+    "h": 2957,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/U.S._soccer_icon_Landon_Donovan_makes_his_T-Mobile_-HRDerby_pick_-_Corey_Seager._%2828411133166%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Arturo Pardavila III from Hoboken, NJ, USA",
+   "date": "2016-07-10 21:04",
+   "object": "U.S. soccer icon Landon Donovan makes his T-Mobile -HRDerby pick - Corey Seager. (28411133166) (cropped)",
+   "desc": "U.S. soccer icon Landon Donovan makes his T-Mobile #HRDerby pick - Corey Seager.",
+   "cats": [
+    "2016 Major League Baseball Home Run Derby",
+    "Landon Donovan",
+    "Sunglasses hanging from clothing"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Landon Donovan"
+    ]
+   ],
+   "photoKey": "ussoccericonlandondonovanmakeshistmobilehrderbypickcoreyseager28411133166",
+   "photoNumber": "28411133166",
+   "passed": [
+    "in his own category \"Landon Donovan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3187 x 2957: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Landon Donovan 2004 MLS All-Star (cropped1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_2004_MLS_All-Star_(cropped1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Landon_Donovan_2004_MLS_All-Star_%28cropped1%29.jpg/500px-Landon_Donovan_2004_MLS_All-Star_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 437,
+    "original": false
+   },
+   "original": {
+    "w": 942,
+    "h": 824,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Landon_Donovan_2004_MLS_All-Star_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Sgt. Lorie Jewell/United States Army",
+   "date": "2004-07-31",
+   "object": "Landon Donovan 2004 MLS All-Star (cropped1)",
+   "desc": "Landon Donovan, then of San Jose Earthquakes, at the 2004 Major League Soccer All-Star game.",
+   "cats": [
+    "2004 MLS All-Star Game",
+    "Landon Donovan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Landon Donovan"
+    ]
+   ],
+   "photoKey": "landondonovan2004mlsallstarcropped1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Landon Donovan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2004, after he was 15",
+    "942 x 824: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 1.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_1.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_1.JPG/500px-Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 949,
+    "original": false
+   },
+   "original": {
+    "w": 1096,
+    "h": 2080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-08-21",
+   "object": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 1",
+   "desc": "LA Galaxy player Landon Donovan coming out to warm up before an away game against the San Jose Earthquakes. The Earthquakes won 1-0.",
+   "cats": [
+    "Landon Donovan in 2010",
+    "San Jose Earthquakes vs Los Angeles Galaxy, 21 August, 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "landondonovanatgalaxyatearthquakes201008211",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "1096 x 2080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 11.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_11.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_11.JPG/500px-Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 1712,
+    "h": 2288,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-08-21",
+   "object": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 11",
+   "desc": "LA Galaxy player Landon Donovan before an away game against the San Jose Earthquakes. The Earthquakes won 1-0.",
+   "cats": [
+    "Landon Donovan in 2010",
+    "San Jose Earthquakes vs Los Angeles Galaxy, 21 August, 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "landondonovanatgalaxyatearthquakes2010082111",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "1712 x 2288: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "LD10.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LD10.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/LD10.jpg/500px-LD10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 576,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/LD10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Css71588",
+   "date": "2010-03-27",
+   "object": "LD10",
+   "desc": "Landon Donovan about to take a corner on 3-27-2010 vs the NE Revs",
+   "cats": [
+    "Corner kick",
+    "Landon Donovan in 2010",
+    "Number 10 on sportswear"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "ld10",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "768 x 576: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Landon Donovan, Gold Cup 2013 final in Chicago.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan,_Gold_Cup_2013_final_in_Chicago.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Landon_Donovan%2C_Gold_Cup_2013_final_in_Chicago.JPG/500px-Landon_Donovan%2C_Gold_Cup_2013_final_in_Chicago.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2448,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Landon_Donovan%2C_Gold_Cup_2013_final_in_Chicago.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Khvmty",
+   "date": "28 July 2013 15:37:18",
+   "object": "Landon Donovan, Gold Cup 2013 final in Chicago",
+   "desc": "Landon Donovan, USA vs Panama, Gold Cup 2013 final at Soldier Field in Chicago, July 28, 2013",
+   "cats": [
+    "2013 CONCACAF Gold Cup",
+    "Association football matches at Soldier Field",
+    "Corner kick",
+    "Landon Donovan",
+    "Soldier Field in 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Landon Donovan"
+    ]
+   ],
+   "photoKey": "landondonovangoldcup2013finalinchicago",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Landon Donovan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2448 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "U.S. soccer icon Landon Donovan makes his T-Mobile -HRDerby pick - Corey Seager. (28411133166).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._soccer_icon_Landon_Donovan_makes_his_T-Mobile_-HRDerby_pick_-_Corey_Seager._(28411133166).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/U.S._soccer_icon_Landon_Donovan_makes_his_T-Mobile_-HRDerby_pick_-_Corey_Seager._%2828411133166%29.jpg/500px-U.S._soccer_icon_Landon_Donovan_makes_his_T-Mobile_-HRDerby_pick_-_Corey_Seager._%2828411133166%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 354,
+    "original": false
+   },
+   "original": {
+    "w": 5038,
+    "h": 3569,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/U.S._soccer_icon_Landon_Donovan_makes_his_T-Mobile_-HRDerby_pick_-_Corey_Seager._%2828411133166%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Arturo Pardavila III from Hoboken, NJ, USA",
+   "date": "2016-07-10 21:04",
+   "object": "U.S. soccer icon Landon Donovan makes his T-Mobile -HRDerby pick - Corey Seager. (28411133166)",
+   "desc": "U.S. soccer icon Landon Donovan makes his T-Mobile #HRDerby pick - Corey Seager.",
+   "cats": [
+    "2016 Major League Baseball Home Run Derby",
+    "Landon Donovan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Landon Donovan"
+    ]
+   ],
+   "photoKey": "ussoccericonlandondonovanmakeshistmobilehrderbypickcoreyseager28411133166",
+   "photoNumber": "28411133166",
+   "passed": [
+    "in his own category \"Landon Donovan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "5038 x 3569: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "U.S. National Soccer Team Members Signs His Autograph (4678824017).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._National_Soccer_Team_Members_Signs_His_Autograph_(4678824017).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/U.S._National_Soccer_Team_Members_Signs_His_Autograph_%284678824017%29.jpg/500px-U.S._National_Soccer_Team_Members_Signs_His_Autograph_%284678824017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/U.S._National_Soccer_Team_Members_Signs_His_Autograph_%284678824017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "U.S. Department of State from United States",
+   "date": "2010-06-06 11:13",
+   "object": "U.S. National Soccer Team Members Signs His Autograph (4678824017)",
+   "desc": "Midfielder Landon Donovan signs an autograph for a South African student at the U.S. National Soccer Team's open practice session at the Pliditch Stadium in Pretoria, South Africa, on June 6, 2010. The U.S. National Soccer Team is preparing for the 2010 World Cup in South Africa. [State Department Photo/Public Domain]",
+   "cats": [
+    "Landon Donovan in 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "usnationalsoccerteammemberssignshisautograph4678824017",
+   "photoNumber": "4678824017",
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 15.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_15.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_15.JPG/500px-Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_15.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 1712,
+    "h": 2288,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_15.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-08-21",
+   "object": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 15",
+   "desc": "LA Galaxy player Landon Donovan at an away game against the San Jose Earthquakes. The Earthquakes won 1-0.",
+   "cats": [
+    "Landon Donovan in 2010",
+    "San Jose Earthquakes vs Los Angeles Galaxy, 21 August, 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "landondonovanatgalaxyatearthquakes2010082115",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "1712 x 2288: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_2.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_2.JPG/500px-Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 1712,
+    "h": 2288,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-08-21",
+   "object": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 2",
+   "desc": "LA Galaxy player Landon Donovan at an away game against the San Jose Earthquakes. The Earthquakes won 1-0.",
+   "cats": [
+    "Landon Donovan in 2010",
+    "San Jose Earthquakes vs Los Angeles Galaxy, 21 August, 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "landondonovanatgalaxyatearthquakes201008212",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "1712 x 2288: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 3.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_3.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_3.JPG/500px-Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 1712,
+    "h": 2288,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-08-21",
+   "object": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 3",
+   "desc": "LA Galaxy player Landon Donovan at an away game against the San Jose Earthquakes. The Earthquakes won 1-0.",
+   "cats": [
+    "Landon Donovan in 2010",
+    "San Jose Earthquakes vs Los Angeles Galaxy, 21 August, 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "landondonovanatgalaxyatearthquakes201008213",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "1712 x 2288: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 4.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_4.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_4.JPG/500px-Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 1712,
+    "h": 2288,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-08-21",
+   "object": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 4",
+   "desc": "LA Galaxy player Landon Donovan at an away game against the San Jose Earthquakes. The Earthquakes won 1-0.",
+   "cats": [
+    "Landon Donovan in 2010",
+    "San Jose Earthquakes vs Los Angeles Galaxy, 21 August, 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "landondonovanatgalaxyatearthquakes201008214",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "1712 x 2288: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 9.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_9.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_9.JPG/500px-Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 1712,
+    "h": 2288,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-08-21",
+   "object": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 9",
+   "desc": "LA Galaxy player Landon Donovan at an away game against the San Jose Earthquakes. The Earthquakes won 1-0.",
+   "cats": [
+    "Landon Donovan in 2010",
+    "San Jose Earthquakes vs Los Angeles Galaxy, 21 August, 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "landondonovanatgalaxyatearthquakes201008219",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "1712 x 2288: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 10.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_10.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_10.JPG/500px-Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-08-21",
+   "object": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 10",
+   "desc": "LA Galaxy player Landon Donovan at an away game against the San Jose Earthquakes. The Earthquakes won 1-0.",
+   "cats": [
+    "Landon Donovan in 2010",
+    "San Jose Earthquakes vs Los Angeles Galaxy, 21 August, 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "landondonovanatgalaxyatearthquakes2010082110",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 12.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_12.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_12.JPG/500px-Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 374,
+    "original": false
+   },
+   "original": {
+    "w": 2288,
+    "h": 1712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-08-21",
+   "object": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 12",
+   "desc": "LA Galaxy player Landon Donovan about to take a corner kick at an away game against the San Jose Earthquakes. The Earthquakes won 1-0.",
+   "cats": [
+    "Corner kick",
+    "Landon Donovan in 2010",
+    "San Jose Earthquakes vs Los Angeles Galaxy, 21 August, 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "landondonovanatgalaxyatearthquakes2010082112",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "2288 x 1712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 26,
+   "file": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 13.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_13.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_13.JPG/500px-Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_13.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 374,
+    "original": false
+   },
+   "original": {
+    "w": 2288,
+    "h": 1712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_13.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-08-21",
+   "object": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 13",
+   "desc": "LA Galaxy player Landon Donovan about to take a corner kick at an away game against the San Jose Earthquakes. The Earthquakes won 1-0.",
+   "cats": [
+    "Corner kick",
+    "Landon Donovan in 2010",
+    "San Jose Earthquakes vs Los Angeles Galaxy, 21 August, 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "landondonovanatgalaxyatearthquakes2010082113",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "2288 x 1712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 27,
+   "file": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_14.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_14.JPG/500px-Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 374,
+    "original": false
+   },
+   "original": {
+    "w": 2288,
+    "h": 1712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-08-21",
+   "object": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 14",
+   "desc": "LA Galaxy player Landon Donovan at an away game against the San Jose Earthquakes. The Earthquakes won 1-0.",
+   "cats": [
+    "Landon Donovan in 2010",
+    "San Jose Earthquakes vs Los Angeles Galaxy, 21 August, 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "landondonovanatgalaxyatearthquakes2010082114",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "2288 x 1712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 28,
+   "file": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 16.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_16.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_16.JPG/500px-Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_16.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 374,
+    "original": false
+   },
+   "original": {
+    "w": 2288,
+    "h": 1712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_16.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-08-21",
+   "object": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 16",
+   "desc": "LA Galaxy player Landon Donovan takes a corner kick at an away game against the San Jose Earthquakes. The Earthquakes won 1-0.",
+   "cats": [
+    "Corner kick",
+    "Landon Donovan in 2010",
+    "Number 77 on association football kits",
+    "San Jose Earthquakes vs Los Angeles Galaxy, 21 August, 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "landondonovanatgalaxyatearthquakes2010082116",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "2288 x 1712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 29,
+   "file": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 5.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_5.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_5.JPG/500px-Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 374,
+    "original": false
+   },
+   "original": {
+    "w": 2288,
+    "h": 1712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-08-21",
+   "object": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 5",
+   "desc": "LA Galaxy player Landon Donovan at an away game against the San Jose Earthquakes. The Earthquakes won 1-0.",
+   "cats": [
+    "Landon Donovan in 2010",
+    "San Jose Earthquakes vs Los Angeles Galaxy, 21 August, 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "landondonovanatgalaxyatearthquakes201008215",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "2288 x 1712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 30,
+   "file": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 6.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_6.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_6.JPG/500px-Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 374,
+    "original": false
+   },
+   "original": {
+    "w": 2288,
+    "h": 1712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-08-21",
+   "object": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 6",
+   "desc": "LA Galaxy player Landon Donovan at an away game against the San Jose Earthquakes. The Earthquakes won 1-0.",
+   "cats": [
+    "Landon Donovan in 2010",
+    "San Jose Earthquakes vs Los Angeles Galaxy, 21 August, 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "landondonovanatgalaxyatearthquakes201008216",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "2288 x 1712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 31,
+   "file": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 7.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_7.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_7.JPG/500px-Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 374,
+    "original": false
+   },
+   "original": {
+    "w": 2288,
+    "h": 1712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-08-21",
+   "object": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 7",
+   "desc": "LA Galaxy player Landon Donovan at an away game against the San Jose Earthquakes. The Earthquakes won 1-0.",
+   "cats": [
+    "Landon Donovan in 2010",
+    "San Jose Earthquakes vs Los Angeles Galaxy, 21 August, 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "landondonovanatgalaxyatearthquakes201008217",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "2288 x 1712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 32,
+   "file": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 8.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_8.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_8.JPG/500px-Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 374,
+    "original": false
+   },
+   "original": {
+    "w": 2288,
+    "h": 1712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Landon_Donovan_at_Galaxy_at_Earthquakes_2010-08-21_8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-08-21",
+   "object": "Landon Donovan at Galaxy at Earthquakes 2010-08-21 8",
+   "desc": "LA Galaxy player Landon Donovan at an away game against the San Jose Earthquakes. The Earthquakes won 1-0.",
+   "cats": [
+    "Corner kick",
+    "Landon Donovan in 2010",
+    "San Jose Earthquakes vs Los Angeles Galaxy, 21 August, 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Landon Donovan",
+     "Landon Donovan in 2010"
+    ]
+   ],
+   "photoKey": "landondonovanatgalaxyatearthquakes201008218",
+   "photoNumber": null,
+   "passed": [
+    "in \"Landon Donovan > Landon Donovan in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "2288 x 1712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 32,
+ "at": "2026-12-02T20:36:28.947Z"
+}

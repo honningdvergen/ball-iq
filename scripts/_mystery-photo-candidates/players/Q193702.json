@@ -1,0 +1,126 @@
+{
+ "id": "Q193702",
+ "name": "Walter Samuel",
+ "era": "stopped in 2015 or later",
+ "rank": 655,
+ "category": "Walter Samuel",
+ "categoriesOnRecord": [
+  "Walter Samuel"
+ ],
+ "p18": [
+  "Walter Samuel - Inter Mailand (1).jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Walter Samuel"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Walter Samuel FC Internazionale.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Walter_Samuel_FC_Internazionale.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Walter_Samuel_FC_Internazionale.jpg/500px-Walter_Samuel_FC_Internazionale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 622,
+    "original": false
+   },
+   "original": {
+    "w": 604,
+    "h": 751,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Walter_Samuel_FC_Internazionale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "http://www.soccer.ru/gallery/45191",
+   "date": "2011-10-26",
+   "object": "Walter Samuel FC Internazionale",
+   "desc": "Walter Samuel FC Internazionale",
+   "cats": [
+    "Cockades of Italy on association football jerseys",
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Walter Samuel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Walter Samuel"
+    ]
+   ],
+   "photoKey": "waltersamuelfcinternazionale",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Walter Samuel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "604 x 751: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Walter Samuel - Inter Mailand (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Walter_Samuel_-_Inter_Mailand_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Walter_Samuel_-_Inter_Mailand_%282%29.jpg/500px-Walter_Samuel_-_Inter_Mailand_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4200,
+    "h": 2800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Walter_Samuel_-_Inter_Mailand_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 17:09, 29 November 2009 (UTC)",
+   "date": "2009-08-16",
+   "object": "Walter Samuel - Inter Mailand (2)",
+   "desc": "Walter Samuel - F.C. Internazionale Milano",
+   "cats": [
+    "Bahrain v FC Internazionale Milano, 16 August 2009",
+    "Walter Samuel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Walter Samuel"
+    ]
+   ],
+   "photoKey": "waltersamuelintermailand2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Walter Samuel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "4200 x 2800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T20:38:32.761Z"
+}

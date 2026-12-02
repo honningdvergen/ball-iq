@@ -1,0 +1,98 @@
+{
+ "id": "Q311586",
+ "name": "Lionel Scaloni",
+ "era": "stopped in 2015 or later",
+ "rank": 615,
+ "category": "Lionel Scaloni",
+ "categoriesOnRecord": [
+  "Lionel Scaloni"
+ ],
+ "p18": [
+  "Lionel Scaloni Argentina v Spain 19 July 2026-239 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lionel Scaloni"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "ECUADOR VS ARGENTINA (23773843528).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ECUADOR VS ARGENTINA (37594550212).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lionel Scaloni 2022 vs Colombia.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lionel Scaloni.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lionel_Scaloni.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Lionel_Scaloni.JPG/500px-Lionel_Scaloni.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1141,
+    "h": 1521,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Lionel_Scaloni.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ago76",
+   "date": "2014-04-05 09:51:45",
+   "object": "Lionel Scaloni",
+   "desc": "Lionel Scaloni, calciatore argentino",
+   "cats": [
+    "Lionel Scaloni"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lionel Scaloni"
+    ]
+   ],
+   "photoKey": "lionelscaloni",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lionel Scaloni\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1141 x 1521: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:37:54.734Z"
+}

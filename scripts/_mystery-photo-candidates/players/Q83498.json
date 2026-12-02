@@ -1,0 +1,181 @@
+{
+ "id": "Q83498",
+ "name": "Danny Rose",
+ "era": "stopped in 2015 or later",
+ "rank": 660,
+ "category": "Danny Rose",
+ "categoriesOnRecord": [
+  "Danny Rose"
+ ],
+ "p18": [
+  "Danny Rose 2018-06-28 1.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 14
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Danny Rose"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 25,
+ "someoneElse": [
+  [
+   "Danny Rose vs Arsenal - 1 September 2013.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Theo Walcott vs Tottenham - 1 September 2013 01.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Danny Rose 02-05-2016 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Danny_Rose_02-05-2016_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Danny_Rose_02-05-2016_1.jpg/500px-Danny_Rose_02-05-2016_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 851,
+    "original": false
+   },
+   "original": {
+    "w": 1389,
+    "h": 2363,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Danny_Rose_02-05-2016_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "https://www.flickr.com/photos/cfcunofficial/",
+   "date": "2016-05-02 20:31:48",
+   "object": "Danny Rose 02-05-2016 1",
+   "desc": "Danny Rose playing for Tottenham Hotspur against Chelsea at Stamford Bridge , London on 2 May 2016",
+   "cats": [
+    "Danny Rose"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Danny Rose"
+    ]
+   ],
+   "photoKey": "dannyrose020520161",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Danny Rose\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1389 x 2363: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Danny Rose 20160502.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Danny_Rose_20160502.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Danny_Rose_20160502.jpg/500px-Danny_Rose_20160502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Danny_Rose_20160502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2016-05-02 20:31",
+   "object": "Danny Rose 20160502",
+   "desc": "Chelsea 2 Spurs 2",
+   "cats": [
+    "Chelsea v Tottenham Hotspur, 2 May 2016",
+    "Danny Rose"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Danny Rose"
+    ]
+   ],
+   "photoKey": "dannyrose20160502",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Danny Rose\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3456 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Danny Rose.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Danny_Rose.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Danny_Rose.jpg/500px-Danny_Rose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 672,
+    "h": 896,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Danny_Rose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "Taken on 29 June 2018, 16:00:34",
+   "object": "Danny Rose",
+   "desc": "Второй состав сборной Бельгии оказался сильнее резерва англичан на ЧМ-2018",
+   "cats": [
+    "2018 FIFA World Cup Match 45, England v Belgium",
+    "Danny Rose"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Danny Rose"
+    ]
+   ],
+   "photoKey": "dannyrose",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Danny Rose\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "672 x 896: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-02T20:38:36.862Z"
+}

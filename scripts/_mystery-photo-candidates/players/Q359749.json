@@ -1,0 +1,34 @@
+{
+ "id": "Q359749",
+ "name": "Masashi Oguro",
+ "era": "stopped in 2015 or later",
+ "rank": 634,
+ "category": "Masashi Oguro",
+ "categoriesOnRecord": [
+  "Masashi Oguro"
+ ],
+ "p18": [
+  "Masashi Oguro 2010.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Masashi Oguro"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T20:38:11.776Z"
+}

@@ -1,0 +1,304 @@
+{
+ "id": "Q182685",
+ "name": "Maarten Stekelenburg",
+ "era": "stopped in 2015 or later",
+ "rank": 631,
+ "category": "Maarten Stekelenburg",
+ "categoriesOnRecord": [
+  "Maarten Stekelenburg"
+ ],
+ "p18": [
+  "Maarten Stekelenburg (2010).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 8,
+  "its text names another player": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Maarten Stekelenburg"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 25,
+ "someoneElse": [
+  [
+   "Ajax at the White House.jpg",
+   "another player's last name",
+   "white"
+  ],
+  [
+   "Ebecilio Stekelenburg Van der Wiel.jpg",
+   "another player's last name",
+   "ebecilio"
+  ],
+  [
+   "Michael Krohn-Dehli - Maarten Stekelenburg 20120609.jpg",
+   "another player's whole name",
+   "michael krohn dehli"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (04).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (05).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Vertonghen Stekelenburg.jpg",
+   "another player's last name",
+   "vertonghen"
+  ]
+ ],
+ "doubts": [
+  [
+   "FIFA World Cup 2010 Final Netherlands team.JPG",
+   "its text names another player",
+   "\"gregory van der wiel\""
+  ],
+  [
+   "NED-DEN Euro 2012 (12).jpg",
+   "its text names another player",
+   "\"michael krohn dehli\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Stekelenburg Oranje.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stekelenburg_Oranje.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Stekelenburg_Oranje.jpg/500px-Stekelenburg_Oranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 458,
+    "original": false
+   },
+   "original": {
+    "w": 1535,
+    "h": 1405,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Stekelenburg_Oranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Jacoplane",
+   "date": "2007-08-22",
+   "object": "Stekelenburg Oranje",
+   "desc": "Maarten Stekelenburg",
+   "cats": [
+    "Maarten Stekelenburg",
+    "Switzerland v Netherlands, 22 August 2007"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maarten Stekelenburg"
+    ]
+   ],
+   "photoKey": "stekelenburgoranje",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maarten Stekelenburg\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1535 x 1405: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Maarten Stekelenburg.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Maarten_Stekelenburg.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Maarten_Stekelenburg.JPG/500px-Maarten_Stekelenburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1098,
+    "original": false
+   },
+   "original": {
+    "w": 574,
+    "h": 1261,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Maarten_Stekelenburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Florian K",
+   "date": "2006-06-08",
+   "object": "Maarten Stekelenburg",
+   "desc": "Maarten Stekelenburg, Spieler der niederländischen Fußballnationalmannschaft",
+   "cats": [
+    "2006-06-08 Netherlands national football team open training",
+    "Maarten Stekelenburg"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maarten Stekelenburg"
+    ]
+   ],
+   "photoKey": "maartenstekelenburg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maarten Stekelenburg\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "574 x 1261: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Stekelenburg ajax.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stekelenburg_ajax.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Stekelenburg_ajax.jpg/500px-Stekelenburg_ajax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 422,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 675,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Stekelenburg_ajax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Давиденко Валерий",
+   "date": "2010-08-17",
+   "object": "Stekelenburg ajax",
+   "desc": "Maarten Stekelenburg",
+   "cats": [
+    "2010-08-17 Dynamo Kyiv vs Ajax",
+    "Maarten Stekelenburg"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maarten Stekelenburg"
+    ]
+   ],
+   "photoKey": "stekelenburgajax",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maarten Stekelenburg\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "800 x 675: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Maarten Stekelenburg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maarten_Stekelenburg.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Maarten_Stekelenburg.jpg/500px-Maarten_Stekelenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Maarten_Stekelenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Maarten Stekelenburg",
+   "desc": "Maarten Stekelenburg.jpg",
+   "cats": [
+    "Maarten Stekelenburg",
+    "Men's association football players from the Netherlands"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maarten Stekelenburg"
+    ]
+   ],
+   "photoKey": "maartenstekelenburg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maarten Stekelenburg\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Signature Maarten Stekelenburg on a car bumper.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Signature_Maarten_Stekelenburg_on_a_car_bumper.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Signature_Maarten_Stekelenburg_on_a_car_bumper.jpg/500px-Signature_Maarten_Stekelenburg_on_a_car_bumper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2048,
+    "h": 1536,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Signature_Maarten_Stekelenburg_on_a_car_bumper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Lars Curfs ( Grashoofd )",
+   "date": "2010-05-20",
+   "object": "Signature Maarten Stekelenburg on a car bumper",
+   "desc": "Signature of Maarten Stekelenburg",
+   "cats": [
+    "Maarten Stekelenburg"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maarten Stekelenburg"
+    ]
+   ],
+   "photoKey": "signaturemaartenstekelenburgonacarbumper",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maarten Stekelenburg\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "2048 x 1536: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-02T20:38:06.928Z"
+}

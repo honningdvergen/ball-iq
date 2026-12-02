@@ -1,0 +1,100 @@
+{
+ "id": "Q561004",
+ "name": "Sunil Chhetri",
+ "era": "stopped in 2015 or later",
+ "rank": 436,
+ "category": "Sunil Chhetri",
+ "categoriesOnRecord": [
+  "Sunil Chhetri"
+ ],
+ "p18": [
+  "The President, Shri Ram Nath Kovind presenting the Major Dhyan Chand Khel Ratna Award, 2021 to Shri Sunil Chhetri for Football, at Rashtrapati Bhavan, in New Delhi on 13 November 2021 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "a scene, by its name": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sunil Chhetri"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Priyaranjan Dasmunsi and the footballer, Shri Sunil Chetri alongwith other players celebrating after won the final of Nehru Football Cup between India and Syria in New Delhi on August 29, 2007.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sunil Chhetri & Anirudh Thapa Celebrating goal.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Sunil Chhetri vs Thailand 2019.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sunil Chhetri meleeVs Thailand AFC Asian Cup.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunil_Chhetri_meleeVs_Thailand_AFC_Asian_Cup.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Sunil_Chhetri_meleeVs_Thailand_AFC_Asian_Cup.jpg/500px-Sunil_Chhetri_meleeVs_Thailand_AFC_Asian_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 718,
+    "h": 475,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Sunil_Chhetri_meleeVs_Thailand_AFC_Asian_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mehdi Zare",
+   "date": "2019-01-06",
+   "object": "Sunil Chhetri meleeVs Thailand AFC Asian Cup",
+   "desc": "Sunil Chhetri at a melee infront of Thailand goalpost during Group match of 2019 AFC Asian Cup",
+   "cats": [
+    "Sunil Chhetri",
+    "Thailand v India, 6 January 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sunil Chhetri"
+    ]
+   ],
+   "photoKey": "sunilchhetrimeleevsthailandafcasiancup",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sunil Chhetri\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "718 x 475: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:35:54.700Z"
+}

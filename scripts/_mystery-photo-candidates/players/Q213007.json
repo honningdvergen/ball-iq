@@ -1,0 +1,394 @@
+{
+ "id": "Q213007",
+ "name": "Ignazio Abate",
+ "era": "stopped in 2015 or later",
+ "rank": 678,
+ "category": "Ignazio Abate",
+ "categoriesOnRecord": [
+  "Ignazio Abate"
+ ],
+ "p18": [
+  "Abate has balls, August 2012.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 16,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ignazio Abate"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ignazio Abate",
+    "Ignazio Abate by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ignazio Abate",
+    "Ignazio Abate by year",
+    "Ignazio Abate in 2010"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ignazio Abate",
+    "Ignazio Abate by year",
+    "Ignazio Abate in 2012"
+   ],
+   "files": 19,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ignazio Abate",
+    "Ignazio Abate by year",
+    "Ignazio Abate in 2013"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "Ignazio Abate, Sokratis Papastathopoulos, Samir Nasri & Andrey Arshavin (4867541706).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Kieran Gibbs, Gennaro Gattuso, Ignazio Abate, Jack Wilshere & Samir Nasri (4866989135).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Marco Borriello, Kieran Gibbs & Ignazio Abate (4867545034).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Cassano and Boateng 2.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ignazio Abate and Andrés Iniesta Euro 2012 final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ignazio Abate and Ashley Cole England-Italy Euro 2012 (cropped).JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ignazio Abate and Ashley Cole England-Italy Euro 2012 2.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ignazio Abate and Ashley Cole England-Italy Euro 2012.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ignazio Abate and Jordi Alba Euro 2012 final (cropped).JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ignazio Abate and Jordi Alba Euro 2012 final.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Italy national football team Euro 2012 vs England.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Jordi Alba, Abate and Torres Euro 2012 final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nocerino and Abate warming up.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Player entrance, Real Madrid vs AC Milan.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Xabi Alonso and Ignazio Abate Euro 2012 final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Abate and Palacio Inter-Milan february 2013.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Italy national football team Euro 2012 final.jpg",
+   "its text names another player",
+   "\"daniele de rossi\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ignazio Abate.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ignazio_Abate.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ignazio_Abate.jpg/500px-Ignazio_Abate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1081,
+    "original": false
+   },
+   "original": {
+    "w": 630,
+    "h": 1362,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Ignazio_Abate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald , cropped by User:Simo82",
+   "date": "2010-07-31",
+   "object": "Ignazio Abate",
+   "desc": "Ignazio Abate",
+   "cats": [
+    "Ignazio Abate in 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ignazio Abate",
+     "Ignazio Abate by year",
+     "Ignazio Abate in 2010"
+    ]
+   ],
+   "photoKey": "ignazioabate",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ignazio Abate > Ignazio Abate by year > Ignazio Abate in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "630 x 1362: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ignazio Abate 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ignazio_Abate_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ignazio_Abate_2010.jpg/500px-Ignazio_Abate_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 965,
+    "original": false
+   },
+   "original": {
+    "w": 656,
+    "h": 1266,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Ignazio_Abate_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "goatling",
+   "date": "2010-05-30 18:59:03",
+   "object": "Ignazio Abate 2010",
+   "desc": "Ignazio Abate before Chicago Fire-AC Milan, 30 May 2010 Italiano: Ignazio Abate prima di Chicago Fire-Milan, 30 maggio 2010",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Chicago Fire vs A.C. Milan, May 30, 2010",
+    "Ignazio Abate in 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ignazio Abate",
+     "Ignazio Abate by year",
+     "Ignazio Abate in 2010"
+    ]
+   ],
+   "photoKey": "ignazioabate2010",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ignazio Abate > Ignazio Abate by year > Ignazio Abate in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "656 x 1266: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ignazio Abate – A.C. Milan 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ignazio_Abate_%E2%80%93_A.C._Milan_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Ignazio_Abate_%E2%80%93_A.C._Milan_2.jpg/500px-Ignazio_Abate_%E2%80%93_A.C._Milan_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1131,
+    "original": false
+   },
+   "original": {
+    "w": 702,
+    "h": 1588,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ignazio_Abate_%E2%80%93_A.C._Milan_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "goatling from Wherever my imagination can afford to go",
+   "date": "2012-08-08 19:06",
+   "object": "Ignazio Abate – A.C. Milan 2",
+   "desc": "Ignazio Abate of A.C. Milan in action for A.C. Milan against Real Madrid in the 2012 World Football Challenge .",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Ignazio Abate in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ignazio Abate",
+     "Ignazio Abate by year",
+     "Ignazio Abate in 2012"
+    ]
+   ],
+   "photoKey": "ignazioabateacmilan2",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ignazio Abate > Ignazio Abate by year > Ignazio Abate in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "702 x 1588: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Ignazio Abate – A.C. Milan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ignazio_Abate_%E2%80%93_A.C._Milan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ignazio_Abate_%E2%80%93_A.C._Milan.jpg/500px-Ignazio_Abate_%E2%80%93_A.C._Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 879,
+    "original": false
+   },
+   "original": {
+    "w": 764,
+    "h": 1343,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Ignazio_Abate_%E2%80%93_A.C._Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "goatling",
+   "date": "2012-08-08",
+   "object": "Ignazio Abate – A.C. Milan",
+   "desc": "Ignazio Abate",
+   "cats": [
+    "Ignazio Abate in 2012",
+    "Real Madrid C.F. vs A.C. Milan, August 8, 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ignazio Abate",
+     "Ignazio Abate by year",
+     "Ignazio Abate in 2012"
+    ]
+   ],
+   "photoKey": "ignazioabateacmilan",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ignazio Abate > Ignazio Abate by year > Ignazio Abate in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "764 x 1343: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Ignazio Abate Chicago Fire-AC Milan 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ignazio_Abate_Chicago_Fire-AC_Milan_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Ignazio_Abate_Chicago_Fire-AC_Milan_2010.jpg/500px-Ignazio_Abate_Chicago_Fire-AC_Milan_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 329,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 2631,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Ignazio_Abate_Chicago_Fire-AC_Milan_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "goatling",
+   "date": "2010-05-30 18:59:03",
+   "object": "Ignazio Abate Chicago Fire-AC Milan 2010",
+   "desc": "Ignazio Abate before Chicago Fire-AC Milan, 30 May 2010",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Chicago Fire vs A.C. Milan, May 30, 2010",
+    "Ignazio Abate in 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ignazio Abate",
+     "Ignazio Abate by year",
+     "Ignazio Abate in 2010"
+    ]
+   ],
+   "photoKey": "ignazioabatechicagofireacmilan2010",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ignazio Abate > Ignazio Abate by year > Ignazio Abate in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "4000 x 2631: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-02T20:38:56.823Z"
+}

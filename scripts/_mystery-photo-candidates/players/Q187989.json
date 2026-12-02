@@ -1,0 +1,521 @@
+{
+ "id": "Q187989",
+ "name": "Leighton Baines",
+ "era": "stopped in 2015 or later",
+ "rank": 323,
+ "category": "Leighton Baines",
+ "categoriesOnRecord": [
+  "Leighton Baines"
+ ],
+ "p18": [
+  "Baines Leighton 126176 (cropped).jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: another player's whole name": 4,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 10,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Leighton Baines"
+   ],
+   "files": 35,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 35,
+ "someoneElse": [
+  [
+   "Markus Henriksen defended by Leighton Baines Norway-England.jpg",
+   "another player's whole name",
+   "markus henriksen"
+  ],
+  [
+   "Mohammed Abdellaoue defended by Leigton Baines Norway-England (cropped).jpg",
+   "another player's whole name",
+   "mohammed abdellaoue"
+  ],
+  [
+   "Mohammed Abdellaoue defended by Leigton Baines Norway-England.jpg",
+   "another player's whole name",
+   "mohammed abdellaoue"
+  ],
+  [
+   "Ryan Giggs free kick vs Everton.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Лукаш Теодорчик - Lukasz Teodorczyk (16663280667).jpg",
+   "another player's whole name",
+   "lukasz teodorczyk"
+  ]
+ ],
+ "doubts": [
+  [
+   "DinamoKiev-Everton (10).jpg",
+   "its text names another player",
+   "\"ross barkley\""
+  ],
+  [
+   "Everton v Cardiff 2014 (2).jpg",
+   "its text names another player",
+   "\"gareth barry\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Leighton Baines 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leighton_Baines_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Leighton_Baines_2011.jpg/500px-Leighton_Baines_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 789,
+    "original": false
+   },
+   "original": {
+    "w": 1173,
+    "h": 1850,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Leighton_Baines_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Wonker from London, United Kingdom",
+   "date": "2011-02-01 21:03",
+   "object": "Leighton Baines 2011",
+   "desc": "Leighton Baines going to take a corner at Emirates, Quite like him, although never get into our team.",
+   "cats": [
+    "Arsenal v Everton, 1 February 2011",
+    "Leighton Baines"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leighton Baines"
+    ]
+   ],
+   "photoKey": "leightonbaines2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leighton Baines\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1173 x 1850: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Baines.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Baines.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Baines.jpg/500px-Baines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 530,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Baines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Lukasz Lukomski",
+   "date": "2007-08-25",
+   "object": "Baines",
+   "desc": "Leighton Baines during Everton - Blackburn match, 25.08.2007",
+   "cats": [
+    "Everton v Blackburn Rovers, 25 August 2007",
+    "Leighton Baines"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leighton Baines"
+    ]
+   ],
+   "photoKey": "baines",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leighton Baines\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "530 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Leighton Baines 2014 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leighton_Baines_2014_1.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Leighton_Baines_2014_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 428,
+    "h": 534,
+    "original": true
+   },
+   "original": {
+    "w": 428,
+    "h": 534,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Leighton_Baines_2014_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Федченко Владислав",
+   "date": "2014-10-02",
+   "object": "Leighton Baines 2014 1",
+   "desc": "Leighton Baines with Everton FC",
+   "cats": [
+    "FC Krasnodar v Everton, 3 October 2014",
+    "Leighton Baines"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leighton Baines"
+    ]
+   ],
+   "photoKey": "leightonbaines20141",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leighton Baines\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "428 x 534: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Leighton Baines throw-in - 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leighton_Baines_throw-in_-_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Leighton_Baines_throw-in_-_2.jpg/500px-Leighton_Baines_throw-in_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 464,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 742,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Leighton_Baines_throw-in_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick from Bristol, UK",
+   "date": "2009-04-24 17:31",
+   "object": "Leighton Baines throw-in - 2",
+   "desc": "Baines takes a throw-in",
+   "cats": [
+    "Fulham v Everton, 24 May 2009",
+    "Leighton Baines",
+    "Throw-in"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leighton Baines"
+    ]
+   ],
+   "photoKey": "leightonbainesthrowin2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leighton Baines\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "800 x 742: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Leighton Baines throw-in.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leighton_Baines_throw-in.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Leighton_Baines_throw-in.jpg/500px-Leighton_Baines_throw-in.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 603,
+    "original": false
+   },
+   "original": {
+    "w": 643,
+    "h": 775,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Leighton_Baines_throw-in.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick",
+   "date": "2009-04-24 17:46:51",
+   "object": "Leighton Baines throw-in",
+   "desc": "Leighton Baines of Everton F.C. getting ready to throw in against Fulham F.C.",
+   "cats": [
+    "Fulham v Everton, 24 May 2009",
+    "Leighton Baines",
+    "Throw-in"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leighton Baines"
+    ]
+   ],
+   "photoKey": "leightonbainesthrowin",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leighton Baines\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "643 x 775: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Leighton Baines 10052025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leighton_Baines_10052025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Leighton_Baines_10052025_%281%29.jpg/500px-Leighton_Baines_10052025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 821,
+    "original": false
+   },
+   "original": {
+    "w": 1945,
+    "h": 3192,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Leighton_Baines_10052025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-05-10 17:39:28",
+   "object": "Leighton Baines 10052025 (1)",
+   "desc": "Leighton Baines pictured after the Premier League match between Fulham FC and Everton at Craven Cottage.",
+   "cats": [
+    "Fulham v Everton, 10 May 2025",
+    "Leighton Baines"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leighton Baines"
+    ]
+   ],
+   "photoKey": "leightonbaines100520251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leighton Baines\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1945 x 3192: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Leighton Baines 10052025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leighton_Baines_10052025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Leighton_Baines_10052025_%282%29.jpg/500px-Leighton_Baines_10052025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 656,
+    "original": false
+   },
+   "original": {
+    "w": 1736,
+    "h": 2277,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Leighton_Baines_10052025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-05-10 17:39:29",
+   "object": "Leighton Baines 10052025 (2)",
+   "desc": "Leighton Baines pictured after the Premier League match between Fulham FC and Everton at Craven Cottage.",
+   "cats": [
+    "Fulham v Everton, 10 May 2025",
+    "Leighton Baines"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leighton Baines"
+    ]
+   ],
+   "photoKey": "leightonbaines100520252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leighton Baines\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1736 x 2277: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Leighton Baines 10052025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leighton_Baines_10052025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Leighton_Baines_10052025_%283%29.jpg/500px-Leighton_Baines_10052025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 842,
+    "original": false
+   },
+   "original": {
+    "w": 1380,
+    "h": 2323,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Leighton_Baines_10052025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-05-10 17:39:37",
+   "object": "Leighton Baines 10052025 (3)",
+   "desc": "Leighton Baines pictured after the Premier League match between Fulham FC and Everton at Craven Cottage.",
+   "cats": [
+    "Fulham v Everton, 10 May 2025",
+    "Leighton Baines"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leighton Baines"
+    ]
+   ],
+   "photoKey": "leightonbaines100520253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leighton Baines\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1380 x 2323: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Leighton Baines 10052025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leighton_Baines_10052025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Leighton_Baines_10052025_%284%29.jpg/500px-Leighton_Baines_10052025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 955,
+    "original": false
+   },
+   "original": {
+    "w": 1527,
+    "h": 2918,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Leighton_Baines_10052025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-05-10 17:39:50",
+   "object": "Leighton Baines 10052025 (4)",
+   "desc": "Leighton Baines pictured after the Premier League match between Fulham FC and Everton at Craven Cottage.",
+   "cats": [
+    "Fulham v Everton, 10 May 2025",
+    "Leighton Baines"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leighton Baines"
+    ]
+   ],
+   "photoKey": "leightonbaines100520254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leighton Baines\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1527 x 2918: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Leighton Baines 10052025 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leighton_Baines_10052025_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Leighton_Baines_10052025_%285%29.jpg/500px-Leighton_Baines_10052025_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 2009,
+    "h": 3011,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Leighton_Baines_10052025_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-05-10 17:39:51",
+   "object": "Leighton Baines 10052025 (5)",
+   "desc": "Leighton Baines pictured after the Premier League match between Fulham FC and Everton at Craven Cottage.",
+   "cats": [
+    "Fulham v Everton, 10 May 2025",
+    "Leighton Baines"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leighton Baines"
+    ]
+   ],
+   "photoKey": "leightonbaines100520255",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leighton Baines\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2009 x 3011: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-02T20:33:03.347Z"
+}

@@ -1,0 +1,174 @@
+{
+ "id": "Q177686",
+ "name": "Maicon",
+ "era": "stopped in 2015 or later",
+ "rank": 457,
+ "category": "Maicon Douglas Sisenando",
+ "categoriesOnRecord": [
+  "Maicon Douglas Sisenando"
+ ],
+ "p18": [
+  "Maicon Douglas Sisenando - Inter Mailand (2).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 12,
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: another player's last name": 4,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "his whole name is not in its name or description": 5,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Maicon Douglas Sisenando"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 25,
+ "someoneElse": [
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (16).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (19).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (22).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (23).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (26).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (41).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (9) (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (9).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (56).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil vs Germany, in Belo Horizonte 13.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FIFA World Cup 2010 Brazil North Korea 2.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Guarín Colômbia (cropped).jpg",
+   "another player's last name",
+   "guarin"
+  ],
+  [
+   "Maicon Douglas Sisenando - Inter Mailand (1).jpg",
+   "another player's last name",
+   "douglas"
+  ],
+  [
+   "Maicon Douglas Sisenando - Inter Mailand (3).jpg",
+   "another player's last name",
+   "douglas"
+  ],
+  [
+   "Maicon Douglas Sisenando.jpg",
+   "another player's last name",
+   "douglas"
+  ],
+  [
+   "Maicon Sisenando Chelsea vs AS-Roma 10AUG2013.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Maicon061115.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maicon061115.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Maicon061115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 480,
+    "h": 640,
+    "original": true
+   },
+   "original": {
+    "w": 480,
+    "h": 640,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Maicon061115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Reto Stauffer, www.hopp-schwiiz.ch",
+   "date": "2006-11-15",
+   "object": "Maicon061115",
+   "desc": "Maicon, St. Jakob Stadion, Basel (Switzerland), Switzerland - Brasil 1:2",
+   "cats": [
+    "Association football jerseys of Nike",
+    "CBF branded clothing (Nike)",
+    "Maicon Douglas Sisenando",
+    "Men with shaved heads",
+    "Switzerland - Brazil, 15 Nov 2006"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maicon Douglas Sisenando"
+    ]
+   ],
+   "photoKey": "maicon061115",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maicon Douglas Sisenando\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "480 x 640: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:36:06.712Z"
+}

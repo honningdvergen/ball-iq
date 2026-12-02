@@ -1,0 +1,4339 @@
+{
+ "id": "Q12897",
+ "name": "Pelé",
+ "era": "everyone else",
+ "rank": 4,
+ "category": "Pelé",
+ "categoriesOnRecord": [
+  "Pelé"
+ ],
+ "p18": [
+  "Pele con brasil (cropped).jpg"
+ ],
+ "removed": {
+  "art, by its name": 6,
+  "file name: another player's last name": 54,
+  "not a picture": 64,
+  "file name: a joining word": 73,
+  "file name: another player's whole name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "a scene, by its name": 1,
+  "under 400 px, or very wide": 20,
+  "art, by its text or categories": 4,
+  "licence or author": 51,
+  "description: another player's last name": 42,
+  "a scene, by its text": 2,
+  "also in another person's category": 1,
+  "its text names another player": 4,
+  "its date and its subcategory's year disagree": 1,
+  "his whole name is not in its name or description": 9,
+  "a relative": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pelé"
+   ],
+   "files": 39,
+   "skipped": [
+    [
+     "Pelé in art",
+     "art or objects (\"art\")"
+    ],
+    [
+     "Death and funeral of Pelé",
+     "art or objects"
+    ],
+    [
+     "Xuxa Meneghel",
+     "its title does not name him"
+    ],
+    [
+     "Pelezinho",
+     "its title does not name him"
+    ],
+    [
+     "Pelé Beijoqueiro",
+     "its title is about something else"
+    ],
+    [
+     "Pelé shirts",
+     "shirts or signatures (\"shirts\")"
+    ],
+    [
+     "Things named after Pelé",
+     "not photographs of him (\"named after\")"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by decade"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by posture"
+   ],
+   "files": 0,
+   "skipped": [
+    [
+     "Pelé smiling",
+     "its title is about something else"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé on El Gráfico covers"
+   ],
+   "files": 12,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé in legislation"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by decade",
+    "Pelé in the 1960s"
+   ],
+   "files": 0,
+   "skipped": [
+    [
+     "Pelé in 1960",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1961",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1962",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1963",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1964",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1965",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1966",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1967",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1968",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1969",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by decade",
+    "Pelé in the 1970s"
+   ],
+   "files": 0,
+   "skipped": [
+    [
+     "Pelé in 1970",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1971",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1972",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1973",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1974",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1975",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1976",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1977",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1979",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by decade",
+    "Pelé in the 1980s"
+   ],
+   "files": 0,
+   "skipped": [
+    [
+     "Pelé in 1980",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1981",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1982",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1986",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by decade",
+    "Pelé in the 1990s"
+   ],
+   "files": 0,
+   "skipped": [
+    [
+     "Pelé in 1990",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1991",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1994",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1996",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 1997",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by decade",
+    "Pelé in the 2000s"
+   ],
+   "files": 0,
+   "skipped": [
+    [
+     "Pelé in 2000",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 2004",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 2006",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 2007",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 2008",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 2009",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by decade",
+    "Pelé in the 2010s"
+   ],
+   "files": 0,
+   "skipped": [
+    [
+     "Pelé in 2010",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 2011",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 2012",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 2013",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 2014",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 2015",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 2017",
+     "deeper than two levels"
+    ],
+    [
+     "Pelé in 2018",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1958"
+   ],
+   "files": 15,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1959"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1960"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1961"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1962"
+   ],
+   "files": 15,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1963"
+   ],
+   "files": 23,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1964"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1965"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1966"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1967"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1968"
+   ],
+   "files": 9,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1969"
+   ],
+   "files": 9,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1970"
+   ],
+   "files": 31,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1971"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1972"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1973"
+   ],
+   "files": 15,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1974"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1975"
+   ],
+   "files": 22,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1976"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1977"
+   ],
+   "files": 18,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1979"
+   ],
+   "files": 9,
+   "skipped": [
+    [
+     "Pelé and Diego Maradona meeting, 1979",
+     "deeper than two levels"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1980"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1981"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1982"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1986"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1990"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1991"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1994"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1995"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1996"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 1997"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 2000"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 2004"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 2006"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 2007"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 2008"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 2009"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 2010"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 2011"
+   ],
+   "files": 46,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 2012"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 2013"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 2014"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 2015"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 2017"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Pelé",
+    "Pelé by year",
+    "Pelé in 2018"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 396,
+ "someoneElse": [
+  [
+   "Cris Pinciroli - Recebendo prêmio de destaque do esporte brasileiro das mãos de Pelé,.jpg",
+   "another player's last name",
+   "cris"
+  ],
+  [
+   "Malla y Pelota de los mil goles A74273520241123.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Mamoru Miyao and his team with Pelé 479.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Pele y sivori en mardelplata 1978.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Pelé e Maurice Strong na Rio-92 – 1992 – Cezar Loureiro.jpeg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Pelé is My King (52880701063).jpg",
+   "another player's last name",
+   "king"
+  ],
+  [
+   "Santos de Pelé - La Nación.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Madurga (Boca) y Pelé (Santos) - El Gráfico 2624.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Pele y Didí (Selecionado de Brasil) - El Gráfico 2065.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Pelé (Santos) - El Gráfico 2196.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Pelé (Santos) - El Gráfico 2228.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Pelé (Santos) - El Gráfico 2291.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Pelé (Santos) - El Gráfico 2292.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Decreto de luto nacional pela morte do Rei Pelé (Brasil).png",
+   "another player's last name",
+   "morte"
+  ],
+  [
+   "1958-06-01 Stockholm Saab 92 Pele Zito.jpg",
+   "another player's last name",
+   "zito"
+  ],
+  [
+   "Djalma Santos, Pelé and Gilmar 1958.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gilmar.jpg",
+   "another player's last name",
+   "gilmar"
+  ],
+  [
+   "Pelé vs swedish defenders 1958.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Spelers van de F. C. Santos in Groningen, Pele tijdens het kaarten, Bestanddeelnr 910-4198.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Spelers van de F. C. Santos in Groningen, Pele tijdens het kaarten, Bestanddeelnr 910-4197.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Sánchez y Pelé, Estadio, 1959-04-30 (831).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Óscar Míguez y Pelé.png",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Amistoso contra el Santos.jpg",
+   "another player's last name",
+   "contra"
+  ],
+  [
+   "Newells santos 1961.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Pele en rosario 1961.jpg",
+   "another player's last name",
+   "rosario"
+  ],
+  [
+   "Pelé Sivori Torino 1961.jpg",
+   "another player's last name",
+   "sivori"
+  ],
+  [
+   "Pele river v santos 1962.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Pele santos sombrero.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Pele y Spencer.PNG",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Pelé e Didi jogando damas na concentração da seleção brasileira, Serra Negra, São Paulo, abril de 1962.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Santos v penarol en river 1962 03.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Werner Haberkorn - Retrato da Seleção Brasileira de Futebol de 1962 1 (cropped).jpg",
+   "another player's last name",
+   "werner"
+  ],
+  [
+   "Werner Haberkorn - Retrato da Seleção Brasileira de Futebol de 1962 1.jpg",
+   "another player's last name",
+   "werner"
+  ],
+  [
+   "Italia-Brasile - Pelé + Sandro Mazzola.jpg",
+   "another player's whole name",
+   "sandro mazzola"
+  ],
+  [
+   "Italy v Brazil, 12 May 1963 - Trapattoni and Pelé.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Pelé - Turin, 1963 - Juventus FC v Santos FC.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Gianni rivera and pele in milan.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Pele boca v santos.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Pele rattin bombonera.jpg",
+   "another player's last name",
+   "rattin"
+  ],
+  [
+   "Pele y grillo bombonera.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Orsi gilmar pele en mendoza.jpg",
+   "another player's last name",
+   "orsi"
+  ],
+  [
+   "Pele colon vs santos 1964.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Rattin pele copa naciones.jpg",
+   "another player's last name",
+   "rattin"
+  ],
+  [
+   "Talleres cba v santos 1964.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Benbella-pele-garrincha.jpg",
+   "another player's last name",
+   "garrincha"
+  ],
+  [
+   "Pelé e Robert Kennedy, sem data.tif",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Rosario Central - Santos 1966.png",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "River vs santos pele vs solari.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Dr. Zerbini - Pelé e Abreu Sodré (1968).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Pele rattin bombonera 1968.jpg",
+   "another player's last name",
+   "rattin"
+  ],
+  [
+   "Pelé e Quarentinha, Santos v Paysandu, 1968.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Santos pele tunel.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Aristides Pedro da Silva e Pelé no Estádio Moisés Lucarelli.tif",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Coutinho madurga y pele mardelplata 1970.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "General Hernán Terrazas y su familia con Pelé en el Hotel Copacabana (1970).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Pele en cordoba v talleres 1970.jpg",
+   "another player's last name",
+   "cordoba"
+  ],
+  [
+   "Pele vs uruguay el gol que no hizo pele.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Pelé Mar del Plata 1965.PNG",
+   "another player's last name",
+   "plata"
+  ],
+  [
+   "Zagalo e Pelé, Fundo Correio da Manhã.tif",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Arturo Galarza y el Rey Pelé.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Cejas pele perfumo.jpg",
+   "another player's last name",
+   "perfumo"
+  ],
+  [
+   "Pele santos v corinthians 1971.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Pele and Pas FC players at Azadi Stadium.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Pelé and Anwar Udjang.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Risdianto, Iswadi Idris and Pelé.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Babington y pele en el duco.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Houseman y pele cancha huracan.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Huracan vs santos pele 1973.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Pedro Luiz Paoliello e Laudo Natel (1973).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Pele and Zubaida Tharwat.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Pele y brindisi en el duco.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Pele y ricardoalfieri en el duco 1973.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "President Nixon meeting with Edson \"Pele\" Arantes do Nacimento, retired professional Brazilian soccer player and... - NARA - 194508.tif",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Russo pele casarrascosa.jpg",
+   "another player's last name",
+   "russo"
+  ],
+  [
+   "Russo pele y carrascosa 1973.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3096.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3097.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "President Gerald R. Ford Juggling a Soccer Ball to Pele’s Amusement - NARA - 6829578.jpg",
+   "another player's last name",
+   "nara"
+  ],
+  [
+   "President Gerald R. Ford Watching Pele Head a Soccer Ball in the Rose Garden - NARA - 12082698.jpg",
+   "another player's last name",
+   "rose"
+  ],
+  [
+   "President Gerald R. Ford Watching Pele Head a Soccer Ball in the Rose Garden - NARA - 12082699.jpg",
+   "another player's last name",
+   "rose"
+  ],
+  [
+   "President Gerald R. Ford Watching Pele Head a Soccer Ball in the Rose Garden - NARA - 12082700.jpg",
+   "another player's last name",
+   "rose"
+  ],
+  [
+   "President Gerald R. Ford Watching Pele Kick a Soccer Ball in the Rose Garden - NARA - 12082696.jpg",
+   "another player's last name",
+   "rose"
+  ],
+  [
+   "President Gerald R. Ford Watching Pele Kick a Soccer Ball in the Rose Garden - NARA - 12082697.jpg",
+   "another player's last name",
+   "rose"
+  ],
+  [
+   "Gerald R. Ford with Pele, 1975.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Pele cosmos vs tornado.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Pele debut vs dallas.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Pele vs dallas tornado 1975.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Pelé vs Rochester NASL 1975.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Calberto pele beckenbauer vs santos.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Carlos Alberto comforts Pelé at his final game 1977.jpg",
+   "another player's last name",
+   "carlos"
+  ],
+  [
+   "Muhammad Ali and Pelé 1977.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Pele carlos alberto cosmos.jpg",
+   "another player's last name",
+   "carlos"
+  ],
+  [
+   "Pele cosmos press conference.jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Pele cosmos vs santos.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Pele free kick vs santos.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Pele joy eusebio.jpg",
+   "another player's last name",
+   "eusebio"
+  ],
+  [
+   "Abrazo menotti y pele.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Menotti y pele 1979.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Menotti y pele encuentro 1979.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Pele con la 10 de flamengo 1979.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Zico y pele en flamengo 1979.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "President Ronald Reagan at a soccer demonstration with Pele and Steve Moyers in the Rose Garden (cropped).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "President Ronald Reagan with Soccer Demonstration with Children and Pele and Steve Moyers in The Rose Garden - DPLA - b79248fa1e061ecb4a31aecced47a11c.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "President Ronald Reagan with Soccer Player Pele and President Sarney of Brazi During a State Dinner in The Blue Room - DPLA - d6a5fd3ccd5444ef7bc0a779a4d68148.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Pele by John Mathew Smith.jpg",
+   "another player's last name",
+   "john"
+  ],
+  [
+   "Pelé & Lula.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Jair Rodrigues.jpg",
+   "another player's last name",
+   "rodrigues"
+  ],
+  [
+   "Com Carlos Simon, Tarso Genro, Pelé e deputado Assis (6220678121).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Com João Derly, Pelé e Orlando Silva (6221198394).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Dilma Rousseff e Pelé 1000 dias Copa 2014.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Dilma Rousseff e Pelé TRO Belo Horizonte.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Dilma Rousseff e Pelé, Rio de Janeiro 2011 2.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Dilma Rousseff e Pelé, Rio de Janeiro 2011 3.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Dilma Rousseff e Pelé, Rio de Janeiro 2011.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Dilma Rousseff Pelé Orlando Silva e Antônio Anastasia.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Enrique Meza and Pele.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Pele and Enrique Meza.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Pelé Dilma Rousseff Fernando Pimentel 2011 (cropped).jpg",
+   "another player's last name",
+   "fernando"
+  ],
+  [
+   "Pelé Dilma Rousseff Fernando Pimentel 2011.jpg",
+   "another player's last name",
+   "fernando"
+  ],
+  [
+   "Reunión con Pelé (5727391097).jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Reunión con Pelé (5727947610).jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Reunión con Pelé (5727948004).jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Sérgio Cabral, Pelé e Dilma Rousseff 2011.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Pelé at Credicard Hall, São Paulo, Brazil, in March 2013.jpg",
+   "another player's last name",
+   "hall"
+  ],
+  [
+   "Exposição Brasil, um país, um mundo - Cafu and Pelé.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Exposição Brasil, um país, um mundo - Pelé and Cafu.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "The Chief of the Air Staff, Air Chief Marshal Arup Raha presenting a memento to ‘Soccer King’ Mr. Pele, during the final match of 56th edition of Subroto Cup International Football Tournament, in New Delhi.jpg",
+   "another player's last name",
+   "king"
+  ],
+  [
+   "The ‘Soccer King’ Mr. Pele with the Junior Boys (Under-17) finalists of 56th edition of Subroto Cup International Football Tournament, in New Delhi on October 16, 2015.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "Pelé jump 1958.jpg",
+   "description: another player's last name",
+   "svensson"
+  ],
+  [
+   "Braziliaanse voetbalelftal uit Parijs op Schiphol aangekomen Pele (kop), Bestanddeelnr 915-0967.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Braziliaanse voetbalelftal uit Parijs op Schiphol aangekomen Pele, Bestanddeelnr 915-0969.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Braziliaanse voetbalelftal uit Parijs op Schiphol aangekomen Pele, Bestanddeelnr 915-0970.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "1970 Pele Scores World Cup Goal Against Czechoslovakia.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Ivo Viktor\")"
+  ],
+  [
+   "Pelé waving flag after his final game.jpg",
+   "description: another player's last name",
+   "santos"
+  ],
+  [
+   "Pele - World Economic Forum Annual Meeting Davos 2006.jpg",
+   "description: another player's last name",
+   "nascimento"
+  ],
+  [
+   "Pele 2007.jpg",
+   "its text names another player",
+   "\"vanderlei luxemburgo\""
+  ],
+  [
+   "Pelé África do Sul 2010 4.jpg",
+   "description: another player's last name",
+   "nelson"
+  ],
+  [
+   "Dilma Pele Anastasia Orlando.jpg",
+   "description: another player's last name",
+   "magalhaes"
+  ],
+  [
+   "Pelé em Porto Alegre (6221282943).jpg",
+   "description: another player's last name",
+   "roberto"
+  ],
+  [
+   "Pelé em Porto Alegre (6221283291).jpg",
+   "description: another player's last name",
+   "roberto"
+  ],
+  [
+   "Pelé em Porto Alegre (6221283673).jpg",
+   "description: another player's last name",
+   "roberto"
+  ],
+  [
+   "Pelé em Porto Alegre (6221285039).jpg",
+   "description: another player's last name",
+   "roberto"
+  ],
+  [
+   "Pelé em Porto Alegre (6221285333).jpg",
+   "description: another player's last name",
+   "roberto"
+  ],
+  [
+   "Pelé em Porto Alegre (6221285581).jpg",
+   "description: another player's last name",
+   "roberto"
+  ],
+  [
+   "Pelé em Porto Alegre (6221285847).jpg",
+   "description: another player's last name",
+   "roberto"
+  ],
+  [
+   "Pelé em Porto Alegre (6221286125).jpg",
+   "description: another player's last name",
+   "roberto"
+  ],
+  [
+   "Pelé em Porto Alegre (6221805356).jpg",
+   "description: another player's last name",
+   "roberto"
+  ],
+  [
+   "Pelé em Porto Alegre (6221805678).jpg",
+   "description: another player's last name",
+   "roberto"
+  ],
+  [
+   "Pelé em Porto Alegre (6221805978).jpg",
+   "description: another player's last name",
+   "roberto"
+  ],
+  [
+   "Pelé en La Moneda.jpg",
+   "description: another player's last name",
+   "palacio"
+  ],
+  [
+   "Walquir Mota avec Pelé en 2013.jpg",
+   "its date and its subcategory's year disagree",
+   "2019 in \"Pelé in 2013\""
+  ],
+  [
+   "Pelé 2014 (cropped).jpg",
+   "description: another player's last name",
+   "nascimento"
+  ],
+  [
+   "Pelé presents Geraldo Alckmin a signed jersey 2014.jpg",
+   "description: another player's last name",
+   "nascimento"
+  ],
+  [
+   "1958 VM-final Sverige-Brasilien.jpg",
+   "description: another player's last name",
+   "didi"
+  ],
+  [
+   "Brasil - 1958.jpg",
+   "its text names another player",
+   "\"vicente feola\""
+  ],
+  [
+   "Brasil v suecia equipo 1958.jpg",
+   "its text names another player",
+   "\"djalma santos\""
+  ],
+  [
+   "Brasil national football team before unofficial match against Malmö FF in 1960.jpg",
+   "its text names another player",
+   "\"djalma santos\""
+  ],
+  [
+   "President William J. Clinton Kicking a Soccer Ball - DPLA - 37ba2c68327df7d00558e9bf38f4ee51.jpg",
+   "description: another player's last name",
+   "white"
+  ],
+  [
+   "Zagalloepele.jpg",
+   "description: another player's last name",
+   "zagallo"
+  ],
+  [
+   "Belo Horizonte - MG (6162662070).jpg",
+   "description: another player's last name",
+   "magalhaes"
+  ],
+  [
+   "Brasília - DF (5980762079).jpg",
+   "a relative",
+   "\"filho\""
+  ],
+  [
+   "Brasília - DF (5980763047).jpg",
+   "a relative",
+   "\"filho\""
+  ],
+  [
+   "Brasília - DF (5980764803).jpg",
+   "a relative",
+   "\"filho\""
+  ],
+  [
+   "Brasília - DF (5981323022).jpg",
+   "a relative",
+   "\"filho\""
+  ],
+  [
+   "Reunião Piratini (6220677947).jpg",
+   "description: another player's last name",
+   "silva"
+  ],
+  [
+   "World Economic Forum on Latin America 14 a 15 03 2018 (39951472465).jpg",
+   "description: another player's last name",
+   "michel"
+  ],
+  [
+   "World Economic Forum on Latin America 14 a 15 03 2018 (39951484875).jpg",
+   "description: another player's last name",
+   "michel"
+  ],
+  [
+   "World Economic Forum on Latin America 14 a 15 03 2018 (39951485435).jpg",
+   "description: another player's last name",
+   "michel"
+  ],
+  [
+   "World Economic Forum on Latin America 14 a 15 03 2018 (40137102314).jpg",
+   "description: another player's last name",
+   "michel"
+  ],
+  [
+   "World Economic Forum on Latin America 14 a 15 03 2018 (40137102574).jpg",
+   "description: another player's last name",
+   "michel"
+  ],
+  [
+   "World Economic Forum on Latin America 14 a 15 03 2018 (40137102754).jpg",
+   "description: another player's last name",
+   "michel"
+  ],
+  [
+   "World Economic Forum on Latin America 14 a 15 03 2018 (40137102954).jpg",
+   "description: another player's last name",
+   "michel"
+  ],
+  [
+   "World Economic Forum on Latin America 14 a 15 03 2018 (40137103244).jpg",
+   "description: another player's last name",
+   "michel"
+  ],
+  [
+   "World Economic Forum on Latin America 14 a 15 03 2018 (40137103934).jpg",
+   "description: another player's last name",
+   "michel"
+  ],
+  [
+   "World Economic Forum on Latin America 14 a 15 03 2018 (40803935832).jpg",
+   "description: another player's last name",
+   "michel"
+  ],
+  [
+   "World Economic Forum on Latin America 14 a 15 03 2018 (40845583831).jpg",
+   "description: another player's last name",
+   "michel"
+  ],
+  [
+   "World Economic Forum on Latin America 14 a 15 03 2018 (40845584011).jpg",
+   "description: another player's last name",
+   "michel"
+  ],
+  [
+   "World Economic Forum on Latin America 14 a 15 03 2018 (40845584171).jpg",
+   "description: another player's last name",
+   "michel"
+  ],
+  [
+   "World Economic Forum on Latin America 14 a 15 03 2018 (40845584461).jpg",
+   "description: another player's last name",
+   "michel"
+  ],
+  [
+   "World Economic Forum on Latin America 14 a 15 03 2018 (40845584591).jpg",
+   "description: another player's last name",
+   "michel"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pele, 1965 (closeup).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pele,_1965_(closeup).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Pele%2C_1965_%28closeup%29.jpg/500px-Pele%2C_1965_%28closeup%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 1008,
+    "h": 1343,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Pele%2C_1965_%28closeup%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Anefo",
+   "date": "1965-12-28",
+   "object": "Pele, 1965 (closeup)",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Pele (voetballer) (kop) Datum : 28 december 1965 Trefwoorden : sport, voetballers Fotograaf : Fotograaf Onbekend / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.04 Bestanddeelnummer : 918-6208",
+   "cats": [
+    "Pelé in 1965",
+    "Pelé smiling"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1965"
+    ]
+   ],
+   "photoKey": "pele1965closeup",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1965\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1965, after he was 15, agreeing with its subcategory's year",
+    "1008 x 1343: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Pele Netherlands 1962 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pele_Netherlands_1962_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Pele_Netherlands_1962_%28cropped%29.jpg/500px-Pele_Netherlands_1962_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 628,
+    "original": false
+   },
+   "original": {
+    "w": 1675,
+    "h": 2105,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Pele_Netherlands_1962_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Joop van Bilsen for Anefo",
+   "date": "1962-10-19",
+   "object": "Pele Netherlands 1962 (cropped)",
+   "desc": "Pelé at Schiphol Airport, 19 Oct. 1962",
+   "cats": [
+    "PH-VIB (aircraft)",
+    "Pelé in 1962",
+    "Pelé smiling",
+    "Photographs by Joop van Bilsen at Schiphol Airport (1962)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1962"
+    ]
+   ],
+   "photoKey": "pelenetherlands1962",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1962\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1962, after he was 15, agreeing with its subcategory's year",
+    "1675 x 2105: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Pelé Schiphol 1962 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_Schiphol_1962_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Pel%C3%A9_Schiphol_1962_%28cropped%29.jpg/500px-Pel%C3%A9_Schiphol_1962_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 678,
+    "original": false
+   },
+   "original": {
+    "w": 1192,
+    "h": 1616,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Pel%C3%A9_Schiphol_1962_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Joop van Bilsen for Anefo",
+   "date": "1962-10-19",
+   "object": "Pelé Schiphol 1962 (cropped)",
+   "desc": "Pele, the world's most expensive football player at Schiphol",
+   "cats": [
+    "PH-VIB (aircraft)",
+    "Pelé in 1962",
+    "Pelé smiling",
+    "Photographs by Joop van Bilsen at Schiphol Airport (1962)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1962"
+    ]
+   ],
+   "photoKey": "peleschiphol1962",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1962\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1962, after he was 15, agreeing with its subcategory's year",
+    "1192 x 1616: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Pele, 1965.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pele,_1965.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Pele%2C_1965.jpg/500px-Pele%2C_1965.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 1460,
+    "h": 1946,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Pele%2C_1965.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Anefo",
+   "date": "1965-12-28",
+   "object": "Pele, 1965",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Pele (voetballer) (kop) Datum : 28 december 1965 Trefwoorden : sport, voetballers Fotograaf : Fotograaf Onbekend / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.04 Bestanddeelnummer : 918-6208",
+   "cats": [
+    "Pelé in 1965",
+    "Pelé smiling"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1965"
+    ]
+   ],
+   "photoKey": "pele1965",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1965\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1965, after he was 15, agreeing with its subcategory's year",
+    "1460 x 1946: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Pele Netherlands 1962.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pele_Netherlands_1962.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Pele_Netherlands_1962.jpg/500px-Pele_Netherlands_1962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 763,
+    "original": false
+   },
+   "original": {
+    "w": 2390,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Pele_Netherlands_1962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Joop van Bilsen for Anefo",
+   "date": "1962-10-19",
+   "object": "Pele Netherlands 1962",
+   "desc": "Pelé at Schiphol Airport, 19 Oct. 1962",
+   "cats": [
+    "PH-VIB (aircraft)",
+    "Pelé in 1962",
+    "Pelé smiling",
+    "Photographs by Joop van Bilsen at Schiphol Airport (1962)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1962"
+    ]
+   ],
+   "photoKey": "pelenetherlands1962",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1962\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1962, after he was 15, agreeing with its subcategory's year",
+    "2390 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Pelé Schiphol 1962.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_Schiphol_1962.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Pel%C3%A9_Schiphol_1962.jpg/500px-Pel%C3%A9_Schiphol_1962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1727,
+    "h": 2305,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Pel%C3%A9_Schiphol_1962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Joop van Bilsen for Anefo",
+   "date": "1962-10-19",
+   "object": "Pelé Schiphol 1962",
+   "desc": "Pele, the world's most expensive football player at Schiphol",
+   "cats": [
+    "PH-VIB (aircraft)",
+    "Pelé in 1962",
+    "Pelé smiling",
+    "Photographs by Joop van Bilsen at Schiphol Airport (1962)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1962"
+    ]
+   ],
+   "photoKey": "peleschiphol1962",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1962\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1962, after he was 15, agreeing with its subcategory's year",
+    "1727 x 2305: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Pelé Schiphol 1963.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_Schiphol_1963.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Pel%C3%A9_Schiphol_1963.jpg/500px-Pel%C3%A9_Schiphol_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 685,
+    "original": false
+   },
+   "original": {
+    "w": 1606,
+    "h": 2199,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Pel%C3%A9_Schiphol_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Gelderen, Hugo van / Anefo",
+   "date": "1963-04-29",
+   "object": "Pelé Schiphol 1963",
+   "desc": "Braziliaanse voetbalelftal uit Parijs op Schiphol aangekomen. Pele (kop)",
+   "cats": [
+    "Pelé in 1963",
+    "Pelé smiling",
+    "Photographs by Hugo van Gelderen at Schiphol Airport (1963)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1963"
+    ]
+   ],
+   "photoKey": "peleschiphol1963",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1963\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1963, after he was 15, agreeing with its subcategory's year",
+    "1606 x 2199: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Pelé 1960.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_1960.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Pel%C3%A9_1960.jpg/500px-Pel%C3%A9_1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 394,
+    "original": false
+   },
+   "original": {
+    "w": 3500,
+    "h": 2761,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pel%C3%A9_1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "AFP/SCANPIX",
+   "date": "1960-05-08",
+   "object": "Pelé 1960",
+   "desc": "Pelé dribbling past a defender during Malmö-Brazil 1-7 (Pelé scored 2 goals) at Malmö city stadium .",
+   "cats": [
+    "1960 events in Sweden",
+    "1960 in Malmö",
+    "1960 in association football in Europe",
+    "1960 in sports in Sweden",
+    "Association football matches in Sweden",
+    "Malmö Stadion",
+    "May 1960 in Sweden",
+    "Pelé in 1960",
+    "People of Sweden in 1960",
+    "Players of Malmö FF"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1960"
+    ]
+   ],
+   "photoKey": "pele1960",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1960\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1960, after he was 15, agreeing with its subcategory's year",
+    "3500 x 2761: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Pele triciclo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pele_triciclo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Pele_triciclo.jpg/500px-Pele_triciclo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 660,
+    "original": false
+   },
+   "original": {
+    "w": 682,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Pele_triciclo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Ricardo Alfieri",
+   "date": "1959",
+   "object": "Pele triciclo",
+   "desc": "Pelé riding a tricycle during his stay in Argentina for the South American championship. The photo was taken in Don Torcuato (Buenos Aires), where the Brazilian squad stayed in.",
+   "cats": [
+    "Association football in Argentina in 1959",
+    "El Gráfico, 1959",
+    "Pelé in 1959",
+    "Pelé smiling",
+    "Photographs by Ricardo Alfieri",
+    "Tricycles in Argentina"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1959"
+    ]
+   ],
+   "photoKey": "peletriciclo",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1959\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1959, after he was 15, agreeing with its subcategory's year",
+    "682 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Pele.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pele.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Pele.jpg/500px-Pele.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 817,
+    "original": false
+   },
+   "original": {
+    "w": 1553,
+    "h": 2537,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Pele.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Ralph Alswang ( NARA record: 10601492 )",
+   "date": "Taken on 15 October 1997",
+   "object": "Pele",
+   "desc": "The Minister of Extraordinary Sports Pelé of Brazil in Rio de Janeiro .",
+   "cats": [
+    "1997 in Rio de Janeiro",
+    "Men with association football balls",
+    "October 1997 in Brazil",
+    "Pelé in 1997"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1997"
+    ]
+   ],
+   "photoKey": "pele",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1997\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1997, after he was 15, agreeing with its subcategory's year",
+    "1553 x 2537: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Pelé 2011 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_2011_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Pel%C3%A9_2011_%282%29.jpg/500px-Pel%C3%A9_2011_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 598,
+    "original": false
+   },
+   "original": {
+    "w": 1359,
+    "h": 1626,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Pel%C3%A9_2011_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "tu Foto con el Presidente",
+   "date": "2011-05-15 10:16:58",
+   "object": "Pelé 2011 (2)",
+   "desc": "Pelé em 2011",
+   "cats": [
+    "Pelé in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2011"
+    ]
+   ],
+   "photoKey": "pele20112",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1359 x 1626: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Pelé 2011 (2) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_2011_(2)_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Pel%C3%A9_2011_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 436,
+    "h": 659,
+    "original": true
+   },
+   "original": {
+    "w": 436,
+    "h": 659,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Pel%C3%A9_2011_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "tu Foto con el Presidente",
+   "date": "2011-05-15 10:16:58",
+   "object": "Pelé 2011 (2) (cropped)",
+   "desc": "Pelé em 2011",
+   "cats": [
+    "Pelé in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2011"
+    ]
+   ],
+   "photoKey": "pele20112",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "436 x 659: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Pelé, Invictus foto Marcio Scavone.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9,_Invictus_foto_Marcio_Scavone.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Pel%C3%A9%2C_Invictus_foto_Marcio_Scavone.jpg/500px-Pel%C3%A9%2C_Invictus_foto_Marcio_Scavone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1548,
+    "h": 1548,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Pel%C3%A9%2C_Invictus_foto_Marcio_Scavone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Marcio Scavone",
+   "date": "2000-04-27",
+   "object": "Pelé, Invictus foto Marcio Scavone",
+   "desc": "Portrait of Pelé: Invictus, photo Marcio Scavone",
+   "cats": [
+    "20th-century profile portrait photographs of men, facing left",
+    "Black and white portrait photographs of association football players",
+    "Pelé in 2000"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2000"
+    ]
+   ],
+   "photoKey": "peleinvictusfotomarcioscavone",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2000\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2000, after he was 15, agreeing with its subcategory's year",
+    "1548 x 1548: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Pele 1962 background blurred.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pele_1962_background_blurred.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Pele_1962_background_blurred.jpg/500px-Pele_1962_background_blurred.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 615,
+    "original": false
+   },
+   "original": {
+    "w": 809,
+    "h": 995,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Pele_1962_background_blurred.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Joop van Bilsen / Anefo Bremps did cropping",
+   "date": "1962-10-19",
+   "object": "Pele 1962 background blurred",
+   "desc": "Nederlands: Pele, werelds duurste voetballer op Schiphol English: Pele, the world's most expensive football player at Schiphol",
+   "cats": [
+    "Pelé in 1962",
+    "Pelé smiling",
+    "Santos Futebol Clube"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1962"
+    ]
+   ],
+   "photoKey": "pele1962backgroundblurred",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1962\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1962, after he was 15, agreeing with its subcategory's year",
+    "809 x 995: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Pele cambiandose bombonera.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pele_cambiandose_bombonera.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Pele_cambiandose_bombonera.jpg/500px-Pele_cambiandose_bombonera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 644,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Pele_cambiandose_bombonera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Antonio Legarreta",
+   "date": "1963-09-11",
+   "object": "Pele cambiandose bombonera",
+   "desc": "Pelé changing his shorts in the Copa Libertadores final.",
+   "cats": [
+    "Antonio Legarreta",
+    "Boca Juniors v Santos, 11 September 1963",
+    "El Gráfico, 1963",
+    "Pelé in 1963"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1963"
+    ]
+   ],
+   "photoKey": "pelecambiandosebombonera",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1963\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1963, after he was 15, agreeing with its subcategory's year",
+    "644 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Pele (voetballer) (kop), Bestanddeelnr 918-6208.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pele_(voetballer)_(kop),_Bestanddeelnr_918-6208.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Pele_%28voetballer%29_%28kop%29%2C_Bestanddeelnr_918-6208.jpg/500px-Pele_%28voetballer%29_%28kop%29%2C_Bestanddeelnr_918-6208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 572,
+    "original": false
+   },
+   "original": {
+    "w": 2705,
+    "h": 3094,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Pele_%28voetballer%29_%28kop%29%2C_Bestanddeelnr_918-6208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Anefo",
+   "date": "1965-12-28",
+   "object": "Pele (voetballer) (kop), Bestanddeelnr 918-6208",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Pele (voetballer) (kop) Datum : 28 december 1965 Trefwoorden : sport, voetballers Fotograaf : Fotograaf Onbekend / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.04 Bestanddeelnummer : 918-6208",
+   "cats": [
+    "Pelé in 1965",
+    "Pelé smiling"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1965"
+    ]
+   ],
+   "photoKey": "pelevoetballerkopbestanddeelnr9186208",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1965\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1965, after he was 15, agreeing with its subcategory's year",
+    "2705 x 3094: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Pele Ben.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Pele_Ben.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pele_Ben.JPG/500px-Pele_Ben.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 588,
+    "original": false
+   },
+   "original": {
+    "w": 1449,
+    "h": 1704,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Pele_Ben.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "J Mandalaay",
+   "date": "2006",
+   "object": "Pele Ben",
+   "desc": "Pele and Ben Arogundade",
+   "cats": [
+    "1965 births",
+    "Pelé in 2006"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2006"
+    ]
+   ],
+   "photoKey": "peleben",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2006\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15, agreeing with its subcategory's year",
+    "1449 x 1704: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Pele200802FabioRodriguesPozzebomAgenciaBrasil.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pele200802FabioRodriguesPozzebomAgenciaBrasil.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Pele200802FabioRodriguesPozzebomAgenciaBrasil.jpg/500px-Pele200802FabioRodriguesPozzebomAgenciaBrasil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 771,
+    "original": false
+   },
+   "original": {
+    "w": 1083,
+    "h": 1670,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Pele200802FabioRodriguesPozzebomAgenciaBrasil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5 br",
+   "author": "Fábio Rodrigues Pozzebom/Agência Brasil",
+   "date": "2008-02",
+   "object": "Pele200802FabioRodriguesPozzebomAgenciaBrasil",
+   "desc": "Pelé",
+   "cats": [
+    "Pelé in 2008"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2008"
+    ]
+   ],
+   "photoKey": "pele200802fabiorodriguespozzebomagenciabrasil",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2008\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15, agreeing with its subcategory's year",
+    "1083 x 1670: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Soccer Pelé.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Soccer_Pel%C3%A9.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Soccer_Pel%C3%A9.jpg/500px-Soccer_Pel%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 618,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 742,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Soccer_Pel%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "NEWS FLIX",
+   "date": "2026-03-17",
+   "object": "Soccer Pelé",
+   "desc": "Bildnummer: 00401103 Datum: 21.06.1970 Copyright: imago/WEREKPelÈ (Brasilien) jubelt; Nationaltrikot, Pele, Vneg, Vsw, hoch, close, Jubel, jubeln, Torjubel, Siegerpose, Jubelpose, Schrei, schreien, br¸llen, Freudenschrei Weltmeisterschaft 1970, Finale, Endspiel, L‰nderspiel, Nationalmannschaft, Nationalteam Mexico-City Estadio Azteca, Azteken Stadion Freude,Begeisterung, Fuﬂball WM Herren Mannschaft Mexiko Einzelbild optimistisch Aktion Werbemotiv Personen",
+   "cats": [
+    "Pelé"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pelé"
+    ]
+   ],
+   "photoKey": "soccerpele",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pelé\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "600 x 742: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Netherlands-Brazil 1963-05-02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Netherlands-Brazil_1963-05-02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Netherlands-Brazil_1963-05-02.jpg/500px-Netherlands-Brazil_1963-05-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 401,
+    "original": false
+   },
+   "original": {
+    "w": 1596,
+    "h": 1281,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Netherlands-Brazil_1963-05-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Jack de Nijs for Anefo",
+   "date": "1963-05-02",
+   "object": "Netherlands-Brazil 1963-05-02",
+   "desc": "Nederland tegen Brazilie 1-0. P. Graafland in duel met Pele v.l.n.r. Klaassens, Markos, Nij en Haak",
+   "cats": [
+    "1963 photographs by Jack de Nijs",
+    "Pelé in 1963"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1963"
+    ]
+   ],
+   "photoKey": "netherlandsbrazil19630502",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1963\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1963, after he was 15, agreeing with its subcategory's year",
+    "1596 x 1281: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "Pelé 1960 darker scan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_1960_darker_scan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Pel%C3%A9_1960_darker_scan.jpg/500px-Pel%C3%A9_1960_darker_scan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 395,
+    "original": false
+   },
+   "original": {
+    "w": 4734,
+    "h": 3744,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Pel%C3%A9_1960_darker_scan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "AFP/SCANPIX",
+   "date": "8 May 1960",
+   "object": "Pelé 1960 darker scan",
+   "desc": "Pelé dribbling past a defender during Malmö-Brazil 1-7 (Pelé scored 2 goals) at Malmö city stadium .",
+   "cats": [
+    "1960 events in Sweden",
+    "1960 in Malmö",
+    "1960 in association football in Europe",
+    "1960 in sports in Sweden",
+    "Association football matches in Sweden",
+    "Malmö Stadion",
+    "May 1960 in Sweden",
+    "Pelé in 1960",
+    "People of Sweden in 1960",
+    "Players of Malmö FF"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1960"
+    ]
+   ],
+   "photoKey": "pele1960darkerscan",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1960\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1960, after he was 15, agreeing with its subcategory's year",
+    "4734 x 3744: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "Pelé Africa do Sul Cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_Africa_do_Sul_Cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Pel%C3%A9_Africa_do_Sul_Cropped.jpg/500px-Pel%C3%A9_Africa_do_Sul_Cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 681,
+    "original": false
+   },
+   "original": {
+    "w": 1544,
+    "h": 2104,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Pel%C3%A9_Africa_do_Sul_Cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Marcello Casal Jr./ABr",
+   "date": "2010-06-10",
+   "object": "Pelé Africa do Sul Cropped",
+   "desc": "Pelé no encontro com crianças africanas, onde reforçou a importância da Copa na África do Sul. O rei do futebol ainda aproveitou o evento para incentivar as crianças a praticarem o esporte.",
+   "cats": [
+    "Pelé in 2010",
+    "Pelé smiling"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2010"
+    ]
+   ],
+   "photoKey": "peleafricadosul",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "1544 x 2104: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "PeleSheffield.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PeleSheffield.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/PeleSheffield.jpg/500px-PeleSheffield.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 616,
+    "original": false
+   },
+   "original": {
+    "w": 864,
+    "h": 1065,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/PeleSheffield.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "johnthescone from Sheffield",
+   "date": "2007-11-08 19:53",
+   "object": "PeleSheffield",
+   "desc": "Pele at the Sheffield F.C. v Inter Milan game.",
+   "cats": [
+    "Association football mascots of England",
+    "Mascots depicting people",
+    "Pelé in 2007",
+    "Sheffield F.C."
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2007"
+    ]
+   ],
+   "photoKey": "pelesheffield",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2007\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15, agreeing with its subcategory's year",
+    "864 x 1065: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "Pele rio 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pele_rio_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Pele_rio_2016.jpg/500px-Pele_rio_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 513,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 616,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Pele_rio_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Atr1992",
+   "date": "2009-08-08",
+   "object": "Pele rio 2016",
+   "desc": "Pele was part of the Rio 2016 presentation to the ANOCA General Assembly on Tuesday. (ATR/Panasonic: Lumix)",
+   "cats": [
+    "Pelé in 2009",
+    "Pelé smiling",
+    "Rio de Janeiro bid for the 2016 Summer Olympics"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2009"
+    ]
+   ],
+   "photoKey": "pelerio2016",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2009\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15, agreeing with its subcategory's year",
+    "600 x 616: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "Pele CISM - Torch.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pele_CISM_-_Torch.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Pele_CISM_-_Torch.jpg/500px-Pele_CISM_-_Torch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 774,
+    "original": false
+   },
+   "original": {
+    "w": 1550,
+    "h": 2400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Pele_CISM_-_Torch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "U.S. Army",
+   "date": "2011-07-16 18:11:41",
+   "object": "Pele CISM - Torch",
+   "desc": "Pele, a member of the Brazilian Army Football Team during the 1950s who is widely regarded as the world's greatest soccer player of all time, prepares to light the cauldron at Estadio Olimpico Joao Havelange during the Opening Ceremony of Conseil International du Sport Militaire's 5th Military World Games on July 16 in Rio de Janeiro, Brazil. U.S. Army photo by Tim Hipps, IMCOM Public Affairs",
+   "cats": [
+    "2011 Military World Games",
+    "Pelé in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2011"
+    ]
+   ],
+   "photoKey": "pelecismtorch",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1550 x 2400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 26,
+   "file": "Pelé - El Gráfico 2038.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_-_El_Gr%C3%A1fico_2038.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Pel%C3%A9_-_El_Gr%C3%A1fico_2038.jpg/500px-Pel%C3%A9_-_El_Gr%C3%A1fico_2038.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 701,
+    "original": false
+   },
+   "original": {
+    "w": 1426,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Pel%C3%A9_-_El_Gr%C3%A1fico_2038.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "El Gráfico",
+   "date": null,
+   "object": "Pelé - El Gráfico 2038",
+   "desc": "El Grafico del 03 de Octubre de 1958. Edicion 2038",
+   "cats": [
+    "El Gráfico, 1958",
+    "Pelé in 1958",
+    "Pelé on El Gráfico covers",
+    "Pelé smiling"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé on El Gráfico covers"
+    ],
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1958"
+    ]
+   ],
+   "photoKey": "peleelgrafico2038",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé on El Gráfico covers\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "1426 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 27,
+   "file": "Maracanã Pelé footprints.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maracan%C3%A3_Pel%C3%A9_footprints.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Maracan%C3%A3_Pel%C3%A9_footprints.jpg/500px-Maracan%C3%A3_Pel%C3%A9_footprints.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2560,
+    "h": 1920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Maracan%C3%A3_Pel%C3%A9_footprints.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Emesbe",
+   "date": "2008-11",
+   "object": "Maracanã Pelé footprints",
+   "desc": "footprints of Pelé in Maracanã stadium",
+   "cats": [
+    "Pelé",
+    "Pelé footprints at Calçada da Fama do Maracanã"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pelé"
+    ]
+   ],
+   "photoKey": "maracanapelefootprints",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pelé\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "2560 x 1920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 28,
+   "file": "Pele en mexico 1986.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pele_en_mexico_1986.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Pele_en_mexico_1986.jpg/500px-Pele_en_mexico_1986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 526,
+    "original": false
+   },
+   "original": {
+    "w": 610,
+    "h": 642,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Pele_en_mexico_1986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Héctor Maffuche",
+   "date": "1986-06",
+   "object": "Pele en mexico 1986",
+   "desc": "Pelé during an interview with El Gráfico",
+   "cats": [
+    "Association football in El Gráfico in 1986",
+    "Brazil at the 1986 FIFA World Cup",
+    "Pelé in 1986"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1986"
+    ]
+   ],
+   "photoKey": "peleenmexico1986",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1986\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1986, after he was 15, agreeing with its subcategory's year",
+    "610 x 642: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 29,
+   "file": "Pele rio 2016 Invert.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pele_rio_2016_Invert.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Pele_rio_2016_Invert.jpg/500px-Pele_rio_2016_Invert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 513,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 616,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Pele_rio_2016_Invert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Atr1992",
+   "date": "2009-07-07 00:35:50",
+   "object": "Pele rio 2016 Invert",
+   "desc": "Pele was part of the Rio 2016 presentation to the ANOCA General Assembly on Tuesday. (ATR/Panasonic: Lumix)",
+   "cats": [
+    "Pelé in 2009",
+    "Pelé smiling",
+    "Rio de Janeiro bid for the 2016 Summer Olympics"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2009"
+    ]
+   ],
+   "photoKey": "pelerio2016invert",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2009\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15, agreeing with its subcategory's year",
+    "600 x 616: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 30,
+   "file": "Pelé in Johannesburg 2010-06-10 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_in_Johannesburg_2010-06-10_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Pel%C3%A9_in_Johannesburg_2010-06-10_1.jpg/500px-Pel%C3%A9_in_Johannesburg_2010-06-10_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 330,
+    "original": false
+   },
+   "original": {
+    "w": 3500,
+    "h": 2312,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Pel%C3%A9_in_Johannesburg_2010-06-10_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Marcello Casal Jr./ABr",
+   "date": "2010-06-10",
+   "object": "Pelé in Johannesburg 2010-06-10 1",
+   "desc": "Joanesburgo (África do Sul) - Durante encontro com crianças sul-africanas, Pelé assiste e participa de dança com nativo.",
+   "cats": [
+    "Johannesburg during FIFA World Cup 2010",
+    "Pelé in 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2010"
+    ]
+   ],
+   "photoKey": "peleinjohannesburg201006101",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "3500 x 2312: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 31,
+   "file": "Pelé in Johannesburg 2010-06-10 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_in_Johannesburg_2010-06-10_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Pel%C3%A9_in_Johannesburg_2010-06-10_2.jpg/500px-Pel%C3%A9_in_Johannesburg_2010-06-10_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 322,
+    "original": false
+   },
+   "original": {
+    "w": 3500,
+    "h": 2254,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Pel%C3%A9_in_Johannesburg_2010-06-10_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Marcello Casal Jr./ABr",
+   "date": "2010-06-10",
+   "object": "Pelé in Johannesburg 2010-06-10 2",
+   "desc": "Joanesburgo (África do Sul) - Durante encontro com crianças sul-africanas, Pelé assiste e participa de dança com nativo.",
+   "cats": [
+    "Johannesburg during FIFA World Cup 2010",
+    "Pelé in 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2010"
+    ]
+   ],
+   "photoKey": "peleinjohannesburg201006102",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "3500 x 2254: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 32,
+   "file": "Pelé-Lula-Marisa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9-Lula-Marisa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Pel%C3%A9-Lula-Marisa.jpg/500px-Pel%C3%A9-Lula-Marisa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 2464,
+    "h": 1648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Pel%C3%A9-Lula-Marisa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Ricardo Stuckert/PT",
+   "date": "2004-07-13",
+   "object": "Pelé-Lula-Marisa",
+   "desc": "Pelé (right) with Lula (left) and Dona Marisa (center)",
+   "cats": [
+    "Luiz Inácio Lula da Silva in 2004",
+    "Marisa Letícia in 2004",
+    "Pelé in 2004",
+    "Pelé smiling"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2004"
+    ]
+   ],
+   "photoKey": "pelelulamarisa",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2004\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2004, after he was 15, agreeing with its subcategory's year",
+    "2464 x 1648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 33,
+   "file": "Nederland tegen Brazilie 1-0 P Graafland in duel met Pele vlnr Groot, Klaa, Bestanddeelnr 915-1120.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nederland_tegen_Brazilie_1-0_P_Graafland_in_duel_met_Pele_vlnr_Groot,_Klaa,_Bestanddeelnr_915-1120.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Nederland_tegen_Brazilie_1-0_P_Graafland_in_duel_met_Pele_vlnr_Groot%2C_Klaa%2C_Bestanddeelnr_915-1120.jpg/500px-Nederland_tegen_Brazilie_1-0_P_Graafland_in_duel_met_Pele_vlnr_Groot%2C_Klaa%2C_Bestanddeelnr_915-1120.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 506,
+    "original": false
+   },
+   "original": {
+    "w": 2591,
+    "h": 2624,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Nederland_tegen_Brazilie_1-0_P_Graafland_in_duel_met_Pele_vlnr_Groot%2C_Klaa%2C_Bestanddeelnr_915-1120.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Jack de Nijs for Anefo",
+   "date": "1963-05-02",
+   "object": "Nederland tegen Brazilie 1-0 P Graafland in duel met Pele vlnr Groot, Klaa, Bestanddeelnr 915-1120",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Nederland tegen Brazilie 1-0. P. Graafland in duel met Pele v.l.n.r. Groot, Klaassens, Markos, Nij en Haak Datum : 2 mei 1963 Trefwoorden : duels, sport, voetbal Persoonsnaam : Graafland, P., Groot, Haak, Klaassens Fotograaf : Nijs, Jac. de / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.03 Bestanddeelnummer : 915-1120",
+   "cats": [
+    "Eddy Pieters Graafland",
+    "Football photography by Jack de Nijs",
+    "Guus Haak",
+    "Henk Groot",
+    "Jan Klaassens",
+    "Marcos Pereira Martins",
+    "Netherlands v Brazil, 2 May 1963",
+    "Ney de Oliveira",
+    "Pelé in 1963"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1963"
+    ]
+   ],
+   "photoKey": "nederlandtegenbrazilie10pgraaflandinduelmetpelevlnrgrootklaabestanddeelnr9151120",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1963\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1963, after he was 15, agreeing with its subcategory's year",
+    "2591 x 2624: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 34,
+   "file": "Pele farewell cosmos jersey.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pele_farewell_cosmos_jersey.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Pele_farewell_cosmos_jersey.jpg/500px-Pele_farewell_cosmos_jersey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 432,
+    "original": false
+   },
+   "original": {
+    "w": 525,
+    "h": 454,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Pele_farewell_cosmos_jersey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Ricardo Alfieri, Jr.",
+   "date": "1977-10-01",
+   "object": "Pele farewell cosmos jersey",
+   "desc": "Pelé after the match, wearing the Cosmos jersey for the last time.",
+   "cats": [
+    "New York Cosmos v Santos, 1 October 1977",
+    "Pelé in 1977"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1977"
+    ]
+   ],
+   "photoKey": "pelefarewellcosmosjersey",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1977\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1977, after he was 15, agreeing with its subcategory's year",
+    "525 x 454: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 35,
+   "file": "Pelé in a traditional Lebanese hat.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_in_a_traditional_Lebanese_hat.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Pel%C3%A9_in_a_traditional_Lebanese_hat.png/500px-Pel%C3%A9_in_a_traditional_Lebanese_hat.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 397,
+    "original": false
+   },
+   "original": {
+    "w": 1928,
+    "h": 1530,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Pel%C3%A9_in_a_traditional_Lebanese_hat.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "OLJ Archives",
+   "date": "1975",
+   "object": "Pelé in a traditional Lebanese hat",
+   "desc": "Brazilian football player Pelé in a traditional Lebanese hat (Labbade), in Beirut Lebanon 1975",
+   "cats": [
+    "Lebanon",
+    "Pelé in 1975",
+    "Pelé smiling",
+    "People wearing labbades"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1975"
+    ]
+   ],
+   "photoKey": "peleinatraditionallebanesehat",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1975\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1975, after he was 15, agreeing with its subcategory's year",
+    "1928 x 1530: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 36,
+   "file": "Pelé África do Sul 2010 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_%C3%81frica_do_Sul_2010_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Pel%C3%A9_%C3%81frica_do_Sul_2010_1.jpg/500px-Pel%C3%A9_%C3%81frica_do_Sul_2010_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 341,
+    "original": false
+   },
+   "original": {
+    "w": 3500,
+    "h": 2387,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Pel%C3%A9_%C3%81frica_do_Sul_2010_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Marcello Casal Jr./ABr",
+   "date": "2010-06-10",
+   "object": "Pelé África do Sul 2010 1",
+   "desc": "Pelé no encontro com crianças africanas, onde reforçou a importância da Copa na África do Sul. O rei do futebol ainda aproveitou o evento para incentivar as crianças a praticarem o esporte.",
+   "cats": [
+    "Pelé in 2010",
+    "Pelé smiling"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2010"
+    ]
+   ],
+   "photoKey": "peleafricadosul20101",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "3500 x 2387: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 37,
+   "file": "Pelé África do Sul 2010 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_%C3%81frica_do_Sul_2010_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Pel%C3%A9_%C3%81frica_do_Sul_2010_2.jpg/500px-Pel%C3%A9_%C3%81frica_do_Sul_2010_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 338,
+    "original": false
+   },
+   "original": {
+    "w": 3500,
+    "h": 2369,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Pel%C3%A9_%C3%81frica_do_Sul_2010_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Marcello Casal Jr./ABr",
+   "date": "2010-06-10",
+   "object": "Pelé África do Sul 2010 2",
+   "desc": "Pelé no encontro com crianças africanas, onde reforçou a importância da Copa na África do Sul. O rei do futebol ainda aproveitou o evento para incentivar as crianças a praticarem o esporte.",
+   "cats": [
+    "Pelé in 2010",
+    "Pelé smiling"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2010"
+    ]
+   ],
+   "photoKey": "peleafricadosul20102",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "3500 x 2369: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 38,
+   "file": "Pele autographed Ball.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pele_autographed_Ball.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Pele_autographed_Ball.jpg/500px-Pele_autographed_Ball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 563,
+    "h": 422,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Pele_autographed_Ball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ken Banks",
+   "date": "2006-09-24",
+   "object": "Pele autographed Ball",
+   "desc": "Ball autographed by Pelé",
+   "cats": [
+    "Pelé",
+    "Telstar like footballs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pelé"
+    ]
+   ],
+   "photoKey": "peleautographedball",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pelé\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "563 x 422: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 39,
+   "file": "Fútbol Diseñando una pasión - 51.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:F%C3%BAtbol_Dise%C3%B1ando_una_pasi%C3%B3n_-_51.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/F%C3%BAtbol_Dise%C3%B1ando_una_pasi%C3%B3n_-_51.jpg/500px-F%C3%BAtbol_Dise%C3%B1ando_una_pasi%C3%B3n_-_51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5568,
+    "h": 3712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/F%C3%BAtbol_Dise%C3%B1ando_una_pasi%C3%B3n_-_51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "ProtoplasmaKid",
+   "date": "2026-06-26 13:39:47",
+   "object": "Fútbol Diseñando una pasión - 51",
+   "desc": "Soccer cleats worn by Pelé. Collection on display at the exhibition “Soccer: Designing a Passion,” Franz Mayer Museum, Mexico City.",
+   "cats": [
+    "2026 photographs by User:ProtoplasmaKid",
+    "Fútbol: Diseñando una pasión",
+    "Pelé"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pelé"
+    ]
+   ],
+   "photoKey": "futboldisenandounapasion51",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pelé\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5568 x 3712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 40,
+   "file": "Fútbol Diseñando una pasión - 52.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:F%C3%BAtbol_Dise%C3%B1ando_una_pasi%C3%B3n_-_52.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/F%C3%BAtbol_Dise%C3%B1ando_una_pasi%C3%B3n_-_52.jpg/500px-F%C3%BAtbol_Dise%C3%B1ando_una_pasi%C3%B3n_-_52.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5568,
+    "h": 3712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/F%C3%BAtbol_Dise%C3%B1ando_una_pasi%C3%B3n_-_52.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "ProtoplasmaKid",
+   "date": "2026-06-26 13:39:53",
+   "object": "Fútbol Diseñando una pasión - 52",
+   "desc": "Soccer cleats worn by Pelé. Collection on display at the exhibition “Soccer: Designing a Passion,” Franz Mayer Museum, Mexico City.",
+   "cats": [
+    "2026 photographs by User:ProtoplasmaKid",
+    "Fútbol: Diseñando una pasión",
+    "Pelé"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pelé"
+    ]
+   ],
+   "photoKey": "futboldisenandounapasion52",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pelé\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5568 x 3712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 41,
+   "file": "Pelé Soccer New York Times Square (May 2023).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_Soccer_New_York_Times_Square_(May_2023).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Pel%C3%A9_Soccer_New_York_Times_Square_%28May_2023%29.JPG/500px-Pel%C3%A9_Soccer_New_York_Times_Square_%28May_2023%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 586,
+    "original": false
+   },
+   "original": {
+    "w": 2648,
+    "h": 3104,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Pel%C3%A9_Soccer_New_York_Times_Square_%28May_2023%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Benoît Prieur",
+   "date": "2023-05-21 09:55:55",
+   "object": "Pelé Soccer New York Times Square (May 2023)",
+   "desc": "Pelé Soccer New York Times Square (May 2023).",
+   "cats": [
+    "Clothing shops in New York City",
+    "May 2023 in Times Square",
+    "Pelé",
+    "Shops in Manhattan",
+    "Shops in New York City photographed in 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pelé"
+    ]
+   ],
+   "photoKey": "pelesoccernewyorktimessquaremay2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pelé\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2648 x 3104: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 42,
+   "file": "Portret Pelé in Mariott Amsterdam, 1981 - 18.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portret_Pel%C3%A9_in_Mariott_Amsterdam,_1981_-_18.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Portret_Pel%C3%A9_in_Mariott_Amsterdam%2C_1981_-_18.jpg/500px-Portret_Pel%C3%A9_in_Mariott_Amsterdam%2C_1981_-_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 3438,
+    "h": 2305,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Portret_Pel%C3%A9_in_Mariott_Amsterdam%2C_1981_-_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Fotopersbureau De Boer",
+   "date": "1981-05-12",
+   "object": "Portret Pelé in Mariott Amsterdam, 1981 - 18",
+   "desc": "Portret Pelé in Mariott Amsterdam, 1981",
+   "cats": [
+    "1981 in Amsterdam",
+    "Events at Marriott Hotel, Amsterdam",
+    "Pelé in 1981"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1981"
+    ]
+   ],
+   "photoKey": "portretpeleinmariottamsterdam198118",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1981\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1981, after he was 15, agreeing with its subcategory's year",
+    "3438 x 2305: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 43,
+   "file": "Portret Pelé in Mariott Amsterdam, 1981 - 20.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portret_Pel%C3%A9_in_Mariott_Amsterdam,_1981_-_20.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Portret_Pel%C3%A9_in_Mariott_Amsterdam%2C_1981_-_20.jpg/500px-Portret_Pel%C3%A9_in_Mariott_Amsterdam%2C_1981_-_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 336,
+    "original": false
+   },
+   "original": {
+    "w": 3478,
+    "h": 2339,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Portret_Pel%C3%A9_in_Mariott_Amsterdam%2C_1981_-_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Fotopersbureau De Boer",
+   "date": "12-05-1981",
+   "object": "Portret Pelé in Mariott Amsterdam, 1981 - 20",
+   "desc": "Portret Pelé in Mariott Amsterdam, 1981",
+   "cats": [
+    "1981 in Amsterdam",
+    "Events at Marriott Hotel, Amsterdam",
+    "Pelé in 1981"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1981"
+    ]
+   ],
+   "photoKey": "portretpeleinmariottamsterdam198120",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1981\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1981, after he was 15, agreeing with its subcategory's year",
+    "3478 x 2339: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 44,
+   "file": "5th Military World Games in Rio de Janeiro 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:5th_Military_World_Games_in_Rio_de_Janeiro_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/5th_Military_World_Games_in_Rio_de_Janeiro_2011.jpg/500px-5th_Military_World_Games_in_Rio_de_Janeiro_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 700,
+    "original": false
+   },
+   "original": {
+    "w": 1501,
+    "h": 2100,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/5th_Military_World_Games_in_Rio_de_Janeiro_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Tim Hipps, U.S. Army",
+   "date": "2011-07-16",
+   "object": "5th Military World Games in Rio de Janeiro 2011",
+   "desc": "Pele, a member of the Brazilian Army Football Team during the 1950s and widely regarded as the world's all-time greatest soccer player, prepares to light the cauldron during the opening ceremony of Conseil International du Sport Militaire's 5th Military World Games at Olympic Stadium in Rio de Janeiro, Brazil, July 16, 2011.",
+   "cats": [
+    "2011 Military World Games",
+    "Pelé in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2011"
+    ]
+   ],
+   "photoKey": "5thmilitaryworldgamesinriodejaneiro2011",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2011\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1501 x 2100: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 45,
+   "file": "Decreto municipal da AVENIDA REI PELÉ (Rio de Janeiro, Brasil).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Decreto_municipal_da_AVENIDA_REI_PEL%C3%89_(Rio_de_Janeiro,_Brasil).png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Decreto_municipal_da_AVENIDA_REI_PEL%C3%89_%28Rio_de_Janeiro%2C_Brasil%29.png/500px-Decreto_municipal_da_AVENIDA_REI_PEL%C3%89_%28Rio_de_Janeiro%2C_Brasil%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 468,
+    "original": false
+   },
+   "original": {
+    "w": 1733,
+    "h": 1621,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Decreto_municipal_da_AVENIDA_REI_PEL%C3%89_%28Rio_de_Janeiro%2C_Brasil%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Governo Municipal do Rio de Janeiro",
+   "date": "4 de janeiro de 2023",
+   "object": "Decreto municipal da AVENIDA REI PELÉ (Rio de Janeiro, Brasil)",
+   "desc": "Decreto municipal da cidade do Rio de janeiro, publicado em 4 de janeiro de 2023, no o Diário Oficial da cidade do Rio de janeiro que denomina a Avenida Rei Pelé.",
+   "cats": [
+    "Eduardo Paes",
+    "Pelé in legislation"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé in legislation"
+    ]
+   ],
+   "photoKey": "decretomunicipaldaavenidareipeleriodejaneirobrasil",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé in legislation\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15, agreeing with its subcategory's year",
+    "1733 x 1621: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 46,
+   "file": "Pelé kissing the ball after his thousandth goal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_kissing_the_ball_after_his_thousandth_goal.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Pel%C3%A9_kissing_the_ball_after_his_thousandth_goal.jpg/500px-Pel%C3%A9_kissing_the_ball_after_his_thousandth_goal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 345,
+    "original": false
+   },
+   "original": {
+    "w": 1158,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Pel%C3%A9_kissing_the_ball_after_his_thousandth_goal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Indalécio Wanderley for O Cruzeiro/EM/D.A Press",
+   "date": "1969-11-19",
+   "object": "Pelé kissing the ball after his thousandth goal",
+   "desc": "Pelé inside the opposing net, kissing the ball after scoring his thousandth goal.",
+   "cats": [
+    "Pelé in 1969"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1969"
+    ]
+   ],
+   "photoKey": "pelekissingtheballafterhisthousandthgoal",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1969\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1969, after he was 15, agreeing with its subcategory's year",
+    "1158 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 47,
+   "file": "Pelé retrieving the ball after his thousandth goal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_retrieving_the_ball_after_his_thousandth_goal.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Pel%C3%A9_retrieving_the_ball_after_his_thousandth_goal.jpg/500px-Pel%C3%A9_retrieving_the_ball_after_his_thousandth_goal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 364,
+    "original": false
+   },
+   "original": {
+    "w": 1098,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Pel%C3%A9_retrieving_the_ball_after_his_thousandth_goal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Indalécio Wanderley for O Cruzeiro/EM/D.A Press",
+   "date": "1969-11-19",
+   "object": "Pelé retrieving the ball after his thousandth goal",
+   "desc": "Pelé entering the opposing net and retrieving the ball after scoring his thousandth goal.",
+   "cats": [
+    "Pelé in 1969"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1969"
+    ]
+   ],
+   "photoKey": "peleretrievingtheballafterhisthousandthgoal",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1969\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1969, after he was 15, agreeing with its subcategory's year",
+    "1098 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 48,
+   "file": "Michael Wildes, Pele, outside airplane, April 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Wildes,_Pele,_outside_airplane,_April_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Michael_Wildes%2C_Pele%2C_outside_airplane%2C_April_2014.jpg/500px-Michael_Wildes%2C_Pele%2C_outside_airplane%2C_April_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Michael_Wildes%2C_Pele%2C_outside_airplane%2C_April_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Amy Wildes",
+   "date": "2014-04",
+   "object": "Michael Wildes, Pele, outside airplane, April 2014",
+   "desc": "This is a picture of Brazilian soccer star Pelé with his immigration lawyer, Michael Wildes. The picture was taken in April 2014 after Wildes obtained an O-1 visa for Pelé.",
+   "cats": [
+    "Michael Wildes",
+    "Pelé in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2014"
+    ]
+   ],
+   "photoKey": "michaelwildespeleoutsideairplaneapril2014",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 49,
+   "file": "Joe Biden meeting Pele at the 2010 World Cup.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Biden_meeting_Pele_at_the_2010_World_Cup.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Joe_Biden_meeting_Pele_at_the_2010_World_Cup.jpg/500px-Joe_Biden_meeting_Pele_at_the_2010_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 640,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Joe_Biden_meeting_Pele_at_the_2010_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "David Lienemann",
+   "date": "2010-06",
+   "object": "Joe Biden meeting Pele at the 2010 World Cup",
+   "desc": "Joe Biden meeting Pele at the 2010 World Cup",
+   "cats": [
+    "Joe Biden attends the 2010 FIFA World Cup",
+    "Joe Biden leaning forward",
+    "Joe Biden standing",
+    "Joe Biden tilting head",
+    "Joe Biden with sportspeople",
+    "Pelé in 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2010"
+    ]
+   ],
+   "photoKey": "joebidenmeetingpeleatthe2010worldcup",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "640 x 640: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 50,
+   "file": "Exposição Brasil, um país, um mundo - Pelé 1.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Exposi%C3%A7%C3%A3o_Brasil,_um_pa%C3%ADs,_um_mundo_-_Pel%C3%A9_1.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Exposi%C3%A7%C3%A3o_Brasil%2C_um_pa%C3%ADs%2C_um_mundo_-_Pel%C3%A9_1.JPG/500px-Exposi%C3%A7%C3%A3o_Brasil%2C_um_pa%C3%ADs%2C_um_mundo_-_Pel%C3%A9_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 399,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 2391,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Exposi%C3%A7%C3%A3o_Brasil%2C_um_pa%C3%ADs%2C_um_mundo_-_Pel%C3%A9_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Valter Campanato / Agência Brasil",
+   "date": "2014-02-23 15:58:24",
+   "object": "Exposição Brasil, um país, um mundo - Pelé 1",
+   "desc": "Pelé at exhibition \"Brasil, um país, um mundo\", Brasília, December 2013",
+   "cats": [
+    "Pelé in 2014",
+    "Pelé shirts"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2014"
+    ]
+   ],
+   "photoKey": "exposicaobrasilumpaisummundopele1",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "3000 x 2391: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 51,
+   "file": "Exposição Brasil, um país, um mundo - Pelé 2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Exposi%C3%A7%C3%A3o_Brasil,_um_pa%C3%ADs,_um_mundo_-_Pel%C3%A9_2.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Exposi%C3%A7%C3%A3o_Brasil%2C_um_pa%C3%ADs%2C_um_mundo_-_Pel%C3%A9_2.JPG/500px-Exposi%C3%A7%C3%A3o_Brasil%2C_um_pa%C3%ADs%2C_um_mundo_-_Pel%C3%A9_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 1996,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Exposi%C3%A7%C3%A3o_Brasil%2C_um_pa%C3%ADs%2C_um_mundo_-_Pel%C3%A9_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Valter Campanato / Agência Brasil",
+   "date": "2014-02-23 15:58:04",
+   "object": "Exposição Brasil, um país, um mundo - Pelé 2",
+   "desc": "CafuPeléDecember 2013",
+   "cats": [
+    "Pelé in 2014",
+    "Pelé shirts"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2014"
+    ]
+   ],
+   "photoKey": "exposicaobrasilumpaisummundopele2",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "3000 x 1996: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 52,
+   "file": "Pelé.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Pel%C3%A9.jpg/500px-Pel%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 679,
+    "original": false
+   },
+   "original": {
+    "w": 840,
+    "h": 1140,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Pel%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Ricardo Stuckert/PR",
+   "date": "2004-07-13",
+   "object": "Pelé",
+   "desc": "The former Brazilian soccer player Pelé",
+   "cats": [
+    "Men with yellow background",
+    "Pelé in 2004",
+    "Pelé smiling"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2004"
+    ]
+   ],
+   "photoKey": "pele",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2004\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2004, after he was 15, agreeing with its subcategory's year",
+    "840 x 1140: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 53,
+   "file": "Pelé África do Sul 2010 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_%C3%81frica_do_Sul_2010_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Pel%C3%A9_%C3%81frica_do_Sul_2010_3.jpg/500px-Pel%C3%A9_%C3%81frica_do_Sul_2010_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 356,
+    "original": false
+   },
+   "original": {
+    "w": 3500,
+    "h": 2495,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Pel%C3%A9_%C3%81frica_do_Sul_2010_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Marcello Casal Jr./ABr",
+   "date": "2010-06-10",
+   "object": "Pelé África do Sul 2010 3",
+   "desc": "Durante encontro com crianças sul-africanas, Pelé assiste e participa de dança com nativos.",
+   "cats": [
+    "Pelé in 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2010"
+    ]
+   ],
+   "photoKey": "peleafricadosul20103",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "3500 x 2495: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 54,
+   "file": "Portret Pelé in Mariott Amsterdam, 1981 - 28.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portret_Pel%C3%A9_in_Mariott_Amsterdam,_1981_-_28.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Portret_Pel%C3%A9_in_Mariott_Amsterdam%2C_1981_-_28.jpg/500px-Portret_Pel%C3%A9_in_Mariott_Amsterdam%2C_1981_-_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 336,
+    "original": false
+   },
+   "original": {
+    "w": 3443,
+    "h": 2311,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Portret_Pel%C3%A9_in_Mariott_Amsterdam%2C_1981_-_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Fotopersbureau De Boer",
+   "date": "12-05-1981",
+   "object": "Portret Pelé in Mariott Amsterdam, 1981 - 28",
+   "desc": "Portret Pelé in Mariott Amsterdam, 1981",
+   "cats": [
+    "1981 in Amsterdam",
+    "Events at Marriott Hotel, Amsterdam",
+    "Pelé in 1981",
+    "Pelé smiling"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 1981"
+    ]
+   ],
+   "photoKey": "portretpeleinmariottamsterdam198128",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 1981\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1981, after he was 15, agreeing with its subcategory's year",
+    "3443 x 2311: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 55,
+   "file": "Pelé 23092007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_23092007.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Pel%C3%A9_23092007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 440,
+    "h": 709,
+    "original": true
+   },
+   "original": {
+    "w": 440,
+    "h": 709,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Pel%C3%A9_23092007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "*Savaman* from São Paulo, Brasil",
+   "date": "2007-09-22 14:42",
+   "object": "Pelé 23092007",
+   "desc": "O ex-futebolista brasileiro Pelé .",
+   "cats": [
+    "Pelé in 2008"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2008"
+    ]
+   ],
+   "photoKey": "pele23092007",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2008\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15, agreeing with its subcategory's year",
+    "440 x 709: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 56,
+   "file": "Pelé (6299483622).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_(6299483622).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Pel%C3%A9_%286299483622%29.jpg/500px-Pel%C3%A9_%286299483622%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 346,
+    "original": false
+   },
+   "original": {
+    "w": 1102,
+    "h": 762,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Pel%C3%A9_%286299483622%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Manuela d'Ávila",
+   "date": "2011-10-07 09:37",
+   "object": "Pelé (6299483622)",
+   "desc": "Pelé",
+   "cats": [
+    "Manuela d'Ávila in 2011",
+    "Pelé in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2011"
+    ]
+   ],
+   "photoKey": "pele6299483622",
+   "photoNumber": "6299483622",
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1102 x 762: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 57,
+   "file": "Pelé 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Pel%C3%A9_2011.jpg/500px-Pel%C3%A9_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 358,
+    "original": false
+   },
+   "original": {
+    "w": 967,
+    "h": 693,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Pel%C3%A9_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Manuela d'Ávila",
+   "date": "2011-10-07 09:37:29",
+   "object": "Pelé 2011",
+   "desc": "Ex-jogador de futebol Pelé em 2022",
+   "cats": [
+    "Manuela d'Ávila in 2011",
+    "Pelé in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Pelé",
+     "Pelé by year",
+     "Pelé in 2011"
+    ]
+   ],
+   "photoKey": "pele2011",
+   "photoNumber": null,
+   "passed": [
+    "in \"Pelé > Pelé by year > Pelé in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "967 x 693: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 57,
+ "at": "2026-12-02T20:41:13.367Z"
+}
