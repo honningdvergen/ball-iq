@@ -952,18 +952,64 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 13,
+   "file": "Javier Zanetti 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Javier_Zanetti_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Javier_Zanetti_2014.jpg/500px-Javier_Zanetti_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3264,
+    "h": 2448,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Javier_Zanetti_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Aky il grande",
+   "date": "2015-06-21 13:54:39",
+   "object": "Javier Zanetti 2014",
+   "desc": "Ultima maglia indossata da Javier Zanetti, quella della stagione 2013-2014",
+   "cats": [
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Javier Zanetti shirts"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "javierzanetti2014",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"javier zanetti\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3264 x 2448: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 12,
  "at": "2026-12-02T21:12:24.958Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-02T22:30:21.568Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 11,
-  "pass": 1,
-  "clean": 0,
-  "best": "Javier Zanetti - Inter Mailand (4) - cropped.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"javier zanetti\" filetype:bitmap filew:>499"
+  ],
+  "found": 38,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 23,
+   "file name: a joining word": 3,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 8
+  },
+  "added": 1,
+  "at": "2026-12-02T23:06:18.311Z"
  }
 }

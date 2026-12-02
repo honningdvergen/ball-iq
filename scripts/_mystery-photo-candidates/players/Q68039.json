@@ -1507,5 +1507,22 @@
   "clean": 0,
   "best": "Zbigniew Boniek 2011 (1).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"zbigniew boniek\" filetype:bitmap filew:>499"
+  ],
+  "found": 47,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 30,
+   "outside his category: his whole name not in its file name or title": 13,
+   "under 400 px, or very wide": 1,
+   "art, by its text or categories": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T23:12:12.020Z"
  }
 }

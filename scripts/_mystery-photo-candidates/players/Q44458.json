@@ -255,5 +255,21 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"paul breitner\" filetype:bitmap filew:>499"
+  ],
+  "found": 37,
+  "removed": {
+   "already in his list, or already set aside there": 17,
+   "file name: a joining word": 9,
+   "file name: another player's last name": 4,
+   "outside his category: his whole name not in its file name or title": 5,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-02T23:08:39.297Z"
  }
 }

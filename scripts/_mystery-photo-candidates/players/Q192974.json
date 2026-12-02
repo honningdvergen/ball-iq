@@ -124,5 +124,18 @@
   "clean": 0,
   "best": "Hakan şükür.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hakan sukur\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "file name: another player's whole name": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T23:12:05.291Z"
  }
 }

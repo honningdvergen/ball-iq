@@ -124,5 +124,26 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"socrates\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "file name: another player's last name": 36,
+   "art, by its name": 22,
+   "file name: a joining word": 21,
+   "already in his list, or already set aside there": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "outside his category: his whole name not in its file name or title": 38,
+   "art, by its text or categories": 44,
+   "outside his category: no date, or a date outside his playing years": 22,
+   "licence or author": 12,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-02T23:08:36.234Z"
  }
 }

@@ -173,5 +173,23 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"bill shankly\" filetype:bitmap filew:>499"
+  ],
+  "found": 29,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 3,
+   "art, by its name": 10,
+   "a scene, by its name": 2,
+   "art, by its text or categories": 6,
+   "outside his category: his whole name not in its file name or title": 3,
+   "outside his category: no date, or a date outside his playing years": 4
+  },
+  "added": 0,
+  "at": "2026-12-02T23:07:58.429Z"
  }
 }

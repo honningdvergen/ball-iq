@@ -38,17 +38,78 @@
  ],
  "capped": false,
  "listed": 9,
- "candidates": [],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "WK 74, training Brazilie nr 24 Rivelino (links), kop, Bestanddeelnr 927-2954.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:WK_74,_training_Brazilie_nr_24_Rivelino_(links),_kop,_Bestanddeelnr_927-2954.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/WK_74%2C_training_Brazilie_nr_24_Rivelino_%28links%29%2C_kop%2C_Bestanddeelnr_927-2954.jpg/500px-WK_74%2C_training_Brazilie_nr_24_Rivelino_%28links%29%2C_kop%2C_Bestanddeelnr_927-2954.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3680,
+    "h": 2441,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/WK_74%2C_training_Brazilie_nr_24_Rivelino_%28links%29%2C_kop%2C_Bestanddeelnr_927-2954.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Rob Mieremet / Anefo",
+   "date": "1974-07-01",
+   "object": "WK 74, training Brazilie nr 24 Rivelino (links), kop, Bestanddeelnr 927-2954",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : WK 74, training Brazilie; nr. 24 Rivelino (links), kop Datum : 1 juli 1974 Trefwoorden : sport, trainingen, voetbal, wereldkampioenschappen Fotograaf : Mieremet, Rob / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 927-2954",
+   "cats": [
+    "Brazil at the World Cup 1974",
+    "Football photography by Rob Mieremet",
+    "Roberto Rivelino in 1974"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "wk74trainingbrazilienr24rivelinolinkskopbestanddeelnr9272954",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"roberto rivelino\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1974, after he was 15",
+    "3680 x 2441: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
  "measuredOnMac": 0,
  "at": "2026-12-02T21:13:08.877Z",
- "faces": {
+ "doubts": [
+  [
+   "WK 74, training Brazilie Rivelino (l) en Jairzinko (r) tijdens training, Bestanddeelnr 927-2952.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Ademir da Guia\")"
+  ]
+ ],
+ "wider": {
   "version": 1,
-  "at": "2026-12-02T22:31:07.542Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"rivelino\" filetype:bitmap filew:>499",
+   "\"roberto rivelino\" filetype:bitmap filew:>499"
+  ],
+  "found": 78,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "file name: another player's last name": 15,
+   "file name: a joining word": 3,
+   "art, by its name": 23,
+   "shown for another player": 1,
+   "art, by its text or categories": 9,
+   "outside his category: his whole name not in its file name or title": 16,
+   "under 400 px, or very wide": 3,
+   "licence or author": 5,
+   "also in another person's category": 1
+  },
+  "added": 1,
+  "at": "2026-12-02T23:08:53.293Z"
  }
 }

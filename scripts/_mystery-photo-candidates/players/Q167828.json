@@ -898,5 +898,27 @@
   "clean": 0,
   "best": "LevYashin.JPG",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"lev yashin\" filetype:bitmap filew:>499"
+  ],
+  "found": 163,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 20,
+   "file name: a joining word": 17,
+   "file name: another player's last name": 27,
+   "shown for another player": 5,
+   "art, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 76,
+   "licence or author": 3,
+   "art, by its text or categories": 9,
+   "under 400 px, or very wide": 3,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T23:04:32.487Z"
  }
 }

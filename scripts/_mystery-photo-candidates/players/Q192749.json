@@ -827,5 +827,25 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"just fontaine\" filetype:bitmap filew:>499"
+  ],
+  "found": 82,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 54,
+   "file name: another player's last name": 3,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 5,
+   "licence or author": 1,
+   "a scene, by its text": 4,
+   "outside his category: no date, or a date outside his playing years": 11,
+   "art, by its text or categories": 2
+  },
+  "added": 0,
+  "at": "2026-12-02T23:11:10.969Z"
  }
 }
