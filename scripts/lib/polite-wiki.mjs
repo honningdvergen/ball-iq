@@ -80,7 +80,8 @@ export function politeWiki({ userAgent, log, stop, gapMs = 2000, maxGapMs = 1200
       if (!r.ok) {
         stats.otherStatus++;
         // A missing file or bad title will not get better by asking again.
-        if (r.status === 404 || r.status === 400) { stats.gaveUp++; return null; }
+        // 414: the address is too long; the caller asks again with fewer titles.
+        if (r.status === 404 || r.status === 400 || r.status === 414) { stats.gaveUp++; return null; }
         if (++fails >= tries) { stats.gaveUp++; say(`  ! gave up on ${label}: HTTP ${r.status}`); return null; }
         await wait(5000 * 2 ** (fails - 1));
         continue;

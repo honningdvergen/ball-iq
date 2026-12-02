@@ -327,6 +327,10 @@ async function candidatesOf(id) {
 
   // 2. Its record: licence, author, text, categories, date, size, thumbnail.
   await metaFor(files);
+  // Forty long titles can make an address Commons refuses (414): the missing
+  // ones again, eight at a time.
+  const missing = files.filter((f) => !(title(f) in S.meta));
+  for (let i = 0; i < missing.length; i += 8) await metaFor(missing.slice(i, i + 8));
   saveCache();
   if (files.some((f) => !(title(f) in S.meta))) { console.log(`  ! ${id}: some file records could not be read, left for the next run`); current = null; return; }
   const metas = [];
@@ -449,7 +453,10 @@ async function facesOf(id) {
   S.m = cache.m || {}; cache.m = S.m; S.meta = {};
   const list = man.candidates.filter(isStandardThumb);
   for (const c of list) S.meta[c.file] = metaOf(c);
-  for (const c of list) if (!(c.file in S.m)) { await pass.measureBatch([c.file]); if (!(c.file in S.m)) S.m[c.file] = { faces: 0, err: 'not fetched' }; saveCache(); }
+  // Ten at a time: one start of the face tool per ten pictures.
+  const todo = list.filter((c) => !(c.file in S.m)).map((c) => c.file);
+  for (let i = 0; i < todo.length; i += 10) { await pass.measureBatch(todo.slice(i, i + 10)); saveCache(); }
+  for (const f of todo) if (!(f in S.m)) S.m[f] = { faces: 0, err: 'not fetched' };
   for (const c of man.candidates) {
     if (!isStandardThumb(c)) { c.cloud = { ok: false, strike: 'no standard-width thumbnail (only the original file)' }; continue; }
     const v = pass.judge(c.file, player, 'category'); const f = S.m[c.file];
