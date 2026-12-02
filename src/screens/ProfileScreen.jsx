@@ -1535,6 +1535,17 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
   const toast = onToast || ((m) => { try { window.dispatchEvent(new CustomEvent('biq:show-toast', { detail: String(m) })); } catch {} });
   const t = useT();
   const { user, profile: authProfile, isGuest, isAnonUser, uploadAvatar, exitGuestMode, openAuthPrompt } = useAuth();
+  // The mates seat reads navigator.onLine as it draws, and going offline or
+  // back online draws nothing by itself: a load that failed online kept "Could
+  // not load" on a flight (found 2 Dec 2026). Draw again when either happens.
+  // A reducer, not useState: the golden test addresses this component's
+  // useState calls by their order (i18n-screens.scenarios.js).
+  const [, redraw] = React.useReducer((n) => n + 1, 0);
+  useEffect(() => {
+    window.addEventListener("online", redraw);
+    window.addEventListener("offline", redraw);
+    return () => { window.removeEventListener("online", redraw); window.removeEventListener("offline", redraw); };
+  }, []);
   // ── A PLAYER WHO IS NOT SIGNED IN (25 Nov 2026) ────────────────────────────
   // Alex, in the simulator as a guest: "the sign in or profile tab has to make
   // a btter impression for first timers by the way, the green profile default
