@@ -232,6 +232,10 @@ run('mates leagues in SQL', () => {
     // The table's check takes a mystery row, and there is one check on the game, not two.
     await db.query(`insert into public.league_results (user_id, game, edition, day_index, bucket, won, points) values ($1, 'mystery', 500, 21167, 3, true, 8)`, [U.kim]);
     expect(Number(await val(`select count(*) from pg_constraint where conrelid = 'public.league_results'::regclass and contype = 'c' and pg_get_constraintdef(oid) like '%footle%'`))).toBe(1);
+    // The early Sunday final waits for five games from Sunday 13 Dec (HQ, 2 Dec): it reads
+    // the clock, so check the live definition rather than fake a future Sunday.
+    const fin = await val(`select pg_get_functiondef('public._league_is_final(uuid,integer)'::regprocedure)`);
+    expect(fin).toContain('case when v_sunday >= 20794 then 5 else 4 end');
     await as(null);
   });
 

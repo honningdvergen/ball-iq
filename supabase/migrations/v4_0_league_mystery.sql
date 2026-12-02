@@ -24,10 +24,12 @@
 -- Every body below is v3_0_mates_leagues.sql's (identical to
 -- supabase/prod-snapshot/functions.sql) with only the mystery lines added.
 --
--- NOT CHANGED HERE, FOR HQ TO DECIDE: _league_is_final still makes a week final
--- early on Sunday once every member has results for FOUR distinct games on
--- Sunday (`< 4`). With five scoring, a member who has played four can freeze the
--- week before their fifth. See the builder's report for a dated variant.
+--   5. _league_is_final (added by HQ on review, 2 Dec): the early Sunday final
+--      waits for FIVE distinct games from the week whose Sunday is 13 Dec 2026
+--      (day 20800, the first Sunday at or after day 20794) on. With four, a
+--      member who had played four could freeze the week before their fifth and
+--      lose its points. Sundays before that keep four. Body otherwise identical
+--      to production's (read with pg_get_functiondef on 2 Dec).
 --
 -- After applying: run get_advisors (security) and report anything new; anon must
 -- still hold zero table grants and no new function grant; one version of each
@@ -138,12 +140,42 @@ begin
 end;
 $function$;
 
+-- 5. The early Sunday final: every member has played every scoring game today.
+create or replace function public._league_is_final(p_league_id uuid, p_week_start integer)
+returns boolean
+language plpgsql stable set search_path to 'public'
+as $function$
+declare
+  v_tz text;
+  v_whistle timestamptz;
+  v_sunday integer := p_week_start + 6;
+begin
+  select l.tz into v_tz from public.leagues l where l.id = p_league_id;
+  if v_tz is null then return false; end if;
+  v_whistle := public._league_whistle(p_league_id, p_week_start);
+  if now() >= v_whistle then return true; end if;
+  if public._league_today(v_tz) < v_sunday then return false; end if;
+  return exists (
+      select 1 from public.league_members lm
+      where lm.league_id = p_league_id and lm.left_at is null and lm.joined_day <= v_sunday
+    )
+    and not exists (
+      select 1 from public.league_members lm
+      where lm.league_id = p_league_id and lm.left_at is null and lm.joined_day <= v_sunday
+        and (select count(distinct lr.game) from public.league_results lr
+             where lr.user_id = lm.user_id and lr.day_index = v_sunday and lr.recorded_at < v_whistle)
+            < case when v_sunday >= 20794 then 5 else 4 end
+    );
+end;
+$function$;
+
 -- ── GRANTS, exactly as v3_0 left them ─────────────────────────────────────
 -- create or replace keeps a function's grants, but they are restated so this
 -- file says the whole truth. Helpers: nobody. The write: authenticated only,
 -- the revoke from public last.
 revoke all on function public._league_day_index(text, integer)              from public, anon, authenticated;
 revoke all on function public._league_points(text, integer, boolean)        from public, anon, authenticated;
+revoke all on function public._league_is_final(uuid, integer)               from public, anon, authenticated;
 
 revoke all on function public.record_league_result(text, integer, integer, boolean) from anon;
 grant execute on function public.record_league_result(text, integer, integer, boolean) to authenticated;
