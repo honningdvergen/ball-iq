@@ -60,7 +60,7 @@
 /* The guesses: Mystery Player's rows, the guesser's disc and name where the
    daily says "Latest guess"; the newest row lights for a moment. */
 .mpr .mpr-label { margin-top: 16px; }
-.mpr-by { display: flex; align-items: center; gap: 6px; min-width: 0; font: 500 12.5px/1 var(--font); color: #9BA0B8; }
+.mpr-by { display: flex; align-items: center; gap: 6px; min-width: 0; font: 500 13.5px/1 var(--font); color: #9BA0B8; }
 .mpr-by .pp-disc { flex: none; }
 .mpr .mq-g { border-radius: 14px; }
 .mpr .mq-g.is-new { animation: mprLit .9s ease-out; }
