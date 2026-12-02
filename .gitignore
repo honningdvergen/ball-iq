@@ -107,3 +107,6 @@ social/
 .build-ok
 # hook state: cached App Store status, last Search Console read
 .claude/state/
+
+# Mystery photo candidates: the cache and any thumbnails stay local
+scripts/_mystery-photo-candidates/work/

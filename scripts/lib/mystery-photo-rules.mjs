@@ -99,8 +99,14 @@ export function laplacianVariance(px, n) {
  *   exits           the exit codes for a 403 and for a fourth 429 (pass 2: 2 and 2)
  *   othersNamedRule judge()'s rule for someone else in a file name (pass 2: its own)
  *   on429           told of every 429 answer; returns the least wait in ms it asks for (pass 2: nothing)
+ *   thumbWidth      the iiurlwidth the metadata asks for (pass 2 and 3: 600). The
+ *                   cloud candidate list passes a standard Wikimedia size.
+ *   get             a request function to use instead of the one below, same
+ *                   signature (url, label, binary) -> parsed JSON | Buffer | null
+ *                   (pass 2 and 3: none). The cloud candidate list passes one
+ *                   that slows down on 429 instead of stopping.
  */
-export function photoPass({ userAgent: UA, S, save, work: WORK, portrait: PORTRAIT, pool, careers, fallbackMeta = {}, cands = 15, descMax = 500, followContinue = false, cropFor = faceCrop, pause = async () => {}, on429 = async () => 0, onTry = () => {}, onGaveUp = () => {}, onUsable = () => {}, exits = { blocked: 2, limited: 2 }, othersNamedRule = null }) {
+export function photoPass({ userAgent: UA, S, save, work: WORK, portrait: PORTRAIT, pool, careers, fallbackMeta = {}, cands = 15, descMax = 500, followContinue = false, cropFor = faceCrop, pause = async () => {}, on429 = async () => 0, onTry = () => {}, onGaveUp = () => {}, onUsable = () => {}, exits = { blocked: 2, limited: 2 }, othersNamedRule = null, thumbWidth = 600, get: getInstead = null }) {
   if (!UA) throw new Error('photoPass: pass a userAgent');
   // A second person named in the file name: a joining word ("and", "y", "mit" …)
   // or the surname of another player in the pool ("Kuyt Alonso Liverpool.jpg").
@@ -115,7 +121,8 @@ export function photoPass({ userAgent: UA, S, save, work: WORK, portrait: PORTRA
   // Pass 3 reads a file name with its own rule (mystery-photo-people.mjs).
   const nameRule = othersNamedRule || othersNamed;
 
-  async function get(url, label, binary = false) {
+  const get = getInstead || ownGet;
+  async function ownGet(url, label, binary = false) {
     for (let a = 1; a <= 4; a++) {
       try {
         await pause();
@@ -142,7 +149,7 @@ export function photoPass({ userAgent: UA, S, save, work: WORK, portrait: PORTRA
     let next = j.continue;
     while (next) {
       await sleep(900);
-      const more = await get(`${API}?action=query&format=json&redirects=1&prop=imageinfo|categories&clshow=!hidden&cllimit=max&iiprop=url|size|extmetadata|mime&iiurlwidth=600&titles=`
+      const more = await get(`${API}?action=query&format=json&redirects=1&prop=imageinfo|categories&clshow=!hidden&cllimit=max&iiprop=url|size|extmetadata|mime&iiurlwidth=${thumbWidth}&titles=`
         + encodeURIComponent(batch.map((f) => 'File:' + f).join('|')) + Object.entries(next).map(([k, v]) => `&${k}=${encodeURIComponent(v)}`).join(''), `meta ${i} (more)`);
       if (!more) return false;
       for (const [k, pg] of Object.entries(more.query?.pages || {})) {
@@ -161,7 +168,7 @@ export function photoPass({ userAgent: UA, S, save, work: WORK, portrait: PORTRA
     const need = [...new Set(files.map(title))].filter((f) => !(f in S.meta));
     for (let i = 0; i < need.length; i += 40) {
       const batch = need.slice(i, i + 40);
-      const j = await get(`${API}?action=query&format=json&redirects=1&prop=imageinfo|categories&clshow=!hidden&cllimit=max&iiprop=url|size|extmetadata|mime&iiurlwidth=600&titles=`
+      const j = await get(`${API}?action=query&format=json&redirects=1&prop=imageinfo|categories&clshow=!hidden&cllimit=max&iiprop=url|size|extmetadata|mime&iiurlwidth=${thumbWidth}&titles=`
         + encodeURIComponent(batch.map((f) => 'File:' + f).join('|')), `meta ${i}`);
       if (!j) continue;
       // Commons cuts a long answer (categories above all) and says where to go
