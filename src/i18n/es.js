@@ -608,6 +608,7 @@ export default {
   'rv.0': 'Liga dominical, primera parte',
   'rw.title': 'Repaso del día',
   'rw.last7': 'Últimos 7 días',
+  'rw.dayPlayed': 'Jugado',
   'rw.today': 'Hoy · {d}',
   'rw.streak1': ' Día 1 de una racha diaria',
   'rw.streakN': ' Día {n} de tu racha diaria',

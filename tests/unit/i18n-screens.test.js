@@ -402,6 +402,13 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // holds the lucide check svg, <span class="sr-only">Correct!</span> goes straight after the
 // wr-a div. One entry moves. Nothing shows. The old golden rewritten by it equals the new
 // render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 5: the Daily review's 7-day strip is a labelled list,
+// and each day says played or missed to screen readers). The rule, exact: <div class="m7-strip"
+// aria-label="Last 7 days"> gains role="list" before aria-label; each <div class="m7-col"> gains
+// role="listitem", and after its m7-label div comes <span class="sr-only">S</span>, where S is
+// Played for m7-done, Before your first puzzle for m7-pre, Pending for m7-miss with m7-today,
+// else Missed. Five strips, 35 days. Nothing shows. The old golden rewritten by it equals the
+// new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

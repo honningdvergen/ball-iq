@@ -39,7 +39,10 @@ export function Mini7Strip({ history, today }) {
     cells.push({ d, isCompleted, isToday, isPreJoin });
   }
   return (
-    <div className="m7-strip" aria-label={t("rw.last7")}>
+    // A list with a label (2 Dec 2026): the label sat on a div with no role, so it
+    // was not read, and played or missed showed by colour alone. Each day now
+    // says which, for screen readers only.
+    <div className="m7-strip" role="list" aria-label={t("rw.last7")}>
       {cells.map((c, i) => {
         let cls = "m7-cell";
         if (c.isCompleted) cls += " m7-done";
@@ -47,9 +50,10 @@ export function Mini7Strip({ history, today }) {
         else cls += " m7-miss";
         if (c.isToday) cls += " m7-today";
         return (
-          <div key={i} className="m7-col">
+          <div key={i} className="m7-col" role="listitem">
             <div className={cls} />
             <div className="m7-label">{c.d.toLocaleDateString(fmtLocale(), { weekday: "short" })}</div>
+            <span className="sr-only">{t(c.isCompleted ? "rw.dayPlayed" : c.isPreJoin ? "hi.pre" : c.isToday ? "hi.pending" : "hi.missedDay")}</span>
           </div>
         );
       })}
