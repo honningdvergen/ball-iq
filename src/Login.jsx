@@ -36,7 +36,7 @@ const MAIL_GLYPH = (
 )
 
 const LOGIN_CSS = `
-.biql input::placeholder { color:#5A5F70; }
+.biql input::placeholder { color:var(--t3); }
 .biql input:focus { outline:none; border-color:rgba(88,204,2,0.55); box-shadow:0 0 0 3px rgba(88,204,2,0.16); }
 @keyframes biqGlow { 0%,100%{ opacity:.72; transform:translateX(-50%) scale(1); } 50%{ opacity:1; transform:translateX(-50%) scale(1.06); } }
 @keyframes biqFloat { 0%,100%{ transform:translateY(0) rotate(-3deg); } 50%{ transform:translateY(-9px) rotate(3deg); } }
@@ -132,7 +132,7 @@ const PROMPT_COPY = {
 const C = {
   canvas: 'var(--bg)', card: 'var(--s2)', border: 'var(--border)', borderHi: 'var(--border2)',
   green: 'var(--accent)', greenOn: 'var(--grn-ink)', greenSoft: 'var(--grn-soft)',
-  t1: 'var(--text)', t1b: 'var(--tx2)', t2: 'var(--t2)', t3: '#6E7180', legal: '#5A5F70',
+  t1: 'var(--text)', t1b: 'var(--tx2)', t2: 'var(--t2)', t3: 'var(--t3)', legal: 'var(--t3)',
 }
 
 export default function Login({ asOverlay = false, onClose, promptReason = null }) {
