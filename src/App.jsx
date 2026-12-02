@@ -1967,6 +1967,9 @@ export function ReviewQuestionCard({ a, index }) {
         <div className="wr-body">
           <div className="wr-q">{q}</div>
           <div className="wr-a">{right}</div>
+          {/* The tick above is hidden from screen readers, so a right answer was not
+              announced as right (2 Dec 2026). Nothing shows. */}
+          {isCorrect && <span className="sr-only">{t('quiz.rightWord')}</span>}
           {said && <div className="wr-user">{t('rs.youSaid', { a: said })}</div>}
           {!isCorrect && !said && timedOut && <div className="wr-user">{t('rw.timedOutLine')}</div>}
         </div>
