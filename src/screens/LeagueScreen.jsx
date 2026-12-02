@@ -92,7 +92,7 @@ function Scoring({ trailMax, mystery }) {
   return (
     <>
       <ScoringTable trailMax={trailMax} mystery={mystery} />
-      <RuleNote title={t("lg.moreT")} text={t(mystery ? "lg.more" : "lg.more4")} />
+      <RuleNote title={t("lg.moreT")} text={t(mystery ? "lg.scoreMore" : "lg.scoreMore4")} />
       <RuleNote title={t("lg.missT")} text={t("lg.miss")} />
     </>
   );
