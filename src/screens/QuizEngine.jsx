@@ -596,6 +596,18 @@ const CTA_INSET = (() => {
       } catch { /* older WebViews */ }
     };
     measure();
+    // The answer must not end behind the panel. On most questions it never does; a long
+    // question on a small phone (seven lines at 320 by 568) leaves the tiles under it. Then
+    // the page moves by the least that brings the marked tiles (the right answer, and your
+    // tap) 12 clear of the panel. At once, not smoothly (the note on the effect above says
+    // why), and once per reveal.
+    try {
+      const top = window.innerHeight - panel.getBoundingClientRect().height;
+      let low = 0;
+      wrap.querySelectorAll(".qq-o.correct, .qq-o.wrong, .qq-o.is-ok, .qq-o.is-no").forEach((el) => { low = Math.max(low, el.getBoundingClientRect().bottom); });
+      const over = low - (top - 12);
+      if (low && over > 0) window.scrollBy({ top: Math.ceil(over), behavior: "auto" });
+    } catch { /* older WebViews */ }
     const ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(measure) : null;
     ro?.observe(panel);
     window.addEventListener("resize", measure);
@@ -1518,7 +1530,7 @@ const CTA_INSET = (() => {
 
       {/* The "+1" of a right answer, on its way from your tile to your step. Decoration: the
           verdict below says it in words. */}
-      {fly && gotIt && <span key={idx} className="qq-fly" aria-hidden="true" style={fly} onAnimationEnd={() => setFly(null)}>{PLUS_ONE}</span>}
+      {fly && gotIt && <span key={`fly-${idx}`} className="qq-fly" aria-hidden="true" style={fly} onAnimationEnd={() => setFly(null)}>{PLUS_ONE}</span>}
 
       {/* The verdict panel, pinned to the bottom: the icon and the word (seen now on every
           answer, and still a status for a screen reader), a typed miss's answer, the question's
