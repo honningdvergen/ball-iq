@@ -3121,6 +3121,11 @@ function AppInner() {
   // (Back, the tab bar, Home) forgets it, or Home's daily Top 10 row would
   // reopen yesterday's club list instead of today's.
   useEffect(() => { if (screen !== "top10") { setTop10ListId(null); setTop10From(null); } }, [screen]);
+  // The browser opened from a Top 10 screen ("More lists") goes Back to that
+  // screen, not Home (found 2 Dec 2026). It holds the list that was open (null
+  // for the day's) and is forgotten once the player leaves the two screens.
+  const [top10LibFrom, setTop10LibFrom] = useState(null);
+  useEffect(() => { if (screen !== "top10" && screen !== "top10lib") setTop10LibFrom(null); }, [screen]);
   // An installed app carries the Top 10 schedule it was built with. The site
   // serves the current one, and this fetches it a moment after start and
   // whenever the app comes back to the front (lib/top10Remote.js: checked
@@ -7184,6 +7189,11 @@ function AppInner() {
     clubListFromQuiz.current = false;
     setScreen("quiz-topics");
   };
+  // The Top 10 browser's back arrow, and Android's back button on it.
+  const leaveTop10Lib = () => {
+    if (!top10LibFrom) { goHome(); return; }
+    setTop10ListId(top10LibFrom.listId); setTop10LibFrom(null); setScreen("top10");
+  };
   // Wordmark "Home" handler — wired to the mobile .logo and the BiqNav
   // brand. If the user is currently in a Stage 1 multiplayer room,
   // confirm before bailing so we don't accidentally orphan their seat.
@@ -7481,6 +7491,7 @@ function AppInner() {
       if (screen === "friend-profile") { closeFriendProfile(); return; }
       if (screen === "stump") { setStumpRow(null); goHome(); return; }
       if (screen === "club-quiz") { leaveClubList(); return; }
+      if (screen === "top10lib") { leaveTop10Lib(); return; }
       if (screen === "online-stage1") { clearPendingJoin(); setOnlineAutoCreate(false); setPendingInviteFriendId(null); goHome(); setTab("online"); return; }
       if (screen !== "home") { goHome(); return; }
       if (tab !== "home") { setTab("home"); return; }
@@ -8538,7 +8549,7 @@ function AppInner() {
           return <TabErrorBoundary name="trail" onExit={goHome}><React.Suspense fallback={<ScreenLoading label="Loading Transfer Trail" />}><TransferTrail key={`${dateToYMD(day)}:${challengeSeen}`} date={day} onBack={goHome} onReport={reportQuestion} services={dailyScreenServices} /></React.Suspense></TabErrorBoundary>;
         })()}
         {screen === "top10" && (
-          <TabErrorBoundary name="top10" onExit={goHome}><React.Suspense fallback={<ScreenLoading label="Loading Top 10" />}><Top10 key={`${top10ListId || "day"}:${challengeSeen}`} date={archiveDate || undefined} listId={top10ListId || undefined} onBack={top10From === "lib" ? () => { setTop10From(null); setTop10ListId(null); setScreen("top10lib"); } : goHome} onMoreLists={top10From === "lib" ? undefined : () => setScreen("top10lib")} onReport={reportQuestion} services={dailyScreenServices} /></React.Suspense></TabErrorBoundary>
+          <TabErrorBoundary name="top10" onExit={goHome}><React.Suspense fallback={<ScreenLoading label="Loading Top 10" />}><Top10 key={`${top10ListId || "day"}:${challengeSeen}`} date={archiveDate || undefined} listId={top10ListId || undefined} onBack={top10From === "lib" ? () => { setTop10From(null); setTop10ListId(null); setScreen("top10lib"); } : goHome} onMoreLists={top10From === "lib" ? undefined : () => { setTop10LibFrom({ listId: top10ListId }); setScreen("top10lib"); }} onReport={reportQuestion} services={dailyScreenServices} /></React.Suspense></TabErrorBoundary>
         )}
         {/* Web only, plus a TEST build of the app made with the preview flag
             (lib/ballparkPreview.js): false in every normal build. */}
@@ -8576,7 +8587,7 @@ function AppInner() {
         )}
         {screen === "top10lib" && (
           <TabErrorBoundary name="top10lib" onExit={goHome}><React.Suspense fallback={<ScreenLoading label="Loading Top 10 lists" />}><Top10Library
-            onBack={goHome}
+            onBack={leaveTop10Lib}
             onPlay={(id) => { setTop10ListId(id); setTop10From("lib"); setScreen("top10"); }}
             clubInfo={(slug) => { const key = clubs?.CLUB_SLUG_TO_PACK[slug]; const pack = key && clubs.CLUB_PACKS[key]; return pack ? { name: pack.name, color: pack.color, abbr: clubs.CLUB_ABBR[key] || pack.name.slice(0, 3).toUpperCase() } : null; }}
           /></React.Suspense></TabErrorBoundary>
