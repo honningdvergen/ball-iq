@@ -101,10 +101,13 @@ describe('the order: players young fans know first', () => {
 });
 
 describe('what goes out names nobody', () => {
-  it('pass 3 sends a neutral User-Agent, and the shared reader has none of its own', () => {
+  // Pass 3 now identifies itself as Wikimedia asks, with the project's contact
+  // URL (asked for by Ball IQ HQ for the owner, 2 Dec 2026), the same as the
+  // cloud candidate list: still no person's name or email, and nothing from the environment.
+  it('pass 3 sends the project User-Agent with no person in it, and the shared reader has none of its own', () => {
     const src = readFileSync('scripts/mystery-photo-pass3.mjs', 'utf8');
-    expect(src).toContain("const USER_AGENT = 'player-photo-research/1.0';");
-    expect(src).not.toMatch(/balliq\.app|BallIQ\/|process\.env\.[A-Z_]*(KEY|TOKEN|SECRET|AGENT)/);
+    expect(src).toContain("const USER_AGENT = 'BallIQ-photo-candidates/1.0 (+https://balliq.app)';");
+    expect(src).not.toMatch(/[\w.+-]+@[\w-]+\.[\w.]+|mailto:|process\.env\.[A-Z_]*(KEY|TOKEN|SECRET|AGENT)/);
     expect(readFileSync('scripts/lib/mystery-photo-rules.mjs', 'utf8')).not.toMatch(/balliq|BallIQ/);
   });
 });
