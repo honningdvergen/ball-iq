@@ -41,6 +41,15 @@ function saveState(leagueId, state) {
   try { localStorage.setItem(KEY_PREFIX + leagueId, JSON.stringify(state)); } catch {}
 }
 
+// ⚠️ GIVING UP IS NOT A FULL SCORE (round 3, 2 Dec 2026). Giving up fills
+// `solved` with every club so the board can show the answers, and the picker
+// and the counter read that as "20/20" (the counter in green). `named` keeps
+// the clubs the player named themselves, saved at the moment of giving up. A
+// run given up before this field existed has no record of it: it reads "–".
+function namedCount(state) {
+  return Array.isArray(state.named) ? state.named.length : "–";
+}
+
 // Masked display: revealed letters stay letters, everything else becomes a
 // dot — but spaces survive, so "······ ·····" still telegraphs word shape,
 // which is itself part of the fun.
@@ -147,7 +156,7 @@ export default function StadiumGame({ onExit, shareCard }) {
                   <div style={{ fontSize: 12, color: "var(--t2)" }}>{l.season}</div>
                 </div>
                 <span className="numeric-mono" style={{ fontSize: 13.5, fontWeight: 700, color: done ? "var(--accent)" : "var(--t2)" }}>
-                  {done ? "✓ " : ""}{saved.gaveUp ? solvedN : solvedN}/{l.clubs.length}
+                  {done ? "✓ " : ""}{saved.gaveUp ? namedCount(saved) : solvedN}/{l.clubs.length}
                 </span>
               </button>
             );
@@ -177,6 +186,9 @@ function StadiumBoard({ league, onExit, shareCard }) {
   // are needed, which is exactly why this is one hook and not three copies.
   const { inputRef, kbInset, keepInputVisible } = useKeyboardAwareInput();
   const solvedSet = useMemo(() => new Set(state.solved), [state.solved]);
+  // After a give-up, the clubs the player named keep their green; the rest
+  // were revealed and stay grey.
+  const namedSet = useMemo(() => new Set(Array.isArray(state.named) ? state.named : []), [state.named]);
   // Every solved stadium inserts a row above the input.
   useEffect(keepInputVisible, [solvedSet.size, keepInputVisible]);
   const done = solvedSet.size === total;
@@ -279,7 +291,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
   };
   const giveUp = () => {
     const nextSolved = league.clubs.map((c) => c.club);
-    setState((s) => ({ ...s, gaveUp: true, solved: nextSolved }));
+    setState((s) => ({ ...s, gaveUp: true, named: s.solved, solved: nextSolved }));
     finish(state.solved, true);
   };
 
@@ -306,7 +318,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
 
   const resetRun = () => {
     setConfirmReset(false);
-    setState({ solved: [], clubsHidden: false, letters: {}, gaveUp: false });
+    setState({ solved: [], clubsHidden: false, letters: {}, gaveUp: false, named: [] });
     setText("");
     try { inputRef.current?.focus(); } catch {}
   };
@@ -319,8 +331,8 @@ function StadiumBoard({ league, onExit, shareCard }) {
           <div style={{ fontSize: 20, fontWeight: 900, letterSpacing: "-0.4px", color: "var(--text)" }}>{t("sg.title")}</div>
           <div style={{ fontSize: 12.5, color: "var(--t2)" }}>{league.name} · {league.season}</div>
         </div>
-        <div className="numeric-mono" aria-live="polite" style={{ fontSize: 16, fontWeight: 700, color: solvedSet.size === total ? "var(--accent)" : "var(--t2)" }}>
-          {state.gaveUp ? state.solved.length : solvedSet.size}/{total}
+        <div className="numeric-mono" aria-live="polite" style={{ fontSize: 16, fontWeight: 700, color: !state.gaveUp && solvedSet.size === total ? "var(--accent)" : "var(--t2)" }}>
+          {state.gaveUp ? namedCount(state) : solvedSet.size}/{total}
         </div>
       </div>
 
@@ -441,10 +453,11 @@ function StadiumBoard({ league, onExit, shareCard }) {
           // Solved stays GREEN. That is the mode's core feedback and club
           // colour must not compete with it, so identity lives on the chip and
           // the tint only dresses rows still to be named.
+          const byPlayer = !state.gaveUp || namedSet.has(c.club);
           const bg = isSolved
-            ? (state.gaveUp && !flash ? "var(--s2)" : "rgba(88,204,2,0.10)")
+            ? (!byPlayer && !flash ? "var(--s2)" : "rgba(88,204,2,0.10)")
             : (col ? `linear-gradient(90deg, ${tint(lift(col), 0.22)} 0%, ${tint(lift(col), 0.04)} 100%)` : "var(--s2)");
-          const bd = isSolved && !state.gaveUp
+          const bd = isSolved && byPlayer
             ? "rgba(88,204,2,0.35)"
             : (col ? tint(lift(col), 0.38) : "var(--border)");
           return (
