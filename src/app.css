@@ -1103,7 +1103,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
 /* .settings-section-title — layout-only; visual tokens from .ds-eyebrow. */
 .settings-section-title{margin-bottom:8px;}
 .settings-card{background:var(--s1);border:none;border-radius:var(--r);overflow:hidden;box-shadow:0 2px 16px rgba(0,0,0,0.35);}
-.settings-row{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid var(--border);cursor:pointer;transition:background 0.13s;color:var(--text);}
+.settings-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-bottom:1px solid var(--border);cursor:pointer;transition:background 0.13s;color:var(--text);}
 .settings-row:last-child{border-bottom:none;}
 .settings-row:hover{background:var(--s2);}
 .settings-row.danger:hover{background:rgba(248,113,113,0.05);}
