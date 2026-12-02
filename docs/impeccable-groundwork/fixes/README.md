@@ -79,3 +79,63 @@ The list below is the triage, written before any fix. Each fix is one commit on 
   - The FAQ's old screen names (left for the copy pass if Alex wants them).
 
 **Overlap with PR #78:** both PRs edit the same `.settings-row` line in `src/app.css`: `f7589bd` here and `8ec62a9` there. Round 3 avoids the lines #78 changed (`.gh-sub`, the `.t7s-*` rows, `.hs-day`, `.tab-pill`, `.onboard-title`, `.settings-row`), and any commit that must touch one names it.
+
+### Round 3: what landed on this branch
+
+Each line is one commit. Every commit passed the full unit test run and `eslint src` on its own. **Look** marks a commit that changes the screen at 100% text, so it needs Alex's yes. The rest are identical at 100%, or change only a failure, loading or wait state. Pictures are in `fixes/round3/`, before on the left.
+
+**Multiplayer and pass and play**
+- `c89bf42` Lobby: a back button while "Connecting to room...", which leaves the room as Leave does.
+- `edb6d2c` Lobby: that back button leaves at once, not after the server answers.
+- `30f77a2` Six small controls take 44-point taps. Nothing moves.
+- `7874926` **Look.** Join, the lobby's name Save and Add friend take the soft green, so one solid green stays per screen.
+- `e165225` **Look** (a few points). The pass-and-play Start bar sits inside the page's column, no longer 4 past each edge.
+
+**Finishes, Profile, Settings, Daily 7**
+- `51080c9` Hot Streak and True or False finish: 44-point taps. Nothing moves.
+- `87bd58d` **Look at 337 wide and under** (369 in Spanish). Footle's "Tell us" link is 44 to the thumb on a small phone.
+- `2a036cd` Profile: the name button is 44 to the thumb. Nothing moves.
+- `72a2637` Ball IQ card: the league row is 44 to the thumb. Nothing moves.
+- `e925a19` **Look.** Settings: the red confirm buttons take dark ink (5.81:1, was 3.36:1).
+- `7b25800` **Look.** Daily 7 review: on the shared kit, the house type set and lucide marks.
+
+**Stadiums**
+- `a9193f2` Giving up no longer reads as 20/20. The real count is kept and shown.
+- `54a6d78` Six text buttons take 44-point taps. Nothing moves.
+- `3a13038` A miss is announced to screen readers, in English and Spanish.
+- `52e8add` **Look.** Club and ground names wrap instead of ending in "...".
+- `dec0f49` **Look.** No green glow under Share.
+- `4cdaafe` **Look** (slight). Off-token colours moved to the nearest token.
+
+**Quiz pickers, Top 10 library, History catch-up**
+- `37ed668` A failed club download says it did not load, not "No questions yet for this club".
+- `45d7b04` That line no longer promises "tap the club again" (see "Left" below).
+- `6a7b3b7` Top 10 library: Back returns to the Top 10 it was opened from, on screen and with Android's back button.
+- `387c592` Top 10 library: a Try again button under "The lists did not load".
+- `70361f3` History: the Daily 7 catch-up shows "Getting your questions" while it loads.
+- `4fa88e2` Quiz screen: one clear button in the club search, not WebKit's as well.
+- `41d921a` All clubs: Show all, Show fewer and the search clear take 44-point taps. Nothing moves.
+- `0b8dd26` **Look** (a long name at 320 only). The Quiz screen's chosen club wraps.
+- `f991984` **Look.** All clubs drawn with the Quiz screen's kit: the club colour only on the small badge, no gradients or glowing badges.
+- `d4b5ce1` **Look.** Top 10 library: the shared game header, and your club's card loses its colour wash.
+
+**Stitch-up and the Mystery Player race**
+- `fe0b06c` Stitch-up: "Copy link" confirms on itself, not on "Send it".
+- `94f5a12` Stitch-up: a link whose player has left the game says so, not "broken or cut short". New keys in English and Spanish.
+- `cd75366` Race: the loading and failure lines are styled.
+- `1323555` Race: a Try again button under "Couldn't load the players."
+- `ba1d0de` Stitch-up: the taunt chips and text links take 44-point taps. Nothing moves.
+- `2029891` Race: "Change topic or mode" takes a 44-point tap (the class is shared, so pass and play's end and Top 10 in turns get it too). Nothing moves.
+- `4e70eab` **Look.** Stitch-up: the hidden clubs reach contrast; only the crest stays faded.
+- `952759e` **Look.** Stitch-up: player and club names wrap.
+- `ca06112` **Look.** Race: the title wraps at every width (the Spanish one was cut at 393).
+- `9f8899c` **Look.** Stitch-up: weight 800 at most, sizes on the house set.
+- `2d52003` **Look.** Race: the guesser's name in a guess row is 13.5, not 12.5.
+
+**Left, with reasons**
+- **A working retry for a failed club download.** In WebKit, once the question file has failed, the page never asks for it again, even after the connection is back (tested with a real 404). The fix belongs in the question loader or the build, so it is HQ's.
+- **Stitch-up's refused name in the guess field.** Wrapping a long name inside the one-line field breaks the field's shape. A design ruling.
+- **"gil paja" in lower case** in `src/data/mysteryCareers.json` and `src/data/stitchCareers.json`: data, so it goes through the question-bank process.
+- **Stitch-up's receiver title under Larger Text at 320:** it is the shared `.gh-name`, so it belongs to PR #78.
+- **Dead code:** the "More coming soon" sheet in `ClubQuizScreen.jsx` can never open.
+- **The copy pass (D)** follows as its own commits.
