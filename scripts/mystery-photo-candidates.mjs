@@ -6,6 +6,8 @@
 //   node scripts/mystery-photo-candidates.mjs <outdir> plan
 //   node scripts/mystery-photo-candidates.mjs <outdir> candidates [all|now|recent|older|<ids…>] [--check] [--fetch-thumbs]
 //   node scripts/mystery-photo-candidates.mjs <outdir> summary
+//   MP_PYTHON=<python with mediapipe 0.10.21> node scripts/mystery-photo-candidates.mjs <outdir> faces [ids…]
+//   node scripts/mystery-photo-candidates.mjs <outdir> sheet
 //
 //   <outdir>   the manifests: <outdir>/players/<id>.json, <outdir>/plan.json,
 //              <outdir>/candidates-summary.json and <outdir>/requests.log
@@ -33,8 +35,19 @@
 //     of his that is not approved, and "another player's" is every file
 //     approved or picked for anyone else. The Mac's import step checks again
 //     against the decisions themselves.
-// WHAT IT DOES NOT DO: measure faces, crop, rank by measures, or choose. It
-// lists every file that passes the text rules, in pass 3's measuring order.
+// "candidates" lists every file that passes the text rules, in pass 3's
+// measuring order; it measures nothing and chooses nothing.
+//
+// "faces" (added 2 Dec 2026, so that the owner sees only sharp faces that look
+// at the camera): every listed thumbnail measured with a cloud STAND-IN for the
+// Mac's Apple Vision tool (scripts/facebox/portrait_mp.py, MediaPipe), through
+// pass 3's own measuring, judge() and headCrop, unchanged. It adds to each
+// candidate a "cloud" verdict and score and to the manifest a "faces" block.
+// The numbers are MediaPipe's, not Vision's: they only put the likely-good
+// frames first for the Mac's "import", which measures again with Vision. They
+// never approve anything; the owner reviews every picture.
+// "sheet" draws the cloud's best frame per player as an HTML contact sheet in
+// WORK (a preview only, out of git).
 //
 // Requests: one at a time, a User-Agent with a contact URL, every Retry-After
 // honoured, slower after every 429, thumbnails only at a standard Wikimedia
@@ -43,7 +56,7 @@
 import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, renameSync, rmSync, readdirSync } from 'fs';
 import { execFileSync } from 'child_process';
 import { createHash } from 'crypto';
-import { join } from 'path';
+import { join, resolve } from 'path';
 import { withCareerFixes } from '../src/lib/mysteryCareer.js';
 import { normaliseName } from '../src/lib/mysteryPlayer.js';
 import { photoPass, API, ART, SCENE, FREE, NOTFREE, title, yearOf } from './lib/mystery-photo-rules.mjs';
@@ -52,9 +65,11 @@ import { peopleIndex, knownNames, nameSources, fileNameDoubt, otherInDescription
 import { politeWiki } from './lib/polite-wiki.mjs';
 import { STADIUM_LEAGUES } from '../src/data/stadiums.js';
 import { CLUB_NICKNAMES } from '../src/lib/clubSearch.js';
+import { headCrop } from '../src/lib/photoCrop.js';
+import { SHIRT, YAW_MAX, SHARP_MIN } from './lib/mystery-photo-rules.mjs';
 
 const [OUT, PHASE, ...ARGS] = process.argv.slice(2);
-if (!OUT || !['plan', 'candidates', 'summary'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-candidates.mjs <outdir> plan | candidates [all|now|recent|older|ids…] [--check] [--fetch-thumbs] | summary'); process.exit(1); }
+if (!OUT || !['plan', 'candidates', 'summary', 'faces', 'sheet'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-candidates.mjs <outdir> plan | candidates [all|now|recent|older|ids…] [--check] [--fetch-thumbs] | summary | faces [ids…] | sheet'); process.exit(1); }
 const WORK = process.env.WORK || join(OUT, 'work');
 const DATA_REF = process.env.DATA_REF || null;
 const CHECK = ARGS.includes('--check');
@@ -129,7 +144,7 @@ function stop(code, why) {
   saveCache(); saveStats();
   process.exit(code);
 }
-if (PHASE !== 'summary' && !CHECK) {
+if (!['summary', 'sheet'].includes(PHASE) && !CHECK) {
   const other = existsSync(PID) ? Number(readFileSync(PID, 'utf8')) : 0;
   let alive = false; if (other) try { process.kill(other, 0); alive = other !== process.pid; } catch { /* gone */ }
   if (alive) { console.error(`process ${other} is already using ${WORK}: not starting`); process.exit(9); }
@@ -148,9 +163,27 @@ function saveStats() {
 }
 
 const S = { meta: {}, m: {} };
+// "faces": the cloud stand-in for the Mac's portrait tool, behind a small wrapper.
+let PORTRAIT = '/nonexistent/portrait-is-mac-only';
+if (PHASE === 'faces') {
+  const py = process.env.MP_PYTHON;
+  if (!py || !existsSync(py)) { console.error('faces: set MP_PYTHON to a python with mediapipe 0.10.21 (e.g. uv venv -p 3.12; uv pip install mediapipe==0.10.21 opencv-python-headless)'); process.exit(1); }
+  PORTRAIT = resolve(WORK, 'portrait-mp.sh');
+  writeFileSync(PORTRAIT, `#!/bin/sh\nexec "${py}" "${resolve('scripts/facebox/portrait_mp.py')}" "$@" 2>/dev/null\n`, { mode: 0o755 });
+}
+// Every thumbnail fetched is also kept in WORK/thumbs (out of git), for "sheet".
+const keepThumb = async (url, label, binary) => {
+  const b = await net.get(url, label, binary);
+  if (binary && b && current?.id && label.startsWith('img ')) { mkdirSync(`${WORK}/thumbs/${current.id}`, { recursive: true }); writeFileSync(`${WORK}/thumbs/${current.id}/${thumbName(label.slice(4))}`, b); }
+  return b;
+};
+const thumbName = (file) => `${createHash('sha1').update(file).digest('hex').slice(0, 16)}.jpg`;
 const pass = photoPass({
-  userAgent: USER_AGENT, S, save: saveCache, work: WORK, portrait: '/nonexistent/portrait-is-mac-only', pool, careers,
-  cands: CANDS, descMax: 3000, followContinue: true, thumbWidth: THUMB_W, get: net.get,
+  userAgent: USER_AGENT, S, save: saveCache, work: WORK, portrait: PORTRAIT, pool, careers,
+  cands: CANDS, descMax: 3000, followContinue: true, thumbWidth: THUMB_W, get: keepThumb,
+  // As pass 3: its file-name rule, and its crop that centres a turned head.
+  othersNamedRule: (f, player) => !!nameDoubt(f, player),
+  cropFor: (f, img) => headCrop(f, img, f.yaw),
 });
 const { get, metaFor } = pass;
 const PLAN = `${OUT}/plan.json`;
@@ -385,6 +418,104 @@ if (PHASE === 'candidates') {
   if (open.length) process.exitCode = 8;
 }
 
+// ── phase: faces ────────────────────────────────────────────────────────────
+const FACES_VERSION = 1;
+const isStandardThumb = (c) => !c.thumb?.original && /\/commons\/thumb\//.test(c.thumb?.url || '') && c.thumb.url.includes(`/${THUMB_W}px-`);
+const facesDone = (id) => isDone(id) && read(manifestPath(id)).faces?.version === FACES_VERSION;
+/** The record as metaFor() keeps it, rebuilt from a manifest's candidate. */
+const metaOf = (c) => ({ file: c.file, w: c.original.w, h: c.original.h, mime: c.original.mime, url: c.original.url, thumb600: c.thumb.url, page: c.page,
+  licence: c.licence, author: c.author, desc: c.desc, object: c.object, date: c.date || '', cats: c.cats });
+/**
+ * The cloud's order among frames that pass: pass 3's learned weights without
+ * Vision's quality score (MediaPipe has none), so the turn counts for more.
+ * Looking down past 15 degrees, a dark face or a small one is a flag, and a
+ * flagged frame comes after every clean one.
+ */
+function cloudScore(f, v, player) {
+  const y = yearOf(v.date), years = careerYears(player, careers), pitch = f.pitch ?? 0;
+  return 25 * Math.min(1, Math.max(0, (f.sharp - SHARP_MIN) / 870))
+    + 25 * Math.min(1, (v.face.h * v.h) / 710)
+    + 25 * (1 - Math.min(1, Math.abs(f.yaw || 0) / YAW_MAX))
+    + 10 * (1 - Math.min(1, (f.noseOffset || 0) / 0.2))
+    - (pitch > 5 ? Math.min(20, pitch - 5) : pitch < -15 ? Math.min(8, (-15 - pitch) / 2) : 0)
+    + (f.lum == null ? 0 : f.lum < 70 ? -15 : f.lum <= 200 ? 5 : 0)
+    + (SHIRT.test((v.cats || []).join(' | ')) ? 5 : 0)
+    + (years && y && y >= years.from - 1 && y <= years.to + 1 ? 5 : 0);
+}
+async function facesOf(id) {
+  const man = read(manifestPath(id)); const player = byId.get(id);
+  const cache = existsSync(cachePath(id)) ? read(cachePath(id)) : {};
+  current = { id, cache };
+  S.m = cache.m || {}; cache.m = S.m; S.meta = {};
+  const list = man.candidates.filter(isStandardThumb);
+  for (const c of list) S.meta[c.file] = metaOf(c);
+  for (const c of list) if (!(c.file in S.m)) { await pass.measureBatch([c.file]); if (!(c.file in S.m)) S.m[c.file] = { faces: 0, err: 'not fetched' }; saveCache(); }
+  for (const c of man.candidates) {
+    if (!isStandardThumb(c)) { c.cloud = { ok: false, strike: 'no standard-width thumbnail (only the original file)' }; continue; }
+    const v = pass.judge(c.file, player, 'category'); const f = S.m[c.file];
+    const flags = v.ok ? Object.entries(v.flags).filter(([, b]) => b).map(([k]) => k) : [];
+    if (v.ok && (f.pitch ?? 0) > 15) flags.push('lookingDown');
+    c.cloud = {
+      ok: v.ok, strike: v.strike, flags, clean: v.ok && !flags.length,
+      measures: v.measures ? { ...v.measures, pitch: f.pitch != null ? Math.round(f.pitch) : null, faces: f.faces, facePx: f.facePx ?? null } : (f ? { faces: f.faces ?? 0 } : null),
+      face: v.face || null, crop: v.crop ? { x: v.crop.x, y: v.crop.y, s: v.crop.s, side: v.crop.side, serves: v.crop.serves } : null,
+      score: v.ok ? Math.round(cloudScore(f, v, player)) : null,
+    };
+  }
+  const ranked = man.candidates.filter((c) => c.cloud.ok).sort((a, b) => (a.cloud.clean === b.cloud.clean ? 0 : a.cloud.clean ? -1 : 1) || b.cloud.score - a.cloud.score);
+  ranked.forEach((c, i) => { c.cloud.rank = i + 1; });
+  man.faces = {
+    version: FACES_VERSION, at: new Date().toISOString(), by: 'MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop',
+    measured: list.length, pass: ranked.length, clean: ranked.filter((c) => c.cloud.clean).length, best: ranked[0]?.file || null,
+    note: 'Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture.',
+  };
+  write(manifestPath(id), man, 1);
+  rmSync(cachePath(id), { force: true });
+  current = null;
+  console.log(`${stamp()} ${man.era}, ${String(man.rank).padStart(4)} ${id} ${man.name}: ${list.length} measured, ${man.faces.pass} pass pass 3's rules, ${man.faces.clean} clean · ${net.stats.s429} 429s so far`);
+}
+if (PHASE === 'faces') {
+  const ids = ARGS.filter((a) => !a.startsWith('--'));
+  const list = (ids.length ? targets.filter((i) => ids.includes(i)) : targets).filter(isDone);
+  const left = list.filter((id) => !facesDone(id));
+  console.log(`${stamp()} ${list.length} listed players, ${list.length - left.length} already measured; one request at a time`);
+  for (const id of left) await facesOf(id);
+  saveStats();
+  writeSummary();
+  const open = targets.filter((id) => !facesDone(id));
+  console.log(`${stamp()} ${open.length ? `${open.length} not measured yet (not listed, or stopped): run the same command again` : 'every target measured'}`);
+  if (open.length) process.exitCode = 8;
+}
+
+// ── phase: sheet ────────────────────────────────────────────────────────────
+if (PHASE === 'sheet') {
+  const { default: sharp } = await import('sharp');
+  const esc = (x) => String(x ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const cards = []; const none = [];
+  for (const id of targets.filter(facesDone)) {
+    const man = read(manifestPath(id));
+    const best = man.candidates.filter((c) => c.cloud?.ok).sort((a, b) => a.cloud.rank - b.cloud.rank)[0];
+    const path = best && `${WORK}/thumbs/${id}/${thumbName(best.file)}`;
+    if (!best || !existsSync(path)) { none.push(man); continue; }
+    const img = sharp(path); const md = await img.metadata();
+    const k = best.cloud.crop; const side = Math.round(k.s * md.width);
+    const buf = await sharp(path).rotate().extract({ left: Math.round(k.x * md.width), top: Math.round(k.y * md.height), width: Math.min(side, md.width - Math.round(k.x * md.width)), height: Math.min(side, md.height - Math.round(k.y * md.height)) }).resize(240, 240).jpeg({ quality: 80 }).toBuffer();
+    cards.push({ man, best, src: `data:image/jpeg;base64,${buf.toString('base64')}` });
+  }
+  const m = (c) => c.best.cloud.measures;
+  const html = `<title>Mystery photo cloud picks</title><meta name="claude:viewport-fit-sides" content="cover">
+<style>:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#121110,#eeeae4);--panel:light-dark(#fff,#221f1c);--mute:light-dark(#5b5650,#a9a39b);--line:light-dark(#d3cec7,#3a3531);--brick:#c8371e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif;padding:24px max(4vw,16px)}h1{font-size:32px;line-height:1.1;margin:0 0 8px}p{max-width:75ch;color:var(--mute);margin:0 0 16px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.c{background:var(--panel);border:1px solid var(--line);padding:8px}.c img{width:100%;aspect-ratio:1;border-radius:50%;display:block}
+.c b{display:block;font-size:14px;margin-top:6px}.c span{font-size:12px;color:var(--mute)}.f{color:var(--brick)}</style>
+<h1>The cloud's best frame per player</h1><p>${cards.length} players with a frame that passes pass 3's rules on the cloud's measures; ${none.length} without. Round crop as pass 3 cuts it. Measured with MediaPipe, not Apple Vision: the Mac measures again, and Alex reviews every one. Nothing here is approved.</p>
+<div class="g">${cards.map((c) => `<div class="c"><img alt="" src="${c.src}"><b>${esc(c.man.name)}</b><span>turn ${m(c).yaw}° · tilt ${m(c).pitch}° · sharp ${m(c).sharp}${c.best.cloud.flags.length ? ` · <i class="f">${esc(c.best.cloud.flags.join(', '))}</i>` : ''}</span></div>`).join('')}</div>
+<h1 style="margin-top:28px;font-size:24px">No frame passes yet (${none.length})</h1><p>${none.map((x) => esc(x.name)).join(' · ')}</p>`;
+  writeFileSync(`${WORK}/cloud-picks.html`, html);
+  console.log(`${WORK}/cloud-picks.html: ${cards.length} players with a frame, ${none.length} without`);
+}
+
 // ── phase: summary ──────────────────────────────────────────────────────────
 function writeSummary() {
   const done = targets.filter(isDone).map((id) => read(manifestPath(id)));
@@ -400,7 +531,14 @@ function writeSummary() {
     zero: done.filter((d) => !d.candidates.length).map((d) => ({ id: d.id, name: d.name, era: d.era, rank: d.rank, why: !d.category && !d.p18.length ? 'no Commons category and no Wikidata image' : !d.listed ? 'no files in his category' : 'no file passes the text rules' })),
     requests: { lines: log.length, ok: status('200'), s429: status('429'), s503: status('503'), noAnswer: status('no-answer') },
     removedBeforeMeasuring: Object.fromEntries(Object.entries(removed).sort((a, b) => b[1] - a[1])),
-    players: done.map((d) => ({ id: d.id, name: d.name, era: d.era, rank: d.rank, category: d.category, listed: d.listed, candidates: d.candidates.length, measuredOnMac: d.measuredOnMac, capped: d.capped || undefined })),
+    cloudFaces: done.some((d) => d.faces) ? {
+      note: 'MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict',
+      measuredPlayers: done.filter((d) => d.faces).length,
+      withCleanFrame: done.filter((d) => d.faces?.clean > 0).length,
+      withPassingFrame: done.filter((d) => d.faces?.pass > 0).length,
+      noPassingFrame: done.filter((d) => d.faces && !d.faces.pass).map((d) => ({ id: d.id, name: d.name, candidates: d.candidates.length })),
+    } : undefined,
+    players: done.map((d) => ({ id: d.id, name: d.name, era: d.era, rank: d.rank, category: d.category, listed: d.listed, candidates: d.candidates.length, measuredOnMac: d.measuredOnMac, capped: d.capped || undefined, cloudPass: d.faces?.pass, cloudClean: d.faces?.clean })),
   };
   write(`${OUT}/candidates-summary.json`, summary, 1);
   return summary;

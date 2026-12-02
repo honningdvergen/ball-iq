@@ -24,7 +24,9 @@
 //                           candidate's thumbnail, at the standard width the
 //                           cloud recorded, never the original file; a file
 //                           too small to have one is left out and counted
-//                           (IMPORT_PAUSE= ms between pictures, 3000)
+//                           (IMPORT_PAUSE= ms between pictures, 3000). When
+//                           the cloud measured faces too, its clean frames
+//                           are measured first
 //     choose                the best picture per player, the crops, sheets and
 //                           lists in <outdir> (OUT=, default <workdir>/../review-set-3)
 //     report                the numbers, again, from the saved state
@@ -441,8 +443,15 @@ async function importOne(id, man, dir, pass2) {
     S.meta[c.file] = m;
     metas.push(Object.assign({ ...m }, { paths: c.paths, direct: c.how !== 'subcategory', isP18: c.how === 'P18' }));
   }
-  const order = measureOrder(metas, player, (f) => metas.find((x) => x.file === f)?.direct);
+  // With the cloud's face measures (candidates "faces" phase), the frames it
+  // found clean go first, best first, then those that passed with a flag, then
+  // the rest in pass 3's own order: Vision still measures every one it reaches.
+  const cloud = new Map(man.faces ? man.candidates.map((c) => [c.file, c.cloud]) : []);
+  const tier = (m) => { const c = cloud.get(m.file); return !c ? 2 : c.clean ? 0 : c.ok ? 1 : 2; };
+  const own = measureOrder(metas, player, (f) => metas.find((x) => x.file === f)?.direct);
+  const order = cloud.size ? own.map((m, i) => ({ m, i })).sort((a, b) => tier(a.m) - tier(b.m) || (cloud.get(b.m.file)?.score ?? 0) - (cloud.get(a.m.file)?.score ?? 0) || a.i - b.i).map((x) => x.m) : own;
   order.sort((a, b) => (b.isP18 === true) - (a.isP18 === true));
+  if (cloud.size) current.cloudOrder = true;
   bump(`past the ${CANDS} measured`, Math.max(0, order.length - CANDS));
   const chosen = order.slice(0, CANDS);
   current.candidates = chosen;
