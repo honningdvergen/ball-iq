@@ -15,6 +15,12 @@
 //     class="rc-answer-n">X</span></span>; every <i> tag inside <ol class="rc-clubs"> lost its
 //     club-paint style attribute; a perfect Top 10's <ol class="rc-ten"> gained " is-perfect".
 //     The file was rewritten after proving it re-serialises byte for byte.
+//     INTENDED CHANGE, 2 Dec 2026 (round 4: emoji drawn as pictures become lucide icons). One entry
+//     was replaced, and only that one: "quiz: no questions (could not load)", whose
+//     <div style="font-size:36px">⚽</div> becomes <span class="mark-well" aria-hidden="true"> around
+//     lucide's CircleAlert at 24, stroke 2.2 (drawn here, as every icon in these tests, without its inner
+//     shapes). The old golden rewritten by that one swap equals the
+//     new render byte for byte.
 //     INTENDED CHANGE, 30 Nov 2026, evening (the quiz engine's phone header is the shared one;
 //     app-pass/header/, every part approved). Each part was replaced in its own commit, and only
 //     its entries, by one script: it first proved it re-serialises the old file byte for byte,

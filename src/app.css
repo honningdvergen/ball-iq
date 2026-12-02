@@ -2267,6 +2267,15 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
   top:50%;left:50%;transform:translate(-50%,-50%);
   min-width:44px;min-height:44px;width:100%;height:100%;
 }
+/* A DRAWN MARK IN A ROUND WELL (2 Dec 2026, round 4). Where a screen stood an emoji
+   up as its picture (an empty or failed state, a sheet's opening, a finish), a lucide
+   icon now sits in this well: the league page's shape (.lg-well, 52 round), tinted by
+   what the moment means. Neutral by default; .is-grn for done, .is-red for broken,
+   .is-gold for a win. The icon inside is 24 at stroke 2.2, as on the league page. */
+.mark-well{width:52px;height:52px;border-radius:50%;flex:none;display:inline-flex;align-items:center;justify-content:center;background:var(--s2);border:1px solid var(--border2);color:var(--t2);-webkit-text-fill-color:currentColor;}
+.mark-well.is-grn{background:rgba(88,204,2,0.12);border-color:rgba(88,204,2,0.28);color:var(--grn-soft);}
+.mark-well.is-red{background:rgba(255,71,71,0.10);border-color:rgba(255,71,71,0.28);color:var(--wrong);}
+.mark-well.is-gold{background:rgba(255,193,7,0.12);border-color:rgba(255,193,7,0.28);color:var(--gold);}
 /* ⚠️ ELIMINATED KEYS MUST RECEDE, AND THESE ADVANCED. Untried keys sit on
    --s3 (#232631); this was #3a3f55 — LIGHTER, and blue-tinted. Ruling a letter
    out made it the most prominent thing on the keyboard, which is backwards in
