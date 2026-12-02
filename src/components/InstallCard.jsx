@@ -32,7 +32,7 @@ export function InstallCard() {
           </div>
           <button
             type="button"
-            className="install-card-dismiss"
+            className="install-card-dismiss hit44"
             onClick={dismiss}
             aria-label={t("ic.dismiss")}
           >×</button>
@@ -41,7 +41,7 @@ export function InstallCard() {
           {canPromptNative ? (
             <button
               type="button"
-              className="install-card-btn"
+              className="install-card-btn hit44"
               onClick={promptInstall}
             >{t("ic.install")}</button>
           ) : platform.isIOSSafari ? (

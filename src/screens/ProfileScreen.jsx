@@ -1008,6 +1008,7 @@ function FriendProfileScreenImpl({ friendId, onBack, onChallenge, onToast }) {
             edge so it doesn't disturb the centered title layout. */}
         <button
           type="button"
+          className="hit44"
           onClick={() => setMenuOpen(true)}
           aria-label={t("pf.more", { name: username })}
           style={{
@@ -2376,8 +2377,8 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
                   ) : editingName ? (
                     <span className="gp-name-edit">
                       <input className="profile-name-input" value={nameDraft} onChange={e => setNameDraft(e.target.value.slice(0, 24))} onKeyDown={e => { if (e.key === "Enter") saveName(); else if (e.key === "Escape") setEditingName(false); }} onBlur={() => saveName(true)} placeholder={t("pf.yourName")} autoFocus aria-label={t("pf.displayName")} />
-                      <button type="button" className="gp-name-ok" onMouseDown={e => e.preventDefault()} onClick={() => saveName()} aria-label={t("pf.saveName")}><Check size={18} strokeWidth={3} aria-hidden="true" /></button>
-                      <button type="button" className="gp-name-no" onMouseDown={e => e.preventDefault()} onClick={() => setEditingName(false)} aria-label={t("pf.cancelName")}><X size={17} strokeWidth={2.6} aria-hidden="true" /></button>
+                      <button type="button" className="gp-name-ok hit44" onMouseDown={e => e.preventDefault()} onClick={() => saveName()} aria-label={t("pf.saveName")}><Check size={18} strokeWidth={3} aria-hidden="true" /></button>
+                      <button type="button" className="gp-name-no hit44" onMouseDown={e => e.preventDefault()} onClick={() => setEditingName(false)} aria-label={t("pf.cancelName")}><X size={17} strokeWidth={2.6} aria-hidden="true" /></button>
                     </span>
                   ) : (
                     <button type="button" className="gp-name" onClick={startNameEdit} aria-label={t(showNameCTA ? "pf.setName" : "pf.editName")}>
@@ -2430,8 +2431,8 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
         ) : editingName ? (
           <span className="gp-name-edit">
             <input className="profile-name-input" value={nameDraft} onChange={e => setNameDraft(e.target.value.slice(0, 24))} onKeyDown={e => { if (e.key === "Enter") saveName(); else if (e.key === "Escape") setEditingName(false); }} onBlur={() => saveName(true)} placeholder={t("pf.yourName")} autoFocus aria-label={t("pf.displayName")} />
-            <button type="button" className="gp-name-ok" onMouseDown={e => e.preventDefault()} onClick={() => saveName()} aria-label={t("pf.saveName")}><Check size={18} strokeWidth={3} aria-hidden="true" /></button>
-            <button type="button" className="gp-name-no" onMouseDown={e => e.preventDefault()} onClick={() => setEditingName(false)} aria-label={t("pf.cancelName")}><X size={17} strokeWidth={2.6} aria-hidden="true" /></button>
+            <button type="button" className="gp-name-ok hit44" onMouseDown={e => e.preventDefault()} onClick={() => saveName()} aria-label={t("pf.saveName")}><Check size={18} strokeWidth={3} aria-hidden="true" /></button>
+            <button type="button" className="gp-name-no hit44" onMouseDown={e => e.preventDefault()} onClick={() => setEditingName(false)} aria-label={t("pf.cancelName")}><X size={17} strokeWidth={2.6} aria-hidden="true" /></button>
           </span>
         ) : (
           <button type="button" className="gp-name" onClick={startNameEdit} aria-label={t(showNameCTA ? "pf.setName" : "pf.editName")}>

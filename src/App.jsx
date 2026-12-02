@@ -2282,7 +2282,7 @@ const HelpScreen = React.memo(function HelpScreen({ onClose }) {
         <button
           type="button"
           onClick={onClose}
-          aria-label={tl("faq.close")}
+          className="hit44" aria-label={tl("faq.close")}
           style={{
             width: 36, height: 36, borderRadius: 10,
             background: "var(--s2)", border: "1px solid var(--border2)",
@@ -2357,7 +2357,7 @@ const KnownIssuesScreen = React.memo(function KnownIssuesScreen({ onClose }) {
         <button
           type="button"
           onClick={onClose}
-          aria-label={tl("ki.close")}
+          className="hit44" aria-label={tl("ki.close")}
           style={{
             width: 36, height: 36, borderRadius: 10,
             background: "var(--s2)", border: "1px solid var(--border2)",
