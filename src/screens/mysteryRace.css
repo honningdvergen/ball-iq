@@ -8,7 +8,9 @@
    .mpr, so nothing else in the app is touched. Loaded with the mode's own lazy
    chunk. */
 
-.mpr .mpr-h1 { margin: 0; }
+/* The name wraps rather than being cut, at every width: "Carrera de Mystery
+   Player" was cut at 393, and the English under larger text. */
+.mpr .mpr-h1 { margin: 0; white-space: normal; text-wrap: balance; overflow-wrap: break-word; }
 .mpr .mpr-p { margin: 3px 0 0; }
 .mpr .mpr-rules { margin: 14px 4px 0; }
 .mpr .mpr-wait { min-height: 50vh; }
@@ -102,7 +104,7 @@
 @media (max-width: 359px) {
   .mpr .mpr-scs:not(.is-many) .mpr-sc { grid-template-columns: 24px minmax(0, 1fr); }
   .mpr .mpr-scs:not(.is-many) .mpr-sc-n { font-size: 18px; }
-  /* The name wraps rather than being cut ("Mystery Player race" at 320). */
-  .mpr .mpr-h1 { white-space: normal; font-size: 18px; text-wrap: balance; }
+  /* A step smaller there ("Mystery Player race" at 320). */
+  .mpr .mpr-h1 { font-size: 18px; }
   .mpr-reveal { padding-left: 10px; padding-right: 10px; }
 }
