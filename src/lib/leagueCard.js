@@ -21,6 +21,16 @@ import { leaguePoints } from './leagueResults.js';
 
 /** The most each scored game can give, from the scoring itself: Footle solved first go,
  *  Transfer Trail with two clubs (the fewest a trail has), Daily 7 all right, Top 10 all ten. */
+/** The most THIS play can give. Transfer Trail's depends on the day: 9 when the trail opens on two
+ *  clubs, 8 on three (TRAIL_OPEN_THREE, trail.js), so its value rides on `play.max` from the day's
+ *  real trail, and without it nothing is promised (never a point the player cannot get; review
+ *  2 Dec 2026). The other three are fixed. */
+export function playMax(play) {
+  if (!play) return null;
+  if (play.key === 'trail') return Number.isInteger(play.max) ? play.max : null;
+  return LEAGUE_MAX[play.key] || null;
+}
+
 export const LEAGUE_MAX = {
   footle: leaguePoints('footle', 1, true),
   trail: leaguePoints('trail', 2, true),
@@ -97,7 +107,7 @@ export function leagueCard({ rows = [], meta = {}, play = null, canSeeWeek = fal
     };
   }
 
-  const max = play ? LEAGUE_MAX[play.key] || null : null;
+  const max = playMax(play);
   const worth = play && max ? { text: t('lg.upTo', { count: max, game: gameName(play) }), worth: true } : null;
   const action = play ? 'play' : 'invite';
 
@@ -139,7 +149,7 @@ export const gameName = (play) => LEAGUE_GAME[play?.key] || play?.game || '';
 export const playText = (play) => t('lg.playGame', { game: gameName(play) });
 /** Its spoken name: the printed words, then the points once. */
 export function playLabel(play) {
-  const max = play ? LEAGUE_MAX[play.key] : null;
+  const max = playMax(play);
   return max ? t('lg.playAria', { game: gameName(play), count: max }) : playText(play);
 }
 

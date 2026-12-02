@@ -88,8 +88,11 @@ describe('the league table', () => {
     expect(solids(html)).toBe(0);
     expect(gos(html)).toBe(1);
     // Its name starts with its printed words and carries the points once; the printed points are not read again.
-    expect(html).toContain('<button type="button" class="lg-go" aria-label="Play Transfer Trail, up to 9 points"><span class="lg-bl">Play Transfer Trail</span></button>');
-    expect(html).toContain('<span class="lg-f" aria-hidden="true">Up to 9 points in Transfer Trail</span>');
+    // Transfer Trail's most is the day's (9 on two opening clubs, 8 on three): the page asks the day's
+    // trail after it mounts, so a first render (this one) promises no points (review, 2 Dec 2026;
+    // the values themselves are in league-card.test.js).
+    expect(html).toContain('<button type="button" class="lg-go" aria-label="Play Transfer Trail"><span class="lg-bl">Play Transfer Trail</span></button>');
+    expect(html).not.toContain('Up to 9 points in Transfer Trail');
     expect(html).toContain('<p class="lg-hd"><span class="lg-hd-l">Level with <span><span class="lg-nw">Kim</span></span></span></p>');
     expect(html).toContain('<span class="lg-f">Joint 2nd of 6</span>');
     expect(html).toMatch(/class="lg-hl-l">2 days left · ends Sun 23:59( \([A-Za-z_ ]+\))?<\/span><span class="lg-hl-s">2 days left<\/span>/);

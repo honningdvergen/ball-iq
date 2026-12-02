@@ -14,7 +14,7 @@ import GameHeader from "../components/GameHeader.jsx";
 import { isProfaneUsername } from "../lib/profanity.js";
 import { useModalA11y } from "../useModalA11y.js";
 import { useKeyboardAwareInput, visibleBottom, keyboardCover } from "../lib/useKeyboardAwareInput.js";
-import { isNativeShell } from "../lib/leagueResults.js";
+import { isNativeShell, leaguePoints } from "../lib/leagueResults.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { t, useT } from "../i18n/index.js";
 
@@ -152,6 +152,17 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
   const [confirmLeave, setConfirmLeave] = useState(false);
   const [note, setNote] = useState("");
   const [busy, setBusy] = useState(false);
+  // Transfer Trail is worth 9 on a two-club day and 8 on a three-club day, so the card asks the
+  // day's real trail before it promises anything (leagueCard.js playMax). The answer log loads in
+  // the background with the table, never on Home's eager path; until it is in, no points are promised.
+  const [trailMax, setTrailMax] = useState(null);
+  useEffect(() => {
+    let live = true;
+    import("../lib/trail.js")
+      .then((m) => { if (live) setTrailMax(leaguePoints("trail", m.openingFor(m.getTrailAnswer()), true)); })
+      .catch(() => {});
+    return () => { live = false; };
+  }, []);
   const meta = data?.meta;
   const rows = useMemo(() => data?.rows || [], [data]);
   // When the week on screen changes (the quiet button, or a week that ended
@@ -258,7 +269,8 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
   // approved (LEAGUE-BUILD-BRIEF.md 2.3): one boundary, on rows.length > 1
   // (leagueCard draws nothing for fewer, or without "you").
   const first = playable[0];
-  const play = first ? { key: first.key === "daily" ? "daily7" : first.key } : null;
+  const playKey = first ? (first.key === "daily" ? "daily7" : first.key) : null;
+  const play = playKey ? (playKey === "trail" ? { key: playKey, max: trailMax } : { key: playKey }) : null;
   const card = leagueCard({ rows, meta, canSeeWeek: !!onThisWeek, play });
   if (card) {
     return (
@@ -555,7 +567,8 @@ function LeaguePitchPage({ meta, rows, card, play, onPlay, days, last, onBack, i
       <div className="lg-ft">
         <div className="lg-pills">
           {final && card.won && onThisWeek && <button type="button" className="lg-pl2" onClick={onThisWeek}>{t("lg.thisWeek")}</button>}
-          {final && !card.won && <button type="button" className="lg-pl2" onClick={shareFinal} disabled={busy}><Share size={16} strokeWidth={2.4} aria-hidden="true" />{t("lg.shareFinal")}</button>}
+          {/* A final where nobody scored has nothing worth sharing (review, 2 Dec 2026). */}
+          {final && !card.won && rows.some((r) => r.points > 0) && <button type="button" className="lg-pl2" onClick={shareFinal} disabled={busy}><Share size={16} strokeWidth={2.4} aria-hidden="true" />{t("lg.shareFinal")}</button>}
           <button type="button" className="lg-pl2" onClick={() => { setHelp(confirmLeave ? true : !help); setConfirmLeave(false); }} aria-expanded={rulesShown}>{t("lg.how")}</button>
         </div>
         {note && <p className="lg-note" role="status">{note}</p>}

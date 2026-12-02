@@ -76,10 +76,31 @@ describe('a live week', () => {
     const c = leagueCard({ ...live([[1, true, 'Ida', 0], [1, true, 'Jonas', 0], [1, true, 'Sam', 0, true]]), play: { game: 'Footle', key: 'footle' } });
     expect(say(c)).toEqual({ head: 'No points yet this week', small: 'Be the first to score · Up to 10 points in Footle', action: 'play', won: false });
   });
-  it('Transfer Trail offers 9', () => {
-    const c = leagueCard({ ...live(EIGHT), play: { game: 'Transfer Trail', key: 'trail' } });
+  // Transfer Trail's most depends on the day: 9 on two opening clubs, 8 on three (TRAIL_OPEN_THREE).
+  // The card takes the day's real value as play.max and promises nothing without it (review, 2 Dec 2026).
+  it('Transfer Trail on a two-club day offers 9', () => {
+    const c = leagueCard({ ...live(EIGHT), play: { game: 'Transfer Trail', key: 'trail', max: 9 } });
     expect(say(c).small).toBe('6th of 8 · Up to 9 points in Transfer Trail');
-    expect(playLabel({ game: 'Transfer Trail', key: 'trail' })).toBe('Play Transfer Trail, up to 9 points');
+    expect(playLabel({ game: 'Transfer Trail', key: 'trail', max: 9 })).toBe('Play Transfer Trail, up to 9 points');
+  });
+  it('Transfer Trail on a three-club day offers 8, never 9', () => {
+    const c = leagueCard({ ...live(EIGHT), play: { game: 'Transfer Trail', key: 'trail', max: 8 } });
+    expect(say(c).small).toBe('6th of 8 · Up to 8 points in Transfer Trail');
+    expect(playLabel({ game: 'Transfer Trail', key: 'trail', max: 8 })).toBe('Play Transfer Trail, up to 8 points');
+  });
+  it('Transfer Trail before the day\'s trail is known: no points are promised', () => {
+    const c = leagueCard({ ...live(EIGHT), play: { game: 'Transfer Trail', key: 'trail', max: null } });
+    expect(say(c).small).toBe('6th of 8');
+    expect(playLabel({ game: 'Transfer Trail', key: 'trail' })).toBe('Play Transfer Trail');
+  });
+  it('the page asks the day\'s real trail, never a fixed 9', async () => {
+    const { readFileSync } = await import('node:fs');
+    const SCREEN = readFileSync(new URL('../../src/screens/LeagueScreen.jsx', import.meta.url), 'utf8');
+    expect(SCREEN).toMatch(/import\("\.\.\/lib\/trail\.js"\)/);
+    expect(SCREEN).toMatch(/leaguePoints\("trail", m\.openingFor\(m\.getTrailAnswer\(\)\), true\)/);
+    expect(SCREEN).toMatch(/\{ key: playKey, max: trailMax \}/);
+    // Static, it would pull the whole answer log into the league chunk's first load.
+    expect(SCREEN).not.toMatch(/^import [^;]*from "\.\.\/lib\/trail\.js"/m);
   });
   it('a game whose most is not known: the points fact is left out', () => {
     const c = leagueCard({ ...live(EIGHT), play: { game: 'Something', key: 'other' } });
