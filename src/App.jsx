@@ -1331,12 +1331,12 @@ function HotStreakEngine({ questions, onComplete, onBack, onHowToPlay, rulesOpen
           animation:"fadeIn 0.3s ease-out"
         }}>
           <div style={{display:"flex",justifyContent:"space-between",alignItems:"baseline",gap:10,marginBottom:4}}>
-            <div style={{fontSize:10,fontWeight:700,color:"var(--t3)",letterSpacing:0.2,fontFamily:"'Inter',sans-serif",display:"flex",alignItems:"center",gap:4}}><Lightbulb size={11} strokeWidth={2.5} aria-hidden="true" /> {t("quiz.why")}</div>
+            <div style={{fontSize:12,fontWeight:700,color:"var(--t3)",letterSpacing:0.2,fontFamily:"'Inter',sans-serif",display:"flex",alignItems:"center",gap:4}}><Lightbulb size={12} strokeWidth={2.5} aria-hidden="true" /> {t("quiz.why")}</div>
             {/* ⚠️ A skip nobody can see is not a skip. The hold is capped at
                 1.8s, but a player racing a 60-second clock has no way to know
                 a tap will work unless we say so. Muted on purpose — this is
                 permission, not an instruction. */}
-            <div style={{fontSize:10,fontWeight:600,color:"var(--t3)",fontFamily:"'Inter',sans-serif",whiteSpace:"nowrap",opacity:0.75}}>{t("hs.skip")}</div>
+            <div style={{fontSize:12,fontWeight:600,color:"var(--t3)",fontFamily:"'Inter',sans-serif",whiteSpace:"nowrap"}}>{t("hs.skip")}</div>
           </div>
           <div>{qv.hint}</div>
         </div>
