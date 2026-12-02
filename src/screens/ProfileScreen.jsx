@@ -78,7 +78,7 @@ function accuracyLabel(card, stats) {
   const a = stats?.totalAnswered || 0, c = stats?.totalCorrect || 0;
   return (a > 0 && c <= a) ? `${Math.round(100 * c / a)}%` : "—";
 }
-import { Pencil, Share2, Milestone, Compass, Target, Medal, CircleCheck, Search, Flag, Flame, CalendarCheck, Zap, Brain, Star, Gem, Heart, GraduationCap, Repeat, Crown, Globe, Trophy, Shirt, Lock, Check, X, ClipboardList, Route, ListOrdered, UserRoundSearch, ChevronRight, ArrowLeft, Plus, Award, Shield, Share } from 'lucide-react';
+import { Pencil, Share2, Milestone, Compass, Target, Medal, CircleCheck, Search, Flag, Flame, CalendarCheck, Zap, Brain, Star, Gem, Heart, GraduationCap, Repeat, Crown, Globe, Trophy, Shirt, Lock, Check, X, ClipboardList, Route, ListOrdered, UserRoundSearch, ChevronRight, ArrowLeft, Plus, Award, Shield, Share, BarChart3, ScrollText } from 'lucide-react';
 import { avatarColour } from '../lib/avatarColour.js';
 import { currentAvatarId } from '../lib/currentAvatar.js';
 // lift() exists because a dark brand colour at low alpha on a dark card is
@@ -2643,11 +2643,17 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
           // rated league now carries a Play pill that opens that league's quiz —
           // the report describes you less and moves you more.
           const rows = [];
+          // DRAWN, NOT EMOJI (2 Dec 2026). The faces' own emoji (📊 Records, 📜
+          // Legends, 🛡️ Clubs, ⭐ UCL, 🌍 International) stood in a column of
+          // line icons. The screen draws a line icon for those; the league
+          // flags stay. ballIqCard.js keeps its emoji: the share card uses them.
+          const FACE_ICONS = { RECORDS: BarChart3, LEGENDS: ScrollText, CLUBS: Shield, UCL: Trophy, NATIONS: Globe };
+          const faceMark = (f) => (FACE_ICONS[f.abbr] ? { Icon: FACE_ICONS[f.abbr] } : { icon: f.icon });
           // The code, not the name: "Premier League · 63" plus a label plus a
           // pill wraps twice at 375. The card above spells the codes out.
-          if (weakest) rows.push({ icon: weakest.icon, label: t("pf.needsWork"), value: `${weakest.abbr} · ${weakest.rating}`, color: "var(--t1)",
+          if (weakest) rows.push({ ...faceMark(weakest), label: t("pf.needsWork"), value: `${weakest.abbr} · ${weakest.rating}`, color: "var(--t1)",
             action: onPlayLeague ? { label: t("common.play"), color: weakest.color, name: compName(weakest), onTap: () => onPlayLeague(weakest.cat) } : null });
-          else if (strongest) rows.push({ icon: strongest.icon, label: t("home.rail.strongest"), value: `${compName(strongest)} · ${strongest.rating}`, color: "var(--accent)" });
+          else if (strongest) rows.push({ ...faceMark(strongest), label: t("home.rail.strongest"), value: `${compName(strongest)} · ${strongest.rating}`, color: "var(--accent)" });
           else rows.push({ Icon: Compass, label: t("dd.nextUp"), value: t("pf.playMore"), color: "var(--t2)" });
           // Only show "Top X%" when it's actually a flex — iqPercentile floors
           // at 15, so a weak player would otherwise read "Top 85%" (sounds great,

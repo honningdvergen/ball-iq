@@ -387,6 +387,13 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // <span style="font-size:22px" aria-hidden="true">💔</span> becomes lucide's heart-crack svg at 22,
 // stroke 2, stroke var(--wrong), aria-hidden, style flex:none. The old golden rewritten by it equals
 // the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 4: the scouting report's league row draws a line icon for
+// the faces whose emoji were pictures, not 📊 📜 🛡️ ⭐ 🌍; league flags stay). One entry,
+// "profile: anonymous invite player, rated", and only it. The rule, exact: in the row's 22px icon
+// cell, font-size:16px">📜</div> becomes lucide's scroll-text svg at 17, stroke 2.2, stroke
+// var(--t1) (the row's colour), then </div>. The league ratings grid above keeps its emoji, and
+// ballIqCard.js keeps them for the share card. The old golden rewritten by it equals the new
+// render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
