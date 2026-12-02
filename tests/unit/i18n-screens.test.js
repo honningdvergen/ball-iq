@@ -368,6 +368,11 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 //   and <span class="wr-tick">✓</span> the same with width and height 14 and class
 //   "lucide lucide-check wr-tick" (the ... are lucide's own attributes, as on every icon here).
 // The old golden rewritten by them equals the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 3 copy: Title Case to sentence case). Nine entries, the
+// "settings: ..." ones, and only those. The rules, exact, each applied to every match: "Sound
+// Effects" becomes "Sound effects", "Privacy Policy" "Privacy policy", "Clear My Stats" "Clear my
+// stats", "Delete Account" "Delete account", "Delete Forever" "Delete forever". The old golden
+// rewritten by them equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
