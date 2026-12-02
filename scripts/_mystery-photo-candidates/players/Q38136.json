@@ -1,0 +1,782 @@
+{
+ "id": "Q38136",
+ "name": "Marcelo Vieira",
+ "era": "stopped in 2015 or later",
+ "rank": 106,
+ "category": "Marcelo Vieira",
+ "categoriesOnRecord": [
+  "Marcelo Vieira"
+ ],
+ "p18": [
+  "20180610 FIFA Friendly Match Austria vs. Brazil Marcelo 850 1622.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 60,
+  "file name: another player's whole name": 4,
+  "file name: another player's last name": 8,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 11,
+  "his whole name is not in its name or description": 61,
+  "its text names another player": 1,
+  "description: another player's last name": 2,
+  "art, by its text or categories": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marcelo Vieira"
+   ],
+   "files": 85,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Marcelo Vieira",
+    "Marcelo Vieira by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Marcelo Vieira",
+    "Marcelo Vieira by year",
+    "Marcelo Vieira in 2015"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Marcelo Vieira",
+    "Marcelo Vieira by year",
+    "Marcelo Vieira in 2017"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Marcelo Vieira",
+    "Marcelo Vieira by year",
+    "Marcelo Vieira in 2018"
+   ],
+   "files": 40,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Marcelo Vieira",
+    "Marcelo Vieira by year",
+    "Marcelo Vieira in 2022"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 159,
+ "someoneElse": [
+  [
+   "Brazil vs Germany, in Belo Horizonte 09.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (10).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (15).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (26).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (41).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (5).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (03).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (15).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (16).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (24).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (25).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (48).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (53).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (56).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Mexico match at the FIFA World Cup 2014-06-17 (20).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Mexico match at the FIFA World Cup 2014-06-17 (25).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil vs Germany, in Belo Horizonte 13.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 25.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 29.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chut de Cristiano Ronaldo (5353777399).jpg",
+   "another player's whole name",
+   "cristiano ronaldo"
+  ],
+  [
+   "Chut de Ronaldo (4136446688).jpg",
+   "another player's last name",
+   "ronaldo"
+  ],
+  [
+   "Cristiano Ronaldo (5354394062).jpg",
+   "another player's whole name",
+   "cristiano ronaldo"
+  ],
+  [
+   "ECUADOR vs BRASIL - ARCO SUR (28769622204).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ECUADOR vs BRASIL - ARCO SUR (29393654375).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Esteban Granero vs Marcelo.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Falta de CR7 o Cristiano Ronaldo.JPG",
+   "another player's whole name",
+   "cristiano ronaldo"
+  ],
+  [
+   "Gareth Bale y Marcelo (5593689056).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Gareth Bale y Marcelo (5593689418).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Marcelo Vieira contra Barça en el MIC.jpg",
+   "another player's last name",
+   "contra"
+  ],
+  [
+   "Messi olympics-soccer-7(Cropped) (0-00-00-00).jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "Messi olympics-soccer-7.jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "On the day of the keeper Ochoa 04.jpg",
+   "another player's last name",
+   "ochoa"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League 09.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League A 03.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs Chile (16401184244).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs Chile (16403471953).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs Chile (16835849958).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs Chile (16836083970).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs Chile (16836088640).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs Chile (16836142310).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs Chile (17022166052).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs Chile (17022193352).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Al Jazira Club v Real Madrid CF, 13 December 2017 - 18 (Mohammed Al-Attas).jpg",
+   "another player's last name",
+   "mohammed"
+  ],
+  [
+   "2018 Russia vs. Brazil - Marcelo (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2018 Russia vs. Brazil - Marcelo 01.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2018 Russia vs. Brazil - Marcelo 02.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2018 Russia vs. Brazil - Marcelo 03.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2018 Russia vs. Brazil - Photo 28.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180610 FIFA Friendly Match Austria vs. Brazil Gruppenfoto Brasilien 850 0016.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 020.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 021.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Real Madrid C.F. the Winner Of The Champions League in 2018 (1) (Marcelo, Navas e Theo Hernadez)).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Real Madrid C.F. the Winner Of The Champions League in 2018 (Achraf Hakimi 2).jpg",
+   "another player's whole name",
+   "achraf hakimi"
+  ],
+  [
+   "Russia-Brazil 23 March 2018.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Матч «Реал» - «Ливерпуль» 3-1. 26 мая 2018 года — 873570 (Marcelo Vieira da Silva Júnior).jpg",
+   "another player's last name",
+   "silva"
+  ],
+  [
+   "Marcelo Vieira - Ofrenda de la Liga y la Champions-56-L.Millán (52109788795) (cropped).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-31-L.Millán (52109279626).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-41-L.Millán (52109789310).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-45-L.Millán (52109279151).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-47-L.Millán (52109311078).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-48-L.Millán (52109522679).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-49-L.Millán (52109311048).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-50-L.Millán (52109789010).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-53-L.Millán (52108253672) (cropped).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-53-L.Millán (52108253672) (Marcelo).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-53-L.Millán (52108253672).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-54-L.Millán (52109310918).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-55-L.Millán (52109278836) (cropped).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-55-L.Millán (52109278836).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-56-L.Millán (52109788795).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-57-L.Millán (52109310843).jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "ARG-BRA 2008 Olympic semi-final.jpg",
+   "its text names another player",
+   "\"lionel messi\""
+  ],
+  [
+   "MarceloRealMadrid.JPG",
+   "description: another player's last name",
+   "silva"
+  ],
+  [
+   "Bra-Cos (Marcelo) (cropped).jpg",
+   "description: another player's last name",
+   "fagner"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marcelo Vieira in 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcelo_Vieira_in_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Marcelo_Vieira_in_2022.jpg/500px-Marcelo_Vieira_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 640,
+    "original": false
+   },
+   "original": {
+    "w": 1011,
+    "h": 1294,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Marcelo_Vieira_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Fotografías Archimadrid.es",
+   "date": "2022-05-29 17:36",
+   "object": "Marcelo Vieira in 2022",
+   "desc": "Real Madrid offers the Champions League and the League trophies to the Virgin of Almudena.",
+   "cats": [
+    "Celebrations of Real Madrid C.F.",
+    "Marcelo Vieira in 2022",
+    "May 2022 in Madrid",
+    "UEFA Champions League Final 2022"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Marcelo Vieira",
+     "Marcelo Vieira by year",
+     "Marcelo Vieira in 2022"
+    ]
+   ],
+   "photoKey": "marcelovieirain2022",
+   "photoNumber": null,
+   "passed": [
+    "in \"Marcelo Vieira > Marcelo Vieira by year > Marcelo Vieira in 2022\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "1011 x 1294: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Marcelo Vieira 609.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcelo_Vieira_609.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Marcelo_Vieira_609.jpg/500px-Marcelo_Vieira_609.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 639,
+    "original": false
+   },
+   "original": {
+    "w": 592,
+    "h": 756,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Marcelo_Vieira_609.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Майоров Владимир",
+   "date": "2012-02-20",
+   "object": "Marcelo Vieira 609",
+   "desc": "Marcelo Vieira",
+   "cats": [
+    "Marcelo Vieira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcelo Vieira"
+    ]
+   ],
+   "photoKey": "marcelovieira609",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcelo Vieira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "592 x 756: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Marcelo Vieira 48609.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcelo_Vieira_48609.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Marcelo_Vieira_48609.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 443,
+    "h": 574,
+    "original": true
+   },
+   "original": {
+    "w": 443,
+    "h": 574,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Marcelo_Vieira_48609.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Майоров Владимир",
+   "date": "2012-02-20",
+   "object": "Marcelo Vieira 48609",
+   "desc": "Marcelo Vieira",
+   "cats": [
+    "Marcelo Vieira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcelo Vieira"
+    ]
+   ],
+   "photoKey": "marcelovieira48609",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcelo Vieira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "443 x 574: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Bra-Cos (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bra-Cos_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Bra-Cos_%286%29.jpg/500px-Bra-Cos_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 665,
+    "original": false
+   },
+   "original": {
+    "w": 752,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Bra-Cos_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-06-22 21:56:50",
+   "object": "Bra-Cos (6)",
+   "desc": "Marcelo Vieira",
+   "cats": [
+    "2018 FIFA World Cup Match 25, Brazil v Costa Rica",
+    "Marcelo Vieira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcelo Vieira"
+    ]
+   ],
+   "photoKey": "bracos6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcelo Vieira\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "752 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Liver-RM (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Liver-RM_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Liver-RM_%281%29.jpg/500px-Liver-RM_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 517,
+    "original": false
+   },
+   "original": {
+    "w": 966,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Liver-RM_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-02 23:44:06",
+   "object": "Liver-RM (1)",
+   "desc": "Marcelo Vieira",
+   "cats": [
+    "Marcelo Vieira in 2018",
+    "UEFA Champions League Final 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Marcelo Vieira",
+     "Marcelo Vieira by year",
+     "Marcelo Vieira in 2018"
+    ]
+   ],
+   "photoKey": "liverrm1",
+   "photoNumber": null,
+   "passed": [
+    "in \"Marcelo Vieira > Marcelo Vieira by year > Marcelo Vieira in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "966 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Liver-RM (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Liver-RM_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Liver-RM_%2811%29.jpg/500px-Liver-RM_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 802,
+    "original": false
+   },
+   "original": {
+    "w": 623,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Liver-RM_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-02 23:42:28",
+   "object": "Liver-RM (11)",
+   "desc": "Marcelo Vieira",
+   "cats": [
+    "Marcelo Vieira in 2018",
+    "UEFA Champions League Final 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Marcelo Vieira",
+     "Marcelo Vieira by year",
+     "Marcelo Vieira in 2018"
+    ]
+   ],
+   "photoKey": "liverrm11",
+   "photoNumber": null,
+   "passed": [
+    "in \"Marcelo Vieira > Marcelo Vieira by year > Marcelo Vieira in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "623 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "RealM-Shahter15 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:RealM-Shahter15_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/RealM-Shahter15_%287%29.jpg/500px-RealM-Shahter15_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 444,
+    "original": false
+   },
+   "original": {
+    "w": 581,
+    "h": 516,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/RealM-Shahter15_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2015-10-01 23:03:48",
+   "object": "RealM-Shahter15 (7)",
+   "desc": "Marcelo Vieira",
+   "cats": [
+    "2015-09-15 Real Madrid vs Shakhtar Donetsk",
+    "Association football players in 2015",
+    "FIFA Club World Cup patch",
+    "Marcelo Vieira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcelo Vieira"
+    ]
+   ],
+   "photoKey": "realmshahter157",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcelo Vieira\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "581 x 516: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-02T20:25:05.483Z"
+}

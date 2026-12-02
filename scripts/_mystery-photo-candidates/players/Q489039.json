@@ -1,0 +1,850 @@
+{
+ "id": "Q489039",
+ "name": "Raphaël Varane",
+ "era": "stopped in 2015 or later",
+ "rank": 119,
+ "category": "Raphaël Varane",
+ "categoriesOnRecord": [
+  "Raphaël Varane"
+ ],
+ "p18": [
+  "Liver-RM (8) (Varane).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 8,
+  "file name: a joining word": 9,
+  "file name: another player's whole name": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: its name is about a club or a place, not him": 14,
+  "under 400 px, or very wide": 21,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 84,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Raphaël Varane"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Raphaël Varane",
+    "Raphaël Varane by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Raphaël Varane",
+    "Raphaël Varane by year",
+    "Raphaël Varane in 2011"
+   ],
+   "files": 12,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Raphaël Varane",
+    "Raphaël Varane by year",
+    "Raphaël Varane in 2013"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Raphaël Varane",
+    "Raphaël Varane by year",
+    "Raphaël Varane in 2014"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Raphaël Varane",
+    "Raphaël Varane by year",
+    "Raphaël Varane in 2017"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Raphaël Varane",
+    "Raphaël Varane by year",
+    "Raphaël Varane in 2018"
+   ],
+   "files": 27,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Raphaël Varane",
+    "Raphaël Varane by year",
+    "Raphaël Varane in 2019"
+   ],
+   "files": 15,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Raphaël Varane",
+    "Raphaël Varane by year",
+    "Raphaël Varane in 2021"
+   ],
+   "files": 44,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Raphaël Varane",
+    "Raphaël Varane by year",
+    "Raphaël Varane in 2022"
+   ],
+   "files": 48,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 154,
+ "someoneElse": [
+  [
+   "Varane (Capitaine de Lens).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Varane - Ronaldo.jpg",
+   "another player's last name",
+   "ronaldo"
+  ],
+  [
+   "Varane capitaine de Lens.JPG",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Riera & Varane.JPG",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 08.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 14.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 15.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 29.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 43.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "France champion of the Football World Cup Russia 2018 (Mabppé, Griezmann, Nabil Fekir, Olivier Giroud)).jpg",
+   "another player's whole name",
+   "nabil fekir"
+  ],
+  [
+   "Raphaël Varane 2018 vs Argentina.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid C.F. the Winner Of The Champions League in 2018 (1) (Marcelo, Navas e Theo Hernadez)).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (05).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (07).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (10).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (21).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (22).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (23).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (24) (Varane, Hause, Watkins and De Gea).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (24).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (26).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (27).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (28).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (43).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Christian Nørgaard, Brentford F.C. footballer, May 2022.jpg",
+   "another player's whole name",
+   "christian norgaard"
+  ],
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (36).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (12).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (13).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (24).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (28).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (02).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (12).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (16).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Raphaël Varane - Manchester United v Newcastle United, 11 September 2021.jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Raphaël Varane 2022.jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Liver-RM (8) cropped).jpg",
+   "its text names another player",
+   "\"keylor navas\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Raphaël Varane (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rapha%C3%ABl_Varane_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Rapha%C3%ABl_Varane_%28cropped%29.jpg/500px-Rapha%C3%ABl_Varane_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1153,
+    "original": false
+   },
+   "original": {
+    "w": 1135,
+    "h": 2617,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Rapha%C3%ABl_Varane_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "(:Julien:)",
+   "date": "2011-10-07",
+   "object": "Raphaël Varane (cropped)",
+   "desc": "Raphaël Varane, defender of the French U21 national team. Qualifier against Kazakhstan in Clermont-Ferrand.",
+   "cats": [
+    "Raphaël Varane in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Raphaël Varane",
+     "Raphaël Varane by year",
+     "Raphaël Varane in 2011"
+    ]
+   ],
+   "photoKey": "raphaelvarane",
+   "photoNumber": null,
+   "passed": [
+    "in \"Raphaël Varane > Raphaël Varane by year > Raphaël Varane in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1135 x 2617: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Raphaël Varane (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rapha%C3%ABl_Varane_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Rapha%C3%ABl_Varane_%281%29.jpg/500px-Rapha%C3%ABl_Varane_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Rapha%C3%ABl_Varane_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "(:Julien:)",
+   "date": "2011-10-07",
+   "object": "Raphaël Varane (1)",
+   "desc": "Raphaël Varane, defender of the French U21 national team. Qualifier against Kazakhstan in Clermont-Ferrand.",
+   "cats": [
+    "Raphaël Varane in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Raphaël Varane",
+     "Raphaël Varane by year",
+     "Raphaël Varane in 2011"
+    ]
+   ],
+   "photoKey": "raphaelvarane1",
+   "photoNumber": null,
+   "passed": [
+    "in \"Raphaël Varane > Raphaël Varane by year > Raphaël Varane in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "3000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Raphaël Varane (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rapha%C3%ABl_Varane_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Rapha%C3%ABl_Varane_%282%29.jpg/500px-Rapha%C3%ABl_Varane_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Rapha%C3%ABl_Varane_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "(:Julien:)",
+   "date": "2011-10-07",
+   "object": "Raphaël Varane (2)",
+   "desc": "Raphaël Varane, defender of the French U21 national team. Qualifier against Kazakhstan in Clermont-Ferrand.",
+   "cats": [
+    "Raphaël Varane in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Raphaël Varane",
+     "Raphaël Varane by year",
+     "Raphaël Varane in 2011"
+    ]
+   ],
+   "photoKey": "raphaelvarane2",
+   "photoNumber": null,
+   "passed": [
+    "in \"Raphaël Varane > Raphaël Varane by year > Raphaël Varane in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "3000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Raphaël Varane France (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rapha%C3%ABl_Varane_France_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Rapha%C3%ABl_Varane_France_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 417,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 417,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Rapha%C3%ABl_Varane_France_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-15 18:51:50",
+   "object": "Raphaël Varane France (cropped)",
+   "desc": "Уилл Смит, Гризманн, Модрич и кубок мира - в Москве прошёл финал ЧМ-2018",
+   "cats": [
+    "Final of the 2018 FIFA World Cup",
+    "Raphaël Varane in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Raphaël Varane",
+     "Raphaël Varane by year",
+     "Raphaël Varane in 2018"
+    ]
+   ],
+   "photoKey": "raphaelvaranefrance",
+   "photoNumber": null,
+   "passed": [
+    "in \"Raphaël Varane > Raphaël Varane by year > Raphaël Varane in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "417 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Raphaël Varane France.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rapha%C3%ABl_Varane_France.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Rapha%C3%ABl_Varane_France.jpg/500px-Rapha%C3%ABl_Varane_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 896,
+    "original": false
+   },
+   "original": {
+    "w": 538,
+    "h": 964,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Rapha%C3%ABl_Varane_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-15 18:51:50",
+   "object": "Raphaël Varane France",
+   "desc": "Уилл Смит, Гризманн, Модрич и кубок мира - в Москве прошёл финал ЧМ-2018",
+   "cats": [
+    "Final of the 2018 FIFA World Cup",
+    "Raphaël Varane in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Raphaël Varane",
+     "Raphaël Varane by year",
+     "Raphaël Varane in 2018"
+    ]
+   ],
+   "photoKey": "raphaelvaranefrance",
+   "photoNumber": null,
+   "passed": [
+    "in \"Raphaël Varane > Raphaël Varane by year > Raphaël Varane in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "538 x 964: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Raphael Varane - France v Armenia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Raphael_Varane_-_France_v_Armenia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Raphael_Varane_-_France_v_Armenia.jpg/500px-Raphael_Varane_-_France_v_Armenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 664,
+    "original": false
+   },
+   "original": {
+    "w": 1620,
+    "h": 2152,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Raphael_Varane_-_France_v_Armenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Xavier NALTCHAYAN from France",
+   "date": "2014-10-14 18:59",
+   "object": "Raphael Varane - France v Armenia",
+   "desc": "Erevan - Varane",
+   "cats": [
+    "Raphaël Varane in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Raphaël Varane",
+     "Raphaël Varane by year",
+     "Raphaël Varane in 2014"
+    ]
+   ],
+   "photoKey": "raphaelvaranefrancevarmenia",
+   "photoNumber": null,
+   "passed": [
+    "in \"Raphaël Varane > Raphaël Varane by year > Raphaël Varane in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1620 x 2152: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Varane au Real (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Varane_au_Real_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Varane_au_Real_%282%29.jpg/500px-Varane_au_Real_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Varane_au_Real_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "katabasis",
+   "date": "2011-07-16",
+   "object": "Varane au Real (2)",
+   "desc": "Raphaël Varane on Real Madrid training, in Los Angeles, California.",
+   "cats": [
+    "Raphaël Varane in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Raphaël Varane",
+     "Raphaël Varane by year",
+     "Raphaël Varane in 2011"
+    ]
+   ],
+   "photoKey": "varaneaureal2",
+   "photoNumber": null,
+   "passed": [
+    "in \"Raphaël Varane > Raphaël Varane by year > Raphaël Varane in 2011\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Varane au Real.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Varane_au_Real.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Varane_au_Real.jpg/500px-Varane_au_Real.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Varane_au_Real.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "katabasis",
+   "date": "2011-07-16",
+   "object": "Varane au Real",
+   "desc": "Raphaël Varane on Real Madrid training, in Los Angeles, California.",
+   "cats": [
+    "Raphaël Varane in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Raphaël Varane",
+     "Raphaël Varane by year",
+     "Raphaël Varane in 2011"
+    ]
+   ],
+   "photoKey": "varaneaureal",
+   "photoNumber": null,
+   "passed": [
+    "in \"Raphaël Varane > Raphaël Varane by year > Raphaël Varane in 2011\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Raphael Varane - France v Armenia (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Raphael_Varane_-_France_v_Armenia_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Raphael_Varane_-_France_v_Armenia_%282%29.jpg/500px-Raphael_Varane_-_France_v_Armenia_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4272,
+    "h": 2848,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Raphael_Varane_-_France_v_Armenia_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Xavier NALTCHAYAN",
+   "date": "2014-10-14 19:37",
+   "object": "Raphael Varane - France v Armenia (2)",
+   "desc": "Raphaël Varane during Armenia - France (Erevan, Armenia).",
+   "cats": [
+    "Raphaël Varane in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Raphaël Varane",
+     "Raphaël Varane by year",
+     "Raphaël Varane in 2014"
+    ]
+   ],
+   "photoKey": "raphaelvaranefrancevarmenia2",
+   "photoNumber": null,
+   "passed": [
+    "in \"Raphaël Varane > Raphaël Varane by year > Raphaël Varane in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "4272 x 2848: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Raphaël Varane (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rapha%C3%ABl_Varane_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Rapha%C3%ABl_Varane_%283%29.jpg/500px-Rapha%C3%ABl_Varane_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Rapha%C3%ABl_Varane_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "(:Julien:)",
+   "date": "2011-10-07",
+   "object": "Raphaël Varane (3)",
+   "desc": "Raphaël Varane, defender of the French U21 national team. Qualifier against Kazakhstan in Clermont-Ferrand.",
+   "cats": [
+    "Raphaël Varane in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Raphaël Varane",
+     "Raphaël Varane by year",
+     "Raphaël Varane in 2011"
+    ]
+   ],
+   "photoKey": "raphaelvarane3",
+   "photoNumber": null,
+   "passed": [
+    "in \"Raphaël Varane > Raphaël Varane by year > Raphaël Varane in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "3000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Raphaël Varane.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Rapha%C3%ABl_Varane.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Rapha%C3%ABl_Varane.JPG/500px-Rapha%C3%ABl_Varane.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 960,
+    "h": 960,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Rapha%C3%ABl_Varane.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Shory",
+   "date": "2013-03-22",
+   "object": "Raphaël Varane",
+   "desc": "Varane with French A team against Georgia (2013-03-22).",
+   "cats": [
+    "Raphaël Varane in 2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Raphaël Varane",
+     "Raphaël Varane by year",
+     "Raphaël Varane in 2013"
+    ]
+   ],
+   "photoKey": "raphaelvarane",
+   "photoNumber": null,
+   "passed": [
+    "in \"Raphaël Varane > Raphaël Varane by year > Raphaël Varane in 2013\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "960 x 960: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Raphaël Varane 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rapha%C3%ABl_Varane_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Rapha%C3%ABl_Varane_2018.jpg/500px-Rapha%C3%ABl_Varane_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 865,
+    "original": false
+   },
+   "original": {
+    "w": 548,
+    "h": 948,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Rapha%C3%ABl_Varane_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-30 01:32:01",
+   "object": "Raphaël Varane 2018",
+   "desc": "Сборная Франции оставила Месси и Аргентину за бортом чемпионата мира 2018",
+   "cats": [
+    "2018 FIFA World Cup Match 50, France v Argentina",
+    "Raphaël Varane in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Raphaël Varane",
+     "Raphaël Varane by year",
+     "Raphaël Varane in 2018"
+    ]
+   ],
+   "photoKey": "raphaelvarane2018",
+   "photoNumber": null,
+   "passed": [
+    "in \"Raphaël Varane > Raphaël Varane by year > Raphaël Varane in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "548 x 948: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-02T20:25:51.932Z"
+}

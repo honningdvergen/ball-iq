@@ -1,0 +1,620 @@
+{
+ "id": "Q172720",
+ "name": "Daniel Alves",
+ "era": "stopped in 2015 or later",
+ "rank": 91,
+ "category": "Dani Alves",
+ "categoriesOnRecord": [
+  "Dani Alves"
+ ],
+ "p18": [
+  "07 07 2019 Final da Copa América 2019 (48226649586) (cropped).jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 6,
+  "file name: a joining word": 9,
+  "file name: another player's last name": 6,
+  "file name: another player's whole name": 3,
+  "not a picture": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 10,
+  "description: another player's last name": 2,
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 75,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dani Alves"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Dani Alves",
+    "Dani Alves by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Dani Alves",
+    "Dani Alves by year",
+    "Dani Alves in 2008"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Dani Alves",
+    "Dani Alves by year",
+    "Dani Alves in 2009"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Dani Alves",
+    "Dani Alves by year",
+    "Dani Alves in 2010"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Dani Alves",
+    "Dani Alves by year",
+    "Dani Alves in 2011"
+   ],
+   "files": 15,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Dani Alves",
+    "Dani Alves by year",
+    "Dani Alves in 2012"
+   ],
+   "files": 11,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Dani Alves",
+    "Dani Alves by year",
+    "Dani Alves in 2013"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Dani Alves",
+    "Dani Alves by year",
+    "Dani Alves in 2014"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Dani Alves",
+    "Dani Alves by year",
+    "Dani Alves in 2015"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Dani Alves",
+    "Dani Alves by year",
+    "Dani Alves in 2016"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Dani Alves",
+    "Dani Alves by year",
+    "Dani Alves in 2017"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Dani Alves",
+    "Dani Alves by year",
+    "Dani Alves in 2018"
+   ],
+   "files": 49,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Dani Alves",
+    "Dani Alves by year",
+    "Dani Alves in 2019"
+   ],
+   "files": 11,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Dani Alves",
+    "Dani Alves by year",
+    "Dani Alves in 2021"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 126,
+ "someoneElse": [
+  [
+   "FC Barcelona vs CD Numancia 2009-01-24 (3233655125).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Barcelona vs CD Numancia 2009-01-24 (3234505488).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Messi Alves.jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "Brazil & Chile match at World Cup 2010-06-28 4.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Alves, Scott Bown and Lucio (5575158739).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Dani Alves - Scotland v Brazil - March 2011.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Gran Messi, Barça Mallorca.jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "Lionel Messi Player of the Year 2011 running.jpg",
+   "another player's whole name",
+   "lionel messi"
+  ],
+  [
+   "Neymar attacking (5575090925).jpg",
+   "another player's last name",
+   "neymar"
+  ],
+  [
+   "Scott Brown Scotland v Brazil.jpg",
+   "another player's whole name",
+   "scott brown"
+  ],
+  [
+   "Daniel Alves, Messi, Jonathan Dos Santos, Martín Montoya, Iniesta (with PSG shirt).jpg",
+   "another player's whole name",
+   "jonathan dos santos"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (22).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 29.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "ECUADOR vs BRASIL - ARCO SUR (28769622204).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ECUADOR vs BRASIL - ARCO SUR (29359465226).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia-Brazil 23 March 2018 (cropped) 2.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Russia-Brazil 23 March 2018.jpg",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "doubts": [
+  [
+   "Dani Alves 17527.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Andrés Iniesta in 2009\")"
+  ],
+  [
+   "Dani Alves - 2011 - Scotland v Brazil (edited).jpg",
+   "description: another player's last name",
+   "silva"
+  ],
+  [
+   "Dani Alves - 2011 - Scotland v Brazil.jpg",
+   "description: another player's last name",
+   "silva"
+  ],
+  [
+   "Brazil World Cup players at Gillette event - Daniel Alves.jpg",
+   "its text names another player",
+   "\"david luiz\""
+  ],
+  [
+   "SP worldcup players event tavener.jpg",
+   "its text names another player",
+   "\"david luiz\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Daniel Alves (PSG).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_Alves_(PSG).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Daniel_Alves_%28PSG%29.jpg/500px-Daniel_Alves_%28PSG%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 814,
+    "original": false
+   },
+   "original": {
+    "w": 1057,
+    "h": 1721,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Daniel_Alves_%28PSG%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2018-02-03 17:42:36",
+   "object": "Daniel Alves (PSG)",
+   "desc": "Daniel Alves (PSG)",
+   "cats": [
+    "Dani Alves in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Dani Alves",
+     "Dani Alves by year",
+     "Dani Alves in 2018"
+    ]
+   ],
+   "photoKey": "danielalvespsg",
+   "photoNumber": null,
+   "passed": [
+    "in \"Dani Alves > Dani Alves by year > Dani Alves in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "1057 x 1721: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "DanielAlves.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:DanielAlves.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/DanielAlves.JPG/500px-DanielAlves.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 810,
+    "original": false
+   },
+   "original": {
+    "w": 722,
+    "h": 1170,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/DanielAlves.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "elemaki",
+   "date": "2008",
+   "object": "DanielAlves",
+   "desc": "Dani Alves en el partido que enfrentó al FC Barcelona y al Almería CF correspondiente a la primera vuelta de la LNFP 2008/09 en el Nou Camp.",
+   "cats": [
+    "Association football players in 2008",
+    "Dani Alves in 2008",
+    "Players of FC Barcelona 2008/2009"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Dani Alves",
+     "Dani Alves by year",
+     "Dani Alves in 2008"
+    ]
+   ],
+   "photoKey": "danielalves",
+   "photoNumber": null,
+   "passed": [
+    "in \"Dani Alves > Dani Alves by year > Dani Alves in 2008\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15, agreeing with its subcategory's year",
+    "722 x 1170: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Brazil-Japan, Confederations Cup 2013 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brazil-Japan,_Confederations_Cup_2013_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Brazil-Japan%2C_Confederations_Cup_2013_%28cropped%29.jpg/500px-Brazil-Japan%2C_Confederations_Cup_2013_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 828,
+    "original": false
+   },
+   "original": {
+    "w": 1206,
+    "h": 1997,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Brazil-Japan%2C_Confederations_Cup_2013_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Fabio Rodrigues Pozzebom/ABr",
+   "date": "2014-02-22 18:58:07",
+   "object": "Brazil-Japan, Confederations Cup 2013 (cropped)",
+   "desc": "Jogo entre Brasil e Japão abre a Copa das Confederações. Dani Alves (cropped)",
+   "cats": [
+    "Brazil - Japan, 15 Jun 2013",
+    "Dani Alves in 2013",
+    "People with Adidas Cafusa"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Dani Alves",
+     "Dani Alves by year",
+     "Dani Alves in 2013"
+    ]
+   ],
+   "photoKey": "braziljapanconfederationscup2013",
+   "photoNumber": null,
+   "passed": [
+    "in \"Dani Alves > Dani Alves by year > Dani Alves in 2013\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1206 x 1997: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Dani Alves nos Juegos Olimpicos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dani_Alves_nos_Juegos_Olimpicos.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Dani_Alves_nos_Juegos_Olimpicos.jpg/500px-Dani_Alves_nos_Juegos_Olimpicos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 859,
+    "original": false
+   },
+   "original": {
+    "w": 720,
+    "h": 1237,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Dani_Alves_nos_Juegos_Olimpicos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Breno Barros",
+   "date": "2021-08-03",
+   "object": "Dani Alves nos Juegos Olimpicos",
+   "desc": "Dani Alves ai Giochi olimpici di Tokyo 2020",
+   "cats": [
+    "Dani Alves in 2021",
+    "Sportspeople with tattoos"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Dani Alves",
+     "Dani Alves by year",
+     "Dani Alves in 2021"
+    ]
+   ],
+   "photoKey": "danialvesnosjuegosolimpicos",
+   "photoNumber": null,
+   "passed": [
+    "in \"Dani Alves > Dani Alves by year > Dani Alves in 2021\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15, agreeing with its subcategory's year",
+    "720 x 1237: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Dani Alves Barça - Osasuna.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dani_Alves_Bar%C3%A7a_-_Osasuna.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Dani_Alves_Bar%C3%A7a_-_Osasuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 404,
+    "h": 633,
+    "original": true
+   },
+   "original": {
+    "w": 404,
+    "h": 633,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Dani_Alves_Bar%C3%A7a_-_Osasuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "LivingInPixels.net Pau from Barcelona, España",
+   "date": "2011-04-23 18:42",
+   "object": "Dani Alves Barça - Osasuna",
+   "desc": "Barça Osasuna",
+   "cats": [
+    "Association football matches at Camp Nou",
+    "Dani Alves in 2011",
+    "La Liga season 2010-2011",
+    "Players of FC Barcelona 2010/2011",
+    "Sportspeople with tattoos"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Dani Alves",
+     "Dani Alves by year",
+     "Dani Alves in 2011"
+    ]
+   ],
+   "photoKey": "danialvesbarcaosasuna",
+   "photoNumber": null,
+   "passed": [
+    "in \"Dani Alves > Dani Alves by year > Dani Alves in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "404 x 633: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Dani Alves in 2009 FIFA CWC.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Dani_Alves_in_2009_FIFA_CWC.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Dani_Alves_in_2009_FIFA_CWC.JPG/500px-Dani_Alves_in_2009_FIFA_CWC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 330,
+    "original": false
+   },
+   "original": {
+    "w": 1134,
+    "h": 748,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Dani_Alves_in_2009_FIFA_CWC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Wael.Mogherbi ( talk )",
+   "date": "2009-12-16",
+   "object": "Dani Alves in 2009 FIFA CWC",
+   "desc": "Daniel Alves during semifinal match of 2009 FIFA Club World Cup in Abu Dhabi .",
+   "cats": [
+    "2009 FIFA Club World Cup",
+    "Dani Alves in 2009",
+    "Number 2 on association football kits",
+    "Players of FC Barcelona 2009/2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Dani Alves",
+     "Dani Alves by year",
+     "Dani Alves in 2009"
+    ]
+   ],
+   "photoKey": "danialvesin2009fifacwc",
+   "photoNumber": null,
+   "passed": [
+    "in \"Dani Alves > Dani Alves by year > Dani Alves in 2009\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15, agreeing with its subcategory's year",
+    "1134 x 748: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Dani Alves rencontre la selection feminine du Bresil.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dani_Alves_rencontre_la_selection_feminine_du_Bresil.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Dani_Alves_rencontre_la_selection_feminine_du_Bresil.jpg/500px-Dani_Alves_rencontre_la_selection_feminine_du_Bresil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Dani_Alves_rencontre_la_selection_feminine_du_Bresil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Frenchyfoot",
+   "date": "2019-08-30",
+   "object": "Dani Alves rencontre la selection feminine du Bresil",
+   "desc": "Dani Alves rencontre la selection feminine du Bresil, terrain d entrainement de SPFC",
+   "cats": [
+    "Brazil women's national association football team",
+    "Dani Alves in 2019",
+    "Group photographs of Brazil women's national association football team",
+    "Torneio Internacional de Futebol Feminino"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Dani Alves",
+     "Dani Alves by year",
+     "Dani Alves in 2019"
+    ]
+   ],
+   "photoKey": "danialvesrencontrelaselectionfemininedubresil",
+   "photoNumber": null,
+   "passed": [
+    "in \"Dani Alves > Dani Alves by year > Dani Alves in 2019\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15, agreeing with its subcategory's year",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-02T20:24:47.537Z"
+}

@@ -1,0 +1,386 @@
+{
+ "id": "Q482955",
+ "name": "Edwin van der Sar",
+ "era": "stopped in 2015 or later",
+ "rank": 131,
+ "category": "Edwin van der Sar",
+ "categoriesOnRecord": [
+  "Edwin van der Sar"
+ ],
+ "p18": [
+  "Edwin van der Sar side.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 5,
+  "file name: a joining word": 5,
+  "not a picture": 2,
+  "description: another player's last name": 1,
+  "art, by its text or categories": 1,
+  "his whole name is not in its name or description": 6,
+  "under 400 px, or very wide": 2,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Edwin van der Sar"
+   ],
+   "files": 30,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "Man U vs Spurs 2006 - Jermain Defoe and Michael Carrick.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Man U vs Spurs 2006, Jenas taking a corner kick.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Park Ji-Sung vs Fulham 2010.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Thierry Henry vs John O'Shea, 2009 UEFA Champions League Final.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Van der Sar and Tim Howard 2009.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Edwin van der Sar 2015.jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Van Der Sar Fulham.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Steed Malbranque\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Edwin van der Sar 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edwin_van_der_Sar_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Edwin_van_der_Sar_2011.jpg/500px-Edwin_van_der_Sar_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3543,
+    "h": 2362,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Edwin_van_der_Sar_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "ING Nederland",
+   "date": "2011-11-18 18:51:41",
+   "object": "Edwin van der Sar 2011",
+   "desc": "Edwin van der Sar",
+   "cats": [
+    "Edwin van der Sar"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Edwin van der Sar"
+    ]
+   ],
+   "photoKey": "edwinvandersar2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Edwin van der Sar\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3543 x 2362: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Edwin van derSar playing for MUFC cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edwin_van_derSar_playing_for_MUFC_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Edwin_van_derSar_playing_for_MUFC_cropped.jpg/500px-Edwin_van_derSar_playing_for_MUFC_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 974,
+    "original": false
+   },
+   "original": {
+    "w": 1050,
+    "h": 2045,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Edwin_van_derSar_playing_for_MUFC_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Austin Osuide",
+   "date": "2006-12-09",
+   "object": "Edwin van derSar playing for MUFC cropped",
+   "desc": "Edwin van der Sar playing for Manchester United F.C.",
+   "cats": [
+    "Edwin van der Sar",
+    "Manchester United v Manchester City, 9 December 2006"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Edwin van der Sar"
+    ]
+   ],
+   "photoKey": "edwinvandersarplayingformufc",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Edwin van der Sar\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1050 x 2045: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "EvdS.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EvdS.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/EvdS.jpg/500px-EvdS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 327,
+    "original": false
+   },
+   "original": {
+    "w": 2340,
+    "h": 1531,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/EvdS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Adams",
+   "date": "2008-08-06",
+   "object": "EvdS",
+   "desc": "Edwin van der Sar",
+   "cats": [
+    "Edwin van der Sar"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Edwin van der Sar"
+    ]
+   ],
+   "photoKey": "evds",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Edwin van der Sar\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "2340 x 1531: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Edwin van der Sar Web Summit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edwin_van_der_Sar_Web_Summit.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Edwin_van_der_Sar_Web_Summit.jpg/500px-Edwin_van_der_Sar_Web_Summit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4928,
+    "h": 3280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Edwin_van_der_Sar_Web_Summit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Web Summit",
+   "date": "2015-11-03 14:01",
+   "object": "Edwin van der Sar Web Summit",
+   "desc": "Sportsfile (Web Summit)",
+   "cats": [
+    "Edwin van der Sar",
+    "Web Summit (2015)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Edwin van der Sar"
+    ]
+   ],
+   "photoKey": "edwinvandersarwebsummit",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Edwin van der Sar\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4928 x 3280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Van der Sar - Oct 2010 - kicking.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Van_der_Sar_-_Oct_2010_-_kicking.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Van_der_Sar_-_Oct_2010_-_kicking.jpg/500px-Van_der_Sar_-_Oct_2010_-_kicking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Van_der_Sar_-_Oct_2010_-_kicking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood from Trim, Ireland",
+   "date": "2010-10-16 16:33",
+   "object": "Van der Sar - Oct 2010 - kicking",
+   "desc": "Edwin van der Sar",
+   "cats": [
+    "Edwin van der Sar",
+    "Manchester United FC vs West Bromwich Albion FC, 16 October, 2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Edwin van der Sar"
+    ]
+   ],
+   "photoKey": "vandersaroct2010kicking",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Edwin van der Sar\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Edwin van der Sar playing for MUFC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edwin_van_der_Sar_playing_for_MUFC.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Edwin_van_der_Sar_playing_for_MUFC.jpg/500px-Edwin_van_der_Sar_playing_for_MUFC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Edwin_van_der_Sar_playing_for_MUFC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Austin Osuide",
+   "date": "2006-12-09",
+   "object": "Edwin van der Sar playing for MUFC",
+   "desc": "Edwin van der Sar playing for Manchester United F.C.",
+   "cats": [
+    "Edwin van der Sar",
+    "Manchester United v Manchester City, 9 December 2006"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Edwin van der Sar"
+    ]
+   ],
+   "photoKey": "edwinvandersarplayingformufc",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Edwin van der Sar\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Edwin van der Sar front.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edwin_van_der_Sar_front.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Edwin_van_der_Sar_front.jpg/500px-Edwin_van_der_Sar_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Edwin_van_der_Sar_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Edwin van der Sar front",
+   "desc": "Edwin van der Sar",
+   "cats": [
+    "Edwin van der Sar"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Edwin van der Sar"
+    ]
+   ],
+   "photoKey": "edwinvandersarfront",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Edwin van der Sar\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-02T20:26:07.422Z"
+}

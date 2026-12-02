@@ -1,0 +1,994 @@
+{
+ "id": "Q124086",
+ "name": "Wesley Sneijder",
+ "era": "stopped in 2015 or later",
+ "rank": 124,
+ "category": "Wesley Sneijder",
+ "categoriesOnRecord": [
+  "Wesley Sneijder"
+ ],
+ "p18": [
+  "Wesley Sneijder at Sports Festival 2025.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "not a picture": 3,
+  "file name: another player's last name": 8,
+  "file name: a joining word": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 6,
+  "its text names another player": 3,
+  "his whole name is not in its name or description": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Wesley Sneijder"
+   ],
+   "files": 54,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 54,
+ "someoneElse": [
+  [
+   "Gökhan Gönül kramplaniyor (Fenerbahçe-Galatasaray derbi'de, 2014-15 Süper Lig).png",
+   "another player's whole name",
+   "gokhan gonul"
+  ],
+  [
+   "Robben Sneijder.jpg",
+   "another player's last name",
+   "robben"
+  ],
+  [
+   "Robben, Blind, Sneijder (15300610487).jpg",
+   "another player's last name",
+   "robben"
+  ],
+  [
+   "Robben, Blind, Sneijder (15300612527).jpg",
+   "another player's last name",
+   "robben"
+  ],
+  [
+   "Selçuk İnan tokatspor.JPG",
+   "another player's whole name",
+   "selcuk inan"
+  ],
+  [
+   "Sneijder & Drogba.JPG",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Sneijder Blind (15300328879).jpg",
+   "another player's last name",
+   "blind"
+  ],
+  [
+   "Sneijder Heitinga.jpg",
+   "another player's last name",
+   "heitinga"
+  ],
+  [
+   "Sneijder lualua.JPG",
+   "another player's last name",
+   "lualua"
+  ],
+  [
+   "Sneijder Tielemans.JPG",
+   "another player's last name",
+   "tielemans"
+  ],
+  [
+   "Sneijder, Robben (15300282499).jpg",
+   "another player's last name",
+   "robben"
+  ],
+  [
+   "Sneijder, Robben and de Jong Netherlands-Germany Euro 2012.JPG",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "FIFA World Cup 2010 Final Netherlands team.JPG",
+   "its text names another player",
+   "\"gregory van der wiel\""
+  ],
+  [
+   "NED-DEN Euro 2012 (07).jpg",
+   "its text names another player",
+   "\"dennis rommedahl\""
+  ],
+  [
+   "Sneijder VDV.jpg",
+   "its text names another player",
+   "\"rafael van der vaart\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Wesley Sneijder (15487233555) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wesley_Sneijder_(15487233555)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Wesley_Sneijder_%2815487233555%29_%28cropped%29.jpg/500px-Wesley_Sneijder_%2815487233555%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 587,
+    "original": false
+   },
+   "original": {
+    "w": 730,
+    "h": 857,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Wesley_Sneijder_%2815487233555%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kathi Rudminat",
+   "date": "2014-10-09 12:19",
+   "object": "Wesley Sneijder (15487233555) (cropped)",
+   "desc": "IMG_9157",
+   "cats": [
+    "Netherlands national football team training, 9 October 2014",
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "wesleysneijder15487233555",
+   "photoNumber": "15487233555",
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "730 x 857: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Wesley Sneijder '14-15.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Wesley_Sneijder_%2714-15.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Wesley_Sneijder_%2714-15.JPG/500px-Wesley_Sneijder_%2714-15.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 670,
+    "original": false
+   },
+   "original": {
+    "w": 1243,
+    "h": 1666,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Wesley_Sneijder_%2714-15.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ultraslansi",
+   "date": "2014-09-16 23:36:40",
+   "object": "Wesley Sneijder '14-15",
+   "desc": "Wesley Sneijder against RSC Anderlecht Champions League 1st day match",
+   "cats": [
+    "Men wearing white shorts",
+    "Number 10 on association football kits",
+    "People wearing white socks",
+    "People with Nike association football jerseys",
+    "People with Nike association football shoes",
+    "Turkish Airlines advertisements",
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "wesleysneijder1415",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1243 x 1666: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Baloyi - Sneijder (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Baloyi_-_Sneijder_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Baloyi_-_Sneijder_%282%29.jpg/500px-Baloyi_-_Sneijder_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 587,
+    "original": false
+   },
+   "original": {
+    "w": 1938,
+    "h": 2276,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Baloyi_-_Sneijder_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "TBWA\\Busted",
+   "date": "2010-06-04 18:59:33",
+   "object": "Baloyi - Sneijder (2)",
+   "desc": "Wesley Sneijder",
+   "cats": [
+    "2000 Summer Olympics association football players from South Africa",
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "baloyisneijder2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1938 x 2276: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Sneijder celebration'13.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Sneijder_celebration%2713.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Sneijder_celebration%2713.JPG/500px-Sneijder_celebration%2713.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 458,
+    "original": false
+   },
+   "original": {
+    "w": 1865,
+    "h": 1708,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Sneijder_celebration%2713.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2013-10-19 20:44:02",
+   "object": "Sneijder celebration'13",
+   "desc": "Wesley Sneijder'in Karabükspor'a attığı gol sonrası takım arkadaşlarıyla sevinci",
+   "cats": [
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "sneijdercelebration13",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1865 x 1708: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Wesley Sneijder @ RM.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Wesley_Sneijder_@_RM.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Wesley_Sneijder_%40_RM.JPG/500px-Wesley_Sneijder_%40_RM.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 813,
+    "original": false
+   },
+   "original": {
+    "w": 1079,
+    "h": 1754,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Wesley_Sneijder_%40_RM.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2013-04-09 22:04:33",
+   "object": "Wesley Sneijder @ RM",
+   "desc": "Wesley against Real Madrid which he scored 2'nd of GS",
+   "cats": [
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "wesleysneijderrm",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1079 x 1754: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Wesley Sneijder'14a.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Wesley_Sneijder%2714a.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Wesley_Sneijder%2714a.JPG/500px-Wesley_Sneijder%2714a.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 659,
+    "original": false
+   },
+   "original": {
+    "w": 1966,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Wesley_Sneijder%2714a.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-04-06 19:50:08",
+   "object": "Wesley Sneijder'14a",
+   "desc": "Sneijder gol attığı ilk derbi maçı",
+   "cats": [
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "wesleysneijder14a",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1966 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Wesley Sneijder (15484099331).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wesley_Sneijder_(15484099331).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Wesley_Sneijder_%2815484099331%29.jpg/500px-Wesley_Sneijder_%2815484099331%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Wesley_Sneijder_%2815484099331%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kathi Rudminat",
+   "date": "2014-10-09 12:04",
+   "object": "Wesley Sneijder (15484099331)",
+   "desc": "IMG_9089",
+   "cats": [
+    "Netherlands national football team training, 9 October 2014",
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "wesleysneijder15484099331",
+   "photoNumber": "15484099331",
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3456 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Wesley Sneijder (15487233555).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wesley_Sneijder_(15487233555).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Wesley_Sneijder_%2815487233555%29.jpg/500px-Wesley_Sneijder_%2815487233555%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Wesley_Sneijder_%2815487233555%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kathi Rudminat",
+   "date": "2014-10-09 12:19",
+   "object": "Wesley Sneijder (15487233555)",
+   "desc": "IMG_9157",
+   "cats": [
+    "Netherlands national football team training, 9 October 2014",
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "wesleysneijder15487233555",
+   "photoNumber": "15487233555",
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3456 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Wesley Sneijder GS (1).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Wesley_Sneijder_GS_(1).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wesley_Sneijder_GS_%281%29.JPG/500px-Wesley_Sneijder_GS_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 780,
+    "original": false
+   },
+   "original": {
+    "w": 918,
+    "h": 1432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Wesley_Sneijder_GS_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2012-01-06 22:11:44",
+   "object": "Wesley Sneijder GS (1)",
+   "desc": "Wesley with his number 14 kit",
+   "cats": [
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "wesleysneijdergs1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "918 x 1432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Sneijder crop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sneijder_crop.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Sneijder_crop.jpg/500px-Sneijder_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 613,
+    "original": false
+   },
+   "original": {
+    "w": 815,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Sneijder_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "TBWA\\Busted",
+   "date": "2010-06-04 18:59:33",
+   "object": "Sneijder crop",
+   "desc": "Wesley Sneijder",
+   "cats": [
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "sneijder",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "815 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Oranje uitgezwaaid - Sneijder.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oranje_uitgezwaaid_-_Sneijder.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Oranje_uitgezwaaid_-_Sneijder.jpg/500px-Oranje_uitgezwaaid_-_Sneijder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 535,
+    "original": false
+   },
+   "original": {
+    "w": 2534,
+    "h": 2710,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Oranje_uitgezwaaid_-_Sneijder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "TBWA\\Busted",
+   "date": "2010-06-05 19:39:06",
+   "object": "Oranje uitgezwaaid - Sneijder",
+   "desc": "Wesley Sneijder",
+   "cats": [
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "oranjeuitgezwaaidsneijder",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "2534 x 2710: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Wesley Sneijder Real Madrid'13-14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Wesley_Sneijder_Real_Madrid%2713-14.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Wesley_Sneijder_Real_Madrid%2713-14.JPG/500px-Wesley_Sneijder_Real_Madrid%2713-14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 794,
+    "original": false
+   },
+   "original": {
+    "w": 1043,
+    "h": 1657,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Wesley_Sneijder_Real_Madrid%2713-14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2013-09-17 21:59:27",
+   "object": "Wesley Sneijder Real Madrid'13-14",
+   "desc": "Sneijder with GS against Real Madrid.",
+   "cats": [
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "wesleysneijderrealmadrid1314",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1043 x 1657: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Baloyi - Sneijder (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Baloyi_-_Sneijder_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Baloyi_-_Sneijder_%281%29.jpg/500px-Baloyi_-_Sneijder_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4368,
+    "h": 2912,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Baloyi_-_Sneijder_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "TBWA\\Busted",
+   "date": "2010-06-04 18:59:25",
+   "object": "Baloyi - Sneijder (1)",
+   "desc": "Wesley Sneijder",
+   "cats": [
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "baloyisneijder1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "4368 x 2912: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Sneijder Madrid.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Sneijder_Madrid.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sneijder_Madrid.JPG/500px-Sneijder_Madrid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1212,
+    "original": false
+   },
+   "original": {
+    "w": 559,
+    "h": 1355,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Sneijder_Madrid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Laslovarga",
+   "date": "2009-08-06",
+   "object": "Sneijder Madrid",
+   "desc": "Wesley Sneijder",
+   "cats": [
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "sneijdermadrid",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "559 x 1355: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Sneijder Ajax.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sneijder_Ajax.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Sneijder_Ajax.jpg/500px-Sneijder_Ajax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 508,
+    "original": false
+   },
+   "original": {
+    "w": 598,
+    "h": 608,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Sneijder_Ajax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Vincent Teeuwen",
+   "date": "2009-09-02 23:54:59",
+   "object": "Sneijder Ajax",
+   "desc": "Wesley Sneijder",
+   "cats": [
+    "Eredivisie 2003-04",
+    "Matches of AFC Ajax in 2004",
+    "Matches of FC Utrecht",
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "sneijderajax",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "598 x 608: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Wesley Sneijder smiling.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wesley_Sneijder_smiling.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Wesley_Sneijder_smiling.jpg/500px-Wesley_Sneijder_smiling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Wesley_Sneijder_smiling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Wesley Sneijder smiling",
+   "desc": "Wesley Sneijder smiling.jpg",
+   "cats": [
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "wesleysneijdersmiling",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Wesley Sneijder 13.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wesley_Sneijder_13.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Wesley_Sneijder_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 409,
+    "h": 523,
+    "original": true
+   },
+   "original": {
+    "w": 409,
+    "h": 523,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Wesley_Sneijder_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Wesley Sneijder 13",
+   "desc": "Wesley Sneijder",
+   "cats": [
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "wesleysneijder13",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "409 x 523: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Wesley Sneijder 11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wesley_Sneijder_11.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Wesley_Sneijder_11.jpg/500px-Wesley_Sneijder_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Wesley_Sneijder_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Wesley Sneijder 11",
+   "desc": "Wesley Sneijder",
+   "cats": [
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "wesleysneijder11",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Wesley Sneijder 12.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wesley_Sneijder_12.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Wesley_Sneijder_12.jpg/500px-Wesley_Sneijder_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Wesley_Sneijder_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Wesley Sneijder 12",
+   "desc": "Wesley Sneijder",
+   "cats": [
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "wesleysneijder12",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Wesley Sneijder.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wesley_Sneijder.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Wesley_Sneijder.jpg/500px-Wesley_Sneijder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Wesley_Sneijder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Wesley Sneijder",
+   "desc": "Wesley Sneijder.jpg",
+   "cats": [
+    "Wesley Sneijder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wesley Sneijder"
+    ]
+   ],
+   "photoKey": "wesleysneijder",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wesley Sneijder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 20,
+ "at": "2026-12-02T20:26:03.571Z"
+}

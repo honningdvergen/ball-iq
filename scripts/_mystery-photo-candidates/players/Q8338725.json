@@ -1,0 +1,276 @@
+{
+ "id": "Q8338725",
+ "name": "Riyad Mahrez",
+ "era": "stopped in 2015 or later",
+ "rank": 121,
+ "category": "Riyad Mahrez",
+ "categoriesOnRecord": [
+  "Riyad Mahrez"
+ ],
+ "p18": [
+  "Mahrez 2021.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 8,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 20
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Riyad Mahrez"
+   ],
+   "files": 38,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 38,
+ "someoneElse": [
+  [
+   "Algérie - Arménie - 20140531 - Adlan Guedioura (17), Essaid Belkalem (4) et Aissa Mandi (20).jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Algérie - Arménie - 20140531 - Nabil Ghilas (9), Rafik Halliche (5), Djamel Eddine Mesbah (6) et Yacine Brahimi (11).jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Algérie - Arménie - 20140531 - Rafik Halliche (5), Djamel Eddine Mesbah (6), Yacine Brahimi (11), Riyad Mahrez (21) et Adlan Guedioura (17).jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "M'Bolhi et Mahrez.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Manchester City dressing room 2022 (Julián Álvarez).jpg",
+   "another player's whole name",
+   "julian alvarez"
+  ],
+  [
+   "Manchester City dressing room 2022.jpg",
+   "another player's last name",
+   "room"
+  ],
+  [
+   "Match Algérie vs Belgique, Coupe du Monde 2014, Brésil (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Match Algérie vs Belgique, Coupe du Monde 2014, Brésil.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Photo des arbitres et capitaines de l'Algerie et de la Guinee Equatoriale.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Toss Arbitres et Capitaines.jpg",
+   "a joining word",
+   "et"
+  ]
+ ],
+ "doubts": [
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2558 by Stepro.jpg",
+   "its text names another player",
+   "\"kevin de bruyne\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Riyad Mahrez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Riyad_Mahrez.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Riyad_Mahrez.jpg/500px-Riyad_Mahrez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 742,
+    "original": false
+   },
+   "original": {
+    "w": 1325,
+    "h": 1966,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Riyad_Mahrez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ben Sutherland from Crystal Palace, London, UK",
+   "date": "2014-08-23 15:18",
+   "object": "Riyad Mahrez",
+   "desc": "Riyad Mahrez playing for Leicester City",
+   "cats": [
+    "Chelsea v Leicester City, 23 August 2014",
+    "Riyad Mahrez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Riyad Mahrez"
+    ]
+   ],
+   "photoKey": "riyadmahrez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Riyad Mahrez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1325 x 1966: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Algérie - Arménie - 20140531 - Riyad Mahrez (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Riyad_Mahrez_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Riyad_Mahrez_%28cropped%29.jpg/500px-Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Riyad_Mahrez_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 644,
+    "original": false
+   },
+   "original": {
+    "w": 1277,
+    "h": 1645,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Riyad_Mahrez_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-05-31 17:01:19",
+   "object": "Algérie - Arménie - 20140531 - Riyad Mahrez (cropped)",
+   "desc": "Algérie - Arménie - 20140531 - Riyad Mahrez",
+   "cats": [
+    "Algeria - Armenia, 31 May 2014",
+    "Riyad Mahrez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Riyad Mahrez"
+    ]
+   ],
+   "photoKey": "algeriearmenie20140531riyadmahrez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Riyad Mahrez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1277 x 1645: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Algérie - Arménie - 20140531 - Riyad Mahrez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Riyad_Mahrez.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Riyad_Mahrez.jpg/500px-Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Riyad_Mahrez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 1663,
+    "h": 2512,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Riyad_Mahrez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-05-31 17:01:19",
+   "object": "Algérie - Arménie - 20140531 - Riyad Mahrez",
+   "desc": "رياض محرز بقميص المنتخب الجزائري في شهر مايو سنة 2014",
+   "cats": [
+    "Algeria - Armenia, 31 May 2014",
+    "Riyad Mahrez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Riyad Mahrez"
+    ]
+   ],
+   "photoKey": "algeriearmenie20140531riyadmahrez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Riyad Mahrez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1663 x 2512: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Riyad Mahrez training against Mozambique.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Riyad_Mahrez_training_against_Mozambique.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Riyad_Mahrez_training_against_Mozambique.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 440,
+    "h": 411,
+    "original": true
+   },
+   "original": {
+    "w": 440,
+    "h": 411,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Riyad_Mahrez_training_against_Mozambique.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "SAMFOOTX",
+   "date": "3/25/2025",
+   "object": "Riyad Mahrez training against Mozambique",
+   "desc": "Riyad Mahrez with Algeria in 2025",
+   "cats": [
+    "Hocine Ait Ahmed Stadium",
+    "Riyad Mahrez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Riyad Mahrez"
+    ]
+   ],
+   "photoKey": "riyadmahreztrainingagainstmozambique",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Riyad Mahrez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "440 x 411: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T20:25:55.572Z"
+}

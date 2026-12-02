@@ -1,0 +1,43 @@
+{
+ "id": "Q483577",
+ "name": "Rivaldo",
+ "era": "stopped in 2015 or later",
+ "rank": 116,
+ "category": "Rivaldo",
+ "categoriesOnRecord": [
+  "Rivaldo"
+ ],
+ "p18": [
+  "Rivaldo bunyodkor 2010.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rivaldo"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Rivaldo e Juninho Pernambucano.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T20:25:25.330Z"
+}

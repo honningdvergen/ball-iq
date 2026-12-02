@@ -1,0 +1,459 @@
+{
+ "id": "Q483417",
+ "name": "Rio Ferdinand",
+ "era": "stopped in 2015 or later",
+ "rank": 163,
+ "category": "Rio Ferdinand",
+ "categoriesOnRecord": [
+  "Rio Ferdinand"
+ ],
+ "p18": [
+  "Web Summit 2015 - Dublin, Ireland - 22183056474 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 9,
+  "file name: another player's last name": 4,
+  "file name: another player's whole name": 1,
+  "file name: its name is about a club or a place, not him": 1,
+  "a scene, by its name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 4,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 3,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rio Ferdinand"
+   ],
+   "files": 36,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Rio Ferdinand",
+    "Rio Ferdinand in 2021"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 37,
+ "someoneElse": [
+  [
+   "2008.02.16 Man Utd vs Arsenal (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2009-3-14 ManUtd vs LFC Red Card Vidic.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2009-3-14 ManUtd vs LFC Ronaldo Freekick Back.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Anton and Rio Ferdinand with West Ham United.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ferdinand Fabregas.jpg",
+   "another player's last name",
+   "fabregas"
+  ],
+  [
+   "Ferdinand Santa Cruz.jpg",
+   "another player's last name",
+   "cruz"
+  ],
+  [
+   "Man U vs Spurs 2006 - Jermain Defoe and Michael Carrick.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Man U vs Spurs 2006, Jenas taking a corner kick.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Michael Carrick, 2009 UEFA Champions League Final.jpg",
+   "another player's whole name",
+   "michael carrick"
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (1132).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Ronaldo scores.jpg",
+   "another player's last name",
+   "ronaldo"
+  ],
+  [
+   "SAFC vs MUFC 9.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Sagna throw in.jpg",
+   "another player's last name",
+   "sagna"
+  ],
+  [
+   "Vladimir Putin's meeting with the legends of world football (2018-07-06) 08.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Vladimir Putin's meeting with the legends of world football (2018-07-06) 13.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "Knitwits -11 Rio Ferdinand (3194979872).jpg",
+   "description: another player's last name",
+   "brown"
+  ],
+  [
+   "021 men at work UEFA 2009, Rome.jpg",
+   "its text names another player",
+   "\"thierry henry\""
+  ],
+  [
+   "Cresento - World Football Summit.png",
+   "description: another player's last name",
+   "hong"
+  ],
+  [
+   "Rio Juventus.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Olof Mellberg\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rio Ferdinand by Walterlan Papetti.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rio_Ferdinand_by_Walterlan_Papetti.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rio_Ferdinand_by_Walterlan_Papetti.jpg/500px-Rio_Ferdinand_by_Walterlan_Papetti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3840,
+    "h": 5760,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Rio_Ferdinand_by_Walterlan_Papetti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Walterlan Papetti",
+   "date": "2015-01-10 17:18:36",
+   "object": "Rio Ferdinand by Walterlan Papetti",
+   "desc": "Rio Ferdinand Portrait by Walterlan Papetti",
+   "cats": [
+    "Rio Ferdinand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rio Ferdinand"
+    ]
+   ],
+   "photoKey": "rioferdinandbywalterlanpapetti",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rio Ferdinand\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3840 x 5760: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Rio ferdinand.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rio_ferdinand.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Rio_ferdinand.jpg/500px-Rio_ferdinand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1427,
+    "original": false
+   },
+   "original": {
+    "w": 756,
+    "h": 2157,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Rio_ferdinand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "AtilaTheHun",
+   "date": "2006-12-21",
+   "object": "Rio ferdinand",
+   "desc": "Rio Ferdinand",
+   "cats": [
+    "Manchester United v Manchester City, 9 December 2006",
+    "Rio Ferdinand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rio Ferdinand"
+    ]
+   ],
+   "photoKey": "rioferdinand",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rio Ferdinand\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "756 x 2157: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Rio Ferdinand QPR.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Rio_Ferdinand_QPR.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Rio_Ferdinand_QPR.JPG/500px-Rio_Ferdinand_QPR.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1014,
+    "original": false
+   },
+   "original": {
+    "w": 812,
+    "h": 1646,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Rio_Ferdinand_QPR.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Egghead06",
+   "date": "2014-10-05 14:33:18",
+   "object": "Rio Ferdinand QPR",
+   "desc": "Queens Park Rangers player Rio Ferdinand warming up before their Premier League defeat to West Ham United at the Boleyn Ground, London in October 2014",
+   "cats": [
+    "2014 in the London Borough of Newham",
+    "Boleyn Ground",
+    "Rio Ferdinand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rio Ferdinand"
+    ]
+   ],
+   "photoKey": "rioferdinandqpr",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rio Ferdinand\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "812 x 1646: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Rio Ferdinand 2008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rio_Ferdinand_2008.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Rio_Ferdinand_2008.jpg/500px-Rio_Ferdinand_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 671,
+    "original": false
+   },
+   "original": {
+    "w": 530,
+    "h": 711,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Rio_Ferdinand_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2008",
+   "object": "Rio Ferdinand 2008",
+   "desc": "Rio Ferdinand in 2008",
+   "cats": [
+    "Rio Ferdinand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rio Ferdinand"
+    ]
+   ],
+   "photoKey": "rioferdinand2008",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rio Ferdinand\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "530 x 711: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Rio Ferdinand ManU.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rio_Ferdinand_ManU.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Rio_Ferdinand_ManU.jpg/500px-Rio_Ferdinand_ManU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Rio_Ferdinand_ManU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Austin Osuide",
+   "date": "2006-12-09 13:18",
+   "object": "Rio Ferdinand ManU",
+   "desc": "Manchester United player Rio Ferdinand .",
+   "cats": [
+    "Manchester United v Manchester City, 9 December 2006",
+    "Rio Ferdinand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rio Ferdinand"
+    ]
+   ],
+   "photoKey": "rioferdinandmanu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rio Ferdinand\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Rio Ferdinand - Oct 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rio_Ferdinand_-_Oct_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Rio_Ferdinand_-_Oct_2010.jpg/500px-Rio_Ferdinand_-_Oct_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Rio_Ferdinand_-_Oct_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood from Trim, Ireland",
+   "date": "2010-10-16 15:47",
+   "object": "Rio Ferdinand - Oct 2010",
+   "desc": "Rio Ferdinand",
+   "cats": [
+    "Manchester United FC vs West Bromwich Albion FC, 16 October, 2010",
+    "Rio Ferdinand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rio Ferdinand"
+    ]
+   ],
+   "photoKey": "rioferdinandoct2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rio Ferdinand\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Rio Ferdinand.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rio_Ferdinand.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Rio_Ferdinand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 438,
+    "h": 571,
+    "original": true
+   },
+   "original": {
+    "w": 438,
+    "h": 571,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Rio_Ferdinand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood",
+   "date": "2008-02-10 15:02:44",
+   "object": "Rio Ferdinand",
+   "desc": "Rio Ferdinand",
+   "cats": [
+    "Manchester United FC v Manchester City FC, 10 Feb 2008",
+    "Rio Ferdinand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rio Ferdinand"
+    ]
+   ],
+   "photoKey": "rioferdinand",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rio Ferdinand\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "438 x 571: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-02T20:27:48.179Z"
+}
