@@ -295,7 +295,9 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
       // two, 24 Nov 2026): the XP has the place under the verdict. After a
       // loss the name is the headline and "Out of guesses" stays under it.
       sub: won ? null : t("rc.footleLost"),
-      note: won ? t("footle.answerWas", { name: full }) : null,
+      // The answer gets its moment (2 Dec 2026, Alex: "yes build them all"):
+      // a small "The answer" label over the name, large, as Mystery shows it.
+      note: won ? <span className="rc-answer"><span className="rc-answer-l">{t("rc.answer")}</span><span className="rc-answer-n">{full}</span></span> : null,
       pinSub: true,
       // An old puzzle from the archive pays no XP (nothing is announced for
       // it, see the finish effect), so its card claims none. Nor does the

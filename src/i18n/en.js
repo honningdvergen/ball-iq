@@ -2605,4 +2605,6 @@ export default registerEnglish({
   'lg.levelD': 'Whoever has more perfect 10s is ahead, then whoever has scored on more days. A perfect 10 is a game that gave exactly 10 points. Still level: you share the place.',
   'lg.close': 'Close',
   'lg.f1b': 'Points from Footle, Daily 7, Transfer Trail, Top 10 and Mystery Player.',
+  // 2 Dec 2026: the answer named large on the won Footle and Trail finishes.
+  'rc.answer': 'The answer',
 });

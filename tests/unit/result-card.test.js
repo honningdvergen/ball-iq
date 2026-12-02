@@ -327,7 +327,8 @@ describe('Footle ends on the card too', () => {
     // Round two (24 Nov 2026): the XP has the place under the verdict, so a win says who it
     // was under the grid; after a loss "Out of guesses" stays under the name.
     expect(src).toContain('sub: won ? null : t("rc.footleLost"),');
-    expect(src).toContain('note: won ? t("footle.answerWas", { name: full }) : null,');
+    // 2 Dec 2026: the answer named large under the label "The answer" (design batch 2).
+    expect(src).toContain('note: won ? <span className="rc-answer"><span className="rc-answer-l">{t("rc.answer")}</span><span className="rc-answer-n">{full}</span></span> : null,');
     expect(src).toContain('pinSub: true,');
     expect(src).toContain('card={footleCard}');
   });
@@ -420,7 +421,7 @@ describe('Transfer Trail and Top 10 end on the card (23 Nov 2026)', () => {
     expect(trail).toContain('score: won ? clubsUsed : null, outOf: career.length,');
     expect(trail).toContain('verdict: won ? t(`footle.win${misses >= TRAIL_MAX_ATTEMPTS - 1 ? 6 : Math.min(misses + 1, 4)}`) : name,');
     expect(trail).toContain('sub: won ? null : t("rc.footleLost"),');
-    expect(trail).toContain('note: won ? `${t("trail.itWas")} ${name}` : null,');
+    expect(trail).toContain('note: won ? <span className="rc-answer"><span className="rc-answer-l">{t("rc.answer")}</span><span className="rc-answer-n">{name}</span></span> : null,');
     expect(trail).toContain('card={trailCard}');
     // not on the stitch variant, which has its own finish
     expect(trail).toContain('const trailCard = (!done || stitch) ? null : (() => {');

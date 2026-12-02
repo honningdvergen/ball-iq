@@ -2476,4 +2476,6 @@ export default {
   'lg.levelD': 'Va por delante quien tenga más dieces perfectos y, después, quien haya puntuado más días. Un diez perfecto es un juego que dio exactamente 10 puntos. Si sigue el empate, compartís el puesto.',
   'lg.close': 'Cerrar',
   'lg.f1b': 'Puntúan Footle, Daily 7, Transfer Trail, Top 10 y Mystery Player.',
+  // 2 Dec 2026, NOT YET READ BY A NATIVE REVIEWER.
+  'rc.answer': 'La respuesta',
 };

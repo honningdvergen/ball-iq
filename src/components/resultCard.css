@@ -134,3 +134,16 @@
 /* The smallest phones (320 wide): a step down, so "Got him here" and a
    three-figure number still sit beside most names on one line. */
 @media (max-width: 359px){.rc-clubs li{gap:9px;padding-right:10px;}.rc-clubs li b{font-size:15px;}.rc-clubs li em{font-size:11.5px;}.rc-ten li b{font-size:13.5px;}.rc-ten li em{font-size:11.5px;}.rc-q{font-size:14px;}}
+
+/* ── THE WON FINISHES, 2 DEC 2026 (design session batch 2; Alex: "yes build them all").
+   The answer gets its moment on Footle and Transfer Trail: a small label over the
+   name, the name large and white, as Mystery Player already shows it. */
+.rc-answer{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;}
+.rc-answer-l{font-size:12px;line-height:16px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--t2,#E8EAF0);-webkit-text-fill-color:var(--t2,#E8EAF0);}
+.rc-answer-n{font-size:22px;line-height:26px;font-weight:800;letter-spacing:-0.01em;color:#fff;-webkit-text-fill-color:#fff;text-wrap:balance;overflow-wrap:anywhere;}
+/* Transfer Trail: one style for every club tag; dark on the lime "Got him here" row. */
+.rc-clubs li i{background:rgba(255,255,255,0.08);color:#C9CCD6;-webkit-text-fill-color:#C9CCD6;}
+.rc-clubs li.is-got i{background:rgba(0,0,0,0.18);color:#0B1A05;-webkit-text-fill-color:#0B1A05;}
+/* Top 10 perfect: the rank numbers calm, so the 10/10 is the loud thing. A list
+   with misses keeps lime for found and grey for missed: there the colour says which. */
+.rc-ten.is-perfect li i{background:rgba(255,255,255,0.10);color:#E8EAF0;-webkit-text-fill-color:#E8EAF0;}
