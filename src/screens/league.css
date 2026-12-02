@@ -158,7 +158,7 @@
 .lg-pg .lg-ft .lg-note{margin-top:12px;align-self:stretch;}
 .lg-pg .lg-ft .lg-confirm{margin-top:16px;align-self:stretch;}
 /* A league of one: no pills; "Leave league" straight under the rules card, with the page's 32 under it. */
-.lg-pg .lg-ft.is-solo{margin-top:2px;}
+.lg-pg .lg-ft.is-solo{margin-top:0;}
 .lg-pg .lg-foot2{margin-top:16px;display:flex;flex-direction:column;gap:8px;}
 /* Cannot load, and loading: the page's own shapes. */
 .lg-pg .lg-miss{margin:16px 0 0;font-size:16px;line-height:20px;font-weight:500;color:var(--t1);-webkit-text-fill-color:var(--t1);}
@@ -216,6 +216,8 @@
 .lg-pg .lg-rs-t{flex:1;min-width:0;margin:0;font-size:20px;line-height:24px;font-weight:800;letter-spacing:-0.01em;color:var(--t1);-webkit-text-fill-color:var(--t1);}
 .lg-pg .lg-rs-x{flex:none;width:44px;height:44px;padding:0;border:0;border-radius:14px;background:var(--s2);color:var(--t2);-webkit-text-fill-color:var(--t2);display:grid;place-items:center;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
 .lg-pg .lg-rs-w{position:relative;flex:1 1 auto;min-height:0;display:flex;flex-direction:column;margin:0 -20px;}
+.lg-pg .lg-rs-b:focus{outline:none;}
+.lg-pg .lg-rs-b:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;}
 .lg-pg .lg-rs-b{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;display:flex;flex-direction:column;padding:8px 20px calc(20px + env(safe-area-inset-bottom, 0px));}
 /* No fades, no dimmed text. Scrolled: a hairline under the title and a hard clip. Anything hidden below: a hairline
    over a strip 44 high (above the phone's bottom inset) with a small down-arrow pill, 44 by 28, in its middle. */

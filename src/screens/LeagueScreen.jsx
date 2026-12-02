@@ -56,7 +56,9 @@ const GAME_ICON = { trail: Route, daily7: ClipboardList, top10: ListOrdered, mys
 /** Does Mystery Player score today, on this phone's own day (the day its puzzle number is counted on)? */
 const mysteryToday = () => mysteryScoresOn(dayIndexForDate(new Date()));
 // Line breaks in the notes: no line ends on "A", and a sentence's last two words stay together.
-const keepTogether = (s) => s.replace(/\bA (?=\S)/g, "A ").replace(/ (\S+[.!?])(?= |$)/g, " $1");
+const keepTogether = (s) => s.replace(/\bA (?=\S)/g, "A\u00A0").replace(/ (\S+[.!?])(?= |$)/g, "\u00A0$1");
+// The intro keeps only its own last two words together (as drawn).
+const keepEnd = (s) => s.replace(/ (\S+)$/, "\u00A0$1");
 
 function ScoringTable({ trailMax, mystery }) {
   useT();
@@ -135,9 +137,12 @@ function fitRulesSheet(wrap) {
   const ok = (y) => y <= cut + 0.5 && y > b.top + 8 * z;
   const rect = (sel) => [...body.querySelectorAll(sel)].map((e) => e.getBoundingClientRect());
   const best = (list) => list.filter(ok).sort((p, q) => q - p)[0];
-  let y = best([...rect(".lg-sr").map((q) => q.bottom), ...rect(".lg-rn").map((q) => q.bottom + 12 * z)]);
+  const rowLines = rect(".lg-sr").map((q) => q.bottom);
+  let y = best([...rowLines, ...rect(".lg-rn").map((q) => q.bottom + 12 * z)]);
   if (y == null || cut - y > 60 * z) {
-    const near = best(rect(".lg-intro, .lg-st-h, .lg-sr, .lg-rn, .lg-rs-k").map((q) => q.bottom + 8 * z));
+    // The gap under a whole block of text, 8 clear of it; a game row's own line is always one such
+    // place (never a second line 8 under the table's closing one).
+    const near = best([...rowLines, ...rect(".lg-intro, .lg-st-h, .lg-rn, .lg-rs-k").map((q) => q.bottom + 8 * z)]);
     if (near != null && (y == null || near > y)) y = near;
   }
   if (y != null && cut - y > 0.5) sheet.style.maxHeight = `${(box.height - (cut - y)) / z}px`;
@@ -182,8 +187,9 @@ export function RulesSheet({ onClose, trailMax, mystery }) {
         <button type="button" className="lg-rs-x" onClick={onClose} aria-label={t("lg.close")}><X size={18} strokeWidth={2.4} aria-hidden="true" /></button>
       </div>
       <div className="lg-rs-w" ref={wrap}>
-        <div className="lg-rs-b" ref={body} onScroll={onScroll}>
-          <p className="lg-intro">{keepTogether(t(mystery ? "lg.rIntro" : "lg.rIntro4"))}</p>
+        {/* Focusable, so the part that scrolls can be scrolled from a keyboard too (it holds no control of its own). */}
+        <div className="lg-rs-b" ref={body} onScroll={onScroll} tabIndex={0} role="region" aria-label={t("lg.how")}>
+          <p className="lg-intro">{keepEnd(t(mystery ? "lg.rIntro" : "lg.rIntro4"))}</p>
           <Scoring trailMax={trailMax} mystery={mystery} />
           <p className="lg-rs-k">{t("lg.onTable")}</p>
           <RuleNote title={t("lg.today")} text={t("lg.todayD")} />
@@ -562,7 +568,7 @@ function LeaguePitchPage({ meta, rows, card, play, onPlay, days, last, alone, on
         rulesShown && (
           <section className="lg-rc" aria-labelledby="lg-rc-t">
             <h2 className="lg-rc-t" id="lg-rc-t">{t("lg.how")}</h2>
-            <p className="lg-intro">{keepTogether(t(mystery ? "lg.rIntro" : "lg.rIntro4"))}</p>
+            <p className="lg-intro">{keepEnd(t(mystery ? "lg.rIntro" : "lg.rIntro4"))}</p>
             <Scoring trailMax={trailMax} mystery={mystery} />
           </section>
         )
