@@ -174,7 +174,7 @@ export const rankText = (rank, tied) => (tied ? `=${rank}` : String(rank));
 // The Home card's "Final table is in" also clears on this device once opened,
 // so it does not wait for the next fetch.
 export const markFinalSeen = (id, weekStart) => set(SEEN_FINAL_PREFIX + id, String(weekStart));
-const seenFinal = (id, weekStart) => Number(get(SEEN_FINAL_PREFIX + id)) >= weekStart;
+export const seenFinal = (id, weekStart) => Number(get(SEEN_FINAL_PREFIX + id)) >= weekStart;
 
 /** Line 2 of the Home card. */
 export function homeCardLine(l) {
