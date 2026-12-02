@@ -180,6 +180,10 @@ export function TypedInput({ question, diff, hintsEnabled, onAnswer }) {
 // How long a timed question sits with a full clock before it starts to drain.
 export const READ_GRACE_MS = 800;
 
+// Display only: a no-break space before a sentence's last word, so that word is never alone on
+// the last line. The sentence itself is untouched.
+const lastTwoTied = (s) => String(s).replace(/ (\S+)$/, "\u00a0$1");
+
 // The figure a right answer sends to your step. A number, the same in every language.
 const PLUS_ONE = "+1";
 
@@ -372,6 +376,16 @@ export function QuizEngine({ questions, mode, diff, timerEnabled, timerSecondsOv
   // own file (E16, brick 9) and the a11y-structure test counted it alone.
   const quitRef = useRef(null);
   useModalA11y({ isOpen: showQuit, onClose: () => setShowQuit(false), ref: quitRef });
+  // The sheet's first button takes focus as it opens (the hook above), and WebKit drew the
+  // keyboard's focus ring on it for a player who had only touched the screen. The ring is for
+  // the keyboard: it shows when the last thing pressed was a key (2 Dec 2026).
+  const [keyNav, setKeyNav] = useState(false);
+  useEffect(() => {
+    const onKey = () => setKeyNav(true), onPtr = () => setKeyNav(false);
+    window.addEventListener("keydown", onKey, true);
+    window.addEventListener("pointerdown", onPtr, true);
+    return () => { window.removeEventListener("keydown", onKey, true); window.removeEventListener("pointerdown", onPtr, true); };
+  }, []);
   // First-session audit 2026-08-30 (#4): coming from the untimed Daily 7, a
   // timed run's clock was already draining before the player could read Q1 —
   // the first ~2 seconds of every club quiz were stolen. Timed modes now hold
@@ -880,16 +894,18 @@ const CTA_INSET = (() => {
   const doneN = idx + (answered ? 1 : 0);
   const quitSheet = showQuit && (
         <div className="modal-overlay" onClick={() => setShowQuit(false)}>
-          <div ref={quitRef} tabIndex={-1} className="modal-box" role="dialog" aria-modal="true" aria-labelledby="quit-title" onClick={e => e.stopPropagation()}>
+          <div ref={quitRef} tabIndex={-1} className={`modal-box${keyNav ? "" : " qq-quiet"}`} role="dialog" aria-modal="true" aria-labelledby="quit-title" onClick={e => e.stopPropagation()}>
             <div className="modal-grab" aria-hidden="true" />
             {/* The stake, not a generic warning (2026-09-06, Alex: "this screen
                 also looks dull"): a sheet in the app's vocabulary — icon well,
                 what is actually on the line, one green primary, a quiet exit. */}
             <div className="modal-head">
               <div className="modal-title" id="quit-title">{t("quiz.leave")}</div>
+              {/* lastTwoTied: the line's last word never stands alone on a line of its own
+                  ("quit."). The words are the keys', unchanged. */}
               <div className="modal-body">{doneN > 0
-                ? rich(t("quiz.leaveBody"), { score: <strong>{score}</strong>, n: <strong>{doneN}</strong> })
-                : t("quiz.leaveLost")}</div>
+                ? rich(lastTwoTied(t("quiz.leaveBody")), { score: <strong>{score}</strong>, n: <strong>{doneN}</strong> })
+                : lastTwoTied(t("quiz.leaveLost"))}</div>
             </div>
             <div className="modal-btns">
               <button className="modal-btn modal-cancel" onClick={() => setShowQuit(false)}>{t("quiz.keepPlaying")}</button>
