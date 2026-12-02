@@ -80,8 +80,12 @@ button.lg-row.is-seat{width:100%;border-left:0;border-right:0;border-bottom:0;ba
 .lg-seat-plus{width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1.5px dashed var(--border2);color:var(--t3);-webkit-text-fill-color:var(--t3);box-sizing:border-box;}
 .lg-seat-name{font-size:15px;font-weight:600;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 .lg-row.is-seat + .lg-row.is-seat{opacity:0.6;}
-.lg-tools{display:flex;gap:10px;}
-.lg-tool{flex:1;min-width:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:8px 10px;border-radius:999px;border:1px solid var(--border2);background:transparent;color:var(--t2);-webkit-text-fill-color:var(--t2);font-family:inherit;font-size:13.5px;font-weight:700;white-space:nowrap;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
+/* Each button keeps the width of its words and the row wraps when two do not
+   fit (2 Dec 2026). With flex:1 and min-width:0 they shrank under their
+   unbreakable words, so in Spanish "Copiar enlace de invitación" ran into
+   "Cómo se puntúa" and past the card's left edge at 390 and 320. */
+.lg-tools{display:flex;flex-wrap:wrap;gap:10px;}
+.lg-tool{flex:1 0 auto;min-width:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:8px 10px;border-radius:999px;border:1px solid var(--border2);background:transparent;color:var(--t2);-webkit-text-fill-color:var(--t2);font-family:inherit;font-size:13.5px;font-weight:700;white-space:nowrap;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
 .lg-tool svg{flex-shrink:0;transition:transform .18s ease;}
 .lg-tool svg.is-up{transform:rotate(180deg);}
 .lg-leave{align-self:center;min-height:44px;padding:10px 16px;margin-top:6px;}
