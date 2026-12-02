@@ -298,15 +298,19 @@ export function StitchPlay({ token, parsed, player, onBack, onReport, services, 
   return <TransferTrail key={token} player={player} onBack={onBack} onReport={onReport} services={services} stitch={stitch} />;
 }
 
-/** A link that does not open: a broken token, or a career no longer listed. */
-export function StitchBroken({ onBack, onBuild }) {
+/**
+ * A link that does not open: a broken token, or a career no longer listed.
+ * `gone`: the link is whole but its player has left the list, so it says
+ * that plainly instead of blaming the link (found 2 Dec 2026).
+ */
+export function StitchBroken({ onBack, onBuild, gone = false }) {
   useT();
   return (
     <div className="st-screen">
       <div className="st-top"><button type="button" className="st-back" onClick={onBack} aria-label={t("game.back")}><ChevronLeft size={22} strokeWidth={2.4} /></button></div>
       <div className="st-head">
-        <h1 className="st-title">{t("su.broken")}</h1>
-        <p className="st-sub">{t("su.brokenSub")}</p>
+        <h1 className="st-title">{t(gone ? "su.gone" : "su.broken")}</h1>
+        <p className="st-sub">{t(gone ? "su.goneSub" : "su.brokenSub")}</p>
       </div>
       <div className="st-actions">
         <button type="button" className="st-solid" onClick={onBuild}>{t("dd.stitch")}</button>
@@ -348,7 +352,7 @@ export default function StitchUp({ token = null, onBack, onReport, services, tra
 
   if (native) return null;
   if (view === "play") {
-    if (!valid) return <StitchBroken onBack={onBack} onBuild={() => setView("build")} />;
+    if (!valid) return <StitchBroken onBack={onBack} onBuild={() => setView("build")} gone={!!parsed && !player} />;
     return <StitchPlay token={token} parsed={parsed} player={player} onBack={onBack} onReport={onReport} services={services} track={track} onSendBack={onSendBack} onPlayTrail={onPlayTrail} trailOpen={trailOpen} />;
   }
   if (view === "share" && made) return <StitchShare made={made} track={track} onBack={() => setView("build")} onAnother={() => { setMade(null); setBack(null); setView("build"); }} />;

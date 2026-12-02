@@ -1416,6 +1416,8 @@ export default {
   'su.sendBack': 'Devuélvesela',
   'su.broken': 'Esta encerrona se ha roto',
   'su.brokenSub': 'El enlace está roto o incompleto. Pide a tu colega que te lo vuelva a mandar, o prepara uno tú.',
+  'su.gone': 'Este jugador ya no está en el juego',
+  'su.goneSub': 'El futbolista de esta encerrona ya no está en la lista de Ball IQ, así que no se puede jugar. Pide otra a tu colega, o prepara una tú.',
   // Ligas entre colegas
   'lg.dayLetters': 'L M X J V S D',
   'lg.weekOf': 'Semana del {d}',

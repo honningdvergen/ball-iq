@@ -1247,4 +1247,7 @@ export const STEP7_EN = {
   'lg.f1b': 'Points from Footle, Daily 7, Transfer Trail, Top 10 and Mystery Player.',
   'rc.answer': 'The answer',
   'sg.missSr': 'Not one of these grounds. Try again.',
+  // Stitch-up: a whole link whose player has left the list (round 3).
+  'su.gone': 'This player is no longer in the game',
+  'su.goneSub': 'The footballer in this stitch-up has left Ball IQ\'s list, so it can\'t be played. Ask your mate for another, or make one of your own.',
 };
