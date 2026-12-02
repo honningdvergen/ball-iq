@@ -28,6 +28,20 @@ export function clampTextZoom(value) {
 }
 
 /**
+ * Mark the page for the two tiers in app.css ("LARGER TEXT: TWO TIERS"): the
+ * class tz-on while the size is above 100%, and --tz-title, half the step, for
+ * the titles. An element's own -webkit-text-size-adjust REPLACES the body's,
+ * so the tiers may only act while the phone's size is on: without the class
+ * nothing in them applies, and the page at 100% is the page as it was.
+ */
+export function markTextZoom(value, root = typeof document !== 'undefined' ? document.documentElement : null) {
+  if (!root) return;
+  const z = clampTextZoom(value);
+  root.classList.toggle('tz-on', z > 1);
+  root.style.setProperty('--tz-title', `${Math.round((1 + (z - 1) / 2) * 100)}%`);
+}
+
+/**
  * Apply the phone's text size now and on every return to the front.
  * Never throws: a failure leaves the page at 100%, as it was before.
  * The imports are injectable for the unit test.
@@ -44,6 +58,7 @@ export async function startTextZoom({
       try {
         const { value } = await TextZoom.getPreferred();
         await TextZoom.set({ value: clampTextZoom(value) });
+        markTextZoom(value);
       } catch { /* leave the page as it is */ }
     };
     await apply();

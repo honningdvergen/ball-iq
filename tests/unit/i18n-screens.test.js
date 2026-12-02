@@ -327,6 +327,11 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // is said again, or the dot and "still open" for the board left half way on 7 Oct (phone: 7 and 11
 // Oct; wide window: 7, 9, 10 and 11 Oct). Each of those rows' sentences, and the 8 Oct one, is then
 // the one 9368877b's golden had.
+// INTENDED CHANGE, 2 Dec 2026 (Larger Text: two tiers; the classes only act under html.tz-on, so
+// nothing renders differently at 100%). Thirty entries were replaced, and only those, by four
+// rules, and the old golden rewritten by them equals the new render byte for byte: the Hot Streak
+// finish's 88px number gains the class "lt-display" beside "numeric"; the Ball IQ card's number
+// (86 or 92px) and its 72px "?" gain class="lt-display"; History's title gains "lt-title".
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

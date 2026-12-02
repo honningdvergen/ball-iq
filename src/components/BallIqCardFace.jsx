@@ -136,7 +136,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
                   card was three labels round one number. Alex: "does overall
                   need to be there? it is kind of obvious". "BALL IQ" above
                   names the number and now carries the tier. Two lines shorter. */}
-              <div style={{ fontSize: k(86, 92), fontWeight: 900, color: pal.accent, lineHeight: k(1.02, 0.9), letterSpacing: k(-4, "-0.05em"), marginTop: k(6, 10), fontVariantNumeric: "tabular-nums" }}>{card.overall}</div>
+              <div className="lt-display" style={{ fontSize: k(86, 92), fontWeight: 900, color: pal.accent, lineHeight: k(1.02, 0.9), letterSpacing: k(-4, "-0.05em"), marginTop: k(6, 10), fontVariantNumeric: "tabular-nums" }}>{card.overall}</div>
               {/* A gold number on a short record: say when the card turns, so the
                   hold reads as a goal and not as gold that failed to arrive. */}
               {card.goldIn > 0 && (
@@ -152,7 +152,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
                   optical height. */}
               {/* Still read as a skeleton bar on the simulator on 27 Oct, at
                   58px too. A question mark says "not known yet" at any size. */}
-              <div style={{ fontSize: 72, fontWeight: 900, color: pal.text, opacity: 0.3, lineHeight: 88 / 72, marginTop: 6 }} aria-label={t("cf.noRating")}>?</div>
+              <div className="lt-display" style={{ fontSize: 72, fontWeight: 900, color: pal.text, opacity: 0.3, lineHeight: 88 / 72, marginTop: 6 }} aria-label={t("cf.noRating")}>?</div>
               {/* "UNRATED" over six blank dashes is the first thing a new
                   player sees on their OWN profile, and it reads as broken
                   rather than as something to earn. The card is the app's
