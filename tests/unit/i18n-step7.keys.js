@@ -1178,8 +1178,8 @@ export const STEP7_EN = {
   // The league's "How points work": the game that is not scored (1 Dec 2026).
   'lg.help.6': 'Mystery Player',
   'lg.help.6.d': 'Not scored.',
-  // The quiet button under last week's final (2 Dec 2026).
-  'lg.thisWeek': 'This week’s table',
+  // The way on from last week's final (2 Dec 2026); its words since the pitch-card page.
+  'lg.thisWeek': 'See this week',
   // Draft's finished eleven: "34 played" where it said "34 of 38" (2 Dec 2026).
   'dr.playedSmall_one': ' played',
   'dr.playedSmall_other': ' played',

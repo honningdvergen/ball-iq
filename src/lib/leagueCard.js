@@ -6,8 +6,9 @@
 // places, "tied", "tens" and "days" are the server's (v3_0_mates_leagues.sql,
 // rank() over points, tens, days). This only says them.
 //
-//   play     { game: "Daily 7", key: "daily7" }, the first scored game this
-//            phone has not recorded today; null when none is left
+//   play     { key: "daily7" }, the first scored game this phone has not
+//            recorded today; null when none is left. Its name comes from the
+//            key (LEAGUE_GAME); `game` is used only for a key not listed there
 //   canSeeWeek  a finished week with a newer one after it (onThisWeek)
 //
 // The headline is pieces: words, and { name } for a rival, so the page can let
@@ -26,6 +27,10 @@ export const LEAGUE_MAX = {
   daily7: leaguePoints('daily7', 7, true),
   top10: leaguePoints('top10', 10, true),
 };
+
+/** Each scored game's own name, the product's, in every language. From the key, never from the
+ *  results panel's row: a Footle already started is "Continue today's Footle" there. */
+export const LEAGUE_GAME = { footle: 'Footle', daily7: 'Daily 7', trail: 'Transfer Trail', top10: 'Top 10' };
 
 // Far enough behind that the gap is no longer the news: your place leads, the gap goes small.
 export const FAR_BEHIND = 40;
@@ -93,7 +98,7 @@ export function leagueCard({ rows = [], meta = {}, play = null, canSeeWeek = fal
   }
 
   const max = play ? LEAGUE_MAX[play.key] || null : null;
-  const worth = play && max ? { text: t('lg.upTo', { count: max, game: play.game }), worth: true } : null;
+  const worth = play && max ? { text: t('lg.upTo', { count: max, game: gameName(play) }), worth: true } : null;
   const action = play ? 'play' : 'invite';
 
   if (rows.every((r) => !r.points)) {
@@ -128,10 +133,14 @@ export function leagueCard({ rows = [], meta = {}, play = null, canSeeWeek = fal
   return { kind: 'live', head, headShort: null, won: false, facts, action };
 }
 
-/** The spoken name of the Play button: its printed words, then the points once. */
+/** A game's name: the product's own for the four scored games. */
+export const gameName = (play) => LEAGUE_GAME[play?.key] || play?.game || '';
+/** The Play button's printed words. */
+export const playText = (play) => t('lg.playGame', { game: gameName(play) });
+/** Its spoken name: the printed words, then the points once. */
 export function playLabel(play) {
   const max = play ? LEAGUE_MAX[play.key] : null;
-  return max ? t('lg.playAria', { game: play.game, count: max }) : t('lg.playGame', { game: play?.game || '' });
+  return max ? t('lg.playAria', { game: gameName(play), count: max }) : playText(play);
 }
 
 // The league's whistle and this phone's clock read the same?

@@ -2538,8 +2538,9 @@ export default registerEnglish({
   // The league's "How points work" (1 Dec 2026, screens/LeagueScreen.jsx): the game of Today that is not scored.
   'lg.help.6': 'Mystery Player',
   'lg.help.6.d': 'Not scored.',
-  // The quiet button under last week's final, opened once after the whistle (2 Dec 2026, screens/LeagueScreen.jsx).
-  'lg.thisWeek': 'This week’s table',
+  // The way on from last week's final to this week, opened once after the whistle (2 Dec 2026, screens/LeagueScreen.jsx).
+  // "See this week" since the pitch-card page (2 Dec 2026): "This week's table" under a header reading "Final table" read as the table on screen.
+  'lg.thisWeek': 'See this week',
   // Draft's finished eleven (2 Dec 2026, screens/Draft.jsx): "34 played", starts and games off the bench, where it said "34 of 38".
   'dr.playedSmall_one': ' played',
   'dr.playedSmall_other': ' played',
