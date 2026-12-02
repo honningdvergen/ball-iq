@@ -254,6 +254,10 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
   useEffect(() => () => clearTimeout(beat.current), []);
 
   const g = useMemo(() => gradeTop10(list, day), [list, day]);
+  // Confetti is for the moment the tenth name lands, not for every visit to a
+  // list already finished: it played on each reopen (found 2 Dec 2026). The
+  // same guard as Footle's wasFinishedAtMount and Trail's savedAtMount.
+  const doneAtMount = useRef(g.done);
   const total = list.slots.length;
   // The misses and the near misses in the order they were tried, newest first.
   const missed = useMemo(() => {
@@ -522,7 +526,7 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
 
   return (
     <div className={`screen t10${fit.tight ? " is-tight" : ""}`} style={{ ...SKIN, paddingBottom: kbInset ? 20 + kbInset : "var(--foot-clear, 20px)" }}>
-      {g.perfect && Confetti ? <Confetti /> : null}
+      {g.perfect && !doneAtMount.current && Confetti ? <Confetti /> : null}
       {/* A mate's score takes the whole second line; its number is still read out. */}
       <Head number={number} sub={sub} onBack={onBack} embedded={embedded}
         line={isArchive || embedded ? null : (
