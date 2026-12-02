@@ -2607,4 +2607,6 @@ export default registerEnglish({
   'lg.f1b': 'Points from Footle, Daily 7, Transfer Trail, Top 10 and Mystery Player.',
   // 2 Dec 2026: the answer named large on the won Footle and Trail finishes.
   'rc.answer': 'The answer',
+  // Stadiums: a miss, said to a screen reader (round 3, 2 Dec 2026).
+  'sg.missSr': 'Not one of these grounds. Try again.',
 });

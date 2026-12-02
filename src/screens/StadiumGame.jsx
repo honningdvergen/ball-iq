@@ -175,6 +175,11 @@ function StadiumBoard({ league, onExit, shareCard }) {
   const [text, setText] = useState("");
   const [shake, setShake] = useState(false);
   const [justSolved, setJustSolved] = useState(null);
+  // A miss was a shake, a sound and a vibration, and nothing a screen reader
+  // could hear (round 3, 2 Dec 2026). Each miss bumps this count; the live
+  // region below says the line again, a no-break space added on every other
+  // miss so the same words are announced twice in a row.
+  const [missN, setMissN] = useState(0);
   // Two-tap confirm for the reset. A window.confirm() blocks the whole webview
   // and looks like a browser, not the app; a second tap on the same button is
   // lighter and undoable by simply not tapping again.
@@ -281,7 +286,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
     if (e.key !== "Enter") return;
     // Enter with no match = the "that's not it" beat; matches land on
     // keystroke so Enter only ever means a miss.
-    if (text.trim()) { haptic("wrong"); playSound("wrong"); setShake(true); setTimeout(() => setShake(false), 420); }
+    if (text.trim()) { haptic("wrong"); playSound("wrong"); setShake(true); setTimeout(() => setShake(false), 420); setMissN((n) => n + 1); }
   };
 
   const toggleClubs = () => { haptic("select"); setState((s) => ({ ...s, clubsHidden: !s.clubsHidden })); };
@@ -334,6 +339,10 @@ function StadiumBoard({ league, onExit, shareCard }) {
         <div className="numeric-mono" aria-live="polite" style={{ fontSize: 16, fontWeight: 700, color: !state.gaveUp && solvedSet.size === total ? "var(--accent)" : "var(--t2)" }}>
           {state.gaveUp ? namedCount(state) : solvedSet.size}/{total}
         </div>
+      </div>
+
+      <div className="sr-only" role="status" aria-live="assertive" aria-atomic="true">
+        {missN > 0 ? t("sg.missSr") + (missN % 2 ? "" : "\u00a0") : ""}
       </div>
 
       {!done && (

@@ -1244,4 +1244,5 @@ export const STEP7_EN = {
   'lg.close': 'Close',
   'lg.f1b': 'Points from Footle, Daily 7, Transfer Trail, Top 10 and Mystery Player.',
   'rc.answer': 'The answer',
+  'sg.missSr': 'Not one of these grounds. Try again.',
 };
