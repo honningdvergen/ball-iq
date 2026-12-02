@@ -27,15 +27,19 @@
  *             downwards; the tile, the name and the slot stay where they are
  *   children  the second line: a <GameLine>, or a mate's score to beat
  *             (<ChallengeBanner> round it), which takes the whole line
+ *   wrapName  THE LEAGUE PAGE ONLY (2 Dec 2026, screens/LeagueScreen.jsx): a
+ *             league's own name, up to 32 characters, runs to three lines and
+ *             then ends in "…". Everywhere else the name is one line. The tiles
+ *             stay level with the top of the name (.gh > .gh-tile)
  */
 import BackArrow from "./BackArrow.jsx";
 import { useT } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 
-export default function GameHeader({ title, onBack, backLabel, slot = null, over = false, tall = false, children }) {
+export default function GameHeader({ title, onBack, backLabel, slot = null, over = false, tall = false, wrapName = false, children }) {
   const t = useT();
   return (
-    <div className={`gh${over ? " is-over" : ""}${tall ? " is-tall" : ""}`}>
+    <div className={`gh${over ? " is-over" : ""}${tall ? " is-tall" : ""}${wrapName ? " is-wrap" : ""}`}>
       {onBack && <button type="button" className="gh-tile" onClick={onBack} aria-label={backLabel || t("game.back")}><BackArrow /></button>}
       <div className="gh-t">
         <div className="gh-name">{title}</div>

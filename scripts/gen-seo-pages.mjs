@@ -5282,6 +5282,16 @@ function fwExampleHtml() {
 // exactly 20px or the keyboard overflows on a phone. Above 520px the host
 // supplies it; on a phone the page's <main> does and the host has none (26 Oct
 // 2026), which puts the keys 6px from the screen edge, as in the app.
+// /football-wordle/ only (Alex, 2 Dec 2026: "spacing seems so off"). The board
+// is centred, so the masthead above it is centred too: one centre line instead
+// of a left-hand title over a centred game. Not in FW_TODAY_CSS, which the
+// Transfer Trail, Mystery Player and games pages share.
+const FOOTLE_CENTRE_CSS = `
+  .hero-in{text-align:center}
+  .hero .crumbs,.hero .kicker{justify-content:center}
+  .hero-lead{max-width:none;margin:0 auto}
+  .fw-mast{text-align:center}
+`;
 const FW_TODAY_CSS = `
   /* This page's hero is a masthead, not a pitch: the game is the pitch. On a
      375px phone the shared hero put the board 429px down (measured on the
@@ -5683,7 +5693,8 @@ ${heroSection({
       { name: 'Home', url: `${SITE.base}/` },
       { name: 'Footle', url: canonical },
     ],
-    badge: { text: '⚽', emoji: true },
+    // No emoji as an icon (Alex, 23 Nov and 2 Dec 2026): the label stands alone.
+    badge: null,
     kind: 'Daily game',
     name: 'Footle',
     h1: cfg.h1,
@@ -5695,6 +5706,7 @@ ${heroSection({
 <style>
 ${FW_CSS}
 ${FW_TODAY_CSS}
+${FOOTLE_CENTRE_CSS}
 </style>
 ${island.styles}\n<section class="sec fw-today" aria-label="Today's Footle">
 <p class="fw-mast" id="footle-masthead" hidden></p>
@@ -5703,7 +5715,7 @@ ${island.styles}\n<section class="sec fw-today" aria-label="Today's Footle">
 </section>
 ${island.script}
 <details class="fw-fold" id="practice-fold">
-<summary>Practise on a past puzzle — nothing about today's is given away</summary>
+<summary>Practise on a past puzzle. Nothing about today's is given away</summary>
 ${footlePracticeSection()}
 </details>
 <section class="sec" id="how"><h2>How to play</h2>

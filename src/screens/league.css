@@ -13,8 +13,6 @@
 .lg-week:focus{outline:none;}
 .lg-quiet{color:var(--t3);-webkit-text-fill-color:var(--t3);}
 .lg-c{justify-content:center;text-align:center;}
-.lg-skel{height:260px;border-radius:14px;background:var(--s1);border:1px solid var(--border);}
-.lg-empty{padding:40px 0;text-align:center;}
 
 /* The table: one hairline card, your row tinted. */
 .lg-table{border:1px solid var(--border);border-radius:20px;overflow:hidden;background:var(--s1);box-shadow:0 1px 0 rgba(255,255,255,0.03) inset;}
@@ -166,3 +164,86 @@ button.lg-row.is-seat{width:100%;border-left:0;border-right:0;border-bottom:0;ba
 .lg-solo-invite:active{transform:scale(0.98);}
 @media (prefers-reduced-motion: reduce){.lg-solo-invite:active{transform:none;}}
 .lg-home-chev{flex-shrink:0;color:var(--t3);-webkit-text-fill-color:var(--t3);}
+
+/* THE PITCH-CARD PAGE (2 Dec 2026; screens/LeagueScreen.jsx LeaguePitchPage; drawn and approved in
+   ball-iq-audit 2026-12-01/league/set-dec2, every value from its drawG.mjs). A league with mates in it:
+   the shared header, the pitch card, the table card, quiet lines and pills, "Leave league" last.
+   Every rule is under .lg-pg (the page's own .lg-screen), so nothing here reaches another screen.
+   A league of one keeps the page above until its own new page is approved. */
+/* The app's own side gutter is the edge (as on every screen with the shared header): no inset of its own. */
+.lg-screen.lg-pg{gap:0;padding-top:0;padding-left:0;padding-right:0;font-variant-numeric:normal;}
+/* The header: the shared GameHeader (wrapName), the name as the page's one h1, the invite tile on the right. */
+.lg-pg .lg-h1{display:inline;margin:0;font:inherit;letter-spacing:inherit;color:inherit;-webkit-text-fill-color:inherit;}
+.lg-pg .lg-keep{flex:none;width:44px;height:44px;align-self:flex-start;}
+.lg-pg .lg-hl{margin:3px 0 0;font-size:13.5px;line-height:17px;font-weight:500;color:var(--t2);-webkit-text-fill-color:var(--t2);}
+.lg-pg .lg-hl-s,.lg-pg .lg-hl[data-short] .lg-hl-l{display:none;}
+.lg-pg .lg-hl[data-short] .lg-hl-s{display:inline;}
+/* The pitch card: the Multiplayer tab's (screens/onlineHub.css .oh-pitch), its two greens, corners and padding.
+   --sw is set from the card's width before the first paint (fitPitchPage): an odd number of whole stripes. */
+.lg-pg .lg-pitch{margin-top:8px;padding:20px 20px 18px;border-radius:24px;text-align:center;color:#fff;-webkit-text-fill-color:#fff;background:repeating-linear-gradient(90deg,#092B1B 0 var(--sw,46px),#0B3421 var(--sw,46px) calc(var(--sw,46px) * 2));display:flex;flex-direction:column;align-items:center;box-sizing:border-box;}
+.lg-pg .lg-pitch.is-act{padding-bottom:24px;}
+.lg-pg .lg-hd{margin:0;padding:0 12px;width:100%;box-sizing:border-box;font-size:24px;line-height:28px;font-weight:800;letter-spacing:-0.02em;text-wrap:balance;overflow-wrap:anywhere;color:#fff;-webkit-text-fill-color:#fff;}
+.lg-pg .lg-hd.is-won{color:var(--gold);-webkit-text-fill-color:var(--gold);}
+.lg-pg .lg-hd-s,.lg-pg .lg-hd[data-short] .lg-hd-l{display:none;}
+.lg-pg .lg-hd[data-short] .lg-hd-s{display:inline;}
+.lg-pg .lg-nw{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom;}
+.lg-pg .lg-small{margin:8px 0 0;width:100%;font-size:13.5px;line-height:17px;font-weight:500;color:rgba(255,255,255,0.74);-webkit-text-fill-color:rgba(255,255,255,0.74);text-wrap:balance;}
+.lg-pg .lg-f{white-space:nowrap;}
+.lg-pg .lg-f:only-child,.lg-pg .lg-small[data-two] .lg-f{white-space:normal;}
+.lg-pg .lg-small[data-two] .lg-f{display:block;text-wrap:balance;}
+.lg-pg .lg-small[data-two] .lg-dot{display:none;}
+/* The one solid button on the page: as wide as its words plus 20 each side, never full width. */
+.lg-pg .lg-go{margin-top:16px;display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-height:44px;padding:0 20px;box-sizing:border-box;border:0;border-radius:999px;background:var(--accent);color:var(--grn-ink);-webkit-text-fill-color:var(--grn-ink);font-family:inherit;font-size:16px;line-height:20px;font-weight:800;letter-spacing:0;text-align:center;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
+.lg-pg .lg-go:disabled{opacity:0.65;cursor:default;}
+.lg-pg .lg-go:active{transform:scale(0.98);}
+.lg-pg .lg-bl{display:block;text-wrap:balance;position:relative;top:-0.5px;padding:6px 0;}
+.lg-pg .lg-bl svg{display:inline-block;vertical-align:-3px;margin-right:6px;}
+/* The quiet button on the pitch: the app's tinted pill (onlineHub.css), one flat colour so no stripe shows through. */
+.lg-pg .lg-pitch .lg-pills{margin-top:16px;justify-content:center;}
+.lg-pg .lg-qt{display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-height:44px;padding:0 20px;box-sizing:border-box;border:0;border-radius:999px;background:#16491A;color:var(--grn-soft);-webkit-text-fill-color:var(--grn-soft);font-family:inherit;font-size:13.5px;line-height:17px;font-weight:700;text-align:center;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
+/* The table card. Places right-aligned 64 from the screen's edge, names at 76 under the league's name. */
+.lg-pg .lg-tb{margin-top:24px;display:flex;flex-direction:column;background:var(--s1);border-radius:20px;overflow:hidden;}
+.lg-pg .lg-lab,.lg-pg .lg-r{display:grid;grid-template-columns:28px minmax(0,1fr) 40px 40px;column-gap:12px;padding:0 16px;}
+.lg-pg .lg-tb.no-today .lg-lab,.lg-pg .lg-tb.no-today .lg-r{grid-template-columns:28px minmax(0,1fr) 40px;}
+.lg-pg .lg-lab{height:36px;align-items:center;font-size:11px;line-height:14px;font-weight:700;letter-spacing:0.02em;color:var(--t3);-webkit-text-fill-color:var(--t3);}
+.lg-pg .lg-lab span{justify-self:end;white-space:nowrap;}
+.lg-pg .lg-r{position:relative;min-height:44px;align-items:baseline;font-size:13.5px;line-height:17px;}
+.lg-pg .lg-lab + .lg-r:not(.is-me)::before,.lg-pg .lg-r + .lg-r:not(.is-me)::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:rgba(255,255,255,0.07);}
+.lg-pg .lg-r.is-me + .lg-r::before{display:none;}
+.lg-pg .lg-pl{font-weight:600;color:var(--t2);-webkit-text-fill-color:var(--t2);text-align:right;}
+.lg-pg .lg-nm{min-width:0;padding:12px 0;font-size:16px;line-height:20px;font-weight:600;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow-wrap:anywhere;}
+.lg-pg .lg-yo{margin-left:4px;font-size:11px;line-height:14px;font-weight:700;white-space:nowrap;}
+.lg-pg .lg-td{text-align:right;font-weight:500;color:var(--t1);-webkit-text-fill-color:var(--t1);}
+.lg-pg .lg-td.is-z{color:var(--t3);-webkit-text-fill-color:var(--t3);}
+.lg-pg .lg-pt{text-align:right;font-size:16px;line-height:20px;font-weight:700;color:var(--t1);-webkit-text-fill-color:var(--t1);}
+.lg-pg .lg-pt.is-first{color:var(--gold);-webkit-text-fill-color:var(--gold);}
+/* Tabular figures on the number columns only: in Inter the setting also widens the hyphen in running text. */
+.lg-pg .lg-pl,.lg-pg .lg-td,.lg-pg .lg-pt{font-variant-numeric:tabular-nums;}
+/* Your row: the kit's lighter pitch green (screens/ballpark.css), full width, square; everything on it white. */
+.lg-pg .lg-r.is-me{background:#125231;}
+.lg-pg .lg-r.is-me .lg-pl,.lg-pg .lg-r.is-me .lg-td.is-z{color:var(--t1);-webkit-text-fill-color:var(--t1);}
+/* Under the table: grey lines, then pills, then "Leave league" on its own row, its letters 16 under the pills. */
+.lg-pg .lg-caps{margin-top:12px;display:flex;flex-direction:column;gap:4px;}
+.lg-pg .lg-cap{margin:0;font-size:13.5px;line-height:17px;font-weight:500;color:var(--t2);-webkit-text-fill-color:var(--t2);text-wrap:balance;}
+.lg-pg .lg-ft{margin-top:24px;display:flex;flex-direction:column;align-items:flex-start;}
+.lg-pg .lg-pills{display:flex;flex-wrap:wrap;gap:8px;max-width:100%;}
+.lg-pg .lg-pl2{display:inline-flex;align-items:center;max-width:100%;min-height:44px;padding:0 20px;box-sizing:border-box;border:0;border-radius:999px;background:var(--s1);color:var(--t1);-webkit-text-fill-color:var(--t1);font-family:inherit;font-size:13.5px;line-height:17px;font-weight:600;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
+.lg-pg .lg-pl2 svg{flex:none;margin-right:6px;}
+.lg-pg .lg-pl2:disabled,.lg-pg .lg-pl2.is-busy{opacity:0.6;cursor:default;}
+.lg-pg .lg-lv{margin-top:2px;min-height:44px;display:flex;align-items:center;padding:0;border:0;background:none;font-family:inherit;font-size:13.5px;line-height:17px;font-weight:600;color:var(--t2);-webkit-text-fill-color:var(--t2);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
+.lg-pg .lg-ft .lg-note{margin-top:12px;align-self:stretch;}
+.lg-pg .lg-ft .lg-confirm,.lg-pg .lg-ft .lg-rules{margin-top:16px;align-self:stretch;}
+.lg-pg .lg-ft .lg-rules + .lg-lv{margin-top:8px;}
+.lg-pg .lg-foot2{margin-top:16px;display:flex;flex-direction:column;gap:8px;}
+/* Cannot load, and loading: the page's own shapes. */
+.lg-pg .lg-miss{margin:16px 0 0;font-size:16px;line-height:20px;font-weight:500;color:var(--t1);-webkit-text-fill-color:var(--t1);}
+.lg-pg > .lg-pills{margin-top:16px;}
+.lg-pg .lg-sk{background:var(--s2);border-radius:8px;}
+.lg-pg .lg-sk-line{height:14px;width:60%;margin-top:5px;border-radius:7px;}
+.lg-pg .lg-skb{background:rgba(0,0,0,0.36);border-radius:12px;}
+.lg-pg .lg-skb-h{height:24px;width:68%;margin:2px 0;}
+.lg-pg .lg-skb-s{height:13px;width:34%;margin:10px 0 2px;border-radius:7px;}
+.lg-pg .lg-skb-b{height:44px;width:140px;margin-top:16px;border-radius:999px;}
+.lg-pg .lg-tb-sk{padding-top:32px;}
+.lg-pg .lg-tb-sk .lg-sk{height:16px;margin:14px 16px;}
+@media (prefers-reduced-motion: reduce){.lg-pg .lg-go:active{transform:none;}}

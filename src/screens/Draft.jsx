@@ -29,7 +29,7 @@ import {
   POS, FORMATION, SPINS, GAMES,
   prepare, strength, playSeason, dayLuck, standing, ordinal, expectedPoints, seasonLabel,
   freshGame, restoreGame, settleSpin, respin, takePick, picksOf, openIn, squadKeyAt,
-  draftNumber, parPoints, buildDraftShareText, lineUp,
+  draftNumber, parPoints, buildDraftShareText, lineUp, shortSeason, shortClub,
 } from "../lib/draftModel.js";
 import { resolveDailyServices } from "../games/dailyServices.js";
 import { MODE_ACCENT, MODE_RGB } from "../lib/accents.js";
@@ -479,19 +479,37 @@ function Season({ shareCard, result, number, picks, shown, played, hard, isPract
               : <>{t("dr.whyNobody")} {top.p.g > 0 ? t("dr.top", { name: top.p.n, g: top.p.g, season: top.sq.season }) : ""}</>}
           </p>
 
+          {/* THE LIST OF ELEVEN (approved 30 Nov 2026, Alex: "Yes go ahead then").
+              Share comes straight after the verdict, once. The list fits the
+              phone: a long name takes two balanced lines, every row is as tall
+              as the tallest (draft.css), the season line is the chips' two-digit
+              season and a short club name where the whole one does not fit
+              (draftModel.js DRAFT_SHORT_CLUBS), and the numbers stack on the
+              right: "34 played" (starts and games off the bench, the same
+              number as before) over the goals. A screen reader hears the whole
+              club and season. */}
+          <button className="dr-cta dr-share" onClick={share}>{t("dr.share")}</button>
+
           <h3 className="dr-xi-h">{t("dr.xi")}</h3>
           <div className="dr-xi">
             {[...picks].sort((a, b) => POS.indexOf(b.p.p) - POS.indexOf(a.p.p)).map(({ p, sq }) => (
               <div key={p.id} className="dr-xi-row">
                 <span className="dr-xi-pos">{t(`dr.ab.${p.p}`)}</span>
-                <span className="dr-xi-who"><b>{p.n}</b><i>{t("dr.xiFinished", { season: sq.season, club: sq.club, pos: ord(sq.pos) })}</i></span>
-                <span className="dr-xi-num"><span>{games(p, sq)}<small>{t("dr.ofSmall", { total: GAMES })}</small></span><span>{p.p !== "GK" && <>{p.g}<small>{t("dr.goalSmall", { count: p.g })}</small></>}</span></span>
+                <span className="dr-xi-who">
+                  <b>{p.n}</b>
+                  {/* The word joiner keeps "18–19" whole if the line ever wraps. */}
+                  <i aria-hidden="true">{t("dr.xiFinished", { season: shortSeason(sq.season).replace("–", "–\u2060"), club: shortClub(sq.club), pos: ord(sq.pos) })}</i>
+                  <span className="sr-only">{t("dr.xiFinished", { season: sq.season, club: sq.club, pos: ord(sq.pos) })}</span>
+                </span>
+                <span className="dr-xi-num">
+                  <span>{games(p, sq)}<small>{t("dr.playedSmall", { count: +games(p, sq) })}</small></span>
+                  {p.p !== "GK" && <span>{p.g}<small>{t("dr.goalSmall", { count: p.g })}</small></span>}
+                </span>
               </div>
             ))}
           </div>
           {hard && <p className="dr-source dr-hard-note">{t("dr.hardNote")}</p>}
 
-          <button className="dr-cta" onClick={share}>{t("dr.share")}</button>
           <button className="dr-quiet" onClick={onAnother}>{t("dr.another")}{isPractice ? "" : t("dr.practiceTag")}</button>
           {onBack && <button className="dr-quiet" onClick={onBack}>{t("quiz.backHome")}</button>}
           <p className="dr-source">
