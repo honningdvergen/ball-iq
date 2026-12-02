@@ -44,6 +44,49 @@ export const HOME = 1.13, AWAY = 0.87;
 export const seasonLabel = (y) => `${y}–${String((y + 1) % 100).padStart(2, '0')}`;
 export const ordinal = (n) => `${n}${n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th'}`;
 
+// ── The finished eleven's season line ("18–19 Wolves · 7th") ─────────────────
+// The season in two digits, as the pitch's chips print it ("2018–19" → "18–19").
+export const shortSeason = (season) => season.slice(2);
+// A club's short name on that line, ONLY where its longest line (its widest
+// season at "20th") does not fit the list at 320 wide in English or Spanish:
+// 144 of room in English, 140 in Spanish, beside "38 played" (measured in
+// WebKit, 2 Dec 2026). One name per club in every season, never one that could
+// be another club in the data, and only a name the app already prints for that
+// club: the club quiz's checked list (lib/clubCard.js CLUB_SHORT_NAMES; the
+// test holds the two together), the club quiz's own pack names
+// (data/clubPacks.js), or the question bank's and Transfer Trail's. A club with
+// no such name prints whole and its line may take two lines: Wigan Athletic,
+// Crystal Palace, Southampton, Bournemouth. "Stoke" is the approved drawing's,
+// though "Stoke City" fits. A screen reader is given the full club and season.
+export const DRAFT_SHORT_CLUBS = {
+  'Wolverhampton Wanderers': 'Wolves',
+  'Brighton & Hove Albion': 'Brighton',
+  'West Bromwich Albion': 'West Brom',
+  'Sheffield Wednesday': 'Sheff Wed',
+  'Queens Park Rangers': 'QPR',
+  'Tottenham Hotspur': 'Tottenham',
+  'Manchester United': 'Man Utd',
+  'Nottingham Forest': 'Forest',
+  'Huddersfield Town': 'Huddersfield',
+  'Newcastle United': 'Newcastle',
+  'Blackburn Rovers': 'Blackburn',
+  'West Ham United': 'West Ham',
+  'Charlton Athletic': 'Charlton',
+  'Birmingham City': 'Birmingham',
+  'Manchester City': 'Man City',
+  'Bolton Wanderers': 'Bolton',
+  'Middlesbrough': 'Boro',
+  'Leicester City': 'Leicester',
+  'Derby County': 'Derby',
+  'Coventry City': 'Coventry',
+  'Ipswich Town': 'Ipswich',
+  'Leeds United': 'Leeds',
+  'Norwich City': 'Norwich',
+  'Bradford City': 'Bradford',
+  'Stoke City': 'Stoke',
+};
+export const shortClub = (club) => DRAFT_SHORT_CLUBS[club] || club;
+
 // How much of the 38 games each man was on the pitch for, 0 to 1.
 // Where the source gives starts and substitute appearances, that is read off
 // directly. Where it gives one total (Manchester City's tables, among others),
