@@ -1364,6 +1364,14 @@ html.is-android .tab-bar{ bottom:56px; }
      true pill rather than a rounded rectangle. */
   position:absolute;inset:0 10px;border-radius:24px;
   background:rgba(255,255,255,0.11);display:block;
+  /* LARGER TEXT (2 Dec 2026): the capsule never ends inside its label. 10px
+     stays the inset wherever "Multiplayer" fits with room (393 and 375 at
+     100%, unchanged); it narrows when the label needs it: a 320 phone, where
+     58 of label sat in a 54.5 capsule even at 100%, and the phone's bigger
+     text (lib/textZoom.js), which grows the label and, through lh, this
+     inset's allowance with it. 1lh is the label's 10px line, scaled as it is. */
+  font-size:10px;line-height:10px;
+  inset:0 clamp(2px, calc(50% - 3.4lh), 10px);
 }
 /* A sliding indicator is vestibular motion. Honour the OS setting: the capsule
    still moves, it just arrives instantly, which is the old behaviour Alex is
@@ -3459,6 +3467,9 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
   .tab-pill i {
     position: absolute !important;
     inset: 0 10px !important;
+    font-size: 10px !important;
+    line-height: 10px !important;
+    inset: 0 clamp(2px, calc(50% - 3.4lh), 10px) !important;
     border-radius: 24px !important;
     background: rgba(255,255,255,0.11) !important;
     display: block !important;
