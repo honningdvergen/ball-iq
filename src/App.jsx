@@ -21,7 +21,7 @@ import { appDayEvent, playDays } from './lib/cohort.js';
 // on the same Daily 7. See tests/unit/quiz.test.js.
 import { seededShuffle, pickAvoidingConflicts, TOPICAL_PACK, RETIRED_TAGS, optionOrder } from './lib/quiz.js';
 import { MYSTERY_ENABLED, loadMysteryResult } from './lib/mysteryPlayer.js';
-import { Timer, Flame, Zap, ScrollText, Brain, Sparkles, Trophy, Share, Home, CalendarDays, User, Globe, Users, KeyRound, Gamepad2, Settings, Bell, Lightbulb, Star, Mail, ArrowUpRight, Check, X, ClipboardList, Route, ListOrdered, UserRoundSearch, CircleX, CircleHelp, Pencil, Moon, BrickWall, Flag, Handshake, Smartphone } from 'lucide-react';
+import { CircleAlert, Timer, Flame, Zap, ScrollText, Brain, Sparkles, Trophy, Share, Home, CalendarDays, User, Globe, Users, KeyRound, Gamepad2, Settings, Bell, Lightbulb, Star, Mail, ArrowUpRight, Check, X, ClipboardList, Route, ListOrdered, UserRoundSearch, CircleX, CircleHelp, Pencil, Moon, BrickWall, Flag, Handshake, Smartphone } from 'lucide-react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 import { mpCreateRoom, mpJoinRoom, mpLeaveRoom, mpLookupRoom, useMpRetryStatus } from './multiplayerRpc.js';
 import { useModalA11y, closeTopModal, anyModalOpen } from './useModalA11y.js';
@@ -2617,7 +2617,7 @@ class TabErrorBoundary extends React.Component {
           alignItems:"center", justifyContent:"center", padding:"48px 24px",
           textAlign:"center"
         }}>
-          <div style={{fontSize:40, marginBottom:14}}>⚽</div>
+          <div style={{marginBottom:14}}><span className="mark-well" aria-hidden="true"><CircleAlert size={24} strokeWidth={2.2} /></span></div>
           <div style={{fontSize:17, fontWeight:800, color:"var(--t1)", marginBottom:6, letterSpacing:"-0.3px"}}>
             {this.props.onExit ? tl("ap.snagScreen") : tl("ap.snagTab")}
           </div>
@@ -7739,7 +7739,7 @@ function AppInner() {
         {askShareName && (
           <div style={{position:"fixed",top:0,right:0,bottom:0,left:0,inset:0,background:"rgba(0,0,0,0.75)",zIndex:998,display:"flex",alignItems:"flex-end",animation:"fadeIn 0.2s ease"}} onClick={cancelShareName}>
             <div ref={shareNameRef} tabIndex={-1} role="dialog" aria-modal="true" aria-label={t("sn.aria")} style={{width:"100%",maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderRadius:"20px 20px 0 0",padding:"28px 24px calc(40px + env(safe-area-inset-bottom, 34px))",textAlign:"center",animation:"slideUp 0.3s cubic-bezier(0.22,1,0.36,1)"}} onClick={e => e.stopPropagation()}>
-              <div style={{fontSize:44,marginBottom:10}}>⚽</div>
+              <div style={{marginBottom:12}}><span className="mark-well is-grn" aria-hidden="true"><Share size={22} strokeWidth={2.2} /></span></div>
               <div style={{fontSize:20,fontWeight:900,marginBottom:8,color:"var(--t1)"}}>{t("sn.title")}</div>
               <div style={{fontSize:14,color:"var(--t2)",lineHeight:1.6,marginBottom:20}}>
                 {rich(t("sn.body"), { b: <b style={{color:"var(--t1)"}}>{t("sn.quote", { n: dailyScore || 0 })}</b> })}
@@ -7767,7 +7767,7 @@ function AppInner() {
             <div ref={ratePromptRef} tabIndex={-1} role="dialog" aria-modal="true" aria-label={t("rt.aria", { app: APP_NAME })} style={{width:"100%",maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderRadius:"20px 20px 0 0",padding:"28px 24px calc(48px + env(safe-area-inset-bottom, 34px))",textAlign:"center"}} onClick={e => e.stopPropagation()}>
               {rateView === "ask" ? (
                 <>
-                  <div style={{fontSize:48,marginBottom:12}}>⚽</div>
+                  <div style={{marginBottom:12}}><img src="/icon-192.png" alt="" width="56" height="56" style={{borderRadius:14,display:"inline-block"}} /></div>
                   <div style={{fontSize:20,fontWeight:900,marginBottom:8,color:"var(--t1)"}}>{t("rt.enjoying", { app: APP_NAME })}</div>
                   <div style={{fontSize:14,color:"var(--t2)",lineHeight:1.7,marginBottom:24}}>{t("rt.sub")}</div>
                   <button className="btn btn-p" style={{marginBottom:10}} onClick={() => { loopEvent("rate-prompt-loving"); setRateView("store"); }}>{t("rt.loving")}</button>
