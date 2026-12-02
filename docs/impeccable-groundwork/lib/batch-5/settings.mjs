@@ -15,6 +15,7 @@
 // the clock is still moved back like every other batch.
 
 import { fakeStandalone } from '../batch-4/onboarding.mjs';
+import { SKIP } from '../harness.mjs';
 
 const D = 5;
 const AUTH = 'https://blcisypmngimqkwxrrdm.supabase.co/auth/v1/';
@@ -157,6 +158,20 @@ export const states = [
   { ...base, state: 'guest-es', lang: 'es', run: (p, c) => openSettings(p, c.origin) },
   { ...base, state: 'guest-foot-es', lang: 'es', run: async (p, c) => { await openSettings(p, c.origin); await scrollToEnd(p); } },
   { ...base, state: 'guest-large-text', textScale: 1.3, run: (p, c) => openSettings(p, c.origin) },
+  // Daily reminders on the web. The row is drawn only when the build carries
+  // VITE_VAPID_PUBLIC_KEY (src/lib/webpush.js:35) and the browser has service
+  // workers, PushManager and Notification. A build without the key skips these.
+  { ...base, state: 'notif-row', run: async (p, c) => {
+    await openSettings(p, c.origin);
+    if (!(await p.getByText(/Daily reminders/).count())) SKIP('no Daily reminders row: this build has no VITE_VAPID_PUBLIC_KEY, or the browser has no Web Push');
+    await scrollToText(p, /Daily reminders/, 160);
+  } },
+  { ...base, state: 'notif-blocked', run: async (p, c) => {
+    await p.addInitScript(() => { try { Object.defineProperty(Notification, 'permission', { get: () => 'denied' }); } catch {} });
+    await openSettings(p, c.origin);
+    if (!(await p.getByText(/Daily reminders/).count())) SKIP('no Daily reminders row: this build has no VITE_VAPID_PUBLIC_KEY, or the browser has no Web Push');
+    await scrollToText(p, /Daily reminders/, 160);
+  } },
   { ...base, state: 'installed-app', run: async (p, c) => { await p.addInitScript(fakeStandalone); await openSettings(p, c.origin, { standalone: true }); } },
   { ...base, state: 'loading', settle: 200, run: async (p, c) => {
     // The Settings chunk is held, so the lazy screen's "Loading settings" shows.
