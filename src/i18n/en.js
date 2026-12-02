@@ -1848,10 +1848,6 @@ export default registerEnglish({
   'cq.all': 'Show all {n}',
   'cq.missing': 'Missing your club?',
   'cq.missingSub': 'New clubs are added regularly — more leagues are on the way.',
-  'cq.soonAria': 'More club quizzes coming soon',
-  'cq.soon': 'More Coming Soon',
-  'cq.soonSub': 'Additional club packs are on the way. Keep playing to stay ready!',
-  'cq.gotIt': 'Got it!',
   // Top 10 lists, the browser (screens/Top10Library.jsx).
   'tl.lists_one': '{n} list',
   'tl.lists_other': '{n} lists',

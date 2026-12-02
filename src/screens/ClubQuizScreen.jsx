@@ -2,8 +2,7 @@
 // The club maps stay in App (they are the bank wiring) and come along the seam.
 import { findClubs } from "../lib/clubSearch.js";
 import { prefetchQuestions } from "../questions-loader.js";
-import { useModalA11y } from "../useModalA11y.js";
-import React, { useRef } from "react";
+import React from "react";
 import { clubHexToRgba, clubInitials, clubReadableText } from "../App.jsx";
 import { haptic } from "../lib/feedback.js";
 import { swatchEdge } from "../lib/colourMath.js";
@@ -16,7 +15,6 @@ import BackArrow from "../components/BackArrow.jsx";
 // cq.sec.<key> (CLUB_LEAGUE_SECTIONS: countries); club names stay as they are.
 export function ClubQuizScreen({ onStart, onBack }) {
   const t = useT();
-  const [showProModal, setShowProModal] = React.useState(false);
   // Each league collapses to a short preview. The Premier League alone filled
   // more than a screen, so La Liga sat below the fold with nothing to suggest it
   // existed — someone looking for Barcelona had no reason to believe scrolling
@@ -51,8 +49,6 @@ export function ClubQuizScreen({ onStart, onBack }) {
     prefetchQuestions();
   }, []);
   // Sprint #68 JJ4: ESC + focus-trap on the upsell modal.
-  const proModalRef = useRef(null);
-  useModalA11y({ isOpen: showProModal, onClose: () => setShowProModal(false), ref: proModalRef });
   return (
     <div className="screen">
       <div className="page-hdr">
@@ -191,16 +187,6 @@ export function ClubQuizScreen({ onStart, onBack }) {
         <div style={{fontSize:15,fontWeight:800,color:"var(--t1)",marginBottom:4}}>{t("cq.missing")}</div>
         <div style={{fontSize:13,color:"var(--t2)",lineHeight:1.6}}>{t("cq.missingSub")}</div>
       </div>
-      {showProModal && (
-        <div style={{position:"fixed",top:0,right:0,bottom:0,left:0,inset:0,background:"rgba(0,0,0,0.75)",zIndex:999,display:"flex",alignItems:"flex-end"}} onClick={() => setShowProModal(false)}>
-          <div ref={proModalRef} tabIndex={-1} role="dialog" aria-modal="true" aria-label={t("cq.soonAria")} style={{width:"100%",maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderRadius:"20px 20px 0 0",padding:"28px 24px calc(48px + env(safe-area-inset-bottom, 34px))"}} onClick={e => e.stopPropagation()}>
-            <div style={{fontSize:36,textAlign:"center",marginBottom:12}}>🏟️</div>
-            <div style={{fontSize:22,fontWeight:900,textAlign:"center",marginBottom:8}}>{t("cq.soon")}</div>
-            <div style={{fontSize:14,color:"var(--t2)",textAlign:"center",lineHeight:1.7,marginBottom:24}}>{t("cq.soonSub")}</div>
-            <button className="btn btn-p" onClick={() => setShowProModal(false)}>{t("cq.gotIt")}</button>
-          </div>
-        </div>
-      )}
     </div>
   );
 }

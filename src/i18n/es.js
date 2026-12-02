@@ -1829,10 +1829,6 @@ export default {
   'cq.all': 'Ver los {n}',
   'cq.missing': '¿No está tu club?',
   'cq.missingSub': 'Añadimos clubes nuevos a menudo, y vienen más ligas.',
-  'cq.soonAria': 'Pronto, más quiz de clubes',
-  'cq.soon': 'Pronto, más',
-  'cq.soonSub': 'Vienen más paquetes de clubes. ¡Sigue jugando para estar listo!',
-  'cq.gotIt': '¡Entendido!',
   // Listas Top 10
   'tl.lists_one': '{n} lista',
   'tl.lists_other': '{n} listas',
