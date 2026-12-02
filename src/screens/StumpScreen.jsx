@@ -8,7 +8,9 @@ import { useT } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { useLiveQuestion } from "../i18n/questionText.js";
 
-export function StumpScreen({ row, onPlayFull, onHome }) {
+// catName: the category as the player reads it (catLabel in App.jsx), so the bet
+// line says "(International)" or "(Selecciones)", never the raw "(WorldCup)".
+export function StumpScreen({ row, catName = "", onPlayFull, onHome }) {
   const t = useT();
   // The question as the player reads it; `row` (and its link) stays English.
   const shown = useLiveQuestion(row);
@@ -49,7 +51,7 @@ export function StumpScreen({ row, onPlayFull, onHome }) {
         <div className="page-title">{t("sm.title")}</div>
       </div>
       <div style={{ fontSize: 13, fontWeight: 700, color: "var(--t2)", marginBottom: 10 }}>
-        {t("sm.bet", { c: row.cat ? ` (${row.cat})` : "" })}
+        {t("sm.bet", { c: catName ? ` (${catName})` : "" })}
       </div>
       <div style={{ fontSize: 19, fontWeight: 800, lineHeight: 1.35, color: "var(--text)", letterSpacing: "-0.2px" }}>{shown.q}</div>
       <div style={{ marginTop: 14 }}>
