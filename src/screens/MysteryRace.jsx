@@ -82,13 +82,17 @@ export default function MysteryRace({ players, onExit, onChange }) {
   const { pool, careers, ready, ensure } = usePlayerPool({ careers: true });
   const [rules, setRules] = useState(() => peekMysteryRulesData());
   const [failed, setFailed] = useState(false);
+  // "Try again" under the failure line asks for the data once more: both
+  // loaders forget a failed load, so a second ask goes to the network again.
+  const [tries, setTries] = useState(0);
   useEffect(() => {
     let live = true;
     Promise.all([ensure(), loadMysteryRulesData()])
       .then(([d, r]) => { if (!live) return; if (!d) setFailed(true); else setRules(r); })
       .catch(() => { if (live) setFailed(true); });
     return () => { live = false; };
-  }, [ensure]);
+  }, [ensure, tries]);
+  const retry = useCallback(() => { setFailed(false); setTries((n) => n + 1); }, []);
 
   // The day, read once when the race opens: a race left open past midnight
   // keeps its bank (yesterday's daily is barred as well as today's).
@@ -136,6 +140,7 @@ export default function MysteryRace({ players, onExit, onChange }) {
             ? <CircleAlert size={32} strokeWidth={1.8} aria-hidden="true" />
             : <Loader size={32} strokeWidth={1.8} aria-hidden="true" />}
           <p>{t(failed || empty ? "race.loadFail" : "mp.loadingPlayers")}</p>
+          {failed && <button type="button" className="mpr-retry" onClick={retry}>{t("pf.retry")}</button>}
         </div>
       </div>
     );
