@@ -381,7 +381,7 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
                 </button>
               ) : <span style={{ width: 34 }} />}
               <button type="button" className="biql-login-top" onClick={openSignin}
-                style={{ border: 'none', background: 'none', fontSize: 14.5, fontWeight: 800, color: C.t1b, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>
+                style={{ border: 'none', background: 'none', fontSize: 14.5, fontWeight: 800, fontFamily: 'inherit', color: C.t1b, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>
                 {t('au.login')}
               </button>
             </div>
@@ -521,7 +521,7 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
                   <span style={{ fontSize: 12, fontWeight: 600, color: C.t2 }}>{t('au.password')}</span>
                   {!isSignup && (
                     <button type="button" onClick={handleForgot} disabled={loading}
-                      style={{ border: 'none', background: 'none', padding: 0, fontSize: 12, fontWeight: 700, color: C.greenSoft, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>{t('au.forgot')}</button>
+                      style={{ border: 'none', background: 'none', padding: 0, fontSize: 12, fontWeight: 700, fontFamily: 'inherit', color: C.greenSoft, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>{t('au.forgot')}</button>
                   )}
                 </span>
                 <span style={{ position: 'relative', display: 'block' }}>
@@ -562,14 +562,14 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
             <div style={{ textAlign: 'center', marginTop: 16, fontSize: 14, color: C.t2 }}>
               {isSignup ? t('au.haveAccount') : t('au.newHere')}
               <button type="button" onClick={toggleMode}
-                style={{ border: 'none', background: 'none', padding: 0, fontSize: 14, fontWeight: 800, color: C.green, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>
+                style={{ border: 'none', background: 'none', padding: 0, fontSize: 14, fontWeight: 800, fontFamily: 'inherit', color: C.green, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>
                 {isSignup ? t('au.login') : t('au.create')}
               </button>
             </div>
 
             <div style={{ marginTop: 22, paddingTop: 18, borderTop: '1px solid #16181F', textAlign: 'center' }}>
               <button type="button" onClick={backToChoices}
-                style={{ border: 'none', background: 'none', fontSize: 13.5, fontWeight: 700, color: C.t3, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>{t('au.allOptions')}</button>
+                style={{ border: 'none', background: 'none', fontSize: 13.5, fontWeight: 700, fontFamily: 'inherit', color: C.t3, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>{t('au.allOptions')}</button>
             </div>
           </>
         )}
