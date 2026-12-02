@@ -88,3 +88,55 @@ Specific unresolved gaps:
 - **Nobody was identified by name at any target, and nobody should be.** Every route above is public and role-based.
 - **Quiz-absence findings rest on nav, sitemap and site: search.** Several targets' internal search was broken or JS-gated (Arseblog, Grand Old Team). "No quiz product" is well-evidenced but is an absence-of-evidence claim in each case.
 - **Whether any of this converts is entirely unmeasured.** Per the standing lesson that shipping is not delivering: thirteen sends producing thirteen dofollow links from unmeasured mid-tier domains has no established relationship to moving "football quiz" off position 41. Treat this list as a cheap experiment with a defined weekly cost, and instrument the outcome before scaling it.
+---
+
+## 6. The higher tier — verified live on 2 December 2026
+
+Every page below was opened on 2 Dec 2026 and searched for "balliq", "ball iq"
+and "footle". None mentions Ball IQ. Every address was printed on the page
+named; none is guessed. Full notes are in the 2 Dec cloud session.
+
+**What the search found first:** the "big football publication runs a roundup of
+other people's football Wordle games" tier barely exists in 2025-26. FourFourTwo,
+Planet Football, Goal, BBC Sport and the Guardian all push their own games. The
+realistic higher tier is two big tech roundups, plus writers who covered a solo
+developer's football game this year.
+
+**Name clash:** another game called Footle lives at footle.club (ten guesses,
+attributes). Sporting News Brasil links to that one. Always write "Footle by
+Ball IQ" and give the URL.
+
+### A. Ask to be added to a maintained roundup (a link)
+
+| # | Page | Last updated | Who | Contact shown on the page | Why it fits |
+|---|---|---|---|---|---|
+| 1 | PC Gamer, "Games like Wordle" https://www.pcgamer.com/best-games-like-wordle/ | 6 Jul 2026 | Christopher Livingston | clivingston@pcgamer.com | Each entry is "Wordle, but X"; no footballer game on it; followed links |
+| 2 | Tom's Guide, "Best Wordle alternatives" https://www.tomsguide.com/news/wordle-alternatives | 12 May 2025 | Marc McLaren | marc.mclaren@futurenet.com | Has a football slot (Who Are Ya?) whose link points at a dead address that redirects; followed links. **Alex thinks this was emailed on 1 Dec: confirm before sending.** |
+| 3 | Sporting News Brasil, football games roundup | 10 Jun 2026 | Vinícius Perazzini | author page only | A true football daily-games roundup with followed links, but in Portuguese for Brazil |
+
+### B. Pitch a story (coverage)
+
+| # | Outlet | Their piece | Who | Contact shown | Angle |
+|---|---|---|---|---|---|
+| 4 | digi.no | 4 Jan 2026: a Norwegian hobby developer's daily game, "400 play every day" | Heidi Sævold | tips@digi.no | Same story shape: Oslo developer, daily football games, iOS and Android |
+| 5 | kode24.no | 2 Jun 2026: a developer's own write-up of a football side project | (developers write their own) | hei@kode24.no | Alex writes the piece himself |
+| 6 | mobilegamer.biz | 11 Jun and 17 Nov 2026: solo-made football games and whether they earn | Neil Long | neil@mobilegamer.biz | Trade outlet: the build and the real numbers |
+| 7 | Balls.ie | 12 Jun 2026 (updated 30 Oct): "Football's version of Wordle?" on the 38-0 game | Daniel Humphreys | form at balls.ie/contact | An actual football Wordle is the follow-up |
+| 8 | The Observer | 21 Jun 2026: feature on the 24-year-old maker of 38-0-0 | Jessica Hayden | no personal address; letters@ and readers@observer.co.uk | Needs its own angle; long shot |
+| 9 | DW | 12 Aug 2026: amateur-built football games | Jonathan Harding | feedback form on the article | Follow-up to a trend piece; long shot |
+| 10 | Sportico | 28 May 2026: a solo-made sports trivia game | Justin Birnbaum | author page, no address | US business outlet; only with real traction numbers |
+
+### C. Likely yes, lower reach
+
+| # | Outlet | Note |
+|---|---|---|
+| 11 | Fix Gaming Channel, "Fix Stories" (contact@fixgamingchannel.com) | Ran exactly this story for Futbolle, a rival, on 23 Sep 2026. The submission page was not opened, so whether it is free is unconfirmed. |
+| 12 | Football Park (Socials@footballpark.com) | Harry Pascoe's 24 Sep 2026 piece lists small fan-made trivia games with followed links. ⚠️ It is a betting-tips site: Alex decides whether he wants that association. |
+
+**Fetched and left out:** TechRadar, Gfinity, ClutchPoints, Popular Science,
+Mental Floss (not updated since 2022-23); Beebom, Pocket Tactics, The Week
+(current, but no sport entry); Goal.com and Sporting Life (commercial pages).
+
+**Not verified:** no newsletter or podcast with a confirmed slot for
+recommending other people's football games was found. The Guardian and HITC
+pieces could not be opened.
