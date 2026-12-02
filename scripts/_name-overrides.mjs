@@ -88,6 +88,26 @@ export const NAME_OVERRIDES = {
   Q39161128: 'Johan Vásquez',
   // Label was "Hamary Traoré". Mali right-back, b. 1992.
   Q15906939: 'Hamari Traoré',
+
+  // Found 2026-12-02: the Mystery photo search could find NO photo of Takuma
+  // Asano, because no file name can contain "Takuma ano". The other four were
+  // found the same day by checking every pool name for a lowercase word that is
+  // not a particle (the rule mystery-answer-bar.mjs already applies to new
+  // answers). "Jan Vennegoor of Hesselink" also matches and is his real name.
+  //
+  // Label was "Takuma ano": the "As" lost. Japan forward, VfL Bochum, b. 1994.
+  // A Mystery ANSWER. His Commons category and Wikidata image are "Takuma Asano".
+  Q11557367: 'Takuma Asano',
+  // Label was "Rafael Márquez El piojo": a nickname appended. Mexico
+  // centre-back, Barcelona, b. 1979. A Mystery ANSWER.
+  Q186330: 'Rafael Márquez',
+  // Label was "Antonio Mirante el flecheiro". Italy goalkeeper, b. 1983.
+  Q603681: 'Antonio Mirante',
+  // Label was "Ángel Amadeo labruna". River Plate forward, b. 1918. Ángel
+  // Amadeo Labruna in full; "Ángel Labruna" is the name fans know and type.
+  Q251721: 'Ángel Labruna',
+  // Label was "Umut burugudut bulut". Turkey forward, b. 1983.
+  Q946473: 'Umut Bulut',
 };
 
 // Rows where the club under the name is not a club the player played for.
