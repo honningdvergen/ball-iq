@@ -59,9 +59,13 @@ export function StumpScreen({ row, catName = "", onPlayFull, onHome }) {
           <button key={i} style={optStyle(i)} onClick={() => onPick(i)} disabled={done}>{opt}</button>
         ))}
       </div>
+      {/* The verdict is read out when it appears (2 Dec 2026). The live region is in
+          the page from the start, so screen readers notice the text arriving; the
+          visible line below is the same words, so it is hidden from them. */}
+      <div className="sr-only" role="status">{done ? t(gotIt ? "sm.got" : "sm.stumped") : ""}</div>
       {done && (
         <>
-          <div style={{ textAlign: "center", marginTop: 18, fontSize: 17, fontWeight: 800, color: gotIt ? "var(--accent)" : "var(--red, #FF5A5A)" }}>
+          <div aria-hidden="true" style={{ textAlign: "center", marginTop: 18, fontSize: 17, fontWeight: 800, color: gotIt ? "var(--accent)" : "var(--red, #FF5A5A)" }}>
             {gotIt ? t("sm.got") : t("sm.stumped")}
           </div>
           {shown.hint && (
