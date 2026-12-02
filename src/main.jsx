@@ -177,6 +177,17 @@ try {
   }
 } catch {}
 
+// The phone's text size (iPhone Larger Text, Android font size), capped at
+// 120%: lib/textZoom.js says how and why. Native only, and lazy, so the web
+// and Home's budget never load it.
+try {
+  if (window.Capacitor?.isNativePlatform?.()) {
+    import('./lib/textZoom.js')
+      .then(({ startTextZoom }) => startTextZoom({ isNative: true }))
+      .catch(() => {})
+  }
+} catch {}
+
 // THE PAGE IS LEAVING. Set the moment any navigation away starts (a link, a
 // redirect of ours, a reload), read by the self-heal below and by the Sentry
 // filter above so neither treats the requests a navigation cancels as faults.
