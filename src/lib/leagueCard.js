@@ -30,6 +30,9 @@ export const LEAGUE_MAX = {
   trail: leaguePoints('trail', 2, true),
   daily7: leaguePoints('daily7', 7, true),
   top10: leaguePoints('top10', 10, true),
+  // Mystery Player scores from Monday 7 Dec 2026 (leagueResults.js mysteryScoresOn); the page
+  // offers it as a game to play only from then.
+  mystery: leaguePoints('mystery', 1, true),
 };
 
 export function playMax(play) {
@@ -40,9 +43,9 @@ export function playMax(play) {
 
 /** Each scored game's own name, the product's, in every language. From the key, never from the
  *  results panel's row: a Footle already started is "Continue today's Footle" there. */
-export const LEAGUE_GAME = { footle: 'Footle', daily7: 'Daily 7', trail: 'Transfer Trail', top10: 'Top 10' };
+export const LEAGUE_GAME = { footle: 'Footle', daily7: 'Daily 7', trail: 'Transfer Trail', top10: 'Top 10', mystery: 'Mystery Player' };
 
-/** A game's name: the product's own for the four scored games. */
+/** A game's name: the product's own for the scored games. */
 export const gameName = (play) => LEAGUE_GAME[play?.key] || play?.game || '';
 
 // Far enough behind that the gap is no longer the news: your place leads, the gap goes small.
@@ -69,13 +72,28 @@ const differ = (a, b) => a != null && b != null && a !== b;
  *   head     pieces (see above); headShort replaces it when it runs past two lines
  *   won      you won the week: the headline is yellow
  *   facts    one or two; `worth` is the points on offer, spoken with the button instead
- *   action   'play' | 'invite' | 'share' | 'week' | null
+ *   action   'play' | 'invite' | 'share' | 'week' | null; 'alone' for a league of one
+ *            (the solid invite, and the quiet Play of `play` while a game is left)
+ *   play     on 'alone', the game its quiet button plays (null: none left)
  */
 export function leagueCard({ rows = [], meta = {}, play = null, canSeeWeek = false }) {
   const me = rows.find((r) => r.is_me);
   const n = rows.length;
-  if (!me || n < 2) return null;
+  if (!me) return null;
   const mi = rows.indexOf(me);
+
+  // A LEAGUE OF ONE (part B, build 208; drawn in compose2/rules-table12): "Just you so far",
+  // the week's points when there are some (a 0 means none recorded yet, not that nothing was
+  // played), then what the next game can give or that today's are played. The invite is the
+  // solid button and Play the quiet one (18 Nov 2026: 12 of the first 14 leagues never got a
+  // second player). A finished week of one has nothing left to play.
+  if (n === 1) {
+    const solo = meta.is_final ? null : play;
+    const max = playMax(solo);
+    const pts = me.points > 0 ? { text: t('lg.ptsWeek', { count: me.points }) } : null;
+    const next = solo ? (max ? { text: t('lg.upTo', { count: max, game: gameName(solo) }), worth: true } : null) : { text: t('lg.played') };
+    return { kind: 'alone', head: [t('lg.justYou')], headShort: null, won: false, facts: [pts, next].filter(Boolean), action: 'alone', play: solo };
+  }
 
   if (meta.is_final) {
     const winners = rows.filter((r) => r.rank === 1);

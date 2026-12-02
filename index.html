@@ -47,8 +47,6 @@
     </script>
 
     <!-- Early hints — warm DNS / TLS for every origin the first paint + first auth needs. -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://blcisypmngimqkwxrrdm.supabase.co" crossorigin />
     <link rel="dns-prefetch" href="https://blcisypmngimqkwxrrdm.supabase.co" />
 
@@ -76,18 +74,8 @@
       @font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:optional;src:url(/fonts/inter-5.3-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
       @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:100 800;font-display:optional;src:url(/fonts/jetbrains-mono-5.3-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
     </style>
-    <!-- Anton is the marketing display face, still from Google: a late swap is
-         better than losing the hero's identity on a cold visit (display=swap),
-         and the installed app does not draw it at launch. -->
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Anton&display=swap"
-      media="print"
-      onload="this.media='all'"
-    />
-    <noscript>
-      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&display=swap" />
-    </noscript>
+    <!-- No Anton here (2 Dec 2026): no app or front-door style used it, yet every
+         start fetched it from Google. The generated SEO pages load their own. -->
 
     <!-- Sprint #79 WW1: sizes attribute matches the actual file. The
          previously-declared 32x32 was a hint inaccuracy — file is 192x192. -->
@@ -707,7 +695,7 @@
              mid-screen and the actions sit pinned at the bottom, exactly like
              the real component — otherwise the buttons jump on the swap. -->
         <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;">
-          <div data-biq-t="title" style="font-size:26px;font-weight:900;letter-spacing:-0.6px;margin-top:16px;margin-bottom:10px;">Quick one — give it a go ⚽</div>
+          <div data-biq-t="title" style="font-size:26px;font-weight:900;letter-spacing:-0.6px;margin-top:16px;margin-bottom:10px;">Quick one. Give it a go.</div>
           <!-- 16.5px, deliberately ~10% larger than the real .onboard-body's
                15px. LCP only updates for a STRICTLY larger paint, and
                display=optional cannot stop React's freshly-mounted nodes from

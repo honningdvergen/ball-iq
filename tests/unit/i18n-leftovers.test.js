@@ -196,7 +196,8 @@ describe('the pre-boot onboarding shell (index.html)', () => {
     expect(read('src/i18n/index.js')).toContain("export const LIVE_HINT_KEY = 'biq_i18n_live';");
   });
   it('English stays as it was', () => {
-    expect(HTML).toContain('>Quick one — give it a go ⚽</div>');
+    // 2 Dec 2026: the shell's title now matches the screen it hands over to (ob.title).
+    expect(HTML).toContain('>Quick one. Give it a go.</div>');
     expect(HTML).toContain('var CORRECT="Nice — you’re a natural";');
     expect(HTML).toContain('start.textContent=ES?ES.play:"Let\'s play";');
   });

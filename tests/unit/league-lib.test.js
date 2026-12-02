@@ -197,4 +197,21 @@ describe('recordLeagueResult: two panels, one request', () => {
     expect(await lib2.recordLeagueResult({ game: 'mystery', edition: 3, bucket: 2, won: true })).toBe(false);
     expect(fetchMock).not.toHaveBeenCalled();
   });
+
+  // 2 Dec 2026: Mystery Player scores from Monday 7 Dec 2026 (Mystery #127), never before,
+  // here as in SQL (v4_0_league_mystery.sql). It has no guess limit: a long solve goes as 30.
+  it('Mystery Player: nothing before #127 (Monday 7 Dec), not even into the outbox; from it, sent, a long solve as 30', async () => {
+    const lib = await fresh();
+    await lib.recordLeagueResult({ game: 'mystery', edition: 126, bucket: 2, won: true });
+    lib.queueLeagueResult({ game: 'mystery', edition: 126, bucket: 2, won: true });
+    expect(lib.readLeagueOutbox()).toEqual([]);
+    lib.queueLeagueResult({ game: 'mystery', edition: 127, bucket: 44, won: true });
+    expect(lib.readLeagueOutbox()).toEqual([{ game: 'mystery', edition: 127, bucket: 30, won: true }]);
+    session();
+    const lib2 = await fresh();
+    expect(await lib2.recordLeagueResult({ game: 'mystery', edition: 128, bucket: 31, won: true })).toBe(true);
+    expect(JSON.parse(fetchMock.mock.calls[0][1].body)).toEqual({ p_game: 'mystery', p_edition: 128, p_bucket: 30, p_won: true });
+    expect(await lib2.recordLeagueResult({ game: 'mystery', edition: 129, bucket: 0, won: false })).toBe(true);
+    expect(JSON.parse(fetchMock.mock.calls[1][1].body)).toEqual({ p_game: 'mystery', p_edition: 129, p_bucket: 0, p_won: false });
+  });
 });

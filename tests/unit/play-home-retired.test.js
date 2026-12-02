@@ -15,7 +15,9 @@ const read = (rel) => readFileSync(fileURLToPath(new URL(`../../${rel}`, import.
 describe('the /play home is retired for browser visitors', () => {
   it('main.jsx redirects bare /play to / in a browser, and only there', () => {
     const m = read('src/main.jsx');
-    expect(m).toMatch(/const _barePlay = _isBrowser && !_hasHandoff && \/\^\\\/play\\\/\?\$\/\.test\(_path\) && !_search && !_hash/);
+    // 2 Dec 2026: except within a minute of a chunk-load heal, so a reload lands back in the app.
+    expect(m).toMatch(/const _barePlay = _isBrowser && !_hasHandoff && !_justHealed && \/\^\\\/play\\\/\?\$\/\.test\(_path\) && !_search && !_hash/);
+    expect(m).toMatch(/const _justHealed = [\s\S]{0,200}sessionStorage\.getItem\('biq_chunk_reload'\)[\s\S]{0,120}< 60 \* 1000/);
     expect(m).toContain("window.location.replace('/')");
     expect(m).toContain('if (!showMarketing && !_barePlay) loadGameRoot()');
   });

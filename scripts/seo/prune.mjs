@@ -139,16 +139,44 @@ export const PRUNED = new Set([
   //    4 others (/daily-football-quiz/answers/ earned 2 clicks and would be here too, but it
   //    is rendered per request by api/daily-answers.js, not built; its dated pages are noindex already):
   '/club-nicknames/', '/football-quotes/', '/fun-facts/', '/xi/',
+  // 5. EVERY TEMPLATED QUIZ PAGE, 2 Dec 2026 (Google only, like the rest: Bing keeps them).
+  //    Google's Search Central community answered our thread (479906735) that day: a
+  //    Diamond Product Expert read the drop as Google's spam systems classing the site as
+  //    scaled content, naming the club quiz pages as "the same template with a different
+  //    club name", and wrote "Portal in that condition will not rank." These pages earned
+  //    7 impressions all November (arsenal) against 878 before. Google keeps the daily
+  //    games, the games hub, the lists, Home and the plain pages. Alex: "yes go ahead".
+  //    The quiz hubs go too: with their pages gone they are lists of links Google can't see.
+  '/quiz/', '/es/quiz/', '/pt/quiz/', '/tr/quiz/', '/it/quiz/', '/de/quiz/', '/nl/quiz/', '/id/quiz/',
+  '/quiz/premier-league/', '/quiz/champions-league/', '/quiz/la-liga/', '/quiz/serie-a/',
+  '/quiz/bundesliga/', '/quiz/super-lig/', '/quiz/chivas/', '/quiz/arsenal/', '/quiz/liverpool/',
+  '/quiz/manchester-united/', '/quiz/manchester-city/', '/quiz/tottenham/', '/quiz/chelsea/',
+  '/quiz/newcastle/', '/quiz/barcelona/', '/quiz/real-madrid/', '/quiz/bayern-munich/', '/quiz/psg/',
+  '/quiz/inter-milan/', '/quiz/juventus/', '/quiz/ac-milan/', '/quiz/borussia-dortmund/',
+  '/quiz/galatasaray/', '/quiz/celtic/', '/quiz/rangers/', '/quiz/feyenoord/', '/quiz/besiktas/',
+  '/quiz/red-star-belgrade/', '/quiz/aston-villa/', '/quiz/everton/', '/quiz/leeds-united/',
+  '/quiz/west-ham/', '/quiz/ipswich/', '/quiz/hull-city/', '/quiz/derby-county/',
+  '/quiz/swansea-city/', '/quiz/middlesbrough/', '/quiz/west-brom/', '/quiz/sheffield-united/',
+  '/quiz/bellingham/', '/quiz/yamal/',
+  '/es/quiz/boca-juniors/', '/es/quiz/river-plate/', '/es/quiz/barcelona/', '/es/quiz/real-madrid/',
+  '/es/quiz/independiente/', '/es/quiz/san-lorenzo/', '/es/quiz/club-america/', '/es/quiz/chivas/',
+  '/pt/quiz/benfica/', '/pt/quiz/sporting-cp/', '/pt/quiz/porto/', '/tr/quiz/galatasaray/',
+  '/id/quiz/manchester-united/', '/it/quiz/juventus/', '/it/quiz/inter-milan/', '/it/quiz/ac-milan/',
+  '/it/quiz/roma/', '/nl/quiz/feyenoord/',
 ]);
 
 // The day a pruned page became noindex: the date its line in sitemap-moved.xml
 // carries, so Google sees a change newer than its last crawl. Section 4 (the
 // 28 Nov deep cut) starts at '/quiz/ajax/'; everything before it is 26 Oct.
 // A Set keeps insertion order, so keep new deep-cut lines after that entry.
+// Section 5 (2 Dec, every templated quiz page) starts at '/quiz/'.
+export const PRUNED_TEMPLATES_ON = '2026-12-02';
 const PRUNED_ORDER = [...PRUNED];
 const DEEP_FROM = PRUNED_ORDER.indexOf('/quiz/ajax/');
+const TEMPLATES_FROM = PRUNED_ORDER.indexOf('/quiz/');
 export function prunedOn(path) {
   const i = PRUNED_ORDER.indexOf(path);
+  if (i >= 0 && TEMPLATES_FROM >= 0 && i >= TEMPLATES_FROM) return PRUNED_TEMPLATES_ON;
   return i >= 0 && DEEP_FROM >= 0 && i >= DEEP_FROM ? PRUNED_DEEP_ON : PRUNED_ON;
 }
 

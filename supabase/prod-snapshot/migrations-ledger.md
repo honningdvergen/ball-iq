@@ -285,3 +285,12 @@ old counted, own rows ignored. Grants read back: anon and authenticated yes, pub
 still 7 rows; anon table grants in public still 0. The security advisor lists it with ballpark_guess
 (callable signed out), which is intended. NOT closed, as for v3_6 and required before the game is
 public: device ids are free, so made-up guesses can skew the comparison up to ballpark_guess's caps.
+
+## v4_0_league_mystery (applied 2 Dec 2026, ~19:25 Oslo, by HQ via apply_migration)
+Mystery Player scores in Mates' leagues from Monday 7 Dec 2026 (day 20794): league_results game check adds 'mystery'
+(dropped by definition and re-added as league_results_game_check); _league_day_index mystery = edition + 20667;
+_league_points mystery on the Footle/Trail scale; record_league_result accepts mystery (bucket cap 30, start guard
+day < 20794 -> null); _league_is_final needs five distinct games from Sunday 13 Dec (v_sunday >= 20794). Read back
+after applying: one check, one version of each function, anon no execute on any, helpers granted to nobody,
+record_league_result to authenticated only; _league_points('mystery',1,true)=10, give-up=1, edition 127 -> 20794.
+Security advisor: nothing new from this change. functions.sql updated in the same commit.
