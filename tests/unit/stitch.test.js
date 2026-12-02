@@ -217,6 +217,16 @@ describe('the screens', () => {
     expect(solids(renderToStaticMarkup(h(StitchBroken, { onBack: () => {}, onBuild: () => {} })))).toBe(1);
   });
 
+  it('a whole link whose player has left the list says so, and does not blame the link', () => {
+    const broken = text(renderToStaticMarkup(h(StitchBroken, { onBack: () => {}, onBuild: () => {} })));
+    expect(broken).toContain('The link is broken or cut short');
+    const gone = renderToStaticMarkup(h(StitchBroken, { onBack: () => {}, onBuild: () => {}, gone: true }));
+    expect(text(gone)).toContain('This player is no longer in the game');
+    expect(text(gone)).not.toContain('broken');
+    expect(solids(gone)).toBe(1);
+    expect(text(gone)).toContain('Back to Ball IQ');
+  });
+
   it('stitch.css transforms nothing to capitals, and the screen imports only lucide icons', () => {
     expect(read('../../src/screens/stitch.css')).not.toMatch(/uppercase/);
     const src = read('../../src/screens/StitchUp.jsx');

@@ -2607,4 +2607,7 @@ export default registerEnglish({
   'sg.missSr': 'Not one of these grounds. Try again.',
   // Round 3 fixes (2 Dec 2026).
   'ts.clubLoadFail': 'The questions did not load. Check your connection.',
+  // Stitch-up: a whole link whose player has left the list (round 3, 2 Dec 2026).
+  'su.gone': 'This player is no longer in the game',
+  'su.goneSub': 'The footballer in this stitch-up has left Ball IQ\'s list, so it can\'t be played. Ask your mate for another, or make one of your own.',
 });
