@@ -615,9 +615,11 @@ describe('The four Today cards on the front door are one size (Alex, 12 Oct 2026
   const door = readFileSync(new URL('../../src/marketing/FrontDoor.jsx', import.meta.url), 'utf8');
   const css = readFileSync(new URL('../../src/design/front.css', import.meta.url), 'utf8');
   it('no card line is long enough to wrap on a phone', () => {
-    // the daily cards only: the Games grid below them is a different card with room for more
-    const lines = [...door.matchAll(/k: '(?:footle|daily|trail|top10|mystery)'[^}]*?line: '([^']+)'/g)].map((m) => m[1]);
-    expect(lines.length).toBeGreaterThanOrEqual(10);
+    // EVERY card, the Games grid included: it has no more room than the Today
+    // cards. At 320 wide nine of its fifteen lines wrapped, and on a desktop
+    // "Name the line-up from a famous match" made its whole row taller (Alex, 1 Dec 2026).
+    const lines = [...door.matchAll(/\{ k: '[a-z0-9]+', n: '[^']+',[^}]*?line: '([^']+)'/g)].map((m) => m[1]);
+    expect(lines.length).toBeGreaterThanOrEqual(20);
     for (const l of lines) expect(l.length, l).toBeLessThanOrEqual(24);
   });
   it('equal columns and equal rows, not the lead-card grid that was left behind', () => {
@@ -802,9 +804,10 @@ describe('Top 10 is the fourth daily, with Mystery Player after it', () => {
     expect(HISTORY).toMatch(/k\.startsWith\(XP\) && \/\^\\d\{4\}-\\d\{2\}-\\d\{2\}\$\/\.test\(k\.slice\(XP\.length\)\)/);
   });
 
-  it('the web front door makes the same swap', () => {
-    expect(DOOR).toMatch(/daily: !top10Live \}/);
+  it('the web front door: Top 10 joins on its days, and Mystery Player stays a daily (five, as in the app, 2 Dec 2026)', () => {
     expect(DOOR).toMatch(/\.\.\.\(top10Live\s*\? \[\{ k: 'top10'/);
+    expect(DOOR).toMatch(/\{ k: 'mystery', n: 'Mystery Player', line: '[^']+', href: '\/mystery-player\/', daily: true \}/);
+    expect(DOOR).not.toMatch(/daily: !top10Live/);
   });
 });
 

@@ -87,30 +87,32 @@ const MOST_PLAYED = ['arsenal', 'liverpool', 'barcelona', 'chelsea', 'manchester
 const TOP10_HREF = '/top10';
 
 // Every mode as a card. `line` is one line, never a sentence about us.
-// The fourth daily is Top 10 on a day it has a list and Mystery Player
-// otherwise (Top 10 took its place, 9 Oct 2026). Mystery keeps its card either
-// way; it only loses the Daily tag.
-// ⚠️ A card's line is 24 characters at most ("Guess the surname in six" is the
-// measure). A longer one wraps on a phone and at tablet widths, and the card
-// that wraps is the odd one out of four: "Seven questions, the same for
-// everyone" was (Alex, 12 Oct 2026). The same strings are used for the Today
-// cards below; a test holds both to the length.
+// Mystery Player is a daily every day, as it is in the app (five dailies since
+// 1 Dec 2026), so it keeps the Daily tag even on a Top 10 day. The Today strip
+// below still shows four cards (Top 10 on a day it has a list); a fifth card
+// there is a layout change for Alex to see first.
+// ⚠️ EVERY card's line is 24 characters at most ("Guess the surname in six" is
+// the measure), the Games grid included. A longer one wraps on a phone and at
+// tablet widths, and the card that wraps is the odd one out: "Seven questions,
+// the same for everyone" was (Alex, 12 Oct 2026), and "Name the line-up from a
+// famous match" was again (Alex, 1 Dec 2026, a taller row on a desktop). A test
+// holds all of them to the length.
 const gamesFor = (top10Live) => [
   { k: 'footle', n: 'Footle', line: 'Guess the surname in six', href: '/football-wordle/', daily: true },
   { k: 'daily', n: 'Daily 7', line: 'Seven questions a day', href: '/daily-football-quiz/', daily: true },
   { k: 'trail', n: 'Transfer Trail', line: 'Whose career is this?', href: '/transfer-trail/', daily: true },
   ...(top10Live ? [{ k: 'top10', n: 'Top 10', line: 'Name all ten on the list', href: TOP10_HREF, daily: true }] : []),
-  { k: 'mystery', n: 'Mystery Player', line: 'Guess who from the clues', href: '/mystery-player/', daily: !top10Live },
-  { k: 'clubquiz', n: 'Club Quiz', line: 'Pick your club, ten on them', href: door('clubquiz') },
-  { k: 'leaguequiz', n: 'League Quiz', line: 'One competition, its history', href: door('leaguequiz') },
-  { k: 'classic', n: 'Classic', line: 'Ten questions, twenty seconds each', href: door('classic') },
-  { k: 'survival', n: 'Survival', line: 'One wrong answer and it ends', href: door('survival') },
-  { k: 'hotstreak', n: 'Hot Streak', line: 'Sixty seconds, as many as you can', href: door('hotstreak') },
-  { k: 'stadiums', n: 'Stadiums', line: 'Name every ground in the league', href: door('stadiums') },
-  { k: 'lineup', n: 'Guess the XI', line: 'Name the line-up from a famous match', href: '/xi/' },
+  { k: 'mystery', n: 'Mystery Player', line: 'Guess who from the clues', href: '/mystery-player/', daily: true },
+  { k: 'clubquiz', n: 'Club Quiz', line: 'Ten on the club you pick', href: door('clubquiz') },
+  { k: 'leaguequiz', n: 'League Quiz', line: 'A competition’s history', href: door('leaguequiz') },
+  { k: 'classic', n: 'Classic', line: 'Ten mixed questions', href: door('classic') },
+  { k: 'survival', n: 'Survival', line: 'One wrong answer ends it', href: door('survival') },
+  { k: 'hotstreak', n: 'Hot Streak', line: 'Answer fast for a minute', href: door('hotstreak') },
+  { k: 'stadiums', n: 'Stadiums', line: 'Name every ground', href: door('stadiums') },
+  { k: 'lineup', n: 'Guess the XI', line: 'Name a famous line-up', href: '/xi/' },
   { k: 'legends', n: 'Legends', line: 'Pre-2000 greats only', href: door('legends') },
-  { k: 'chaos', n: 'Chaos', line: 'Quotes, nicknames and the rest', href: door('chaos') },
-  { k: 'online', n: 'Play a friend', line: 'Live rooms, up to eight of you', href: door('online') },
+  { k: 'chaos', n: 'Chaos', line: 'Quotes and madness', href: door('chaos') },
+  { k: 'online', n: 'Play a friend', line: 'Live rooms, up to eight', href: door('online') },
 ];
 
 // Stroke icons, one style, 20px grid. Never emoji.
@@ -388,7 +390,7 @@ export default function FrontDoor() {
           <h2 id="fd-how-h">How it works</h2>
           <dl className="fd-faq">
             <div><dt>Is it free?</dt><dd>Yes. Every game and every quiz plays in the browser with no account. An account keeps your streaks and rating across devices.</dd></div>
-            <div><dt>What resets each day?</dt><dd>Footle, the Daily 7, Transfer Trail and {top10Live ? 'Top 10' : 'Mystery Player'}. Everyone in the world gets the same ones, at local midnight.</dd></div>
+            <div><dt>What resets each day?</dt><dd>Footle, the Daily 7, Transfer Trail, Mystery Player{top10Live ? ' and Top 10' : ''}. Everyone in the world gets the same ones, at local midnight.</dd></div>
             <div><dt>Where do the questions come from?</dt><dd>Researched against sources and fact-checked, not scraped. Most answers come with the reason they are the answer.</dd></div>
             <div><dt>Can I play with friends?</dt><dd>Yes. Live rooms for up to eight online, or pass one phone around.</dd></div>
           </dl>
