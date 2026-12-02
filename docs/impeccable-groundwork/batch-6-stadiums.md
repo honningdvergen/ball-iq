@@ -14,7 +14,7 @@ The screen sits under the website's header in a browser tab, or under no header 
 | State | Trigger | File:line | What draws it | Capture name |
 |---|---|---|---|---|
 | League picker | open the game | StadiumGame.jsx:106-158 | title "Name the Stadium" (20/900, line 112), sub "Pick a league, name every ground" (12.5, line 113), one button per league with a gradient tint and border in the league's colour (131-136), a 44x44 badge (13/900, 140-142), name (15.5/800, 146), season (12, 147), count `numeric-mono` (13.5/700, 149-150) | `stadiums-picker-<w>` |
-| Picker with progress | a saved run per league | StadiumGame.jsx:118-121, 149-150 | the count reads "7/20"; a finished league reads "✓ 20/20" in green (`done`, line 120); a given-up league reads "20/20" in grey | `stadiums-picker-progress-<w>` |
+| Picker with progress | a saved run per league | StadiumGame.jsx:118-121, 149-150 | the count reads "7/20"; a finished league reads "20/20" in green after a text tick mark (U+2713) (`done`, line 120); a given-up league reads "20/20" in grey | `stadiums-picker-progress-<w>` |
 | Board, nothing named | open a league | StadiumGame.jsx:314-429 | header (20/900, 319; league and season 12.5, 320; counter 16 `numeric-mono` with `aria-live`, 322-323), text input (16/600, radius 13, 334-343), "Hide the clubs" toggle with a Lightbulb icon (13/700, 348-352), "Start over" (12.5, 370-380), "No hints yet" (12, 382), then every club as a row (clubs shown by default, `showClubs = !clubsHidden`, line 190) | `stadiums-board-start-<w>` |
 | Right | the input matches a ground on the keystroke that completes it | StadiumGame.jsx:255-266 | the row turns green and flashes for 900 ms (263); haptic and sound; the input clears; the counter moves | `stadiums-right-<w>` |
 | Wrong | Enter with text that matches nothing | StadiumGame.jsx:268-273, 342 | the input moves 4 px left for 420 ms (`shake`), with a haptic and a sound. No text, no colour change, no announcement | `stadiums-wrong-<w>` (looks the same as the board with text typed) |
@@ -23,10 +23,10 @@ The screen sits under the website's header in a browser tab, or under no header 
 | Hard mode, nothing named | "Hide the clubs" | StadiumGame.jsx:419-429 | a dashed card: "20 grounds to name" (14.5/800, 423) and "Type any Premier League ground, they land here as you get them. Stuck? Show the clubs." (13, 426-427); no rows | `stadiums-hard-empty-<w>` |
 | Hard mode, some named | clubs hidden, three named | StadiumGame.jsx:432 | only the named rows show (`rows.filter`) | `stadiums-hard-some-<w>` |
 | A row | each club | StadiumGame.jsx:433-491 | min height 44 (453), club chip 28x28 at 10.5/800 (459-465), club name `flex: 0 0 34%`, 13.5/700 with an ellipsis (467), ground 14/800 with an ellipsis (470) | every board state |
-| "Show me the answers" | at least one ground named | StadiumGame.jsx:507-512 | a centred link, 13px, `--t3`, underlined | `stadiums-right-<w>` |
-| Given up | "Show me the answers" | StadiumGame.jsx:280-284, 386-407 | a grey card: "The full list, for next time" (19/900, 390-391) and "It stays on the board below…" (13.5, 393-395); "Run it again" only (no Share); every row filled in, all on `--s2` with no border | `stadiums-given-up-<w>` |
-| Finished, no hints | every ground named, no letter spent | StadiumGame.jsx:386-407 | confetti (389), "🏟️ Clean sweep, no hints!" (19/900), "All 20 Premier League grounds." (13.5), solid green "Share result" pill with a green glow (400), "Run it again" (404) | `stadiums-finish-clean-<w>` |
-| Finished with hints | every ground named, letters spent | same | "🏟️ Every ground named!" and "All 20 … grounds · 3 hints." | `stadiums-finish-hints-<w>` |
+| "Show me the answers" | at least one ground named | StadiumGame.jsx:507-512 | a centred link, 13px, `--t3`, underlined, under the last row | no picture of its own: it sits below the fold under twenty rows |
+| Given up | "Show me the answers" | StadiumGame.jsx:280-284, 386-407 | a grey card: "The full list, for next time" (19/900, 390-391) and "It stays on the board below…" (13.5, 393-395); "Run it again" only (no Share); every row filled in, all on `--s2` with the club's colour as the border, the ones you named and the ones revealed alike; the counter reads 20/20 in green | `stadiums-given-up-<w>` |
+| Finished, no hints | every ground named, no letter spent | StadiumGame.jsx:386-407 | confetti (389), "Clean sweep, no hints!" after the stadium emoji (U+1F3DF) (19/900), "All 20 Premier League grounds." (13.5), solid green "Share result" pill with a green glow (400), "Run it again" (404) | `stadiums-finish-clean-<w>` |
+| Finished with hints | every ground named, letters spent | same | "Every ground named!" after the stadium emoji and "All 20 … grounds · 3 hints." | `stadiums-finish-hints-<w>` |
 | Finished, the foot | scrolled to the end | same | the last rows | `stadiums-finish-foot-<w>` |
 | Loading | the screen's chunk not yet arrived | App.jsx:8586 (`React.Suspense` with `ScreenLoading`) | the shared spinner and "Loading Stadiums" | `stadiums-loading-<w>` |
 | Error | the screen throws | App.jsx:8586 (`TabErrorBoundary name="stadiums"`) | not captured: no reliable way to throw without changing the app |
@@ -92,7 +92,7 @@ Recipes:
 - critique-rubric.md: "Keep users informed about what's happening through timely, appropriate feedback." A miss is a 420 ms shake and a sound (section 5).
 - critique-rubric.md: "Meaning conveyed by color alone (red = error, green = success)". A named ground is a green row; after giving up every row is grey.
 - craft-floor.md: "**Contrast:** body and placeholder text ≥4.5:1, large text ≥3:1."
-- craft-floor.md: "Unicode glyphs or emoji standing in for an icon system." The finish titles open with "🏟️"; the done count opens with a text "✓".
+- craft-floor.md: "Unicode glyphs or emoji standing in for an icon system." The finish titles open with the stadium emoji (U+1F3DF); the done count opens with a text tick mark (U+2713).
 - layout.md: "Keep touch targets usable even when their visible marks are small."
 - layout.md: "Do long content, empty states, overlays, sticky elements, safe areas, and small touch targets expose structural failures?"
 - typeset.md: "Preserve browser zoom, user font settings, Dynamic Type, and platform text scaling."
@@ -109,8 +109,8 @@ Recipes:
 
 Facts only. Contrast is computed from the hex values.
 
-1. **A given-up league reads as a full score.** Giving up sets `solved` to every club (StadiumGame.jsx:281). The picker then shows "20/20" (line 150: `{saved.gaveUp ? solvedN : solvedN}`, both branches the same), and the board's counter shows "20/20" too (line 323). Only the missing tick and the grey colour tell it apart. How many grounds the player really named is not kept anywhere on the phone (only the exit event at line 231 carries it).
-2. **After giving up, the board does not show which grounds the player named.** Every row is `--s2` with no border once `gaveUp` is set (445-447), named or revealed.
+1. **A given-up league reads as a full score.** Giving up sets `solved` to every club (StadiumGame.jsx:281). The picker then shows "20/20" (line 150: `{saved.gaveUp ? solvedN : solvedN}`, both branches the same), and the board's counter shows "20/20" too (line 323), in green, the colour of a full set (line 322). On the picker only the missing tick and the grey colour tell it apart; on the board nothing does. How many grounds the player really named is not kept anywhere on the phone (only the exit event at line 231 carries it).
+2. **After giving up, the board does not show which grounds the player named.** Once `gaveUp` is set every row is `--s2` with its club's colour as the border (445-447), named or revealed alike.
 3. **A miss gives no text and no visual mark beyond the shake** (272). Nothing is announced to a screen reader. With sound off and on the web (no haptics), a 4 px move for 420 ms is the only sign that Enter did anything.
 4. **Names are cut at 100%:** the club column is a fixed 34% with an ellipsis (467) and the ground column ends in an ellipsis too (470). Measured cuts in section 3.
 5. **Taps under 44:** "Hint" 29 tall (484-488), "Hide the clubs" 36 (349), "Start over" 35 (374), "Show me the answers" 32 (509), "Share result" and "Run it again" 43 (400, 404).
@@ -125,7 +125,7 @@ Facts only. Contrast is computed from the hex values.
 11. **The same Lightbulb icon means two things.** On "Hide the clubs" it is hard mode, and the code says so: "Hard mode, not a hint" (346-347, 350). On each row it is a letter hint (486).
 12. **Copy:**
     - Em dashes in eight `sg.*` lines: `sg.pick`, `sg.shareGaveUp`, `sg.shareAll`, `sg.copied`, `sg.fullList`, `sg.clean`, `sg.staysBelow`, `sg.typeAny` (en.js:1899-1923).
-    - The emoji "🏟️" in `sg.shareGaveUp`, `sg.shareAll`, `sg.clean` and `sg.every` (en.js:1900, 1901, 1916, 1917). Two of them are on screen, in the finish titles.
+    - The stadium emoji (U+1F3DF) in `sg.shareGaveUp`, `sg.shareAll`, `sg.clean` and `sg.every` (en.js:1900, 1901, 1916, 1917). Two of them are on screen, in the finish titles.
     - Title Case: "Name the Stadium" (en.js:1898).
     - `sg.shareGaveUp` ("I got {n}/{total}") is never shown: the Share button is hidden once given up (399). If it ever were, `n` would be the full count (point 1).
 13. **Every style is inline.** Nothing here uses the kit's classes, so a change to the kit does not reach this screen.
