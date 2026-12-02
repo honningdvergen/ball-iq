@@ -334,6 +334,11 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // only those: "profile: editing the name" (the tick and the cross gain the class "hit44") and the seven
 // "friend: ..." entries (the "More options" button gains it). The old golden, rewritten by that rule,
 // equals the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (contrast and token colours). Thirteen entries were replaced, and only
+// those: six "history: ..." entries whose streak card's --mode-rgb now matches its #FF9B5A
+// (255,155,90, was 255,138,60), two of them also with the repair card on --wrong (was #FF6B6B), and
+// seven "settings: ..." entries whose signed-in email loses its opacity:0.7. The old golden,
+// rewritten by those rules, equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
