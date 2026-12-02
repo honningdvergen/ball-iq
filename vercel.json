@@ -410,7 +410,7 @@
   ],
   "headers": [
     {
-      "source": "/((?!football-wordle/).*)",
+      "source": "/((?!football-wordle).*)",
       "headers": [
         {
           "key": "Strict-Transport-Security",
@@ -439,7 +439,7 @@
       ]
     },
     {
-      "source": "/football-wordle/:path*",
+      "source": "/football-wordle(.*)",
       "headers": [
         {
           "key": "Strict-Transport-Security",
