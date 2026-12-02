@@ -448,7 +448,7 @@ function Season({ shareCard, result, number, picks, shown, played, hard, isPract
   }, [se, number, par, shareCard]);
 
   return (
-    <div className="dr-season">
+    <div className={`dr-season${played ? " is-played" : ""}`}>
       <div className="dr-record">
         <span className="dr-record-n">{w}<i>–</i>{d}<i>–</i>{l}</span>
         <span className="dr-record-l">{t("dr.wdl")}</span>
@@ -456,6 +456,13 @@ function Season({ shareCard, result, number, picks, shown, played, hard, isPract
       <button type="button" className="dr-ticker" onClick={onSkip} aria-label={played ? t("dr.matchesAria") : t("dr.skipAria")}>
         {se.matches.map((m, i) => <i key={i} className={i < shown ? `is-${m.r}` : undefined} />)}
       </button>
+      {/* The strip's key, once the season has played (2 Dec 2026): the record
+          above it is small now, and the squares say which was which. */}
+      {played && (
+        <div className="dr-key" aria-hidden="true">
+          {["w", "d", "l"].map((r) => <span key={r}><i className={`is-${r}`} />{t(`dr.r.${r}`)}</span>)}
+        </div>
+      )}
       {!played && (
         <div className="dr-tick-note" aria-hidden="true">
           {last ? t(last.home ? "dr.mdHome" : "dr.mdAway", { n: shown, r: t(`dr.r.${last.r}`), f: last.f, a: last.a, pos: ord(last.place) }) : t("dr.kickoff")}
@@ -475,7 +482,11 @@ function Season({ shareCard, result, number, picks, shown, played, hard, isPract
           <p className="dr-verdict">{verdict}</p>
           <p className="dr-why">
             {absent.p.on < 0.8
-              ? t(absent.sq.split ? "dr.whyStarted" : "dr.whyPlayed", { name: absent.p.n, n: absent.p.st, season: absent.sq.season })
+              // Starts and games off the bench told apart (2 Dec 2026): "started 13"
+              // beside "35 played" in the list read as a contradiction.
+              ? (absent.sq.split && absent.p.su > 0
+                ? t("dr.whyStartedBench", { name: absent.p.n, n: absent.p.st, su: absent.p.su, season: absent.sq.season })
+                : t(absent.sq.split ? "dr.whyStarted" : "dr.whyPlayed", { name: absent.p.n, n: absent.p.st, rest: 38 - absent.p.st, season: absent.sq.season }))
               : <>{t("dr.whyNobody")} {top.p.g > 0 ? t("dr.top", { name: top.p.n, g: top.p.g, season: top.sq.season }) : ""}</>}
           </p>
 
