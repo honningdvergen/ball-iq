@@ -168,7 +168,34 @@
     "4637 x 3728: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -62,
+     "roll": -16,
+     "eyes": 2,
+     "noseOffset": 0.72,
+     "sharp": 22,
+     "quality": null,
+     "lum": 91,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 39
+    },
+    "face": {
+     "x": 0.3627151846885681,
+     "y": 0.1584365963935852,
+     "w": 0.07783091068267822,
+     "h": 0.09678775072097778,
+     "conf": 0.7890960574150085
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -213,7 +240,11 @@
     "489 x 790: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 3,
@@ -258,9 +289,23 @@
     "456 x 1326: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-02T20:13:08.610Z"
+ "at": "2026-12-02T20:13:08.610Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T21:34:51.837Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
