@@ -71,7 +71,7 @@ export const PrivacyScreen = React.memo(function PrivacyScreen({ onClose }) {
         <div style={{fontSize: 17, fontWeight: 800, letterSpacing: "-0.3px"}}>Privacy Policy</div>
       </div>
       <div style={{maxWidth: 680, margin: "0 auto", padding: "28px 20px 80px", lineHeight: 1.7}}>
-        <div style={{fontSize: 22, fontWeight: 900, color: "var(--accent)", marginBottom: 8}}>⚽ {APP_NAME}</div>
+        <div className="brand-line"><img src="/icon-192.png" alt="" width="28" height="28" />{APP_NAME}</div>
         {/* Sprint #77 SS5: hard-coded revision date. Previously rendered
             `new Date().toLocaleDateString()` which falsely claimed the
             policy was updated every day the user viewed it. Bump this
