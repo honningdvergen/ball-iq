@@ -138,4 +138,26 @@ Each line is one commit. Every commit passed the full unit test run and `eslint 
 - **"gil paja" in lower case** in `src/data/mysteryCareers.json` and `src/data/stitchCareers.json`: data, so it goes through the question-bank process.
 - **Stitch-up's receiver title under Larger Text at 320:** it is the shared `.gh-name`, so it belongs to PR #78.
 - **Dead code:** the "More coming soon" sheet in `ClubQuizScreen.jsx` can never open.
-- **The copy pass (D)** follows as its own commits.
+
+**Copy pass (D).** Words only, English and Spanish in the same commit where the Spanish needed it. The look does not change. Every before and after string is in its commit message.
+- `5c6803a` Toasts lose their emoji and em dashes. "Couldn't start mode" becomes "The questions did not load. Check your connection." (the words the club quiz already uses).
+- `e3e6f16` Hot Streak reads "1 pt", not "1 pts", through the app's existing plural lookup.
+- `678f6db` Sentence case: Sound effects, Privacy policy, Clear my stats, Delete account, Delete forever, Club quizzes, Name the stadium.
+- `9c96088` The same "Privacy policy" and "Delete account" on the sign-in link, the FAQ and the Privacy screen's title.
+- `277e0fd` Sign-in and account: 27 lines lose their em dashes.
+- `937217c` History: the catch-up label reads "Play yesterday's Daily 7", like its neighbours; the shield line loses its dash.
+- `147226c` Stadiums: on-screen lines lose their dashes, the finish titles their emoji. The share text is unchanged.
+- `3e24f52` Club pickers: three lines lose their dashes.
+
+**Copy left out:**
+- **Onboarding's `ob.right` and `ob.wrong`:** a test ties them to `index.html`'s pre-boot shell, so they change together with the shell. HQ's call.
+- **Emoji drawn as pictures, which is icon work:**
+  - the football on the quiz's empty state
+  - 🔒 and ✅ in the reset overlay
+  - ⚽️ in the username sheet
+  - 💔 in History's repair banner
+  - the multiplayer trophy and wave
+  - the install card's ⚽, and the "⚽" before the brand line on three overlays
+- **Share text:** Stadiums' and Ballpark's share lines.
+- **Toasts the notes did not flag:** `ts.storage`, `ts.syncFail`, `ts.games*`, `ts.repaired` and more still carry emoji or em dashes.
+- **The Privacy screen's own body text** still has em dashes. It is a legal page, so its wording is left as it is.
