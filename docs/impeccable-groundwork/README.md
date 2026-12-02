@@ -1,4 +1,4 @@
-# Impeccable groundwork: batches 2 to 4
+# Impeccable groundwork: batches 2 to 5
 
 Groundwork for the Impeccable design reviews, prepared in a cloud session on 2 December 2026. The local design session only has to run the pictures, look, get an independent review and rule.
 
@@ -7,7 +7,9 @@ Nothing here changes the app. Only this folder was added. HQ builds any change l
 ## What is in the folder
 
 - `batch-N-<screen>.md`: one note per screen. Each has five parts: every state the player can see (with file:line, the classes that draw it and what triggers it), how to reach each state in a headless browser, what the capture covers and what it measured, the Impeccable rules that bear on it, and what is already wrong from the code alone (facts with file:line, no redesigns).
-- `capture-batch-2.mjs`, `capture-batch-3.mjs`, `capture-batch-4.mjs`: one capture run per batch. Each loads the states from `lib/batch-N/`.
+- `capture-batch-2.mjs` to `capture-batch-5.mjs`: one capture run per batch. Each loads the states from `lib/batch-N/`.
+- `fixes/README.md`: twelve small fixes found on the way, one commit each, with before-and-after pictures, for HQ to land.
+- `large-text.md`: what iPhone Larger Text does to the app today, what bigger text breaks, and three options.
 - `lib/harness.mjs`: the shared parts. It serves the build, opens WebKit, mocks the network, moves the clock back, seeds localStorage, takes the pictures and measures them.
 - `lib/batch-N/<screen>.mjs`: the states for one screen, with the clicks and seeds that reach them.
 - `out/`: where the pictures and measurements go. It is git-ignored.
@@ -29,8 +31,13 @@ Nothing here changes the app. Only this folder was added. HQ builds any change l
 | 3 | Round results screen | batch-3-results.md | 20 | 40 ok |
 | 4 | First run and onboarding | batch-4-onboarding.md | 9 | 18 ok (plus 4 Chromium pictures) |
 | 4 | Every sign-in step | batch-4-sign-in.md | 27 | 54 ok |
+| 5 | History tab | batch-5-history.md | 17 | 34 ok |
+| 5 | Profile tab and the screens behind its rows | batch-5-profile.md | 27 | 54 ok |
+| 5 | Multiplayer tab, join, lobby, mocked rooms | batch-5-multiplayer.md | 34 | 68 ok |
+| 5 | Pass and play setup | batch-5-pass-and-play.md | 9 | 18 ok |
+| 5 | Settings, Help, Known issues, Privacy | batch-5-settings.md | 31 | 58 ok, 4 skipped |
 
-All three batches are done. The two skipped captures are true or false "time's up", which does not exist: a true or false question has no clock (`QuizEngine.jsx:466`). Each note lists the states it could not capture and why, with a recipe for the Mac.
+All four batches are done. Batch 5 was added on 2 December 2026 at Alex's request. In batch 3 the two skipped captures are true or false "time's up", which does not exist: a true or false question has no clock (`QuizEngine.jsx:466`). In batch 5 the four skipped captures are the Daily reminders row and its blocked form, which only appear in a build with the web push key (`VITE_VAPID_PUBLIC_KEY`). Signed-in states in batches 4 and 5 use a made-up session; nothing reaches a real server. Live online play that needs a second player or realtime is not captured (see the Multiplayer note). Each note lists the states it could not capture and why, with a recipe for the Mac.
 
 ## How to run it on the Mac
 
@@ -95,7 +102,7 @@ These show up in more than one note. Each note has the file:line.
 - **Text not in Inter:** several sign-in buttons, the "?" icon button, "Got it" and the level-up "Let's go" set no font and draw in the browser default.
 - **Contrast under 4.5:** the right-answer tile's white text (3.6 to 4.3; Alex ruled these tiles stay), Trail's green row (4.42), the sign-in terms line (3.08), placeholders (2.62), "tap to skip" (3.68).
 - **Taps under 44:** Footle's "Tell us" link, the typed Submit (43) and suggestion rows (39), several sign-in text links, Hot Streak's "Run it back" (43) and "Back to Home" (37).
-- **Real bugs found on the way**, which are not design calls: Hot Streak never shows its best-score lines (the new best is saved before the finish compares against it), and the "already done" toast runs off the screen at 320.
+- **Real bugs found on the way** are fixed on this branch, one commit each, with pictures: see `fixes/README.md`. What was looked at and left, and why, is listed there too.
 
 ## Noticed in passing, outside these batches
 
