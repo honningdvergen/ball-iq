@@ -194,6 +194,9 @@ export function StitchBuilder({ onBack, onMade, back = null, defaultName = "", n
 export function StitchShare({ made, onAnother, onBack, track }) {
   useT();
   const [state, setState] = useState("");
+  // "Copy link" confirms on itself; "Send it" keeps its own word (found 2 Dec
+  // 2026: the copy used to turn "Send it" into "Link copied").
+  const [linkCopied, setLinkCopied] = useState(false);
   const url = stitchUrl(made.token);
   const text = stitchShareText(made.taunt);
   const send = async () => {
@@ -201,7 +204,7 @@ export function StitchShare({ made, onAnother, onBack, track }) {
     if (r) { setState(r); track?.("stitch-sent", { via: r === "sent" ? "share" : "copy" }); }
   };
   const copy = async () => {
-    try { await navigator.clipboard.writeText(url); setState("copied"); } catch { /* nothing to do */ }
+    try { await navigator.clipboard.writeText(url); setLinkCopied(true); } catch { /* nothing to do */ }
   };
   return (
     <div className="st-screen">
@@ -221,7 +224,7 @@ export function StitchShare({ made, onAnother, onBack, track }) {
           {state === "sent" ? <><Check size={18} strokeWidth={2.6} aria-hidden="true" /> {t("su.sent")}</> : state === "copied" ? <><Check size={18} strokeWidth={2.6} aria-hidden="true" /> {t("su.copied")}</> : <><Share size={18} strokeWidth={2.4} aria-hidden="true" /> {t("su.send")}</>}
         </button>
         <div className="st-links">
-          <button type="button" className="st-link" onClick={copy}><Copy size={14} strokeWidth={2.4} aria-hidden="true" /> {t("su.copy")}</button>
+          <button type="button" className="st-link" onClick={copy}>{linkCopied ? <><Check size={14} strokeWidth={2.6} aria-hidden="true" /> {t("su.copied")}</> : <><Copy size={14} strokeWidth={2.4} aria-hidden="true" /> {t("su.copy")}</>}</button>
           <button type="button" className="st-link" onClick={onAnother}>{t("su.another")}</button>
         </div>
       </div>
