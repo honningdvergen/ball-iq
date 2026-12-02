@@ -203,6 +203,13 @@ check('Pruned pages are noindex, absent from sitemap and hreflang', (fail) => {
     if (robots.some((c) => /\bnoindex\b/i.test(c))) fail(`${rel(file)}: pruned page has a robots noindex, which hides it from Bing too (robots: ${robots.join(' | ')})`);
     if (sitemapPaths.has(path)) fail(`sitemap.xml: lists pruned page ${SITE.base}${path}`);
   }
+  // And the reverse (2 Dec 2026): no built page OUTSIDE the prune may carry a googlebot
+  // noindex, or a slip in noindexHtml would hide kept pages from Google.
+  for (const f of htmlFiles) {
+    const p = '/' + rel(f).replace(/^dist\//, '').replace(/index\.html$/, '');
+    if (PRUNED.has(p)) continue;
+    if (googlebotOf(read(f)).some((c) => /\bnoindex\b/i.test(c))) fail(`${rel(f)}: googlebot noindex on a page that is not in scripts/seo/prune.mjs`);
+  }
   for (const f of htmlFiles) {
     for (const href of hreflangHrefs(read(f))) {
       const path = href && pathOfLoc(href);
