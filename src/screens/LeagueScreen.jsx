@@ -1,20 +1,21 @@
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useReducer, useRef, useState } from "react";
-import { ChevronLeft, ChevronDown, Copy, Check, Crown, TrendingDown, Ghost, Trophy, Users, Share, Plus, ClipboardList, Route, ListOrdered, UserRoundSearch, Minus, UserPlus } from "lucide-react";
+import { ChevronDown, Copy, Check, Trophy, Share, ClipboardList, Route, ListOrdered, UserRoundSearch, UserPlus, X } from "lucide-react";
 import { MODE_ACCENT, MODE_RGB } from "../lib/accents.js";
 import "./league.css";
 import {
   createLeague, joinLeague, leaveLeague, leagueInviteUrl, parseLeagueInviteToken,
-  inviteShareText, h2hShareText, finalShareText, whistleLine, rankText, weekOfLabelEnglish, DAY_LETTERS,
-  LABEL_COPY, labelText, errorText, membersBucket, clearLeagueInvite, h2hLeagueName,
+  inviteShareText, h2hShareText, finalShareText, rankText, weekOfLabelEnglish,
+  LABEL_COPY, errorText, membersBucket, clearLeagueInvite, h2hLeagueName,
   saveLeagueUi, readLeagueUi, announceLeagueOpen, leagueDays,
 } from "../lib/leagues.js";
 import { leagueWeeks } from "../lib/leagueWeeks.js";
-import { leagueCard, playLabel, playText, headerLine } from "../lib/leagueCard.js";
+import { leagueCard, playLabel, playText, headerLine, LEAGUE_MAX, LEAGUE_GAME } from "../lib/leagueCard.js";
 import GameHeader from "../components/GameHeader.jsx";
 import { isProfaneUsername } from "../lib/profanity.js";
 import { useModalA11y } from "../useModalA11y.js";
 import { useKeyboardAwareInput, visibleBottom, keyboardCover } from "../lib/useKeyboardAwareInput.js";
-import { isNativeShell, leaguePoints } from "../lib/leagueResults.js";
+import { isNativeShell, leaguePoints, mysteryScoresOn } from "../lib/leagueResults.js";
+import { dayIndexForDate } from "../lib/date.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { t, useT } from "../i18n/index.js";
 
@@ -27,45 +28,171 @@ import { t, useT } from "../i18n/index.js";
 // Lucide icons only, sentence case, no eyebrows.
 
 // The words are t() since i18n step 7 (the lg.* keys; lib/leagues.js has the
-// rest). How points work: lg.help.<n> and lg.help.<n>.d.
-// How points work, a row a rule, each marked with the game it is about in that
-// game's own colour, as Home draws it (18 Nov 2026: it was four paragraphs of
-// grey text in a box). The last row is no game: a day you skip.
-// One row a game, one mark a row (Alex, 18 Nov 2026, on Footle and Transfer
-// Trail sharing a row with two marks side by side: "looks really bad").
-// Mystery Player is in Today and is not scored, so it has a row that says so
-// (1 Dec 2026), after the four that are. Nothing here scores anything.
-const POINTS_HELP = [
-  { n: 1, mark: "footle" },
-  { n: 5, mark: "trail" },
-  { n: 2, mark: "daily7" },
-  { n: 3, mark: "top10" },
-  { n: 6, mark: "mystery" },
-  { n: 4, mark: null },
+// rest).
+//
+// HOW POINTS WORK AS A SCORING TABLE (2 Dec 2026, part B for build 208; drawn
+// in ball-iq-audit 2026-12-01/league/compose2/rules-table12, Alex: "yeah for
+// sure an imporvmenet", after turning down two-line rows as "really dumb and
+// clumsy... everything with different spacing too"). So EVERY GAME ROW IS ONE
+// LINE AND 56 HIGH: the game's tile, its name, and the range on one right edge,
+// lowest to most ("5 to 10"). No sentence in any row: what needs saying is in
+// the two notes under it. On the "How points work" sheet and, for a league of
+// one, on the page where the table would be. Nothing here scores anything: the
+// figures are leaguePoints' (lib/leagueResults.js, pinned to the SQL).
+//   Transfer Trail's most is the day's (9 on two opening clubs, 8 on three),
+//   never a fixed 9: until the day's trail is known its range is left empty.
+//   Mystery Player scores from Monday 7 Dec 2026 (mysteryScoresOn, the SQL's
+//   start guard); before that its cell says so and the intro says four games.
+// When a name cannot sit beside its range (very large text only) the WHOLE
+// table stacks, the range under the name (data-stack, fitScoring).
+const SCORED = [
+  { key: "footle", lo: leaguePoints("footle", 6, true) },
+  { key: "trail", lo: leaguePoints("trail", 6, true) },
+  { key: "daily7", lo: leaguePoints("daily7", 1, true) },
+  { key: "top10", lo: leaguePoints("top10", 1, true) },
+  { key: "mystery", lo: leaguePoints("mystery", 6, true) },
 ];
-const MARK_ICON = { daily7: ClipboardList, trail: Route, top10: ListOrdered, mystery: UserRoundSearch };
-function PointsMark({ mode }) {
-  const Icon = MARK_ICON[mode];
-  const rgb = MODE_RGB[mode];
-  // Footle's mark is its solid green letter tile, as on Home.
-  if (!Icon) return <span className="lg-mark is-f" aria-hidden="true">F</span>;
-  return (
-    <span className="lg-mark" aria-hidden="true" style={{ background: `rgba(${rgb},0.14)`, boxShadow: `inset 0 0 0 1px rgba(${rgb},0.34)`, color: MODE_ACCENT[mode], WebkitTextFillColor: MODE_ACCENT[mode] }}>
-      <Icon size={15} strokeWidth={2.3} />
-    </span>
-  );
-}
-function PointsRules() {
+const GAME_ICON = { trail: Route, daily7: ClipboardList, top10: ListOrdered, mystery: UserRoundSearch };
+/** Does Mystery Player score today, on this phone's own day (the day its puzzle number is counted on)? */
+const mysteryToday = () => mysteryScoresOn(dayIndexForDate(new Date()));
+// Line breaks in the notes: no line ends on "A", and a sentence's last two words stay together.
+const keepTogether = (s) => s.replace(/\bA (?=\S)/g, "A ").replace(/ (\S+[.!?])(?= |$)/g, " $1");
+
+function ScoringTable({ trailMax, mystery }) {
   useT();
   return (
-    <ul className="lg-help">
-      {POINTS_HELP.map(({ n, mark }) => (
-        <li key={n}>
-          {mark ? <PointsMark mode={mark} /> : <span className="lg-mark is-none" aria-hidden="true"><Minus size={15} strokeWidth={2.3} /></span>}
-          <span className="lg-help-text"><strong>{t(`lg.help.${n}`)}</strong><span>{t(`lg.help.${n}.d`)}</span></span>
-        </li>
-      ))}
-    </ul>
+    <div className="lg-st" role="table" aria-label={t("lg.how")}>
+      <div className="lg-st-h" role="row"><span role="columnheader">{t("lg.colGame")}</span><span role="columnheader">{t("lg.points")}</span></div>
+      {SCORED.map(({ key, lo }) => {
+        const Icon = GAME_ICON[key];
+        const hi = key === "trail" ? trailMax : LEAGUE_MAX[key];
+        return (
+          <div key={key} className="lg-sr" role="row">
+            <span className="lg-si" style={{ "--mr": MODE_RGB[key], "--m": MODE_ACCENT[key] }} aria-hidden="true">{Icon ? <Icon size={16} strokeWidth={2} /> : <span className="lg-sf">F</span>}</span>
+            <span className="lg-sn" role="cell" lang="en">{LEAGUE_GAME[key]}</span>
+            <span className="lg-sw" role="cell">
+              {key === "mystery" && !mystery ? <span className="lg-to">{t("lg.mysteryFrom")}</span>
+                : Number.isInteger(hi) ? <><span className="lg-fig">{lo}</span> <span className="lg-to">{t("lg.to")}</span> <span className="lg-fig">{hi}</span></>
+                : null}
+            </span>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+function RuleNote({ title, text }) {
+  return <div className="lg-rn"><p className="lg-rn-t">{title}</p><p className="lg-rn-x">{keepTogether(text)}</p></div>;
+}
+/** The scoring table, then its two notes. */
+function Scoring({ trailMax, mystery }) {
+  useT();
+  return (
+    <>
+      <ScoringTable trailMax={trailMax} mystery={mystery} />
+      <RuleNote title={t("lg.moreT")} text={t(mystery ? "lg.more" : "lg.more4")} />
+      <RuleNote title={t("lg.missT")} text={t("lg.miss")} />
+    </>
+  );
+}
+
+// How many lines a piece of text runs to, measured.
+const lines = (el) => {
+  const r = document.createRange();
+  r.selectNodeContents(el);
+  return new Set([...r.getClientRects()].filter((q) => q.width > 0).map((q) => Math.round(q.top))).size;
+};
+/** The whole scoring table stacks when any game's name cannot sit beside its range. */
+function fitScoring(root) {
+  root?.querySelectorAll(".lg-st").forEach((st) => {
+    delete st.dataset.stack;
+    if ([...st.querySelectorAll(".lg-sn")].some((nm) => lines(nm) > 1)) st.dataset.stack = "";
+  });
+}
+
+// THE "HOW POINTS WORK" SHEET (part B, 2.2). Its title and a close tile; under
+// them the intro, the scoring table and its notes, and what the league table's
+// columns mean. Only the part under the title scrolls. No fades and no dimmed
+// text: once scrolled, a hairline under the title and a hard clip; while
+// anything is hidden below, a hairline over a 44 strip with a small arrow.
+// WHERE THE CUT LANDS ON OPENING: the sheet is made a little shorter (never
+// taller) so the strip's line lands on a game row's own line, or 12 under the
+// last line of a whole note; if the nearest such place is more than 60 above,
+// in the gap under the nearest whole block of text instead, 8 clear of it.
+function fitRulesSheet(wrap) {
+  const sheet = wrap?.closest(".lg-sheet");
+  const body = wrap?.querySelector(".lg-rs-b");
+  if (!sheet || !body) return;
+  sheet.style.maxHeight = "";
+  fitScoring(body);
+  wrap.setAttribute("data-more", "");
+  setStrip(wrap, body);
+  if (!wrap.hasAttribute("data-more") || body.scrollTop > 1) return;
+  const box = sheet.getBoundingClientRect();
+  const z = box.height / (sheet.offsetHeight || box.height) || 1;
+  const b = body.getBoundingClientRect();
+  const cut = b.bottom;
+  const ok = (y) => y <= cut + 0.5 && y > b.top + 8 * z;
+  const rect = (sel) => [...body.querySelectorAll(sel)].map((e) => e.getBoundingClientRect());
+  const best = (list) => list.filter(ok).sort((p, q) => q - p)[0];
+  let y = best([...rect(".lg-sr").map((q) => q.bottom), ...rect(".lg-rn").map((q) => q.bottom + 12 * z)]);
+  if (y == null || cut - y > 60 * z) {
+    const near = best(rect(".lg-intro, .lg-st-h, .lg-sr, .lg-rn, .lg-rs-k").map((q) => q.bottom + 8 * z));
+    if (near != null && (y == null || near > y)) y = near;
+  }
+  if (y != null && cut - y > 0.5) sheet.style.maxHeight = `${(box.height - (cut - y)) / z}px`;
+  setStrip(wrap, body);
+}
+/** The strip shows while anything would still be hidden without it; the hairline under the title once scrolled. */
+function setStrip(wrap, body) {
+  const strip = wrap.hasAttribute("data-more") ? parseFloat(getComputedStyle(wrap).paddingBottom) || 0 : 0;
+  const left = body.scrollHeight - body.clientHeight - body.scrollTop - strip;
+  wrap.toggleAttribute("data-more", left > 1);
+  wrap.toggleAttribute("data-scrolled", body.scrollTop > 1);
+}
+
+export function RulesSheet({ onClose, trailMax, mystery }) {
+  useT();
+  const wrap = useRef(null);
+  const body = useRef(null);
+  const [scrolls, setScrolls] = useState(false);
+  const fit = useCallback(() => {
+    fitRulesSheet(wrap.current);
+    const b = body.current;
+    if (b) setScrolls(b.scrollHeight > b.clientHeight + 1);
+  }, []);
+  // On opening, once the font is in, when the width changes, and when the day's Trail most arrives.
+  useLayoutEffect(() => { fit(); }, [fit, trailMax, mystery]);
+  useEffect(() => {
+    let live = true;
+    let w = window.innerWidth;
+    const onResize = () => {
+      if (window.innerWidth !== w) { w = window.innerWidth; fit(); }
+      else if (wrap.current && body.current) setStrip(wrap.current, body.current);
+    };
+    window.addEventListener("resize", onResize);
+    document.fonts?.ready?.then(() => { if (live) fit(); });
+    return () => { live = false; window.removeEventListener("resize", onResize); };
+  }, [fit]);
+  const onScroll = () => { if (wrap.current && body.current) setStrip(wrap.current, body.current); };
+  return (
+    <Sheet label={t("lg.how")} onClose={onClose} variant="is-rules" still={scrolls}>
+      <div className="lg-rs-h">
+        <h2 className="lg-rs-t">{t("lg.how")}</h2>
+        <button type="button" className="lg-rs-x" onClick={onClose} aria-label={t("lg.close")}><X size={18} strokeWidth={2.4} aria-hidden="true" /></button>
+      </div>
+      <div className="lg-rs-w" ref={wrap}>
+        <div className="lg-rs-b" ref={body} onScroll={onScroll}>
+          <p className="lg-intro">{keepTogether(t(mystery ? "lg.rIntro" : "lg.rIntro4"))}</p>
+          <Scoring trailMax={trailMax} mystery={mystery} />
+          <p className="lg-rs-k">{t("lg.onTable")}</p>
+          <RuleNote title={t("lg.today")} text={t("lg.todayD")} />
+          <RuleNote title={t("lg.points")} text={t("lg.pointsD")} />
+          <RuleNote title={t("lg.levelT")} text={t("lg.levelD")} />
+        </div>
+        <span className="lg-rs-more" aria-hidden="true"><ChevronDown size={18} strokeWidth={2.4} /></span>
+      </div>
+    </Sheet>
   );
 }
 
@@ -83,14 +210,6 @@ async function shareOrCopy({ text, files }) {
     if (e && (e.name === "AbortError" || /cancel/i.test(e.message || ""))) return null;
   }
   try { await navigator.clipboard.writeText(text); return "copy"; } catch { return null; }
-}
-
-function LabelChip({ label, joint }) {
-  if (label === "crown") return <span className="lg-chip is-crown"><Crown size={12} strokeWidth={2.4} aria-hidden="true" />{joint ? t("lg.joint") : labelText("crown")}</span>;
-  if (label === "bottled") return <span className="lg-chip"><TrendingDown size={12} strokeWidth={2.4} aria-hidden="true" />{labelText("bottled")}</span>;
-  if (label === "ghost") return <span className="lg-chip"><Ghost size={12} strokeWidth={2.4} aria-hidden="true" />{labelText("ghost")}</span>;
-  if (label === "spoon") return <span className="lg-chip">{labelText("spoon")}</span>;
-  return null;
 }
 
 // ── THE TABLE ────────────────────────────────────────────────────────────────
@@ -133,13 +252,7 @@ export default function LeagueScreen({ leagueId, onBack, track, ...rest }) {
   // nothing), the plain sentence and a way to try again.
   if (view === null) {
     const retry = () => { if (retrying) return; setRetrying(true); weeks.current?.load(); };
-    return (
-      <div className="lg-screen lg-pg">
-        <GameHeader wrapName title={t("lg.matesLeague")} onBack={onBack} />
-        <p className="lg-miss">{t("lg.missing")}</p>
-        <div className="lg-pills"><button type="button" className={`lg-pl2${retrying ? " is-busy" : ""}`} onClick={retry} aria-busy={retrying || undefined}>{t(retrying ? "lg.retrying" : "lg.retry")}</button></div>
-      </div>
-    );
+    return <LeagueMissing onBack={onBack} onRetry={retry} retrying={retrying} />;
   }
   return <LeagueTableView data={view.table} leagueId={leagueId} onBack={onBack} track={track} onThisWeek={view.past ? () => weeks.current?.thisWeek() : undefined} {...rest} />;
 }
@@ -177,16 +290,15 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
   }, [meta?.week_start]);
   const url = meta ? leagueInviteUrl(meta.code, meta.name, inviter || meta.my_name) : null;
   const flash = (s) => { setNote(s); setTimeout(() => setNote(""), 2200); };
-  const playable = nextUp.filter((n) => ["footle", "daily7", "trail", "top10"].includes(n.key === "daily" ? "daily7" : n.key));
+  // The games that score today, in Today's order: the four, and Mystery Player from Monday 7 Dec 2026.
+  const mystery = mysteryToday();
+  const playable = nextUp.filter((n) => ["footle", "daily7", "trail", "top10", ...(mystery ? ["mystery"] : [])].includes(n.key === "daily" ? "daily7" : n.key));
 
   const invite = useCallback(async () => {
     if (!url) return;
     const via = await shareOrCopy({ text: inviteShareText(meta.name, url) });
     if (via) { track?.("league-invite-share", { via }); if (via === "copy") flash(t("lg.copied")); }
   }, [url, meta, track]);
-  const copyLink = async () => {
-    try { await navigator.clipboard.writeText(url); flash(t("lg.copied")); track?.("league-invite-share", { via: "copy" }); } catch { flash(url); }
-  };
   const shareFinal = async () => {
     if (busy || !meta) return;
     setBusy(true);
@@ -218,35 +330,17 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
     if (ok) { track?.("league-leave"); onBack?.(); } else flash(t("lg.leaveFail"));
   };
 
-  const final = !!meta.is_final;
-  const joint = rows.filter((r) => r.labels?.includes("crown")).length > 1;
-  const maxDay = Math.max(0, ...rows.flatMap((r) => (r.per_day || []).filter((v) => typeof v === "number")));
   const days = leagueDays(meta.today);
-  const cell = (r, i) => {
-    const day = meta.week_start + i;
-    const v = r.per_day?.[i];
-    if (!final && day > days.last) return { cls: "is-future", t: "" };
-    if (day < (r.joined_day ?? -Infinity)) return { cls: "is-before", t: "" };
-    // A day still open, here or in the league's zone: nothing yet is not a miss.
-    if (v == null && !final && day >= days.open) return { cls: "is-future", t: "" };
-    if (v == null) return { cls: "is-miss", t: "·" };
-    // 9 Nov 2026 (Alex: "not tidy and premium enough", then "still cluttery"):
-    // each day is a thin bar shaded by its score against the best day on the
-    // table, no number printed. The week reads as one streak; the number stays
-    // for screen readers.
-    return { cls: v >= 30 ? "is-big" : "", t: String(v), h: maxDay ? Math.max(0.12, Math.min(1, v / maxDay)) : 0 };
-  };
   const last = data.last_week;
-  // A LEAGUE OF ONE NEEDS A MATE BEFORE IT NEEDS A SCORE (18 Nov 2026). With
-  // only the maker in it the solid button was "Play today's" and the way to
-  // invite was a grey link; 12 of the first 14 leagues never got a second
-  // member. Alone, the solid button is the invite, playing is the quiet one
-  // under it, and the table shows the seats that are waiting.
-  const alone = !final && rows.length === 1;
-  // Alone there is no button to open the rules with, so they are simply there.
+  // A LEAGUE OF ONE NEEDS A MATE BEFORE IT NEEDS A SCORE (18 Nov 2026). 12 of
+  // the first 14 leagues never got a second member. Alone, the solid button is
+  // the invite and playing is the quiet one under it (lib/leagueCard.js), and
+  // how points work is laid out where the table would be (part B, 2 Dec 2026).
+  const alone = rows.length === 1;
+  // Alone, the rules are on the page; with mates they are a sheet behind the
+  // "How points work" pill. Either way they step aside while leaving is asked.
   const helpOpen = alone || help;
   const rulesShown = helpOpen && !confirmLeave;
-  // The leave check and the rules, one each, drawn by whichever page is up.
   const leaveCheck = confirmLeave && (
     <div className="lg-confirm" role="group" aria-label={t("lg.leaveQ")}>
       <span>{t("lg.leaveBody", { name: meta.name })}</span>
@@ -256,115 +350,35 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
       </span>
     </div>
   );
-  const rulesBlock = rulesShown && (
-    <section className="lg-rules">
-      {alone && <h2 className="lg-rules-title">{t("lg.how")}</h2>}
-      <PointsRules />
-    </section>
-  );
 
   // THE PITCH-CARD PAGE (2 Dec 2026, Alex: "Yes, build it"; drawn in
-  // ball-iq-audit 2026-12-01/league/set-dec2) for a league with mates in it.
-  // A league of one keeps the page below, whole, until its own new page is
-  // approved (LEAGUE-BUILD-BRIEF.md 2.3): one boundary, on rows.length > 1
-  // (leagueCard draws nothing for fewer, or without "you").
+  // ball-iq-audit 2026-12-01/league/set-dec2), and since part B (build 208) for
+  // a league of one too (compose2/rules-table12): one page for every league.
   const first = playable[0];
   const playKey = first ? (first.key === "daily" ? "daily7" : first.key) : null;
   const play = playKey ? (playKey === "trail" ? { key: playKey, max: trailMax } : { key: playKey }) : null;
   const card = leagueCard({ rows, meta, canSeeWeek: !!onThisWeek, play });
-  if (card) {
-    return (
-      <LeaguePitchPage
-        meta={meta} rows={rows} card={card} play={play} onPlay={() => first?.onTap?.()} days={days} last={last}
-        onBack={onBack} invite={invite} shareFinal={shareFinal} busy={busy} onThisWeek={onThisWeek} weekLine={weekLine}
-        note={note} isAnon={isAnon} onSave={onSave} leaveCheck={leaveCheck} rulesBlock={rulesBlock} rulesShown={rulesShown}
-        help={help} setHelp={setHelp} confirmLeave={confirmLeave} setConfirmLeave={setConfirmLeave}
-      />
-    );
-  }
-
-  const solid = final
-    ? <button type="button" className="lg-solid" onClick={shareFinal} disabled={busy}><Share size={18} strokeWidth={2.4} aria-hidden="true" /> {t("lg.shareFinal")}</button>
-    : alone
-      ? <button type="button" className="lg-solid" onClick={invite}><Users size={18} strokeWidth={2.4} aria-hidden="true" /> {t("lg.soloInvite")}</button>
-    : playable.length
-      ? <button type="button" className="lg-solid" onClick={() => playable[0].onTap?.()}>{t("lg.playToday")}</button>
-      : <button type="button" className="lg-solid" onClick={invite}><Users size={18} strokeWidth={2.4} aria-hidden="true" /> {t("lg.invite")}</button>;
-
+  // A table without this player in it is never drawn (lib/leagueWeeks.js asks for the player's own).
+  if (!card) return <LeagueMissing onBack={onBack} />;
   return (
-    <div className="lg-screen">
-      <div className="lg-top">
-        <button type="button" className="lg-back" onClick={onBack} aria-label={t("game.back")}><ChevronLeft size={22} strokeWidth={2.4} /></button>
-      </div>
-      <header className="lg-head">
-        <h1 className="lg-title">{meta.name}</h1>
-        <p ref={weekLine} className="lg-sub lg-week" tabIndex={-1}>{whistleLine(meta)}</p>
-      </header>
+    <LeaguePitchPage
+      meta={meta} rows={rows} card={card} play={play} onPlay={() => first?.onTap?.()} days={days} last={last} alone={alone}
+      onBack={onBack} invite={invite} shareFinal={shareFinal} busy={busy} onThisWeek={onThisWeek} weekLine={weekLine}
+      note={note} isAnon={isAnon} onSave={onSave} leaveCheck={leaveCheck} rulesShown={rulesShown} trailMax={trailMax} mystery={mystery}
+      setHelp={setHelp} confirmLeave={confirmLeave} setConfirmLeave={setConfirmLeave}
+    />
+  );
+}
 
-      <div className="lg-table" role="table" aria-label={t(final ? "lg.ariaFinal" : "lg.ariaWeek", { name: meta.name })}>
-        {rows.map((r, idx) => (
-          <div key={idx} className={`lg-row${r.is_me ? " is-me" : ""}`} role="row">
-            <span className={`lg-rank${alone ? "" : r.rank === 1 ? " is-first" : r.rank === 2 ? " is-second" : r.rank === 3 ? " is-third" : ""}`} role="cell">{rankText(r.rank, r.tied)}</span>
-            <div className="lg-mid" role="cell">
-              <div className="lg-name-line">
-                <div className="lg-name">{r.name}{r.is_me ? <span className="lg-you">{t("lg.you")}</span> : null}</div>
-                {final && r.labels?.length > 0 && (
-                  <div className="lg-chips">{r.labels.map((l) => <LabelChip key={l} label={l} joint={joint} />)}</div>
-                )}
-              </div>
-              <div className="lg-cells" aria-label={t("lg.cellsAria")}>
-                {DAY_LETTERS.map((_, i) => { const c = cell(r, i); return <span key={i} className={`lg-cell ${c.cls}${!final && meta.week_start + i === days.mine ? " is-today" : ""}`} style={c.h ? { "--h": c.h.toFixed(2) } : undefined}>{c.t && c.t !== "·" ? <span className="lg-sr">{c.t}</span> : null}</span>; })}
-              </div>
-            </div>
-            <span className={`lg-total${r.rank === 1 && r.points > 0 ? " is-first" : ""}`} role="cell">{r.points}</span>
-          </div>
-        ))}
-        {/* The seats say what they are and take the tap (they were two dashed
-            bars that read as something still loading). */}
-        {alone && [2, 3].map((n) => (
-          <button key={n} type="button" className="lg-row is-seat" onClick={invite} aria-label={`${t("lg.seat")}. ${t("lg.soloInvite")}`}>
-            <span className="lg-seat-plus" aria-hidden="true"><Plus size={15} strokeWidth={2.6} /></span>
-            <span className="lg-mid"><span className="lg-seat-name">{t("lg.seat")}</span></span>
-            <span aria-hidden="true" />
-          </button>
-        ))}
-        {rows.length === 1 && !alone && <p className="lg-alone">{t("lg.alone")}</p>}
-      </div>
-
-      <div className="lg-actions">
-        {solid}
-        {onThisWeek && <button type="button" className="lg-ghost" onClick={onThisWeek}>{t("lg.thisWeek")}</button>}
-        {alone && playable.length > 0 && <button type="button" className="lg-ghost" onClick={() => playable[0].onTap?.()}>{t("lg.playToday")}</button>}
-        {/* Two quiet buttons a thumb can hit (they were three grey words in a
-            row, 32 px tall, with Leave beside the two you actually want). */}
-        {/* Alone, the green button is already the invite and the rules are
-            laid out below: no second row of buttons. */}
-        {!alone && (
-          <div className="lg-tools">
-            <button type="button" className="lg-tool" onClick={copyLink}><Copy size={15} strokeWidth={2.3} aria-hidden="true" />{t("lg.copyLink")}</button>
-            <button type="button" className="lg-tool" onClick={() => { setHelp(confirmLeave ? true : !help); setConfirmLeave(false); }} aria-expanded={rulesShown}>{t("lg.how")}<ChevronDown size={15} strokeWidth={2.3} aria-hidden="true" className={rulesShown ? "is-up" : ""} /></button>
-          </div>
-        )}
-        {note && <p className="lg-note" role="status">{note}</p>}
-        {leaveCheck}
-        {rulesBlock}
-        {/* Last and plain: the one thing here nobody should hit by accident. */}
-        {!confirmLeave && <button type="button" className="lg-link lg-leave" onClick={() => setConfirmLeave(true)}>{t("lg.leave")}</button>}
-      </div>
-
-      <footer className="lg-foot">
-        {/* On last week's own final, "Last week" would be the week before it. */}
-        {last && last.winners?.length > 0 && !onThisWeek && (
-          <p className="lg-sub"><Trophy size={13} strokeWidth={2.4} aria-hidden="true" /> {t(last.winners.length > 1 ? "lg.lastShared" : "lg.lastWon", { names: last.winners.join(t("lg.andJoin")), n: last.points })}</p>
-        )}
-        {isAnon && onSave && (
-          <div className="lg-save">
-            <span className="lg-sub">{t("lg.phoneOnly")}</span>
-            <button type="button" className="lg-pill" onClick={onSave}>{t("lg.save")}</button>
-          </div>
-        )}
-        {isMobileWeb() && <p className="lg-sub lg-quiet">{t("lg.appSoon")}</p>}
-      </footer>
+// Cannot load: no pitch card (a green centre behind an error would celebrate
+// nothing), the plain sentence and, from the screen, a way to try again.
+function LeagueMissing({ onBack, onRetry, retrying = false }) {
+  useT();
+  return (
+    <div className="lg-screen lg-pg">
+      <GameHeader wrapName title={t("lg.matesLeague")} onBack={onBack} />
+      <p className="lg-miss">{t("lg.missing")}</p>
+      {onRetry && <div className="lg-pills"><button type="button" className={`lg-pl2${retrying ? " is-busy" : ""}`} onClick={onRetry} aria-busy={retrying || undefined}>{t(retrying ? "lg.retrying" : "lg.retry")}</button></div>}
     </div>
   );
 }
@@ -387,11 +401,6 @@ const headParts = (parts) => parts.map((p, i) => (typeof p === "string" ? p : (
   <span key={i}>{p.name.split(" ").map((w, j) => <React.Fragment key={j}>{j > 0 ? " " : null}<span className="lg-nw">{w}</span></React.Fragment>)}</span>
 )));
 
-const lines = (el) => {
-  const r = document.createRange();
-  r.selectNodeContents(el);
-  return new Set([...r.getClientRects()].filter((q) => q.width > 0).map((q) => Math.round(q.top))).size;
-};
 
 /** Everything on the page that is decided by measured width. DOM only, so React never redraws over it. */
 function fitPitchPage(root) {
@@ -427,6 +436,7 @@ function fitPitchPage(root) {
       if (lines(head.querySelector(".lg-hd-l")) > 2) head.dataset.short = "";
     }
   }
+  fitScoring(root);
   // The line under the name: the long form only if it fits on one line.
   const hl = root.querySelector(".lg-hl");
   if (hl && hl.querySelector(".lg-hl-s")) {
@@ -476,7 +486,7 @@ function LeagueLoading({ onBack }) {
   );
 }
 
-function LeaguePitchPage({ meta, rows, card, play, onPlay, days, last, onBack, invite, shareFinal, busy, onThisWeek, weekLine, note, isAnon, onSave, leaveCheck, rulesBlock, rulesShown, help, setHelp, confirmLeave, setConfirmLeave }) {
+function LeaguePitchPage({ meta, rows, card, play, onPlay, days, last, alone, onBack, invite, shareFinal, busy, onThisWeek, weekLine, note, isAnon, onSave, leaveCheck, rulesShown, trailMax, mystery, setHelp, confirmLeave, setConfirmLeave }) {
   useT();
   const root = useRef(null);
   usePitchFit(root);
@@ -492,28 +502,39 @@ function LeaguePitchPage({ meta, rows, card, play, onPlay, days, last, onBack, i
   const showToday = !final && tdi >= 0 && tdi <= 6 && days.mine === meta.today;
   const noGames = card.action === "invite";
   // On a final seen before its week is over (early on Sunday), the next one has not started.
-  const early = final && !onThisWeek && Number.isInteger(meta.today) && meta.today <= meta.week_start + 6;
+  const early = !alone && final && !onThisWeek && Number.isInteger(meta.today) && meta.today <= meta.week_start + 6;
   const spoon = final ? rows.filter((r) => r.labels?.includes("spoon")).map((r) => r.name) : [];
   const listNames = (a) => (a.length <= 1 ? a.join("") : t("lg.and", { a: a.slice(0, -1).join(", "), b: a[a.length - 1] }));
 
   const button = (icon, label, onClick, extra = {}) => (
     <button type="button" className="lg-go" onClick={onClick} {...extra}><span className="lg-bl">{icon}{label}</span></button>
   );
+  const quiet = (icon, label, onClick, extra = {}) => (
+    <button type="button" className="lg-qt" onClick={onClick} {...extra}><span className="lg-bl">{icon}{label}</span></button>
+  );
   const action = card.action === "play" ? button(null, playText(play), onPlay, { "aria-label": playLabel(play) })
     : card.action === "share" ? button(<Share size={18} strokeWidth={2.4} aria-hidden="true" />, t("lg.shareFinal"), shareFinal, { disabled: busy })
     : card.action === "week" ? button(null, t("lg.thisWeek"), onThisWeek)
-    : card.action === "invite" ? <div className="lg-pills"><button type="button" className="lg-qt" onClick={invite}><span className="lg-bl"><UserPlus size={16} strokeWidth={2.4} aria-hidden="true" />{t("lg.invite")}</span></button></div>
+    : card.action === "invite" ? <div className="lg-pills">{quiet(<UserPlus size={16} strokeWidth={2.4} aria-hidden="true" />, t("lg.invite"), invite)}</div>
+    // Alone: the invite is the solid button and Play the quiet one under it, 12 apart, both as
+    // wide as the wider and both on the card's centre line; never side by side, never full width.
+    : card.action === "alone" ? (
+      <div className="lg-act2">
+        {button(<UserPlus size={18} strokeWidth={2.4} aria-hidden="true" />, t("lg.soloInvite"), invite)}
+        {card.play ? quiet(null, playText(card.play), onPlay, { "aria-label": playLabel(card.play) }) : null}
+      </div>
+    )
     : null;
+  // The tile on the right is the invite. No games left, the card carries it:
+  // the tile goes and its place stays, so nothing jumps. Alone, the card's
+  // solid button is the invite: no tile and no place kept.
+  const slot = alone ? null
+    : noGames ? <span className="lg-keep" aria-hidden="true" />
+    : <button type="button" className="gh-tile" onClick={invite} aria-label={t("lg.invite")}><UserPlus size={20} strokeWidth={2.2} aria-hidden="true" /></button>;
 
   return (
     <div className="lg-screen lg-pg" ref={root}>
-      <GameHeader
-        wrapName
-        title={<h1 className="lg-h1">{meta.name}</h1>}
-        onBack={onBack}
-        // No games left, the card carries the invite: the tile goes, its place stays, so nothing jumps.
-        slot={noGames ? <span className="lg-keep" aria-hidden="true" /> : <button type="button" className="gh-tile" onClick={invite} aria-label={t("lg.invite")}><UserPlus size={20} strokeWidth={2.2} aria-hidden="true" /></button>}
-      >
+      <GameHeader wrapName title={<h1 className="lg-h1">{meta.name}</h1>} onBack={onBack} slot={slot}>
         <p ref={weekLine} className="lg-hl lg-week" tabIndex={-1}><span className="lg-hl-l">{line.long}</span><span className="lg-hl-s">{line.short}</span></p>
       </GameHeader>
 
@@ -536,25 +557,36 @@ function LeaguePitchPage({ meta, rows, card, play, onPlay, days, last, onBack, i
         {action}
       </div>
 
-      <div className={`lg-tb${showToday ? "" : " no-today"}`} role="table" aria-label={t(final ? "lg.ariaFinal" : "lg.ariaWeek", { name: meta.name })}>
-        <div className="lg-lab" role="row">
-          <span role="columnheader" />
-          <span role="columnheader" />
-          {showToday && <span role="columnheader">{t("lg.today")}</span>}
-          <span role="columnheader">{t(final ? "lg.finalPts" : "lg.points")}</span>
+      {alone ? (
+        // Alone there is no table: how points work is laid out where it would be, and steps aside while leaving is asked.
+        rulesShown && (
+          <section className="lg-rc" aria-labelledby="lg-rc-t">
+            <h2 className="lg-rc-t" id="lg-rc-t">{t("lg.how")}</h2>
+            <p className="lg-intro">{keepTogether(t(mystery ? "lg.rIntro" : "lg.rIntro4"))}</p>
+            <Scoring trailMax={trailMax} mystery={mystery} />
+          </section>
+        )
+      ) : (
+        <div className={`lg-tb${showToday ? "" : " no-today"}`} role="table" aria-label={t(final ? "lg.ariaFinal" : "lg.ariaWeek", { name: meta.name })}>
+          <div className="lg-lab" role="row">
+            <span role="columnheader" />
+            <span role="columnheader" />
+            {showToday && <span role="columnheader">{t("lg.today")}</span>}
+            <span role="columnheader">{t(final ? "lg.finalPts" : "lg.points")}</span>
+          </div>
+          {rows.map((r, idx) => {
+            const v = showToday ? r.per_day?.[tdi] || 0 : 0;
+            return (
+              <div key={idx} className={`lg-r${r.is_me ? " is-me" : ""}`} role="row">
+                <span className="lg-pl" role="cell">{anyPts ? rankText(r.rank, r.tied) : "–"}</span>
+                <span className="lg-nm" role="cell">{r.name}{r.is_me ? <> <span className="lg-yo">{t("lg.youName")}</span></> : null}</span>
+                {showToday && <span className={`lg-td${v > 0 ? "" : " is-z"}`} role="cell">{v > 0 ? `+${v}` : "0"}</span>}
+                <span className={`lg-pt${r.rank === 1 && anyPts && n > 1 ? " is-first" : ""}`} role="cell">{r.points}</span>
+              </div>
+            );
+          })}
         </div>
-        {rows.map((r, idx) => {
-          const v = showToday ? r.per_day?.[tdi] || 0 : 0;
-          return (
-            <div key={idx} className={`lg-r${r.is_me ? " is-me" : ""}`} role="row">
-              <span className="lg-pl" role="cell">{anyPts ? rankText(r.rank, r.tied) : "–"}</span>
-              <span className="lg-nm" role="cell">{r.name}{r.is_me ? <> <span className="lg-yo">{t("lg.youName")}</span></> : null}</span>
-              {showToday && <span className={`lg-td${v > 0 ? "" : " is-z"}`} role="cell">{v > 0 ? `+${v}` : "0"}</span>}
-              <span className={`lg-pt${r.rank === 1 && anyPts && n > 1 ? " is-first" : ""}`} role="cell">{r.points}</span>
-            </div>
-          );
-        })}
-      </div>
+      )}
 
       {(() => {
         const caps = [];
@@ -564,16 +596,18 @@ function LeaguePitchPage({ meta, rows, card, play, onPlay, days, last, onBack, i
         return caps.length ? <div className="lg-caps">{caps.map((c, i) => <p key={i} className="lg-cap">{c}</p>)}</div> : null;
       })()}
 
-      <div className="lg-ft">
-        <div className="lg-pills">
-          {final && card.won && onThisWeek && <button type="button" className="lg-pl2" onClick={onThisWeek}>{t("lg.thisWeek")}</button>}
-          {/* A final where nobody scored has nothing worth sharing (review, 2 Dec 2026). */}
-          {final && !card.won && rows.some((r) => r.points > 0) && <button type="button" className="lg-pl2" onClick={shareFinal} disabled={busy}><Share size={16} strokeWidth={2.4} aria-hidden="true" />{t("lg.shareFinal")}</button>}
-          <button type="button" className="lg-pl2" onClick={() => { setHelp(confirmLeave ? true : !help); setConfirmLeave(false); }} aria-expanded={rulesShown}>{t("lg.how")}</button>
-        </div>
+      <div className={`lg-ft${alone ? " is-solo" : ""}`}>
+        {/* Alone: no pills; the rules are already on the page. */}
+        {!alone && (
+          <div className="lg-pills">
+            {final && card.won && onThisWeek && <button type="button" className="lg-pl2" onClick={onThisWeek}>{t("lg.thisWeek")}</button>}
+            {/* A final where nobody scored has nothing worth sharing (review, 2 Dec 2026). */}
+            {final && !card.won && rows.some((r) => r.points > 0) && <button type="button" className="lg-pl2" onClick={shareFinal} disabled={busy}><Share size={16} strokeWidth={2.4} aria-hidden="true" />{t("lg.shareFinal")}</button>}
+            <button type="button" className="lg-pl2" onClick={() => { setHelp(true); setConfirmLeave(false); }} aria-haspopup="dialog">{t("lg.how")}</button>
+          </div>
+        )}
         {note && <p className="lg-note" role="status">{note}</p>}
         {leaveCheck}
-        {rulesBlock}
         {/* Last and plain: the one thing here nobody should hit by accident. */}
         {!confirmLeave && <button type="button" className="lg-lv" onClick={() => setConfirmLeave(true)}>{t("lg.leave")}</button>}
       </div>
@@ -589,12 +623,14 @@ function LeaguePitchPage({ meta, rows, card, play, onPlay, days, last, onBack, i
           {isMobileWeb() && <p className="lg-cap">{t("lg.appSoon")}</p>}
         </footer>
       ) : null}
+
+      {!alone && rulesShown && <RulesSheet onClose={() => setHelp(false)} trailMax={trailMax} mystery={mystery} />}
     </div>
   );
 }
 
 // ── SHEET FRAME ──────────────────────────────────────────────────────────────
-function Sheet({ label, onClose, full = false, calm = false, children }) {
+function Sheet({ label, onClose, full = false, calm = false, variant = "", still = false, children }) {
   const ref = useRef(null);
   // Focus trap, Escape and the back button, as every other sheet in the app.
   // calm: the sheet opens with the focus on itself (see the create sheet).
@@ -640,7 +676,8 @@ function Sheet({ label, onClose, full = false, calm = false, children }) {
   }, [children, kbInset]);
   const onCloseRef = useRef(onClose);
   onCloseRef.current = onClose;
-  const swipe = !full && !scrolls;
+  // still: the rules sheet scrolls inside itself, so a drag there is a scroll, never a close.
+  const swipe = !full && !scrolls && !still;
   useEffect(() => {
     const el = ref.current;
     if (!el || !swipe) return undefined;
@@ -684,8 +721,8 @@ function Sheet({ label, onClose, full = false, calm = false, children }) {
     };
   }, [swipe]);
   return (
-    <div className={`lg-scrim${full ? " is-full" : ""}`} onClick={onClose} style={kbInset ? { paddingBottom: kbInset } : undefined}>
-      <div ref={ref} tabIndex={-1} role="dialog" aria-modal="true" aria-label={label} className={`lg-sheet${scrolls ? " can-scroll" : ""}`} onClick={(e) => e.stopPropagation()} style={kbInset && !full ? { maxHeight: `calc(92vh - ${kbInset}px)` } : undefined}>
+    <div className={`lg-scrim${full ? " is-full" : ""}${variant ? ` ${variant}` : ""}`} onClick={onClose} style={kbInset ? { paddingBottom: kbInset } : undefined}>
+      <div ref={ref} tabIndex={-1} role="dialog" aria-modal="true" aria-label={label} className={`lg-sheet${scrolls ? " can-scroll" : ""}${variant ? ` ${variant}` : ""}`} onClick={(e) => e.stopPropagation()} style={kbInset && !full ? { maxHeight: `calc(92vh - ${kbInset}px)` } : undefined}>
         {children}
       </div>
     </div>
@@ -832,7 +869,8 @@ export function LeagueJoinSheet({ token, displayName = "", isGuest = false, ensu
       <p className="lg-sub lg-c">{t("lg.invited", { name: invite.inviter || t("su.aMate") })}</p>
       <h2 className="lg-join-name">{invite.name || t("lg.aLeague")}</h2>
       <ul className="lg-facts">
-        <li>{t("lg.f1")}</li>
+        {/* Which games score: four until Sunday 6 Dec 2026, five (Mystery Player too) from Monday 7 Dec. */}
+        <li>{t(mysteryToday() ? "lg.f1b" : "lg.f1")}</li>
         <li>{t("lg.f2")}</li>
         <li>{t("lg.f3")}</li>
       </ul>

@@ -1,58 +1,16 @@
-/* Mates' leagues (phase 1, web). One solid button per surface (.lg-solid);
-   everything else is a hairline, a tint or a link. Sentence case throughout:
-   nothing here transforms text to capitals. */
+/* Mates' leagues (phase 1, web). One solid button per surface (.lg-solid on
+   the sheets, .lg-go on the league page); everything else is a hairline, a
+   tint or a link. Sentence case throughout: nothing here transforms text to
+   capitals. Since part B (build 208) every league, a league of one too, is
+   drawn on the pitch-card page below (.lg-pg). */
 
 .lg-screen{max-width:560px;margin:0 auto;padding:4px 16px calc(32px + env(safe-area-inset-bottom, 0px));display:flex;flex-direction:column;gap:14px;min-height:100%;box-sizing:border-box;}
-.lg-top{display:flex;align-items:center;min-height:44px;}
-.lg-back{width:44px;height:44px;margin-left:-10px;display:inline-flex;align-items:center;justify-content:center;border:0;background:none;color:var(--t1);-webkit-text-fill-color:var(--t1);cursor:pointer;border-radius:12px;-webkit-tap-highlight-color:transparent;}
-.lg-head{display:flex;flex-direction:column;gap:6px;margin-top:-4px;}
-.lg-title{margin:0;font-size:30px;line-height:1.1;font-weight:900;letter-spacing:-0.8px;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow-wrap:anywhere;}
 .lg-sub{margin:0;font-size:13px;line-height:1.4;font-weight:500;color:var(--t2);-webkit-text-fill-color:var(--t2);display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
 /* The week line takes the focus when the week changes (LeagueScreen), to be
    read out; it is not a control, so it draws no ring. */
 .lg-week:focus{outline:none;}
-.lg-quiet{color:var(--t3);-webkit-text-fill-color:var(--t3);}
 .lg-c{justify-content:center;text-align:center;}
 
-/* The table: one hairline card, your row tinted. */
-.lg-table{border:1px solid var(--border);border-radius:20px;overflow:hidden;background:var(--s1);box-shadow:0 1px 0 rgba(255,255,255,0.03) inset;}
-/* 9 Nov 2026, second pass (Alex: "still cluttery"): three things per row,
-   rank, name and total. The week is a thin bar strip under the name, shaded by
-   score, no numbers; labels are quiet words, not pills; no avatars. */
-.lg-row{display:grid;grid-template-columns:28px 1fr auto;column-gap:12px;align-items:center;padding:16px 18px;border-top:1px solid var(--border);position:relative;}
-.lg-row:first-child{border-top:0;}
-.lg-row.is-me{background:rgba(88,204,2,0.06);}
-.lg-row.is-me::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:var(--accent);}
-.lg-rank{font-size:14px;font-weight:800;color:var(--t3);-webkit-text-fill-color:var(--t3);font-variant-numeric:tabular-nums;text-align:center;}
-/* THE TOP THREE WEAR A MEDAL (12 Nov 2026). The table was correct and flat:
-   five grey numerals and five white totals, nothing saying who is winning
-   until the names are read. Gold, silver and bronze discs for the first three
-   and the leader's total in gold; everyone else stays a plain numeral. */
-.lg-rank.is-first,.lg-rank.is-second,.lg-rank.is-third{width:28px;height:28px;border-radius:50%;display:inline-grid;place-items:center;font-size:13px;font-weight:900;}
-.lg-rank.is-first{color:#221a00;-webkit-text-fill-color:#221a00;background:radial-gradient(circle at 32% 28%, #FFE27A 0%, var(--gold) 55%, #C99400 100%);box-shadow:0 0 0 1px rgba(255,214,90,0.35), 0 6px 14px -6px rgba(255,193,7,0.7);}
-.lg-rank.is-second{color:#12161c;-webkit-text-fill-color:#12161c;background:radial-gradient(circle at 32% 28%, #F4F7FB 0%, #C3CCD8 55%, #8E99A8 100%);}
-.lg-rank.is-third{color:#1f1206;-webkit-text-fill-color:#1f1206;background:radial-gradient(circle at 32% 28%, #F0B98A 0%, #C8854E 55%, #8F5A2E 100%);}
-.lg-total.is-first{color:var(--gold);-webkit-text-fill-color:var(--gold);}
-.lg-mid{min-width:0;display:flex;flex-direction:column;gap:9px;}
-.lg-name-line{display:flex;align-items:baseline;gap:10px;min-width:0;}
-.lg-name{font-size:16px;font-weight:800;letter-spacing:-0.2px;color:var(--t1);-webkit-text-fill-color:var(--t1);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:0 1 auto;}
-/* "you" stays for screen readers; the row's accent edge says it to the eye. */
-.lg-you,.lg-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
-.lg-total{font-size:22px;font-weight:900;letter-spacing:-0.5px;text-align:right;color:var(--t1);-webkit-text-fill-color:var(--t1);font-variant-numeric:tabular-nums;}
-.lg-cells{display:grid;grid-template-columns:repeat(7, 1fr);gap:4px;max-width:168px;}
-/* color-mix is iOS 16.2+ / Chrome 111+. On anything older the whole declaration is dropped and a
-   played day drew NOTHING (a row of invisible cells), so the plain green goes first as the fallback. */
-.lg-cell{height:5px;border-radius:3px;position:relative;background:rgba(88,204,2,calc(0.25 + var(--h, 0) * 0.75));background:color-mix(in srgb, var(--accent) calc(25% + var(--h, 0) * 75%), var(--s2));}
-.lg-cell.is-miss{background:rgba(255,255,255,0.07);}
-.lg-cell.is-future,.lg-cell.is-before{background:rgba(255,255,255,0.03);}
-.lg-cell.is-today{box-shadow:0 0 0 1.5px var(--accent);}
-.lg-chips{display:flex;flex-wrap:nowrap;gap:8px;flex-shrink:0;}
-.lg-chip{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;color:var(--t3);-webkit-text-fill-color:var(--t3);}
-.lg-chip.is-crown{color:var(--gold);-webkit-text-fill-color:var(--gold);}
-.lg-alone{margin:0;padding:12px 14px;border-top:1px solid var(--border);font-size:13px;color:var(--t3);-webkit-text-fill-color:var(--t3);}
-
-/* The one solid button, then quiet links. */
-.lg-actions{display:flex;flex-direction:column;gap:12px;}
 .lg-solid{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;padding:12px 18px;border-radius:999px;border:0;background:var(--accent);color:var(--grn-ink);-webkit-text-fill-color:var(--grn-ink);font-family:inherit;font-size:15.5px;font-weight:800;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
 .lg-solid:disabled{opacity:0.65;cursor:default;}
 .lg-solid:active{transform:scale(0.98);}
@@ -70,40 +28,6 @@
 .lg-confirm-links{display:flex;gap:10px;width:100%;}
 .lg-confirm-links .lg-pill{flex:1;min-height:46px;font-size:14.5px;}
 .lg-pill.is-danger{background:transparent;border-color:rgba(255,95,95,0.4);color:var(--red);-webkit-text-fill-color:var(--red);}
-/* The quiet second button under a solid one. */
-.lg-ghost{display:flex;align-items:center;justify-content:center;width:100%;min-height:46px;padding:11px 18px;border-radius:999px;border:1px solid var(--border2);background:transparent;color:var(--t1);-webkit-text-fill-color:var(--t1);font-family:inherit;font-size:15px;font-weight:800;cursor:pointer;-webkit-appearance:none;appearance:none;}
-.lg-ghost:active{transform:scale(0.98);}
-/* The seats a league of one is waiting to fill: each says so and invites. */
-button.lg-row.is-seat{width:100%;border-left:0;border-right:0;border-bottom:0;background:none;font-family:inherit;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;padding-top:13px;padding-bottom:13px;}
-.lg-seat-plus{width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1.5px dashed var(--border2);color:var(--t3);-webkit-text-fill-color:var(--t3);box-sizing:border-box;}
-.lg-seat-name{font-size:15px;font-weight:600;color:var(--t3);-webkit-text-fill-color:var(--t3);}
-.lg-row.is-seat + .lg-row.is-seat{opacity:0.6;}
-/* Each button keeps the width of its words and the row wraps when two do not
-   fit (2 Dec 2026). With flex:1 and min-width:0 they shrank under their
-   unbreakable words, so in Spanish "Copiar enlace de invitación" ran into
-   "Cómo se puntúa" and past the card's left edge at 390 and 320. */
-.lg-tools{display:flex;flex-wrap:wrap;gap:10px;}
-.lg-tool{flex:1 0 auto;min-width:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:8px 10px;border-radius:999px;border:1px solid var(--border2);background:transparent;color:var(--t2);-webkit-text-fill-color:var(--t2);font-family:inherit;font-size:13.5px;font-weight:700;white-space:nowrap;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
-.lg-tool svg{flex-shrink:0;transition:transform .18s ease;}
-.lg-tool svg.is-up{transform:rotate(180deg);}
-.lg-leave{align-self:center;min-height:44px;padding:10px 16px;margin-top:6px;}
-/* The rules as a list, not another box: a hairline between rows, each row
-   marked with its game in the game's own colour. */
-.lg-rules{display:flex;flex-direction:column;gap:4px;margin-top:8px;}
-.lg-rules-title{margin:0 0 2px;font-size:15px;font-weight:800;letter-spacing:-0.1px;color:var(--t1);-webkit-text-fill-color:var(--t1);}
-.lg-help{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;}
-.lg-help > li{display:grid;grid-template-columns:32px 1fr;column-gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--border);}
-.lg-help > li:first-child{border-top:0;}
-.lg-mark{width:32px;height:32px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;box-sizing:border-box;}
-.lg-mark.is-f{background:var(--accent);color:var(--grn-ink);-webkit-text-fill-color:var(--grn-ink);}
-.lg-mark.is-none{background:var(--s2);color:var(--t3);-webkit-text-fill-color:var(--t3);box-shadow:inset 0 0 0 1px var(--border2);}
-.lg-help-text{min-width:0;display:flex;flex-direction:column;gap:1px;}
-.lg-help-text > strong{font-size:14px;font-weight:800;color:var(--t1);-webkit-text-fill-color:var(--t1);}
-.lg-help-text > span{font-size:13px;line-height:1.4;color:var(--t2);-webkit-text-fill-color:var(--t2);}
-
-.lg-foot{display:flex;flex-direction:column;gap:10px;padding-top:4px;border-top:1px solid var(--border);padding-top:14px;}
-/* With nothing to say the foot drew its hairline alone, a stray rule under the links. */
-.lg-foot:empty{display:none;}
 .lg-save{display:flex;align-items:center;justify-content:space-between;gap:12px;}
 .lg-pill{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:7px 14px;border-radius:999px;border:1px solid var(--border2);background:var(--s2);color:var(--t1);-webkit-text-fill-color:var(--t1);font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer;}
 
@@ -169,7 +93,7 @@ button.lg-row.is-seat{width:100%;border-left:0;border-right:0;border-bottom:0;ba
    ball-iq-audit 2026-12-01/league/set-dec2, every value from its drawG.mjs). A league with mates in it:
    the shared header, the pitch card, the table card, quiet lines and pills, "Leave league" last.
    Every rule is under .lg-pg (the page's own .lg-screen), so nothing here reaches another screen.
-   A league of one keeps the page above until its own new page is approved. */
+   Since part B (build 208) a league of one is drawn here too (its rules card is at the end). */
 /* The app's own side gutter is the edge (as on every screen with the shared header): no inset of its own. */
 .lg-screen.lg-pg{gap:0;padding-top:0;padding-left:0;padding-right:0;font-variant-numeric:normal;}
 /* The header: the shared GameHeader (wrapName), the name as the page's one h1, the invite tile on the right. */
@@ -232,8 +156,9 @@ button.lg-row.is-seat{width:100%;border-left:0;border-right:0;border-bottom:0;ba
 .lg-pg .lg-pl2:disabled,.lg-pg .lg-pl2.is-busy{opacity:0.6;cursor:default;}
 .lg-pg .lg-lv{margin-top:2px;min-height:44px;display:flex;align-items:center;padding:0;border:0;background:none;font-family:inherit;font-size:13.5px;line-height:17px;font-weight:600;color:var(--t2);-webkit-text-fill-color:var(--t2);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
 .lg-pg .lg-ft .lg-note{margin-top:12px;align-self:stretch;}
-.lg-pg .lg-ft .lg-confirm,.lg-pg .lg-ft .lg-rules{margin-top:16px;align-self:stretch;}
-.lg-pg .lg-ft .lg-rules + .lg-lv{margin-top:8px;}
+.lg-pg .lg-ft .lg-confirm{margin-top:16px;align-self:stretch;}
+/* A league of one: no pills; "Leave league" straight under the rules card, with the page's 32 under it. */
+.lg-pg .lg-ft.is-solo{margin-top:2px;}
 .lg-pg .lg-foot2{margin-top:16px;display:flex;flex-direction:column;gap:8px;}
 /* Cannot load, and loading: the page's own shapes. */
 .lg-pg .lg-miss{margin:16px 0 0;font-size:16px;line-height:20px;font-weight:500;color:var(--t1);-webkit-text-fill-color:var(--t1);}
@@ -247,3 +172,61 @@ button.lg-row.is-seat{width:100%;border-left:0;border-right:0;border-bottom:0;ba
 .lg-pg .lg-tb-sk{padding-top:32px;}
 .lg-pg .lg-tb-sk .lg-sk{height:16px;margin:14px 16px;}
 @media (prefers-reduced-motion: reduce){.lg-pg .lg-go:active{transform:none;}}
+
+/* PART B (2 Dec 2026, build 208; drawn in ball-iq-audit 2026-12-01/league/compose2/rules-table12, values from
+   drawG.table13.mjs). Alex turned down two-line rows ("everything with different spacing too"): every game row is
+   ONE line and 56 high. */
+/* A league of one: the solid invite, and under it, 12 apart, the quiet Play; both as wide as the wider, centred. */
+.lg-pg .lg-act2{margin-top:16px;display:inline-grid;grid-template-columns:minmax(0,auto);row-gap:12px;justify-items:stretch;max-width:100%;}
+.lg-pg .lg-act2 .lg-go{margin-top:0;}
+/* Where the table would be: how points work in one card, its lines running to the card's edges (--bl). */
+.lg-pg .lg-rc{--bl:16px;margin-top:24px;padding:16px 16px 18px;background:var(--s1);border-radius:20px;display:flex;flex-direction:column;font-variant-numeric:normal;}
+.lg-pg .lg-rc-t{margin:0;font-size:16px;line-height:20px;font-weight:800;letter-spacing:-0.01em;color:var(--t1);-webkit-text-fill-color:var(--t1);}
+.lg-pg .lg-rc .lg-intro{margin-top:8px;}
+.lg-pg .lg-intro{margin:0;font-size:13.5px;line-height:18px;font-weight:500;color:var(--t1);-webkit-text-fill-color:var(--t1);}
+/* The scoring table: a label row 34 high, five game rows 56 high (12, a 32 tile, 12), a hairline edge to edge
+   over and under the labels, between the rows and closing the table. */
+.lg-pg .lg-st{position:relative;margin:8px calc(-1 * var(--bl)) 0;padding-bottom:1px;display:flex;flex-direction:column;}
+.lg-pg .lg-st::after,.lg-pg .lg-st-h::before,.lg-pg .lg-sr::before{content:"";position:absolute;left:0;right:0;height:1px;background:rgba(255,255,255,0.07);}
+.lg-pg .lg-st::after{bottom:0;}
+.lg-pg .lg-st-h::before,.lg-pg .lg-sr::before{top:0;}
+.lg-pg .lg-st-h{position:relative;display:flex;justify-content:space-between;align-items:center;height:34px;padding:0 var(--bl);font-size:11px;line-height:14px;font-weight:700;letter-spacing:0.02em;color:var(--t2);-webkit-text-fill-color:var(--t2);}
+.lg-pg .lg-sr{position:relative;display:grid;grid-template-columns:32px minmax(0,1fr) auto;column-gap:12px;row-gap:2px;align-items:center;padding:12px var(--bl);}
+.lg-pg .lg-si{grid-column:1;grid-row:1;width:32px;height:32px;border-radius:10px;box-sizing:border-box;background:rgba(var(--mr),0.14);box-shadow:inset 0 0 0 1px rgba(var(--mr),0.3);color:var(--m);-webkit-text-fill-color:var(--m);display:grid;place-items:center;}
+.lg-pg .lg-sf{font-size:16px;line-height:1;font-weight:800;}
+.lg-pg .lg-sn{grid-column:2;grid-row:1;min-width:0;font-size:16px;line-height:20px;font-weight:600;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow-wrap:break-word;}
+/* The range on one right edge: no fixed slot for the figures, so "5 to 9" ends where "5 to 10" does. */
+.lg-pg .lg-sw{grid-column:3;grid-row:1;justify-self:end;white-space:nowrap;text-align:right;font-size:13.5px;line-height:20px;font-weight:500;color:var(--t2);-webkit-text-fill-color:var(--t2);}
+/* Tabular figures on the figures only. */
+.lg-pg .lg-fig{font-size:16px;font-weight:700;color:var(--t1);-webkit-text-fill-color:var(--t1);font-variant-numeric:tabular-nums;}
+/* Very large text only: the whole table stacks, the range under the name at its left edge, no "Points" label. */
+.lg-pg .lg-st[data-stack] .lg-sn{grid-column:2 / 4;}
+.lg-pg .lg-st[data-stack] .lg-sw{grid-column:2 / 4;grid-row:2;justify-self:start;text-align:left;}
+.lg-pg .lg-st[data-stack] .lg-st-h span:last-child{display:none;}
+/* The two notes, and the sheet's three: a title, its text 4 under it; 16 apart, 16 from the closing line. */
+.lg-pg .lg-rn{margin-top:16px;}
+.lg-pg .lg-st + .lg-rn{margin-top:15px;}
+.lg-pg .lg-rn-t{margin:0;font-size:13.5px;line-height:18px;font-weight:700;color:var(--t1);-webkit-text-fill-color:var(--t1);}
+.lg-pg .lg-rn-x{margin:4px 0 0;font-size:13.5px;line-height:18px;font-weight:500;color:var(--t2);-webkit-text-fill-color:var(--t2);}
+/* The "How points work" sheet: the table card's colour, top corners 20, its title and a 44 close tile; only the
+   part under them scrolls. */
+.lg-pg .lg-scrim.is-rules{background:rgba(0,0,0,0.62);}
+.lg-pg .lg-sheet.is-rules{--bl:20px;max-height:calc(100vh - 24px - env(safe-area-inset-top, 0px));max-height:calc(100dvh - 24px - env(safe-area-inset-top, 0px));overflow:hidden;background:var(--s1);border-top:0;border-radius:20px 20px 0 0;padding:16px 20px 0;gap:0;}
+.lg-pg .lg-rs-h{flex:none;display:flex;align-items:center;gap:8px;padding-bottom:8px;}
+.lg-pg .lg-rs-t{flex:1;min-width:0;margin:0;font-size:20px;line-height:24px;font-weight:800;letter-spacing:-0.01em;color:var(--t1);-webkit-text-fill-color:var(--t1);}
+.lg-pg .lg-rs-x{flex:none;width:44px;height:44px;padding:0;border:0;border-radius:14px;background:var(--s2);color:var(--t2);-webkit-text-fill-color:var(--t2);display:grid;place-items:center;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
+.lg-pg .lg-rs-w{position:relative;flex:1 1 auto;min-height:0;display:flex;flex-direction:column;margin:0 -20px;}
+.lg-pg .lg-rs-b{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;display:flex;flex-direction:column;padding:8px 20px calc(20px + env(safe-area-inset-bottom, 0px));}
+/* No fades, no dimmed text. Scrolled: a hairline under the title and a hard clip. Anything hidden below: a hairline
+   over a strip 44 high (above the phone's bottom inset) with a small down-arrow pill, 44 by 28, in its middle. */
+.lg-pg .lg-rs-w::before,.lg-pg .lg-rs-w::after{content:"";display:none;position:absolute;z-index:1;left:0;right:0;height:1px;background:rgba(255,255,255,0.07);pointer-events:none;}
+.lg-pg .lg-rs-w::before{top:0;}
+.lg-pg .lg-rs-w[data-scrolled]::before{display:block;}
+.lg-pg .lg-rs-w[data-more]{padding-bottom:calc(44px + env(safe-area-inset-bottom, 0px));}
+.lg-pg .lg-rs-w[data-more]::after{display:block;bottom:calc(43px + env(safe-area-inset-bottom, 0px));}
+.lg-pg .lg-rs-more{display:none;position:absolute;z-index:2;left:50%;bottom:calc(8px + env(safe-area-inset-bottom, 0px));width:44px;height:28px;margin-left:-22px;border-radius:999px;background:var(--s2);color:var(--t1);-webkit-text-fill-color:var(--t1);place-items:center;}
+.lg-pg .lg-rs-w[data-more] .lg-rs-more{display:grid;}
+/* "On the table": a hairline edge to edge 16 under the second note, the label 12 under it, its first note 8 under. */
+.lg-pg .lg-rs-k{position:relative;margin:16px calc(-1 * var(--bl)) 0;padding:12px var(--bl) 0;font-size:11px;line-height:14px;font-weight:700;letter-spacing:0.02em;color:var(--t2);-webkit-text-fill-color:var(--t2);}
+.lg-pg .lg-rs-k::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:rgba(255,255,255,0.07);}
+.lg-pg .lg-rs-k + .lg-rn{margin-top:8px;}
