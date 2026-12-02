@@ -330,6 +330,10 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // INTENDED CHANGE, 2 Dec 2026 (buttons that drew in the browser's font). Seven entries were replaced,
 // and only those: every "friend: ..." entry, whose "More options" button gains font-family:inherit
 // in its style. The old golden, rewritten by that one rule, equals the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (44-point tap areas through .hit44). Eight entries were replaced, and
+// only those: "profile: editing the name" (the tick and the cross gain the class "hit44") and the seven
+// "friend: ..." entries (the "More options" button gains it). The old golden, rewritten by that rule,
+// equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

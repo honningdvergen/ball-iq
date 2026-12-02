@@ -57,7 +57,7 @@ export const PrivacyScreen = React.memo(function PrivacyScreen({ onClose }) {
         <button
           type="button"
           onClick={onClose}
-          aria-label="Close privacy policy"
+          className="hit44" aria-label="Close privacy policy"
           style={{
             width: 36, height: 36, borderRadius: 10,
             background: "var(--s2)", border: "1px solid var(--border2)",

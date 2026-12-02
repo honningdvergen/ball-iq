@@ -67,6 +67,8 @@ html.pf-sub .hdr:not(.sp-top){display:none !important;} /* !important: an instal
 .profile-screen .sp .gp-list > .todays-seven-secondary .t7s-cta.sp-quiet{background:var(--s2);color:var(--t1);-webkit-text-fill-color:var(--t1);}
 /* Decline, beside Accept: a round cross the height of a pill. */
 .profile-screen .sp .gp-list > .todays-seven-secondary .t7s-cta.sp-no{width:36px;padding:0;}
+/* 36 wide to the eye, 44 to the thumb across as well as down (2 Dec 2026). */
+.profile-screen .sp .gp-list button.t7s-cta.sp-no::after{left:-4px;right:-4px;}
 /* Every pill in these cards is a real button where the row is not: 36 to the eye, 44 to the thumb. */
 .profile-screen .sp .gp-list button.t7s-cta{position:relative;font-family:inherit;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
 .profile-screen .sp .gp-list button.t7s-cta::after{content:"";position:absolute;left:0;right:0;top:-4px;bottom:-4px;}
