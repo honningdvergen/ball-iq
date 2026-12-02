@@ -32,7 +32,12 @@
 /* The career, as the Trail draws it: shown clubs bright, the rest held back. */
 .st-career{display:flex;flex-direction:column;gap:8px;}
 .st-club{position:relative;display:flex;align-items:center;gap:11px;border-radius:12px;padding:10px 13px;border:1px solid var(--border);background:var(--s1);transition:opacity .15s;}
-.st-club.is-hidden{opacity:0.42;border-style:dashed;background:transparent;}
+/* Held back by colour, not by fading the whole row: at opacity .42 the club
+   name was 3.73:1, "hidden" 1.97:1 and "loan" 2.89:1. Now the name and tags
+   are --t3 or brighter (4.5:1 and up) and only the crest, a picture, fades. */
+.st-club.is-hidden{border-style:dashed;background:transparent;}
+.st-club.is-hidden .st-crest{opacity:0.42;}
+.st-club.is-hidden .st-club-name{font-weight:600;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 .st-club-n{width:14px;flex-shrink:0;font-size:11px;font-weight:700;color:var(--t3);-webkit-text-fill-color:var(--t3);font-variant-numeric:tabular-nums;}
 .st-crest{width:28px;height:28px;flex-shrink:0;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:800;}
 .st-club-name{flex:1;min-width:0;font-size:15px;font-weight:700;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
