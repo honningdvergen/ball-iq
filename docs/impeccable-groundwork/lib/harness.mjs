@@ -286,8 +286,19 @@ export async function runBatch({ batch, states, outDir }) {
           daysBack: st.daysBack ?? 0,
           atLocal: st.atLocal ?? '12:00',
           seeds: { ...BASE_SEEDS, ...(st.lang ? { biq_lang: st.lang } : {}), ...(st.seeds || {}) },
-          extraInit: st.textScale ? ((s) => { document.addEventListener('DOMContentLoaded', () => { document.documentElement.style.fontSize = `${s * 100}%`; document.documentElement.style.webkitTextSizeAdjust = `${s * 100}%`; }); }) : null,
         });
+        // Large text. The app sets its sizes in px, so a bigger root font size
+        // alone changes nothing; CSS zoom on <html> is the stand-in (it also
+        // narrows the layout, as iOS Larger Text does in effect). It is not
+        // Dynamic Type: confirm on a phone before ruling on it.
+        if (st.textScale) {
+          await context.addInitScript((s) => {
+            document.addEventListener('DOMContentLoaded', () => {
+              document.documentElement.style.fontSize = `${s * 100}%`;
+              document.documentElement.style.zoom = String(s);
+            });
+          }, st.textScale);
+        }
         const page = await context.newPage();
         const errors = [];
         page.on('pageerror', (e) => errors.push(e.message));
