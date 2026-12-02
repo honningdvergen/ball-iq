@@ -48,7 +48,8 @@ describe('the shared game header', () => {
     expect(css).toMatch(/\.gh\{display:flex;align-items:center;gap:12px;padding:8px 0;\}/);
     expect(css).toMatch(/\.gh-tile\{[^}]*width:44px;height:44px;[^}]*border:0;border-radius:14px;background:var\(--s1\);color:var\(--t2\);/);
     expect(css).toMatch(/\.gh-name\{font-size:20px;line-height:24px;font-weight:800;/);
-    expect(css).toMatch(/\.gh-sub\{display:flex;flex-wrap:wrap;align-content:flex-start;[^}]*height:17px;margin-top:3px;font-size:13\.5px;line-height:17px;font-weight:500;[^}]*overflow:hidden;\}/);
+    // 17 at 100%, one line (1lh) at any text size: Larger Text, 2 Dec 2026.
+    expect(css).toMatch(/\.gh-sub\{display:flex;flex-wrap:wrap;align-content:flex-start;[^}]*height:17px;height:1lh;margin-top:3px;font-size:13\.5px;line-height:17px;font-weight:500;[^}]*overflow:hidden;\}/);
     expect(css).toContain('.gh-sub.is-text{align-content:flex-end;}');
   });
   it('a mate\'s score to beat stands 6 under the name, and what is beside the name does not move', () => {

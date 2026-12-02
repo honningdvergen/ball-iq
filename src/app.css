@@ -4116,7 +4116,10 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
    never drawn (Home's .t7s-sub). .is-text packs the row to its last line, so it is the number that
    goes. The 3px over it belong to the line, not to the box round it: a mate's score to beat stands
    in its place with its own room over it (.ch-line, below). */
-.gh-sub{display:flex;flex-wrap:wrap;align-content:flex-start;row-gap:12px;height:17px;margin-top:3px;font-size:13.5px;line-height:17px;font-weight:500;color:var(--t2);-webkit-text-fill-color:var(--t2);font-variant-numeric:tabular-nums;overflow:hidden;}
+/* Larger Text (2 Dec 2026): one line tall in lh, so the line grows with the phone's text size
+   (lib/textZoom.js); at 120% a px height cut the descenders ("Everythinq"). 17px first for a
+   WebKit without lh. Identical at 100%. */
+.gh-sub{display:flex;flex-wrap:wrap;align-content:flex-start;row-gap:12px;height:17px;height:1lh;margin-top:3px;font-size:13.5px;line-height:17px;font-weight:500;color:var(--t2);-webkit-text-fill-color:var(--t2);font-variant-numeric:tabular-nums;overflow:hidden;}
 .gh-sub.is-text{align-content:flex-end;}
 .gh-p{flex:none;max-width:100%;white-space:pre;overflow:hidden;text-overflow:ellipsis;}
 /* A MATE'S SCORE TO BEAT (ChallengeBanner, 20 high): 6 under the name, where 0 had the two lines

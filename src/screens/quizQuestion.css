@@ -55,7 +55,7 @@
 .qq .qq-run{display:inline-flex;align-items:center;gap:4px;}
 .qq .qq-run svg{display:block;flex:none;color:var(--gold);}
 .qq .qq-run b{font-weight:800;color:var(--t1);-webkit-text-fill-color:var(--t1);}
-.qq .qq-last{flex:1 1 0;min-width:0;display:flex;flex-wrap:wrap;align-content:flex-end;row-gap:12px;height:17px;overflow:hidden;}
+.qq .qq-last{flex:1 1 0;min-width:0;display:flex;flex-wrap:wrap;align-content:flex-end;row-gap:12px;height:17px;height:1lh;overflow:hidden;} /* 1lh: Larger Text, as .gh-sub (app.css) */
 .qq .qq-new{font-weight:700;color:var(--gold);-webkit-text-fill-color:var(--gold);}
 /* Survival has no steps: its card is 14 under the header, as drawn. */
 .qq .qq-top ~ .qq-card{margin-top:14px;}
