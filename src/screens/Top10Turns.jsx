@@ -60,6 +60,9 @@ const wait = { say: 340, fly: 470, flyMs: 460, cross: 540, strike: 200, slide: 2
 // schedule bars its days here too. Never fetches: this is not a daily.
 function useTurnsData() {
   const [st, setSt] = useState({ data: null, failed: false });
+  // tries: "Try again" after a failed load bumps it, and the lists load afresh (2 Dec 2026).
+  const [tries, setTries] = useState(0);
+  const retry = useCallback(() => { setSt({ data: null, failed: false }); setTries((n) => n + 1); }, []);
   useEffect(() => {
     let live = true;
     (async () => {
@@ -73,8 +76,8 @@ function useTurnsData() {
       if (live) setSt({ data, failed: false });
     })().catch(() => { if (live) setSt({ data: null, failed: true }); });
     return () => { live = false; };
-  }, []);
-  return st;
+  }, [tries]);
+  return { ...st, retry };
 }
 
 function Head({ sub, onBack }) {
@@ -92,7 +95,7 @@ function Head({ sub, onBack }) {
 
 export default function Top10Turns({ players, onExit }) {
   const t = useT();
-  const { data, failed } = useTurnsData();
+  const { data, failed, retry } = useTurnsData();
   // Read once, when the lists arrive: a game left open past midnight keeps
   // the bank it started with (yesterday's list is barred as well as today's).
   const bank = useMemo(() => (data ? turnsBank(data, new Date()) : []), [data]);
@@ -120,11 +123,13 @@ export default function Top10Turns({ players, onExit }) {
     return (
       <div className="pp pp-page tt">
         <Head onBack={onExit} />
-        <div className="tt-wait" role="status">
+        <div className="tt-wait">
           {failed || empty
             ? <CircleAlert size={32} strokeWidth={1.8} aria-hidden="true" />
             : <Loader size={32} strokeWidth={1.8} aria-hidden="true" />}
-          <p>{t(failed ? "t10t.loadFail" : empty ? "t10t.empty" : "t10t.loading")}</p>
+          <p role="status">{t(failed ? "t10t.loadFail" : empty ? "t10t.empty" : "t10t.loading")}</p>
+          {/* A failed load had no way on but Back (2 Dec 2026). */}
+          {failed && <button type="button" className="pp-again" style={{ marginTop: 0, minHeight: 44 }} onClick={retry}>{t("pf.retry")}</button>}
         </div>
       </div>
     );
