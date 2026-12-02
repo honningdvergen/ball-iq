@@ -36,8 +36,14 @@ Nothing here changes the app. Only this folder was added. HQ builds any change l
 | 5 | Multiplayer tab, join, lobby, mocked rooms | batch-5-multiplayer.md | 34 | 68 ok |
 | 5 | Pass and play setup | batch-5-pass-and-play.md | 9 | 18 ok |
 | 5 | Settings, Help, Known issues, Privacy | batch-5-settings.md | 31 | 58 ok, 4 skipped |
+| 7 | Mates' leagues: page, rules, join, create, Home's card | batch-7-leagues.md | 27 | 54 ok |
+| 7 | Stump a mate (the side that opens the link) | batch-7-stump.md | 12 | 24 ok |
+| 7 | Top 10 in turns | batch-7-top10-turns.md | 15 | 30 ok |
+| 7 | Daily review (and the unreachable Footle review) | batch-7-reviews.md | 10 | 18 ok, 2 skipped |
 
 All four batches are done. Batch 5 was added on 2 December 2026 at Alex's request. In batch 3 the two skipped captures are true or false "time's up", which does not exist: a true or false question has no clock (`QuizEngine.jsx:466`). In batch 5 the four skipped captures are the Daily reminders row and its blocked form, which only appear in a build with the web push key (`VITE_VAPID_PUBLIC_KEY`). Signed-in states in batches 4 and 5 use a made-up session; nothing reaches a real server. Live online play that needs a second player or realtime is not captured (see the Multiplayer note). Each note lists the states it could not capture and why, with a recipe for the Mac.
+
+Batch 7 was added on 2 December 2026, run with `node docs/impeccable-groundwork/capture-batch-7.mjs` on the final build: 128 captures, 126 ok, 0 failed, 2 skipped. The two skipped are the Footle review, which no tap reaches. League tables are made-up fixtures served by routing the league RPCs. The review, Stump and Top 10 in turns captures use questions and lists picked at run time that no current or future daily can hold; none is written in a note. The batch 6 rows are not in this table yet.
 
 ## How to run it on the Mac
 
