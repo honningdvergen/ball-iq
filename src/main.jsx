@@ -296,7 +296,15 @@ const showMarketing = _isBrowser && !_hasHandoff && _path === '/'
 // without a page yet), ?tab=profile|online (account, live rooms), ?club= /
 // ?quiz= / ?join= / ?c= / an OAuth return — and for every installed PWA and
 // native boot, which never see the website and keep the full app home.
-const _barePlay = _isBrowser && !_hasHandoff && /^\/play\/?$/.test(_path) && !_search && !_hash
+// ⚠️ NOT RIGHT AFTER A HEALING RELOAD (2 Dec 2026, groundwork batch 2). A
+// screen opened inside the app keeps the address at bare /play, so when its
+// chunk failed and the heal above reloaded, the player landed on the front
+// door instead of back in the game they were playing. Within a minute of a
+// heal the shell stays.
+const _justHealed = (() => {
+  try { const t = Number(sessionStorage.getItem('biq_chunk_reload')) || 0; return t > 0 && Date.now() - t < 60 * 1000 } catch { return false }
+})()
+const _barePlay = _isBrowser && !_hasHandoff && !_justHealed && /^\/play\/?$/.test(_path) && !_search && !_hash
 if (_barePlay) { try { window.__biqLeaving = true; window.location.replace('/') } catch { /* nothing to fall back to: the branch below renders nothing */ } }
 // A browser visitor who opens /play cold skips the onboarding warm-up ("Quick
 // one — give it a go") and lands on the app under the site header. The
