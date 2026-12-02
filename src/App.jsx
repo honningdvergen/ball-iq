@@ -2115,7 +2115,7 @@ export function InstallBanner() {
   if (!showBanner) return null;
   return (
     <div className="install-banner" role="region" aria-label={t("ib.label")}>
-      <span className="install-banner-icon" aria-hidden="true">⚽</span>
+      <img className="install-banner-icon" src="/icon-192.png" alt="" width="32" height="32" />
       <div className="install-banner-body">
         <div className="install-banner-title">{t("ib.title")}</div>
         <div className="install-banner-desc">
@@ -2296,7 +2296,7 @@ const HelpScreen = React.memo(function HelpScreen({ onClose }) {
         <div style={{fontSize: 17, fontWeight: 800, letterSpacing: "-0.3px"}}>{tl("faq.title")}</div>
       </div>
       <div style={{maxWidth: 680, margin: "0 auto", padding: "28px 20px 80px", lineHeight: 1.7}}>
-        <div style={{fontSize: 22, fontWeight: 900, color: "var(--accent)", marginBottom: 8}}>⚽ {APP_NAME}</div>
+        <div className="brand-line"><img src="/icon-192.png" alt="" width="28" height="28" />{APP_NAME}</div>
         <div style={{fontSize: 13, color: "var(--t2)", marginBottom: 28}}>{tl("faq.sub")}</div>
         {/* Phase 6d Issue 3: reuse privacyH2/privacyP from PrivacyScreen so
             Help and Privacy read as visual siblings (same h2 weight/color,
@@ -2371,7 +2371,7 @@ const KnownIssuesScreen = React.memo(function KnownIssuesScreen({ onClose }) {
         <div style={{fontSize: 17, fontWeight: 800, letterSpacing: "-0.3px"}}>{tl("ki.title")}</div>
       </div>
       <div style={{maxWidth: 680, margin: "0 auto", padding: "28px 20px 80px", lineHeight: 1.7}}>
-        <div style={{fontSize: 22, fontWeight: 900, color: "var(--accent)", marginBottom: 8}}>⚽ {tl("ki.title")}</div>
+        <div className="brand-line"><img src="/icon-192.png" alt="" width="28" height="28" />{tl("ki.title")}</div>
         <div style={{fontSize: 13, color: "var(--t2)", marginBottom: 28}}>
           {tl("ki.sub")}
         </div>
