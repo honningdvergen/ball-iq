@@ -4178,5 +4178,7 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
    An element's own value REPLACES the body's rather than scaling it, so both
    tiers act only under html.tz-on, which lib/textZoom.js sets while the size
    is above 100%, with --tz-title at half the step (110% at 120%). */
-html.tz-on :is(.lt-display,.rc-num,.dr-record-n,.dr-points,.onboard-mark,.biql-wm){-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+/* The tab bar's labels keep their size too, as iOS's own tab bars do with Dynamic Type (a long
+   press shows the large version there); at 120% they had 5 of the bar's 46 left for padding. */
+html.tz-on :is(.lt-display,.rc-num,.dr-record-n,.dr-points,.onboard-mark,.biql-wm,.tab-label){-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 html.tz-on :is(.lt-title,.gh-name,.hg-greet,.page-title,.onboard-title,.online-hub .oh-h1,.online-hub .oh-q,.mq-fin-name,.profile-screen .gp-name,.biql-hero h1){-webkit-text-size-adjust:var(--tz-title,100%);text-size-adjust:var(--tz-title,100%);}
