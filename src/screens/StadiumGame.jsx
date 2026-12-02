@@ -357,7 +357,11 @@ function StadiumBoard({ league, onExit, shareCard }) {
           <div style={{ display: "flex", gap: 8, marginTop: 10, alignItems: "center" }}>
             {/* Hard mode, not a hint. Hiding the clubs is the pure recall run
                 the cold start used to force on everybody; it is now opt-in. */}
-            <button onClick={toggleClubs} aria-pressed={state.clubsHidden}
+            {/* hit44 (app.css): 44 to the thumb, unchanged to the eye, on this
+                screen's six text buttons (round 3, 2 Dec 2026: Hint was 29
+                tall, this one 36, Start over 35, the answers link 32, Share and
+                Run it again 43). */}
+            <button className="hit44" onClick={toggleClubs} aria-pressed={state.clubsHidden}
               style={{ padding: "9px 14px", borderRadius: 11, background: "var(--s2)", border: "1px solid var(--border)", color: "var(--text)", fontFamily: "inherit", fontSize: 13, fontWeight: 700, cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 6 }}>
               <Lightbulb size={13} strokeWidth={2.5} aria-hidden="true" />
               {showClubs ? t("sg.hideClubs") : t("sg.showClubs")}
@@ -375,6 +379,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
                 board has nothing to reset and the control would be noise. */}
             {(solvedSet.size > 0 || hintsUsed > 0) && (
               <button
+                className="hit44"
                 onClick={() => {
                   if (!confirmReset) { setConfirmReset(true); return; }
                   setConfirmReset(false);
@@ -409,11 +414,11 @@ function StadiumBoard({ league, onExit, shareCard }) {
           </div>
           <div style={{ display: "flex", gap: 8, justifyContent: "center", marginTop: 14, flexWrap: "wrap" }}>
             {!state.gaveUp && (
-              <button onClick={share} style={{ padding: "12px 22px", borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)", background: "var(--accent)", border: "none", color: "#0a1a00", fontFamily: "inherit", fontSize: 14, fontWeight: 800, cursor: "pointer" }}>
+              <button className="hit44" onClick={share} style={{ padding: "12px 22px", borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)", background: "var(--accent)", border: "none", color: "#0a1a00", fontFamily: "inherit", fontSize: 14, fontWeight: 800, cursor: "pointer" }}>
                 {t("sg.shareBtn")}
               </button>
             )}
-            <button onClick={resetRun} style={{ padding: "12px 18px", borderRadius: 12, background: "var(--s2)", border: "1px solid var(--border)", color: "var(--text)", fontFamily: "inherit", fontSize: 14, fontWeight: 700, cursor: "pointer" }}>
+            <button className="hit44" onClick={resetRun} style={{ padding: "12px 18px", borderRadius: 12, background: "var(--s2)", border: "1px solid var(--border)", color: "var(--text)", fontFamily: "inherit", fontSize: 14, fontWeight: 700, cursor: "pointer" }}>
               {t("sg.again")}
             </button>
           </div>
@@ -494,7 +499,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
                    "Hint" is also the word this screen already uses — the
                    counter below the input reads "No hints yet" / "3 hints" and
                    is fed by this exact button. */
-                <button onClick={() => revealLetter(c.club)} aria-label={t("sg.hintAria", { club: c.club })}
+                <button className="hit44" onClick={() => revealLetter(c.club)} aria-label={t("sg.hintAria", { club: c.club })}
                   style={{ flexShrink: 0, padding: "6px 10px", borderRadius: 9, background: "transparent", border: "1px solid var(--border)", color: "var(--t2)", fontFamily: "inherit", fontSize: 12, fontWeight: 700, cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 5 }}>
                   <Lightbulb size={11} strokeWidth={2.5} aria-hidden="true" />
                   {t("sg.hint")}
@@ -518,7 +523,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
           bars with nothing to read, which also pushed real content under the
           keyboard. See the note on the empty-board card above. */}
       {!done && solvedSet.size > 0 && (
-        <button onClick={giveUp}
+        <button className="hit44" onClick={giveUp}
           style={{ marginTop: 16, display: "block", marginLeft: "auto", marginRight: "auto", padding: 8, background: "none", border: "none", color: "var(--t3)", fontFamily: "inherit", fontSize: 13, fontWeight: 700, textDecoration: "underline", cursor: "pointer" }}>
           {t("sg.answers")}
         </button>
