@@ -2603,4 +2603,6 @@ export default registerEnglish({
   'lg.levelD': 'Whoever has more perfect 10s is ahead, then whoever has scored on more days. A perfect 10 is a game that gave exactly 10 points. Still level: you share the place.',
   'lg.close': 'Close',
   'lg.f1b': 'Points from Footle, Daily 7, Transfer Trail, Top 10 and Mystery Player.',
+  // Stadiums: a miss, said to a screen reader (round 3, 2 Dec 2026).
+  'sg.missSr': 'Not one of these grounds. Try again.',
 });

@@ -1887,6 +1887,7 @@ export default {
   'sg.hintAria': 'Revelar una letra del estadio de {club}',
   'sg.hint': 'Pista',
   'sg.answers': 'Enséñame las respuestas',
+  'sg.missSr': 'No es ninguno de estos estadios. Prueba otra vez.',
   // Pantallas de carga
   'ld.loading': 'Cargando',
   'ld.signin': 'Cargando el inicio de sesión',
