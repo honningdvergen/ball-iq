@@ -28,3 +28,54 @@ Looked at and left (not clear-cut, or a design call):
 - The red confirm buttons in Settings (white on `--wrong`, 3.36:1), the lobby's "Connecting" screen without a back button, and raw server error text in English: design or copy calls.
 
 Not fixed here (HQ's call, not a one-line bug): on the web, a data chunk that fails to load reloads to bare `/play`, which a browser sends to the front door, so the player never sees a screen's own failure text (`src/main.jsx:204-233` with `:299`). And `index.html` loads the Anton face from Google Fonts on every app start, though no app stylesheet uses it.
+
+## Round 3 (Alex, 2 Dec 2026: "fix all the problems please that you found")
+
+The list below is the triage, written before any fix. Each fix is one commit on top of this branch, with its unit tests green on its own. Pictures go in `fixes/round3/`. "Before" is this branch's head at `edf1230`, with the twelve fixes above.
+
+**A. Behaviour bugs, first:**
+- **Stadiums: giving up shows "20/20".** Every club is marked solved (StadiumGame.jsx:281). The real count is lost.
+- **Quiz pickers: a failed download says "No questions yet for this club"** (App.jsx:5236), though the club has questions.
+- **Top 10 library: Back always goes Home,** even when it was opened from a Top 10's "More lists" (App.jsx:8574 against 8536).
+- **Top 10 library: the failure line says "try again" with nothing to tap.**
+- **History catch-up: tapping a missed Daily 7 shows nothing while its questions load** (App.jsx:7499-7514).
+- **Lobby: no back button while "Connecting to room…"** (OnlineMultiplayer.jsx:948-960).
+- **Quiz screen search: WebKit draws its own clear button beside the app's ✕** (quiz.css:55).
+
+**B. Invisible at 100%:**
+- **44-point tap areas** through `.hit44` or `::after`:
+  - Stadiums: Hint 29, "Hide the clubs" 36, "Start over" 35, "Show me the answers" 32, Share and "Run it again" 43.
+  - The all-clubs picker: "Show all" and "Show fewer" 35, the search clear button 30.
+  - Hot Streak's finish: "Run it back" 43, "Back to Home" 37.
+  - Footle's "Tell us" link.
+  - Profile: the name button 24 to 28, the league row 40.
+  - The lobby: "Change" 34, "Share invite link" 36, "Back to Home" 39.
+  - The finish's "Add friend" 32.
+  - Pass and play: the swatches 40 at 320, the topic tabs 36.
+- **A live announcement for a Stadiums miss,** which today is only a shake, a sound and a vibration.
+- **Hex values that equal a token**, swapped for the token.
+
+**C. Changes the look, each labelled "CHANGES THE 100% LOOK" with pictures at 100%, for Alex:**
+- **Names that wrap instead of ending in "…"**: Stadiums clubs and grounds, the Quiz screen's chosen club.
+- **Older-look screens moved onto the shared kit:**
+  - the all-clubs picker
+  - the Top 10 library's header
+  - the Daily 7 score-only review
+  - the lobby's loading screen
+- **Off-rule colour and glow removed:** club-colour gradients on rows, Stadiums' green glow, and solid greens beyond the one main button (the lobby's name Save, "Add friend", Join while typing).
+- **The red confirm buttons in Settings:** white on `--wrong` is 3.36:1.
+- **The pass-and-play Start bar's 4-point overhang.**
+
+**D. Copy, last and alone, in English and Spanish together:** the flagged em dashes, emoji used as icons in toasts, Title Case, "Couldn't start mode", and "1 pts".
+
+**Skipped, with reasons:**
+- **The Draft pitch names:** HQ is holding them for the design session's Draft ruling.
+- **Typed answers:** Alex says they're not in use.
+- **Ballpark:** a prototype nothing links to, so a fix there helps no player and adds review.
+- **The guest card's labels at 320:** they share sizing with the share image. PR #78 keeps the card's size under Larger Text.
+- **Items that are design rulings, not faults:**
+  - Hot Streak's option D below the fold with a long question.
+  - Raw server error text in English.
+  - The FAQ's old screen names (left for the copy pass if Alex wants them).
+
+**Overlap with PR #78:** both PRs edit the same `.settings-row` line in `src/app.css`: `f7589bd` here and `8ec62a9` there. Round 3 avoids the lines #78 changed (`.gh-sub`, the `.t7s-*` rows, `.hs-day`, `.tab-pill`, `.onboard-title`, `.settings-row`), and any commit that must touch one names it.
