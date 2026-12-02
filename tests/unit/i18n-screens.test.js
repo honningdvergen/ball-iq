@@ -378,6 +378,12 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // those. The rules, exact, each applied to every match: "Catch up — play yesterday&#x27;s Daily 7"
 // becomes "Play yesterday&#x27;s Daily 7", and "miss a day — earn one every 200 XP" becomes "miss a
 // day. Earn one every 200 XP". The old golden rewritten by them equals the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 4: History's wide repair banner draws lucide's HeartCrack, as
+// the phone layout already does, not 💔). Two entries, "history: all done today, yesterday open,
+// streak broke" and "history: streak broke, yesterday all done", and only those. The rule, exact:
+// <span style="font-size:22px" aria-hidden="true">💔</span> becomes lucide's heart-crack svg at 22,
+// stroke 2, stroke var(--wrong), aria-hidden, style flex:none. The old golden rewritten by it equals
+// the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
