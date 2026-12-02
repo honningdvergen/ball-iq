@@ -211,6 +211,7 @@ export default {
   'gc.gotHim_other': '{who} got him with {count} clubs',
   'rw.timedOut': 'timed out',
   'rw.correctTag': 'correct',
+  'quiz.rightWord': 'Correct!',
   'rw.yourPick': 'your pick',
   'rw.typed': 'You typed: {x}',
   'rw.correctIs': 'Correct: {x}',

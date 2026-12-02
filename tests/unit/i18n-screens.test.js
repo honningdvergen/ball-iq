@@ -400,6 +400,11 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // where Y is X for a flag, and for ⭐ 🌍 🛡️ 📜 📊 lucide's trophy, globe, shield, scroll-text
 // and bar-chart svg at 20, stroke 2, as the test renders it. The old golden rewritten by it
 // equals the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 5: a right answer in the review list is announced as
+// right; the tick that marks it is aria-hidden). The rule, exact: in each wr-item whose wr-n
+// holds the lucide check svg, <span class="sr-only">Correct!</span> goes straight after the
+// wr-a div. One entry moves. Nothing shows. The old golden rewritten by it equals the new
+// render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
