@@ -1854,7 +1854,9 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
   flex-shrink:0;box-shadow:0 4px 14px -4px rgba(88,204,2,0.7);}
 @keyframes onboardFbPop{from{opacity:0;transform:scale(0.86)}to{opacity:1;transform:scale(1)}}
 .onboard-step-top{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;}
-.onboard-icon{font-size:88px;line-height:1;filter:drop-shadow(0 6px 16px rgba(0,0,0,0.35));margin-bottom:18px;}
+/* The username sheet's opening mark: a drawn icon in the round well (.mark-well), no longer an 88px
+   ⚽️ with a drop shadow (round 4, 2 Dec 2026). */
+.onboard-icon{margin-bottom:18px;}
 .onboard-title{font-size:26px;font-weight:900;letter-spacing:-0.6px;color:var(--text);margin-bottom:10px;}
 .onboard-body{font-size:15px;color:var(--t2);line-height:1.6;max-width:320px;margin-bottom:24px;}
 .onboard-btn{position:relative;width:100%;max-width:340px;padding:16px;background:var(--accent);border:none;border-radius:999px;box-shadow:var(--btn-shine), var(--btn-glow);font-family:inherit;font-size:16px;font-weight:800;color:var(--grn-ink);cursor:pointer;letter-spacing:0.01em;transition:opacity 120ms ease,filter 120ms ease;-webkit-appearance:none;appearance:none;-webkit-text-fill-color:var(--grn-ink);}
