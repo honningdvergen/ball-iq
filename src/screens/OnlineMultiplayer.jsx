@@ -16,7 +16,7 @@ import { loopEvent } from '../lib/funnel.js';
 import { topicMeta, TopicPickerSheet } from '../components/TopicPickerSheet.jsx';
 import { maybeRequestReview } from '../lib/review.js';
 import { ProfilePic } from '../components/ProfilePic.jsx';
-import { Dices, Flag, Gamepad2, Link2, Pencil, Skull, Target, Zap } from 'lucide-react';
+import { Dices, Flag, Gamepad2, Hand, Handshake, Link2, Medal, Pencil, Skull, Swords, Target, Trophy, Zap } from 'lucide-react';
 // The invite and result share texts are in the sharer's language (i18n step
 // 6), and since step 7 the whole lobby, game and podium (the mp.* keys; each
 // component subscribes with useT and prints through tNow). The questions are
@@ -195,7 +195,7 @@ function OnlineEntry({ onBack, onLobbyEnter, defaultName, defaultAvatar, autoJoi
       </div>
       <div style={{ maxWidth: 360, margin: "0 auto", padding: "0 4px", minHeight: "66vh", display: "flex", flexDirection: "column", justifyContent: "center" }}>
         <div style={{ textAlign: "center", marginBottom: 30 }}>
-          <div style={{ fontSize: 46, lineHeight: 1, marginBottom: 12 }}>⚔️</div>
+          <span className="mark-well is-grn" style={{ marginBottom: 14 }} aria-hidden="true"><Swords size={24} strokeWidth={2.2} /></span>
           <div style={{ fontSize: 21, fontWeight: 800, color: "var(--text)", marginBottom: 6, letterSpacing: "-0.3px" }}>{tNow("mp.entryH")}</div>
           <div style={{ fontSize: 13.5, color: "var(--t2)", lineHeight: 1.5 }}>{tNow("mp.entrySub")}</div>
         </div>
@@ -1807,7 +1807,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
       <div style={{ padding: '12px 4px', maxWidth: 480, margin: '0 auto' }}>
         {/* Headline — winner / your-result framing */}
         <div style={{ textAlign: 'center', padding: '8px 12px 20px' }}>
-          <div className={'mp-go-emoji' + (gamePlayed && isWinner && !survivalDraw ? ' mp-go-winner' : '')} style={{ fontSize: 48, marginBottom: 8 }}>{!gamePlayed ? '\u{1F44B}' : survivalDraw ? '\u{1F91D}' : isWinner ? (survivalLastStanding ? '\u{1F3C5}' : '\u{1F3C6}') : '\u{1F44B}'}</div>
+          <div className={'mp-go-emoji' + (gamePlayed && isWinner && !survivalDraw ? ' mp-go-winner' : '')} style={{ lineHeight: 0, marginBottom: 10 }} aria-hidden="true">{!gamePlayed ? <span className="mark-well"><Hand size={24} strokeWidth={2.2} /></span> : survivalDraw ? <span className="mark-well"><Handshake size={24} strokeWidth={2.2} /></span> : isWinner ? <span className="mark-well is-gold">{survivalLastStanding ? <Medal size={24} strokeWidth={2.2} /> : <Trophy size={24} strokeWidth={2.2} />}</span> : <span className="mark-well"><Hand size={24} strokeWidth={2.2} /></span>}</div>
           <div className="mp-go-headline" style={{ fontSize: 18, fontWeight: 800, color: 'var(--text)', marginBottom: 4 }}>
             {!gamePlayed ? tNow('mp.leftEarly') : survivalDraw ? tNow('mp.draw') : winner ? (isWinner ? (survivalLastStanding ? tNow('mp.youLongest') : tNow('mp.youWon')) : tNow(survivalLastStanding ? 'mp.theyLongest' : 'mp.theyWin', { name: winner.name || tNow('pf.player') })) : tNow('mp.gameOver')}
           </div>
