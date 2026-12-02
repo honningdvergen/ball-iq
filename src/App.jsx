@@ -7514,12 +7514,17 @@ function AppInner() {
 
   const playDailyForDate = useCallback(async (date) => {
     let qs;
+    // The same "Getting your questions" overlay a Home start shows: a cold
+    // question chunk left History's catch-up looking dead (found 2 Dec 2026).
+    setStartingQuiz(true);
     try {
       qs = await getDailyQsForDate(date);
     } catch (e) {
       console.warn('[playDailyForDate]', e?.message || e);
       showToast(tl("ts.loadFail"));
       return;
+    } finally {
+      setStartingQuiz(false);
     }
     if (!qs || qs.length === 0) { showToast(tl("ts.noDay")); return; }
     haptic("soft");
