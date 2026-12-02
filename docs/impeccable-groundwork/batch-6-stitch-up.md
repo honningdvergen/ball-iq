@@ -72,7 +72,7 @@ The app's modules load through Vite's SSR loader in Node, because `lib/stitch.js
 - **Cut-off text:**
   - At 393, none at the default size.
   - At 320, a club name in the builder's career is cut at the default size: 65 wide shown of the 99 it needs (`.st-club-name`, stitch.css:38, `nowrap` with an ellipsis). In Spanish, 54 of 99.
-  - Under large text, a club name is cut at both widths, and at 320 the receiver's header line is cut too (`.gh-name`, 106 wide for 92 shown).
+  - Under large text, a club name is cut at both widths, and at 320 the receiver's header line is cut too (`.gh-name`, in TransferTrail.jsx's header).
   - At 320 the name field's label (`.st-label`) counts as a 16 tall tap, because a label focuses its field.
 - **Off the right edge:** none at the default size. Under large text, the website's app bar tabs run past it (outside this screen).
 - **Spill:** only the website's own header (`.fd-head-app`), on every state. That belongs to the site header, not this screen.
@@ -119,8 +119,8 @@ Facts, with file:line. No redesigns.
 7. **Names and clubs can be cut:**
    - `.st-pick-name` (stitch.css:27) and `.st-club-name` (stitch.css:38) are `nowrap` with an ellipsis.
    - Measured: a club name is cut at 320 at the default size, and at both widths under large text.
-   - The house rule is that names are never cut.
-8. **The error screen behind it uses an emoji as its icon** (⚽, App.jsx:2623) and an em dash in its copy ("The rest of the app is fine — tap to reload just this screen.", en.js:2040). Its sizes are inline 40 / 17 / 13.5 (App.jsx:2623-2627). It is shared by every lazy screen, not only this one.
+   - The house rule is "Names are never cut. A long one takes two balanced lines." (draft.css:207).
+8. **The error screen behind it uses an emoji as its icon** (a football, App.jsx:2623) and an em dash in its copy (`ap.snagSub`, en.js:2040). Its sizes are inline 40 / 17 / 13.5 (App.jsx:2623-2627). It is shared by every lazy screen, not only this one.
 9. **An inline margin on the career count** (StitchUp.jsx:125, `style={{ marginTop: 10 }}`): the only inline spacing on the builder.
 10. **The share URL is printed in full and selectable** (`.st-url`, stitch.css:71), the token included. That is the intended design ("the link, ready to send"), and it is long at 393: it wraps with `overflow-wrap:anywhere`.
 11. **Two greens on the won finish:** the head-to-head is tinted green (stitch.css:79) and sits directly above the solid green button (StitchUp.jsx:283). The tint is not solid, so it fits the one-solid rule, but they are two greens a thumb apart.
