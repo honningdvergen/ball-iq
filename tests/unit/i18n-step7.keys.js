@@ -5,7 +5,7 @@
 // printed for that count; ord.n is never printed in English (ordinalText).
 export const STEP7_EN = {
   // Round 3 fixes (2 Dec 2026): new words, not a replaced literal.
-  'ts.clubLoadFail': 'The questions did not load. Check your connection and tap the club again.',
+  'ts.clubLoadFail': 'The questions did not load. Check your connection.',
   'share.footleStreak_one': '🔥 {n}-day Footle streak',
   'share.footleStreak_other': '🔥 {n}-day Footle streak',
   'ord.n': '{n}',
