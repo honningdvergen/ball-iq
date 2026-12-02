@@ -64,7 +64,10 @@
 
 /* The one solid button, kept in view at the bottom (the setup's Start with
    four or more names would fall below the fold otherwise). */
-.pp-bar { position: sticky; bottom: 0; z-index: 5; margin: auto -20px 0; padding: 22px 20px max(16px, env(safe-area-inset-bottom, 0px)); background: linear-gradient(180deg, rgba(11,12,16,0), var(--bg) 28%); }
+/* Inside the page's own column (2 Dec 2026): it reached 20 past each side, but the web's gutter at
+   phone width is 16, so it hung 4 off each edge of the screen (401 wide at 393). Everything that
+   scrolls under it sits in the column, so the column's width is all the fade has to cover. */
+.pp-bar { position: sticky; bottom: 0; z-index: 5; margin: auto 0 0; padding: 22px 0 max(16px, env(safe-area-inset-bottom, 0px)); background: linear-gradient(180deg, rgba(11,12,16,0), var(--bg) 28%); }
 .pp-page > .pp-bar { margin-top: auto; }
 .pp-spacer { height: 18px; flex: none; }
 .pp-go { width: 100%; min-height: 56px; padding: 0 20px; border: 0; border-radius: 999px; background: var(--accent); color: var(--grn-ink); -webkit-text-fill-color: var(--grn-ink); display: flex; align-items: center; justify-content: center; gap: 8px; font: 800 17px/1 var(--font); cursor: pointer; }
