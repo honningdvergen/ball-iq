@@ -599,5 +599,124 @@
   },
   "added": 0,
   "at": "2026-12-03T19:12:51.408Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 81,
+  "removed": {
+   "already in his lists": 68,
+   "under 400 px, or very wide": 2,
+   "also in another person's category": 6,
+   "a scene, by its text": 1,
+   "description: another player's last name": 2,
+   "face: soft or blurred face": 1
+  },
+  "measured": 2,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "2019-06-11 Fußball, Männer, Länderspiel, Deutschland-Estland StP 2070 LR10 by Stepro.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2019-06-11_Fu%C3%9Fball,_M%C3%A4nner,_L%C3%A4nderspiel,_Deutschland-Estland_StP_2070_LR10_by_Stepro.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2070_LR10_by_Stepro.jpg/500px-2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2070_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 500,
+     "original": false
+    },
+    "original": {
+     "w": 3162,
+     "h": 3162,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2070_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Steffen Prößdorf",
+    "date": "2019-06-11",
+    "object": "2019-06-11 Fußball, Männer, Länderspiel, Deutschland-Estland StP 2070 LR10 by Stepro",
+    "desc": "UEFA Euro 2020 qualifier Germany-Estonia",
+    "cats": [
+     "Matthias Ginter",
+     "UEFA Euro 2020 qualifier Germany-Estonia"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Matthias Ginter"
+     ]
+    ],
+    "photoKey": "20190611fussballmannerlanderspieldeutschlandestlandstp2070lr10bystepro",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Matthias Ginter\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2019, after he was 15",
+     "3162 x 3162: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 19,
+      "roll": -3,
+      "eyes": 2,
+      "noseOffset": 0.186,
+      "sharp": 1647,
+      "quality": null,
+      "lum": 126,
+      "faceShare": 0.42,
+      "pitch": -3,
+      "faces": 1,
+      "facePx": 153
+     },
+     "face": {
+      "x": 0.41495710611343384,
+      "y": 0.22684307396411896,
+      "w": 0.3051450252532959,
+      "h": 0.30514949560165405,
+      "conf": 0.8020844459533691
+     },
+     "crop": {
+      "x": 0.154,
+      "y": 0,
+      "s": 0.7265,
+      "side": 2297,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 72,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-03T19:22:15.490Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 18,
+   "pitch": 10,
+   "sharp": 1000,
+   "faceOrigPx": 600,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:25:45.425Z"
  }
 }

@@ -2576,5 +2576,46 @@
   },
   "added": 0,
   "at": "2026-12-03T19:11:29.406Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 100,
+  "removed": {
+   "already in his lists": 56,
+   "also in another person's category": 33,
+   "under 400 px, or very wide": 3,
+   "a scene, by its text": 2,
+   "face: soft or blurred face": 1,
+   "face: profile: not facing the camera": 2,
+   "face: no face": 2,
+   "face: more than one face": 1
+  },
+  "measured": 6,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:21:23.906Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 18,
+   "pitch": 10,
+   "sharp": 1000,
+   "faceOrigPx": 600,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "face: profile: not facing the camera": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:25:43.791Z"
  }
 }

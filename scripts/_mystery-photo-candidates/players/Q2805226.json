@@ -52,5 +52,21 @@
   },
   "added": 0,
   "at": "2026-12-03T19:11:13.403Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 39,
+  "removed": {
+   "also in another person's category": 28,
+   "face: profile: not facing the camera": 9,
+   "face: no face": 1,
+   "face: low face confidence": 1
+  },
+  "measured": 11,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:20:58.074Z",
+  "sharpFloor": 600
  }
 }
