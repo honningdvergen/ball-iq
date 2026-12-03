@@ -343,6 +343,9 @@ const { formatAsOf } = await import('../../src/lib/top10.js');
 // "quiz: true or false", and only it. The rule, exact, inside each of its two tiles: class="qq-o" becomes
 // class="qq-o is-tf"; the well's letter (A, B) goes, leaving <span class="qq-w"></span>; TRUE becomes True
 // and FALSE becomes False. The old golden rewritten by it equals the new render byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (Top 10's failure screen offers Try again; design errors pass). One entry,
+// "top10: could not load", and only it: the new render equals the old with exactly one
+// <button type="button" class="t10-ghost t10lib-retry" style="margin-top:16px">Try again</button> added.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-games.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 const html2 = (node) => renderToStaticMarkup(React.createElement(React.Fragment, null, node));
