@@ -16,6 +16,7 @@ import { loopEvent } from '../lib/funnel.js';
 import { topicMeta, TopicPickerSheet } from '../components/TopicPickerSheet.jsx';
 import { maybeRequestReview } from '../lib/review.js';
 import { ProfilePic } from '../components/ProfilePic.jsx';
+import { FitName } from '../components/FitName.jsx';
 import { ordinalText } from '../i18n/names.js';
 import { Crown, Dices, DoorOpen, Equal, Flag, Gamepad2, Link2, Medal, Pencil, Skull, Swords, Target, Trophy, Zap } from 'lucide-react';
 // The invite and result share texts are in the sharer's language (i18n step
@@ -29,6 +30,10 @@ const enOrdinal = (n) => { const v = n % 100; return `${n}${v >= 11 && v <= 13 ?
 import { t as tNow, useT, getLang } from '../i18n/index.js';
 import { rich } from '../i18n/rich.jsx';
 import BackArrow from "../components/BackArrow.jsx";
+
+// A play-again name too long for its row tries 13 on one line before it takes
+// two lines of 11 (FitName): "Kristoffer Haugland-Johansen" is never cut.
+const AGAIN_NAME_STEP = [13];
 
 // ── Online multiplayer (Stage 1) — extracted from App.jsx and lazy-loaded so
 // this ~1,700-line subtree stays out of the first-paint bundle. The logic is
@@ -2028,23 +2033,32 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
               The board is the point: you can see who is coming back before you
               commit. Previously this was a single Rematch button that moved you
               to a new empty room and left the others behind a notification. */}
-          <div style={{ marginBottom: 12, padding: '12px 12px 10px', borderRadius: 14, background: 'var(--s1)', border: '1px solid var(--border)' }}>
-            <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', marginBottom: 8 }}>
-              <div style={{ fontSize: 13, fontWeight: 800, color: 'var(--t1)', letterSpacing: '-0.2px' }}>{tNow('lp.again')}</div>
-              <div style={{ fontSize: 12, fontWeight: 700, color: readyCount >= 2 ? 'var(--accent)' : 'var(--t3)', fontVariantNumeric: 'tabular-nums' }}>
+          {/* Drawn as the rest of this screen (round 7, 3 Dec 2026). It was its own
+              small card: 20px faces, 13px names and the state in grey words, and
+              read as a different game under the results (Alex). It now copies the
+              block right above it, "Good game, keep playing them" (AddFriendRow):
+              the same label, the same gap and the same row (s2, 26 face, 14.5
+              name), and the state is a pill: green when ready, grey while waiting.
+              A long name steps down rather than ending in "..." (FitName). */}
+          <div style={{ marginTop: 14, marginBottom: 12 }}>
+            <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 12, marginBottom: 8 }}>
+              <div style={{ fontSize: 11.5, fontWeight: 700, letterSpacing: '.06em', textTransform: 'uppercase', color: 'var(--t3)' }}>{tNow('lp.again')}</div>
+              <div style={{ fontSize: 11.5, fontWeight: 700, color: readyCount >= 2 ? 'var(--grn-soft)' : 'var(--t3)', fontVariantNumeric: 'tabular-nums' }}>
                 {tNow('mp.readyCount', { n: readyCount, total: totalHere })}
               </div>
             </div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 4, marginBottom: 10 }}>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 7, marginBottom: 10 }}>
               {(players || []).map(p => (
-                <div key={p.user_id} style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13 }}>
-                  <span style={{ width: 20, height: 20, flexShrink: 0 }}><ProfilePic value={p.avatar} url={photos[p.user_id]} name={p.name} /></span>
-                  <span style={{ flex: 1, minWidth: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', color: p.ready ? 'var(--t1)' : 'var(--t3)', fontWeight: p.ready ? 700 : 600 }}>
-                    {p.name}{p.user_id === myPlayer?.user_id ? ` ${tNow('mp.you')}` : ''}
-                  </span>
+                <div key={p.user_id} className="mp-again-row" style={{ background: 'var(--s2)', border: `1px solid ${p.ready ? 'rgba(88,204,2,0.32)' : 'var(--border)'}` }}>
+                  <span style={{ width: 26, height: 26, flexShrink: 0 }}><ProfilePic value={p.avatar} url={photos[p.user_id]} name={p.name} /></span>
+                  <FitName className="mp-again-name" steps={AGAIN_NAME_STEP}>
+                    {p.name}{p.user_id === myPlayer?.user_id && (
+                      <span style={{ fontSize: 11, color: 'var(--t2)', fontWeight: 500, marginLeft: 6 }}>{tNow('mp.you')}</span>
+                    )}
+                  </FitName>
                   {/* Glyph as well as colour — the same rule the quiz options
                       follow, so this reads for red-green colour blindness. */}
-                  <span style={{ fontSize: 12, fontWeight: 800, color: p.ready ? 'var(--accent)' : 'var(--t3)' }}>
+                  <span style={{ flexShrink: 0, padding: '4px 10px', borderRadius: 999, fontSize: 11, fontWeight: 800, background: p.ready ? 'rgba(88,204,2,0.16)' : 'var(--s3)', color: p.ready ? 'var(--grn-soft)' : 'var(--t2)' }}>
                     {p.ready ? tNow('mp.isReady') : tNow('mp.isWaiting')}
                   </span>
                 </div>
