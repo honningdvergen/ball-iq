@@ -2612,4 +2612,7 @@ export default registerEnglish({
   'su.goneSub': 'The footballer in this stitch-up has left Ball IQ\'s list, so it can\'t be played. Ask your mate for another, or make one of your own.',
   // The quiz's verdict panel, a typed answer missed (2 Dec 2026, screens/QuizEngine.jsx).
   'quiz.theAnswer': 'The answer: {answer}',
+  // True or false on the phone's tiles, in sentence case (3 Dec 2026; quiz.true and quiz.false stay for the review).
+  'quiz.trueWord': 'True',
+  'quiz.falseWord': 'False',
 });

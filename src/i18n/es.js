@@ -2480,4 +2480,7 @@ export default {
   'rc.answer': 'La respuesta',
   // El panel del veredicto del quiz, una respuesta escrita fallada (2 Dec 2026). Not yet read by a native reviewer.
   'quiz.theAnswer': 'La respuesta: {answer}',
+  // Verdadero o falso en las fichas del móvil (3 Dec 2026). Not yet read by a native reviewer.
+  'quiz.trueWord': 'Verdadero',
+  'quiz.falseWord': 'Falso',
 };
