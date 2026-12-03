@@ -1,9 +1,9 @@
-import React, { useState, useEffect, useLayoutEffect, useRef, useCallback, useMemo } from "react";
+import React, { useState, useEffect, useLayoutEffect, useRef, useCallback, useMemo, useSyncExternalStore } from "react";
 const RECAL_KEY = "biq_card_recal_2026_09_10";
 import { createPortal } from "react-dom";
 import { useAuth } from "../useAuth.jsx";
 import { supabase } from "../supabase.js";
-import { useModalA11y } from "../useModalA11y.js";
+import { useModalA11y, anyModalOpen } from "../useModalA11y.js";
 import { APP_NAME, LEVELS, getLevelInfo, computeBadges, MIN_RATED_ANSWERS } from '../lib/scoring.js';
 import { isProfaneUsername } from "../lib/profanity.js";
 import { listBlockMaskIds, blockUser, unblockUser, submitReport, REPORT_REASONS } from "../lib/userReports.js";
@@ -205,6 +205,24 @@ function MatePageName({ name, color }) {
 // screen, not their emoji; the league flags stay (2 Dec 2026). ballIqCard.js keeps
 // the emoji for the share card.
 const FACE_ICONS = { RECORDS: BarChart3, LEGENDS: ScrollText, CLUBS: Shield, UCL: Trophy, NATIONS: Globe };
+
+// The wide window: 1024 and up, and not an installed app (app.css draws an
+// installed app as the phone at every width, in its display-mode: standalone
+// block). A signed-in player's Profile is laid out in two columns there, which
+// takes markup of its own (signedPhone), so the screen asks. No window (a
+// test's render, the server) is a phone, so that markup is as it was.
+const WIDE_MQ = ["(min-width: 1024px)", "(display-mode: standalone)"];
+function wideNow() {
+  try { return window.matchMedia(WIDE_MQ[0]).matches && !window.matchMedia(WIDE_MQ[1]).matches; } catch { return false; }
+}
+function onWideChange(cb) {
+  let lists = [];
+  try { lists = WIDE_MQ.map((q) => window.matchMedia(q)); } catch { return () => {}; }
+  // Safari before 14 has addListener only.
+  lists.forEach((l) => (l.addEventListener ? l.addEventListener("change", cb) : l.addListener?.(cb)));
+  return () => lists.forEach((l) => (l.removeEventListener ? l.removeEventListener("change", cb) : l.removeListener?.(cb)));
+}
+const useWide = () => useSyncExternalStore(onWideChange, wideNow, () => false);
 export { ProfilePic };
 
 // The one row a player who is not signed in gets under their card: today's
@@ -1844,12 +1862,14 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
   // the one that is open.
   //
   // ⚠️ ONLY THAT STATE. A player who is not signed in keeps the screen built
-  // for them (guestView, above), and a wide window keeps its two columns: the
-  // phone column (.profile-mobile-identity) is hidden there, and the column
-  // under it carries .pd-wide-only for a signed-in player, which app.css shows
-  // exactly where it shows .pd-left. Declared last among this screen's
-  // useState calls, so the golden render's positions (0 to 9) have not moved.
+  // for them (guestView, above). From 1024 up the same column is drawn in two
+  // (signedPhone, `wide`), and the screen opens in the right one. Declared last
+  // among this screen's useState calls, so the golden render's positions (0 to
+  // 9) have not moved.
   const [sub, setSub] = useState(null); // null | "ladder" | "badges" | "mates"
+  // From 1024 up the page is in two columns and a screen behind a row opens in
+  // the right one, beside the card (round 8). Not a useState: see the line above.
+  const wide = useWide();
   const fr = useFriends({ userId: (user && !isGuest) ? user.id : null, onToast });
   // A mate's rating is a sum over their whole record: worked out when the
   // list changes, not on every render of this screen.
@@ -1864,7 +1884,9 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
   const subScroll = useRef(0);
   const activeTabRef = useRef(isActiveTab);
   activeTabRef.current = isActiveTab;
-  const openSub = useCallback((name) => { try { subScroll.current = window.scrollY || 0; } catch { /* no window */ } setSub(name); }, []);
+  const subFrom = useRef(null);
+  const subHeadRef = useRef(null);
+  const openSub = useCallback((name) => { try { subScroll.current = window.scrollY || 0; subFrom.current = document.activeElement; } catch { /* no window */ } setSub(name); }, []);
   const closeSub = useCallback(() => setSub(null), []);
   // A player who is not signed in has the ladder and the badge wall behind
   // their Next up and Badges rows too (3 Dec 2026, the guest page on the
@@ -1874,7 +1896,36 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
   // screen before anything else happens: the same hook every sheet uses, so
   // App.jsx's back handler (closeTopModal) finds it with no code of its own.
   // The focus goes to the screen itself, not to its first control.
-  useModalA11y({ isOpen: subOpen, onClose: closeSub, ref: subRef, focusContainer: true });
+  // On a phone only. In the wide window the screen is a panel beside the card,
+  // not a sheet over it: the card stays live, so Tab is not held inside the
+  // panel and a sheet opened from the card (the league picker, the photo crop)
+  // keeps its own Escape. The effect after this one is the panel's.
+  useModalA11y({ isOpen: subOpen && !wide, onClose: closeSub, ref: subRef, focusContainer: true });
+  // THE PANEL (wide window). Opening it puts the focus on its heading; Escape
+  // closes it, as its back arrow does, unless a sheet is open or the key was
+  // pressed in the name field (which Escape cancels); closing it puts the
+  // focus back on what opened it. The page under the right column stays drawn
+  // while the panel shows (hidden), so that is the same button, and the card's
+  // rows on the left never leave.
+  useEffect(() => {
+    if (!subOpen || !wide) return undefined;
+    const from = subFrom.current;
+    try { subHeadRef.current?.focus({ preventScroll: true }); } catch { /* old engine */ }
+    const onKey = (e) => {
+      if (e.key !== "Escape" || anyModalOpen()) return;
+      if (e.target && e.target.classList && e.target.classList.contains("profile-name-input")) return;
+      e.preventDefault();
+      closeSub();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      const now = document.activeElement;
+      if (from && from.isConnected && typeof from.focus === "function" && (!now || now === document.body)) {
+        try { from.focus({ preventScroll: true }); } catch { /* old engine */ }
+      }
+    };
+  }, [subOpen, wide, closeSub]);
   // Another tab is tapped while one is open (or the player signs out with the
   // mates screen open): the Profile is its first page again on return.
   useEffect(() => { if ((!isActiveTab || (guestView && sub === "mates")) && sub) setSub(null); }, [isActiveTab, guestView, sub]);
@@ -2007,11 +2058,20 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
   // The back arrow of a screen behind a row: a tile where the bell and the
   // gear stand on the page before, in a strip with the shared strip's own
   // measures (it carries its classes), so nothing jumps on the way in or out.
-  const backRow = (
+  // In the wide window that strip is not drawn (app.css hides .hdr from 1024
+  // up), and the screen is a panel in the right column: its first row is the
+  // back arrow and the panel's name, where the page's MATES stands, and the
+  // focus goes to that name when it opens.
+  const backRow = (title) => (wide ? (
+    <div className="sp-wtop">
+      <button type="button" className="sp-back" onClick={closeSub} aria-label={t("game.back")}><ArrowLeft size={20} strokeWidth={2.2} aria-hidden="true" /></button>
+      <h2 className="sp-wtitle" ref={subHeadRef} tabIndex={-1}>{title}</h2>
+    </div>
+  ) : (
     <div className="hdr hdr-guest sp-top">
       <button type="button" className="icon-btn hdr-ic" onClick={closeSub} aria-label={t("game.back")}><ArrowLeft size={22} strokeWidth={2.2} aria-hidden="true" /></button>
     </div>
-  );
+  ));
 
   // The ladder (drawing 4): the rank held, the XP and a bar to the next rank
   // on a card in the gold card's style, then every rank from LEVELS. The page
@@ -2020,9 +2080,9 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
     const l = ladder(xp);
     return (
       <div className="sp sp-sub" ref={subRef} tabIndex={-1} role="region" aria-label={t("pf.journey")}>
-        {backRow}
+        {backRow(t("pf.journey"))}
         <section className="gp-card sp-jy">
-          <div className="gp-eye">{t("pf.journey")}</div>
+          {wide ? null : <div className="gp-eye">{t("pf.journey")}</div>}
           <div className="gp-name">{levelName(l.level.name)}</div>
           <div className="gp-sub">{num(xp)} XP</div>
           <div className="sp-bar" aria-hidden="true"><i style={{ width: `${l.pct}%` }} /></div>
@@ -2051,8 +2111,8 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
     const SelIcon = sel ? sel[1] : null;
     return (
       <div className="sp sp-sub" ref={subRef} tabIndex={-1} role="region" aria-label={t("sp.badges")}>
-        {backRow}
-        <div className="home-section-title">{t("sp.badges")}<span aria-hidden="true"> · </span>{t("sp.nOfM", { n: held.n, m: held.m })}</div>
+        {backRow(<>{t("sp.badges")}<span aria-hidden="true"> · </span>{t("sp.nOfM", { n: held.n, m: held.m })}</>)}
+        {wide ? null : <div className="home-section-title">{t("sp.badges")}<span aria-hidden="true"> · </span>{t("sp.nOfM", { n: held.n, m: held.m })}</div>}
         <div className="sp-wall">
           {[...PHONE_BADGES].sort((a, b) => (earned.has(a[0]) === earned.has(b[0]) ? 0 : earned.has(a[0]) ? -1 : 1)).map(([id, Icon]) => {
             const name = t(`bd.${id}`);
@@ -2086,15 +2146,15 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
 
   const matesScreen = () => (
     <div className="sp sp-sub" ref={subRef} tabIndex={-1} role="region" aria-label={t("sp.addMate")}>
-      {backRow}
+      {backRow(t("sp.mates"))}
       <MatesManage fr={fr} userId={user?.id} onChallenge={onChallenge} onOpenFriend={onOpenFriend} onShareProfile={onShareProfile} />
     </div>
   );
 
   const signedPhone = (cardEl, card, rated, v) => {
-    if (sub === "ladder") return ladderScreen();
-    if (sub === "badges") return badgeScreen();
-    if (sub === "mates") return matesScreen();
+    if (!wide && sub === "ladder") return ladderScreen();
+    if (!wide && sub === "badges") return badgeScreen();
+    if (!wide && sub === "mates") return matesScreen();
     // MATES. The player's own row among their mates, best rating first
     // (lib/profileNext.js has the order and why it is the rating). No place is
     // printed until the list has loaded once. The last row is always the
@@ -2123,16 +2183,14 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
     // The area's own colour, lifted until it reads on the card: the Premier
     // League's purple and the Champions League's blue are too dark as they are.
     const weakInk = weak ? inkOn(weak.color) : null;
-    return (
-      <div className="sp">
-        {cardEl}
-        {(stats?.totalAnswered || 0) >= MIN_RATED_ANSWERS && !recalSeen && (
+    const recalEl = (stats?.totalAnswered || 0) >= MIN_RATED_ANSWERS && !recalSeen && (
           <div className="pd-recal" role="status">
             <span>{rich(t("pf.recal"), { d: recalDate() })}</span>
             <button type="button" className="pd-recal-x" aria-label={t("pf.dismiss")} onClick={dismissRecal}><X size={14} strokeWidth={2.6} aria-hidden="true" /></button>
           </div>
-        )}
-
+        );
+    const matesEl = (
+      <>
         <div className="home-section-title">{t("sp.mates")}</div>
         <section className="gp-list sp-mates">
           {table.map((r) => {
@@ -2157,7 +2215,10 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
             <button type="button" className="t7s-cta sp-invite" onClick={onShareProfile}>{t("home.mp.invite")}</button>
           </div>
         </section>
-
+      </>
+    );
+    const nextEl = (
+      <>
         <div className="home-section-title">{t("dd.nextUp")}</div>
         <section className="gp-list">
           <KitRow Icon={Award} ink="#FFC107" rgb="255,193,7" title={levelName(nr.name)}
@@ -2171,6 +2232,10 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
               ariaLabel={onPlayLeague ? t("pf.playQuiz", { c: compName(weak) }) : undefined} />
           )}
         </section>
+      </>
+    );
+    const badgesEl = (
+      <>
         <section className="gp-list sp-gap">
           <KitRow Icon={Medal} ink="var(--t2)" rgb="155,160,184" title={t("sp.badges")} sub={t("sp.nOfM", { n: held.n, m: held.m })}
             onTap={() => { setSelectedBadgeId(null); openSub("badges"); }} />
@@ -2184,6 +2249,34 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
             {t(ratingStore() === "play" ? "st.rateGp" : "st.rateAs")}
           </button>
         )}
+      </>
+    );
+    if (!wide) return <div className="sp">{cardEl}{recalEl}{matesEl}{nextEl}{badgesEl}</div>;
+    // THE WIDE WINDOW: the same pieces in two columns, the card on the left and
+    // MATES on the right. NEXT UP and the Badges row go where the two columns
+    // end most nearly level, so neither runs on with empty space under the other
+    // (round 8; Alex dislikes space with nothing in it). Each is moved whole and
+    // keeps the phone's order. Heights measured in WebKit at 1024 and 1280 (they
+    // are the same at both, the rows have fixed heights): the card 421, the
+    // one-time note under it 60, MATES 28 and 56 a row (the seat is a row),
+    // NEXT UP 34 and 68 a row, the Badges row 90 with its gap. The plan whose
+    // taller column is shortest wins; on a tie, the earlier plan.
+    // The screen behind a row opens in the right column; the page under it stays
+    // drawn (hidden), so the focus goes back to the button that opened it.
+    const hLeft = 421 + (recalEl ? 60 : 0), hMates = 28 + 56 * (table.length + 1);
+    const hNext = 34 + 68 * (weak ? 2 : 1), hBadges = 90;
+    // Plans, in order of preference: [NEXT UP left?, Badges left?].
+    const plans = [[0, 0], [0, 1], [1, 0], [1, 1]];
+    const tall = plans.map(([n, b]) => Math.max(hLeft + n * hNext + b * hBadges, hMates + (1 - n) * hNext + (1 - b) * hBadges));
+    const [nextLeft, badgesLeft] = plans[tall.indexOf(Math.min(...tall))];
+    const panel = sub === "ladder" ? ladderScreen() : sub === "badges" ? badgeScreen() : sub === "mates" ? matesScreen() : null;
+    return (
+      <div className="sp sp-wide">
+        <div className="sp-col">{cardEl}{recalEl}{nextLeft ? nextEl : null}{badgesLeft ? badgesEl : null}</div>
+        <div className="sp-col">
+          <div className="sp-col-main" hidden={!!panel}>{matesEl}{nextLeft ? null : nextEl}{badgesLeft ? null : badgesEl}</div>
+          {panel}
+        </div>
       </div>
     );
   };
@@ -2197,112 +2290,18 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
         onChange={handleFileChosen}
         style={{display:"none"}}
       />
-      {/* desktop-web-refresh (mock #04): the whole Profile reflows into a
-          1.15fr/0.85fr grid at >=1024. Mobile stays byte-identical — the column
-          wrappers are display:contents below 1024 (no box), the desktop-only
-          cards (.pd-hdr/.pd-left/.profile-col-right) are display:none until the
-          reveal, and the mobile identity block hides only at desktop. The
-          PWA-standalone killswitch resets all of it. */}
-      {/* Desktop (>=1024) page header — hidden on mobile via the .pd-hdr base rule. */}
+      {/* THE WIDE WINDOW IS THE PHONE'S PROFILE IN TWO COLUMNS (round 8, 3 Dec
+          2026; Alex, of the drawing: "yeah better but we can still do even better
+          again i think"). It had a layout of its own: a rating card with an
+          eyebrow, a league grid with a flag emoji and "Champions Lg", a scouting
+          report, the friends block with a table on total score, and a second
+          badge grid. Those are gone. From 1024 up the page is the phone's, with
+          the card on the left: a signed-in player's column splits in two in
+          signedPhone (`wide`), a not-signed-in player's by app.css alone. The
+          wrappers below are display:contents on a phone, so the phone's page is
+          as it was. The heading shows from 1024 up only. */}
       <div className="pd-hdr">{t("tab.profile")}</div>
-      {/* MAIN column — display:contents on mobile (children flow exactly as
-          before), grid-area "main" (left) at desktop. */}
       <div className="profile-col-main">
-      {/* ── DESKTOP (>=1024) LEFT column — mock #04. Rating card + League
-          ratings grid. Hidden on mobile via the .pd-left base display:none;
-          the mobile merged card below carries these on phones instead. Every
-          value is wired to the SAME computeCard(stats.catStats, acc) model the
-          mobile card + Home rail use — nothing hardcoded. ── */}
-      <div className="pd-left">
-        {(() => {
-          const acc = (stats?.totalAnswered > 0 && (stats.totalCorrect || 0) <= stats.totalAnswered) ? (stats.totalCorrect || 0) / stats.totalAnswered : 0.4;
-          const card = computeCard(stats?.catStats || {}, acc, { c: stats?.totalCorrect || 0, a: stats?.totalAnswered || 0 }, pinnedLeague);
-          const tierLabel = tierName(card.tier);
-          const hasPlayed = (stats?.totalAnswered || 0) >= MIN_RATED_ANSWERS; // a rating needs DATA: ten answered questions (2026-09-06)
-          return (
-            <div className="pd-rating">
-              <div className="pd-rating-eyebrow">{t("pf.rating")}</div>
-              <div className="pd-rating-row">
-                <button type="button" className="pd-avatar" onClick={openAvatarPicker} aria-label={t("pf.editPhoto")}>
-                  {uploading ? (
-                    <span className="avatar-spinner" aria-label={t("pf.uploading")} />
-                  ) : showPhoto ? (
-                    <img crossOrigin="anonymous" src={avatarUrl} alt="" onError={(e) => { e.currentTarget.style.display = "none"; }} />
-                  ) : (
-                    displayEmoji
-                  )}
-                </button>
-                <div className="pd-idcol">
-                  <div className="pd-nrow">
-                    {(authLoading && !currentName) ? (
-                      <span className="pd-name" style={{opacity:0.4, animation:"profileSkeletonPulse 1.4s ease-in-out infinite"}}>{t("pf.loading")}</span>
-                    ) : editingName ? (
-                      <span style={{display:"inline-flex", alignItems:"center", gap:6, maxWidth:"100%"}}>
-                        <input className="profile-name-input" style={{textAlign:"left", flex:1, minWidth:0, color:"#fff"}} value={nameDraft} onChange={e => setNameDraft(e.target.value.slice(0, 24))} onKeyDown={e => { if (e.key === "Enter") saveName(); else if (e.key === "Escape") setEditingName(false); }} onBlur={() => saveName(true)} placeholder={t("pf.yourName")} autoFocus aria-label={t("pf.displayName")} />
-                        <button type="button" onMouseDown={e => e.preventDefault()} onClick={saveName} aria-label={t("pf.saveName")} style={{flexShrink:0, width:32, height:32, borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)", border:"none", background:"var(--accent)", color:"var(--grn-ink)", fontSize:15, fontWeight:900, cursor:"pointer", display:"inline-flex", alignItems:"center", justifyContent:"center", lineHeight:1}}>✓</button>
-                        <button type="button" onMouseDown={e => e.preventDefault()} onClick={() => setEditingName(false)} aria-label={t("pf.cancelName")} style={{flexShrink:0, width:32, height:32, borderRadius:9, border:"1px solid var(--border)", background:"var(--s2)", color:"var(--t2)", fontSize:14, fontWeight:800, cursor:"pointer", display:"inline-flex", alignItems:"center", justifyContent:"center", lineHeight:1}}>✕</button>
-                      </span>
-                    ) : (
-                      <button type="button" onClick={startNameEdit} aria-label={t(showNameCTA ? "pf.setName" : "pf.editName")} style={{display:"inline-flex", alignItems:"center", background:"none", border:"none", padding:0, fontFamily:"inherit", cursor:"pointer", maxWidth:"100%"}}>
-                        <span className="pd-name">{showNameCTA ? t("pf.setName") : (currentName || authProfile?.username || profile?.name || t("pf.player"))}</span>
-                        <svg className="pd-name-pencil" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"></path></svg>
-                      </button>
-                    )}
-                  </div>
-                  <div className="pd-levelpill"><level.Icon size={13} strokeWidth={2.3} /> {levelName(level.name)} · {xp.toLocaleString(fmtLocale())} XP</div>
-                </div>
-                <div className="pd-score">
-                  {hasPlayed ? (
-                    <>
-                      <div className="pd-overall-num">{card.overall}</div>
-                      <div className="pd-overall-cap">{t("home.rail.overall")}</div>
-                      <div className="pd-tier">{tierLabel}</div>
-                    </>
-                  ) : (
-                    <div className="pd-coldstart">{t("pf.cold")}</div>
-                  )}
-                </div>
-              </div>
-              {/* ONE-TIME NOTE (2026-09-09). The scale was recalibrated to the
-                  measured population (see ballIqCard.js) and most existing
-                  numbers moved — the median player from 74 to 65. A number that
-                  drops with no word is exactly the annoyance the rebuild exists
-                  to end, so the first sight of the new card says why, once. */}
-              {hasPlayed && !recalSeen && (
-                <div className="pd-recal" role="status">
-                  <span>{rich(t("pf.recal"), { d: recalDate() })}</span>
-                  <button type="button" className="pd-recal-x" aria-label={t("pf.dismiss")} onClick={dismissRecal}>✕</button>
-                </div>
-              )}
-            </div>
-          );
-        })()}
-        {(() => {
-          const acc = (stats?.totalAnswered > 0 && (stats.totalCorrect || 0) <= stats.totalAnswered) ? (stats.totalCorrect || 0) / stats.totalAnswered : 0.4;
-          const card = computeCard(stats?.catStats || {}, acc, { c: stats?.totalCorrect || 0, a: stats?.totalAnswered || 0 }, pinnedLeague);
-          const hasPlayed = (stats?.totalAnswered || 0) >= MIN_RATED_ANSWERS; // a rating needs DATA: ten answered questions (2026-09-06)
-          // Green-highlight the single strongest PLAYED league (same "strongest"
-          // the scouting report names); everything else reads white. Cold-start
-          // (nothing played) → em-dashes, no highlight.
-          const strongestAbbr = [...card.ratings].filter(r => r.answered >= MIN_RATED_ANSWERS).sort((a, b) => b.rating - a.rating)[0]?.abbr || null;
-          return (
-            <div className="pd-leagues">
-              <div className="pd-leagues-title">{t("pf.leagues")}</div>
-              <div className="pd-leagues-grid">
-                {card.ratings.map(r => (
-                  <div key={r.abbr} className="pd-league">
-                    <span className="pd-league-flag" aria-hidden="true">{FACE_ICONS[r.abbr] ? (() => { const I = FACE_ICONS[r.abbr]; return <I size={20} strokeWidth={2} />; })() : r.icon}</span>
-                    <span className="pd-league-name">{r.abbr === "UCL" ? t("pf.ucl") : compName(r)}</span>
-                    <span className={`pd-league-rating${r.abbr === strongestAbbr ? " is-top" : ""}`}>{hasPlayed ? r.rating : "—"}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-          );
-        })()}
-      </div>
-      {/* MOBILE identity blocks (merged card + secondary actions + scouting).
-          display:contents on mobile, display:none at desktop. */}
       <div className="profile-mobile-identity">
       {/* Merged Ball IQ card — the player-rating card IS the profile header:
           editable avatar (tap → change photo) + editable name (tap → rename) +
@@ -2629,47 +2628,11 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
       })()}
       </div>
       </div>
-      {/* ── DESKTOP (>=1024) RIGHT column — mock #04. Scouting report + a
-          green-outline Share button. Hidden on mobile via the .profile-col-right
-          base display:none (the mobile scouting card above covers phones). All
-          rows use real stats fields; cold-start shows em-dashes. ── */}
-      <div className="profile-col-right">
-        {(() => {
-          const acc = (stats?.totalAnswered > 0 && (stats.totalCorrect || 0) <= stats.totalAnswered) ? (stats.totalCorrect || 0) / stats.totalAnswered : 0.4;
-          const card = computeCard(stats?.catStats || {}, acc, { c: stats?.totalCorrect || 0, a: stats?.totalAnswered || 0 }, pinnedLeague);
-          const strongest = [...card.ratings].filter(r => r.answered >= MIN_RATED_ANSWERS).sort((a, b) => b.rating - a.rating)[0] || null;
-          const accPct = accuracyLabel(card, stats);
-          const DASH = "—";
-          const rows = [
-            { label: t("home.rail.accuracy"), value: accPct, cls: "is-mono" },
-            { label: t("home.rail.dayStreak"), value: (loginStreak || 0) >= 1 ? `🔥 ${loginStreak}` : DASH, cls: "is-amber" },
-            { label: t("pf.bestRun"), value: (stats?.bestStreak || 0) > 0 ? t("quiz.inARow", { n: stats.bestStreak }) : DASH, cls: "is-mono" },
-          ];
-          return (
-            <div className="pd-scout">
-              <div className="pd-scout-head">
-                <span className="pd-scout-ico" aria-hidden="true">🔍</span>
-                <span className="pd-scout-title">{t("pf.scoutD")}</span>
-              </div>
-              <div className="pd-scout-rows">
-                {rows.map((r, i) => (
-                  <div key={r.label} className={`pd-scout-row${i === rows.length - 1 ? " is-last" : ""}`}>
-                    <span className="pd-scout-k">{r.label}</span>
-                    <span className={`pd-scout-v ${r.value === DASH ? "is-dash" : r.cls}`}>{r.value}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-          );
-        })()}
-        <button type="button" className="pd-share" onClick={onSaveCard || onShareProfile} aria-label={t("pf.shareProfile")}>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"></path><path d="M12 15V4M8 8l4-4 4 4"></path></svg>
-          {t("pf.shareProfile")}
-        </button>
-      </div>
-      {/* BELOW column — Journey + Friends + Badges. display:contents on mobile,
-          full-width grid-area "below" at desktop (kept reachable per handoff). */}
-      <div className={guestView ? "profile-col-below" : "profile-col-below pd-wide-only"}>
+      {/* Under the phone column: a not-signed-in player's journey, an invite-link
+          player's mates block and the badges. A signed-in player's copy of it
+          was the wide window's alone, and went with that layout (round 8). */}
+      {guestView && (
+      <div className="profile-col-below">
       {/* Not signed in: the ladder and the badges wait until there is something in them. */}
       {(!guestView || xp > 0) && (() => {
         const currentIdx = LEVELS.indexOf(level);
@@ -2791,7 +2754,7 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
       </div>
       )}
       </div>
-      {/* BELOW column ends. */}
+      )}
       {showAvatarMenu && (
         <div className="emoji-picker-overlay" onClick={() => setShowAvatarMenu(false)}>
           <div className="emoji-picker-sheet" onClick={e => e.stopPropagation()}>
