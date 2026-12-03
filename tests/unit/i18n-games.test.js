@@ -355,6 +355,10 @@ const { formatAsOf } = await import('../../src/lib/top10.js');
 // render was dumped with a temporary copy of this test; 71 of 72 entries were byte-identical, and
 // ball-iq-audit/2026-12-03/errors-build/golden-games.py rewrote the old entry by that rule and
 // asserted it equals the new one byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (errors review, polish). One entry, "top10: could not load", and only it:
+// the title's "Top 10" is joined by a no-break space (U+00A0) so it never breaks as "Top / 10" at 320.
+// 71 of 72 entries were byte-identical; ball-iq-audit/2026-12-03/errors-build-r2/golden-games-r2.py
+// rewrote the old entry by that one substitution and asserted it equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-games.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 const html2 = (node) => renderToStaticMarkup(React.createElement(React.Fragment, null, node));

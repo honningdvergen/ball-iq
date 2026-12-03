@@ -465,7 +465,7 @@ export default {
   'ld.saved': 'Your score is saved.',
   'ld.settings': 'Loading settings',
   'ld.signin': 'Loading sign-in',
-  'ld.slow': 'This is taking longer than usual. It may need a better connection.',
+  'ld.slow': 'This is taking longer than usual. It\u00a0may need a better connection.',
   'ld.stadiums': 'Loading Stadiums',
   'ld.stitch': 'Loading Stitch-up',
   'ld.ballpark': 'Loading Ballpark',
@@ -625,5 +625,5 @@ export default {
   'ap.snagSubScreen': 'The rest of the app is fine. Try\u00a0again, or go back to Home.',
   'ap.snagSubTab': 'The rest of the app is fine. Try\u00a0again, or pick another tab.',
   // The offline pill when a sign-in tap cannot open offline (3 Dec 2026; en.js has the why).
-  'ap.offlineSignIn': 'You’re offline. Signing in needs a connection.',
+  'ap.offlineSignIn': 'You’re offline. Signing\u00a0in needs a connection.',
 };

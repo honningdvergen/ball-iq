@@ -614,7 +614,7 @@ export const STEP7_EN = {
   // 3 Dec 2026 (design batch 5p): its own line now, so no leading space.
   'ld.saved': 'Your score is saved.',
   // 3 Dec 2026 (design batch 5p): the words Alex approved.
-  'ld.slow': 'This is taking longer than usual. It may need a better connection.',
+  'ld.slow': 'This is taking longer than usual. It\u00a0may need a better connection.',
   'ap.snagScreen': 'This screen hit a snag',
   'ap.snagTab': 'This tab hit a snag',
   'ap.pwMismatch': 'Passwords don\'t match',
@@ -1267,10 +1267,10 @@ export const STEP7_EN = {
   'ap.snagSubScreen': 'The rest of the app is fine. Try\u00a0again, or go back to Home.',
   'ap.snagSubTab': 'The rest of the app is fine. Try\u00a0again, or pick another tab.',
   // Top 10's failure screen (3 Dec 2026, design batch 5p; replaced top10.loadFail).
-  'top10.failT': 'Today’s Top 10 didn’t load',
+  'top10.failT': 'Today’s Top\u00a010 didn’t load',
   'top10.failB': 'Check your connection and try again.',
   // The splash's way out (3 Dec 2026, bug note 4).
   'ld.reload': 'Reload',
   // The offline pill when sign-in cannot open (3 Dec 2026, bug note 5).
-  'ap.offlineSignIn': 'You’re offline. Signing in needs a connection.',
+  'ap.offlineSignIn': 'You’re offline. Signing\u00a0in needs a connection.',
 };

@@ -24,7 +24,7 @@ export const CRASH_COPY = {
 // The splash's slow line (main.jsx), inline for the same reason: ld.slow and
 // ld.reload, held to the tables by the same test.
 export const SLOW_COPY = {
-  en: { body: "This is taking longer than usual. It may need a better connection.", reload: "Reload" },
+  en: { body: "This is taking longer than usual. It\u00a0may need a better connection.", reload: "Reload" },
   es: { body: "Esto está tardando más de lo normal. Puede que necesite mejor conexión.", reload: "Recargar" },
 };
 const pickLang = (table) => {

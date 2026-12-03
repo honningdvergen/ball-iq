@@ -2471,5 +2471,5 @@ export default {
   // La salida del arranque cuando el juego no llega (3 Dec 2026). Not yet read by a native reviewer.
   'ld.reload': 'Recargar',
   // La píldora sin conexión cuando no se puede abrir el inicio de sesión (3 Dec 2026). Not yet read by a native reviewer.
-  'ap.offlineSignIn': 'Sin conexión. Para iniciar sesión necesitas conexión.',
+  'ap.offlineSignIn': 'Sin conexión. Para iniciar sesión necesitas internet.',
 };
