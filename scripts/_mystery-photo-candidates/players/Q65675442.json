@@ -338,7 +338,7 @@
   "at": "2026-12-03T18:02:34.781Z"
  },
  "thirdLook": {
-  "version": 1,
+  "version": 2,
   "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
   "top": {
    "yaw": 18,
@@ -349,12 +349,12 @@
   },
   "looked": 1,
   "removed": {
-   "playing now, and not dated 2022 or later": 1
+   "playing now, and not dated 2020 or later": 1
   },
   "measured": 0,
   "kept": 0,
   "list": [],
-  "at": "2026-12-03T18:11:23.310Z"
+  "at": "2026-12-03T18:43:01.239Z"
  },
  "faceLook": {
   "version": 1,

@@ -1,0 +1,130 @@
+{
+ "id": "Q18112619",
+ "name": "Sandro Ramírez",
+ "era": "playing now",
+ "rank": 3228,
+ "category": "Sandro Ramírez",
+ "categoriesOnRecord": [
+  "Sandro Ramírez"
+ ],
+ "p18": [
+  "Sandro Ramirez v Eibar 2014.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 8,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sandro Ramírez"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "doubts": [
+  [
+   "Las Palmas 2025 04 23 Athletic Club.jpg",
+   "its text names another player",
+   "\"stefan bajcetic\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sandro Ramirez v Eibar 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sandro_Ramirez_v_Eibar_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Sandro_Ramirez_v_Eibar_2014.jpg/500px-Sandro_Ramirez_v_Eibar_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 725,
+    "original": false
+   },
+   "original": {
+    "w": 665,
+    "h": 964,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Sandro_Ramirez_v_Eibar_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "enric.lamarca.rizo@gmail.com",
+   "date": "2014-10-18 21:35",
+   "object": "Sandro Ramirez v Eibar 2014",
+   "desc": "Sandro Ramirez playing for FC Barcelona in a La Liga match against Eibar on 18 October 2014.",
+   "cats": [
+    "Sandro Ramírez"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sandro Ramírez"
+    ]
+   ],
+   "photoKey": "sandroramirezveibar2014",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "665 x 964: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "2012 2013 - Sandro Ramírez - Flickr - Castroquini-FCB.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_Sandro_Ram%C3%ADrez_-_Flickr_-_Castroquini-FCB.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2012_2013_-_Sandro_Ram%C3%ADrez_-_Flickr_-_Castroquini-FCB.jpg/500px-2012_2013_-_Sandro_Ram%C3%ADrez_-_Flickr_-_Castroquini-FCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/2012_2013_-_Sandro_Ram%C3%ADrez_-_Flickr_-_Castroquini-FCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Castroquini-FCB",
+   "date": "2012-11-01 13:09",
+   "object": "2012 2013 - Sandro Ramírez - Flickr - Castroquini-FCB",
+   "desc": "Foto realizada por Javier Segura (@castroquini)",
+   "cats": [
+    "Sandro Ramírez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sandro Ramírez"
+    ]
+   ],
+   "photoKey": "20122013sandroramirezflickrcastroquinifcb",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sandro Ramírez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:41:22.559Z"
+}

@@ -1,0 +1,408 @@
+{
+ "id": "Q23413053",
+ "name": "Marcos Senesi",
+ "era": "playing now",
+ "rank": 3237,
+ "category": "Marcos Senesi",
+ "categoriesOnRecord": [
+  "Marcos Senesi"
+ ],
+ "p18": [
+  "Marcos Senesi Argentina v Spain 19 July 2026-266.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 9,
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 2,
+  "his whole name is not in its name or description": 11,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marcos Senesi"
+   ],
+   "files": 32,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "Adrien Truffert, Kevin Schade and Đorđe Petrović 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Bournemouth v West Ham 2023 line up.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Emile Smith Rowe, Marcos Senesi and Adam Smith 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ferran Torres Marcos Senesi Argentina v Spain 19 July 2026-243 (cropped).jpg",
+   "another player's whole name",
+   "ferran torres"
+  ],
+  [
+   "Ferran Torres Marcos Senesi Argentina v Spain 19 July 2026-243.jpg",
+   "another player's whole name",
+   "ferran torres"
+  ],
+  [
+   "Marcos Senesi and Bafodé Diakité 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Marcos Senesi and Emile Smith Rowe 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Marcos Senesi and Igor Thiago 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Marcos Senesi and Kevin Schade 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Marcos Senesi and Tom Cairney 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "WWFC and Bournemouth AFC players lining up.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Yehor Yarmolyuk, Nathan Collins, Marcos Senesi and Kristoffer Ajer 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marcos Senesi Argentina v Spain 19 July 2026-266.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Senesi_Argentina_v_Spain_19_July_2026-266.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Marcos_Senesi_Argentina_v_Spain_19_July_2026-266.jpg/500px-Marcos_Senesi_Argentina_v_Spain_19_July_2026-266.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Marcos_Senesi_Argentina_v_Spain_19_July_2026-266.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 18:21:28",
+   "object": "Marcos Senesi Argentina v Spain 19 July 2026-266",
+   "desc": "Marcos Senesi during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Marcos Senesi",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marcos Senesi"
+    ]
+   ],
+   "photoKey": "marcossenesiargentinavspain19july2026266",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Marcos Senesi 09052026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Senesi_09052026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Marcos_Senesi_09052026_%282%29.jpg/500px-Marcos_Senesi_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 607,
+    "original": false
+   },
+   "original": {
+    "w": 2810,
+    "h": 3412,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Marcos_Senesi_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 14:46:23",
+   "object": "Marcos Senesi 09052026 (2)",
+   "desc": "Marcos Senesi leaving the pitch prior to the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Marcos Senesi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Senesi"
+    ]
+   ],
+   "photoKey": "marcossenesi090520262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Senesi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2810 x 3412: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Marcos Senesi 09052026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Senesi_09052026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Marcos_Senesi_09052026_%283%29.jpg/500px-Marcos_Senesi_09052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2916,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Marcos_Senesi_09052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 15:06:42",
+   "object": "Marcos Senesi 09052026 (3)",
+   "desc": "The ongoing match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Marcos Senesi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Senesi"
+    ]
+   ],
+   "photoKey": "marcossenesi090520263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Senesi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2916 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Marcos Senesi Argentina v Egypt 7 July 2026-024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Senesi_Argentina_v_Egypt_7_July_2026-024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Marcos_Senesi_Argentina_v_Egypt_7_July_2026-024.jpg/500px-Marcos_Senesi_Argentina_v_Egypt_7_July_2026-024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Marcos_Senesi_Argentina_v_Egypt_7_July_2026-024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 11:22:27",
+   "object": "Marcos Senesi Argentina v Egypt 7 July 2026-024",
+   "desc": "Marcos Senesi during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Marcos Senesi",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Senesi"
+    ]
+   ],
+   "photoKey": "marcossenesiargentinavegypt7july2026024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Senesi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Marcos Senesi 09052026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Senesi_09052026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Marcos_Senesi_09052026_%284%29.jpg/500px-Marcos_Senesi_09052026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 735,
+    "original": false
+   },
+   "original": {
+    "w": 2311,
+    "h": 3396,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Marcos_Senesi_09052026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 15:21:04",
+   "object": "Marcos Senesi 09052026 (4)",
+   "desc": "Marcos Senesi during the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Marcos Senesi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Senesi"
+    ]
+   ],
+   "photoKey": "marcossenesi090520264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Senesi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2311 x 3396: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Marcos Senesi 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Senesi_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Marcos_Senesi_2022.jpg/500px-Marcos_Senesi_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 654,
+    "original": false
+   },
+   "original": {
+    "w": 747,
+    "h": 977,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Marcos_Senesi_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2022-08-08",
+   "object": "Marcos Senesi 2022",
+   "desc": "Marcos Senesi in 2022",
+   "cats": [
+    "Marcos Senesi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Senesi"
+    ]
+   ],
+   "photoKey": "marcossenesi2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Senesi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "747 x 977: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Marcos Senesi 09052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Senesi_09052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Marcos_Senesi_09052026_%281%29.jpg/500px-Marcos_Senesi_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Marcos_Senesi_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 13:31:14",
+   "object": "Marcos Senesi 09052026 (1)",
+   "desc": "Marcos Senesi arriving at Craven Cottage prior to the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Marcos Senesi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Senesi"
+    ]
+   ],
+   "photoKey": "marcossenesi090520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Senesi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T18:41:34.566Z"
+}

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T18:36:53.830Z",
+ "generated": "2026-12-03T18:43:04.729Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -9,70 +9,8 @@
  "rules": 2,
  "rulesHash": "23ef1b54bdd5",
  "targets": 1305,
- "done": 627,
+ "done": 689,
  "notDone": [
-  "Q26250324",
-  "Q38053896",
-  "Q42328360",
-  "Q50628268",
-  "Q55820249",
-  "Q713627",
-  "Q7599020",
-  "Q27801691",
-  "Q133698867",
-  "Q110001765",
-  "Q110258306",
-  "Q100602910",
-  "Q285684",
-  "Q84077",
-  "Q114386",
-  "Q129116",
-  "Q2876432",
-  "Q3557182",
-  "Q5022998",
-  "Q15060544",
-  "Q17477978",
-  "Q20688718",
-  "Q20994068",
-  "Q21621180",
-  "Q22005877",
-  "Q23887767",
-  "Q26250297",
-  "Q27063854",
-  "Q28377792",
-  "Q36371294",
-  "Q36696865",
-  "Q38693097",
-  "Q724147",
-  "Q18637185",
-  "Q18637429",
-  "Q18224850",
-  "Q18614641",
-  "Q28101965",
-  "Q27909473",
-  "Q59913917",
-  "Q102292155",
-  "Q61899299",
-  "Q64005114",
-  "Q69812902",
-  "Q210279",
-  "Q296194",
-  "Q15964494",
-  "Q16239602",
-  "Q17484446",
-  "Q18112619",
-  "Q21055388",
-  "Q22998602",
-  "Q23413053",
-  "Q27019988",
-  "Q28540571",
-  "Q28973528",
-  "Q30045780",
-  "Q30346413",
-  "Q30689579",
-  "Q33296979",
-  "Q18649709",
-  "Q57456997",
   "Q59782306",
   "Q59914562",
   "Q60889488",
@@ -691,7 +629,7 @@
   "Q134513932"
  ],
  "candidates": {
-  "total": 4225,
+  "total": 4458,
   "min": 0,
   "median": 4,
   "max": 126
@@ -1361,38 +1299,130 @@
    "era": "playing now",
    "rank": 2851,
    "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q7599020",
+   "name": "Stanislav Lobotka",
+   "era": "playing now",
+   "rank": 2865,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q27801691",
+   "name": "David Neres",
+   "era": "playing now",
+   "rank": 2872,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q110001765",
+   "name": "Álvaro Fernández",
+   "era": "playing now",
+   "rank": 2875,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q114386",
+   "name": "Silvan Widmer",
+   "era": "playing now",
+   "rank": 2940,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q17477978",
+   "name": "Joaquín Correa",
+   "era": "playing now",
+   "rank": 3027,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q20688718",
+   "name": "Angeliño",
+   "era": "playing now",
+   "rank": 3032,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q28377792",
+   "name": "Patrick Cutrone",
+   "era": "playing now",
+   "rank": 3045,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q724147",
+   "name": "Geoffrey Kondogbia",
+   "era": "playing now",
+   "rank": 3052,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q27909473",
+   "name": "Musa Al-Taamari",
+   "era": "playing now",
+   "rank": 3067,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q102292155",
+   "name": "Óscar Mingueza",
+   "era": "playing now",
+   "rank": 3070,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q61899299",
+   "name": "Strahinja Pavlović",
+   "era": "playing now",
+   "rank": 3076,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q64005114",
+   "name": "João Pedro",
+   "era": "playing now",
+   "rank": 3077,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q28973528",
+   "name": "Gianluca Mancini",
+   "era": "playing now",
+   "rank": 3248,
+   "why": "no file passes the text rules"
   }
  ],
  "requests": {
-  "lines": 10798,
-  "ok": 10731,
+  "lines": 10974,
+  "ok": 10907,
   "s429": 2,
   "s503": 1,
   "noAnswer": 0
  },
  "removedBeforeMeasuring": {
-  "his whole name is not in its name or description": 13229,
-  "file name: its name is about a club or a place, not him": 7138,
-  "file name: a joining word": 6127,
-  "under 400 px, or very wide": 3499,
-  "file name: another player's last name": 1617,
-  "file name: another player's whole name": 813,
-  "its text names another player": 551,
-  "description: another player's last name": 489,
+  "his whole name is not in its name or description": 13968,
+  "file name: its name is about a club or a place, not him": 7371,
+  "file name: a joining word": 6404,
+  "under 400 px, or very wide": 3658,
+  "file name: another player's last name": 1683,
+  "file name: another player's whole name": 847,
+  "its text names another player": 583,
+  "description: another player's last name": 517,
   "the owner rejected this photograph (an earlier pick of his, not approved)": 436,
-  "a scene, by its name": 409,
-  "licence or author": 403,
-  "not a picture": 295,
-  "also in another person's category": 289,
-  "a scene, by its text": 241,
+  "a scene, by its name": 422,
+  "licence or author": 413,
+  "not a picture": 297,
+  "also in another person's category": 295,
+  "a scene, by its text": 254,
   "art, by its text or categories": 105,
-  "art, by its name": 61,
+  "art, by its name": 63,
   "shown for another player": 43,
   "a relative": 42,
   "its date and its subcategory's year disagree": 23,
   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 17,
   "dated before he was 15": 10,
-  "description: another player's whole name": 8
+  "description: another player's whole name": 10,
+  "a namesake": 1
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
@@ -8853,6 +8883,36 @@
    "measuredOnMac": 0
   },
   {
+   "id": "Q26250324",
+   "name": "Ethan Ampadu",
+   "era": "playing now",
+   "rank": 2852,
+   "category": "Ethan Ampadu",
+   "listed": 43,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q38053896",
+   "name": "Ruben Vargas",
+   "era": "playing now",
+   "rank": 2853,
+   "category": "Rubén Vargas",
+   "listed": 1,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q42328360",
+   "name": "Lutsharel Geertruida",
+   "era": "playing now",
+   "rank": 2855,
+   "category": "Lutsharel Geertruida",
+   "listed": 7,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
    "id": "Q49561427",
    "name": "Bryan Mbeumo",
    "era": "playing now",
@@ -8863,6 +8923,376 @@
    "measuredOnMac": 1,
    "cloudPass": 0,
    "cloudClean": 0
+  },
+  {
+   "id": "Q50628268",
+   "name": "Zeki Çelik",
+   "era": "playing now",
+   "rank": 2857,
+   "category": "Zeki Çelik",
+   "listed": 5,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q55820249",
+   "name": "Emile Smith Rowe",
+   "era": "playing now",
+   "rank": 2858,
+   "category": "Emile Smith Rowe",
+   "listed": 84,
+   "candidates": 20,
+   "measuredOnMac": 20
+  },
+  {
+   "id": "Q713627",
+   "name": "Lukas Hradecky",
+   "era": "playing now",
+   "rank": 2861,
+   "category": "Lukas Hradecky",
+   "listed": 3,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q7599020",
+   "name": "Stanislav Lobotka",
+   "era": "playing now",
+   "rank": 2865,
+   "category": "Stanislav Lobotka",
+   "listed": 5,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q27801691",
+   "name": "David Neres",
+   "era": "playing now",
+   "rank": 2872,
+   "category": "David Neres",
+   "listed": 16,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q133698867",
+   "name": "Yan Diomande",
+   "era": "playing now",
+   "rank": 2874,
+   "category": null,
+   "listed": 1,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q110001765",
+   "name": "Álvaro Fernández",
+   "era": "playing now",
+   "rank": 2875,
+   "category": "Álvaro Carreras",
+   "listed": 5,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q110258306",
+   "name": "Joan Garcia",
+   "era": "playing now",
+   "rank": 2876,
+   "category": "Joan Garcia",
+   "listed": 13,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q100602910",
+   "name": "Hugo Ekitike",
+   "era": "playing now",
+   "rank": 2877,
+   "category": "Hugo Ekitike",
+   "listed": 4,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q285684",
+   "name": "Marten de Roon",
+   "era": "playing now",
+   "rank": 2931,
+   "category": "Marten de Roon",
+   "listed": 3,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q84077",
+   "name": "Andreas Cornelius",
+   "era": "playing now",
+   "rank": 2939,
+   "category": "Andreas Cornelius",
+   "listed": 12,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q114386",
+   "name": "Silvan Widmer",
+   "era": "playing now",
+   "rank": 2940,
+   "category": "Silvan Widmer",
+   "listed": 2,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q129116",
+   "name": "Oliver Baumann",
+   "era": "playing now",
+   "rank": 2943,
+   "category": "Oliver Baumann",
+   "listed": 7,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q2876432",
+   "name": "Aïssa Mandi",
+   "era": "playing now",
+   "rank": 2998,
+   "category": "Aïssa Mandi",
+   "listed": 22,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q3557182",
+   "name": "Adrián",
+   "era": "playing now",
+   "rank": 3002,
+   "category": "Adrián (footballer)",
+   "listed": 35,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q5022998",
+   "name": "Callum Wilson",
+   "era": "playing now",
+   "rank": 3008,
+   "category": "Callum Wilson",
+   "listed": 21,
+   "candidates": 6,
+   "measuredOnMac": 6
+  },
+  {
+   "id": "Q15060544",
+   "name": "Pione Sisto",
+   "era": "playing now",
+   "rank": 3021,
+   "category": "Pione Sisto",
+   "listed": 6,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q17477978",
+   "name": "Joaquín Correa",
+   "era": "playing now",
+   "rank": 3027,
+   "category": "Joaquín Correa",
+   "listed": 20,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q20688718",
+   "name": "Angeliño",
+   "era": "playing now",
+   "rank": 3032,
+   "category": "José Ángel Esmorís Tasende",
+   "listed": 20,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q20994068",
+   "name": "Pervis Estupiñán",
+   "era": "playing now",
+   "rank": 3033,
+   "category": "Pervis Estupiñán",
+   "listed": 20,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q21621180",
+   "name": "Issa Diop",
+   "era": "playing now",
+   "rank": 3034,
+   "category": "Issa Diop",
+   "listed": 95,
+   "candidates": 17,
+   "measuredOnMac": 17
+  },
+  {
+   "id": "Q22005877",
+   "name": "Kostas Tsimikas",
+   "era": "playing now",
+   "rank": 3035,
+   "category": "Kostas Tsimikas",
+   "listed": 15,
+   "candidates": 7,
+   "measuredOnMac": 7
+  },
+  {
+   "id": "Q23887767",
+   "name": "Axel Disasi",
+   "era": "playing now",
+   "rank": 3040,
+   "category": "Axel Disasi",
+   "listed": 10,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q26250297",
+   "name": "Ryan Sessegnon",
+   "era": "stopped in 2015 or later",
+   "rank": 3042,
+   "category": "Ryan Sessegnon",
+   "listed": 53,
+   "candidates": 18,
+   "measuredOnMac": 18
+  },
+  {
+   "id": "Q27063854",
+   "name": "Ezri Konsa",
+   "era": "playing now",
+   "rank": 3044,
+   "category": "Ezri Konsa",
+   "listed": 47,
+   "candidates": 12,
+   "measuredOnMac": 12
+  },
+  {
+   "id": "Q28377792",
+   "name": "Patrick Cutrone",
+   "era": "playing now",
+   "rank": 3045,
+   "category": null,
+   "listed": 1,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q36371294",
+   "name": "Matvey Safonov",
+   "era": "playing now",
+   "rank": 3047,
+   "category": "Matvei Safonov",
+   "listed": 98,
+   "candidates": 5,
+   "measuredOnMac": 5
+  },
+  {
+   "id": "Q36696865",
+   "name": "Trevoh Chalobah",
+   "era": "playing now",
+   "rank": 3048,
+   "category": "Trevoh Chalobah",
+   "listed": 50,
+   "candidates": 6,
+   "measuredOnMac": 6
+  },
+  {
+   "id": "Q38693097",
+   "name": "Bremer",
+   "era": "playing now",
+   "rank": 3049,
+   "category": null,
+   "listed": 1,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q724147",
+   "name": "Geoffrey Kondogbia",
+   "era": "playing now",
+   "rank": 3052,
+   "category": "Geoffrey Kondogbia",
+   "listed": 33,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q18637185",
+   "name": "Sofiane Boufal",
+   "era": "playing now",
+   "rank": 3057,
+   "category": "Sofiane Boufal",
+   "listed": 18,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q18637429",
+   "name": "Serhou Guirassy",
+   "era": "playing now",
+   "rank": 3058,
+   "category": "Serhou Guirassy",
+   "listed": 99,
+   "candidates": 10,
+   "measuredOnMac": 10
+  },
+  {
+   "id": "Q18224850",
+   "name": "Guido Rodríguez",
+   "era": "playing now",
+   "rank": 3059,
+   "category": "Guido Rodríguez",
+   "listed": 22,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q18614641",
+   "name": "Ainsley Maitland-Niles",
+   "era": "playing now",
+   "rank": 3060,
+   "category": "Ainsley Maitland-Niles",
+   "listed": 20,
+   "candidates": 7,
+   "measuredOnMac": 7
+  },
+  {
+   "id": "Q28101965",
+   "name": "Yoane Wissa",
+   "era": "playing now",
+   "rank": 3061,
+   "category": "Yoane Wissa",
+   "listed": 38,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q27909473",
+   "name": "Musa Al-Taamari",
+   "era": "playing now",
+   "rank": 3067,
+   "category": "Musa Al-Taamari",
+   "listed": 10,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q59913917",
+   "name": "Curtis Jones",
+   "era": "playing now",
+   "rank": 3068,
+   "category": "Curtis Jones (association football player)",
+   "listed": 27,
+   "candidates": 6,
+   "measuredOnMac": 6
   },
   {
    "id": "Q98100512",
@@ -8877,6 +9307,216 @@
    "cloudClean": 2
   },
   {
+   "id": "Q102292155",
+   "name": "Óscar Mingueza",
+   "era": "playing now",
+   "rank": 3070,
+   "category": "Óscar Mingueza",
+   "listed": 11,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q61899299",
+   "name": "Strahinja Pavlović",
+   "era": "playing now",
+   "rank": 3076,
+   "category": "Strahinja Pavlović",
+   "listed": 334,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q64005114",
+   "name": "João Pedro",
+   "era": "playing now",
+   "rank": 3077,
+   "category": "João Pedro Junqueira de Jesus",
+   "listed": 11,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q69812902",
+   "name": "Micky van de Ven",
+   "era": "playing now",
+   "rank": 3078,
+   "category": "Micky van de Ven",
+   "listed": 7,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q210279",
+   "name": "Tomás Rincón",
+   "era": "playing now",
+   "rank": 3081,
+   "category": "Tomás Rincón",
+   "listed": 46,
+   "candidates": 16,
+   "measuredOnMac": 16
+  },
+  {
+   "id": "Q296194",
+   "name": "Jetro Willems",
+   "era": "playing now",
+   "rank": 3146,
+   "category": "Jetro Willems",
+   "listed": 18,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q15964494",
+   "name": "Roberto Gagliardini",
+   "era": "playing now",
+   "rank": 3220,
+   "category": "Roberto Gagliardini",
+   "listed": 2,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q16239602",
+   "name": "Lukas Klostermann",
+   "era": "playing now",
+   "rank": 3221,
+   "category": "Lukas Klostermann",
+   "listed": 27,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q17484446",
+   "name": "Ramy Bensebaini",
+   "era": "playing now",
+   "rank": 3226,
+   "category": "Ramy Bensebaïni",
+   "listed": 44,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q18112619",
+   "name": "Sandro Ramírez",
+   "era": "playing now",
+   "rank": 3228,
+   "category": "Sandro Ramírez",
+   "listed": 15,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q21055388",
+   "name": "Stefano Sensi",
+   "era": "playing now",
+   "rank": 3231,
+   "category": "Stefano Sensi",
+   "listed": 6,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q22998602",
+   "name": "Maximilian Mittelstädt",
+   "era": "playing now",
+   "rank": 3234,
+   "category": "Maximilian Mittelstädt",
+   "listed": 8,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q23413053",
+   "name": "Marcos Senesi",
+   "era": "playing now",
+   "rank": 3237,
+   "category": "Marcos Senesi",
+   "listed": 32,
+   "candidates": 7,
+   "measuredOnMac": 7
+  },
+  {
+   "id": "Q27019988",
+   "name": "Axel Tuanzebe",
+   "era": "playing now",
+   "rank": 3242,
+   "category": "Axel Tuanzebe",
+   "listed": 57,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q28540571",
+   "name": "David Raum",
+   "era": "playing now",
+   "rank": 3246,
+   "category": "David Raum",
+   "listed": 25,
+   "candidates": 10,
+   "measuredOnMac": 10
+  },
+  {
+   "id": "Q28973528",
+   "name": "Gianluca Mancini",
+   "era": "playing now",
+   "rank": 3248,
+   "category": "Gianluca Mancini",
+   "listed": 14,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q30045780",
+   "name": "Amine Gouiri",
+   "era": "playing now",
+   "rank": 3252,
+   "category": "Amine Gouiri",
+   "listed": 110,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q30346413",
+   "name": "Sergio Gómez",
+   "era": "playing now",
+   "rank": 3253,
+   "category": "Sergio Gómez Martín",
+   "listed": 10,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q30689579",
+   "name": "Daniel James",
+   "era": "playing now",
+   "rank": 3254,
+   "category": "Daniel James (footballer)",
+   "listed": 23,
+   "candidates": 6,
+   "measuredOnMac": 6
+  },
+  {
+   "id": "Q33296979",
+   "name": "Santiago Giménez",
+   "era": "playing now",
+   "rank": 3255,
+   "category": "Santiago Giménez",
+   "listed": 6,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q18649709",
+   "name": "Borja Mayoral",
+   "era": "playing now",
+   "rank": 3273,
+   "category": "Borja Mayoral",
+   "listed": 4,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
    "id": "Q27960175",
    "name": "Manuel Ugarte",
    "era": "playing now",
@@ -8887,6 +9527,16 @@
    "measuredOnMac": 1,
    "cloudPass": 0,
    "cloudClean": 0
+  },
+  {
+   "id": "Q57456997",
+   "name": "Brian Brobbey",
+   "era": "playing now",
+   "rank": 3279,
+   "category": "Brian Brobbey",
+   "listed": 48,
+   "candidates": 4,
+   "measuredOnMac": 4
   },
   {
    "id": "Q113472432",

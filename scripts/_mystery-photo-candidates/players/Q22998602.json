@@ -1,0 +1,198 @@
+{
+ "id": "Q22998602",
+ "name": "Maximilian Mittelstädt",
+ "era": "playing now",
+ "rank": 3234,
+ "category": "Maximilian Mittelstädt",
+ "categoriesOnRecord": [
+  "Maximilian Mittelstädt"
+ ],
+ "p18": [
+  "Maxi mittelstaedt.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Maximilian Mittelstädt"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Hertha BSC vs. West Ham United 20190731 (073).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (074).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (075).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (076).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "2019-03-30 Fußball, Männer, 1. Bundesliga, RB Leipzig - Hertha BSC StP 3778 LR10 by Stepro.jpg",
+   "its text names another player",
+   "\"timo werner\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Maxi mittelstaedt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxi_mittelstaedt.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Maxi_mittelstaedt.jpg/500px-Maxi_mittelstaedt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Maxi_mittelstaedt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Jeollo von VfB-exklusiv.de",
+   "date": "2023-07-06",
+   "object": "Maxi mittelstaedt",
+   "desc": "Maximilian Mittelstädt beim Trainingsauftakt in die Saison 2023/24 beim VfB Stuttgart",
+   "cats": [
+    "Maximilian Mittelstädt",
+    "Men's association football defenders from Germany",
+    "Men's association football players of VfB Stuttgart"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Maximilian Mittelstädt"
+    ]
+   ],
+   "photoKey": "maximittelstaedt",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "640 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "2019-03-30 Fußball, Männer, 1. Bundesliga, RB Leipzig - Hertha BSC StP 3839 LR10 by Stepro (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-03-30_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Hertha_BSC_StP_3839_LR10_by_Stepro_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3839_LR10_by_Stepro_%28cropped%29.jpg/500px-2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3839_LR10_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 695,
+    "original": false
+   },
+   "original": {
+    "w": 987,
+    "h": 1371,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3839_LR10_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "crop by TheSoccerBoy",
+   "date": "2019-03-30",
+   "object": "2019-03-30 Fußball, Männer, 1. Bundesliga, RB Leipzig - Hertha BSC StP 3839 LR10 by Stepro (cropped)",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Hertha BSC; Maximilian Mittelstädt (Hertha BSC, 17); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2018/19 Bundesliga Match RB Leipzig - Hertha BSC",
+    "Maximilian Mittelstädt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maximilian Mittelstädt"
+    ]
+   ],
+   "photoKey": "20190330fussballmanner1bundesligarbleipzigherthabscstp3839lr10bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maximilian Mittelstädt\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "987 x 1371: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "2019-03-30 Fußball, Männer, 1. Bundesliga, RB Leipzig - Hertha BSC StP 3839 LR10 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-03-30_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Hertha_BSC_StP_3839_LR10_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3839_LR10_by_Stepro.jpg/500px-2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3839_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3839_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-03-30",
+   "object": "2019-03-30 Fußball, Männer, 1. Bundesliga, RB Leipzig - Hertha BSC StP 3839 LR10 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Hertha BSC; Maximilian Mittelstädt (Hertha BSC, 17); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2018/19 Bundesliga Match RB Leipzig - Hertha BSC",
+    "Maximilian Mittelstädt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maximilian Mittelstädt"
+    ]
+   ],
+   "photoKey": "20190330fussballmanner1bundesligarbleipzigherthabscstp3839lr10bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maximilian Mittelstädt\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3872 x 2581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:41:30.471Z"
+}

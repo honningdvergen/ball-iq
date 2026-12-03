@@ -1,0 +1,78 @@
+{
+ "id": "Q18649709",
+ "name": "Borja Mayoral",
+ "era": "playing now",
+ "rank": 3273,
+ "category": "Borja Mayoral",
+ "categoriesOnRecord": [
+  "Borja Mayoral"
+ ],
+ "p18": [
+  "Borja Mayoral 2016.png"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Borja Mayoral"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Borja Mayoral 2016.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Borja_Mayoral_2016.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Borja_Mayoral_2016.png/500px-Borja_Mayoral_2016.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 485,
+    "original": false
+   },
+   "original": {
+    "w": 1112,
+    "h": 1079,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Borja_Mayoral_2016.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Real Madrid",
+   "date": "2016-03-03",
+   "object": "Borja Mayoral 2016",
+   "desc": "Borja Mayoral after match against Levante in 2016",
+   "cats": [
+    "Borja Mayoral"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Borja Mayoral"
+    ]
+   ],
+   "photoKey": "borjamayoral2016",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1112 x 1079: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:42:16.462Z"
+}

@@ -1,0 +1,216 @@
+{
+ "id": "Q33296979",
+ "name": "Santiago Giménez",
+ "era": "playing now",
+ "rank": 3255,
+ "category": "Santiago Giménez",
+ "categoriesOnRecord": [
+  "Santiago Giménez"
+ ],
+ "p18": [
+  "Santiago Giménez.png"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Santiago Giménez"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Milan store via Dante - Santiago Gimenez.jpg",
+   "another player's last name",
+   "dante"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Santiago Giménez.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Santiago_Gim%C3%A9nez.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Santiago_Gim%C3%A9nez.png/500px-Santiago_Gim%C3%A9nez.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 570,
+    "h": 713,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Santiago_Gim%C3%A9nez.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Selección Nacional de México",
+   "date": "2025-03-17",
+   "object": "Santiago Giménez",
+   "desc": "Santiago Giménez en 2025",
+   "cats": [
+    "Santiago Giménez"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Santiago Giménez"
+    ]
+   ],
+   "photoKey": "santiagogimenez",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "570 x 713: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Santiago Giménez - 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Santiago_Gim%C3%A9nez_-_2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Santiago_Gim%C3%A9nez_-_2023.jpg/500px-Santiago_Gim%C3%A9nez_-_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 689,
+    "original": false
+   },
+   "original": {
+    "w": 524,
+    "h": 722,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Santiago_Gim%C3%A9nez_-_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Selección Nacional de México",
+   "date": "2023-10-10",
+   "object": "Santiago Giménez - 2023",
+   "desc": "Santiago Giménez in 2023.",
+   "cats": [
+    "Santiago Giménez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Santiago Giménez"
+    ]
+   ],
+   "photoKey": "santiagogimenez2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Santiago Giménez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "524 x 722: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Santiago Giménez profile picture.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Santiago_Gim%C3%A9nez_profile_picture.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Santiago_Gim%C3%A9nez_profile_picture.jpg/500px-Santiago_Gim%C3%A9nez_profile_picture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3157,
+    "h": 4735,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Santiago_Gim%C3%A9nez_profile_picture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ivan Joatzay",
+   "date": "2026-07-17 01:48:35",
+   "object": "Santiago Giménez profile picture",
+   "desc": "Mexican footballer, Santiago Giménez, poses at Bvlgari's event in Mexico City.",
+   "cats": [
+    "July 2026 in Mexico City",
+    "Santiago Giménez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Santiago Giménez"
+    ]
+   ],
+   "photoKey": "santiagogimenezprofilepicture",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Santiago Giménez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3157 x 4735: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Santiago Giménez - 2023 (AI-generated version).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Santiago_Gim%C3%A9nez_-_2023_(AI-generated_version).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Santiago_Gim%C3%A9nez_-_2023_%28AI-generated_version%29.jpg/500px-Santiago_Gim%C3%A9nez_-_2023_%28AI-generated_version%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 689,
+    "original": false
+   },
+   "original": {
+    "w": 1048,
+    "h": 1444,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Santiago_Gim%C3%A9nez_-_2023_%28AI-generated_version%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Selección Nacional de México",
+   "date": "2023-10-10",
+   "object": "Santiago Giménez - 2023 (AI-generated version)",
+   "desc": "Santiago Giménez en 2023.",
+   "cats": [
+    "Santiago Giménez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Santiago Giménez"
+    ]
+   ],
+   "photoKey": "santiagogimenez2023aigeneratedversion",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Santiago Giménez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1048 x 1444: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:42:12.478Z"
+}

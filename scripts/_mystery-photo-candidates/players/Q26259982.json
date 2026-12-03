@@ -146,7 +146,7 @@
   "sharpFloor": 600
  },
  "thirdLook": {
-  "version": 1,
+  "version": 2,
   "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
   "top": {
    "yaw": 18,
@@ -162,7 +162,7 @@
   "measured": 0,
   "kept": 0,
   "list": [],
-  "at": "2026-12-03T12:18:33.241Z"
+  "at": "2026-12-03T18:42:45.414Z"
  },
  "faceLook": {
   "version": 1,

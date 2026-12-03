@@ -1,0 +1,267 @@
+{
+ "id": "Q57456997",
+ "name": "Brian Brobbey",
+ "era": "playing now",
+ "rank": 3279,
+ "category": "Brian Brobbey",
+ "categoriesOnRecord": [
+  "Brian Brobbey"
+ ],
+ "p18": [
+  "GAE - Ajax - 52788469380 (Brobbey).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's whole name": 1,
+  "description: another player's whole name": 2,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 34,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Brian Brobbey"
+   ],
+   "files": 48,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 48,
+ "someoneElse": [
+  [
+   "Brian Brobbey and Keane Lewis-Potter 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brian Brobbey and Michael Kayode 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "GAE - Ajax - 52788309814 (Mohammed Kudus).jpg",
+   "another player's whole name",
+   "mohammed kudus"
+  ],
+  [
+   "Michael Kayode, Granit Xhaka and Brian Brobbey 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nilson Angulo, Keane Lewis-Potter and Brian Brobbey 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Utrecht v Ajax 2023 Brobbey and Barkas.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Brian Brobbey.jpg",
+   "description: another player's whole name",
+   "keane lewis potter"
+  ],
+  [
+   "Brentford v Sunderland 05092026 (04).jpg",
+   "its text names another player",
+   "\"mikkel damsgaard\""
+  ],
+  [
+   "Brentford v Sunderland 05092026 (07).jpg",
+   "description: another player's whole name",
+   "enzo le fee"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Brian Brobbey 05092026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brian_Brobbey_05092026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Brian_Brobbey_05092026_%281%29.jpg/500px-Brian_Brobbey_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Brian_Brobbey_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 15:26:54",
+   "object": "Brian Brobbey 05092026 (1)",
+   "desc": "Brian Brobbey during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Brian Brobbey"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Brian Brobbey"
+    ]
+   ],
+   "photoKey": "brianbrobbey050920261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Brian Brobbey\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "GAE - Ajax - 53464014017 (Brian Brobbey).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_53464014017_(Brian_Brobbey).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/GAE_-_Ajax_-_53464014017_%28Brian_Brobbey%29.jpg/500px-GAE_-_Ajax_-_53464014017_%28Brian_Brobbey%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 816,
+    "original": false
+   },
+   "original": {
+    "w": 1628,
+    "h": 2656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/GAE_-_Ajax_-_53464014017_%28Brian_Brobbey%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2024-01-14 14:45:14",
+   "object": "GAE - Ajax - 53464014017 (Brian Brobbey)",
+   "desc": "Deventer, zondag 14 januari 2024, seizoen 2023 / 2024 , competitiewedstrijd tussen Go Ahead Eagles en Ajax, einduitslag 2-3 (1-2)",
+   "cats": [
+    "Association football players in the rain",
+    "Brian Brobbey",
+    "Go Ahead Eagles v Ajax, 14 January 2024",
+    "Mats Deijl"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Brian Brobbey"
+    ]
+   ],
+   "photoKey": "gaeajax53464014017brianbrobbey",
+   "photoNumber": "53464014017",
+   "passed": [
+    "in his own category \"Brian Brobbey\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1628 x 2656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Netherlands v Tunisia 2026 World Cup - 55373563547.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Netherlands_v_Tunisia_2026_World_Cup_-_55373563547.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Netherlands_v_Tunisia_2026_World_Cup_-_55373563547.jpg/500px-Netherlands_v_Tunisia_2026_World_Cup_-_55373563547.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 376,
+    "original": false
+   },
+   "original": {
+    "w": 8160,
+    "h": 6144,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Netherlands_v_Tunisia_2026_World_Cup_-_55373563547.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "elisfkc3",
+   "date": "2026-06-25 18:06:25",
+   "object": "Netherlands v Tunisia 2026 World Cup - 55373563547",
+   "desc": "7' minute Goal by Brian Brobbey of the Netherlands",
+   "cats": [
+    "2026 FIFA World Cup Match 58, Tunisia v Netherlands",
+    "Brian Brobbey"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Brian Brobbey"
+    ]
+   ],
+   "photoKey": "netherlandsvtunisia2026worldcup55373563547",
+   "photoNumber": "55373563547",
+   "passed": [
+    "in his own category \"Brian Brobbey\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "8160 x 6144: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Netherlands v Tunisia 2026 World Cup - 55374906865.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Netherlands_v_Tunisia_2026_World_Cup_-_55374906865.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Netherlands_v_Tunisia_2026_World_Cup_-_55374906865.jpg/500px-Netherlands_v_Tunisia_2026_World_Cup_-_55374906865.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 376,
+    "original": false
+   },
+   "original": {
+    "w": 8160,
+    "h": 6144,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Netherlands_v_Tunisia_2026_World_Cup_-_55374906865.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "elisfkc3",
+   "date": "2026-06-25 18:06:27",
+   "object": "Netherlands v Tunisia 2026 World Cup - 55374906865",
+   "desc": "7' minute Goal by Brian Brobbey of the Netherlands",
+   "cats": [
+    "2026 FIFA World Cup Match 58, Tunisia v Netherlands",
+    "Brian Brobbey"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Brian Brobbey"
+    ]
+   ],
+   "photoKey": "netherlandsvtunisia2026worldcup55374906865",
+   "photoNumber": "55374906865",
+   "passed": [
+    "in his own category \"Brian Brobbey\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "8160 x 6144: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:42:22.574Z"
+}

@@ -404,7 +404,7 @@
   "sharpFloor": 600
  },
  "thirdLook": {
-  "version": 1,
+  "version": 2,
   "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
   "top": {
    "yaw": 18,
@@ -415,12 +415,12 @@
   },
   "looked": 1,
   "removed": {
-   "playing now, and not dated 2022 or later": 1
+   "face: more than one face": 1
   },
-  "measured": 0,
+  "measured": 1,
   "kept": 0,
   "list": [],
-  "at": "2026-12-03T18:11:19.315Z"
+  "at": "2026-12-03T18:42:57.663Z"
  },
  "faceLook": {
   "version": 1,

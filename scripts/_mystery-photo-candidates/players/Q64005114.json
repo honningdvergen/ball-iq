@@ -1,0 +1,68 @@
+{
+ "id": "Q64005114",
+ "name": "João Pedro",
+ "era": "playing now",
+ "rank": 3077,
+ "category": "João Pedro Junqueira de Jesus",
+ "categoriesOnRecord": [
+  "João Pedro Junqueira de Jesus"
+ ],
+ "p18": [
+  "João Pedro, 2025 FIFA Club World Cup final (54654843615).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "João Pedro Junqueira de Jesus"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "F20250713AH-3842 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1173 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1176 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1202 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1204 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1236 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:40:54.449Z"
+}

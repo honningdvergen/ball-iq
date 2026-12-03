@@ -957,7 +957,7 @@
   "sharpFloor": 600
  },
  "thirdLook": {
-  "version": 1,
+  "version": 2,
   "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
   "top": {
    "yaw": 18,
@@ -968,13 +968,14 @@
   },
   "looked": 3,
   "removed": {
-   "playing now, and not dated 2022 or later": 2,
+   "playing now, and not dated 2020 or later": 1,
+   "face: profile: not facing the camera": 1,
    "below the top level (turn, tilt, sharpness or face size)": 1
   },
-  "measured": 1,
+  "measured": 2,
   "kept": 0,
   "list": [],
-  "at": "2026-12-03T12:17:41.539Z"
+  "at": "2026-12-03T18:42:45.411Z"
  },
  "faceLook": {
   "version": 1,

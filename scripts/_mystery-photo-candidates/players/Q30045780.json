@@ -1,0 +1,676 @@
+{
+ "id": "Q30045780",
+ "name": "Amine Gouiri",
+ "era": "playing now",
+ "rank": 3252,
+ "category": "Amine Gouiri",
+ "categoriesOnRecord": [
+  "Amine Gouiri"
+ ],
+ "p18": [
+  "RC Lens - OGC Nice (10-04-2022) 25 Amine Gouiri.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 10,
+  "file name: its name is about a club or a place, not him": 96,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Amine Gouiri"
+   ],
+   "files": 14,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Amine Gouiri",
+    "Amine Gouiri in 2026"
+   ],
+   "files": 96,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 110,
+ "someoneElse": [
+  [
+   "Gouiri e Zanandrea 20180726.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Lens - Nice (23-01-2021) 28.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Nice (23-01-2021) 30.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Stade Rennais (20-08-2023) 20.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Stade Rennais (20-08-2023) 21.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Stade Rennais (20-08-2023) 22 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Stade Rennais (20-08-2023) 22.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - OGC Nice (10-04-2022) 20.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - OGC Nice (10-04-2022) 25 Amine Gouiri.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - OGC Nice (10-04-2022) 27.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - OGC Nice (10-04-2022) 8.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (101).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (102).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (103).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (104).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (105).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (106).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (107).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (115).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (120).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (125).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (126).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (127).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (129).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (134).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (140).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (141).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (142).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (143).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (144).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (147).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (148).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (149).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (150).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (152).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (165).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (166).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (168).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (169).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (174).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (175).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (176).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (177).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (178).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (186).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (187).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (188).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (191).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (195).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (196).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (219).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (220).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (222).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (223).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (231).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (233).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (238).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (239).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (241).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (242).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (243).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (245).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (246).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (247).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (248).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (263).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (264).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (265).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (27).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (275).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (278).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (28).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (287).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (293).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (294).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (295).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (30).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (300).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (301).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (302).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (303).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (304).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (31).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (317).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (325).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (33).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (339).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (34).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (342).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (344).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (345).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (357).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (358).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (359).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (36).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (360).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (38).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (40).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (41).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (46).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (47).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (63).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (72).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (73).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (79).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (80).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Olympique de Marseille, 8 février 2026 (99).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Amine Gouiri 20180726.jpg",
+   "description: another player's last name",
+   "under"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Amine Gouiri (2017).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amine_Gouiri_(2017).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Amine_Gouiri_%282017%29.jpg/500px-Amine_Gouiri_%282017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 756,
+    "original": false
+   },
+   "original": {
+    "w": 2048,
+    "h": 3096,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Amine_Gouiri_%282017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Laura Jonin",
+   "date": "2017-12-01 11:35",
+   "object": "Amine Gouiri (2017)",
+   "desc": "Amine Gouiri in training with Olympique Lyon in 2017.",
+   "cats": [
+    "Amine Gouiri"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amine Gouiri"
+    ]
+   ],
+   "photoKey": "aminegouiri2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amine Gouiri\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2048 x 3096: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Amine Gouiri France Serbie U21.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amine_Gouiri_France_Serbie_U21.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Amine_Gouiri_France_Serbie_U21.jpg/500px-Amine_Gouiri_France_Serbie_U21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3468,
+    "h": 4624,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Amine_Gouiri_France_Serbie_U21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "RammyAlbarn",
+   "date": "2022-06-02",
+   "object": "Amine Gouiri France Serbie U21",
+   "desc": "Amine Gouiri, le 2 juin 2022, lors de France U21-Serbie U21 au Stade des Alpes de Grenoble.",
+   "cats": [
+    "Amine Gouiri"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amine Gouiri"
+    ]
+   ],
+   "photoKey": "aminegouirifranceserbieu21",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amine Gouiri\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3468 x 4624: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:42:00.477Z"
+}

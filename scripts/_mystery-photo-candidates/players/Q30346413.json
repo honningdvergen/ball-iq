@@ -1,0 +1,101 @@
+{
+ "id": "Q30346413",
+ "name": "Sergio Gómez",
+ "era": "playing now",
+ "rank": 3253,
+ "category": "Sergio Gómez Martín",
+ "categoriesOnRecord": [
+  "Sergio Gómez Martín"
+ ],
+ "p18": [
+  "Sergio-Gomez-2023.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sergio Gómez Martín"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Sergio Gómez Martín 2019-2-14 Espana-escocia-sub19-79 (40133186463).jpg",
+   "another player's last name",
+   "martin"
+  ],
+  [
+   "Spanish pre-match preparations - Japan vs. Spain, 2024 Summer Olympic men's association football, 2024-08-02.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Sergio Gómez in 2022.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sergio-Gomez-2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sergio-Gomez-2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sergio-Gomez-2023.jpg/500px-Sergio-Gomez-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 559,
+    "h": 745,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Sergio-Gomez-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "pantkiewicz",
+   "date": "2023-07-23 21:04:56",
+   "object": "Sergio-Gomez-2023",
+   "desc": "Tokyo National Stadium",
+   "cats": [
+    "Sergio Gómez Martín",
+    "Yokohama F. Marinos vs Manchester City, 23 July 2023"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sergio Gómez Martín"
+    ]
+   ],
+   "photoKey": "sergiogomez2023",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "559 x 745: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:42:04.516Z"
+}

@@ -1,0 +1,119 @@
+{
+ "id": "Q15964494",
+ "name": "Roberto Gagliardini",
+ "era": "playing now",
+ "rank": 3220,
+ "category": "Roberto Gagliardini",
+ "categoriesOnRecord": [
+  "Roberto Gagliardini"
+ ],
+ "p18": [
+  "Roberto Gagliardini 01.JPG"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Roberto Gagliardini"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Roberto Gagliardini 01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Roberto_Gagliardini_01.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Roberto_Gagliardini_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 413,
+    "h": 820,
+    "original": true
+   },
+   "original": {
+    "w": 413,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Roberto_Gagliardini_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2016-05-08 15:07:25",
+   "object": "Roberto Gagliardini 01",
+   "desc": "Roberto Gagliardini, calciatore italiano",
+   "cats": [
+    "Roberto Gagliardini"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Roberto Gagliardini"
+    ]
+   ],
+   "photoKey": "robertogagliardini01",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "413 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Roberto Gagliardini 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roberto_Gagliardini_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Roberto_Gagliardini_02.jpg/500px-Roberto_Gagliardini_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 900,
+    "original": false
+   },
+   "original": {
+    "w": 1073,
+    "h": 1931,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Roberto_Gagliardini_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2016-10-30 14:20:35",
+   "object": "Roberto Gagliardini 02",
+   "desc": "Roberto Gagliardini, calciatore italiano",
+   "cats": [
+    "Roberto Gagliardini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roberto Gagliardini"
+    ]
+   ],
+   "photoKey": "robertogagliardini02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roberto Gagliardini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1073 x 1931: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:41:10.436Z"
+}

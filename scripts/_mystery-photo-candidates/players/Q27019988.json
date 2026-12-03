@@ -1,0 +1,179 @@
+{
+ "id": "Q27019988",
+ "name": "Axel Tuanzebe",
+ "era": "playing now",
+ "rank": 3242,
+ "category": "Axel Tuanzebe",
+ "categoriesOnRecord": [
+  "Axel Tuanzebe"
+ ],
+ "p18": [
+  "Axel Tuanzebe 29112025 (1).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 3,
+  "file name: its name is about a club or a place, not him": 2,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 45
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Axel Tuanzebe"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Axel Tuanzebe",
+    "Axel Tuanzebe in 2017"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Axel Tuanzebe",
+    "Axel Tuanzebe in 2021"
+   ],
+   "files": 11,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Axel Tuanzebe",
+    "Axel Tuanzebe in 2025"
+   ],
+   "files": 37,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 57,
+ "someoneElse": [
+  [
+   "Dango Ouattara's goal 29112025 (1).jpg",
+   "another player's whole name",
+   "dango ouattara"
+  ],
+  [
+   "Dango Ouattara's goal 29112025 (2).jpg",
+   "another player's whole name",
+   "dango ouattara"
+  ],
+  [
+   "Lyle Foster 29112025 (3).jpg",
+   "another player's whole name",
+   "lyle foster"
+  ],
+  [
+   "West Ham United v Burnley 08112025 (3).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "West Ham United v Burnley 08112025 (4).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Axel Tuanzebe 29112025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Axel_Tuanzebe_29112025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Axel_Tuanzebe_29112025_%281%29.jpg/500px-Axel_Tuanzebe_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 690,
+    "original": false
+   },
+   "original": {
+    "w": 728,
+    "h": 1004,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Axel_Tuanzebe_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 13:03:29",
+   "object": "Axel Tuanzebe 29112025 (1)",
+   "desc": "Axel Tuanzebe arriving at Brentford Community Stadium prior to the match between Brentford and Burnley.",
+   "cats": [
+    "Axel Tuanzebe in 2025",
+    "Brentford v Burnley, 29 November 2025"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Axel Tuanzebe",
+     "Axel Tuanzebe in 2025"
+    ]
+   ],
+   "photoKey": "axeltuanzebe291120251",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "728 x 1004: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Axel Tuanzebe 29112025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Axel_Tuanzebe_29112025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Axel_Tuanzebe_29112025_%282%29.jpg/500px-Axel_Tuanzebe_29112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 599,
+    "original": false
+   },
+   "original": {
+    "w": 1122,
+    "h": 1344,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Axel_Tuanzebe_29112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 13:03:31",
+   "object": "Axel Tuanzebe 29112025 (2)",
+   "desc": "Axel Tuanzebe arriving at Brentford Community Stadium prior to the match between Brentford and Burnley.",
+   "cats": [
+    "Axel Tuanzebe in 2025",
+    "Brentford v Burnley, 29 November 2025"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Axel Tuanzebe",
+     "Axel Tuanzebe in 2025"
+    ]
+   ],
+   "photoKey": "axeltuanzebe291120252",
+   "photoNumber": null,
+   "passed": [
+    "in \"Axel Tuanzebe > Axel Tuanzebe in 2025\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "1122 x 1344: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:41:46.661Z"
+}
