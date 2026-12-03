@@ -21,6 +21,10 @@
    ::before is the dot between two links in a row (above). */
 .lg-link-c{position:relative;align-self:center;}
 .lg-link-c::after{content:"";position:absolute;top:-6px;right:0;bottom:-6px;left:0;}
+/* The two links under "Share invite" get the same: 44 to the thumb, 32 to the eye. inline-flex, so the
+   WhatsApp link (an <a>) and "Open the table" (a <button>) sit on one line; the <a> sat 4 higher (3 Dec 2026). */
+.lg-links .lg-link{position:relative;display:inline-flex;align-items:center;}
+.lg-links .lg-link::after{content:"";position:absolute;top:-6px;right:0;bottom:-6px;left:0;}
 .lg-note{margin:0;text-align:center;font-size:12.5px;font-weight:700;color:var(--grn-soft);-webkit-text-fill-color:var(--grn-soft);}
 .lg-confirm{display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center;padding:16px 14px;border:1px solid var(--border);border-radius:16px;font-size:14px;line-height:1.4;color:var(--t1);-webkit-text-fill-color:var(--t1);}
 /* Two real buttons, a thumb wide: they were two grey words, 36 and 27 px
@@ -29,6 +33,8 @@
 .lg-confirm-links .lg-pill{flex:1;min-height:46px;font-size:14.5px;}
 .lg-pill.is-danger{background:transparent;border-color:rgba(255,95,95,0.4);color:var(--red);-webkit-text-fill-color:var(--red);}
 .lg-save{display:flex;align-items:center;justify-content:space-between;gap:12px;}
+/* Save is the row's one action: 44 high, a thumb's height (3 Dec 2026, round 6). */
+.lg-save .lg-pill{min-height:44px;padding:0 18px;}
 .lg-pill{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:7px 14px;border-radius:999px;border:1px solid var(--border2);background:var(--s2);color:var(--t1);-webkit-text-fill-color:var(--t1);font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer;}
 
 /* Sheets. */
