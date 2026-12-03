@@ -4434,7 +4434,7 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
 .mp-offer-row{padding:6px 7px 6px 12px;gap:8px;background:var(--s2);border:1px solid var(--border);}
 .mp-offer-who{flex:1;min-width:0;display:flex;flex-direction:column;}
 .mp-offer-who > span:first-child{display:block;min-width:0;}
-.mp-offer-played{display:block;font:600 12px/1.25 var(--font);color:var(--t2);margin-top:1px;}
+.mp-offer-played{display:block;font:600 12px/1.25 var(--font);color:var(--t2);white-space:nowrap;overflow:hidden;}
 .mp-offer-add{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:none;min-height:36px;padding:0 13px 0 11px;border-radius:999px;background:var(--s1);border:1px solid var(--bd3);color:var(--text);font:700 13.5px/1 var(--font);cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-text-fill-color:currentColor;}
 .mp-offer-add.is-tight{width:36px;padding:0;}
 .mp-offer-add:disabled{opacity:0.6;cursor:default;}
