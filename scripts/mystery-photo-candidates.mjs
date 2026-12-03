@@ -919,14 +919,19 @@ if (PHASE === 'onename') {
 // owner to check by eye that it is him.
 const THIRD_VERSION = 2; // 2: 2020 on for current players 25 or older
 // Playing now: a photo from recentFrom on, or seniorFrom for a player 25 or older (recentFrom(man), above).
-const TOP = { yaw: 18, pitch: 10, sharp: 1000, faceOrigPx: 600, recentFrom: 2022 };
+// Alex's bar (3 Dec 2026), set by the photos he approved on the first-batch page
+// (Laporte turned 20°, Maldini sharpness 547 and a 345 px face, Ginter 2019,
+// Akinfeev 2009). Was 18°, 10°, 1000, 600 px and a recent photo. For a player
+// playing now an older photo still counts, marked with its year for him to judge.
+const TOP = { yaw: 22, pitch: 12, sharp: 500, faceOrigPx: 340, recentFrom: 2022 };
 const facePxOrig = (c) => (c.cloud?.measures?.facePx || 0) * (c.original?.w || 0) / (c.thumb?.w || THUMB_W);
 const isTop = (c, man) => {
   const x = c.cloud?.measures;
   if (!c.cloud?.ok || (c.cloud.flags || []).length || !x || x.faces !== 1) return false;
   if (!(Math.abs(x.yaw) <= TOP.yaw && Math.abs(x.pitch ?? 0) <= TOP.pitch && x.sharp >= TOP.sharp && facePxOrig(c) >= TOP.faceOrigPx)) return false;
-  return !isNow(man) || (yearOf(c.date) || 0) >= recentFrom(man);
+  return true;
 };
+const topOld = (c, man) => isNow(man) && !((yearOf(c.date) || 0) >= recentFrom(man));
 const hasTop = (man) => [...man.candidates, ...(man.secondLook?.list || []), ...(man.thirdLook?.list || [])].some((c) => isTop(c, man));
 const THIRD_REASONS = [/^description: another player's last name$/, /^also in another person's category$/, /^its text names another player$/];
 const needsThird = (id) => { if (!isDone(id)) return false; const d = read(manifestPath(id)); return (d.thirdLook?.version || 0) < THIRD_VERSION && d.faces && !hasTop(d) && (d.doubts || []).some(([, r]) => THIRD_REASONS.some((x) => x.test(r))); };
