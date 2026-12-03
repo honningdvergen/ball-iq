@@ -1,0 +1,58 @@
+{
+ "id": "Q62960177",
+ "name": "Eduardo Camavinga",
+ "era": "playing now",
+ "rank": 492,
+ "category": "Eduardo Camavinga",
+ "categoriesOnRecord": [
+  "Eduardo Camavinga"
+ ],
+ "p18": [
+  "Ofrenda de la Liga y la Champions-13-L.Millán (52109790215) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Eduardo Camavinga"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Ofrenda de la Liga y la Champions-13-L.Millán (52109790215) (cropped).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-13-L.Millán (52109790215).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-49-L.Millán (52109311048).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-50-L.Millán (52109789010).jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:38:48.624Z"
+}

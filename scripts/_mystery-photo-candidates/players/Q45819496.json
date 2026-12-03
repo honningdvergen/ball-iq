@@ -1,0 +1,35 @@
+{
+ "id": "Q45819496",
+ "name": "Keito Nakamura",
+ "era": "playing now",
+ "rank": 2035,
+ "category": "Keito Nakamura",
+ "categoriesOnRecord": [
+  "Keito Nakamura"
+ ],
+ "p18": [
+  "FC Red Bull Salzburg gegen Linzer ASK (2022-10-01)a 02.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 15
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Keito Nakamura"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:14:39.973Z"
+}

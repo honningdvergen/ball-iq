@@ -1,0 +1,34 @@
+{
+ "id": "Q2805226",
+ "name": "Yūki Mutō",
+ "era": "playing now",
+ "rank": 712,
+ "category": "Yuki Muto",
+ "categoriesOnRecord": [
+  "Yuki Muto"
+ ],
+ "p18": [
+  "JFA-Japan-Football-Emperorscup-Final--2023-12-09 5989.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 39
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yuki Muto"
+   ],
+   "files": 39,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 39,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:41:03.742Z"
+}

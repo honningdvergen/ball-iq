@@ -1,0 +1,111 @@
+{
+ "id": "Q111479885",
+ "name": "Abdukodir Khusanov",
+ "era": "playing now",
+ "rank": 2526,
+ "category": "Abdukodir Khusanov",
+ "categoriesOnRecord": [
+  "Abdukodir Khusanov"
+ ],
+ "p18": [
+  "Abdukodir Khusanov (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "not a picture": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Abdukodir Khusanov"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Iran v Uzbekistan 2-2, 25 March 2025, Azadi Stadium, World Cup 2026 qualifier 29.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Iran v Uzbekistan 2-2, 25 March 2025, Azadi Stadium, World Cup 2026 qualifier 8.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Lens - Torino FC (02-08-2023) 57.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Torino FC (02-08-2023) 58.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Uzbekistan vs. Spain, 2024 Summer Olympic men's association football, 2024-07-24 (260).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Abdukodir Khusanov's autograph.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdukodir_Khusanov%27s_autograph.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Abdukodir_Khusanov%27s_autograph.jpg/500px-Abdukodir_Khusanov%27s_autograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Abdukodir_Khusanov%27s_autograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Прикли",
+   "date": "2025-06-11 15:33:13",
+   "object": "Abdukodir Khusanov's autograph",
+   "desc": "Abdukodir Khusanov's autograph on the Uzbekistan national team jersey, raffled off in a contest by Uzum Bank, June 2025",
+   "cats": [
+    "Abdukodir Khusanov",
+    "Autographs",
+    "Uzum company"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abdukodir Khusanov"
+    ]
+   ],
+   "photoKey": "abdukodirkhusanovsautograph",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abdukodir Khusanov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:21:48.020Z"
+}

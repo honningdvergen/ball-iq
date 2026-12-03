@@ -1,0 +1,165 @@
+{
+ "id": "Q6526099",
+ "name": "Leonardo Spinazzola",
+ "era": "playing now",
+ "rank": 1294,
+ "category": "Leonardo Spinazzola",
+ "categoriesOnRecord": [
+  "Leonardo Spinazzola"
+ ],
+ "p18": [
+  "Leonardo Spinazzola 03.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Leonardo Spinazzola"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Leonardo Spinazzola 01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Leonardo_Spinazzola_01.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Leonardo_Spinazzola_01.JPG/500px-Leonardo_Spinazzola_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 710,
+    "original": false
+   },
+   "original": {
+    "w": 1005,
+    "h": 1428,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Leonardo_Spinazzola_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "Taken on 31 August 2014, 17:59:26",
+   "object": "Leonardo Spinazzola 01",
+   "desc": "Italian footballer Leonardo Spinazzola warming up for Atalanta BC in the 2014–15 season.",
+   "cats": [
+    "Leonardo Spinazzola"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leonardo Spinazzola"
+    ]
+   ],
+   "photoKey": "leonardospinazzola01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leonardo Spinazzola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1005 x 1428: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Leonardo Spinazzola 01 (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Leonardo_Spinazzola_01_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Leonardo_Spinazzola_01_%28cropped%29.JPG/500px-Leonardo_Spinazzola_01_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 577,
+    "original": false
+   },
+   "original": {
+    "w": 513,
+    "h": 592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Leonardo_Spinazzola_01_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Original: Ago76 / Derivative work: Danyele",
+   "date": "Taken on 31 August 2014, 17:59:26",
+   "object": "Leonardo Spinazzola 01 (cropped)",
+   "desc": "Italian footballer Leonardo Spinazzola warming up for Atalanta BC in the 2014–15 season.",
+   "cats": [
+    "Leonardo Spinazzola"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leonardo Spinazzola"
+    ]
+   ],
+   "photoKey": "leonardospinazzola01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leonardo Spinazzola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "513 x 592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Leonardo Spinazzola 02.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Leonardo_Spinazzola_02.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Leonardo_Spinazzola_02.JPG/500px-Leonardo_Spinazzola_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 813,
+    "original": false
+   },
+   "original": {
+    "w": 985,
+    "h": 1602,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Leonardo_Spinazzola_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2014-08-31 17:59:19",
+   "object": "Leonardo Spinazzola 02",
+   "desc": "Leonardo Spinazzola, calciatore italiano, con la maglia dell'Atalanta",
+   "cats": [
+    "Leonardo Spinazzola"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leonardo Spinazzola"
+    ]
+   ],
+   "photoKey": "leonardospinazzola02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leonardo Spinazzola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "985 x 1602: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:48:33.055Z"
+}

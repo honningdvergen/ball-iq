@@ -1,0 +1,311 @@
+{
+ "id": "Q59938996",
+ "name": "Eric García",
+ "era": "playing now",
+ "rank": 1487,
+ "category": "Eric García",
+ "categoriesOnRecord": [
+  "Eric García"
+ ],
+ "p18": [
+  "Eric Garcia Argentina v Spain 19 July 2026-313 (cropped).jpg",
+  "Eric Garcia Argentina v Spain 19 July 2026-017.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "a scene, by its text": 4,
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Eric García"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "FIFAAH-306525 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FIFAAH-306534 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FIFAAH-306559 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-1548 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-1598 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-1689 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-2201 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-2387 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-2387 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spanish pre-match preparations - Japan vs. Spain, 2024 Summer Olympic men's association football, 2024-08-02.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Eric Garcia Argentina v Spain 19 July 2026-313 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eric_Garcia_Argentina_v_Spain_19_July_2026-313_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Eric_Garcia_Argentina_v_Spain_19_July_2026-313_%28cropped%29.jpg/500px-Eric_Garcia_Argentina_v_Spain_19_July_2026-313_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 870,
+    "original": false
+   },
+   "original": {
+    "w": 2302,
+    "h": 4006,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Eric_Garcia_Argentina_v_Spain_19_July_2026-313_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 18:38:59",
+   "object": "Eric Garcia Argentina v Spain 19 July 2026-313 (cropped)",
+   "desc": "Eric Garcia during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Eric García",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Eric García"
+    ]
+   ],
+   "photoKey": "ericgarciaargentinavspain19july2026313",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2302 x 4006: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Eric Garcia Argentina v Spain 19 July 2026-017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eric_Garcia_Argentina_v_Spain_19_July_2026-017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Eric_Garcia_Argentina_v_Spain_19_July_2026-017.jpg/500px-Eric_Garcia_Argentina_v_Spain_19_July_2026-017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Eric_Garcia_Argentina_v_Spain_19_July_2026-017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 14:25:48",
+   "object": "Eric Garcia Argentina v Spain 19 July 2026-017",
+   "desc": "Eric Garcia during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Eric García",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Eric García"
+    ]
+   ],
+   "photoKey": "ericgarciaargentinavspain19july2026017",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Eric Garcia Argentina v Spain 19 July 2026-016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eric_Garcia_Argentina_v_Spain_19_July_2026-016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Eric_Garcia_Argentina_v_Spain_19_July_2026-016.jpg/500px-Eric_Garcia_Argentina_v_Spain_19_July_2026-016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Eric_Garcia_Argentina_v_Spain_19_July_2026-016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 14:25:42",
+   "object": "Eric Garcia Argentina v Spain 19 July 2026-016",
+   "desc": "Eric Garcia during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Eric García",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eric García"
+    ]
+   ],
+   "photoKey": "ericgarciaargentinavspain19july2026016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eric García\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Eric Garcia Argentina v Spain 19 July 2026-313 (face crop).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eric_Garcia_Argentina_v_Spain_19_July_2026-313_(face_crop).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Eric_Garcia_Argentina_v_Spain_19_July_2026-313_%28face_crop%29.jpg/500px-Eric_Garcia_Argentina_v_Spain_19_July_2026-313_%28face_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 741,
+    "original": false
+   },
+   "original": {
+    "w": 1278,
+    "h": 1894,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Eric_Garcia_Argentina_v_Spain_19_July_2026-313_%28face_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 18:38:59",
+   "object": "Eric Garcia Argentina v Spain 19 July 2026-313 (face crop)",
+   "desc": "Eric Garcia during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Eric García",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eric García"
+    ]
+   ],
+   "photoKey": "ericgarciaargentinavspain19july2026313face",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eric García\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1278 x 1894: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Eric Garcia Argentina v Spain 19 July 2026-313.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eric_Garcia_Argentina_v_Spain_19_July_2026-313.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Eric_Garcia_Argentina_v_Spain_19_July_2026-313.jpg/500px-Eric_Garcia_Argentina_v_Spain_19_July_2026-313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Eric_Garcia_Argentina_v_Spain_19_July_2026-313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 18:38:59",
+   "object": "Eric Garcia Argentina v Spain 19 July 2026-313",
+   "desc": "Eric Garcia during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Eric García",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eric García"
+    ]
+   ],
+   "photoKey": "ericgarciaargentinavspain19july2026313",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eric García\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T17:50:33.103Z"
+}

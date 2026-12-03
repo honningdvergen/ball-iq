@@ -1,0 +1,414 @@
+{
+ "id": "Q20743436",
+ "name": "Giovani Lo Celso",
+ "era": "playing now",
+ "rank": 1737,
+ "category": "Giovani Lo Celso",
+ "categoriesOnRecord": [
+  "Giovani Lo Celso"
+ ],
+ "p18": [
+  "Giovani Lo Celso Argentina v Egypt 7 July 2026-038.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 3,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 43
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Giovani Lo Celso"
+   ],
+   "files": 58,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 58,
+ "someoneElse": [
+  [
+   "Brayan Alexander García Gonzáles.jpg",
+   "another player's last name",
+   "garcia"
+  ],
+  [
+   "Futebol olímpico de Argentina e Honduras no Mané Garrincha 1036620-10082016- dsc0119 1.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Paseo de los Olímpicos Rosario 2019 94.jpg",
+   "another player's last name",
+   "rosario"
+  ]
+ ],
+ "doubts": [
+  [
+   "Giovani Lo Celso 2022.jpg",
+   "description: another player's last name",
+   "mario"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Giovani Lo Celso Argentina v Egypt 7 July 2026-038.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giovani_Lo_Celso_Argentina_v_Egypt_7_July_2026-038.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Giovani_Lo_Celso_Argentina_v_Egypt_7_July_2026-038.jpg/500px-Giovani_Lo_Celso_Argentina_v_Egypt_7_July_2026-038.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Giovani_Lo_Celso_Argentina_v_Egypt_7_July_2026-038.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 11:25:36",
+   "object": "Giovani Lo Celso Argentina v Egypt 7 July 2026-038",
+   "desc": "Giovani Lo Celso during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Giovani Lo Celso",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Giovani Lo Celso"
+    ]
+   ],
+   "photoKey": "giovanilocelsoargentinavegypt7july2026038",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Giovani Lo Celso 2019 03 17 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giovani_Lo_Celso_2019_03_17_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Giovani_Lo_Celso_2019_03_17_1.jpg/500px-Giovani_Lo_Celso_2019_03_17_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 676,
+    "original": false
+   },
+   "original": {
+    "w": 1252,
+    "h": 1692,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Giovani_Lo_Celso_2019_03_17_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "הגמל התימני",
+   "date": "2019-03-17",
+   "object": "Giovani Lo Celso 2019 03 17 1",
+   "desc": "Giovanni Lo Celso playing for Real Betis vs FC Barcelona, 17/03/2019",
+   "cats": [
+    "Giovani Lo Celso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Giovani Lo Celso"
+    ]
+   ],
+   "photoKey": "giovanilocelso201903171",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Giovani Lo Celso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1252 x 1692: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Giovani Lo Celso Argentina v Egypt 7 July 2026-027.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giovani_Lo_Celso_Argentina_v_Egypt_7_July_2026-027.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Giovani_Lo_Celso_Argentina_v_Egypt_7_July_2026-027.jpg/500px-Giovani_Lo_Celso_Argentina_v_Egypt_7_July_2026-027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Giovani_Lo_Celso_Argentina_v_Egypt_7_July_2026-027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 11:23:51",
+   "object": "Giovani Lo Celso Argentina v Egypt 7 July 2026-027",
+   "desc": "Giovani Lo Celso during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Giovani Lo Celso",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Giovani Lo Celso"
+    ]
+   ],
+   "photoKey": "giovanilocelsoargentinavegypt7july2026027",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Giovani Lo Celso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Giovani Lo Celso Argentina v Spain 19 July 2026-058.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-058.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-058.jpg/500px-Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-058.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-058.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 14:58:07",
+   "object": "Giovani Lo Celso Argentina v Spain 19 July 2026-058",
+   "desc": "Giovani Lo Celso during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Giovani Lo Celso",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Giovani Lo Celso"
+    ]
+   ],
+   "photoKey": "giovanilocelsoargentinavspain19july2026058",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Giovani Lo Celso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Giovani Lo Celso Argentina v Spain 19 July 2026-262.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-262.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-262.jpg/500px-Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-262.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-262.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 18:20:27",
+   "object": "Giovani Lo Celso Argentina v Spain 19 July 2026-262",
+   "desc": "Giovani Lo Celso during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Giovani Lo Celso",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Giovani Lo Celso"
+    ]
+   ],
+   "photoKey": "giovanilocelsoargentinavspain19july2026262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Giovani Lo Celso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Giovani Lo Celso.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giovani_Lo_Celso.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Giovani_Lo_Celso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 497,
+    "h": 824,
+    "original": true
+   },
+   "original": {
+    "w": 497,
+    "h": 824,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Giovani_Lo_Celso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2017-11-11 21:31:54",
+   "object": "Giovani Lo Celso",
+   "desc": "Месси и Ко обыграли сборную России",
+   "cats": [
+    "Giovani Lo Celso",
+    "Russia vs. Argentina, 11 November 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Giovani Lo Celso"
+    ]
+   ],
+   "photoKey": "giovanilocelso",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Giovani Lo Celso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "497 x 824: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "2017 FRIENDLY MATCH RUSSIA v ARGENTINA - Giovani Lo Celso.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_FRIENDLY_MATCH_RUSSIA_v_ARGENTINA_-_Giovani_Lo_Celso.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/2017_FRIENDLY_MATCH_RUSSIA_v_ARGENTINA_-_Giovani_Lo_Celso.jpg/500px-2017_FRIENDLY_MATCH_RUSSIA_v_ARGENTINA_-_Giovani_Lo_Celso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1293,
+    "original": false
+   },
+   "original": {
+    "w": 1249,
+    "h": 3230,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/2017_FRIENDLY_MATCH_RUSSIA_v_ARGENTINA_-_Giovani_Lo_Celso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2017-11-11 15:45:42",
+   "object": "2017 FRIENDLY MATCH RUSSIA v ARGENTINA - Giovani Lo Celso",
+   "desc": "A friendly match between Russia and Argentina in Moscow, Luzhniki stadium, on November 11, 2017.",
+   "cats": [
+    "Giovani Lo Celso",
+    "Russia vs. Argentina, 11 November 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Giovani Lo Celso"
+    ]
+   ],
+   "photoKey": "2017friendlymatchrussiavargentinagiovanilocelso",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Giovani Lo Celso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1249 x 3230: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3705 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2020-03-10_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3705_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3705_by_Stepro.jpg/500px-2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3705_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2738,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3705_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2020-03-10",
+   "object": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3705 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur; Giovani Lo Celso (Tottenham Hotspur, 18)",
+   "cats": [
+    "2019-20 CL Match RB Leipzig - Tottenham Hotspur",
+    "Giovani Lo Celso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Giovani Lo Celso"
+    ]
+   ],
+   "photoKey": "20200310fussballmanneruefachampionsleagueachtelfinalerbleipzigtottenhamhotspur1dx3705bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Giovani Lo Celso\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "2738 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-03T17:54:52.408Z"
+}

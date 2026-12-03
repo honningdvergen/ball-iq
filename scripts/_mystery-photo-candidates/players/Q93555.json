@@ -1,0 +1,41 @@
+{
+ "id": "Q93555",
+ "name": "Ben Davies",
+ "era": "playing now",
+ "rank": 1809,
+ "category": "Ben Davies (association football player born 1993)",
+ "categoriesOnRecord": [
+  "Ben Davies (association football player born 1993)"
+ ],
+ "p18": [
+  "Ben Davies in Austria vs. Wales 2016-10-06 (118) 02.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ben Davies (association football player born 1993)"
+   ],
+   "files": 0,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "someoneElse": [
+  [
+   "Ben Davies in Austria vs. Wales 2016-10-06 (118) 02.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:12:34.512Z"
+}

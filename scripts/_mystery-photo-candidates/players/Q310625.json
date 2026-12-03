@@ -1,0 +1,274 @@
+{
+ "id": "Q310625",
+ "name": "Marc Bartra",
+ "era": "playing now",
+ "rank": 957,
+ "category": "Marc Bartra",
+ "categoriesOnRecord": [
+  "Marc Bartra"
+ ],
+ "p18": [
+  "Marc Bartra, durante un encuentro con el Real Betis Balompié (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "file name: a joining word": 5,
+  "file name: another player's whole name": 3,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marc Bartra"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "Barça - Napoli - 20140806 - Marc Bartra 1.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça - Napoli - 20140806 - Marc Bartra 2.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça - Napoli - 20140806 - Marc Bartra.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Catalunya Vs Nigeria - Flickr - Xavi Fotos (13).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Catalunya Vs Nigeria - Flickr - Xavi Fotos (54).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Barcelona - Club León (Trofeu Joan Gamper 2014) 01.jpg",
+   "another player's whole name",
+   "joan gamper"
+  ],
+  [
+   "FC Barcelona - Club León (Trofeu Joan Gamper 2014) 05.jpg",
+   "another player's whole name",
+   "joan gamper"
+  ],
+  [
+   "FC Barcelona - Club León (Trofeu Joan Gamper 2014) 09.jpg",
+   "another player's whole name",
+   "joan gamper"
+  ],
+  [
+   "Marc Bartra, durante un encuentro con el Real Betis Balompié (cropped).jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Marc Bartra, durante un encuentro con el Real Betis Balompié.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Naples vs Barcelone - Genève - aout 2014 - Marc Bartra.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2012 2013 - 15 Marc Bartra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_15_Marc_Bartra.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2012_2013_-_15_Marc_Bartra.jpg/500px-2012_2013_-_15_Marc_Bartra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 4320,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2012_2013_-_15_Marc_Bartra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Castroquini Foto realizada por Javier Segura (@castroquini en Twitter)",
+   "date": "2012-11-17 21:29:58",
+   "object": "2012 2013 - 15 Marc Bartra",
+   "desc": "Marc Bartra con la camiseta del FC Barcelona, en un partido de dieciseisavos de Copa del Rey contra el Alavés, en el Camp Nou.",
+   "cats": [
+    "FC Barcelona in 2012",
+    "FC Barcelona v Deportivo Alavés, 28 November 2012",
+    "Fourth official",
+    "Marc Bartra",
+    "Players of FC Barcelona 2012/2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Bartra"
+    ]
+   ],
+   "photoKey": "2012201315marcbartra",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Bartra\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3240 x 4320: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Marc Bartra 2013 Catalonia (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Bartra_2013_Catalonia_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Marc_Bartra_2013_Catalonia_%281%29.jpg/500px-Marc_Bartra_2013_Catalonia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 847,
+    "original": false
+   },
+   "original": {
+    "w": 1526,
+    "h": 2584,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Marc_Bartra_2013_Catalonia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Xavier Rondón Medina",
+   "date": "2013-01-02 20:36:48",
+   "object": "Marc Bartra 2013 Catalonia (1)",
+   "desc": "Marc Bartra during friendly match Catalonia vs. Nigeria",
+   "cats": [
+    "Catalonia - Nigeria, 2 Jan 2013",
+    "Marc Bartra"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Bartra"
+    ]
+   ],
+   "photoKey": "marcbartra2013catalonia1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Bartra\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1526 x 2584: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Marc Bartra 2013 Catalonia (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Bartra_2013_Catalonia_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Marc_Bartra_2013_Catalonia_%282%29.jpg/500px-Marc_Bartra_2013_Catalonia_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 722,
+    "original": false
+   },
+   "original": {
+    "w": 1022,
+    "h": 1475,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Marc_Bartra_2013_Catalonia_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Xavier Rondón Medina",
+   "date": "2013-12-30 19:17:53",
+   "object": "Marc Bartra 2013 Catalonia (2)",
+   "desc": "Spanish football player Marc Bartra during friendly match Catalonia vs. Cape Verde",
+   "cats": [
+    "Catalonia - Cape Verde, 30 Dec 2013",
+    "Marc Bartra"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Bartra"
+    ]
+   ],
+   "photoKey": "marcbartra2013catalonia2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Bartra\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1022 x 1475: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Marc Bartrà Catalunya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Bartr%C3%A0_Catalunya.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Marc_Bartr%C3%A0_Catalunya.jpg/500px-Marc_Bartr%C3%A0_Catalunya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 769,
+    "original": false
+   },
+   "original": {
+    "w": 2226,
+    "h": 3425,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Marc_Bartr%C3%A0_Catalunya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Xavier Rondón Medina",
+   "date": "2013-01-02 20:18:55",
+   "object": "Marc Bartrà Catalunya",
+   "desc": "Marc Bartra amb la samarreta de Catalunya, 2 de gener de 2013.",
+   "cats": [
+    "Catalonia - Nigeria, 2 Jan 2013",
+    "Marc Bartra"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Bartra"
+    ]
+   ],
+   "photoKey": "marcbartracatalunya",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Bartra\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2226 x 3425: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T17:44:40.866Z"
+}

@@ -1,0 +1,174 @@
+{
+ "id": "Q210054",
+ "name": "Masaaki Higashiguchi",
+ "era": "playing now",
+ "rank": 470,
+ "category": "Masaaki Higashiguchi",
+ "categoriesOnRecord": [
+  "Masaaki Higashiguchi"
+ ],
+ "p18": [
+  "Masaaki Higashiguchi 20180612 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Masaaki Higashiguchi"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Tomoaki Makino AFC Asian Cup 2019.jpg",
+   "another player's whole name",
+   "tomoaki makino"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Masaaki Higashiguchi 20180612.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Masaaki_Higashiguchi_20180612.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Masaaki_Higashiguchi_20180612.jpg/500px-Masaaki_Higashiguchi_20180612.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Masaaki_Higashiguchi_20180612.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "El Loko",
+   "date": "2018-06",
+   "object": "Masaaki Higashiguchi 20180612",
+   "desc": "Masaaki Higashiguchi at Japan vs Paraguay (June 2018)",
+   "cats": [
+    "Masaaki Higashiguchi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Masaaki Higashiguchi"
+    ]
+   ],
+   "photoKey": "masaakihigashiguchi20180612",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Masaaki Higashiguchi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Masaaki Higashiguchi Japan 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Masaaki_Higashiguchi_Japan_2018.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Masaaki_Higashiguchi_Japan_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 416,
+    "h": 693,
+    "original": true
+   },
+   "original": {
+    "w": 416,
+    "h": 693,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Masaaki_Higashiguchi_Japan_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Endoyatto",
+   "date": "2018-06-08",
+   "object": "Masaaki Higashiguchi Japan 2018",
+   "desc": "Masaaki Higashiguchi at Switzerland vs Japan (June 2018)",
+   "cats": [
+    "Masaaki Higashiguchi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Masaaki Higashiguchi"
+    ]
+   ],
+   "photoKey": "masaakihigashiguchijapan2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Masaaki Higashiguchi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "416 x 693: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Masaaki Higashiguchi 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Masaaki_Higashiguchi_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Masaaki_Higashiguchi_2019.jpg/500px-Masaaki_Higashiguchi_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 745,
+    "h": 497,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Masaaki_Higashiguchi_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Hadi Abyar",
+   "date": "2019-01-27",
+   "object": "Masaaki Higashiguchi 2019",
+   "desc": "Japan training at Hazza bin Zayed Stadium before Iran match, 2019 AFC Asian Cup",
+   "cats": [
+    "Iran v Japan, 28 January 2019",
+    "Masaaki Higashiguchi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Masaaki Higashiguchi"
+    ]
+   ],
+   "photoKey": "masaakihigashiguchi2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Masaaki Higashiguchi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "745 x 497: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:38:36.642Z"
+}

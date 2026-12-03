@@ -1,0 +1,256 @@
+{
+ "id": "Q510401",
+ "name": "Martin Dúbravka",
+ "era": "playing now",
+ "rank": 2135,
+ "category": "Martin Dúbravka",
+ "categoriesOnRecord": [
+  "Martin Dúbravka"
+ ],
+ "p18": [
+  "Martin Dubravka 2018.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 3,
+  "file name: a joining word": 3,
+  "file name: its name is about a club or a place, not him": 2,
+  "under 400 px, or very wide": 9,
+  "his whole name is not in its name or description": 18
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Martin Dúbravka"
+   ],
+   "files": 39,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 39,
+ "someoneElse": [
+  [
+   "Dango Ouattara's goal 29112025 (1).jpg",
+   "another player's whole name",
+   "dango ouattara"
+  ],
+  [
+   "Dango Ouattara's goal 29112025 (2).jpg",
+   "another player's whole name",
+   "dango ouattara"
+  ],
+  [
+   "Kyle Walker 29112025 (5).jpg",
+   "another player's whole name",
+   "kyle walker"
+  ],
+  [
+   "Kyle Walker and Hannibal Mejbri 29112025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Martin Dúbravka, Kyle Walker and Josh Laurent 29112025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Martin Dúbravka, Kyle Walker and Josh Laurent 29112025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "West Ham United v Burnley 08112025 (3).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "West Ham United v Burnley 08112025 (4).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Martin Dubravka 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Martin_Dubravka_2018.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Martin_Dubravka_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 442,
+    "h": 430,
+    "original": true
+   },
+   "original": {
+    "w": 442,
+    "h": 430,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Martin_Dubravka_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2018-05-13",
+   "object": "Martin Dubravka 2018",
+   "desc": "Martin Dubravka 2018",
+   "cats": [
+    "FA Premier League season 2018-2019",
+    "Martin Dúbravka"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Martin Dúbravka"
+    ]
+   ],
+   "photoKey": "martindubravka2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "442 x 430: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Martin Dúbravka 29112025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Martin_D%C3%BAbravka_29112025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Martin_D%C3%BAbravka_29112025_%281%29.jpg/500px-Martin_D%C3%BAbravka_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 729,
+    "original": false
+   },
+   "original": {
+    "w": 1566,
+    "h": 2282,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Martin_D%C3%BAbravka_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 13:03:11",
+   "object": "Martin Dúbravka 29112025 (1)",
+   "desc": "Martin Dúbravka arriving at Brentford Community Stadium prior to the match between Brentford and Burnley.",
+   "cats": [
+    "Brentford v Burnley, 29 November 2025",
+    "Martin Dúbravka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Martin Dúbravka"
+    ]
+   ],
+   "photoKey": "martindubravka291120251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Martin Dúbravka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1566 x 2282: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Martin Dúbravka 29112025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Martin_D%C3%BAbravka_29112025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Martin_D%C3%BAbravka_29112025_%282%29.jpg/500px-Martin_D%C3%BAbravka_29112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Martin_D%C3%BAbravka_29112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 16:05:18",
+   "object": "Martin Dúbravka 29112025 (2)",
+   "desc": "Martin Dúbravka about to take a goal kick during the match between Brentford and Burnley.",
+   "cats": [
+    "Brentford v Burnley, 29 November 2025",
+    "Martin Dúbravka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Martin Dúbravka"
+    ]
+   ],
+   "photoKey": "martindubravka291120252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Martin Dúbravka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Martin Dúbravka IMG 3875.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Martin_D%C3%BAbravka_IMG_3875.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Martin_D%C3%BAbravka_IMG_3875.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 416,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 416,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Martin_D%C3%BAbravka_IMG_3875.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Amarhgil",
+   "date": "2010-09-28",
+   "object": "Martin Dúbravka IMG 3875",
+   "desc": "Martin Dúbravka",
+   "cats": [
+    "Martin Dúbravka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Martin Dúbravka"
+    ]
+   ],
+   "photoKey": "martindubravkaimg3875",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Martin Dúbravka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "416 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:15:24.093Z"
+}

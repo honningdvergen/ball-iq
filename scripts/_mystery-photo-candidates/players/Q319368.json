@@ -1,0 +1,427 @@
+{
+ "id": "Q319368",
+ "name": "Oleh Protasov",
+ "era": "everyone else",
+ "rank": 559,
+ "category": "Oleh Protasov",
+ "categoriesOnRecord": [
+  "Oleh Protasov"
+ ],
+ "p18": [
+  "Oleh Protasov4.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Oleh Protasov"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Oleh Protasov4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oleh_Protasov4.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Oleh_Protasov4.jpg/500px-Oleh_Protasov4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 710,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 757,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Oleh_Protasov4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Шорох Сергей",
+   "date": "2011",
+   "object": "Oleh Protasov4",
+   "desc": "Oleh Protasov",
+   "cats": [
+    "Oleh Protasov"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Oleh Protasov"
+    ]
+   ],
+   "photoKey": "olehprotasov4",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "533 x 757: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Oleh Protasov.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oleh_Protasov.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Oleh_Protasov.jpg/500px-Oleh_Protasov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 459,
+    "original": false
+   },
+   "original": {
+    "w": 726,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Oleh_Protasov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Шорох Сергей",
+   "date": "2010",
+   "object": "Oleh Protasov",
+   "desc": "Oleh Protasov",
+   "cats": [
+    "Oleh Protasov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oleh Protasov"
+    ]
+   ],
+   "photoKey": "olehprotasov",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oleh Protasov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "726 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Mahdalynivka School Stadium Reopening 6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mahdalynivka_School_Stadium_Reopening_6.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mahdalynivka_School_Stadium_Reopening_6.jpg/500px-Mahdalynivka_School_Stadium_Reopening_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 912,
+    "h": 608,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Mahdalynivka_School_Stadium_Reopening_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Дніпропетровська обласна державна адміністрація",
+   "date": "2019-04-18",
+   "object": "Mahdalynivka School Stadium Reopening 6",
+   "desc": "Ukrainian football coach Oleh Protasov at the reopening after renovation of Mahdalynivka School Stadium in Mahdalynivka , Dnipropetrovsk Oblast, Ukraine",
+   "cats": [
+    "Mahdalynivka School Stadium",
+    "Oleh Protasov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oleh Protasov"
+    ]
+   ],
+   "photoKey": "mahdalynivkaschoolstadiumreopening6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oleh Protasov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "912 x 608: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Mahdalynivka School Stadium Reopening 7.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mahdalynivka_School_Stadium_Reopening_7.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Mahdalynivka_School_Stadium_Reopening_7.jpg/500px-Mahdalynivka_School_Stadium_Reopening_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 912,
+    "h": 608,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Mahdalynivka_School_Stadium_Reopening_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Дніпропетровська обласна державна адміністрація",
+   "date": "2019-04-18",
+   "object": "Mahdalynivka School Stadium Reopening 7",
+   "desc": "Ukrainian football coach Oleh Protasov at the reopening after renovation of Mahdalynivka School Stadium in Mahdalynivka , Dnipropetrovsk Oblast, Ukraine",
+   "cats": [
+    "Mahdalynivka School Stadium",
+    "Oleh Protasov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oleh Protasov"
+    ]
+   ],
+   "photoKey": "mahdalynivkaschoolstadiumreopening7",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oleh Protasov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "912 x 608: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Oleh Protasov3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oleh_Protasov3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Oleh_Protasov3.jpg/500px-Oleh_Protasov3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 537,
+    "original": false
+   },
+   "original": {
+    "w": 509,
+    "h": 547,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Oleh_Protasov3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Шорох Сергей",
+   "date": "2010",
+   "object": "Oleh Protasov3",
+   "desc": "Oleh Protasov",
+   "cats": [
+    "Oleh Protasov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oleh Protasov"
+    ]
+   ],
+   "photoKey": "olehprotasov3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oleh Protasov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "509 x 547: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Mahdalynivka School Stadium Reopening 8.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mahdalynivka_School_Stadium_Reopening_8.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Mahdalynivka_School_Stadium_Reopening_8.jpg/500px-Mahdalynivka_School_Stadium_Reopening_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 912,
+    "h": 608,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Mahdalynivka_School_Stadium_Reopening_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Дніпропетровська обласна державна адміністрація",
+   "date": "2019-04-18",
+   "object": "Mahdalynivka School Stadium Reopening 8",
+   "desc": "Ukrainian football coach Oleh Protasov at the reopening after renovation of Mahdalynivka School Stadium in Mahdalynivka , Dnipropetrovsk Oblast, Ukraine",
+   "cats": [
+    "Mahdalynivka School Stadium",
+    "Oleh Protasov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oleh Protasov"
+    ]
+   ],
+   "photoKey": "mahdalynivkaschoolstadiumreopening8",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oleh Protasov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "912 x 608: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Oleh Protasov1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oleh_Protasov1.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Oleh_Protasov1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 491,
+    "h": 553,
+    "original": true
+   },
+   "original": {
+    "w": 491,
+    "h": 553,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Oleh_Protasov1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Шорох Сергей",
+   "date": "2010",
+   "object": "Oleh Protasov1",
+   "desc": "Oleh Protasov",
+   "cats": [
+    "Oleh Protasov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oleh Protasov"
+    ]
+   ],
+   "photoKey": "olehprotasov1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oleh Protasov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "491 x 553: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Mahdalynivka School Stadium Reopening 9.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mahdalynivka_School_Stadium_Reopening_9.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mahdalynivka_School_Stadium_Reopening_9.jpg/500px-Mahdalynivka_School_Stadium_Reopening_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 912,
+    "h": 608,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Mahdalynivka_School_Stadium_Reopening_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Дніпропетровська обласна державна адміністрація",
+   "date": "2019-04-18",
+   "object": "Mahdalynivka School Stadium Reopening 9",
+   "desc": "Ukrainian football coach Oleh Protasov at the reopening after renovation of Mahdalynivka School Stadium in Mahdalynivka , Dnipropetrovsk Oblast, Ukraine",
+   "cats": [
+    "Mahdalynivka School Stadium",
+    "Oleh Protasov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oleh Protasov"
+    ]
+   ],
+   "photoKey": "mahdalynivkaschoolstadiumreopening9",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oleh Protasov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "912 x 608: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Oleh Protasov2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oleh_Protasov2.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Oleh_Protasov2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 471,
+    "h": 532,
+    "original": true
+   },
+   "original": {
+    "w": 471,
+    "h": 532,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Oleh_Protasov2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Шорох Сергей",
+   "date": "2010",
+   "object": "Oleh Protasov2",
+   "desc": "Oleh Protasov",
+   "cats": [
+    "Oleh Protasov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oleh Protasov"
+    ]
+   ],
+   "photoKey": "olehprotasov2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oleh Protasov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "471 x 532: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-03T17:39:20.919Z"
+}

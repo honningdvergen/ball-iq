@@ -1,0 +1,60 @@
+{
+ "id": "Q117312887",
+ "name": "Fermín López",
+ "era": "playing now",
+ "rank": 1750,
+ "category": "Fermín López",
+ "categoriesOnRecord": [
+  "Fermín López"
+ ],
+ "p18": [
+  "Fermín López (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fermín López"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Spanish pre-match preparations - Japan vs. Spain, 2024 Summer Olympic men's association football, 2024-08-02.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Uzbekistan vs. Spain, 2024 Summer Olympic men's association football, 2024-07-24 (248) - Fermín López.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Fermín López (cropped).jpg",
+   "description: another player's last name",
+   "marin"
+  ],
+  [
+   "Fermín López.jpg",
+   "description: another player's last name",
+   "marin"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:55:04.240Z"
+}

@@ -1,0 +1,87 @@
+{
+ "id": "Q210117",
+ "name": "Shū Kurata",
+ "era": "everyone else",
+ "rank": 677,
+ "category": "Shu Kurata",
+ "categoriesOnRecord": [
+  "Shu Kurata"
+ ],
+ "p18": [
+  "Shu Kurata 2017 (36700073003) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Shu Kurata"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Shun Nagasawa 2017 (1).jpg",
+   "another player's whole name",
+   "shun nagasawa"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Shu Kurata 2017 (36700073003) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shu_Kurata_2017_(36700073003)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Shu_Kurata_2017_%2836700073003%29_%28cropped%29.jpg/500px-Shu_Kurata_2017_%2836700073003%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 689,
+    "h": 1034,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Shu_Kurata_2017_%2836700073003%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2017-09-09 19:06",
+   "object": "Shu Kurata 2017 (36700073003) (cropped)",
+   "desc": "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-24.jpg",
+   "cats": [
+    "Gamba Osaka vs Vissel Kobe, 9 September 2017",
+    "Shu Kurata"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Shu Kurata"
+    ]
+   ],
+   "photoKey": "shukurata201736700073003",
+   "photoNumber": "36700073003",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "689 x 1034: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:40:19.150Z"
+}

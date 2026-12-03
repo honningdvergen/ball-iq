@@ -1,0 +1,42 @@
+{
+ "id": "Q467210",
+ "name": "Takashi Fukunishi",
+ "era": "everyone else",
+ "rank": 691,
+ "category": "Takashi Fukunishi",
+ "categoriesOnRecord": [
+  "Takashi Fukunishi"
+ ],
+ "p18": [
+  "Takashi Fukunishi 2012.JPG"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 6,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Takashi Fukunishi"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "doubts": [
+  [
+   "Takashi Fukunishi 2012.JPG",
+   "its text names another player",
+   "\"naoki matsuda\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:40:31.167Z"
+}

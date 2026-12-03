@@ -1,0 +1,87 @@
+{
+ "id": "Q331968",
+ "name": "Yuji Nakazawa",
+ "era": "everyone else",
+ "rank": 429,
+ "category": "Yuji Nakazawa",
+ "categoriesOnRecord": [
+  "Yuji Nakazawa"
+ ],
+ "p18": [
+  "Nakazawa 20080622.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 7,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yuji Nakazawa"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Yuji Nakazawa and Hide Nakatoshi 20120122.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nakazawa 20080622.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nakazawa_20080622.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Nakazawa_20080622.jpg/500px-Nakazawa_20080622.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 746,
+    "original": false
+   },
+   "original": {
+    "w": 1289,
+    "h": 1923,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Nakazawa_20080622.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Neier",
+   "date": "2008-06-22",
+   "object": "Nakazawa 20080622",
+   "desc": "Yuji Nakazawa , during Japan 's world cup qualifier against Bahrain on June 22 , 2008",
+   "cats": [
+    "Yuji Nakazawa"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yuji Nakazawa"
+    ]
+   ],
+   "photoKey": "nakazawa20080622",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1289 x 1923: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:38:04.737Z"
+}

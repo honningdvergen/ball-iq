@@ -1,0 +1,177 @@
+{
+ "id": "Q66737676",
+ "name": "Djibril Sidibé",
+ "era": "playing now",
+ "rank": 1757,
+ "category": "Djibril Sidibé",
+ "categoriesOnRecord": [
+  "Djibril Sidibé"
+ ],
+ "p18": [
+  "Djibril Sidibé.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 3,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Djibril Sidibé"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "France champion of the Football World Cup Russia 2018 (Mabppé, Griezmann, Nabil Fekir, Olivier Giroud)).jpg",
+   "another player's whole name",
+   "nabil fekir"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Djibril Sidibé.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Djibril_Sidib%C3%A9.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Djibril_Sidib%C3%A9.jpg/500px-Djibril_Sidib%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 644,
+    "h": 967,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Djibril_Sidib%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-03-26 15:55:02",
+   "object": "Djibril Sidibé",
+   "desc": "Звёзды сборной Франции готовятся к матчу с Россией",
+   "cats": [
+    "Djibril Sidibé",
+    "Russia vs. France, 27 March 2018"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Djibril Sidibé"
+    ]
+   ],
+   "photoKey": "djibrilsidibe",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "644 x 967: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "CSKA-Monaco (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSKA-Monaco_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/CSKA-Monaco_%281%29.jpg/500px-CSKA-Monaco_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 860,
+    "original": false
+   },
+   "original": {
+    "w": 564,
+    "h": 970,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/CSKA-Monaco_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-10-19 19:31:49",
+   "object": "CSKA-Monaco (1)",
+   "desc": "Djibril Sidibé",
+   "cats": [
+    "Djibril Sidibé",
+    "Players of AS Monaco"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Djibril Sidibé"
+    ]
+   ],
+   "photoKey": "cskamonaco1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Djibril Sidibé\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "564 x 970: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "FRA-ARG (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FRA-ARG_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/FRA-ARG_%287%29.jpg/500px-FRA-ARG_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 380,
+    "original": false
+   },
+   "original": {
+    "w": 1247,
+    "h": 948,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/FRA-ARG_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-02 22:30:57",
+   "object": "FRA-ARG (7)",
+   "desc": "Djibril Sidibé",
+   "cats": [
+    "2018 FIFA World Cup Match 50, France v Argentina",
+    "Djibril Sidibé"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Djibril Sidibé"
+    ]
+   ],
+   "photoKey": "fraarg7",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Djibril Sidibé\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1247 x 948: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:56:29.226Z"
+}

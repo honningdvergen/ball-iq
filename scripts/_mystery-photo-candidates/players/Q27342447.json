@@ -1,0 +1,139 @@
+{
+ "id": "Q27342447",
+ "name": "Andriy Lunin",
+ "era": "playing now",
+ "rank": 1883,
+ "category": "Andriy Lunin",
+ "categoriesOnRecord": [
+  "Andriy Lunin"
+ ],
+ "p18": [
+  "Андрей Лунин. 12 октября 2018 года — 915374 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "not a picture": 1,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Andriy Lunin"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Ofrenda de la Liga y la Champions-23-L.Millán (52109789820).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-50-L.Millán (52109789010).jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Andriy Lunin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andriy_Lunin.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Andriy_Lunin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 418,
+    "h": 576,
+    "original": true
+   },
+   "original": {
+    "w": 418,
+    "h": 576,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Andriy_Lunin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Олег Дубина",
+   "date": "2016-11-20",
+   "object": "Andriy Lunin",
+   "desc": "Андрій Лунін - український футболіст, воротар",
+   "cats": [
+    "2016-11-20 Vorskla Poltava vs Dnipro",
+    "Andriy Lunin"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andriy Lunin"
+    ]
+   ],
+   "photoKey": "andriylunin",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andriy Lunin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "418 x 576: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Andriy Lunin, Real Madrid, 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andriy_Lunin,_Real_Madrid,_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Andriy_Lunin%2C_Real_Madrid%2C_2022.jpg/500px-Andriy_Lunin%2C_Real_Madrid%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 681,
+    "original": false
+   },
+   "original": {
+    "w": 2257,
+    "h": 3076,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Andriy_Lunin%2C_Real_Madrid%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Fotografías Archimadrid.es",
+   "date": "2022-05-29 17:35",
+   "object": "Andriy Lunin, Real Madrid, 2022",
+   "desc": "Real Madrid offers the Champions League and the League trophies to the Virgin of Almudena.",
+   "cats": [
+    "Andriy Lunin",
+    "Celebrations of Real Madrid C.F.",
+    "May 2022 in Madrid",
+    "UEFA Champions League Final 2022"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andriy Lunin"
+    ]
+   ],
+   "photoKey": "andriyluninrealmadrid2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andriy Lunin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2257 x 3076: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T17:57:07.262Z"
+}

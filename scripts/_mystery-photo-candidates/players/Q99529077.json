@@ -1,0 +1,131 @@
+{
+ "id": "Q99529077",
+ "name": "Giorgi Mamardashvili",
+ "era": "playing now",
+ "rank": 2691,
+ "category": "Giorgi Mamardashvili",
+ "categoriesOnRecord": [
+  "Giorgi Mamardashvili"
+ ],
+ "p18": [
+  "Giorgi Mamardashvili 04012026 (1).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Giorgi Mamardashvili"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Giorgi Mamardashvili Valencia 2021.png",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Giorgi Mamardashvili 04012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giorgi_Mamardashvili_04012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Giorgi_Mamardashvili_04012026_%281%29.jpg/500px-Giorgi_Mamardashvili_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 495,
+    "original": false
+   },
+   "original": {
+    "w": 2617,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Giorgi_Mamardashvili_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:41:17",
+   "object": "Giorgi Mamardashvili 04012026 (1)",
+   "desc": "Giorgi Mamardashvili arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Giorgi Mamardashvili"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Giorgi Mamardashvili"
+    ]
+   ],
+   "photoKey": "giorgimamardashvili040120261",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2617 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Giorgi Mamardashvili 04012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giorgi_Mamardashvili_04012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Giorgi_Mamardashvili_04012026_%282%29.jpg/500px-Giorgi_Mamardashvili_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 857,
+    "original": false
+   },
+   "original": {
+    "w": 1124,
+    "h": 1926,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Giorgi_Mamardashvili_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 14:09:06",
+   "object": "Giorgi Mamardashvili 04012026 (2)",
+   "desc": "Giorgi Mamardashvili training prior to the match between Fulham and Liverpool.",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Giorgi Mamardashvili"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Giorgi Mamardashvili"
+    ]
+   ],
+   "photoKey": "giorgimamardashvili040120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Giorgi Mamardashvili\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1124 x 1926: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:26:24.799Z"
+}

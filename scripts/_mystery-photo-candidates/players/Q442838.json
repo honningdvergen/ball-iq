@@ -1,0 +1,487 @@
+{
+ "id": "Q442838",
+ "name": "Marcos Alonso Mendoza",
+ "era": "playing now",
+ "rank": 1225,
+ "category": "Marcos Alonso (footballer)",
+ "categoriesOnRecord": [
+  "Marcos Alonso (footballer)"
+ ],
+ "p18": [
+  "2021 FIFA Club World Cup Final - 28 (Marcos Alonso).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 11,
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 16,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 63,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marcos Alonso (footballer)"
+   ],
+   "files": 104,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 104,
+ "someoneElse": [
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 17.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 23.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 25.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 27.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 31.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 32.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 21.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 22.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 23.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 24.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Group photographs of Chelsea, Al Hilal SFC vs Chelsea F.C., 9 February 2022.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "West Brom 0 Chelsea 4 (37635454325).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "West Ham 1 Chelsea 0 (24075965217).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "West Ham 1 Chelsea 0 (25069532828).jpg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "doubts": [
+  [
+   "Marcos Alonso.jpg",
+   "description: another player's last name",
+   "marquitos"
+  ],
+  [
+   "Cfc v liv3.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Marcustammydave.jpg",
+   "its text names another player",
+   "\"tammy abraham\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marcos Alonso in 2018 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Alonso_in_2018_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Marcos_Alonso_in_2018_%28cropped%29.jpg/500px-Marcos_Alonso_in_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1413,
+    "original": false
+   },
+   "original": {
+    "w": 673,
+    "h": 1902,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Marcos_Alonso_in_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff- London Pixels",
+   "date": "2017-08-12 16:46:16",
+   "object": "Marcos Alonso in 2018 (cropped)",
+   "desc": "Chelsea react against referee Craig Pawson's decsion at home to Burnley, August 2017",
+   "cats": [
+    "Chelsea v Burnley, 12 August 2017",
+    "Marcos Alonso (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Alonso (footballer)"
+    ]
+   ],
+   "photoKey": "marcosalonsoin2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Alonso (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "673 x 1902: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Marcos Alonso v Newcastle (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Alonso_v_Newcastle_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Marcos_Alonso_v_Newcastle_%28cropped%29.jpg/500px-Marcos_Alonso_v_Newcastle_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 644,
+    "original": false
+   },
+   "original": {
+    "w": 1226,
+    "h": 1579,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Marcos_Alonso_v_Newcastle_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff-London Pixels",
+   "date": "2018-01-28 14:58:26",
+   "object": "Marcos Alonso v Newcastle (cropped)",
+   "desc": "Chelsea's Marcos Alonso in action against Newcastle Jan 28th 2018",
+   "cats": [
+    "Chelsea v Newcastle United, 28 January 2018",
+    "Marcos Alonso (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Alonso (footballer)"
+    ]
+   ],
+   "photoKey": "marcosalonsovnewcastle",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Alonso (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1226 x 1579: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Marcos Alonso 20170114.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Alonso_20170114.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Marcos_Alonso_20170114.jpg/500px-Marcos_Alonso_20170114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 400,
+    "original": false
+   },
+   "original": {
+    "w": 3185,
+    "h": 2548,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Marcos_Alonso_20170114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2017-01-14 17:50",
+   "object": "Marcos Alonso 20170114",
+   "desc": "Marcos Alonso playing for Chelsea in 2017",
+   "cats": [
+    "Leicester City v Chelsea, 14 January 2017",
+    "Marcos Alonso (footballer)",
+    "Photographs by Chelsea Debs in January 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Alonso (footballer)"
+    ]
+   ],
+   "photoKey": "marcosalonso20170114",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Alonso (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3185 x 2548: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Marcos Alonso 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Alonso_2019.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Marcos_Alonso_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 405,
+    "h": 507,
+    "original": true
+   },
+   "original": {
+    "w": 405,
+    "h": 507,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Marcos_Alonso_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "ApaApJt",
+   "date": "2019-07-17",
+   "object": "Marcos Alonso 2019",
+   "desc": "2019, Yokohama, Japan.",
+   "cats": [
+    "Marcos Alonso (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Alonso (footballer)"
+    ]
+   ],
+   "photoKey": "marcosalonso2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Alonso (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "405 x 507: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Marcos Alonso v Newcastle.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Alonso_v_Newcastle.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Marcos_Alonso_v_Newcastle.jpg/500px-Marcos_Alonso_v_Newcastle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 614,
+    "original": false
+   },
+   "original": {
+    "w": 1900,
+    "h": 2333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Marcos_Alonso_v_Newcastle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff-London Pixels",
+   "date": "2018-01-28 14:58:26",
+   "object": "Marcos Alonso v Newcastle",
+   "desc": "Chelsea's Marcos Alonso in action against Newcastle Jan 28th 2018",
+   "cats": [
+    "Chelsea v Newcastle United, 28 January 2018",
+    "Marcos Alonso (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Alonso (footballer)"
+    ]
+   ],
+   "photoKey": "marcosalonsovnewcastle",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Alonso (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1900 x 2333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Actionvbrightonoct2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Actionvbrightonoct2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Actionvbrightonoct2019.jpg/500px-Actionvbrightonoct2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 364,
+    "original": false
+   },
+   "original": {
+    "w": 2080,
+    "h": 1515,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Actionvbrightonoct2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff London-Pixels",
+   "date": "2019-09-28 14:40:25",
+   "object": "Actionvbrightonoct2019",
+   "desc": "Marcos Alonso heads away for Chelsea v Brighton October 2019",
+   "cats": [
+    "Brighton A.F.C.",
+    "FA Premier League season 2019-2020",
+    "Marcos Alonso (footballer)",
+    "Players of Chelsea FC",
+    "Stamford Bridge (stadium)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Alonso (footballer)"
+    ]
+   ],
+   "photoKey": "actionvbrightonoct2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Alonso (footballer)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2080 x 1515: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Alonsobrightonoct2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alonsobrightonoct2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Alonsobrightonoct2019.jpg/500px-Alonsobrightonoct2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 379,
+    "original": false
+   },
+   "original": {
+    "w": 2080,
+    "h": 1578,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Alonsobrightonoct2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff London-Pixels",
+   "date": "2019-09-28 14:35:06",
+   "object": "Alonsobrightonoct2019",
+   "desc": "Marcos Alonso Chelsea v Brighton Oct 2019",
+   "cats": [
+    "FA Premier League season 2019-2020",
+    "Marcos Alonso (footballer)",
+    "Players of Brighton & Hove Albion FC",
+    "Stamford Bridge (stadium)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Alonso (footballer)"
+    ]
+   ],
+   "photoKey": "alonsobrightonoct2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Alonso (footballer)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2080 x 1578: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Marcos Alonso 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Alonso_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Marcos_Alonso_2015.jpg/500px-Marcos_Alonso_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 597,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Marcos_Alonso_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2015-04-16",
+   "object": "Marcos Alonso 2015",
+   "desc": "Marcos Alonso playing for ACF Fiorentina in an away match against Dynamo Kiev in UEFA Europa League on 16 April 2015",
+   "cats": [
+    "2015-04-16 Dynamo Kyiv vs Fiorentina",
+    "Marcos Alonso (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Alonso (footballer)"
+    ]
+   ],
+   "photoKey": "marcosalonso2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Alonso (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "900 x 597: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-03T17:48:21.308Z"
+}

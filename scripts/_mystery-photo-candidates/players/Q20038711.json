@@ -1,0 +1,208 @@
+{
+ "id": "Q20038711",
+ "name": "Kō Itakura",
+ "era": "playing now",
+ "rank": 1474,
+ "category": "Kō Itakura",
+ "categoriesOnRecord": [
+  "Kō Itakura"
+ ],
+ "p18": [
+  "Kō Itakura - 板倉堰.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kō Itakura"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (1).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (2).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (3).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (4).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (5).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (6).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (9).jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kō Itakura - 板倉堰.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C5%8D_Itakura_-_%E6%9D%BF%E5%80%89%E5%A0%B0.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/K%C5%8D_Itakura_-_%E6%9D%BF%E5%80%89%E5%A0%B0.jpg/500px-K%C5%8D_Itakura_-_%E6%9D%BF%E5%80%89%E5%A0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 696,
+    "original": false
+   },
+   "original": {
+    "w": 794,
+    "h": 1106,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/K%C5%8D_Itakura_-_%E6%9D%BF%E5%80%89%E5%A0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "McRonaldo9",
+   "date": "2021-05-01",
+   "object": "Kō Itakura - 板倉堰",
+   "desc": "サッカー選手",
+   "cats": [
+    "Kō Itakura"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kō Itakura"
+    ]
+   ],
+   "photoKey": "koitakura",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "794 x 1106: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ko Itakura (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko_Itakura_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Ko_Itakura_%28cropped%29.jpg/500px-Ko_Itakura_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 685,
+    "original": false
+   },
+   "original": {
+    "w": 1373,
+    "h": 1882,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ko_Itakura_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mtjonenfa",
+   "date": "2026-01-11",
+   "object": "Ko Itakura (cropped)",
+   "desc": "Ko Itakura in match against Telstar.",
+   "cats": [
+    "Kō Itakura",
+    "Number 4 on sportswear",
+    "Sportspeople from Japan in 2026",
+    "Telstar v Ajax, 11 January 2026",
+    "Young men of Japan in 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kō Itakura"
+    ]
+   ],
+   "photoKey": "koitakura",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kō Itakura\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1373 x 1882: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ko Itakura.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko_Itakura.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ko_Itakura.jpg/500px-Ko_Itakura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5333,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Ko_Itakura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mtjonenfa",
+   "date": "2026-01-11",
+   "object": "Ko Itakura",
+   "desc": "Ko Itakura in match against Telstar.",
+   "cats": [
+    "Kō Itakura",
+    "Telstar v Ajax, 11 January 2026",
+    "Vítězslav Jaroš"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kō Itakura"
+    ]
+   ],
+   "photoKey": "koitakura",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kō Itakura\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5333 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:49:47.088Z"
+}

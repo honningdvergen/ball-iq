@@ -1,0 +1,194 @@
+{
+ "id": "Q76955",
+ "name": "Michihiro Yasuda",
+ "era": "playing now",
+ "rank": 659,
+ "category": "Michihiro Yasuda",
+ "categoriesOnRecord": [
+  "Michihiro Yasuda"
+ ],
+ "p18": [
+  "Yasuda 20080622.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 4,
+  "file name: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Michihiro Yasuda"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Akira Kaji - Sota Nakazawa.jpg",
+   "another player's whole name",
+   "akira kaji"
+  ],
+  [
+   "Douglas Maradona Campos Dangui - Michihiro Yasuda.jpg",
+   "another player's last name",
+   "douglas"
+  ],
+  [
+   "Hiroki Ito - Juninho.jpg",
+   "another player's whole name",
+   "hiroki ito"
+  ],
+  [
+   "Takashi Usami - Takahiro Futagawa.jpg",
+   "another player's whole name",
+   "takashi usami"
+  ],
+  [
+   "Yoshito Okubo&Michihiro Yasuda 2024-06 at Hanazono Rugby Stadium.jpg",
+   "another player's whole name",
+   "yoshito okubo"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yasuda 20080622.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasuda_20080622.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Yasuda_20080622.jpg/500px-Yasuda_20080622.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 459,
+    "original": false
+   },
+   "original": {
+    "w": 969,
+    "h": 889,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Yasuda_20080622.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Neier",
+   "date": "2008-06-22",
+   "object": "Yasuda 20080622",
+   "desc": "Michihiro Yasuda , during Japan 's world cup qualifier against Bahrain on June 22 , 2008",
+   "cats": [
+    "Michihiro Yasuda"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Michihiro Yasuda"
+    ]
+   ],
+   "photoKey": "yasuda20080622",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "969 x 889: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Michihiro Yasuda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michihiro_Yasuda.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Michihiro_Yasuda.jpg/500px-Michihiro_Yasuda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 904,
+    "h": 1130,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Michihiro_Yasuda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2010-09-25 20:55",
+   "object": "Michihiro Yasuda",
+   "desc": "Michihiro Yasuda, cropped from Kawasaki Frontale vs Gamba Osaka_464",
+   "cats": [
+    "Kawasaki Frontale vs Gamba Osaka 25092010",
+    "Michihiro Yasuda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michihiro Yasuda"
+    ]
+   ],
+   "photoKey": "michihiroyasuda",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michihiro Yasuda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "904 x 1130: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Michihiro Yasuda-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michihiro_Yasuda-2.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Michihiro_Yasuda-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 484,
+    "h": 1068,
+    "original": true
+   },
+   "original": {
+    "w": 484,
+    "h": 1068,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Michihiro_Yasuda-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2010-09-25 20:54",
+   "object": "Michihiro Yasuda-2",
+   "desc": "Kawasaki Frontale vs Gamba Osaka_436",
+   "cats": [
+    "Kawasaki Frontale vs Gamba Osaka 25092010",
+    "Michihiro Yasuda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michihiro Yasuda"
+    ]
+   ],
+   "photoKey": "michihiroyasuda2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michihiro Yasuda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "484 x 1068: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:40:15.128Z"
+}

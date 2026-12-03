@@ -1,0 +1,42 @@
+{
+ "id": "Q348407",
+ "name": "Domenico Berardi",
+ "era": "playing now",
+ "rank": 1828,
+ "category": "Domenico Berardi",
+ "categoriesOnRecord": [
+  "Domenico Berardi"
+ ],
+ "p18": [
+  "Domenico Berardi, Palazzo Chigi, 2021.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Domenico Berardi"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Matteo Berrettini and Domenico Berardi, Palazzo Chigi, 2021.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:12:39.442Z"
+}

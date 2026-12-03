@@ -1,0 +1,88 @@
+{
+ "id": "Q20204829",
+ "name": "Federico Dimarco",
+ "era": "playing now",
+ "rank": 2492,
+ "category": "Federico Dimarco",
+ "categoriesOnRecord": [
+  "Federico Dimarco"
+ ],
+ "p18": [
+  "Norway Italy - June 2025 A 26 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Federico Dimarco"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "FC Internazionale Milano v US Sassuolo Calcio, 21 September 2025 - 05 (Woyo Coulibaly).jpg",
+   "another player's last name",
+   "coulibaly"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09) 73 - Federico Dimarco (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Inter_Mailand_(Testspiel_2023-08-09)_73_-_Federico_Dimarco_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/FC_Salzburg_gegen_Inter_Mailand_%28Testspiel_2023-08-09%29_73_-_Federico_Dimarco_%28cropped%29.jpg/500px-FC_Salzburg_gegen_Inter_Mailand_%28Testspiel_2023-08-09%29_73_-_Federico_Dimarco_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 711,
+    "original": false
+   },
+   "original": {
+    "w": 950,
+    "h": 1350,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/FC_Salzburg_gegen_Inter_Mailand_%28Testspiel_2023-08-09%29_73_-_Federico_Dimarco_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Original: Werner100359 / Derivative work: Danyele",
+   "date": "Taken on 9 August 2023, 18:04:31",
+   "object": "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09) 73 - Federico Dimarco (cropped)",
+   "desc": "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09): Federico Dimarco.",
+   "cats": [
+    "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09)",
+    "Federico Dimarco"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Dimarco"
+    ]
+   ],
+   "photoKey": "fcsalzburggegenintermailandtestspiel2023080973federicodimarco",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Dimarco\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "950 x 1350: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:20:40.001Z"
+}

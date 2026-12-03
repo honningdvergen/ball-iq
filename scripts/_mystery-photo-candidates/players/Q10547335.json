@@ -1,0 +1,360 @@
+{
+ "id": "Q10547335",
+ "name": "John McGinn",
+ "era": "playing now",
+ "rank": 2195,
+ "category": "John McGinn",
+ "categoriesOnRecord": [
+  "John McGinn"
+ ],
+ "p18": [
+  "John McGinn Scotland v Bolivia 6 June 2026-3.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 9,
+  "file name: a joining word": 11,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "John McGinn"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "-2019-10-05 Carrow Road, Norwich city V Aston Villa, (score 1-5).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "-2021-12-14 Norwich City V Aston Villa, (0-2) (6).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "-2021-12-14 Norwich City V Aston Villa, (0-2) (8).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "First Minister meets with Scottish National Football Team (2 John McGinn) (cropped).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "First Minister meets with Scottish National Football Team (2) (cropped).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "First Minister meets with Scottish National Football Team (2).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "First Minister meets with Scottish National Football Team (2, John McGinn) (cropped).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "First Minister meets with Scottish National Football Team - 55168603663 (McGinn cropped).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "First Minister meets with Scottish National Football Team - 55168603663.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "First Minister meets with Scottish National Football Team.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Free kick wall with man on ground Manchester United v Aston Villa, 25 Septemxber 2021 (13) (cropped).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (13).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (24).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (26).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (27).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (32).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (43).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 12 (John McGinn).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 16.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "John McGinn Scotland v Bolivia 6 June 2026-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_McGinn_Scotland_v_Bolivia_6_June_2026-3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/John_McGinn_Scotland_v_Bolivia_6_June_2026-3.jpg/500px-John_McGinn_Scotland_v_Bolivia_6_June_2026-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3750,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/John_McGinn_Scotland_v_Bolivia_6_June_2026-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-06 14:50:35",
+   "object": "John McGinn Scotland v Bolivia 6 June 2026-3",
+   "desc": "John McGinn during Scotland v Bolivia 6 June 2026",
+   "cats": [
+    "John McGinn",
+    "Scotland v Bolivia, 6 June 2026"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "John McGinn"
+    ]
+   ],
+   "photoKey": "johnmcginnscotlandvbolivia6june20263",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3750 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "John McGinn 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_McGinn_2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/John_McGinn_2023.jpg/500px-John_McGinn_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1920,
+    "h": 2560,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/John_McGinn_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Kenny Rowland",
+   "date": "2023-07-26 21:07:11",
+   "object": "John McGinn 2023",
+   "desc": "John McGinn (Aston Villa FC) before the Premier League Summer Series match in Orlando, Florida on July 26, 2023",
+   "cats": [
+    "Fulham v Aston Villa, 26 July 2023",
+    "John McGinn"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John McGinn"
+    ]
+   ],
+   "photoKey": "johnmcginn2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John McGinn\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1920 x 2560: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "John McGinn 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_McGinn_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/John_McGinn_2019.jpg/500px-John_McGinn_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 628,
+    "original": false
+   },
+   "original": {
+    "w": 728,
+    "h": 914,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/John_McGinn_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Джалалян",
+   "date": "2019-10-10",
+   "object": "John McGinn 2019",
+   "desc": "Scottish footballer John McGinn on 10 October 2019, during the 2020 UEFA European Championship qualifying match between Scotland and Russia in Moscow.",
+   "cats": [
+    "John McGinn",
+    "Russia vs. Scotland, 10 October 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John McGinn"
+    ]
+   ],
+   "photoKey": "johnmcginn2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John McGinn\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "728 x 914: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "John McGinn Scotland v Bolivia 6 June 2026-141.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_McGinn_Scotland_v_Bolivia_6_June_2026-141.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/John_McGinn_Scotland_v_Bolivia_6_June_2026-141.jpg/500px-John_McGinn_Scotland_v_Bolivia_6_June_2026-141.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/John_McGinn_Scotland_v_Bolivia_6_June_2026-141.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-06 17:25:06",
+   "object": "John McGinn Scotland v Bolivia 6 June 2026-141",
+   "desc": "John McGinn during Scotland v Bolivia 6 June 2026",
+   "cats": [
+    "Carlos Melgar",
+    "John McGinn",
+    "Scotland v Bolivia, 6 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John McGinn"
+    ]
+   ],
+   "photoKey": "johnmcginnscotlandvbolivia6june2026141",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John McGinn\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "John McGinn Scotland v Bolivia 6 June 2026-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_McGinn_Scotland_v_Bolivia_6_June_2026-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/John_McGinn_Scotland_v_Bolivia_6_June_2026-2.jpg/500px-John_McGinn_Scotland_v_Bolivia_6_June_2026-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3750,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/John_McGinn_Scotland_v_Bolivia_6_June_2026-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-06 14:50:31",
+   "object": "John McGinn Scotland v Bolivia 6 June 2026-2",
+   "desc": "John McGinn during Scotland v Bolivia 6 June 2026",
+   "cats": [
+    "John McGinn",
+    "Scotland v Bolivia, 6 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John McGinn"
+    ]
+   ],
+   "photoKey": "johnmcginnscotlandvbolivia6june20262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John McGinn\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3750 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T18:17:11.914Z"
+}

@@ -1,0 +1,181 @@
+{
+ "id": "Q454910",
+ "name": "Juan Jesus",
+ "era": "playing now",
+ "rank": 2130,
+ "category": "Juan Jesus",
+ "categoriesOnRecord": [
+  "Juan Jesus"
+ ],
+ "p18": [
+  "Juan Jesus Inter.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Juan Jesus"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Juan Guilherme Nunes Jesus Inter.jpg",
+   "another player's last name",
+   "guilherme"
+  ],
+  [
+   "Juan Guilherme Nunes Jesus.jpg",
+   "another player's last name",
+   "guilherme"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Juan Jesus Inter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juan_Jesus_Inter.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Juan_Jesus_Inter.jpg/500px-Juan_Jesus_Inter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 394,
+    "original": false
+   },
+   "original": {
+    "w": 672,
+    "h": 529,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Juan_Jesus_Inter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2014-09-21 19:55:09",
+   "object": "Juan Jesus Inter",
+   "desc": "Juan Jesus warming up before Inter vs Metalist Kharkiv match (UEFA Europa League), september 2014.",
+   "cats": [
+    "2014-09-17 FC Internazionale Milano open training",
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Juan Jesus"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Juan Jesus"
+    ]
+   ],
+   "photoKey": "juanjesusinter",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "672 x 529: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Juan Jesus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juan_Jesus.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Juan_Jesus.jpg/500px-Juan_Jesus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 750,
+    "h": 1334,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Juan_Jesus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fifacareer",
+   "date": "2017-05-26",
+   "object": "Juan Jesus",
+   "desc": "Juan Jesus is a Real Madrid player",
+   "cats": [
+    "Juan Jesus"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juan Jesus"
+    ]
+   ],
+   "photoKey": "juanjesus",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juan Jesus\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "750 x 1334: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Juan Jesus 2014 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juan_Jesus_2014_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Juan_Jesus_2014_%282%29.jpg/500px-Juan_Jesus_2014_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 597,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Juan_Jesus_2014_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2014-09-21 20:17:18",
+   "object": "Juan Jesus 2014 (2)",
+   "desc": "Juan Jesus during Inter vs Metalist Kharkiv match (UEFA Europa League), september 2014.",
+   "cats": [
+    "2014-09-18 Dnipro Dnipropetrovsk vs Internazionale Milano",
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Juan Jesus"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juan Jesus"
+    ]
+   ],
+   "photoKey": "juanjesus20142",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juan Jesus\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "900 x 597: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:15:19.918Z"
+}

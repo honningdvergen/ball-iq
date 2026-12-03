@@ -1,0 +1,114 @@
+{
+ "id": "Q13422031",
+ "name": "Guillermo Varela",
+ "era": "playing now",
+ "rank": 2655,
+ "category": "Guillermo Varela",
+ "categoriesOnRecord": [
+  "Guillermo Varela"
+ ],
+ "p18": [
+  "Guillermo Varela 2022.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "not a picture": 4,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Guillermo Varela"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Guillermo Varela",
+    "Guillermo Varela in 2018"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Guillermo Varela",
+    "Guillermo Varela in 2022"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "2018 FIFA World Cup Group A march EGY-URU - Warm-up.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group A march URU-KSA - Anthems 2.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group A march URU-KSA - Uruguay squad.jpg",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Guillermo Varela 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Guillermo_Varela_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Guillermo_Varela_2021.jpg/500px-Guillermo_Varela_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 400,
+    "original": false
+   },
+   "original": {
+    "w": 1547,
+    "h": 1239,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Guillermo_Varela_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "ФК \"Динамо\" Москва",
+   "date": "2021-02-20",
+   "object": "Guillermo Varela 2021",
+   "desc": "Guillermo Varela with FC Dynamo Moscow in a Russian Cup game against FC Spartak Moscow.",
+   "cats": [
+    "Guillermo Varela",
+    "Sportspeople from Uruguay in 2021"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Guillermo Varela"
+    ]
+   ],
+   "photoKey": "guillermovarela2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Guillermo Varela\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1547 x 1239: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:22:44.034Z"
+}

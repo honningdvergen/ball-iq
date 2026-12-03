@@ -1,0 +1,573 @@
+{
+ "id": "Q18616995",
+ "name": "Ruben Loftus-Cheek",
+ "era": "playing now",
+ "rank": 2364,
+ "category": "Ruben Loftus-Cheek",
+ "categoriesOnRecord": [
+  "Ruben Loftus-Cheek"
+ ],
+ "p18": [
+  "Ruben Loftus-Cheek 2018-06-13 1.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 8,
+  "its text names another player": 2,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ruben Loftus-Cheek"
+   ],
+   "files": 28,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "someoneElse": [
+  [
+   "2017083212319 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0741 - DV3P7067 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083214020 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0497 - AK8I3310 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083214917 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0960 - DV3P7286 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea Vs Maccabi Tel-Aviv (20870303164) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea Vs Maccabi Tel-Aviv (20870303164).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Rico Henry, Walsall FC footballer, Bescot Stadium, September 2015.jpg",
+   "another player's whole name",
+   "rico henry"
+  ]
+ ],
+ "doubts": [
+  [
+   "ENG-PAN (4).jpg",
+   "its text names another player",
+   "\"blas perez\""
+  ],
+  [
+   "France - England U19, 20150331 26.JPG",
+   "its text names another player",
+   "\"ben chilwell\""
+  ],
+  [
+   "Loftus-Cheek Milan Newcastle.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Stefano Pioli\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ruben Loftus-Cheek 2018-06-13 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ruben_Loftus-Cheek_2018-06-13_1.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Ruben_Loftus-Cheek_2018-06-13_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 467,
+    "h": 565,
+    "original": true
+   },
+   "original": {
+    "w": 467,
+    "h": 565,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Ruben_Loftus-Cheek_2018-06-13_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-06-13",
+   "object": "Ruben Loftus-Cheek 2018-06-13 1",
+   "desc": "Ruben Loftus-Cheek during training with England at the 2018 FIFA World Cup",
+   "cats": [
+    "England at the 2018 FIFA World Cup",
+    "Ruben Loftus-Cheek"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ruben Loftus-Cheek"
+    ]
+   ],
+   "photoKey": "rubenloftuscheek201806131",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "467 x 565: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ruben Loftus Cheek 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ruben_Loftus_Cheek_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Ruben_Loftus_Cheek_2014.jpg/500px-Ruben_Loftus_Cheek_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 788,
+    "original": false
+   },
+   "original": {
+    "w": 1231,
+    "h": 1939,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Ruben_Loftus_Cheek_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFCUnofficial (Chelsea Debs)",
+   "date": "2014-12-10 21:35",
+   "object": "Ruben Loftus Cheek 2014",
+   "desc": "Chelsea 3 Sporting Lisbon 1",
+   "cats": [
+    "Chelsea F.C. team jerseys (adidas)",
+    "Matches of 2014–15 UEFA Champions League",
+    "Ruben Loftus-Cheek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ruben Loftus-Cheek"
+    ]
+   ],
+   "photoKey": "rubenloftuscheek2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ruben Loftus-Cheek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1231 x 1939: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ruben Loftus-Cheek 2018.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Ruben_Loftus-Cheek_2018.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Ruben_Loftus-Cheek_2018.png/500px-Ruben_Loftus-Cheek_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 658,
+    "original": false
+   },
+   "original": {
+    "w": 1090,
+    "h": 1434,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Ruben_Loftus-Cheek_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Gabby Grizzley",
+   "date": "2018-05-25",
+   "object": "Ruben Loftus-Cheek 2018",
+   "desc": "Ruben Loftus-Cheek in 2018",
+   "cats": [
+    "Ruben Loftus-Cheek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ruben Loftus-Cheek"
+    ]
+   ],
+   "photoKey": "rubenloftuscheek2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ruben Loftus-Cheek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1090 x 1434: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Loftus-Cheek 20180624.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loftus-Cheek_20180624.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Loftus-Cheek_20180624.jpg/500px-Loftus-Cheek_20180624.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 674,
+    "h": 899,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Loftus-Cheek_20180624.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-24",
+   "object": "Loftus-Cheek 20180624",
+   "desc": "English footballer Ruben Loftus-Cheek on 24 June 2018, before the 2018 FIFA World Cup group stage match between England and Panama.",
+   "cats": [
+    "2018 FIFA World Cup Match 30, England v Panama",
+    "Ruben Loftus-Cheek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ruben Loftus-Cheek"
+    ]
+   ],
+   "photoKey": "loftuscheek20180624",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ruben Loftus-Cheek\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "674 x 899: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "ENG-BEL (14).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ENG-BEL_(14).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/ENG-BEL_%2814%29.jpg/500px-ENG-BEL_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 647,
+    "original": false
+   },
+   "original": {
+    "w": 773,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/ENG-BEL_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "Taken on 29 June 2018, 22:02:53",
+   "object": "ENG-BEL (14)",
+   "desc": "Ruben Loftus-Cheek",
+   "cats": [
+    "2018 FIFA World Cup Match 45, England v Belgium",
+    "Ruben Loftus-Cheek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ruben Loftus-Cheek"
+    ]
+   ],
+   "photoKey": "engbel14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ruben Loftus-Cheek\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "773 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "France - England U19, 20150331 13.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:France_-_England_U19,_20150331_13.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/France_-_England_U19%2C_20150331_13.JPG/500px-France_-_England_U19%2C_20150331_13.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 522,
+    "original": false
+   },
+   "original": {
+    "w": 1063,
+    "h": 1110,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/France_-_England_U19%2C_20150331_13.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-03-31 19:37:41",
+   "object": "France - England U19, 20150331 13",
+   "desc": "Photographie prise lors du match opposant la France à l' Angleterre pour les qualifications du championnat d'Europe de football des moins de 19 ans 2015 au stade Louis-Villemer de Saint-Lô le 31 mars 2015. Ici, Ruben Loftus-Cheek , Olivier Kemen et Florian Escales en arrière-plan.",
+   "cats": [
+    "Florian Escales",
+    "France vs England U19, 31st March 2015",
+    "Number 8 on association football kits",
+    "Olivier Kemen",
+    "Ruben Loftus-Cheek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ruben Loftus-Cheek"
+    ]
+   ],
+   "photoKey": "franceenglandu192015033113",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ruben Loftus-Cheek\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1063 x 1110: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "ENG-PAN (14).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ENG-PAN_(14).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/ENG-PAN_%2814%29.jpg/500px-ENG-PAN_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1333,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/ENG-PAN_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-29 22:35:56",
+   "object": "ENG-PAN (14)",
+   "desc": "Ruben Loftus-Cheek",
+   "cats": [
+    "2018 FIFA World Cup Match 30, England v Panama",
+    "Ruben Loftus-Cheek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ruben Loftus-Cheek"
+    ]
+   ],
+   "photoKey": "engpan14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ruben Loftus-Cheek\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1333 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "ENG-PAN (21).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ENG-PAN_(21).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/ENG-PAN_%2821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 489,
+    "h": 1000,
+    "original": true
+   },
+   "original": {
+    "w": 489,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/ENG-PAN_%2821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-29 22:34:15",
+   "object": "ENG-PAN (21)",
+   "desc": "Ruben Loftus-Cheek",
+   "cats": [
+    "2018 FIFA World Cup Match 30, England v Panama",
+    "Ruben Loftus-Cheek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ruben Loftus-Cheek"
+    ]
+   ],
+   "photoKey": "engpan21",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ruben Loftus-Cheek\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "489 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Ruben Loftus-Cheek 2018-06-13.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ruben_Loftus-Cheek_2018-06-13.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Ruben_Loftus-Cheek_2018-06-13.jpg/500px-Ruben_Loftus-Cheek_2018-06-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Ruben_Loftus-Cheek_2018-06-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-06-13",
+   "object": "Ruben Loftus-Cheek 2018-06-13",
+   "desc": "Ruben Loftus-Cheek during training with England at the 2018 FIFA World Cup",
+   "cats": [
+    "England at the 2018 FIFA World Cup",
+    "Ruben Loftus-Cheek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ruben Loftus-Cheek"
+    ]
+   ],
+   "photoKey": "rubenloftuscheek20180613",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ruben Loftus-Cheek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Ruben Loftus-Cheek 2018 2.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Ruben_Loftus-Cheek_2018_2.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ruben_Loftus-Cheek_2018_2.png/500px-Ruben_Loftus-Cheek_2018_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 653,
+    "original": false
+   },
+   "original": {
+    "w": 550,
+    "h": 718,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Ruben_Loftus-Cheek_2018_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Gabby Grizzley",
+   "date": "2018-05-25",
+   "object": "Ruben Loftus-Cheek 2018 2",
+   "desc": "Ruben Loftus-Cheek in 2018",
+   "cats": [
+    "Ruben Loftus-Cheek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ruben Loftus-Cheek"
+    ]
+   ],
+   "photoKey": "rubenloftuscheek20182",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ruben Loftus-Cheek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "550 x 718: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Ruben Loftus-Cheek 2018 3.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Ruben_Loftus-Cheek_2018_3.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Ruben_Loftus-Cheek_2018_3.png/500px-Ruben_Loftus-Cheek_2018_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 652,
+    "original": false
+   },
+   "original": {
+    "w": 550,
+    "h": 717,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ruben_Loftus-Cheek_2018_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Gabby Grizzley",
+   "date": "2018-05-25",
+   "object": "Ruben Loftus-Cheek 2018 3",
+   "desc": "Ruben Loftus-Cheek in 2018",
+   "cats": [
+    "Ruben Loftus-Cheek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ruben Loftus-Cheek"
+    ]
+   ],
+   "photoKey": "rubenloftuscheek20183",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ruben Loftus-Cheek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "550 x 717: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 11,
+ "at": "2026-12-03T18:19:16.080Z"
+}

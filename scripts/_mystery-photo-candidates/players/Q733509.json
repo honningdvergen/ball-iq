@@ -1,0 +1,34 @@
+{
+ "id": "Q733509",
+ "name": "Jungo Fujimoto",
+ "era": "stopped in 2015 or later",
+ "rank": 697,
+ "category": "Jungo Fujimoto",
+ "categoriesOnRecord": [
+  "Jungo Fujimoto"
+ ],
+ "p18": [
+  "Jungo Fujimoto.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jungo Fujimoto"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:40:41.126Z"
+}

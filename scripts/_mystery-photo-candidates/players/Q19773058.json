@@ -1,0 +1,125 @@
+{
+ "id": "Q19773058",
+ "name": "Lorenzo Pellegrini",
+ "era": "playing now",
+ "rank": 2337,
+ "category": "Lorenzo Pellegrini",
+ "categoriesOnRecord": [
+  "Lorenzo Pellegrini"
+ ],
+ "p18": [
+  "FC Salzburg gegen AS Roma Pellegrini.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 7,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lorenzo Pellegrini"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 14.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 38.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 44 (edited).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 44.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 47.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 70.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma Pellegrini.jpg",
+   "another player's last name",
+   "roma"
+  ]
+ ],
+ "doubts": [
+  [
+   "Lorenzo-Pellegrini-2023.jpg",
+   "description: another player's last name",
+   "roma"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pellegrini 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pellegrini_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Pellegrini_2021.jpg/500px-Pellegrini_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 463,
+    "original": false
+   },
+   "original": {
+    "w": 2018,
+    "h": 1867,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Pellegrini_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-06 22:37:34",
+   "object": "Pellegrini 2021",
+   "desc": "Giocatore Lorenzo Pellegrini alla semifinale di UEFA Nations League 2021 Italia Spagna.",
+   "cats": [
+    "Italy - Spain, 6 October 2021 (Italy national association football team)",
+    "Lorenzo Pellegrini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lorenzo Pellegrini"
+    ]
+   ],
+   "photoKey": "pellegrini2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lorenzo Pellegrini\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2018 x 1867: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:18:05.988Z"
+}

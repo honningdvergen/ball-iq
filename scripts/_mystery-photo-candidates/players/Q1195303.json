@@ -1,0 +1,218 @@
+{
+ "id": "Q1195303",
+ "name": "Shoji Jo",
+ "era": "everyone else",
+ "rank": 705,
+ "category": "Shoji Jo",
+ "categoriesOnRecord": [
+  "Shoji Jo"
+ ],
+ "p18": [
+  "Shoji Jo Visa ゴォーーール・デイ.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Shoji Jo"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Shoji Jo Visa ゴォーーール・デイ.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shoji_Jo_Visa_%E3%82%B4%E3%82%A9%E3%83%BC%E3%83%BC%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%87%E3%82%A4.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Shoji_Jo_Visa_%E3%82%B4%E3%82%A9%E3%83%BC%E3%83%BC%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%87%E3%82%A4.jpg/500px-Shoji_Jo_Visa_%E3%82%B4%E3%82%A9%E3%83%BC%E3%83%BC%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%87%E3%82%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4272,
+    "h": 2848,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Shoji_Jo_Visa_%E3%82%B4%E3%82%A9%E3%83%BC%E3%83%BC%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%87%E3%82%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "norio nakayama",
+   "date": "2010-06-01 15:45:43",
+   "object": "Shoji Jo Visa ゴォーーール・デイ",
+   "desc": "Retired Japanese footballer Shoji Jo.",
+   "cats": [
+    "Shoji Jo"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Shoji Jo"
+    ]
+   ],
+   "photoKey": "shojijovisa",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "4272 x 2848: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Shoji Jo 2006.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shoji_Jo_2006.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Shoji_Jo_2006.jpg/500px-Shoji_Jo_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Shoji_Jo_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ryosuke Yagi",
+   "date": "2006-08-19 20:57",
+   "object": "Shoji Jo 2006",
+   "desc": "ジョー",
+   "cats": [
+    "2006 advertisements in Japan",
+    "2006 in J.League",
+    "Advertising in sports of Japan",
+    "Blue and white signs in Japan",
+    "Interview backdrops in Japan",
+    "Mitsuzawa Stadium",
+    "People with towels",
+    "Prize money boards",
+    "Shoji Jo",
+    "Signs in Yokohama",
+    "Sportspeople shaking hands"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Shoji Jo"
+    ]
+   ],
+   "photoKey": "shojijo2006",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Shoji Jo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Shoji Jo in Institute Cervantes Tokyo 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shoji_Jo_in_Institute_Cervantes_Tokyo_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Shoji_Jo_in_Institute_Cervantes_Tokyo_2.jpg/500px-Shoji_Jo_in_Institute_Cervantes_Tokyo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3984,
+    "h": 2656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Shoji_Jo_in_Institute_Cervantes_Tokyo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Instituto Cervantes de Tokio",
+   "date": "2017-11-09 04:55",
+   "object": "Shoji Jo in Institute Cervantes Tokyo 2",
+   "desc": "Shoji Jo (footballer) in Instituto Cervantes Tokio in 8 Novenber 2017.",
+   "cats": [
+    "Instituto Cervantes, Tokio",
+    "Shoji Jo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Shoji Jo"
+    ]
+   ],
+   "photoKey": "shojijoininstitutecervantestokyo2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Shoji Jo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3984 x 2656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Shoji Jo in Institute Cervantes Tokyo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shoji_Jo_in_Institute_Cervantes_Tokyo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Shoji_Jo_in_Institute_Cervantes_Tokyo.jpg/500px-Shoji_Jo_in_Institute_Cervantes_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3984,
+    "h": 2656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Shoji_Jo_in_Institute_Cervantes_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Instituto Cervantes de Tokio",
+   "date": "Taken on 9 November 2017, 04:08",
+   "object": "Shoji Jo in Institute Cervantes Tokyo",
+   "desc": "Shoji Jo (footballer) in Instituto Cervantes Tokio in 8 Novenber 2017.",
+   "cats": [
+    "2017 events in Tokyo",
+    "Instituto Cervantes, Tokio",
+    "Shoji Jo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Shoji Jo"
+    ]
+   ],
+   "photoKey": "shojijoininstitutecervantestokyo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Shoji Jo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3984 x 2656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T17:40:53.159Z"
+}

@@ -1,0 +1,180 @@
+{
+ "id": "Q313089",
+ "name": "Jack Butland",
+ "era": "playing now",
+ "rank": 1945,
+ "category": "Jack Butland",
+ "categoriesOnRecord": [
+  "Jack Butland"
+ ],
+ "p18": [
+  "Butland 2018.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jack Butland"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Great Britain vs Uruguay 1st August 2012.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Jack Butland vs Antwerp.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Butland 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Butland_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Butland_2018.jpg/500px-Butland_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 705,
+    "original": false
+   },
+   "original": {
+    "w": 704,
+    "h": 993,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Butland_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-24",
+   "object": "Butland 2018",
+   "desc": "English footballer Jack Butland on 24 June 2018, during the 2018 FIFA World Cup group stage match between England and Panama.",
+   "cats": [
+    "2018 FIFA World Cup Match 30, England v Panama",
+    "Jack Butland"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jack Butland"
+    ]
+   ],
+   "photoKey": "butland2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "704 x 993: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jack Butland 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jack_Butland_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Jack_Butland_2024.jpg/500px-Jack_Butland_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 696,
+    "original": false
+   },
+   "original": {
+    "w": 2141,
+    "h": 2981,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Jack_Butland_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Jim Easton",
+   "date": "2024-10-24 20:04:13",
+   "object": "Jack Butland 2024",
+   "desc": "Jack Butland playing for Rangers in 2024",
+   "cats": [
+    "Jack Butland",
+    "Rangers vs FCSB, 24 October 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jack Butland"
+    ]
+   ],
+   "photoKey": "jackbutland2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jack Butland\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2141 x 2981: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Jack Butland at 2012 Olympic Games, Cardiff.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jack_Butland_at_2012_Olympic_Games,_Cardiff.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Jack_Butland_at_2012_Olympic_Games%2C_Cardiff.jpg/500px-Jack_Butland_at_2012_Olympic_Games%2C_Cardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 717,
+    "original": false
+   },
+   "original": {
+    "w": 871,
+    "h": 1249,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Jack_Butland_at_2012_Olympic_Games%2C_Cardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Daemonickangaroo2018",
+   "date": "2012-08-01 19:03:51",
+   "object": "Jack Butland at 2012 Olympic Games, Cardiff",
+   "desc": "Great Britain goalkeeper, Jack Butland before the match against Uruguay at Cardiff Millennium Stadium",
+   "cats": [
+    "Jack Butland"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jack Butland"
+    ]
+   ],
+   "photoKey": "jackbutlandat2012olympicgamescardiff",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jack Butland\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "871 x 1249: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:57:41.435Z"
+}

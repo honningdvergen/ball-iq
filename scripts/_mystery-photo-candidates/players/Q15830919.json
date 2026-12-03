@@ -1,0 +1,147 @@
+{
+ "id": "Q15830919",
+ "name": "Daniele Rugani",
+ "era": "playing now",
+ "rank": 2833,
+ "category": "Daniele Rugani",
+ "categoriesOnRecord": [
+  "Daniele Rugani"
+ ],
+ "p18": [
+  "Norway Italy - June 2025 A 27 (Daniele Rugani).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daniele Rugani"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Incontro con le squadre finaliste della Coppa Italia di calcio Frecciarossa Atalanta - Juventus 15 (Daniele Rugani).jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Incontro con le squadre finaliste della Coppa Italia di calcio Frecciarossa Atalanta - Juventus 15.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Qarabağ vs Ajax (24.10.2024) (4) (Daniele Rugani).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Qarabağ vs Ajax (24.10.2024) (4).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Norway Italy - June 2025 A 27 (Daniele Rugani).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_27_(Daniele_Rugani).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Norway_Italy_-_June_2025_A_27_%28Daniele_Rugani%29.jpg/500px-Norway_Italy_-_June_2025_A_27_%28Daniele_Rugani%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 727,
+    "original": false
+   },
+   "original": {
+    "w": 1098,
+    "h": 1597,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Norway_Italy_-_June_2025_A_27_%28Daniele_Rugani%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "MichaelEmilio",
+   "date": "2025-06-06 18:24:31",
+   "object": "Norway Italy - June 2025 A 27 (Daniele Rugani)",
+   "desc": "Norway 3 - Italy 0. World Cup 2026 Qualifications",
+   "cats": [
+    "Daniele Rugani",
+    "Norway vs Italy, 6 June 2025",
+    "People with AirPods"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Daniele Rugani"
+    ]
+   ],
+   "photoKey": "norwayitalyjune2025a27danielerugani",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1098 x 1597: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Daniele Rugani.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniele_Rugani.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Daniele_Rugani.jpg/500px-Daniele_Rugani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 645,
+    "original": false
+   },
+   "original": {
+    "w": 1049,
+    "h": 1353,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Daniele_Rugani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Merson",
+   "date": "2018-11-11 19:59:49",
+   "object": "Daniele Rugani",
+   "desc": "Milan-Juventus 0-2, 11 novembre 2018",
+   "cats": [
+    "2018-19 Serie A - AC Milan v Juventus FC",
+    "Daniele Rugani"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniele Rugani"
+    ]
+   ],
+   "photoKey": "danielerugani",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniele Rugani\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1049 x 1353: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:27:20.846Z"
+}

@@ -1,0 +1,151 @@
+{
+ "id": "Q43384100",
+ "name": "Pau Torres",
+ "era": "playing now",
+ "rank": 2506,
+ "category": "Pau Torres",
+ "categoriesOnRecord": [
+  "Pau Torres"
+ ],
+ "p18": [
+  "Pau Torres April 2026 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pau Torres"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "2025-04-15 Aston Villa PSG 7.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Harry Wilson 2023.jpg",
+   "another player's whole name",
+   "harry wilson"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 08.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Pau Torres 2023.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Carlos Vinícius\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pau Torres April 2026 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pau_Torres_April_2026_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Pau_Torres_April_2026_%28cropped%29.jpg/500px-Pau_Torres_April_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 734,
+    "original": false
+   },
+   "original": {
+    "w": 1352,
+    "h": 1984,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Pau_Torres_April_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "MintyGel",
+   "date": "2026-04-16 21:53:10",
+   "object": "Pau Torres April 2026 (cropped)",
+   "desc": "Footballer Pau Torres playing for Aston Villa in April 2026",
+   "cats": [
+    "Aston Villa v Bologna, 16 April 2026",
+    "Pau Torres"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Pau Torres"
+    ]
+   ],
+   "photoKey": "pautorresapril2026",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1352 x 1984: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Pau Torres April 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pau_Torres_April_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Pau_Torres_April_2026.jpg/500px-Pau_Torres_April_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2762,
+    "h": 4145,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Pau_Torres_April_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "MintyGel",
+   "date": "2026-04-16 21:53:10",
+   "object": "Pau Torres April 2026",
+   "desc": "Footballer Pau Torres playing for Aston Villa in April 2026",
+   "cats": [
+    "Aston Villa v Bologna, 16 April 2026",
+    "Pau Torres"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pau Torres"
+    ]
+   ],
+   "photoKey": "pautorresapril2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pau Torres\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2762 x 4145: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:21:16.044Z"
+}

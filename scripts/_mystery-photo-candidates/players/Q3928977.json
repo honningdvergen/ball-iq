@@ -1,0 +1,121 @@
+{
+ "id": "Q3928977",
+ "name": "Rafael Tolói",
+ "era": "playing now",
+ "rank": 2646,
+ "category": "Rafael Tolói",
+ "categoriesOnRecord": [
+  "Rafael Tolói"
+ ],
+ "p18": [
+  "Rafael Tolói 01.JPG"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rafael Tolói"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rafael Tolói 01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_Tol%C3%B3i_01.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Rafael_Tol%C3%B3i_01.JPG/500px-Rafael_Tol%C3%B3i_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 845,
+    "original": false
+   },
+   "original": {
+    "w": 545,
+    "h": 921,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Rafael_Tol%C3%B3i_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2016-05-08 15:23:08",
+   "object": "Rafael Tolói 01",
+   "desc": "Rafael Tolói, calciatore brasiliano",
+   "cats": [
+    "Rafael Tolói"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Rafael Tolói"
+    ]
+   ],
+   "photoKey": "rafaeltoloi01",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "545 x 921: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Rafael Tolói 02.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_Tol%C3%B3i_02.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Rafael_Tol%C3%B3i_02.JPG/500px-Rafael_Tol%C3%B3i_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 760,
+    "original": false
+   },
+   "original": {
+    "w": 551,
+    "h": 837,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Rafael_Tol%C3%B3i_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2016-05-08 15:04:57",
+   "object": "Rafael Tolói 02",
+   "desc": "Rafael Tolói, calciatore brasiliano",
+   "cats": [
+    "Rafael Tolói"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Tolói"
+    ]
+   ],
+   "photoKey": "rafaeltoloi02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Tolói\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "551 x 837: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:22:26.022Z"
+}

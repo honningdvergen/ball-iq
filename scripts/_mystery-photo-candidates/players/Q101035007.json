@@ -1,0 +1,514 @@
+{
+ "id": "Q101035007",
+ "name": "Folarin Balogun",
+ "era": "playing now",
+ "rank": 2201,
+ "category": "Folarin Balogun",
+ "categoriesOnRecord": [
+  "Folarin Balogun"
+ ],
+ "p18": [
+  "Folarin Balogun Australia v USA 19 June 2026-64.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "file name: another player's whole name": 7,
+  "also in another person's category": 4,
+  "description: another player's last name": 6,
+  "his whole name is not in its name or description": 14
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Folarin Balogun"
+   ],
+   "files": 44,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 44,
+ "someoneElse": [
+  [
+   "2023 MLS All Star Game 2023-07-19 Folarin Balogun Tim Parker.jpg",
+   "another player's last name",
+   "parker"
+  ],
+  [
+   "Alessandro Circati Folarin Balogun Australia v USA 19 June 2026-136.jpg",
+   "another player's whole name",
+   "alessandro circati"
+  ],
+  [
+   "Antonee Robinson Australia v USA 19 June 2026-24 (cropped).jpg",
+   "another player's whole name",
+   "antonee robinson"
+  ],
+  [
+   "Antonee Robinson Australia v USA 19 June 2026-24.jpg",
+   "another player's whole name",
+   "antonee robinson"
+  ],
+  [
+   "Christian Pulisic USMNT v Belgium Mar 28 2026-132.jpg",
+   "another player's whole name",
+   "christian pulisic"
+  ],
+  [
+   "Folarin Balogun Harry Souttar Australia v USA 19 June 2026-156.jpg",
+   "another player's whole name",
+   "harry souttar"
+  ],
+  [
+   "Folarin Balogun Nathan Ngoy Belgium v USA 6 July 2026-141.jpg",
+   "another player's whole name",
+   "nathan ngoy"
+  ],
+  [
+   "Gio Reyna Belgium v USA 6 July 2026-174.jpg",
+   "another player's last name",
+   "reyna"
+  ],
+  [
+   "Lens - Reims (12-05-2023) 18.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Reims (12-05-2023) 28.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Nathan Ngoy Belgium v USA 6 July 2026-139.jpg",
+   "another player's whole name",
+   "nathan ngoy"
+  ],
+  [
+   "Ricardo Velho USMNT v Portugal Mar 31 2026-250.jpg",
+   "another player's last name",
+   "ricardo"
+  ]
+ ],
+ "doubts": [
+  [
+   "Folarin Balogun Australia v USA 19 June 2026-137.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Cameron Burgess\")"
+  ],
+  [
+   "Folarin Balogun Australia v USA 19 June 2026-142.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Chris Richards (soccer player)\")"
+  ],
+  [
+   "Folarin Balogun Belgium v USA 6 July 2026-101.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Maxim De Cuyper\")"
+  ],
+  [
+   "Folarin Balogun Belgium v USA 6 July 2026-143.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Nathan Ngoy\")"
+  ],
+  [
+   "Folarin Balogun USMNT v Belgium Mar 28 2026-109.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Folarin Balogun USMNT v Belgium Mar 28 2026-161.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Folarin Balogun USMNT v Belgium Mar 28 2026-69 (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Folarin Balogun USMNT v Belgium Mar 28 2026-69.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Folarin Balogun USMNT v Portugal Mar 31 2026-226.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Folarin Balogun USMNT v Portugal Mar 31 2026-227.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Folarin Balogun Australia v USA 19 June 2026-64.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Folarin_Balogun_Australia_v_USA_19_June_2026-64.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Folarin_Balogun_Australia_v_USA_19_June_2026-64.jpg/500px-Folarin_Balogun_Australia_v_USA_19_June_2026-64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Folarin_Balogun_Australia_v_USA_19_June_2026-64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 14:31:05",
+   "object": "Folarin Balogun Australia v USA 19 June 2026-64",
+   "desc": "Folarin Balogun during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Folarin Balogun",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Folarin Balogun"
+    ]
+   ],
+   "photoKey": "folarinbalogunaustraliavusa19june202664",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Folarin Balogun Australia v USA 19 June 2026-141.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Folarin_Balogun_Australia_v_USA_19_June_2026-141.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Folarin_Balogun_Australia_v_USA_19_June_2026-141.jpg/500px-Folarin_Balogun_Australia_v_USA_19_June_2026-141.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Folarin_Balogun_Australia_v_USA_19_June_2026-141.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 15:11:09",
+   "object": "Folarin Balogun Australia v USA 19 June 2026-141",
+   "desc": "Folarin Balogun during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Folarin Balogun",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Folarin Balogun"
+    ]
+   ],
+   "photoKey": "folarinbalogunaustraliavusa19june2026141",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Folarin Balogun\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Folarin Balogun Australia v USA 19 June 2026-160.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Folarin_Balogun_Australia_v_USA_19_June_2026-160.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Folarin_Balogun_Australia_v_USA_19_June_2026-160.jpg/500px-Folarin_Balogun_Australia_v_USA_19_June_2026-160.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Folarin_Balogun_Australia_v_USA_19_June_2026-160.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 15:30:36",
+   "object": "Folarin Balogun Australia v USA 19 June 2026-160",
+   "desc": "Folarin Balogun during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Folarin Balogun",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Folarin Balogun"
+    ]
+   ],
+   "photoKey": "folarinbalogunaustraliavusa19june2026160",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Folarin Balogun\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Folarin Balogun Belgium v USA 6 July 2026-019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Folarin_Balogun_Belgium_v_USA_6_July_2026-019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Folarin_Balogun_Belgium_v_USA_6_July_2026-019.jpg/500px-Folarin_Balogun_Belgium_v_USA_6_July_2026-019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Folarin_Balogun_Belgium_v_USA_6_July_2026-019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-06 19:28:26",
+   "object": "Folarin Balogun Belgium v USA 6 July 2026-019",
+   "desc": "Folarin Balogun during Belgium v United States at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 94, United States v Belgium",
+    "Folarin Balogun",
+    "WikiPortraits at 2026 FIFA World Cup (Belgium v United States, 6 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Folarin Balogun"
+    ]
+   ],
+   "photoKey": "folarinbalogunbelgiumvusa6july2026019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Folarin Balogun\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Folarin Balogun Belgium v USA 6 July 2026-015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Folarin_Balogun_Belgium_v_USA_6_July_2026-015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Folarin_Balogun_Belgium_v_USA_6_July_2026-015.jpg/500px-Folarin_Balogun_Belgium_v_USA_6_July_2026-015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Folarin_Balogun_Belgium_v_USA_6_July_2026-015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-06 19:26:33",
+   "object": "Folarin Balogun Belgium v USA 6 July 2026-015",
+   "desc": "Folarin Balogun during Belgium v United States at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 94, United States v Belgium",
+    "Folarin Balogun",
+    "WikiPortraits at 2026 FIFA World Cup (Belgium v United States, 6 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Folarin Balogun"
+    ]
+   ],
+   "photoKey": "folarinbalogunbelgiumvusa6july2026015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Folarin Balogun\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Jacob Italiano Folarin Balogun Australia v USA 19 June 2026-167.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jacob_Italiano_Folarin_Balogun_Australia_v_USA_19_June_2026-167.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Jacob_Italiano_Folarin_Balogun_Australia_v_USA_19_June_2026-167.jpg/500px-Jacob_Italiano_Folarin_Balogun_Australia_v_USA_19_June_2026-167.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Jacob_Italiano_Folarin_Balogun_Australia_v_USA_19_June_2026-167.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 15:35:47",
+   "object": "Jacob Italiano Folarin Balogun Australia v USA 19 June 2026-167",
+   "desc": "Jacob Italiano Folarin Balogun during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Folarin Balogun",
+    "Jacob Italiano",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Folarin Balogun"
+    ]
+   ],
+   "photoKey": "jacobitalianofolarinbalogunaustraliavusa19june2026167",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Folarin Balogun\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Folarin Balogun Australia v USA 19 June 2026-166.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Folarin_Balogun_Australia_v_USA_19_June_2026-166.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Folarin_Balogun_Australia_v_USA_19_June_2026-166.jpg/500px-Folarin_Balogun_Australia_v_USA_19_June_2026-166.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Folarin_Balogun_Australia_v_USA_19_June_2026-166.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 15:35:46",
+   "object": "Folarin Balogun Australia v USA 19 June 2026-166",
+   "desc": "Folarin Balogun during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Folarin Balogun",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Folarin Balogun"
+    ]
+   ],
+   "photoKey": "folarinbalogunaustraliavusa19june2026166",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Folarin Balogun\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Folarin Balogun Australia v USA 19 June 2026-53.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Folarin_Balogun_Australia_v_USA_19_June_2026-53.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Folarin_Balogun_Australia_v_USA_19_June_2026-53.jpg/500px-Folarin_Balogun_Australia_v_USA_19_June_2026-53.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Folarin_Balogun_Australia_v_USA_19_June_2026-53.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 14:24:37",
+   "object": "Folarin Balogun Australia v USA 19 June 2026-53",
+   "desc": "Folarin Balogun during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Folarin Balogun",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Folarin Balogun"
+    ]
+   ],
+   "photoKey": "folarinbalogunaustraliavusa19june202653",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Folarin Balogun\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-03T18:17:28.090Z"
+}

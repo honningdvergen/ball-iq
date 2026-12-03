@@ -1,0 +1,351 @@
+{
+ "id": "Q28872567",
+ "name": "Nayef Aguerd",
+ "era": "playing now",
+ "rank": 2347,
+ "category": "Nayef Aguerd",
+ "categoriesOnRecord": [
+  "Nayef Aguerd"
+ ],
+ "p18": [
+  "Nayef Aguerd vs Niger, 5 Sept 2025.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 6,
+  "not a picture": 1,
+  "file name: its name is about a club or a place, not him": 4,
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nayef Aguerd"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "someoneElse": [
+  [
+   "Bournemouth v West Ham 2023 line up.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Bournemouth v West Ham 2023.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Luton v West Ham 2023.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Mohammed VI Football Academy (4) - Terrain Aguerd.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Mohammed VI Football Academy (5) - Terrain Aguerd.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Mohammed VI Football Academy (6) - Terrain Aguerd.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Nayef Aguerd (cropped) Wolves vs West Ham United Full Time.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "West Ham United v Fulham April 2024.jpeg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "West Ham v Alkmaar.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "West Ham v Leverkusen April 2024.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "West Ham warmup Leicester away.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Wolves vs West Ham United Full Time.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Nayef Aguerd vs Niger, 5 Sept 2025.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Aguerd.jpg",
+   "its text names another player",
+   "\"youssef en nesyri\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nayef Aguerd2023 (cropped).jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nayef_Aguerd2023_(cropped).jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Nayef_Aguerd2023_%28cropped%29.jpeg/500px-Nayef_Aguerd2023_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 735,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 1129,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Nayef_Aguerd2023_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Egghead06",
+   "date": "2023-08-12 16:54",
+   "object": "Nayef Aguerd2023 (cropped)",
+   "desc": "West Ham United player, Nayef Aguerd after their Premier League game against AFC Bournemouth at the Vitality Stadium .",
+   "cats": [
+    "AFC Bournemouth v West Ham United, 13 August 2023",
+    "Dean Court",
+    "Nayef Aguerd"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nayef Aguerd"
+    ]
+   ],
+   "photoKey": "nayefaguerd2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nayef Aguerd\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "768 x 1129: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Nayef Aguerd (cropped).jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nayef_Aguerd_(cropped).jpeg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nayef_Aguerd_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 473,
+    "h": 655,
+    "original": true
+   },
+   "original": {
+    "w": 473,
+    "h": 655,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nayef_Aguerd_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Egghead06",
+   "date": "2023-01-21",
+   "object": "Nayef Aguerd (cropped)",
+   "desc": "West Ham United player Nayef Aguerd warming up at the London Stadium before their Premier League game against Everton.",
+   "cats": [
+    "Association football matches at the London Stadium",
+    "Association football warm-ups",
+    "Men wearing shorts",
+    "Nayef Aguerd",
+    "Number 27 on sports jerseys"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nayef Aguerd"
+    ]
+   ],
+   "photoKey": "nayefaguerd",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nayef Aguerd\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "473 x 655: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Nayef Aguerd.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nayef_Aguerd.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Nayef_Aguerd.jpeg/500px-Nayef_Aguerd.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1001,
+    "original": false
+   },
+   "original": {
+    "w": 831,
+    "h": 1664,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Nayef_Aguerd.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Egghead06",
+   "date": "2023-01-21",
+   "object": "Nayef Aguerd",
+   "desc": "West Ham United player Nayef Aguerd warming up at the London Stadium before their Premier League game against Everton.",
+   "cats": [
+    "Association football matches at the London Stadium",
+    "Association football warm-ups",
+    "FA Premier League season 2022-2023",
+    "Matches of West Ham United FC in 2023",
+    "Men wearing shorts",
+    "Nayef Aguerd",
+    "Number 27 on sports jerseys"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nayef Aguerd"
+    ]
+   ],
+   "photoKey": "nayefaguerd",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nayef Aguerd\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "831 x 1664: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Nayef Aguerd2.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nayef_Aguerd2.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Nayef_Aguerd2.jpeg/500px-Nayef_Aguerd2.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 643,
+    "original": false
+   },
+   "original": {
+    "w": 1815,
+    "h": 2333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Nayef_Aguerd2.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Egghead06",
+   "date": "7 May 2023",
+   "object": "Nayef Aguerd2",
+   "desc": "West Ham United player Nayef Aguerd warming up before their Premier League win against Manchester United at the London Stadium",
+   "cats": [
+    "2023 in the London Borough of Newham",
+    "Association football matches at the London Stadium",
+    "Association football warm-ups",
+    "FA Premier League season 2022-2023",
+    "Matches of West Ham United FC in 2023",
+    "Nayef Aguerd",
+    "Number 27 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nayef Aguerd"
+    ]
+   ],
+   "photoKey": "nayefaguerd2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nayef Aguerd\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1815 x 2333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Nayef Aguerd2023.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nayef_Aguerd2023.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Nayef_Aguerd2023.jpeg/500px-Nayef_Aguerd2023.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1576,
+    "original": false
+   },
+   "original": {
+    "w": 808,
+    "h": 2547,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Nayef_Aguerd2023.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Egghead06",
+   "date": "2023-08-12 16:54",
+   "object": "Nayef Aguerd2023",
+   "desc": "West Ham United player, Nayef Aguerd after their Premier League game against AFC Bournemouth at the Vitality Stadium .",
+   "cats": [
+    "AFC Bournemouth v West Ham United, 13 August 2023",
+    "Dean Court",
+    "Nayef Aguerd",
+    "Number 27 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nayef Aguerd"
+    ]
+   ],
+   "photoKey": "nayefaguerd2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nayef Aguerd\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "808 x 2547: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T18:18:26.002Z"
+}

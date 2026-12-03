@@ -1,0 +1,412 @@
+{
+ "id": "Q19665907",
+ "name": "David Raya",
+ "era": "playing now",
+ "rank": 917,
+ "category": "David Raya",
+ "categoriesOnRecord": [
+  "David Raya"
+ ],
+ "p18": [
+  "David Raya Argentina v Spain 19 July 2026-003 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "file name: a joining word": 4,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 4,
+  "a scene, by its text": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "David Raya"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "David Raya",
+    "David Raya in 2026"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 1.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 21 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 21.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "FIFAAH-306525 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FIFAAH-306534 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FIFAAH-306559 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-2387 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "David Raya in 2025 (cropped).jpg",
+   "description: another player's last name",
+   "martin"
+  ],
+  [
+   "David Raya in 2025.jpg",
+   "description: another player's last name",
+   "martin"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "David Raya Argentina v Spain 19 July 2026-003 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Raya_Argentina_v_Spain_19_July_2026-003_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/David_Raya_Argentina_v_Spain_19_July_2026-003_%28cropped%29.jpg/500px-David_Raya_Argentina_v_Spain_19_July_2026-003_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 797,
+    "original": false
+   },
+   "original": {
+    "w": 2183,
+    "h": 3481,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/David_Raya_Argentina_v_Spain_19_July_2026-003_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 14:14:58",
+   "object": "David Raya Argentina v Spain 19 July 2026-003 (cropped)",
+   "desc": "David Raya during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "David Raya in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "David Raya",
+     "David Raya in 2026"
+    ]
+   ],
+   "photoKey": "davidrayaargentinavspain19july2026003",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2183 x 3481: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "David Raya France v Spain 7.24.26-019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Raya_France_v_Spain_7.24.26-019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/David_Raya_France_v_Spain_7.24.26-019.jpg/500px-David_Raya_France_v_Spain_7.24.26-019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/David_Raya_France_v_Spain_7.24.26-019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-14 14:55:42",
+   "object": "David Raya France v Spain 7.24.26-019",
+   "desc": "David Raya during France v Spain at the 2026 FIFA World Cup",
+   "cats": [
+    "David Raya in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (France v Spain, 14 July 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Raya",
+     "David Raya in 2026"
+    ]
+   ],
+   "photoKey": "davidrayafrancevspain72426019",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Raya > David Raya in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "David Raya France v Spain 7.24.26-273.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Raya_France_v_Spain_7.24.26-273.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/David_Raya_France_v_Spain_7.24.26-273.jpg/500px-David_Raya_France_v_Spain_7.24.26-273.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/David_Raya_France_v_Spain_7.24.26-273.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-14 16:59:25",
+   "object": "David Raya France v Spain 7.24.26-273",
+   "desc": "David Raya during France v Spain at the 2026 FIFA World Cup",
+   "cats": [
+    "David Raya in 2026",
+    "France v Spain, 14 July 2026",
+    "WikiPortraits at 2026 FIFA World Cup (France v Spain, 14 July 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Raya",
+     "David Raya in 2026"
+    ]
+   ],
+   "photoKey": "davidrayafrancevspain72426273",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Raya > David Raya in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "David Raya Argentina v Spain 19 July 2026-003.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Raya_Argentina_v_Spain_19_July_2026-003.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/David_Raya_Argentina_v_Spain_19_July_2026-003.jpg/500px-David_Raya_Argentina_v_Spain_19_July_2026-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/David_Raya_Argentina_v_Spain_19_July_2026-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 14:14:58",
+   "object": "David Raya Argentina v Spain 19 July 2026-003",
+   "desc": "David Raya during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "David Raya in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Raya",
+     "David Raya in 2026"
+    ]
+   ],
+   "photoKey": "davidrayaargentinavspain19july2026003",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Raya > David Raya in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "David Raya Argentina v Spain 19 July 2026-310.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Raya_Argentina_v_Spain_19_July_2026-310.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/David_Raya_Argentina_v_Spain_19_July_2026-310.jpg/500px-David_Raya_Argentina_v_Spain_19_July_2026-310.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/David_Raya_Argentina_v_Spain_19_July_2026-310.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 18:38:07",
+   "object": "David Raya Argentina v Spain 19 July 2026-310",
+   "desc": "David Raya during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "David Raya in 2026",
+    "People with FIFA World Cup trophy",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Raya",
+     "David Raya in 2026"
+    ]
+   ],
+   "photoKey": "davidrayaargentinavspain19july2026310",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Raya > David Raya in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "David Raya, Brentford F.C. footballer, July 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Raya,_Brentford_F.C._footballer,_July_2021.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/David_Raya%2C_Brentford_F.C._footballer%2C_July_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 466,
+    "h": 1118,
+    "original": true
+   },
+   "original": {
+    "w": 466,
+    "h": 1118,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/David_Raya%2C_Brentford_F.C._footballer%2C_July_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ardfern",
+   "date": "2021-07-28",
+   "object": "David Raya, Brentford F.C. footballer, July 2021",
+   "desc": "Spanish goalkeeper David Raya playing in a match for Brentford.",
+   "cats": [
+    "David Raya",
+    "Manchester United v Brentford, 28 July 2021"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "David Raya"
+    ]
+   ],
+   "photoKey": "davidrayabrentfordfcfootballerjuly2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"David Raya\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "466 x 1118: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "David Raya France v Spain 7.24.26-291.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Raya_France_v_Spain_7.24.26-291.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/David_Raya_France_v_Spain_7.24.26-291.jpg/500px-David_Raya_France_v_Spain_7.24.26-291.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/David_Raya_France_v_Spain_7.24.26-291.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-14 17:02:44",
+   "object": "David Raya France v Spain 7.24.26-291",
+   "desc": "David Raya during France v Spain at the 2026 FIFA World Cup",
+   "cats": [
+    "David Raya in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (France v Spain, 14 July 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "David Raya",
+     "David Raya in 2026"
+    ]
+   ],
+   "photoKey": "davidrayafrancevspain72426291",
+   "photoNumber": null,
+   "passed": [
+    "in \"David Raya > David Raya in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T17:42:35.288Z"
+}

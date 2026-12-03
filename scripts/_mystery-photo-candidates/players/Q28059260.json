@@ -1,0 +1,200 @@
+{
+ "id": "Q28059260",
+ "name": "Dean Henderson",
+ "era": "playing now",
+ "rank": 2197,
+ "category": "Dean Henderson",
+ "categoriesOnRecord": [
+  "Dean Henderson"
+ ],
+ "p18": [
+  "Dean Henderson England v Panama 27 June 26-039.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 3,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 12,
+  "a scene, by its text": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dean Henderson"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Manchester United v West Ham United, 22 September 2021 (03).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (04).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (12).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Dean Henderson 2021(cropped).jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Dean Henderson.jpg",
+   "description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Dean Henderson England v Panama 27 June 26-039.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dean_Henderson_England_v_Panama_27_June_26-039.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Dean_Henderson_England_v_Panama_27_June_26-039.jpg/500px-Dean_Henderson_England_v_Panama_27_June_26-039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Dean_Henderson_England_v_Panama_27_June_26-039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 16:53:05",
+   "object": "Dean Henderson England v Panama 27 June 26-039",
+   "desc": "Dean Henderson during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Dean Henderson",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Dean Henderson"
+    ]
+   ],
+   "photoKey": "deanhendersonenglandvpanama27june26039",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Dean Henderson England v Ghana 23 June 2026-003.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dean_Henderson_England_v_Ghana_23_June_2026-003.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Dean_Henderson_England_v_Ghana_23_June_2026-003.jpg/500px-Dean_Henderson_England_v_Ghana_23_June_2026-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Dean_Henderson_England_v_Ghana_23_June_2026-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 15:11:15",
+   "object": "Dean Henderson England v Ghana 23 June 2026-003",
+   "desc": "Dean Henderson during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Dean Henderson",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dean Henderson"
+    ]
+   ],
+   "photoKey": "deanhendersonenglandvghana23june2026003",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dean Henderson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 A11 (Dean Henderson).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fredrikstad_Fotballklubb_v_Crystal_Palace_FC,_28_August_2025_A11_(Dean_Henderson).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_A11_%28Dean_Henderson%29.jpg/500px-Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_A11_%28Dean_Henderson%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 563,
+    "original": false
+   },
+   "original": {
+    "w": 1640,
+    "h": 1847,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_A11_%28Dean_Henderson%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "MichaelEmilio",
+   "date": "2025-08-28 17:00:59",
+   "object": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 A11 (Dean Henderson)",
+   "desc": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025",
+   "cats": [
+    "Dean Henderson",
+    "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dean Henderson"
+    ]
+   ],
+   "photoKey": "fredrikstadfotballklubbvcrystalpalacefc28august2025a11deanhenderson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dean Henderson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1640 x 1847: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:17:15.998Z"
+}

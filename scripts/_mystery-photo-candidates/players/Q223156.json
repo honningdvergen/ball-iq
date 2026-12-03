@@ -1,0 +1,197 @@
+{
+ "id": "Q223156",
+ "name": "Santiago Bernabéu Yeste",
+ "era": "everyone else",
+ "rank": 622,
+ "category": "Santiago Bernabéu",
+ "categoriesOnRecord": [
+  "Santiago Bernabéu"
+ ],
+ "p18": [
+  "Santiago Bernabeu.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "licence or author": 1,
+  "art, by its text or categories": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Santiago Bernabéu"
+   ],
+   "files": 13,
+   "skipped": [
+    [
+     "Bernabéu Stadium",
+     "its title does not name him"
+    ],
+    [
+     "Trofeo Santiago Bernabéu",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Pololo and Bernabeu 1922.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tarjeta Santiago Bernabeu Asador Rafael Corrales Aranda de Duero.JPG",
+   "another player's last name",
+   "aranda"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Santiago Bernabeu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Santiago_Bernabeu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Santiago_Bernabeu.jpg/500px-Santiago_Bernabeu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 779,
+    "original": false
+   },
+   "original": {
+    "w": 1152,
+    "h": 1794,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Santiago_Bernabeu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - negatiefstroken zwart/wit, nummer toegang 2",
+   "date": "1971-04-13",
+   "object": "Santiago Bernabeu",
+   "desc": "Santiago Bernabeu in Eindhoven.",
+   "cats": [
+    "1971 black and white photographs",
+    "People in 1971",
+    "Santiago Bernabéu"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Santiago Bernabéu"
+    ]
+   ],
+   "photoKey": "santiagobernabeu",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1971, after he was 15",
+    "1152 x 1794: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Santiago Bernabéu 1967.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Santiago_Bernab%C3%A9u_1967.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Santiago_Bernab%C3%A9u_1967.jpg/500px-Santiago_Bernab%C3%A9u_1967.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 690,
+    "original": false
+   },
+   "original": {
+    "w": 1032,
+    "h": 1424,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Santiago_Bernab%C3%A9u_1967.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Merk, Ben / Anefo",
+   "date": "1967-09-18",
+   "object": "Santiago Bernabéu 1967",
+   "desc": "Real Madrid in Hilton Amsterdam. Voorzitter Real Madrid aan de lunch Bernabeu.",
+   "cats": [
+    "1967 in Amsterdam",
+    "Amsterdam Hilton Hotel",
+    "Photographs by Ben Merk in Amsterdam",
+    "Santiago Bernabéu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Santiago Bernabéu"
+    ]
+   ],
+   "photoKey": "santiagobernabeu1967",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Santiago Bernabéu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1967, after he was 15",
+    "1032 x 1424: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Entrada Metro Madrid Santiago Bernabéu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Entrada_Metro_Madrid_Santiago_Bernab%C3%A9u.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Entrada_Metro_Madrid_Santiago_Bernab%C3%A9u.jpg/500px-Entrada_Metro_Madrid_Santiago_Bernab%C3%A9u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4080,
+    "h": 3060,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Entrada_Metro_Madrid_Santiago_Bernab%C3%A9u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estrecho1602",
+   "date": "2025-02-22 18:45:00",
+   "object": "Entrada Metro Madrid Santiago Bernabéu",
+   "desc": "Access to Santiago Bernabeu metro station in Madrid",
+   "cats": [
+    "Estación de Santiago Bernabéu",
+    "Madrid Metro entrances",
+    "Santiago Bernabéu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Santiago Bernabéu"
+    ]
+   ],
+   "photoKey": "entradametromadridsantiagobernabeu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Santiago Bernabéu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "4080 x 3060: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:39:59.221Z"
+}

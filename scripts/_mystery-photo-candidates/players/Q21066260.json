@@ -1,0 +1,42 @@
+{
+ "id": "Q21066260",
+ "name": "Denis Zakaria",
+ "era": "playing now",
+ "rank": 920,
+ "category": "Denis Zakaria",
+ "categoriesOnRecord": [
+  "Denis Zakaria"
+ ],
+ "p18": [
+  "Zakaria asse asm 2425.png"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Denis Zakaria"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Chris Wood, Nottingham Forest, 2025.jpg",
+   "another player's whole name",
+   "chris wood"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:42:51.163Z"
+}

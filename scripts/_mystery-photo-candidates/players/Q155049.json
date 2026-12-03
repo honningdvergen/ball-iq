@@ -1,0 +1,317 @@
+{
+ "id": "Q155049",
+ "name": "Ron-Robert Zieler",
+ "era": "playing now",
+ "rank": 1817,
+ "category": "Ron-Robert Zieler",
+ "categoriesOnRecord": [
+  "Ron-Robert Zieler"
+ ],
+ "p18": [
+  "Ron-Robert Zieler.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 2,
+  "file name: a joining word": 3,
+  "his whole name is not in its name or description": 3,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ron-Robert Zieler"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "FIFA WC-qualification 2014 - Austria vs. Germany 2012-09-11 - Ron-Robert Zieler 01.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FIFA WC-qualification 2014 - Austria vs. Germany 2012-09-11 - Ron-Robert Zieler 02.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FIFA WC-qualification 2014 - Austria vs. Germany 2012-09-11 - Ron-Robert Zieler 03.JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ron-Robert Zieler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ron-Robert_Zieler.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ron-Robert_Zieler.jpg/500px-Ron-Robert_Zieler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 624,
+    "original": false
+   },
+   "original": {
+    "w": 2337,
+    "h": 2916,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Ron-Robert_Zieler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jeollo von https://www.vfb-exklusiv.de",
+   "date": "2017-07-12",
+   "object": "Ron-Robert Zieler",
+   "desc": "Ron-Robert Zieler im Trainingslager in Grassau. Aufgenommen von https://www.vfb-exklusiv.de",
+   "cats": [
+    "Ron-Robert Zieler"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ron-Robert Zieler"
+    ]
+   ],
+   "photoKey": "ronrobertzieler",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2337 x 2916: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "RonRobertZielerNeueBult.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:RonRobertZielerNeueBult.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/RonRobertZielerNeueBult.jpg/500px-RonRobertZielerNeueBult.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2400,
+    "h": 3200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/RonRobertZielerNeueBult.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kassandro",
+   "date": "2015-05-25",
+   "object": "RonRobertZielerNeueBult",
+   "desc": "Ron-Robert Zieler bei einem Interview auf der Neuen Bult",
+   "cats": [
+    "Neue Bult",
+    "Ron-Robert Zieler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ron-Robert Zieler"
+    ]
+   ],
+   "photoKey": "ronrobertzielerneuebult",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ron-Robert Zieler\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2400 x 3200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Zieler1896.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Zieler1896.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Zieler1896.JPG/500px-Zieler1896.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 786,
+    "original": false
+   },
+   "original": {
+    "w": 941,
+    "h": 1480,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Zieler1896.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ina96",
+   "date": "2011-01-22",
+   "object": "Zieler1896",
+   "desc": "Ron-Robert Zieler (Goalkeeper Hanover 96)",
+   "cats": [
+    "Ron-Robert Zieler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ron-Robert Zieler"
+    ]
+   ],
+   "photoKey": "zieler1896",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ron-Robert Zieler\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "941 x 1480: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Ron-Robert Zieler Hannover 96.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ron-Robert_Zieler_Hannover_96.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Ron-Robert_Zieler_Hannover_96.jpg/500px-Ron-Robert_Zieler_Hannover_96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 780,
+    "original": false
+   },
+   "original": {
+    "w": 861,
+    "h": 1344,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Ron-Robert_Zieler_Hannover_96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kathi Rudminat",
+   "date": "2011-07-31",
+   "object": "Ron-Robert Zieler Hannover 96",
+   "desc": "Ron-Robert Zieler in 2011 ehile playing for Hannover 96 vs Anker Wismar",
+   "cats": [
+    "Ron-Robert Zieler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ron-Robert Zieler"
+    ]
+   ],
+   "photoKey": "ronrobertzielerhannover96",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ron-Robert Zieler\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "861 x 1344: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Ron-Robert Zieler 2011 Germany.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ron-Robert_Zieler_2011_Germany.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Ron-Robert_Zieler_2011_Germany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 465,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 465,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Ron-Robert_Zieler_2011_Germany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов/Ilya Khokhlov/Ilja Chochłow",
+   "date": "2011-11-11",
+   "object": "Ron-Robert Zieler 2011 Germany",
+   "desc": "German player Ron-Robert Zieler during match against Ukraine",
+   "cats": [
+    "2011-11-11 Ukraine vs Germany",
+    "Ron-Robert Zieler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ron-Robert Zieler"
+    ]
+   ],
+   "photoKey": "ronrobertzieler2011germany",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ron-Robert Zieler\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "465 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Gdansk MOSiR GER trening 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gdansk_MOSiR_GER_trening_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Gdansk_MOSiR_GER_trening_04.jpg/500px-Gdansk_MOSiR_GER_trening_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 727,
+    "original": false
+   },
+   "original": {
+    "w": 1077,
+    "h": 1567,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Gdansk_MOSiR_GER_trening_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Andrzej Otrębski",
+   "date": "Taken on 4 June 2012",
+   "object": "Gdansk MOSiR GER trening 04",
+   "desc": "Gdańsk - open training of the Germany national team before Euro 2012 tournament at the MOSiR stadium - Ron-Robert Zieler",
+   "cats": [
+    "Germany national football team training in Gdańsk",
+    "June 2012 in Gdańsk",
+    "Ron-Robert Zieler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ron-Robert Zieler"
+    ]
+   ],
+   "photoKey": "gdanskmosirgertrening04",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ron-Robert Zieler\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1077 x 1567: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T17:56:33.273Z"
+}

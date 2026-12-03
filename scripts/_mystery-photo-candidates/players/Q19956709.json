@@ -1,0 +1,361 @@
+{
+ "id": "Q19956709",
+ "name": "Dominic Calvert-Lewin",
+ "era": "playing now",
+ "rank": 1618,
+ "category": "Dominic Calvert-Lewin",
+ "categoriesOnRecord": [
+  "Dominic Calvert-Lewin"
+ ],
+ "p18": [
+  "Dominic Calvert-Lewin 2017.png"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "his whole name is not in its name or description": 7,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dominic Calvert-Lewin"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Chris Domogalla, Jayden Bogle, Dominic Calvert-Lewin and Ao Tanaka 13092025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chris Domogalla, Jayden Bogle, Dominic Calvert-Lewin, Christopher John and Ao Tanaka 13092025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Dominic Calvert-Lewin, Christopher John and Ao Tanaka 13092025 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Dominic Calvert-Lewin 2017.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Dominic_Calvert-Lewin_2017.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Dominic_Calvert-Lewin_2017.png/500px-Dominic_Calvert-Lewin_2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 706,
+    "original": false
+   },
+   "original": {
+    "w": 559,
+    "h": 789,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Dominic_Calvert-Lewin_2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Everton Football Club",
+   "date": "2017-10-03",
+   "object": "Dominic Calvert-Lewin 2017",
+   "desc": "Dominic Calvert-Lewin in interview with Everton FC club television",
+   "cats": [
+    "Dominic Calvert-Lewin"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Dominic Calvert-Lewin"
+    ]
+   ],
+   "photoKey": "dominiccalvertlewin2017",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "559 x 789: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Dominic Calvert Lewin 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dominic_Calvert_Lewin_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Dominic_Calvert_Lewin_2020.jpg/500px-Dominic_Calvert_Lewin_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 903,
+    "original": false
+   },
+   "original": {
+    "w": 1389,
+    "h": 2508,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Dominic_Calvert_Lewin_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2020-03-08 15:22:40",
+   "object": "Dominic Calvert Lewin 2020",
+   "desc": "Dominic Calvert Lewin playing for Everton in 2020",
+   "cats": [
+    "Dominic Calvert-Lewin",
+    "FA Premier League season 2019-2020"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dominic Calvert-Lewin"
+    ]
+   ],
+   "photoKey": "dominiccalvertlewin2020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dominic Calvert-Lewin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1389 x 2508: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Dominic Calvert-Lewin 13092025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dominic_Calvert-Lewin_13092025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Dominic_Calvert-Lewin_13092025_%281%29.jpg/500px-Dominic_Calvert-Lewin_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1172,
+    "original": false
+   },
+   "original": {
+    "w": 1106,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Dominic_Calvert-Lewin_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:51:08",
+   "object": "Dominic Calvert-Lewin 13092025 (1)",
+   "desc": "Dominic Calvert-Lewin arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Dominic Calvert-Lewin",
+    "Fulham v Leeds United, 13 September 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dominic Calvert-Lewin"
+    ]
+   ],
+   "photoKey": "dominiccalvertlewin130920251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dominic Calvert-Lewin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1106 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Dominic Calvert-Lewin 13092025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dominic_Calvert-Lewin_13092025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Dominic_Calvert-Lewin_13092025_%283%29.jpg/500px-Dominic_Calvert-Lewin_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 619,
+    "original": false
+   },
+   "original": {
+    "w": 2094,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Dominic_Calvert-Lewin_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 18:01:45",
+   "object": "Dominic Calvert-Lewin 13092025 (3)",
+   "desc": "Dominic Calvert-Lewin signing autographs after the match between Fulham and Leeds United.",
+   "cats": [
+    "Dominic Calvert-Lewin",
+    "Fulham v Leeds United, 13 September 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dominic Calvert-Lewin"
+    ]
+   ],
+   "photoKey": "dominiccalvertlewin130920253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dominic Calvert-Lewin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2094 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Dominic Calvert-Lewin 13092025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dominic_Calvert-Lewin_13092025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Dominic_Calvert-Lewin_13092025_%284%29.jpg/500px-Dominic_Calvert-Lewin_13092025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 653,
+    "original": false
+   },
+   "original": {
+    "w": 1985,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Dominic_Calvert-Lewin_13092025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 18:01:46",
+   "object": "Dominic Calvert-Lewin 13092025 (4)",
+   "desc": "Dominic Calvert-Lewin signing autographs after the match between Fulham and Leeds United.",
+   "cats": [
+    "Dominic Calvert-Lewin",
+    "Fulham v Leeds United, 13 September 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dominic Calvert-Lewin"
+    ]
+   ],
+   "photoKey": "dominiccalvertlewin130920254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dominic Calvert-Lewin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1985 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Dominic Calvert-Lewin 13092025 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dominic_Calvert-Lewin_13092025_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Dominic_Calvert-Lewin_13092025_%285%29.jpg/500px-Dominic_Calvert-Lewin_13092025_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 645,
+    "original": false
+   },
+   "original": {
+    "w": 2008,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Dominic_Calvert-Lewin_13092025_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 18:01:57",
+   "object": "Dominic Calvert-Lewin 13092025 (5)",
+   "desc": "Dominic Calvert-Lewin signing autographs after the match between Fulham and Leeds United.",
+   "cats": [
+    "Dominic Calvert-Lewin",
+    "Fulham v Leeds United, 13 September 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dominic Calvert-Lewin"
+    ]
+   ],
+   "photoKey": "dominiccalvertlewin130920255",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dominic Calvert-Lewin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2008 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Dominic Calvert-Lewin 13092025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dominic_Calvert-Lewin_13092025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Dominic_Calvert-Lewin_13092025_%282%29.jpg/500px-Dominic_Calvert-Lewin_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 434,
+    "original": false
+   },
+   "original": {
+    "w": 2989,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Dominic_Calvert-Lewin_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:51:09",
+   "object": "Dominic Calvert-Lewin 13092025 (2)",
+   "desc": "Dominic Calvert-Lewin arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Dominic Calvert-Lewin",
+    "Fulham v Leeds United, 13 September 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dominic Calvert-Lewin"
+    ]
+   ],
+   "photoKey": "dominiccalvertlewin130920252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dominic Calvert-Lewin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2989 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T17:52:19.363Z"
+}

@@ -1,0 +1,96 @@
+{
+ "id": "Q1150965",
+ "name": "Hiroki Fujiharu",
+ "era": "playing now",
+ "rank": 530,
+ "category": "Hiroki Fujiharu",
+ "categoriesOnRecord": [
+  "Hiroki Fujiharu"
+ ],
+ "p18": [
+  "Hiroki Fujiharu.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 3,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hiroki Fujiharu"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Koki Yonekura 2016.jpg",
+   "another player's whole name",
+   "koki yonekura"
+  ],
+  [
+   "Shinzo Koroki 2016 (1).jpg",
+   "another player's whole name",
+   "shinzo koroki"
+  ],
+  [
+   "Takahiro Sekine 2016.jpg",
+   "another player's whole name",
+   "takahiro sekine"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hiroki Fujiharu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hiroki_Fujiharu.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Hiroki_Fujiharu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 405,
+    "h": 878,
+    "original": true
+   },
+   "original": {
+    "w": 405,
+    "h": 878,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Hiroki_Fujiharu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2016-10-15 13:17:37",
+   "object": "Hiroki Fujiharu",
+   "desc": "Hiroki Fujiharu, cropped from 2016JリーグYBCルヴァンカップ決勝-36 (29851470964).jpg",
+   "cats": [
+    "Hiroki Fujiharu"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Hiroki Fujiharu"
+    ]
+   ],
+   "photoKey": "hirokifujiharu",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "405 x 878: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:39:08.611Z"
+}

@@ -1,0 +1,220 @@
+{
+ "id": "Q129810",
+ "name": "Kevin Volland",
+ "era": "playing now",
+ "rank": 2584,
+ "category": "Kevin Volland",
+ "categoriesOnRecord": [
+  "Kevin Volland"
+ ],
+ "p18": [
+  "Kevin-Volland-August2018.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kevin Volland"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Kevin Volland (1899 Hoffenheim), Mattias Ekström (EKS) (25684303503).jpg",
+   "another player's last name",
+   "ekstrom"
+  ],
+  [
+   "Kevin Volland (1899 Hoffenheim), Mattias Ekström (EKS) (26261088396).jpg",
+   "another player's last name",
+   "ekstrom"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kevin-Volland-August2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin-Volland-August2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Kevin-Volland-August2018.jpg/500px-Kevin-Volland-August2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Kevin-Volland-August2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fuguito",
+   "date": "2018-08-19 14:17:40",
+   "object": "Kevin-Volland-August2018",
+   "desc": "Kevin Volland, deutscher Fußballspieler.",
+   "cats": [
+    "Kevin Volland"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kevin Volland"
+    ]
+   ],
+   "photoKey": "kevinvollandaugust2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "900 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kevin Volland 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Volland_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kevin_Volland_2016.jpg/500px-Kevin_Volland_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 521,
+    "original": false
+   },
+   "original": {
+    "w": 1222,
+    "h": 1273,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Kevin_Volland_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-11-22",
+   "object": "Kevin Volland 2016",
+   "desc": "Kevin Volland in action for Bayer Leverkusen in a game against PFC CSKA Moscow.",
+   "cats": [
+    "Kevin Volland"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Volland"
+    ]
+   ],
+   "photoKey": "kevinvolland2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Volland\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1222 x 1273: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Kevin Volland 1860 2010.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Volland_1860_2010.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Kevin_Volland_1860_2010.JPG/500px-Kevin_Volland_1860_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1206,
+    "original": false
+   },
+   "original": {
+    "w": 648,
+    "h": 1563,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Kevin_Volland_1860_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ampfinger",
+   "date": "2010-10-29",
+   "object": "Kevin Volland 1860 2010",
+   "desc": "Kevin Volland, 1860 munich, training",
+   "cats": [
+    "Kevin Volland"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Volland"
+    ]
+   ],
+   "photoKey": "kevinvolland18602010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Volland\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "648 x 1563: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Kevin Volland 1860 2010 1.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Volland_1860_2010_1.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Kevin_Volland_1860_2010_1.JPG/500px-Kevin_Volland_1860_2010_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 639,
+    "original": false
+   },
+   "original": {
+    "w": 646,
+    "h": 826,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Kevin_Volland_1860_2010_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ampfinger",
+   "date": "2010-10-29",
+   "object": "Kevin Volland 1860 2010 1",
+   "desc": "Kevin Volland, 1860 munich, training",
+   "cats": [
+    "Kevin Volland"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Volland"
+    ]
+   ],
+   "photoKey": "kevinvolland186020101",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Volland\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "646 x 826: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:22:10.102Z"
+}

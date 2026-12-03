@@ -1,0 +1,156 @@
+{
+ "id": "Q27469970",
+ "name": "Robin Le Normand",
+ "era": "playing now",
+ "rank": 2020,
+ "category": "Robin Le Normand",
+ "categoriesOnRecord": [
+  "Robin Le Normand"
+ ],
+ "p18": [
+  "Le Normand (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "his whole name is not in its name or description": 22,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Robin Le Normand"
+   ],
+   "files": 31,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 31,
+ "someoneElse": [
+  [
+   "FC Salzburg vs. Atletico Madrid (2025-01-29 UEFA Championsleague) 56 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Atletico Madrid (2025-01-29 UEFA Championsleague) 56.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Atletico Madrid (2025-01-29 UEFA Championsleague) 67.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Atletico Madrid (2025-01-29 UEFA Championsleague) 76.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "PSG attacking vs Atletico Madrid Club World Cup.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Robin Le Normand, FC Salzburg vs. Atletico Madrid (2025-01-29 UEFA Championsleague) 56 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Robin Le Normand 2122.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Le_Normand_2122.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Robin_Le_Normand_2122.jpg/500px-Robin_Le_Normand_2122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 1639,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Robin_Le_Normand_2122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Basara001",
+   "date": "2023-10-18",
+   "object": "Robin Le Normand 2122",
+   "desc": "Le Normand with Real Sociedad in 2022",
+   "cats": [
+    "Robin Le Normand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Le Normand"
+    ]
+   ],
+   "photoKey": "robinlenormand2122",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Le Normand\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1639 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Robin Le Normand 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Le_Normand_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Robin_Le_Normand_2018.jpg/500px-Robin_Le_Normand_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 863,
+    "original": false
+   },
+   "original": {
+    "w": 807,
+    "h": 1393,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Robin_Le_Normand_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-12-31 12:55",
+   "object": "Robin Le Normand 2018",
+   "desc": "Entrenamiento Real Sociedad 31/12/18",
+   "cats": [
+    "Entrenamiento Real Sociedad 31/12/18",
+    "Robin Le Normand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Le Normand"
+    ]
+   ],
+   "photoKey": "robinlenormand2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Le Normand\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "807 x 1393: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:14:22.004Z"
+}

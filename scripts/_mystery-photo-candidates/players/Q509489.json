@@ -1,0 +1,237 @@
+{
+ "id": "Q509489",
+ "name": "Pascal Groß",
+ "era": "playing now",
+ "rank": 2793,
+ "category": "Pascal Groß",
+ "categoriesOnRecord": [
+  "Pascal Groß"
+ ],
+ "p18": [
+  "Pascal Gross Ecuador v Germany 25 June 2026-065.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 30,
+  "his whole name is not in its name or description": 33
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pascal Groß"
+   ],
+   "files": 71,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 71,
+ "someoneElse": [
+  [
+   "Enciso 2022 2.jpg",
+   "another player's last name",
+   "enciso"
+  ],
+  [
+   "Felix Torres Ecuador v Germany 25 June 2026-250.jpg",
+   "another player's whole name",
+   "felix torres"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (23).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (41).jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pascal Gross Ecuador v Germany 25 June 2026-065.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pascal_Gross_Ecuador_v_Germany_25_June_2026-065.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Pascal_Gross_Ecuador_v_Germany_25_June_2026-065.jpg/500px-Pascal_Gross_Ecuador_v_Germany_25_June_2026-065.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Pascal_Gross_Ecuador_v_Germany_25_June_2026-065.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-25 15:56:34",
+   "object": "Pascal Gross Ecuador v Germany 25 June 2026-065",
+   "desc": "Pascal Gross during Ecuador v Germany on 25 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Pascal Groß",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Pascal Groß"
+    ]
+   ],
+   "photoKey": "pascalgrossecuadorvgermany25june2026065",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "PASCAL GROSS.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PASCAL_GROSS.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/PASCAL_GROSS.jpg/500px-PASCAL_GROSS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 571,
+    "original": false
+   },
+   "original": {
+    "w": 1235,
+    "h": 1410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/PASCAL_GROSS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2018-08-03 20:06",
+   "object": "PASCAL GROSS",
+   "desc": "BHA v FC Nantes pre season 03 08 2018-486.jpg",
+   "cats": [
+    "Brighton & Hove Albion vs FC Nantes, 3 August 2018",
+    "Pascal Groß"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pascal Groß"
+    ]
+   ],
+   "photoKey": "pascalgross",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pascal Groß\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1235 x 1410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Pascal Gross.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pascal_Gross.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Pascal_Gross.jpg/500px-Pascal_Gross.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 720,
+    "original": false
+   },
+   "original": {
+    "w": 2322,
+    "h": 3343,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Pascal_Gross.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2018-08-03 20:06",
+   "object": "Pascal Gross",
+   "desc": "BHA v FC Nantes pre season 03 08 2018-486.jpg",
+   "cats": [
+    "Brighton & Hove Albion vs FC Nantes, 3 August 2018",
+    "Pascal Groß"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pascal Groß"
+    ]
+   ],
+   "photoKey": "pascalgross",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pascal Groß\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2322 x 3343: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Pascal Groß 24012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pascal_Gro%C3%9F_24012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Pascal_Gro%C3%9F_24012026_%281%29.jpg/500px-Pascal_Gro%C3%9F_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 483,
+    "original": false
+   },
+   "original": {
+    "w": 3452,
+    "h": 3332,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Pascal_Gro%C3%9F_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 13:33:55",
+   "object": "Pascal Groß 24012026 (1)",
+   "desc": "Pascal Groß arriving at Craven Cottage prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Pascal Groß"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pascal Groß"
+    ]
+   ],
+   "photoKey": "pascalgross240120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pascal Groß\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3452 x 3332: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:26:55.057Z"
+}

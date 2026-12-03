@@ -1,0 +1,292 @@
+{
+ "id": "Q24084301",
+ "name": "Donyell Malen",
+ "era": "playing now",
+ "rank": 1880,
+ "category": "Donyell Malen",
+ "categoriesOnRecord": [
+  "Donyell Malen"
+ ],
+ "p18": [
+  "DONYELL MALEN – 2023.08.12 (02).jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 8,
+  "file name: a joining word": 13,
+  "a scene, by its text": 2,
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Donyell Malen"
+   ],
+   "files": 33,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 33,
+ "someoneElse": [
+  [
+   "Austria U-18 vs. Netherlands U-18 2017-03-23 (006).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria U-18 vs. Netherlands U-18 2017-03-23 (007).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria U-18 vs. Netherlands U-18 2017-03-23 (017).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria U-18 vs. Netherlands U-18 2017-03-23 (029).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria U-18 vs. Netherlands U-18 2017-03-23 (079).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria U-18 vs. Netherlands U-18 2017-03-23 (080).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria U-18 vs. Netherlands U-18 2017-03-23 (081).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria U-18 vs. Netherlands U-18 2017-03-23 (082).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria U-18 vs. Netherlands U-18 2017-03-23 (083).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 10.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 13 (Donyell Malen).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 13.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1663 by Stepro.jpg",
+   "its text names another player",
+   "\"amadou haidara\""
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1664 by Stepro.jpg",
+   "its text names another player",
+   "\"amadou haidara\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Donyell Malen 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Donyell_Malen_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Donyell_Malen_2021.jpg/500px-Donyell_Malen_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 814,
+    "original": false
+   },
+   "original": {
+    "w": 1279,
+    "h": 2081,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Donyell_Malen_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "Donyell Malen 2021",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Donyell Malen (BVB, 21)",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Donyell Malen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Donyell Malen"
+    ]
+   ],
+   "photoKey": "donyellmalen2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Donyell Malen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1279 x 2081: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "DonyellMalenBVB2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DonyellMalenBVB2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/DonyellMalenBVB2021.jpg/500px-DonyellMalenBVB2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 632,
+    "original": false
+   },
+   "original": {
+    "w": 1735,
+    "h": 2194,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/DonyellMalenBVB2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "DonyellMalenBVB2021",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Donyell Malen",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Donyell Malen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Donyell Malen"
+    ]
+   ],
+   "photoKey": "donyellmalenbvb2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Donyell Malen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1735 x 2194: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Donyell Malen1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Donyell_Malen1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Donyell_Malen1.jpg/500px-Donyell_Malen1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3828,
+    "h": 2551,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Donyell_Malen1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Joshjdss",
+   "date": "2015-11-24",
+   "object": "Donyell Malen1",
+   "desc": "Donyell Malen playing for Arsenal.",
+   "cats": [
+    "Donyell Malen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Donyell Malen"
+    ]
+   ],
+   "photoKey": "donyellmalen1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Donyell Malen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3828 x 2551: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Donyell Malen2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Donyell_Malen2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Donyell_Malen2.jpg/500px-Donyell_Malen2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4142,
+    "h": 2760,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Donyell_Malen2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "joshjdss",
+   "date": "2015-10-20 13:38:50",
+   "object": "Donyell Malen2",
+   "desc": "Donyell Malen",
+   "cats": [
+    "Donyell Malen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Donyell Malen"
+    ]
+   ],
+   "photoKey": "donyellmalen2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Donyell Malen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4142 x 2760: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T17:56:55.254Z"
+}

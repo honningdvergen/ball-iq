@@ -1,0 +1,55 @@
+{
+ "id": "Q380695",
+ "name": "Kunishige Kamamoto",
+ "era": "everyone else",
+ "rank": 345,
+ "category": "Kunishige Kamamoto",
+ "categoriesOnRecord": [
+  "Kunishige Kamamoto"
+ ],
+ "p18": [
+  "Kunishige Kamamoto IMG 3322 20140110.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kunishige Kamamoto"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Corea del Sur vs Japón 1974.png",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Kunishige Kamamoto IMG 3322 20140110 (cropped).JPG",
+   "description: another player's last name",
+   "hattori"
+  ],
+  [
+   "Kunishige Kamamoto IMG 3322 20140110.JPG",
+   "description: another player's last name",
+   "hattori"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:37:40.613Z"
+}

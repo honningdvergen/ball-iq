@@ -1,0 +1,164 @@
+{
+ "id": "Q27960175",
+ "name": "Manuel Ugarte",
+ "era": "playing now",
+ "rank": 3276,
+ "category": "Manuel Ugarte Ribeiro",
+ "categoriesOnRecord": [
+  "Manuel Ugarte Ribeiro"
+ ],
+ "p18": [
+  "M.UGARTE.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Manuel Ugarte Ribeiro"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "M.UGARTE.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:M.UGARTE.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/M.UGARTE.jpg/500px-M.UGARTE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 796,
+    "original": false
+   },
+   "original": {
+    "w": 584,
+    "h": 930,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/M.UGARTE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Atmedia25",
+   "date": "2025-01-26",
+   "object": "M.UGARTE",
+   "desc": "Manuel Ugarte following a 1-0 win against Fulham FC in January 2025",
+   "cats": [
+    "Manuel Ugarte Ribeiro"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Manuel Ugarte Ribeiro"
+    ]
+   ],
+   "photoKey": "mugarte",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "584 x 930: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.289,
+     "sharp": 263,
+     "quality": null,
+     "lum": 34,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 167
+    },
+    "face": {
+     "x": 0.441738486289978,
+     "y": 0.18875660002231598,
+     "w": 0.33381545543670654,
+     "h": 0.20967839658260345,
+     "conf": 0.8155803084373474
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:58:29.242Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:00:24.708Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"manuel ugarte\" filetype:bitmap filew:>499",
+   "\"manuel ugarte ribeiro\" filetype:bitmap filew:>499"
+  ],
+  "found": 68,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "file name: another player's last name": 5,
+   "file name: another player's whole name": 1,
+   "file name: a joining word": 1,
+   "outside his category: no date, or a date outside his playing years": 7,
+   "under 400 px, or very wide": 6,
+   "outside his category: his whole name not in its file name or title": 44,
+   "licence or author": 2,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T18:02:16.915Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-03T18:02:38.690Z"
+ }
+}

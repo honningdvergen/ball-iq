@@ -1,0 +1,139 @@
+{
+ "id": "Q5241591",
+ "name": "Davide Zappacosta",
+ "era": "playing now",
+ "rank": 2648,
+ "category": "Davide Zappacosta",
+ "categoriesOnRecord": [
+  "Davide Zappacosta"
+ ],
+ "p18": [
+  "Davide Zappacosta.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: another player's last name": 3,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 20
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Davide Zappacosta"
+   ],
+   "files": 34,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 34,
+ "someoneElse": [
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 17.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 27.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 31.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 32.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 21.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 22.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 24.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "West Brom 0 Chelsea 4 (6654549) (cropped).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "West Ham 1 Chelsea 0 (24075958797).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "West Ham 1 Chelsea 0 (25069532828).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "West Ham 1 Chelsea 0 (38941122671).jpg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Davide Zappacosta.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Davide_Zappacosta.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Davide_Zappacosta.JPG/500px-Davide_Zappacosta.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 918,
+    "original": false
+   },
+   "original": {
+    "w": 1125,
+    "h": 2066,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Davide_Zappacosta.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2014-08-31 17:28:36",
+   "object": "Davide Zappacosta",
+   "desc": "Davide Zappacosta, calciatore italiano, con la maglia dell'Atalanta",
+   "cats": [
+    "Davide Zappacosta"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Davide Zappacosta"
+    ]
+   ],
+   "photoKey": "davidezappacosta",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1125 x 2066: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:22:36.094Z"
+}

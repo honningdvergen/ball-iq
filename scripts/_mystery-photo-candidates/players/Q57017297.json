@@ -1,0 +1,334 @@
+{
+ "id": "Q57017297",
+ "name": "Samuel Chukwueze",
+ "era": "playing now",
+ "rank": 2689,
+ "category": "Samu Chukwueze",
+ "categoriesOnRecord": [
+  "Samu Chukwueze"
+ ],
+ "p18": [
+  "Samu Chukwueze.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "a scene, by its text": 4,
+  "his whole name is not in its name or description": 6,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Samu Chukwueze"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Axel Disasi and Samuel Chukwueze 04032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Axel Disasi and Samuel Chukwueze 04032026 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ryan Sessegnon and Samu Chukwueze 21032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Samu Chukwueze and Marcus Edwards 21032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Samu with victor and kelechi.png",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Samuel Chukwueze and El Hadji Malick Diouf 04032026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Samu Chukwueze.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samu_Chukwueze.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Samu_Chukwueze.jpg/500px-Samu_Chukwueze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 767,
+    "original": false
+   },
+   "original": {
+    "w": 652,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Samu_Chukwueze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-10-04 16:30:49",
+   "object": "Samu Chukwueze",
+   "desc": "Битва на «Открытие-Арене». «Спартак» поделил очки с «Вильярреалом»",
+   "cats": [
+    "Samu Chukwueze",
+    "Spartak Moscow VS. Villarreal CF 4 October 2018"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Samu Chukwueze"
+    ]
+   ],
+   "photoKey": "samuchukwueze",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "652 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Samuel Chukwueze 01112025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samuel_Chukwueze_01112025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Samuel_Chukwueze_01112025_%281%29.jpg/500px-Samuel_Chukwueze_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 925,
+    "original": false
+   },
+   "original": {
+    "w": 1143,
+    "h": 2115,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Samuel_Chukwueze_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 14:48:54",
+   "object": "Samuel Chukwueze 01112025 (1)",
+   "desc": "Samuel Chukwueze training prior to the match between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Fulham v Wolverhampton Wanderers, 1 November 2025",
+    "Samu Chukwueze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Samu Chukwueze"
+    ]
+   ],
+   "photoKey": "samuelchukwueze011120251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Samu Chukwueze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1143 x 2115: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Samu Chukwueze 09052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samu_Chukwueze_09052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Samu_Chukwueze_09052026_%281%29.jpg/500px-Samu_Chukwueze_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 536,
+    "original": false
+   },
+   "original": {
+    "w": 2946,
+    "h": 3161,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Samu_Chukwueze_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 15:12:37",
+   "object": "Samu Chukwueze 09052026 (1)",
+   "desc": "Samu Chukwueze during the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Samu Chukwueze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Samu Chukwueze"
+    ]
+   ],
+   "photoKey": "samuchukwueze090520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Samu Chukwueze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2946 x 3161: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Samu Chukwueze 21032026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samu_Chukwueze_21032026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Samu_Chukwueze_21032026_%281%29.jpg/500px-Samu_Chukwueze_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 518,
+    "original": false
+   },
+   "original": {
+    "w": 2853,
+    "h": 2958,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Samu_Chukwueze_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-21 15:57:58",
+   "object": "Samu Chukwueze 21032026 (1)",
+   "desc": "Samu Chukwueze returning to the pitch, as the second-half match between Fulham and Burnley about to start",
+   "cats": [
+    "Fulham v Burnley, 21 March 2026",
+    "Samu Chukwueze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Samu Chukwueze"
+    ]
+   ],
+   "photoKey": "samuchukwueze210320261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Samu Chukwueze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2853 x 2958: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Chukwueze Milan Newcastle.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chukwueze_Milan_Newcastle.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Chukwueze_Milan_Newcastle.jpg/500px-Chukwueze_Milan_Newcastle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2736,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Chukwueze_Milan_Newcastle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2023-09-19 20:05:33",
+   "object": "Chukwueze Milan Newcastle",
+   "desc": "Samu Chukwueze esce dal campo nella partita tra AC Milan e Newcastle United del 2023.",
+   "cats": [
+    "AC Milan vs. Newcastle United FC, 19. September 2023",
+    "Samu Chukwueze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Samu Chukwueze"
+    ]
+   ],
+   "photoKey": "chukwuezemilannewcastle",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Samu Chukwueze\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2736 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Samu Chukwueze 24012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samu_Chukwueze_24012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Samu_Chukwueze_24012026_%281%29.jpg/500px-Samu_Chukwueze_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 892,
+    "original": false
+   },
+   "original": {
+    "w": 1937,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Samu_Chukwueze_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 15:57:22",
+   "object": "Samu Chukwueze 24012026 (1)",
+   "desc": "Samu Chukwueze walking to his way to the dugout, as the second-half match between Fulham and Brighton and Hove Albion about to begin.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Samu Chukwueze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Samu Chukwueze"
+    ]
+   ],
+   "photoKey": "samuchukwueze240120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Samu Chukwueze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1937 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T18:26:20.921Z"
+}

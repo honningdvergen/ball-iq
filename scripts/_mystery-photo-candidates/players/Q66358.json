@@ -1,0 +1,270 @@
+{
+ "id": "Q66358",
+ "name": "Jannik Vestergaard",
+ "era": "playing now",
+ "rank": 2258,
+ "category": "Jannik Vestergaard",
+ "categoriesOnRecord": [
+  "Jannik Vestergaard"
+ ],
+ "p18": [
+  "Jannik-Vestergaard-Training-Bremen (cropped).jpg",
+  "Jannik Vestergaard 24082024.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: another player's whole name": 3,
+  "file name: its name is about a club or a place, not him": 5,
+  "file name: a joining word": 9,
+  "a scene, by its text": 7,
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jannik Vestergaard"
+   ],
+   "files": 34,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 34,
+ "someoneElse": [
+  [
+   "Andrew Hughes 23082025 (4).jpg",
+   "another player's last name",
+   "andrew"
+  ],
+  [
+   "Andrew Hughes 23082025 (5).jpg",
+   "another player's last name",
+   "andrew"
+  ],
+  [
+   "Andy King 23082025 (5).jpg",
+   "another player's whole name",
+   "andy king"
+  ],
+  [
+   "Charlton Athletic v Leicester City 23082025 (11).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Charlton Athletic v Leicester City 23082025 (2).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Charlton Athletic v Leicester City 23082025 (5).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Charlton Athletic v Leicester City 23082025 (6).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Charlton Athletic v Leicester City 23082025 (9).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Fulham vs Leicester City 24082024.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Harry Winks and Oliver Skipp 23082025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Harry Winks and Oliver Skipp 23082025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Harry Winks and Silko Thomas 23082025 (3).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jannik Vestergaard, Martí Cifuentes and Caleb Okoli 23082025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jannik Vestergaard, Martí Cifuentes and Caleb Okoli 23082025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ricardo Pereira 23082025 (5).jpg",
+   "another player's whole name",
+   "ricardo pereira"
+  ],
+  [
+   "Ricardo Pereira 23082025 (6).jpg",
+   "another player's whole name",
+   "ricardo pereira"
+  ],
+  [
+   "TSG 1899 Hoffenheim vs. 1. FC Kaiserslautern - Relegation 2013 2.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Wout Faes and Ricardo Pereira 23082025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Wout Faes and Ricardo Pereira 23082025 (2).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jannik Vestergaard 24082024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jannik_Vestergaard_24082024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Jannik_Vestergaard_24082024.jpg/500px-Jannik_Vestergaard_24082024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 660,
+    "original": false
+   },
+   "original": {
+    "w": 913,
+    "h": 1205,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Jannik_Vestergaard_24082024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 13:39:09",
+   "object": "Jannik Vestergaard 24082024",
+   "desc": "Jannik Vestergaard arrives at the stadium prior to the Premier League match between Fulham FC and Leicester City FC at Craven Cottage",
+   "cats": [
+    "Fulham vs Leicester City, 24 August 2024",
+    "Jannik Vestergaard",
+    "Photographs by Timmy96 in August 2024"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jannik Vestergaard"
+    ]
+   ],
+   "photoKey": "jannikvestergaard24082024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "913 x 1205: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jannik-Vestergaard-Training-Bremen (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jannik-Vestergaard-Training-Bremen_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Jannik-Vestergaard-Training-Bremen_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 467,
+    "h": 731,
+    "original": true
+   },
+   "original": {
+    "w": 467,
+    "h": 731,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Jannik-Vestergaard-Training-Bremen_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franzi 7",
+   "date": "2015-08-28",
+   "object": "Jannik-Vestergaard-Training-Bremen (cropped)",
+   "desc": "Jannik Vestergaard während eines Trainings in Bremen.",
+   "cats": [
+    "Jannik Vestergaard"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jannik Vestergaard"
+    ]
+   ],
+   "photoKey": "jannikvestergaardtrainingbremen",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "467 x 731: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Jannik-Vestergaard-Training-Bremen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jannik-Vestergaard-Training-Bremen.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Jannik-Vestergaard-Training-Bremen.jpg/500px-Jannik-Vestergaard-Training-Bremen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1039,
+    "original": false
+   },
+   "original": {
+    "w": 776,
+    "h": 1612,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Jannik-Vestergaard-Training-Bremen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franzi 7",
+   "date": "2015-08-28",
+   "object": "Jannik-Vestergaard-Training-Bremen",
+   "desc": "Jannik Vestergaard während eines Trainings in Bremen.",
+   "cats": [
+    "Jannik Vestergaard"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jannik Vestergaard"
+    ]
+   ],
+   "photoKey": "jannikvestergaardtrainingbremen",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jannik Vestergaard\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "776 x 1612: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:17:48.147Z"
+}

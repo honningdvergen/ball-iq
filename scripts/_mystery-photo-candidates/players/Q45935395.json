@@ -1,0 +1,156 @@
+{
+ "id": "Q45935395",
+ "name": "Pape Gueye",
+ "era": "everyone else",
+ "rank": 2674,
+ "category": "Pape Gueye",
+ "categoriesOnRecord": [
+  "Pape Gueye"
+ ],
+ "p18": [
+  "Pape Gueye France v Senegal 16 June 2026-359 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 7,
+  "file name: another player's whole name": 1,
+  "a scene, by its name": 1,
+  "also in another person's category": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 36,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pape Gueye"
+   ],
+   "files": 52,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 52,
+ "someoneElse": [
+  [
+   "Cafouillage entre sénégalais et guinéens.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Football - 2023 Africa Cup of Nations - Finals - Guinea v Senegal - Charles Konan Stadium - Yamoussoukro - Cote dIvoire - 53483552243 (cropped).jpg",
+   "another player's last name",
+   "charles"
+  ],
+  [
+   "Football - 2023 Africa Cup of Nations - Finals - Guinea v Senegal - Charles Konan Stadium - Yamoussoukro - Cote dIvoire - 53483552243.jpg",
+   "another player's last name",
+   "charles"
+  ],
+  [
+   "Geste de Mendy Edouard.jpg",
+   "another player's last name",
+   "mendy"
+  ],
+  [
+   "Lamine Camara Aurelien Tchouameni France v Senegal 16 June 2026-415.jpg",
+   "another player's whole name",
+   "lamine camara"
+  ],
+  [
+   "Lens - Le Havre AC (01-04-2019) 35.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Le Havre AC (01-04-2019) 38.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Le Havre AC (01-04-2019) 4.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Le Havre AC (01-04-2019) 44.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Phase de match entre la Guinee Equatoriale et le Senegal.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Phase de match entre le Senegal et la Guinee Equatoriale.jpg",
+   "a joining word",
+   "et"
+  ]
+ ],
+ "doubts": [
+  [
+   "Pape Gueye France v Senegal 16 June 2026-359.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Mike Maignan\")"
+  ],
+  [
+   "Pape Gueye Le Havre AC 2019.jpg",
+   "description: another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pape Gueye France v Senegal 16 June 2026-359 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pape_Gueye_France_v_Senegal_16_June_2026-359_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Pape_Gueye_France_v_Senegal_16_June_2026-359_%28cropped%29.jpg/500px-Pape_Gueye_France_v_Senegal_16_June_2026-359_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 784,
+    "original": false
+   },
+   "original": {
+    "w": 1264,
+    "h": 1983,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Pape_Gueye_France_v_Senegal_16_June_2026-359_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 15:36:18",
+   "object": "Pape Gueye France v Senegal 16 June 2026-359 (cropped)",
+   "desc": "Pape Gueye during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Pape Gueye",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Pape Gueye"
+    ]
+   ],
+   "photoKey": "papegueyefrancevsenegal16june2026359",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1264 x 1983: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:24:45.352Z"
+}

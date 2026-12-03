@@ -1,0 +1,35 @@
+{
+ "id": "Q78541955",
+ "name": "Georges Mikautadze",
+ "era": "playing now",
+ "rank": 2217,
+ "category": "Georges Mikautadze",
+ "categoriesOnRecord": [
+  "Georges Mikautadze"
+ ],
+ "p18": [
+  "Mikautadze asse ol 2425.png"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Georges Mikautadze"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:17:43.906Z"
+}

@@ -1,0 +1,72 @@
+{
+ "id": "Q5530861",
+ "name": "Gen Shōji",
+ "era": "playing now",
+ "rank": 446,
+ "category": "Gen Shoji",
+ "categoriesOnRecord": [
+  "Gen Shoji"
+ ],
+ "p18": [
+  "Gen Shoji (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 3,
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 3,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gen Shoji"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Kento Misao 3.jpg",
+   "another player's whole name",
+   "kento misao"
+  ],
+  [
+   "Naomichi Ueda Japan (1).jpg",
+   "another player's whole name",
+   "naomichi ueda"
+  ],
+  [
+   "Naomichi Ueda Japan (2).jpg",
+   "another player's whole name",
+   "naomichi ueda"
+  ],
+  [
+   "Persepolis FC vs Kashima Antlers 10 November 2018 1.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Persepolis FC vs Kashima Antlers 10 November 2018 15.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Gen Shoji.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Romelu Lukaku in 2018\")"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:38:08.641Z"
+}

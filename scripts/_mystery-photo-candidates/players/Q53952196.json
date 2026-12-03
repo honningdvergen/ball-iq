@@ -1,0 +1,134 @@
+{
+ "id": "Q53952196",
+ "name": "Jurriën Timber",
+ "era": "playing now",
+ "rank": 2187,
+ "category": "Jurriën Timber",
+ "categoriesOnRecord": [
+  "Jurriën Timber"
+ ],
+ "p18": [
+  "JURRIEN TIMBER.jpg"
+ ],
+ "removed": {
+  "also in another person's category": 1,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jurriën Timber"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "doubts": [
+  [
+   "Jurrien Timber Celebrates.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Bukayo Saka\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "JURRIEN TIMBER.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JURRIEN_TIMBER.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/JURRIEN_TIMBER.jpg/500px-JURRIEN_TIMBER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 652,
+    "original": false
+   },
+   "original": {
+    "w": 940,
+    "h": 1225,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/JURRIEN_TIMBER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2023-04-02 11:19:13",
+   "object": "JURRIEN TIMBER",
+   "desc": "Deventer, Sunday 2 April, 2023, season 2022 / 2023 , match between Go Ahead Eagles and Ajax , Final result 0-0",
+   "cats": [
+    "Go Ahead Eagles v AFC Ajax, 2 April 2023",
+    "Jurriën Timber"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jurriën Timber"
+    ]
+   ],
+   "photoKey": "jurrientimber",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "940 x 1225: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "GAE - Ajax - 52788075131 (Jurriën Timber).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788075131_(Jurri%C3%ABn_Timber).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/GAE_-_Ajax_-_52788075131_%28Jurri%C3%ABn_Timber%29.jpg/500px-GAE_-_Ajax_-_52788075131_%28Jurri%C3%ABn_Timber%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 706,
+    "original": false
+   },
+   "original": {
+    "w": 1781,
+    "h": 2516,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/GAE_-_Ajax_-_52788075131_%28Jurri%C3%ABn_Timber%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2023-04-02 11:19:13",
+   "object": "GAE - Ajax - 52788075131 (Jurriën Timber)",
+   "desc": "Deventer, Sunday 2 April, 2023, season 2022 / 2023 , match between Go Ahead Eagles and Ajax , Final result 0-0",
+   "cats": [
+    "Finn Stokkers",
+    "Go Ahead Eagles v AFC Ajax, 2 April 2023",
+    "Jurriën Timber",
+    "Number 2 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jurriën Timber"
+    ]
+   ],
+   "photoKey": "gaeajax52788075131jurrientimber",
+   "photoNumber": "52788075131",
+   "passed": [
+    "in his own category \"Jurriën Timber\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1781 x 2516: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:17:07.934Z"
+}

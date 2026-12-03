@@ -1,0 +1,136 @@
+{
+ "id": "Q4241246",
+ "name": "Bryan Cristante",
+ "era": "stopped in 2015 or later",
+ "rank": 2165,
+ "category": "Bryan Cristante",
+ "categoriesOnRecord": [
+  "Bryan Cristante"
+ ],
+ "p18": [
+  "Cristante CSKA-Roma18.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 8,
+  "file name: a joining word": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Bryan Cristante"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 13.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 28.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 38.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 44 (edited).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 44.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 47.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 50.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 52.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 20.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Bryan-Cristante-2023.jpg",
+   "description: another player's last name",
+   "roma"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "CSKA-Roma18 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSKA-Roma18_(2).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/CSKA-Roma18_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 401,
+    "h": 574,
+    "original": true
+   },
+   "original": {
+    "w": 401,
+    "h": 574,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/CSKA-Roma18_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-11-11 10:56:07",
+   "object": "CSKA-Roma18 (2)",
+   "desc": "Bryan Cristante",
+   "cats": [
+    "Bryan Cristante",
+    "CSKA Moscow v AS Roma, 7 November 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bryan Cristante"
+    ]
+   ],
+   "photoKey": "cskaroma182",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bryan Cristante\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "401 x 574: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:15:53.920Z"
+}

@@ -1,0 +1,190 @@
+{
+ "id": "Q21622039",
+ "name": "Alex Meret",
+ "era": "playing now",
+ "rank": 2340,
+ "category": "Alex Meret",
+ "categoriesOnRecord": [
+  "Alex Meret"
+ ],
+ "p18": [
+  "Alex Meret (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 12,
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alex Meret"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "FC Salzburg gegen SSC Napoli (Championsleague 3. Runde 23. Oktober 2019) 49.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (Championsleague 3. Runde 23. Oktober 2019) 51.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (Championsleague 3. Runde 23. Oktober 2019) 67.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (Championsleague 3. Runde 23. Oktober 2019) 78.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 44.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 50.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 22.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 29.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 36.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 37.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 49.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Meret FC Salzburg versus SSC Napoli.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 21.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alex Meret (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Meret_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Alex_Meret_%28cropped%29.jpg/500px-Alex_Meret_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 820,
+    "original": false
+   },
+   "original": {
+    "w": 940,
+    "h": 1542,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Alex_Meret_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rapallo80",
+   "date": "2017-08-16",
+   "object": "Alex Meret (cropped)",
+   "desc": "Alex Meret portiere della Spal",
+   "cats": [
+    "Alex Meret"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Alex Meret"
+    ]
+   ],
+   "photoKey": "alexmeret",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "940 x 1542: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Alex Meret.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Meret.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Alex_Meret.jpg/500px-Alex_Meret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1932,
+    "h": 2576,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Alex_Meret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rapallo80",
+   "date": "2017-08-16",
+   "object": "Alex Meret",
+   "desc": "Alex Meret portiere della Spal",
+   "cats": [
+    "Alex Meret"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Meret"
+    ]
+   ],
+   "photoKey": "alexmeret",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Meret\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1932 x 2576: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:18:09.930Z"
+}

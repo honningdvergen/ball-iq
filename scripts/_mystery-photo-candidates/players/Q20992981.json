@@ -1,0 +1,359 @@
+{
+ "id": "Q20992981",
+ "name": "Benjamin Henrichs",
+ "era": "playing now",
+ "rank": 2847,
+ "category": "Benjamin Henrichs",
+ "categoriesOnRecord": [
+  "Benjamin Henrichs"
+ ],
+ "p18": [
+  "Benjamin-Henrichs-2015-08.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 5,
+  "under 400 px, or very wide": 2,
+  "description: another player's whole name": 3,
+  "its text names another player": 8,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Benjamin Henrichs"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "doubts": [
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1430 by Stepro.jpg",
+   "description: another player's whole name",
+   "jerry st juste"
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1431 by Stepro.jpg",
+   "description: another player's whole name",
+   "jerry st juste"
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1433 by Stepro.jpg",
+   "description: another player's whole name",
+   "jerry st juste"
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2807 by Stepro.jpg",
+   "its text names another player",
+   "\"jack grealish\""
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2809 by Stepro.jpg",
+   "its text names another player",
+   "\"jack grealish\""
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2810 by Stepro.jpg",
+   "its text names another player",
+   "\"jack grealish\""
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2812 by Stepro.jpg",
+   "its text names another player",
+   "\"jack grealish\""
+  ],
+  [
+   "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3282 by Stepro.jpg",
+   "its text names another player",
+   "\"thomas muller\""
+  ],
+  [
+   "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3309 by Stepro.jpg",
+   "its text names another player",
+   "\"marcel sabitzer\""
+  ],
+  [
+   "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3311 by Stepro.jpg",
+   "its text names another player",
+   "\"marcel sabitzer\""
+  ],
+  [
+   "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München IMG 5966 by Stepro.jpg",
+   "its text names another player",
+   "\"serge gnabry\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Benjamin-Henrichs-2015-08.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin-Henrichs-2015-08.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Benjamin-Henrichs-2015-08.jpg/500px-Benjamin-Henrichs-2015-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 675,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Benjamin-Henrichs-2015-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fuguito",
+   "date": "2015-08-09",
+   "object": "Benjamin-Henrichs-2015-08",
+   "desc": "Benjamin Henrichs, deutscher Fußballspieler",
+   "cats": [
+    "Benjamin Henrichs"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Benjamin Henrichs"
+    ]
+   ],
+   "photoKey": "benjaminhenrichs201508",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "675 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Benjamin Henrichs 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Henrichs_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Benjamin_Henrichs_2017.jpg/500px-Benjamin_Henrichs_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 582,
+    "original": false
+   },
+   "original": {
+    "w": 916,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Benjamin_Henrichs_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "2017-06-25 18:49:43",
+   "object": "Benjamin Henrichs 2017",
+   "desc": "Германия - Камерун",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 11, Germany v Cameroon",
+    "Benjamin Henrichs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Benjamin Henrichs"
+    ]
+   ],
+   "photoKey": "benjaminhenrichs2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Benjamin Henrichs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "916 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "2017 Confederations Cup - Final - Benjamin Henrichs.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Confederations_Cup_-_Final_-_Benjamin_Henrichs.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/2017_Confederations_Cup_-_Final_-_Benjamin_Henrichs.jpg/500px-2017_Confederations_Cup_-_Final_-_Benjamin_Henrichs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 899,
+    "original": false
+   },
+   "original": {
+    "w": 714,
+    "h": 1284,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/2017_Confederations_Cup_-_Final_-_Benjamin_Henrichs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Voltmetro",
+   "date": "2017-07-02 20:41:39",
+   "object": "2017 Confederations Cup - Final - Benjamin Henrichs",
+   "desc": "Финал Кубка конфедераций 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 16, Chile v Germany",
+    "Benjamin Henrichs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Benjamin Henrichs"
+    ]
+   ],
+   "photoKey": "2017confederationscupfinalbenjaminhenrichs",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Benjamin Henrichs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "714 x 1284: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1508 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-11-06_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Borussia_Dortmund_1DX_1508_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1508_by_Stepro.jpg/500px-2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1508_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1508_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1508 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Benjamin Henrichs (RB Leipzig, 39)",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Benjamin Henrichs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Benjamin Henrichs"
+    ]
+   ],
+   "photoKey": "20211106fussballmanner1bundesligarbleipzigborussiadortmund1dx1508bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Benjamin Henrichs\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1510 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-11-06_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Borussia_Dortmund_1DX_1510_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1510_by_Stepro.jpg/500px-2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1510_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1510_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1510 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Benjamin Henrichs (RB Leipzig, 39); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Benjamin Henrichs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Benjamin Henrichs"
+    ]
+   ],
+   "photoKey": "20211106fussballmanner1bundesligarbleipzigborussiadortmund1dx1510bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Benjamin Henrichs\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1511 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-11-06_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Borussia_Dortmund_1DX_1511_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1511_by_Stepro.jpg/500px-2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1511_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1511_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1511 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Benjamin Henrichs (RB Leipzig, 39); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Benjamin Henrichs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Benjamin Henrichs"
+    ]
+   ],
+   "photoKey": "20211106fussballmanner1bundesligarbleipzigborussiadortmund1dx1511bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Benjamin Henrichs\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T18:27:38.972Z"
+}

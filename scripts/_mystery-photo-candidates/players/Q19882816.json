@@ -1,0 +1,35 @@
+{
+ "id": "Q19882816",
+ "name": "Denzel Dumfries",
+ "era": "playing now",
+ "rank": 1156,
+ "category": "Denzel Dumfries",
+ "categoriesOnRecord": [
+  "Denzel Dumfries"
+ ],
+ "p18": [
+  "Edison ndreca inter egnati (cropped Denzel Dumfries).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Denzel Dumfries"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:47:10.893Z"
+}

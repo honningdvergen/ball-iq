@@ -1,0 +1,960 @@
+{
+ "id": "Q17612806",
+ "name": "Duje Ćaleta-Car",
+ "era": "playing now",
+ "rank": 2659,
+ "category": "Duje Ćaleta-Car",
+ "categoriesOnRecord": [
+  "Duje Ćaleta-Car"
+ ],
+ "p18": [
+  "Duje Caleta-Car Croatia v Portugal 2 July 2026-019.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 47,
+  "file name: a joining word": 91,
+  "a scene, by its name": 1,
+  "his whole name is not in its name or description": 642,
+  "under 400 px, or very wide": 234,
+  "a scene, by its text": 8,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Duje Ćaleta-Car"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Duje Ćaleta-Car",
+    "Duje Ćaleta-Car by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Duje Ćaleta-Car",
+    "Duje Ćaleta-Car by year",
+    "Duje Ćaleta-Car in 2014"
+   ],
+   "files": 118,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Duje Ćaleta-Car",
+    "Duje Ćaleta-Car by year",
+    "Duje Ćaleta-Car in 2015"
+   ],
+   "files": 282,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Duje Ćaleta-Car",
+    "Duje Ćaleta-Car by year",
+    "Duje Ćaleta-Car in 2016"
+   ],
+   "files": 195,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Duje Ćaleta-Car",
+    "Duje Ćaleta-Car by year",
+    "Duje Ćaleta-Car in 2017"
+   ],
+   "files": 250,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Duje Ćaleta-Car",
+    "Duje Ćaleta-Car by year",
+    "Duje Ćaleta-Car in 2018"
+   ],
+   "files": 158,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Duje Ćaleta-Car",
+    "Duje Ćaleta-Car by year",
+    "Duje Ćaleta-Car in 2021"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Duje Ćaleta-Car",
+    "Duje Ćaleta-Car by year",
+    "Duje Ćaleta-Car in 2025"
+   ],
+   "files": 20,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Duje Ćaleta-Car",
+    "Duje Ćaleta-Car by year",
+    "Duje Ćaleta-Car in 2026"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1027,
+ "someoneElse": [
+  [
+   "FC Liefering gegen SV Horn ( August 2014) 42.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn ( August 2014) 44.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (29. August 2014) 09.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (29. August 2014) 15.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (29. August 2014) 33.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (29. August 2014) 41.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (29. August 2014) 43.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (29. August 2014) 44.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (29. August 2014) 45.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (29. August 2014) 50.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (August 19).JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (August 20).JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (August 25).JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (August 33).JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering vs. SC Austria Lustenau 03.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SC Austria Lustenau 05.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SC Austria Lustenau 22.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SC Austria Lustenau 27.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SC Austria Lustenau 36.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Rapid Wien (14.12.2014) 06.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Rapid Wien (14.12.2014) 17.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Rapid Wien (14.12.2014) 19.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Rapid Wien (14.12.2014) 20.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Rapid Wien (14.12.2014) 23.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Liefering vs. Linzer ASK (24. Oktober 2014) 05.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 08.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 28.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 31.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 32.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 33.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 35.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 36.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 37.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 38.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 39.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 40.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 44.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20150328 Wiener Neustadt, European Under-19 Championships 2015 Elite Round, Austria vs. Croatia 1756 Duje Ćaleta-Car (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20150328 Wiener Neustadt, European Under-19 Championships 2015 Elite Round, Austria vs. Croatia 1756 Duje Ćaleta-Car.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering SV Horn 15.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering SV Horn 26.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering SV Horn 42.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering SV Horn 43.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering SV Horn 48.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering SV Horn 50.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering vs. SV Horn 20.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SV Horn 35.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg gegen West Bromwich Albions 23.JPG",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Red Bull Salzburg gegen West Bromwich Albions 24.JPG",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Red Bull Salzburg gegen West Bromwich Albions 27.JPG",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Red Bull Salzburg gegen West Bromwich Albions 29.JPG",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Red Bull Salzburg gegen West Bromwich Albions 37.JPG",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Red Bull Salzburg gegen West Bromwich Albions 40.JPG",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Red Bull Salzburg gegen West Bromwich Albions 41.JPG",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Red Bull Salzburg gegen West Bromwich Albions 42.JPG",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Sturm Graz (Bundesliga) 18.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FCS vs. SK Rapid Wien 12.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RBS vs. SV Grödig 02.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RBS vs. SV Grödig 03.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Salzburg vs. SV Ried (Oktober 2015) 02.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Salzburg vs. SV Ried (Oktober 2015) 27.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Salzburg vs. SV Ried (Oktober 2015) 30.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Salzburg vs. SV Ried (Oktober 2015) 31.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SV Grödig vs. FC Red Bull Salzburg 49.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg gegen Young Boys Bern (1.Juli 2016) 04.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg gegen Young Boys Bern (1.Juli 2016) 20.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg gegen Young Boys Bern (1.Juli 2016) 25.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg gegen Young Boys Bern (1.Juli 2016) 26.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg gegen Young Boys Bern (1.Juli 2016) 49.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 35.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg vs Wolfsberger AC (15. 5. 2016) 01.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs. SV Grödig (Feb. 2016) 09.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SV Grödig (Feb. 2016) 12.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SV Grödig (Feb. 2016) 29.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SV Grödig (Feb. 2016) 35.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg (Cup) 2017-04-26 (048).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg (Cup) 2017-04-26 (063) (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg (Cup) 2017-04-26 (063).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg (Cup) 2017-04-26 (064).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 20.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 21.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 22.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 23.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 24.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs. RSC Anderlecht (Testspiel 7. Juli 2017) 12.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. RSC Anderlecht (Testspiel 7. Juli 2017) 34.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (13. Mai 2017) 05.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (13. Mai 2017) 06.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (13. Mai 2017) 17.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (13. Mai 2017) 25.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (13. Mai 2017) 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (13. Mai 2017) 48.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SV Ried (29. April 2017) 35.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 17.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 19.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 22.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 25.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 43.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 44.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg versus Vitória Guimarães (UEFA Euroleague 23. November 2017) 37.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg versus Vitória Guimarães (UEFA Euroleague 23. November 2017) 38.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg versus Vitória Guimarães (UEFA Euroleague 23. November 2017) 39.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg versus Vitória Guimarães (UEFA Euroleague 23. November 2017) 41.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg vs. FC Viitorul Constanța (24. August 2017) 08.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Meet and Kick (26. Oktober 2017) 45.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 04.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 08.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 09.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 13.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 24.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 35.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 39.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SKN St. Pölten vs. FC Red Bull Salzburg (22. April 2017) 40.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (039).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (040).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Sturm Graz (6. Mai 2018) 06.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SV Mattersburg (20. Mai 2018) 05.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs. LASK 12.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 01.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 04.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 06.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 32.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 34.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 43.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 47.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 01.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 10.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 13.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 16.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 17.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 18.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs. S.S. Lazio Rom Euroleague-Viertelfinale (12. April 2018) 01.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. S.S. Lazio Rom Euroleague-Viertelfinale (12. April 2018) 03.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. S.S. Lazio Rom Euroleague-Viertelfinale (12. April 2018) 10.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. S.S. Lazio Rom Euroleague-Viertelfinale (12. April 2018) 11.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Lens - Marseille (03-02-2021) 13.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (03-02-2021) 14.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (03-02-2021) 26.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "doubts": [
+  [
+   "20160824 RBS DIN 7054.jpg",
+   "its text names another player",
+   "\"marko rog\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Duje Caleta-Car Croatia v Portugal 2 July 2026-019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Duje_Caleta-Car_Croatia_v_Portugal_2_July_2026-019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Duje_Caleta-Car_Croatia_v_Portugal_2_July_2026-019.jpg/500px-Duje_Caleta-Car_Croatia_v_Portugal_2_July_2026-019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Duje_Caleta-Car_Croatia_v_Portugal_2_July_2026-019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 18:24:58",
+   "object": "Duje Caleta-Car Croatia v Portugal 2 July 2026-019",
+   "desc": "Duje Caleta-Car during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Duje Ćaleta-Car in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Duje Ćaleta-Car",
+     "Duje Ćaleta-Car by year",
+     "Duje Ćaleta-Car in 2026"
+    ]
+   ],
+   "photoKey": "dujecaletacarcroatiavportugal2july2026019",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Duje Ćaleta-Car.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Duje_%C4%86aleta-Car.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Duje_%C4%86aleta-Car.jpg/500px-Duje_%C4%86aleta-Car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 554,
+    "original": false
+   },
+   "original": {
+    "w": 2291,
+    "h": 2538,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Duje_%C4%86aleta-Car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2025-10-28 22:18:52",
+   "object": "Duje Ćaleta-Car",
+   "desc": "SD Negreira - Real Sociedad, Copa do Rei 2025-26",
+   "cats": [
+    "Duje Ćaleta-Car in 2025",
+    "SD Negreira - Real Sociedad, 2025-10-28"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Duje Ćaleta-Car",
+     "Duje Ćaleta-Car by year",
+     "Duje Ćaleta-Car in 2025"
+    ]
+   ],
+   "photoKey": "dujecaletacar",
+   "photoNumber": null,
+   "passed": [
+    "in \"Duje Ćaleta-Car > Duje Ćaleta-Car by year > Duje Ćaleta-Car in 2025\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "2291 x 2538: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "20160519 ADM RBS 7099.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20160519_ADM_RBS_7099.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/20160519_ADM_RBS_7099.jpg/500px-20160519_ADM_RBS_7099.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2561,
+    "h": 1704,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/20160519_ADM_RBS_7099.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2016-05-19 20:17:13",
+   "object": "20160519 ADM RBS 7099",
+   "desc": "ÖFB Samsung Cup-Finale - FC Admira Wacker Mödling vs FC Red Bull Salzburg am 19. Mai 2016 in Klagenfurt. Bild zeigt Dominik Starkl (ADM) und Duje Caleta-Car (RBS).",
+   "cats": [
+    "Dominik Starkl",
+    "Duje Ćaleta-Car in 2016",
+    "FC Admira Wacker Mödling vs FC Red Bull Salzburg, 2016-05-19",
+    "Stephan Zwierschitz"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Duje Ćaleta-Car",
+     "Duje Ćaleta-Car by year",
+     "Duje Ćaleta-Car in 2016"
+    ]
+   ],
+   "photoKey": "20160519admrbs7099",
+   "photoNumber": null,
+   "passed": [
+    "in \"Duje Ćaleta-Car > Duje Ćaleta-Car by year > Duje Ćaleta-Car in 2016\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "2561 x 1704: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:24:01.964Z"
+}

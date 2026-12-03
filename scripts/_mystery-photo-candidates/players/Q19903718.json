@@ -1,0 +1,312 @@
+{
+ "id": "Q19903718",
+ "name": "Marcus Thuram",
+ "era": "playing now",
+ "rank": 1157,
+ "category": "Marcus Thuram",
+ "categoriesOnRecord": [
+  "Marcus Thuram"
+ ],
+ "p18": [
+  "Marcus Thuram France v Senegal 16 June 2026-261 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marcus Thuram"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "MARCUS THURAM - INTER MILAN vs SALZBURG.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marcus Thuram France v Senegal 16 June 2026-261 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Thuram_France_v_Senegal_16_June_2026-261_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Marcus_Thuram_France_v_Senegal_16_June_2026-261_%28cropped%29.jpg/500px-Marcus_Thuram_France_v_Senegal_16_June_2026-261_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1920,
+    "h": 2879,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Marcus_Thuram_France_v_Senegal_16_June_2026-261_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 14:34:20",
+   "object": "Marcus Thuram France v Senegal 16 June 2026-261 (cropped)",
+   "desc": "Marcus Thuram during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Marcus Thuram",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marcus Thuram"
+    ]
+   ],
+   "photoKey": "marcusthuramfrancevsenegal16june2026261",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1920 x 2879: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Marcus Thuram in 2023 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Thuram_in_2023_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Marcus_Thuram_in_2023_%28cropped%29.jpg/500px-Marcus_Thuram_in_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 665,
+    "original": false
+   },
+   "original": {
+    "w": 538,
+    "h": 716,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Marcus_Thuram_in_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2023-08-09",
+   "object": "Marcus Thuram in 2023 (cropped)",
+   "desc": "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09)",
+   "cats": [
+    "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09)",
+    "Marcus Thuram"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcus Thuram"
+    ]
+   ],
+   "photoKey": "marcusthuramin2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcus Thuram\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "538 x 716: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Marcus Thuram France v Morocco 9 July 2026-052.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Thuram_France_v_Morocco_9_July_2026-052.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Marcus_Thuram_France_v_Morocco_9_July_2026-052.jpg/500px-Marcus_Thuram_France_v_Morocco_9_July_2026-052.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Marcus_Thuram_France_v_Morocco_9_July_2026-052.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-09 15:35:29",
+   "object": "Marcus Thuram France v Morocco 9 July 2026-052",
+   "desc": "Marcus Thuram during France v Morocco at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 97, France v Morocco",
+    "Marcus Thuram",
+    "WikiPortraits at 2026 FIFA World Cup (France v Morocco, 9 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcus Thuram"
+    ]
+   ],
+   "photoKey": "marcusthuramfrancevmorocco9july2026052",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcus Thuram\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Marcus Thuram France v Senegal 16 June 2026-261.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Thuram_France_v_Senegal_16_June_2026-261.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Marcus_Thuram_France_v_Senegal_16_June_2026-261.jpg/500px-Marcus_Thuram_France_v_Senegal_16_June_2026-261.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Marcus_Thuram_France_v_Senegal_16_June_2026-261.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 14:34:20",
+   "object": "Marcus Thuram France v Senegal 16 June 2026-261",
+   "desc": "Marcus Thuram during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Marcus Thuram",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcus Thuram"
+    ]
+   ],
+   "photoKey": "marcusthuramfrancevsenegal16june2026261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcus Thuram\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Marcus Thuram France v Senegal 16 June 2026-266.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Thuram_France_v_Senegal_16_June_2026-266.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Marcus_Thuram_France_v_Senegal_16_June_2026-266.jpg/500px-Marcus_Thuram_France_v_Senegal_16_June_2026-266.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Marcus_Thuram_France_v_Senegal_16_June_2026-266.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 14:36:40",
+   "object": "Marcus Thuram France v Senegal 16 June 2026-266",
+   "desc": "Marcus Thuram during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Marcus Thuram",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcus Thuram"
+    ]
+   ],
+   "photoKey": "marcusthuramfrancevsenegal16june2026266",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcus Thuram\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Marcus Thuram in 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Thuram_in_2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Marcus_Thuram_in_2023.jpg/500px-Marcus_Thuram_in_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1075,
+    "original": false
+   },
+   "original": {
+    "w": 696,
+    "h": 1496,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Marcus_Thuram_in_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2023-08-09",
+   "object": "Marcus Thuram in 2023",
+   "desc": "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09)",
+   "cats": [
+    "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09)",
+    "Marcus Thuram"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcus Thuram"
+    ]
+   ],
+   "photoKey": "marcusthuramin2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcus Thuram\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "696 x 1496: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T17:47:14.933Z"
+}

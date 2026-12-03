@@ -1,0 +1,488 @@
+{
+ "id": "Q15065431",
+ "name": "Aleksandr Golovin",
+ "era": "playing now",
+ "rank": 1312,
+ "category": "Aleksandr Golovin",
+ "categoriesOnRecord": [
+  "Aleksandr Golovin"
+ ],
+ "p18": [
+  "Aleksandr Golovin.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 2,
+  "description: another player's last name": 2,
+  "its text names another player": 4,
+  "his whole name is not in its name or description": 6,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Aleksandr Golovin"
+   ],
+   "files": 27,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "2018 Russia vs. Brazil - Photo 27.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Dedryck Boyata, Aleksandr Golovin (12.06.2021).jpg",
+   "another player's whole name",
+   "dedryck boyata"
+  ],
+  [
+   "Golovin Zajc.jpg",
+   "another player's last name",
+   "zajc"
+  ],
+  [
+   "Yerokhin 2018.jpg",
+   "another player's last name",
+   "yerokhin"
+  ]
+ ],
+ "doubts": [
+  [
+   "2017 RUS v BEL exhibition - Aleksandr Golovin.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Aleksandr Golovin 2016.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Aleksandr Golovin 2021.jpg",
+   "its text names another player",
+   "\"dedryck boyata\""
+  ],
+  [
+   "CSKA-MU 2017 (2).jpg",
+   "its text names another player",
+   "\"anthony martial\""
+  ],
+  [
+   "Russia-Brazil 2018 (11).jpg",
+   "its text names another player",
+   "\"roberto firmino\""
+  ],
+  [
+   "Russia-New Zeland (8).jpg",
+   "its text names another player",
+   "\"kosta barbarouses\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Aleksandr Golovin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandr_Golovin.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Aleksandr_Golovin.jpg/500px-Aleksandr_Golovin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 516,
+    "h": 774,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Aleksandr_Golovin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-06-17 15:51:17",
+   "object": "Aleksandr Golovin",
+   "desc": "Россия - Новая Зеландия",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 1, Russia v New Zealand",
+    "Aleksandr Golovin"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Aleksandr Golovin"
+    ]
+   ],
+   "photoKey": "aleksandrgolovin",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "516 x 774: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Aleksandr Golovin 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandr_Golovin_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Aleksandr_Golovin_2017.jpg/500px-Aleksandr_Golovin_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 644,
+    "h": 965,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Aleksandr_Golovin_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-09-26 16:07:15",
+   "object": "Aleksandr Golovin 2017",
+   "desc": "Пресс-конференция и тренировка «Манчестер Юнайтед»",
+   "cats": [
+    "Aleksandr Golovin"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Golovin"
+    ]
+   ],
+   "photoKey": "aleksandrgolovin2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Golovin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "644 x 965: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Aleksandr Golovin (10.10.2019).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandr_Golovin_(10.10.2019).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Aleksandr_Golovin_%2810.10.2019%29.jpg/500px-Aleksandr_Golovin_%2810.10.2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Aleksandr_Golovin_%2810.10.2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Джалалян / Anna Jalalyan",
+   "date": "2019-10-10",
+   "object": "Aleksandr Golovin (10.10.2019)",
+   "desc": "Aleksandr Golovin on 10 October 2019, during the 2020 UEFA European Championship qualifying match between Russia and Scotland in Moscow.",
+   "cats": [
+    "Aleksandr Golovin",
+    "Russia vs. Scotland, 10 October 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Golovin"
+    ]
+   ],
+   "photoKey": "aleksandrgolovin10102019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Golovin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Aleksandr Golovin 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandr_Golovin_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Aleksandr_Golovin_2018.jpg/500px-Aleksandr_Golovin_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 791,
+    "original": false
+   },
+   "original": {
+    "w": 565,
+    "h": 894,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Aleksandr_Golovin_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2018-03-23 16:07:36",
+   "object": "Aleksandr Golovin 2018",
+   "desc": "Россия проиграла Бразилии со счетом 0:3",
+   "cats": [
+    "Aleksandr Golovin",
+    "Russia vs. Brazil, 23 March 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Golovin"
+    ]
+   ],
+   "photoKey": "aleksandrgolovin2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Golovin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "565 x 894: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Rus-Egy (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rus-Egy_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Rus-Egy_%288%29.jpg/500px-Rus-Egy_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 707,
+    "original": false
+   },
+   "original": {
+    "w": 707,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Rus-Egy_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-06-21 21:33:17",
+   "object": "Rus-Egy (8)",
+   "desc": "Aleksandr Golovin",
+   "cats": [
+    "2018 FIFA World Cup Match 17, Russia v Egypt",
+    "Aleksandr Golovin"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Golovin"
+    ]
+   ],
+   "photoKey": "rusegy8",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Golovin\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "707 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Russia sbor 2016 (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russia_sbor_2016_(9).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Russia_sbor_2016_%289%29.jpg/500px-Russia_sbor_2016_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 848,
+    "original": false
+   },
+   "original": {
+    "w": 628,
+    "h": 1065,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Russia_sbor_2016_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-06-01 19:53:11",
+   "object": "Russia sbor 2016 (9)",
+   "desc": "Aleksandr Golovin",
+   "cats": [
+    "Aleksandr Golovin"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Golovin"
+    ]
+   ],
+   "photoKey": "russiasbor20169",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Golovin\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "628 x 1065: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Gol 8500.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gol_8500.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Gol_8500.jpg/500px-Gol_8500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 903,
+    "original": false
+   },
+   "original": {
+    "w": 591,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Gol_8500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-03-12 10:06:35",
+   "object": "Gol 8500",
+   "desc": "Aleksandr Golovin",
+   "cats": [
+    "Aleksandr Golovin"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Golovin"
+    ]
+   ],
+   "photoKey": "gol8500",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Golovin\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "591 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Russia-Brazil 2018 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russia-Brazil_2018_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Russia-Brazil_2018_%285%29.jpg/500px-Russia-Brazil_2018_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 797,
+    "original": false
+   },
+   "original": {
+    "w": 627,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Russia-Brazil_2018_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2018-03-26 11:04:49",
+   "object": "Russia-Brazil 2018 (5)",
+   "desc": "Aleksandr Golovin",
+   "cats": [
+    "Aleksandr Golovin",
+    "Russia vs. Brazil, 23 March 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Golovin"
+    ]
+   ],
+   "photoKey": "russiabrazil20185",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Golovin\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "627 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Rus-SK2017 (12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rus-SK2017_(12).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Rus-SK2017_%2812%29.jpg/500px-Rus-SK2017_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 379,
+    "original": false
+   },
+   "original": {
+    "w": 1319,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Rus-SK2017_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-10-08 10:54:27",
+   "object": "Rus-SK2017 (12)",
+   "desc": "Aleksandr Golovin",
+   "cats": [
+    "Aleksandr Golovin",
+    "Russia - Korea Republic, 7 october 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Golovin"
+    ]
+   ],
+   "photoKey": "russk201712",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Golovin\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1319 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-03T17:49:15.291Z"
+}

@@ -1,0 +1,203 @@
+{
+ "id": "Q172211",
+ "name": "Jamie Carragher",
+ "era": "everyone else",
+ "rank": 299,
+ "category": "Jamie Carragher",
+ "categoriesOnRecord": [
+  "Jamie Carragher"
+ ],
+ "p18": [
+  "Football against poverty 2014 - Jamie Carragher (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 9,
+  "file name: another player's last name": 10,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "a scene, by its name": 2,
+  "art, by its name": 1,
+  "file name: another player's whole name": 1,
+  "art, by its text or categories": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 3,
+  "a scene, by its text": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jamie Carragher"
+   ],
+   "files": 36,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 36,
+ "someoneElse": [
+  [
+   "2009-3-14 ManUtd vs LFC Red Card Vidic.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2009-3-14 ManUtd vs LFC Ronaldo Freekick Back.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Carra, Skrtel, Enrique, Sterling.jpg",
+   "another player's last name",
+   "skrtel"
+  ],
+  [
+   "Carragher and Robinson.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Carragher, Gulacsi, Cole, Skrtel.jpg",
+   "another player's last name",
+   "gulacsi"
+  ],
+  [
+   "Carragher, Gulacsi, Rosi.jpg",
+   "another player's last name",
+   "gulacsi"
+  ],
+  [
+   "Carragher, Sterling, Spearing, Cole, Shelvey.jpg",
+   "another player's last name",
+   "sterling"
+  ],
+  [
+   "Cavern Club stage, audiences, with Liverpool FC uniforms on the ceil - Jamie Carragher 23, Brooks Lennon 12 (2019-05-30 by Juan Enrique Gilardi).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Jamie Carragher Liverpool vs Bolton 2011 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Jamie Carragher Liverpool vs Bolton 2011.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "LFC warmup before Roma.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Liverpool F.C. lineup - Wigan Athletic v Liverpool, 9th March 2010.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Liverpool players warming up vs Bolton 2011.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Liverpool vs Man City free kick2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Nicolas Lopez on the ball.jpg",
+   "another player's whole name",
+   "nicolas lopez"
+  ],
+  [
+   "Osvaldo shoots.jpg",
+   "another player's last name",
+   "osvaldo"
+  ],
+  [
+   "Skrtel and Carra.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spearing, Enrique, Cole, Carragher, Shelvey, Eccleston.jpg",
+   "another player's last name",
+   "spearing"
+  ],
+  [
+   "Spearing, McLaughlin, Aquilani, Skrtel, Enrique, Carragher.jpg",
+   "another player's last name",
+   "spearing"
+  ],
+  [
+   "Spearing, McLaughlin, Carragher, Aquilani, Cole, Shelvey, Skrtel.jpg",
+   "another player's last name",
+   "spearing"
+  ]
+ ],
+ "doubts": [
+  [
+   "Jamie Carragher 2005.jpg",
+   "description: another player's last name",
+   "james"
+  ],
+  [
+   "Liverpool FC team v FC Gomel.jpg",
+   "its text names another player",
+   "\"stewart downing\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Carragher.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carragher.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Carragher.jpg/500px-Carragher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 561,
+    "h": 561,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Carragher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.5",
+   "author": "Mr. Phillip Chambers",
+   "date": "2005-11-23",
+   "object": "Carragher",
+   "desc": "Liverpool footballer Jamie Carragher .",
+   "cats": [
+    "Jamie Carragher"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jamie Carragher"
+    ]
+   ],
+   "photoKey": "carragher",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jamie Carragher\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2005, after he was 15",
+    "561 x 561: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:37:36.664Z"
+}

@@ -1,0 +1,196 @@
+{
+ "id": "Q673691",
+ "name": "Fabian Schär",
+ "era": "playing now",
+ "rank": 991,
+ "category": "Fabian Schär",
+ "categoriesOnRecord": [
+  "Fabian Schär"
+ ],
+ "p18": [
+  "Fabian Schär.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fabian Schär"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "AUT vs. SUI 2015-11-17 (252).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (13).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (14).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (18).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Premier League Newcastle-Arsenal 2023-05-07 36 (Gabriel Martinelli, Fabian Schaar, Kieran Trippier, Gabriel Jesus and Bruno Guimarães)).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Fabian Schär.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabian_Sch%C3%A4r.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Fabian_Sch%C3%A4r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 494,
+    "h": 740,
+    "original": true
+   },
+   "original": {
+    "w": 494,
+    "h": 740,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Fabian_Sch%C3%A4r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-16 15:30:48",
+   "object": "Fabian Schär",
+   "desc": "Бразилия и Швейцария готовятся к очной встрече на «Ростов Арене»",
+   "cats": [
+    "2018 FIFA World Cup Match 9, Brazil v Switzerland",
+    "Fabian Schär"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Fabian Schär"
+    ]
+   ],
+   "photoKey": "fabianschar",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "494 x 740: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Fabian Schär 07112026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabian_Sch%C3%A4r_07112026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Fabian_Sch%C3%A4r_07112026_%281%29.jpg/500px-Fabian_Sch%C3%A4r_07112026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3463,
+    "h": 3463,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Fabian_Sch%C3%A4r_07112026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-11-07 14:43:26",
+   "object": "Fabian Schär 07112026 (1)",
+   "desc": "Fabian Schär prior to the match between Fulham and Newcastle United.",
+   "cats": [
+    "Fabian Schär",
+    "Fulham v Newcastle United, 7 November 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fabian Schär"
+    ]
+   ],
+   "photoKey": "fabianschar071120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fabian Schär\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3463 x 3463: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Premier League Newcastle-Arsenal 2023-05-07 36 (cropped Fabian Schär).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Premier_League_Newcastle-Arsenal_2023-05-07_36_(cropped_Fabian_Sch%C3%A4r).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Premier_League_Newcastle-Arsenal_2023-05-07_36_%28cropped_Fabian_Sch%C3%A4r%29.jpg/500px-Premier_League_Newcastle-Arsenal_2023-05-07_36_%28cropped_Fabian_Sch%C3%A4r%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1111,
+    "original": false
+   },
+   "original": {
+    "w": 720,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Premier_League_Newcastle-Arsenal_2023-05-07_36_%28cropped_Fabian_Sch%C3%A4r%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SonoGrazy",
+   "date": "2023-05-07 22:25:30",
+   "object": "Premier League Newcastle-Arsenal 2023-05-07 36 (cropped Fabian Schär)",
+   "desc": "Fabian Schär",
+   "cats": [
+    "Fabian Schär",
+    "Newcastle United vs Arsenal, 7 May 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fabian Schär"
+    ]
+   ],
+   "photoKey": "premierleaguenewcastlearsenal2023050736fabianschar",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fabian Schär\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "720 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:44:52.944Z"
+}

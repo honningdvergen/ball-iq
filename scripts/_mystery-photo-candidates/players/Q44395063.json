@@ -1,0 +1,404 @@
+{
+ "id": "Q44395063",
+ "name": "Kaoru Mitoma",
+ "era": "playing now",
+ "rank": 2350,
+ "category": "Kaoru Mitoma",
+ "categoriesOnRecord": [
+  "Kaoru Mitoma"
+ ],
+ "p18": [
+  "Kaoru Mitoma 00-01-48.01.png"
+ ],
+ "removed": {
+  "file name: a joining word": 9,
+  "art, by its name": 1,
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 7,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kaoru Mitoma"
+   ],
+   "files": 31,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 31,
+ "someoneElse": [
+  [
+   "Brighton and Hove Albion and New York Mets, July 19, 2023 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brighton and Hove Albion and New York Mets, July 19, 2023 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Diego Gómez and Kaoru Mitoma 24012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Fulham vs Brighton & Hove Albion 24012026 (4).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (4) (Kaoru Mitoma).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (4).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (6).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "KAORU MITOMA - BRIGHTON vs ESPANYOL - Friendly match 2022.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Kaoru Mitoma and Nils Ramming 24012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Kaoru Mitoma meets the New York Mets, July 19, 2023 (cropped).jpg",
+   "another player's last name",
+   "mets"
+  ],
+  [
+   "Kaoru Mitoma meets the New York Mets, July 19, 2023.jpg",
+   "another player's last name",
+   "mets"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kaoru Mitoma 00-01-48.01.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaoru_Mitoma_00-01-48.01.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Kaoru_Mitoma_00-01-48.01.png/500px-Kaoru_Mitoma_00-01-48.01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 864,
+    "h": 1080,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Kaoru_Mitoma_00-01-48.01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2023/09/25",
+   "object": "Kaoru Mitoma 00-01-48.01",
+   "desc": "Kaoru Mitoma in the Brighton 3-1 AFC Bournemouth match on September 25, 2023",
+   "cats": [
+    "Kaoru Mitoma"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kaoru Mitoma"
+    ]
+   ],
+   "photoKey": "kaorumitoma00014801",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "864 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kaoru Mitoma (2022).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaoru_Mitoma_(2022).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Kaoru_Mitoma_%282022%29.jpg/500px-Kaoru_Mitoma_%282022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 1175,
+    "h": 1653,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Kaoru_Mitoma_%282022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 16:48:41",
+   "object": "Kaoru Mitoma (2022)",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Kaoru Mitoma"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kaoru Mitoma"
+    ]
+   ],
+   "photoKey": "kaorumitoma2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kaoru Mitoma\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1175 x 1653: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Kaoru Mitoma 24012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaoru_Mitoma_24012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Kaoru_Mitoma_24012026_%281%29.jpg/500px-Kaoru_Mitoma_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 711,
+    "original": false
+   },
+   "original": {
+    "w": 2429,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Kaoru_Mitoma_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 13:34:20",
+   "object": "Kaoru Mitoma 24012026 (1)",
+   "desc": "Kaoru Mitoma arriving at Craven Cottage prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Kaoru Mitoma",
+    "Sportspeople from Japan in 2026",
+    "Young men of Japan in 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kaoru Mitoma"
+    ]
+   ],
+   "photoKey": "kaorumitoma240120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kaoru Mitoma\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2429 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Kaoru Mitoma 00-01-46.78.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaoru_Mitoma_00-01-46.78.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kaoru_Mitoma_00-01-46.78.png/500px-Kaoru_Mitoma_00-01-46.78.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 864,
+    "h": 1080,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kaoru_Mitoma_00-01-46.78.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2023/09/25",
+   "object": "Kaoru Mitoma 00-01-46.78",
+   "desc": "Kaoru Mitoma in the Brighton 3-1 AFC Bournemouth match on September 25, 2023",
+   "cats": [
+    "Kaoru Mitoma"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kaoru Mitoma"
+    ]
+   ],
+   "photoKey": "kaorumitoma00014678",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kaoru Mitoma\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "864 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Kaoru Mitoma.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaoru_Mitoma.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Kaoru_Mitoma.jpg/500px-Kaoru_Mitoma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 2250,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kaoru_Mitoma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Keiteay",
+   "date": "2025-09-09 21:04:13",
+   "object": "Kaoru Mitoma",
+   "desc": "Kaoru Mitoma during the USA-Japan friendly in Columbus, Ohio (September 9, 2025)",
+   "cats": [
+    "Kaoru Mitoma",
+    "United States men's national team vs. Japan (September 9, 2025)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kaoru Mitoma"
+    ]
+   ],
+   "photoKey": "kaorumitoma",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kaoru Mitoma\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1500 x 2250: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Kaoru Mitoma 24012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaoru_Mitoma_24012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Kaoru_Mitoma_24012026_%282%29.jpg/500px-Kaoru_Mitoma_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Kaoru_Mitoma_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 16:06:11",
+   "object": "Kaoru Mitoma 24012026 (2)",
+   "desc": "Kaoru Mitoma pictured during the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Kaoru Mitoma"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kaoru Mitoma"
+    ]
+   ],
+   "photoKey": "kaorumitoma240120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kaoru Mitoma\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Kaoru Mitoma 24012026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaoru_Mitoma_24012026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Kaoru_Mitoma_24012026_%283%29.jpg/500px-Kaoru_Mitoma_24012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kaoru_Mitoma_24012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 16:06:13",
+   "object": "Kaoru Mitoma 24012026 (3)",
+   "desc": "Kaoru Mitoma pictured during the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Kaoru Mitoma"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kaoru Mitoma"
+    ]
+   ],
+   "photoKey": "kaorumitoma240120263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kaoru Mitoma\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T18:18:40.092Z"
+}

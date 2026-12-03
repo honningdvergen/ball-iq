@@ -1,0 +1,104 @@
+{
+ "id": "Q213112",
+ "name": "Valter Birsa",
+ "era": "playing now",
+ "rank": 2711,
+ "category": "Valter Birsa",
+ "categoriesOnRecord": [
+  "Valter Birsa"
+ ],
+ "p18": [
+  "Valter Birsa 2009.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Valter Birsa"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Roberto Guana.JPG",
+   "another player's last name",
+   "roberto"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (31).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (32).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (44).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Valter Birsa 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Valter_Birsa_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Valter_Birsa_2013.jpg/500px-Valter_Birsa_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 540,
+    "h": 720,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Valter_Birsa_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Gnooi at Slovenian Wikipedia",
+   "date": "20 May 2013 (original upload date)",
+   "object": "Valter Birsa 2013",
+   "desc": "Valter Birsa na sprejemu v Novi Gorici.",
+   "cats": [
+    "People of Slovenia in 2013",
+    "Valter Birsa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Valter Birsa"
+    ]
+   ],
+   "photoKey": "valterbirsa2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Valter Birsa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "540 x 720: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:26:40.835Z"
+}

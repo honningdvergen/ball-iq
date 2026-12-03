@@ -1,0 +1,367 @@
+{
+ "id": "Q714116",
+ "name": "Thorgan Hazard",
+ "era": "playing now",
+ "rank": 1132,
+ "category": "Thorgan Hazard",
+ "categoriesOnRecord": [
+  "Thorgan Hazard"
+ ],
+ "p18": [
+  "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–074.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 5,
+  "file name: a joining word": 3,
+  "a scene, by its text": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Thorgan Hazard"
+   ],
+   "files": 22,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 22,
+ "someoneElse": [
+  [
+   "Januzaj and Hazard (cropped) 2 (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Januzaj and Hazard (cropped) 2.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "UEFA Europa League - RSC Anderlecht vs 1899 Hoffenheim - 30.01.2025.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1671 by Stepro.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Yussuf Poulsen\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Thorgan Hazard 2014 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thorgan_Hazard_2014_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Thorgan_Hazard_2014_%28cropped%29.jpg/500px-Thorgan_Hazard_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 541,
+    "original": false
+   },
+   "original": {
+    "w": 1466,
+    "h": 1586,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Thorgan_Hazard_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "bobo_300",
+   "date": "2014-05-02 21:53",
+   "object": "Thorgan Hazard 2014 (cropped)",
+   "desc": "Thorgan Hazard playing for Zulte Waregem in 2014",
+   "cats": [
+    "Thorgan Hazard"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thorgan Hazard"
+    ]
+   ],
+   "photoKey": "thorganhazard2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thorgan Hazard\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1466 x 1586: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Thorgan Hazard 2021 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thorgan_Hazard_2021_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Thorgan_Hazard_2021_%28cropped%29.jpg/500px-Thorgan_Hazard_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 778,
+    "original": false
+   },
+   "original": {
+    "w": 1410,
+    "h": 2193,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Thorgan_Hazard_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "Thorgan Hazard 2021 (cropped)",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Thorgan Hazard (BVB, 10); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Thorgan Hazard"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thorgan Hazard"
+    ]
+   ],
+   "photoKey": "thorganhazard2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thorgan Hazard\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1410 x 2193: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Thorgan Hazard.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Thorgan_Hazard.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Thorgan_Hazard.png/500px-Thorgan_Hazard.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 600,
+    "original": false
+   },
+   "original": {
+    "w": 964,
+    "h": 1156,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Thorgan_Hazard.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Swing59",
+   "date": "2011-08-18",
+   "object": "Thorgan Hazard",
+   "desc": "Thorgan Hazard, Belgian football player.",
+   "cats": [
+    "Thorgan Hazard"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thorgan Hazard"
+    ]
+   ],
+   "photoKey": "thorganhazard",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thorgan Hazard\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "964 x 1156: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Thorgan Hazard 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thorgan_Hazard_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Thorgan_Hazard_2014.jpg/500px-Thorgan_Hazard_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 4928,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Thorgan_Hazard_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "bobo_300",
+   "date": "2014-05-02 21:53",
+   "object": "Thorgan Hazard 2014",
+   "desc": "Thorgan Hazard playing for Zulte Waregem in 2014",
+   "cats": [
+    "Thorgan Hazard"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thorgan Hazard"
+    ]
+   ],
+   "photoKey": "thorganhazard2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thorgan Hazard\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4928 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Hazard2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hazard2.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Hazard2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 487,
+    "h": 537,
+    "original": true
+   },
+   "original": {
+    "w": 487,
+    "h": 537,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Hazard2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Heynckesjupp",
+   "date": "2015-10-03",
+   "object": "Hazard2",
+   "desc": "Thorgan Hazard",
+   "cats": [
+    "Thorgan Hazard"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thorgan Hazard"
+    ]
+   ],
+   "photoKey": "hazard2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thorgan Hazard\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "487 x 537: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1717 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-11-06_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Borussia_Dortmund_1DX_1717_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1717_by_Stepro.jpg/500px-2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1717_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1717_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1717 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Thorgan Hazard (BVB, 10); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Thorgan Hazard"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thorgan Hazard"
+    ]
+   ],
+   "photoKey": "20211106fussballmanner1bundesligarbleipzigborussiadortmund1dx1717bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thorgan Hazard\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1729 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-11-06_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Borussia_Dortmund_1DX_1729_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1729_by_Stepro.jpg/500px-2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1729_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1729_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1729 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Thorgan Hazard (BVB, 10); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Thorgan Hazard"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thorgan Hazard"
+    ]
+   ],
+   "photoKey": "20211106fussballmanner1bundesligarbleipzigborussiadortmund1dx1729bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thorgan Hazard\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T17:46:22.963Z"
+}

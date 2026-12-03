@@ -1,0 +1,42 @@
+{
+ "id": "Q105681392",
+ "name": "Alejandro Balde",
+ "era": "playing now",
+ "rank": 1634,
+ "category": "Alejandro Balde",
+ "categoriesOnRecord": [
+  "Alejandro Balde"
+ ],
+ "p18": [
+  "Esapana-inglaterra-74 (48899354493).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alejandro Balde"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Karamoko Dembele 2019.jpg",
+   "another player's last name",
+   "dembele"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:53:23.289Z"
+}

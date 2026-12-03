@@ -1,0 +1,580 @@
+{
+ "id": "Q28058687",
+ "name": "Cristian Romero",
+ "era": "playing now",
+ "rank": 1885,
+ "category": "Cristian Gabriel Romero",
+ "categoriesOnRecord": [
+  "Cristian Gabriel Romero"
+ ],
+ "p18": [
+  "Cristian Romero Argentina v Egypt 7 July 2026-108.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 3,
+  "file name: a joining word": 4,
+  "file name: another player's last name": 11,
+  "not a picture": 1,
+  "his whole name is not in its name or description": 3,
+  "under 400 px, or very wide": 2,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Cristian Gabriel Romero"
+   ],
+   "files": 35,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 35,
+ "someoneElse": [
+  [
+   "Alexis Mac Allister Lionel Messi Cristian Romero Argentina v Egypt 7 July 2026-106.jpg",
+   "another player's whole name",
+   "alexis mac allister"
+  ],
+  [
+   "Arg vs mex argentina despues del partido.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arg vs mex otamendi chilena.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ARGENTINA vs COLOMBIA SUDAMERICANO SUB 20 (32520867812).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cristian Gabriel Romero (cropped 2).png",
+   "another player's last name",
+   "gabriel"
+  ],
+  [
+   "Cristian Gabriel Romero (cropped 3).jpg",
+   "another player's last name",
+   "gabriel"
+  ],
+  [
+   "Cristian Gabriel Romero (cropped).jpg",
+   "another player's last name",
+   "gabriel"
+  ],
+  [
+   "Jonathan David yellow card - ARG v CAN - 2024-07-09.jpg",
+   "another player's whole name",
+   "jonathan david"
+  ],
+  [
+   "Lamine Yamal Cristian Romero Argentina v Spain 19 July 2026-124.jpg",
+   "another player's whole name",
+   "lamine yamal"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (07).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (11).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (12).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (13).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (14).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (24).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (28).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (30).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "P20260719DT-0633 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Argentina 1-1 Ecuador - Copa América 2024 - Seleccionado argentino.jpg",
+   "its text names another player",
+   "\"lionel messi\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Cristian Romero Argentina v Egypt 7 July 2026-108.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg/500px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 11:58:19",
+   "object": "Cristian Romero Argentina v Egypt 7 July 2026-108",
+   "desc": "Cristian Romero during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Cristian Gabriel Romero",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Cristian Gabriel Romero"
+    ]
+   ],
+   "photoKey": "cristianromeroargentinavegypt7july2026108",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Cristian Romero Argentina v Egypt 7 July 2026-059.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cristian_Romero_Argentina_v_Egypt_7_July_2026-059.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Cristian_Romero_Argentina_v_Egypt_7_July_2026-059.jpg/500px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-059.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Cristian_Romero_Argentina_v_Egypt_7_July_2026-059.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 11:32:46",
+   "object": "Cristian Romero Argentina v Egypt 7 July 2026-059",
+   "desc": "Cristian Romero during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Cristian Gabriel Romero",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cristian Gabriel Romero"
+    ]
+   ],
+   "photoKey": "cristianromeroargentinavegypt7july2026059",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cristian Gabriel Romero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Cristian Romero Argentina v Egypt 7 July 2026-107.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cristian_Romero_Argentina_v_Egypt_7_July_2026-107.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Cristian_Romero_Argentina_v_Egypt_7_July_2026-107.jpg/500px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Cristian_Romero_Argentina_v_Egypt_7_July_2026-107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 11:58:16",
+   "object": "Cristian Romero Argentina v Egypt 7 July 2026-107",
+   "desc": "Cristian Romero during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Cristian Gabriel Romero",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cristian Gabriel Romero"
+    ]
+   ],
+   "photoKey": "cristianromeroargentinavegypt7july2026107",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cristian Gabriel Romero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Cristian Romero Argentina v Spain 19 July 2026-156.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cristian_Romero_Argentina_v_Spain_19_July_2026-156.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Cristian_Romero_Argentina_v_Spain_19_July_2026-156.jpg/500px-Cristian_Romero_Argentina_v_Spain_19_July_2026-156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Cristian_Romero_Argentina_v_Spain_19_July_2026-156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 16:36:13",
+   "object": "Cristian Romero Argentina v Spain 19 July 2026-156",
+   "desc": "Cristian Romero during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Cristian Gabriel Romero",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cristian Gabriel Romero"
+    ]
+   ],
+   "photoKey": "cristianromeroargentinavspain19july2026156",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cristian Gabriel Romero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Cristian Romero Argentina v Spain 19 July 2026-176.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cristian_Romero_Argentina_v_Spain_19_July_2026-176.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Cristian_Romero_Argentina_v_Spain_19_July_2026-176.jpg/500px-Cristian_Romero_Argentina_v_Spain_19_July_2026-176.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Cristian_Romero_Argentina_v_Spain_19_July_2026-176.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 16:41:51",
+   "object": "Cristian Romero Argentina v Spain 19 July 2026-176",
+   "desc": "Cristian Romero during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Cristian Gabriel Romero",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cristian Gabriel Romero"
+    ]
+   ],
+   "photoKey": "cristianromeroargentinavspain19july2026176",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cristian Gabriel Romero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Cristian Romero WC2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cristian_Romero_WC2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Cristian_Romero_WC2022.jpg/500px-Cristian_Romero_WC2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 792,
+    "original": false
+   },
+   "original": {
+    "w": 668,
+    "h": 1058,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Cristian_Romero_WC2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Hossein Zohrevand",
+   "date": "2022-11-26",
+   "object": "Cristian Romero WC2022",
+   "desc": "2022 FIFA World Cup Match 24, Argentina v Mexico",
+   "cats": [
+    "2022 FIFA World Cup Match 24, Argentina v Mexico",
+    "Cristian Gabriel Romero"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cristian Gabriel Romero"
+    ]
+   ],
+   "photoKey": "cristianromerowc2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cristian Gabriel Romero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "668 x 1058: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Cristian Romero Argentina v Spain 19 July 2026-175.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cristian_Romero_Argentina_v_Spain_19_July_2026-175.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Cristian_Romero_Argentina_v_Spain_19_July_2026-175.jpg/500px-Cristian_Romero_Argentina_v_Spain_19_July_2026-175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Cristian_Romero_Argentina_v_Spain_19_July_2026-175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 16:41:50",
+   "object": "Cristian Romero Argentina v Spain 19 July 2026-175",
+   "desc": "Cristian Romero during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Cristian Gabriel Romero",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cristian Gabriel Romero"
+    ]
+   ],
+   "photoKey": "cristianromeroargentinavspain19july2026175",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cristian Gabriel Romero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Cristian Romero Argentina v Egypt 7 July 2026-248.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cristian_Romero_Argentina_v_Egypt_7_July_2026-248.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Cristian_Romero_Argentina_v_Egypt_7_July_2026-248.jpg/500px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-248.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Cristian_Romero_Argentina_v_Egypt_7_July_2026-248.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 13:30:05",
+   "object": "Cristian Romero Argentina v Egypt 7 July 2026-248",
+   "desc": "Cristian Romero during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Cristian Gabriel Romero",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cristian Gabriel Romero"
+    ]
+   ],
+   "photoKey": "cristianromeroargentinavegypt7july2026248",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cristian Gabriel Romero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Cristian Romero Argentina v Egypt 7 July 2026-255.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cristian_Romero_Argentina_v_Egypt_7_July_2026-255.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristian_Romero_Argentina_v_Egypt_7_July_2026-255.jpg/500px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-255.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Cristian_Romero_Argentina_v_Egypt_7_July_2026-255.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 13:33:04",
+   "object": "Cristian Romero Argentina v Egypt 7 July 2026-255",
+   "desc": "Cristian Romero during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Cristian Gabriel Romero",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cristian Gabriel Romero"
+    ]
+   ],
+   "photoKey": "cristianromeroargentinavegypt7july2026255",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cristian Gabriel Romero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Cristian Romero Argentina v Egypt 7 July 2026-133.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cristian_Romero_Argentina_v_Egypt_7_July_2026-133.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristian_Romero_Argentina_v_Egypt_7_July_2026-133.jpg/500px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-133.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Cristian_Romero_Argentina_v_Egypt_7_July_2026-133.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 12:09:18",
+   "object": "Cristian Romero Argentina v Egypt 7 July 2026-133",
+   "desc": "Cristian Romero during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Cristian Gabriel Romero",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cristian Gabriel Romero"
+    ]
+   ],
+   "photoKey": "cristianromeroargentinavegypt7july2026133",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cristian Gabriel Romero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-03T17:57:11.300Z"
+}

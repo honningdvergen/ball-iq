@@ -1,0 +1,240 @@
+{
+ "id": "Q26924482",
+ "name": "Ismaïla Sarr",
+ "era": "playing now",
+ "rank": 1882,
+ "category": "Ismaïla Sarr",
+ "categoriesOnRecord": [
+  "Ismaïla Sarr"
+ ],
+ "p18": [
+  "Ismaila Sarr France v Senegal 16 June 2026-425 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "also in another person's category": 3,
+  "his whole name is not in its name or description": 44,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ismaïla Sarr"
+   ],
+   "files": 54,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 54,
+ "someoneElse": [
+  [
+   "Célébrations CAN 2021 au Cameroun, Aliou Cissé.jpg",
+   "another player's whole name",
+   "aliou cisse"
+  ]
+ ],
+ "doubts": [
+  [
+   "Ismaila Sarr France v Senegal 16 June 2026-414.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Désiré Doué in 2026\")"
+  ],
+  [
+   "Ismaila Sarr France v Senegal 16 June 2026-417.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Ousmane Dembélé in 2026\")"
+  ],
+  [
+   "Ismaila Sarr France v Senegal 16 June 2026-425.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Aurélien Tchouaméni\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ismaila Sarr France v Senegal 16 June 2026-425 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ismaila_Sarr_France_v_Senegal_16_June_2026-425_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ismaila_Sarr_France_v_Senegal_16_June_2026-425_%28cropped%29.jpg/500px-Ismaila_Sarr_France_v_Senegal_16_June_2026-425_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1256,
+    "h": 1884,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Ismaila_Sarr_France_v_Senegal_16_June_2026-425_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 16:25:50",
+   "object": "Ismaila Sarr France v Senegal 16 June 2026-425 (cropped)",
+   "desc": "Ismaila Sarr during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Ismaïla Sarr",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ismaïla Sarr"
+    ]
+   ],
+   "photoKey": "ismailasarrfrancevsenegal16june2026425",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1256 x 1884: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ismaila Sarr 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ismaila_Sarr_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Ismaila_Sarr_2022.jpg/500px-Ismaila_Sarr_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 550,
+    "original": false
+   },
+   "original": {
+    "w": 819,
+    "h": 901,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ismaila_Sarr_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "SENEGO TV HD",
+   "date": "2022-02-03",
+   "object": "Ismaila Sarr 2022",
+   "desc": "Ismaila Sarr during the AFCON 2022",
+   "cats": [
+    "Ismaïla Sarr"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ismaïla Sarr"
+    ]
+   ],
+   "photoKey": "ismailasarr2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ismaïla Sarr\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "819 x 901: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ismaila Sarr France v Senegal 16 June 2026-348.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ismaila_Sarr_France_v_Senegal_16_June_2026-348.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Ismaila_Sarr_France_v_Senegal_16_June_2026-348.jpg/500px-Ismaila_Sarr_France_v_Senegal_16_June_2026-348.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Ismaila_Sarr_France_v_Senegal_16_June_2026-348.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 15:25:10",
+   "object": "Ismaila Sarr France v Senegal 16 June 2026-348",
+   "desc": "Ismaila Sarr during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Ismaïla Sarr",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ismaïla Sarr"
+    ]
+   ],
+   "photoKey": "ismailasarrfrancevsenegal16june2026348",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ismaïla Sarr\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Ismaila Sarr France v Senegal 16 June 2026-411.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ismaila_Sarr_France_v_Senegal_16_June_2026-411.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ismaila_Sarr_France_v_Senegal_16_June_2026-411.jpg/500px-Ismaila_Sarr_France_v_Senegal_16_June_2026-411.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Ismaila_Sarr_France_v_Senegal_16_June_2026-411.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 16:11:12",
+   "object": "Ismaila Sarr France v Senegal 16 June 2026-411",
+   "desc": "Ismaila Sarr during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Ismaïla Sarr",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ismaïla Sarr"
+    ]
+   ],
+   "photoKey": "ismailasarrfrancevsenegal16june2026411",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ismaïla Sarr\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T17:57:03.371Z"
+}

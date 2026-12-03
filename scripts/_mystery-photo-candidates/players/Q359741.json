@@ -1,0 +1,36 @@
+{
+ "id": "Q359741",
+ "name": "Mitsuo Ogasawara",
+ "era": "everyone else",
+ "rank": 686,
+ "category": "Mitsuo Ogasawara",
+ "categoriesOnRecord": [
+  "Mitsuo Ogasawara"
+ ],
+ "p18": [
+  "Mitsuo Ogasawara.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "a scene, by its text": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mitsuo Ogasawara"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:40:27.192Z"
+}

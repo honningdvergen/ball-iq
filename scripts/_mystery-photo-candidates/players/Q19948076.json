@@ -1,0 +1,56 @@
+{
+ "id": "Q19948076",
+ "name": "Álvaro Odriozola",
+ "era": "playing now",
+ "rank": 918,
+ "category": "Álvaro Odriozola",
+ "categoriesOnRecord": [
+  "Álvaro Odriozola"
+ ],
+ "p18": [
+  "SD Negreira - Real Sociedad, Copa do Rei 2025-26 12 (Odriozola).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 45
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Álvaro Odriozola"
+   ],
+   "files": 50,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 50,
+ "someoneElse": [
+  [
+   "ZENIT VS. REAL SOCIEDAD 3 - 1 (5).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "ZENIT VS. REAL SOCIEDAD 3 - 1 (9).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Álvaro Odriozola.jpg",
+   "its text names another player",
+   "\"aleksandr yerokhin\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:42:41.366Z"
+}

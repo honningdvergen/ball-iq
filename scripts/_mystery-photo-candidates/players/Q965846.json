@@ -1,0 +1,142 @@
+{
+ "id": "Q965846",
+ "name": "Papu Gómez",
+ "era": "stopped in 2015 or later",
+ "rank": 2154,
+ "category": "Alejandro Darío Gómez",
+ "categoriesOnRecord": [
+  "Alejandro Darío Gómez"
+ ],
+ "p18": [
+  "Papu Gómez 2022.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 3,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 1,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alejandro Darío Gómez"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "doubts": [
+  [
+   "Papu Gómez 2022.jpg",
+   "description: another player's last name",
+   "mario"
+  ],
+  [
+   "Argentina-Nigeria ((cropped).jpg",
+   "its text names another player",
+   "\"brian idowu\""
+  ],
+  [
+   "Argentina-Nigeria (2).jpg",
+   "its text names another player",
+   "\"brian idowu\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Papu Gomez 01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Papu_Gomez_01.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Papu_Gomez_01.JPG/500px-Papu_Gomez_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 991,
+    "h": 1321,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Papu_Gomez_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2015-04-26 12:33:05",
+   "object": "Papu Gomez 01",
+   "desc": "Alejandro Darío \"Papu\" Gomez, calciatore argentino, con la maglia dell'Atalanta",
+   "cats": [
+    "Alejandro Darío Gómez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alejandro Darío Gómez"
+    ]
+   ],
+   "photoKey": "papugomez01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alejandro Darío Gómez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "991 x 1321: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Alejandro Darío Gómez 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alejandro_Dar%C3%ADo_G%C3%B3mez_2013.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alejandro_Dar%C3%ADo_G%C3%B3mez_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 467,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 467,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alejandro_Dar%C3%ADo_G%C3%B3mez_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "РОМАН ШЕВЧУК",
+   "date": "2013-08-18",
+   "object": "Alejandro Darío Gómez 2013",
+   "desc": "Говерла 0:2 Металлист",
+   "cats": [
+    "2013-08-17 Hoverla Uzhhorod vs Metalist Kharkiv",
+    "Alejandro Darío Gómez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alejandro Darío Gómez"
+    ]
+   ],
+   "photoKey": "alejandrodariogomez2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alejandro Darío Gómez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "467 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:15:31.966Z"
+}

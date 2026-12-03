@@ -1,0 +1,243 @@
+{
+ "id": "Q23884186",
+ "name": "Ferland Mendy",
+ "era": "playing now",
+ "rank": 1301,
+ "category": "Ferland Mendy",
+ "categoriesOnRecord": [
+  "Ferland Mendy"
+ ],
+ "p18": [
+  "Ferland Mendy, June 2019.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ferland Mendy"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "Ofrenda de la Liga y la Champions-14-L.Millán (52109524189) (cropped).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-14-L.Millán (52109524189).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-41-L.Millán (52109789310).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-49-L.Millán (52109311048) (Ferland Mendy).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-49-L.Millán (52109311048).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-50-L.Millán (52109789010).jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ferland Mendy 2017 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferland_Mendy_2017_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ferland_Mendy_2017_%28cropped%29.jpg/500px-Ferland_Mendy_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 679,
+    "original": false
+   },
+   "original": {
+    "w": 1246,
+    "h": 1691,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Ferland_Mendy_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Laura Jonin",
+   "date": "2017-12-01 11:26",
+   "object": "Ferland Mendy 2017 (cropped)",
+   "desc": "Ferland Mendy in training with Olympique Lyon in 2017.",
+   "cats": [
+    "Ferland Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ferland Mendy"
+    ]
+   ],
+   "photoKey": "ferlandmendy2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ferland Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1246 x 1691: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ferland Mendy 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferland_Mendy_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Ferland_Mendy_2017.jpg/500px-Ferland_Mendy_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 819,
+    "original": false
+   },
+   "original": {
+    "w": 3042,
+    "h": 4983,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Ferland_Mendy_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Laura Jonin",
+   "date": "2017-12-01 11:26",
+   "object": "Ferland Mendy 2017",
+   "desc": "Ferland Mendy in training with Olympique Lyon in 2017.",
+   "cats": [
+    "Ferland Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ferland Mendy"
+    ]
+   ],
+   "photoKey": "ferlandmendy2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ferland Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3042 x 4983: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ferland Mendy General.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferland_Mendy_General.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ferland_Mendy_General.jpg/500px-Ferland_Mendy_General.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 623,
+    "original": false
+   },
+   "original": {
+    "w": 959,
+    "h": 1195,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Ferland_Mendy_General.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Yovnghebe",
+   "date": "14/04/2026",
+   "object": "Ferland Mendy General",
+   "desc": "Ferland Mendy General",
+   "cats": [
+    "Ferland Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ferland Mendy"
+    ]
+   ],
+   "photoKey": "ferlandmendygeneral",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ferland Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "959 x 1195: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "OL-MHSC (2017) - Ferland Mendy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:OL-MHSC_(2017)_-_Ferland_Mendy.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/OL-MHSC_%282017%29_-_Ferland_Mendy.jpg/500px-OL-MHSC_%282017%29_-_Ferland_Mendy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 623,
+    "original": false
+   },
+   "original": {
+    "w": 902,
+    "h": 1124,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/OL-MHSC_%282017%29_-_Ferland_Mendy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sebleouf",
+   "date": "2017-11-19 17:16:40",
+   "object": "OL-MHSC (2017) - Ferland Mendy",
+   "desc": "Ferland Mendy lors du match Lyon-Montpellier (Ligue 1).",
+   "cats": [
+    "Association football players in 2017",
+    "Ferland Mendy",
+    "Olympique Lyonnais vs Montpellier HSC 19-11-2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ferland Mendy"
+    ]
+   ],
+   "photoKey": "olmhsc2017ferlandmendy",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ferland Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "902 x 1124: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T17:48:59.118Z"
+}

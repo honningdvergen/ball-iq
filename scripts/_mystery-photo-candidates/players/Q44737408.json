@@ -1,0 +1,226 @@
+{
+ "id": "Q44737408",
+ "name": "Conor Gallagher",
+ "era": "playing now",
+ "rank": 2186,
+ "category": "Conor Gallagher",
+ "categoriesOnRecord": [
+  "Conor Gallagher"
+ ],
+ "p18": [
+  "Conor Gallagher 2024 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "a scene, by its text": 2,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Conor Gallagher"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 23.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 24.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "PSG attacking vs Atletico Madrid Club World Cup.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Conor Gallagher 2024 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Conor_Gallagher_2024_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Conor_Gallagher_2024_%28cropped%29.jpg/500px-Conor_Gallagher_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 1184,
+    "h": 1481,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Conor_Gallagher_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "GrassShoots!",
+   "date": "2024-04-13 16:38:51",
+   "object": "Conor Gallagher 2024 (cropped)",
+   "desc": "Conor Gallagher",
+   "cats": [
+    "Conor Gallagher"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Conor Gallagher"
+    ]
+   ],
+   "photoKey": "conorgallagher2024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1184 x 1481: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Conor Gallagher 2024-2 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Conor_Gallagher_2024-2_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Conor_Gallagher_2024-2_%28cropped%29.jpg/500px-Conor_Gallagher_2024-2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 1363,
+    "h": 1703,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Conor_Gallagher_2024-2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "GrassShoots!",
+   "date": "2024-04-13 17:05:37",
+   "object": "Conor Gallagher 2024-2 (cropped)",
+   "desc": "Connor Gallagher",
+   "cats": [
+    "Conor Gallagher"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Conor Gallagher"
+    ]
+   ],
+   "photoKey": "conorgallagher20242",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Conor Gallagher\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1363 x 1703: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Conor Gallagher 2024-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Conor_Gallagher_2024-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Conor_Gallagher_2024-2.jpg/500px-Conor_Gallagher_2024-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 2236,
+    "h": 2795,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Conor_Gallagher_2024-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "GrassShoots!",
+   "date": "2024-04-13 17:05:37",
+   "object": "Conor Gallagher 2024-2",
+   "desc": "Connor Gallagher",
+   "cats": [
+    "Conor Gallagher"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Conor Gallagher"
+    ]
+   ],
+   "photoKey": "conorgallagher20242",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Conor Gallagher\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2236 x 2795: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Conor Gallagher 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Conor_Gallagher_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Conor_Gallagher_2024.jpg/500px-Conor_Gallagher_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1776,
+    "h": 2663,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Conor_Gallagher_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "GrassShoots!",
+   "date": "2024-04-13 16:38:51",
+   "object": "Conor Gallagher 2024",
+   "desc": "Conor Gallagher",
+   "cats": [
+    "Conor Gallagher"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Conor Gallagher"
+    ]
+   ],
+   "photoKey": "conorgallagher2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Conor Gallagher\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1776 x 2663: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:17:03.959Z"
+}

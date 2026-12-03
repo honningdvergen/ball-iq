@@ -1,0 +1,130 @@
+{
+ "id": "Q4712133",
+ "name": "Alberto Moreno",
+ "era": "playing now",
+ "rank": 1145,
+ "category": "Alberto Moreno Pérez",
+ "categoriesOnRecord": [
+  "Alberto Moreno Pérez"
+ ],
+ "p18": [
+  "Alberto Moreno (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alberto Moreno Pérez"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Spartak Moscow VS. Liverpool (4).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alberto Moreno (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alberto_Moreno_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Alberto_Moreno_%28cropped%29.jpg/500px-Alberto_Moreno_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1133,
+    "original": false
+   },
+   "original": {
+    "w": 966,
+    "h": 2189,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Alberto_Moreno_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Gabriel Corbacho",
+   "date": "2013-09-25 20:44:35",
+   "object": "Alberto Moreno (cropped)",
+   "desc": "Futbolista del Sevilla FC",
+   "cats": [
+    "Alberto Moreno Pérez"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Alberto Moreno Pérez"
+    ]
+   ],
+   "photoKey": "albertomoreno",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "966 x 2189: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Alberto Moreno.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alberto_Moreno.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alberto_Moreno.jpg/500px-Alberto_Moreno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 477,
+    "original": false
+   },
+   "original": {
+    "w": 2874,
+    "h": 2742,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Alberto_Moreno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Gabriel Corbacho",
+   "date": "2013-09-25 20:44:35",
+   "object": "Alberto Moreno",
+   "desc": "Futbolista del Sevilla FC",
+   "cats": [
+    "Alberto Moreno Pérez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alberto Moreno Pérez"
+    ]
+   ],
+   "photoKey": "albertomoreno",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alberto Moreno Pérez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2874 x 2742: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T17:46:48.863Z"
+}

@@ -1,0 +1,673 @@
+{
+ "id": "Q23908113",
+ "name": "Unai Simón",
+ "era": "playing now",
+ "rank": 804,
+ "category": "Unai Simón",
+ "categoriesOnRecord": [
+  "Unai Simón"
+ ],
+ "p18": [
+  "Unai Simon Argentina v Spain 19 July 2026-078 (cropped).jpg",
+  "Unai Simon France v Spain 7.24.26-118 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 5,
+  "not a picture": 1,
+  "file name: a joining word": 10,
+  "a scene, by its name": 1,
+  "its text names another player": 2,
+  "a scene, by its text": 4,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Unai Simón"
+   ],
+   "files": 15,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Unai Simón",
+    "Unai Simón in 2026"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 38,
+ "someoneElse": [
+  [
+   "Unai Simon Kylian Mbappe France v Spain 7.24.26-132.jpg",
+   "another player's whole name",
+   "kylian mbappe"
+  ],
+  [
+   "Unai Simon Pau Cubarsi France v Spain 7.24.26-055.jpg",
+   "another player's whole name",
+   "pau cubarsi"
+  ],
+  [
+   "Unai Simon Pau Cubarsi France v Spain 7.24.26-102.jpg",
+   "another player's whole name",
+   "pau cubarsi"
+  ],
+  [
+   "FIFAAH-304887 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FIFAAH-304933 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FIFAAH-306525 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FIFAAH-306534 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FIFAAH-306559 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-0867 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-1598 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-1922 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-2036 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-2201 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Pau Cubarsi Rodri Unai Simon Argentina v Spain 19 July 2026-298.jpg",
+   "another player's whole name",
+   "pau cubarsi"
+  ],
+  [
+   "Pau Cubarsi Rodri Unai Simon Argentina v Spain 19 July 2026-299.jpg",
+   "another player's whole name",
+   "pau cubarsi"
+  ]
+ ],
+ "doubts": [
+  [
+   "Unai Simón Mendibil.jpg",
+   "its text names another player",
+   "\"mikel oyarzabal\""
+  ],
+  [
+   "Spain U18 - 2015 SBS Cup.jpg",
+   "its text names another player",
+   "\"mikel oyarzabal\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Unai Simon France v Spain 7.24.26-118 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Unai_Simon_France_v_Spain_7.24.26-118_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Unai_Simon_France_v_Spain_7.24.26-118_%28cropped%29.jpg/500px-Unai_Simon_France_v_Spain_7.24.26-118_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1951,
+    "h": 2925,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Unai_Simon_France_v_Spain_7.24.26-118_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-14 15:30:59",
+   "object": "Unai Simon France v Spain 7.24.26-118 (cropped)",
+   "desc": "Unai Simon during France v Spain at the 2026 FIFA World Cup",
+   "cats": [
+    "Unai Simón",
+    "WikiPortraits at 2026 FIFA World Cup (France v Spain, 14 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Unai Simón"
+    ]
+   ],
+   "photoKey": "unaisimonfrancevspain72426118",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1951 x 2925: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Unai Simon Argentina v Spain 19 July 2026-078 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Unai_Simon_Argentina_v_Spain_19_July_2026-078_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Unai_Simon_Argentina_v_Spain_19_July_2026-078_%28cropped%29.jpg/500px-Unai_Simon_Argentina_v_Spain_19_July_2026-078_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 781,
+    "original": false
+   },
+   "original": {
+    "w": 1046,
+    "h": 1633,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Unai_Simon_Argentina_v_Spain_19_July_2026-078_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 15:14:47",
+   "object": "Unai Simon Argentina v Spain 19 July 2026-078 (cropped)",
+   "desc": "Unai Simon during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Unai Simón in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Unai Simón",
+     "Unai Simón in 2026"
+    ]
+   ],
+   "photoKey": "unaisimonargentinavspain19july2026078",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1046 x 1633: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Unai Simón 2025 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Unai_Sim%C3%B3n_2025_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Unai_Sim%C3%B3n_2025_%28cropped%29.jpg/500px-Unai_Sim%C3%B3n_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 675,
+    "original": false
+   },
+   "original": {
+    "w": 1095,
+    "h": 1478,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Unai_Sim%C3%B3n_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Biso",
+   "date": "2025-09-04 21:04:40",
+   "object": "Unai Simón 2025 (cropped)",
+   "desc": "Unai Simón Mendibil (born 11 June 1997) is a Spanish footballer who plays as a goalkeeper for La Liga club Athletic Bilbao and the Spain national team.",
+   "cats": [
+    "Bulgaria v Spain, 4 September 2025",
+    "Unai Simón"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Unai Simón"
+    ]
+   ],
+   "photoKey": "unaisimon2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Unai Simón\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1095 x 1478: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Unai Simón.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Unai_Sim%C3%B3n.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Unai_Sim%C3%B3n.jpg/500px-Unai_Sim%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 700,
+    "original": false
+   },
+   "original": {
+    "w": 2513,
+    "h": 3519,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Unai_Sim%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Biso",
+   "date": "2025-09-04 21:04:40",
+   "object": "Unai Simón",
+   "desc": "Unai Simón Mendibil (born 11 June 1997) is a Spanish footballer who plays as a goalkeeper for La Liga club Athletic Bilbao and the Spain national team.",
+   "cats": [
+    "Bulgaria v Spain, 4 September 2025",
+    "Miguel Ángel España Rosado",
+    "Unai Simón"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Unai Simón"
+    ]
+   ],
+   "photoKey": "unaisimon",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Unai Simón\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2513 x 3519: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Unai Simon France v Spain 7.24.26-043.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Unai_Simon_France_v_Spain_7.24.26-043.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Unai_Simon_France_v_Spain_7.24.26-043.jpg/500px-Unai_Simon_France_v_Spain_7.24.26-043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Unai_Simon_France_v_Spain_7.24.26-043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-14 15:01:41",
+   "object": "Unai Simon France v Spain 7.24.26-043",
+   "desc": "Unai Simon during France v Spain at the 2026 FIFA World Cup",
+   "cats": [
+    "Unai Simón",
+    "WikiPortraits at 2026 FIFA World Cup (France v Spain, 14 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Unai Simón"
+    ]
+   ],
+   "photoKey": "unaisimonfrancevspain72426043",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Unai Simón\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Unai Simon France v Spain 7.24.26-066.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Unai_Simon_France_v_Spain_7.24.26-066.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Unai_Simon_France_v_Spain_7.24.26-066.jpg/500px-Unai_Simon_France_v_Spain_7.24.26-066.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Unai_Simon_France_v_Spain_7.24.26-066.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-14 15:07:52",
+   "object": "Unai Simon France v Spain 7.24.26-066",
+   "desc": "Unai Simon during France v Spain at the 2026 FIFA World Cup",
+   "cats": [
+    "Unai Simón",
+    "WikiPortraits at 2026 FIFA World Cup (France v Spain, 14 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Unai Simón"
+    ]
+   ],
+   "photoKey": "unaisimonfrancevspain72426066",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Unai Simón\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Unai Simon Argentina v Spain 19 July 2026-078.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Unai_Simon_Argentina_v_Spain_19_July_2026-078.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Unai_Simon_Argentina_v_Spain_19_July_2026-078.jpg/500px-Unai_Simon_Argentina_v_Spain_19_July_2026-078.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Unai_Simon_Argentina_v_Spain_19_July_2026-078.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 15:14:47",
+   "object": "Unai Simon Argentina v Spain 19 July 2026-078",
+   "desc": "Unai Simon during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Unai Simón in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Unai Simón",
+     "Unai Simón in 2026"
+    ]
+   ],
+   "photoKey": "unaisimonargentinavspain19july2026078",
+   "photoNumber": null,
+   "passed": [
+    "in \"Unai Simón > Unai Simón in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Unai Simon Argentina v Spain 19 July 2026-080.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Unai_Simon_Argentina_v_Spain_19_July_2026-080.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Unai_Simon_Argentina_v_Spain_19_July_2026-080.jpg/500px-Unai_Simon_Argentina_v_Spain_19_July_2026-080.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Unai_Simon_Argentina_v_Spain_19_July_2026-080.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 15:16:24",
+   "object": "Unai Simon Argentina v Spain 19 July 2026-080",
+   "desc": "Unai Simon during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Unai Simón in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Unai Simón",
+     "Unai Simón in 2026"
+    ]
+   ],
+   "photoKey": "unaisimonargentinavspain19july2026080",
+   "photoNumber": null,
+   "passed": [
+    "in \"Unai Simón > Unai Simón in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Unai Simon France v Spain 7.24.26-118.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Unai_Simon_France_v_Spain_7.24.26-118.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Unai_Simon_France_v_Spain_7.24.26-118.jpg/500px-Unai_Simon_France_v_Spain_7.24.26-118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Unai_Simon_France_v_Spain_7.24.26-118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-14 15:30:59",
+   "object": "Unai Simon France v Spain 7.24.26-118",
+   "desc": "Unai Simon during France v Spain at the 2026 FIFA World Cup",
+   "cats": [
+    "Unai Simón",
+    "WikiPortraits at 2026 FIFA World Cup (France v Spain, 14 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Unai Simón"
+    ]
+   ],
+   "photoKey": "unaisimonfrancevspain72426118",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Unai Simón\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Unai Simon Argentina v Spain 19 July 2026-104.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Unai_Simon_Argentina_v_Spain_19_July_2026-104.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Unai_Simon_Argentina_v_Spain_19_July_2026-104.jpg/500px-Unai_Simon_Argentina_v_Spain_19_July_2026-104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Unai_Simon_Argentina_v_Spain_19_July_2026-104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 15:35:33",
+   "object": "Unai Simon Argentina v Spain 19 July 2026-104",
+   "desc": "Unai Simon during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Unai Simón in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Unai Simón",
+     "Unai Simón in 2026"
+    ]
+   ],
+   "photoKey": "unaisimonargentinavspain19july2026104",
+   "photoNumber": null,
+   "passed": [
+    "in \"Unai Simón > Unai Simón in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Unai Simon France v Spain 7.24.26-166.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Unai_Simon_France_v_Spain_7.24.26-166.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Unai_Simon_France_v_Spain_7.24.26-166.jpg/500px-Unai_Simon_France_v_Spain_7.24.26-166.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Unai_Simon_France_v_Spain_7.24.26-166.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-14 15:47:39",
+   "object": "Unai Simon France v Spain 7.24.26-166",
+   "desc": "Unai Simon during France v Spain at the 2026 FIFA World Cup",
+   "cats": [
+    "Unai Simón",
+    "WikiPortraits at 2026 FIFA World Cup (France v Spain, 14 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Unai Simón"
+    ]
+   ],
+   "photoKey": "unaisimonfrancevspain72426166",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Unai Simón\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Unai Simon France v Spain 7.24.26-044.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Unai_Simon_France_v_Spain_7.24.26-044.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Unai_Simon_France_v_Spain_7.24.26-044.jpg/500px-Unai_Simon_France_v_Spain_7.24.26-044.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Unai_Simon_France_v_Spain_7.24.26-044.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-14 15:01:42",
+   "object": "Unai Simon France v Spain 7.24.26-044",
+   "desc": "Unai Simon during France v Spain at the 2026 FIFA World Cup",
+   "cats": [
+    "Unai Simón in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (France v Spain, 14 July 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Unai Simón",
+     "Unai Simón in 2026"
+    ]
+   ],
+   "photoKey": "unaisimonfrancevspain72426044",
+   "photoNumber": null,
+   "passed": [
+    "in \"Unai Simón > Unai Simón in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-03T17:41:27.268Z"
+}

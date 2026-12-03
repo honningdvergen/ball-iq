@@ -1,0 +1,157 @@
+{
+ "id": "Q15396247",
+ "name": "José Luis Gayà",
+ "era": "playing now",
+ "rank": 1745,
+ "category": "José Luis Gayà",
+ "categoriesOnRecord": [
+  "José Luis Gayà"
+ ],
+ "p18": [
+  "Jose Gaya 2015 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 11,
+  "its text names another player": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José Luis Gayà"
+   ],
+   "files": 21,
+   "skipped": [
+    [
+     "Inauguració penya valencianista Paco Alcácer",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "Emirates Cup - Benfica v Valencia (14675505889).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (10).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (12).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (13).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (2).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (24).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (25).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (31) (better cropped).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (31) (cropped).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (31).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (39).jpg",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "doubts": [
+  [
+   "Jose Luis Gayà.jpg",
+   "its text names another player",
+   "\"paco alcacer\""
+  ],
+  [
+   "José Luis Gayà VCF.JPG",
+   "description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jose Luís Gayà.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jose_Lu%C3%ADs_Gay%C3%A0.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Jose_Lu%C3%ADs_Gay%C3%A0.jpg/500px-Jose_Lu%C3%ADs_Gay%C3%A0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 688,
+    "original": false
+   },
+   "original": {
+    "w": 553,
+    "h": 761,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Jose_Lu%C3%ADs_Gay%C3%A0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "DSanchez17 from St Albans, England",
+   "date": "2014-08-03 14:19",
+   "object": "Jose Luís Gayà",
+   "desc": "Emirates Cup, 3 d'agost de 2014.",
+   "cats": [
+    "Benfica - Valencia, 3-VIII-2014",
+    "José Luis Gayà"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "José Luis Gayà"
+    ]
+   ],
+   "photoKey": "joseluisgaya",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"José Luis Gayà\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "553 x 761: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:12:33.494Z"
+}

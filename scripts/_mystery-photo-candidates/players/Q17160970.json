@@ -1,0 +1,108 @@
+{
+ "id": "Q17160970",
+ "name": "Shōgo Taniguchi",
+ "era": "playing now",
+ "rank": 486,
+ "category": "Shogo Taniguchi",
+ "categoriesOnRecord": [
+  "Shogo Taniguchi"
+ ],
+ "p18": [
+  "Shogo Taniguchi.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "his whole name is not in its name or description": 9,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Shogo Taniguchi"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (1).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (2).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (4).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (5).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (6).jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Shogo Taniguchi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shogo_Taniguchi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Shogo_Taniguchi.jpg/500px-Shogo_Taniguchi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 552,
+    "original": false
+   },
+   "original": {
+    "w": 547,
+    "h": 604,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Shogo_Taniguchi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Whispered11",
+   "date": "2016-04-16 10:02:21",
+   "object": "Shogo Taniguchi",
+   "desc": "Shogo Taniguchi during the Tamagawa Clasico - the match between FC Tokyo and Kawasaki Frontale - played at Ajinomoto Stadium 16th April 2016.",
+   "cats": [
+    "FC Tokyo vs Kawasaki Frontale, 16 April 2016",
+    "Shogo Taniguchi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Shogo Taniguchi"
+    ]
+   ],
+   "photoKey": "shogotaniguchi",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "547 x 604: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:38:44.681Z"
+}

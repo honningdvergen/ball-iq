@@ -1,0 +1,185 @@
+{
+ "id": "Q331947",
+ "name": "Kengo Nakamura",
+ "era": "everyone else",
+ "rank": 617,
+ "category": "Kengo Nakamura",
+ "categoriesOnRecord": [
+  "Kengo Nakamura"
+ ],
+ "p18": [
+  "Kengo Nakamura.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kengo Nakamura"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Japan national team anthem vs Paraguay.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tomonobu Yokoyama - Takanobu Komiyama.jpg",
+   "another player's whole name",
+   "tomonobu yokoyama"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kengo Nakamura.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kengo_Nakamura.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Kengo_Nakamura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 431,
+    "h": 828,
+    "original": true
+   },
+   "original": {
+    "w": 431,
+    "h": 828,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Kengo_Nakamura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2010-09-25 20:20",
+   "object": "Kengo Nakamura",
+   "desc": "Kawasaki Frontale vs Gamba Osaka_292",
+   "cats": [
+    "Kawasaki Frontale vs Gamba Osaka 25092010",
+    "Kengo Nakamura"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kengo Nakamura"
+    ]
+   ],
+   "photoKey": "kengonakamura",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "431 x 828: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Nakamura Kengo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nakamura_Kengo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Nakamura_Kengo.jpg/500px-Nakamura_Kengo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 548,
+    "original": false
+   },
+   "original": {
+    "w": 689,
+    "h": 755,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Nakamura_Kengo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Whispered11",
+   "date": "2016-04-16 08:18:40",
+   "object": "Nakamura Kengo",
+   "desc": "Kengo Nakamura during the Tamagawa Clasico - the match between FC Tokyo and Kawasaki Frontale - played at Ajinomoto Stadium 16th April 2016.",
+   "cats": [
+    "FC Tokyo vs Kawasaki Frontale, 16 April 2016",
+    "Kengo Nakamura"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kengo Nakamura"
+    ]
+   ],
+   "photoKey": "nakamurakengo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kengo Nakamura\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "689 x 755: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Flickr - tpower1978 - International friendly match (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_tpower1978_-_International_friendly_match_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Flickr_-_tpower1978_-_International_friendly_match_%283%29.jpg/500px-Flickr_-_tpower1978_-_International_friendly_match_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Flickr_-_tpower1978_-_International_friendly_match_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tsutomu Takasu",
+   "date": "2009-09-09 20:16",
+   "object": "Flickr - tpower1978 - International friendly match (3)",
+   "desc": "SEPTEMBER 9, 2009 - Football : Kengo Nakamura of Japan in action during the international friendly match between Japan and Ghana at Galgenwaard Stadium on September 9, 2009 in Utrecht, Netherlands. (Photo by Tsutomu Takasu)",
+   "cats": [
+    "Both hands on forehead",
+    "Human sadness",
+    "Japan vs. Ghana, 9 September 2009",
+    "Kengo Nakamura",
+    "Puzzled",
+    "Recumbent men"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kengo Nakamura"
+    ]
+   ],
+   "photoKey": "flickrtpower1978internationalfriendlymatch3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kengo Nakamura\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:39:55.157Z"
+}

@@ -1,0 +1,637 @@
+{
+ "id": "Q25175970",
+ "name": "Gabriel Magalhães",
+ "era": "playing now",
+ "rank": 2181,
+ "category": "Gabriel (footballer, born 1997)",
+ "categoriesOnRecord": [
+  "Gabriel (footballer, born 1997)"
+ ],
+ "p18": [
+  "Gabriel Magalhaes Brazil V Morocco 13 June 2026-132 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 7,
+  "file name: a joining word": 2,
+  "file name: another player's last name": 2,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 20,
+  "under 400 px, or very wide": 6,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gabriel (footballer, born 1997)"
+   ],
+   "files": 51,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 51,
+ "someoneElse": [
+  [
+   "Achraf Hakimi Brazil V Morocco 13 June 2026-155.jpg",
+   "another player's whole name",
+   "achraf hakimi"
+  ],
+  [
+   "Alisson Becker Brazil V Morocco 13 June 2026-65.jpg",
+   "another player's whole name",
+   "alisson becker"
+  ],
+  [
+   "Gabriel Magalhaes Ismael Saibari Brazil V Morocco 13 June 2026-100.jpg",
+   "another player's whole name",
+   "ismael saibari"
+  ],
+  [
+   "Gabriel Magalhães and Brahim Diaz at 2026 FIFA World Cup by YantsImages.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gabriel Magalhães, Brahim Diaz at 2026 FIFA World Cup by YantsImages.jpg",
+   "another player's whole name",
+   "brahim diaz"
+  ],
+  [
+   "Gabriel Magalhães, Ismael Saibari at 2026 FIFA World Cup by YantsImages (cropped).jpg",
+   "another player's whole name",
+   "ismael saibari"
+  ],
+  [
+   "Gabriel Magalhães, Ismael Saibari at 2026 FIFA World Cup by YantsImages.jpg",
+   "another player's whole name",
+   "ismael saibari"
+  ],
+  [
+   "Ismael Saibari Brazil V Morocco 13 June 2026-101.jpg",
+   "another player's whole name",
+   "ismael saibari"
+  ],
+  [
+   "Ismael SAIBARI, GABRIEL MAGALHAES, and MARQUINHOS at 2026 FIFA World Cup by YantsImages.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 8.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 9.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "doubts": [
+  [
+   "GabrielLille2019.png",
+   "description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gabriel Magalhaes Brazil V Morocco 13 June 2026-132 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-132_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-132_%28cropped%29.jpg/500px-Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-132_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1635,
+    "h": 2452,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-132_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-13 18:53:18",
+   "object": "Gabriel Magalhaes Brazil V Morocco 13 June 2026-132 (cropped)",
+   "desc": "Gabriel Magalhaes during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 7, Brazil v Morocco",
+    "Gabriel (footballer, born 1997)",
+    "Number 3 on association football kits",
+    "WikiPortraits at 2026 FIFA World Cup (Brazil v Morocco, 13 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gabriel (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "gabrielmagalhaesbrazilvmorocco13june2026132",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1635 x 2452: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "1 Gabriel Magalhães 2026 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_Gabriel_Magalh%C3%A3es_2026_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/1_Gabriel_Magalh%C3%A3es_2026_%28cropped%29.jpg/500px-1_Gabriel_Magalh%C3%A3es_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 660,
+    "original": false
+   },
+   "original": {
+    "w": 2621,
+    "h": 3461,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/1_Gabriel_Magalh%C3%A3es_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2026-05-24 17:22:39",
+   "object": "1 Gabriel Magalhães 2026 (cropped)",
+   "desc": "Gabriel Magalhães",
+   "cats": [
+    "Crystal Palace v Arsenal, 24 May 2026",
+    "Gabriel (footballer, born 1997)",
+    "Gigapixel retouched pictures"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "1gabrielmagalhaes2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2621 x 3461: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "1 Gabriel Magalhães 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_Gabriel_Magalh%C3%A3es_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/1_Gabriel_Magalh%C3%A3es_2026.jpg/500px-1_Gabriel_Magalh%C3%A3es_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 4744,
+    "h": 7160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/1_Gabriel_Magalh%C3%A3es_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2026-05-24 17:22:39",
+   "object": "1 Gabriel Magalhães 2026",
+   "desc": "Gabriel Magalhães",
+   "cats": [
+    "Crystal Palace v Arsenal, 24 May 2026",
+    "Gabriel (footballer, born 1997)",
+    "Gigapixel retouched pictures"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "1gabrielmagalhaes2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4744 x 7160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Gabriel Magalhães 01062026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Magalh%C3%A3es_01062026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Gabriel_Magalh%C3%A3es_01062026_%281%29.jpg/500px-Gabriel_Magalh%C3%A3es_01062026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 604,
+    "original": false
+   },
+   "original": {
+    "w": 2156,
+    "h": 2606,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Gabriel_Magalh%C3%A3es_01062026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-06-01 16:18:16",
+   "object": "Gabriel Magalhães 01062026 (1)",
+   "desc": "I saw him at the Heathrow Airport and asked for a picture for him and that's it. After that, I immediately left. I did not bring up the penalty miss against PSG in the UEFA Champions League final because I felt bad for him.",
+   "cats": [
+    "Gabriel (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "gabrielmagalhaes010620261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2156 x 2606: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Gabriel Magalhaes 2017.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Magalhaes_2017.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Gabriel_Magalhaes_2017.png/500px-Gabriel_Magalhaes_2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 526,
+    "original": false
+   },
+   "original": {
+    "w": 683,
+    "h": 719,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Gabriel_Magalhaes_2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "ESTAC Troyes",
+   "date": "2017-06-30",
+   "object": "Gabriel Magalhaes 2017",
+   "desc": "Gabriel Magalhaes in 2017",
+   "cats": [
+    "Gabriel (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "gabrielmagalhaes2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "683 x 719: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Gabriel Magalhaes Brazil V Morocco 13 June 2026-116.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-116.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-116.jpg/500px-Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-116.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-116.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-13 18:34:31",
+   "object": "Gabriel Magalhaes Brazil V Morocco 13 June 2026-116",
+   "desc": "Gabriel Magalhaes during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 7, Brazil v Morocco",
+    "Gabriel (footballer, born 1997)",
+    "WikiPortraits at 2026 FIFA World Cup (Brazil v Morocco, 13 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "gabrielmagalhaesbrazilvmorocco13june2026116",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Gabriel Magalhaes Brazil V Morocco 13 June 2026-132.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-132.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-132.jpg/500px-Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-13 18:53:18",
+   "object": "Gabriel Magalhaes Brazil V Morocco 13 June 2026-132",
+   "desc": "Gabriel Magalhaes during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 7, Brazil v Morocco",
+    "Gabriel (footballer, born 1997)",
+    "Number 3 on association football kits",
+    "WikiPortraits at 2026 FIFA World Cup (Brazil v Morocco, 13 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "gabrielmagalhaesbrazilvmorocco13june2026132",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Gabriel Magalhães 01062026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Magalh%C3%A3es_01062026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Gabriel_Magalh%C3%A3es_01062026_%282%29.jpg/500px-Gabriel_Magalh%C3%A3es_01062026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 650,
+    "original": false
+   },
+   "original": {
+    "w": 2240,
+    "h": 2912,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Gabriel_Magalh%C3%A3es_01062026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-06-01 16:18:16",
+   "object": "Gabriel Magalhães 01062026 (2)",
+   "desc": "I saw him at the Heathrow Airport and asked for a picture for him and that's it. After that, I immediately left. I did not bring up the penalty miss against PSG in the UEFA Champions League final because I felt bad for him.",
+   "cats": [
+    "Gabriel (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "gabrielmagalhaes010620262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2240 x 2912: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Gabriel Magalhaes Brazil V Morocco 13 June 2026-196.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-196.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-196.jpg/500px-Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-196.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-196.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-13 19:56:29",
+   "object": "Gabriel Magalhaes Brazil V Morocco 13 June 2026-196",
+   "desc": "Gabriel Magalhaes during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 7, Brazil v Morocco",
+    "Gabriel (footballer, born 1997)",
+    "Sandro Schärer",
+    "Stéphane De Almeida",
+    "WikiPortraits at 2026 FIFA World Cup (Brazil v Morocco, 13 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "gabrielmagalhaesbrazilvmorocco13june2026196",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Gabriel Magalhães 01062026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Magalh%C3%A3es_01062026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Gabriel_Magalh%C3%A3es_01062026_%283%29.jpg/500px-Gabriel_Magalh%C3%A3es_01062026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 704,
+    "original": false
+   },
+   "original": {
+    "w": 2226,
+    "h": 3136,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Gabriel_Magalh%C3%A3es_01062026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-06-01 16:18:17",
+   "object": "Gabriel Magalhães 01062026 (3)",
+   "desc": "I saw him at the Heathrow Airport and asked for a picture for him and that's it. After that, I immediately left. I did not bring up the penalty miss against PSG in the UEFA Champions League final because I felt bad for him.",
+   "cats": [
+    "Gabriel (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "gabrielmagalhaes010620263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2226 x 3136: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Gabriel Magalhães 01062026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Magalh%C3%A3es_01062026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Gabriel_Magalh%C3%A3es_01062026_%284%29.jpg/500px-Gabriel_Magalh%C3%A3es_01062026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 649,
+    "original": false
+   },
+   "original": {
+    "w": 1753,
+    "h": 2277,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Gabriel_Magalh%C3%A3es_01062026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-06-01 16:18:17",
+   "object": "Gabriel Magalhães 01062026 (4)",
+   "desc": "I saw him at the Heathrow Airport and asked for a picture for him and that's it. After that, I immediately left. I did not bring up the penalty miss against PSG in the UEFA Champions League final because I felt bad for him.",
+   "cats": [
+    "Gabriel (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "gabrielmagalhaes010620264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1753 x 2277: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Gabriel Magalhães 01062026 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Magalh%C3%A3es_01062026_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Gabriel_Magalh%C3%A3es_01062026_%285%29.jpg/500px-Gabriel_Magalh%C3%A3es_01062026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 870,
+    "original": false
+   },
+   "original": {
+    "w": 1190,
+    "h": 2071,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Gabriel_Magalh%C3%A3es_01062026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-06-01 16:18:18",
+   "object": "Gabriel Magalhães 01062026 (5)",
+   "desc": "I saw him at the Heathrow Airport and asked for a picture for him and that's it. After that, I immediately left. I did not bring up the penalty miss against PSG in the UEFA Champions League final because I felt bad for him.",
+   "cats": [
+    "Gabriel (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "gabrielmagalhaes010620265",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1190 x 2071: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-03T18:16:44.258Z"
+}

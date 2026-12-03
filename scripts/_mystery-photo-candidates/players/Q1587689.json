@@ -1,0 +1,251 @@
+{
+ "id": "Q1587689",
+ "name": "Mathew Ryan",
+ "era": "playing now",
+ "rank": 1993,
+ "category": "Mathew Ryan",
+ "categoriesOnRecord": [
+  "Mathew Ryan"
+ ],
+ "p18": [
+  "Mathew Ryan Australia v USA 19 June 2026-119.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: another player's last name": 1,
+  "a scene, by its text": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 22,
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mathew Ryan"
+   ],
+   "files": 37,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 37,
+ "someoneElse": [
+  [
+   "20180601 FIFA Friendly Match Czech Republic vs. Australia Matthew Ryan 850 0230.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180601 FIFA Friendly Match Czech Republic vs. Australia Team Australien 850 0291.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chile VS. Australia (14) (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Go Ahead Eagles - AZ - 53717900770.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "West Ham v Alkmaar.jpeg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "doubts": [
+  [
+   "Mathew Ryan Australia v USA 19 June 2026-119.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jason Geria\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mathew Ryan Australia v USA 19 June 2026-15.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathew_Ryan_Australia_v_USA_19_June_2026-15.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Mathew_Ryan_Australia_v_USA_19_June_2026-15.jpg/500px-Mathew_Ryan_Australia_v_USA_19_June_2026-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Mathew_Ryan_Australia_v_USA_19_June_2026-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 14:10:05",
+   "object": "Mathew Ryan Australia v USA 19 June 2026-15",
+   "desc": "Mathew Ryan during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Mathew Ryan",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathew Ryan"
+    ]
+   ],
+   "photoKey": "mathewryanaustraliavusa19june202615",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathew Ryan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Mathew Ryan, Asian Cup 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathew_Ryan,_Asian_Cup_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mathew_Ryan%2C_Asian_Cup_2015.jpg/500px-Mathew_Ryan%2C_Asian_Cup_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 586,
+    "original": false
+   },
+   "original": {
+    "w": 3267,
+    "h": 3826,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Mathew_Ryan%2C_Asian_Cup_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Patrick-Leigh",
+   "date": "2015-01-16 20:59",
+   "object": "Mathew Ryan, Asian Cup 2015",
+   "desc": "Australia v Sth Korea AFC Asian Cup",
+   "cats": [
+    "Matches of AFC Asian Cup 2015",
+    "Mathew Ryan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathew Ryan"
+    ]
+   ],
+   "photoKey": "mathewryanasiancup2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathew Ryan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3267 x 3826: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "2017 Confederation Cup - CHIAUS - Mathew Ryan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Confederation_Cup_-_CHIAUS_-_Mathew_Ryan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/2017_Confederation_Cup_-_CHIAUS_-_Mathew_Ryan.jpg/500px-2017_Confederation_Cup_-_CHIAUS_-_Mathew_Ryan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1039,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 2244,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/2017_Confederation_Cup_-_CHIAUS_-_Mathew_Ryan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2017-06-25 18:37:17",
+   "object": "2017 Confederation Cup - CHIAUS - Mathew Ryan",
+   "desc": "Мэтью Райан Матч Чили – Австралия",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 12, Chile v Australia",
+    "Mathew Ryan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathew Ryan"
+    ]
+   ],
+   "photoKey": "2017confederationcupchiausmathewryan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathew Ryan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1080 x 2244: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Mathew Ryan Club Brugge.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathew_Ryan_Club_Brugge.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mathew_Ryan_Club_Brugge.jpg/500px-Mathew_Ryan_Club_Brugge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 373,
+    "original": false
+   },
+   "original": {
+    "w": 645,
+    "h": 481,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Mathew_Ryan_Club_Brugge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Michel Berix",
+   "date": "2014-03-21 14:38:13",
+   "object": "Mathew Ryan Club Brugge",
+   "desc": "Mathew Ryan, speler van Club Brugge",
+   "cats": [
+    "Mathew Ryan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathew Ryan"
+    ]
+   ],
+   "photoKey": "mathewryanclubbrugge",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathew Ryan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "645 x 481: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:13:56.076Z"
+}

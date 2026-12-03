@@ -1,0 +1,278 @@
+{
+ "id": "Q111366053",
+ "name": "Alejandro Garnacho",
+ "era": "playing now",
+ "rank": 2040,
+ "category": "Alejandro Garnacho",
+ "categoriesOnRecord": [
+  "Alejandro Garnacho"
+ ],
+ "p18": [
+  "Alejandro Garnacho 7 August 2022 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "not a picture": 1,
+  "description: another player's last name": 1,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alejandro Garnacho"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Alejandro Garnacho",
+    "Alejandro Garnacho in 2022"
+   ],
+   "files": 11,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Alejandro Garnacho",
+    "Alejandro Garnacho in 2023"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Alejandro Garnacho",
+    "Alejandro Garnacho in 2024"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (35).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (36).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Argentina 2-0 Perú - Copa América 2024 - Lautaro, Di María y Garnacho celebrando.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "MU VS GMLIT 2024 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Alejandro Garnacho 7 August 2022 (cropped).jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Alejandro Garnacho comemorando.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Clément Lenglet\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alejandro Garnacho penalty.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Alejandro_Garnacho_penalty.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Alejandro_Garnacho_penalty.png/500px-Alejandro_Garnacho_penalty.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 336,
+    "original": false
+   },
+   "original": {
+    "w": 1117,
+    "h": 751,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Alejandro_Garnacho_penalty.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jonathan Browning",
+   "date": "2022-06-02",
+   "object": "Alejandro Garnacho penalty",
+   "desc": "Manchester United U23 play against Nottingham Forest U23s in the 2022 FA Youth Cup Final",
+   "cats": [
+    "Alejandro Garnacho in 2022"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Alejandro Garnacho",
+     "Alejandro Garnacho in 2022"
+    ]
+   ],
+   "photoKey": "alejandrogarnachopenalty",
+   "photoNumber": null,
+   "passed": [
+    "in \"Alejandro Garnacho > Alejandro Garnacho in 2022\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "1117 x 751: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Alejandro Garnacho celebration in Youth FA Cup.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Alejandro_Garnacho_celebration_in_Youth_FA_Cup.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Alejandro_Garnacho_celebration_in_Youth_FA_Cup.png/500px-Alejandro_Garnacho_celebration_in_Youth_FA_Cup.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 341,
+    "original": false
+   },
+   "original": {
+    "w": 1120,
+    "h": 764,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Alejandro_Garnacho_celebration_in_Youth_FA_Cup.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jonathan Browning",
+   "date": "2022-06-02",
+   "object": "Alejandro Garnacho celebration in Youth FA Cup",
+   "desc": "Manchester United U23 play against Nottingham Forest U23s in the 2022 FA Youth Cup Final",
+   "cats": [
+    "Alejandro Garnacho in 2022",
+    "Celebrations of Manchester United FC"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Alejandro Garnacho",
+     "Alejandro Garnacho in 2022"
+    ]
+   ],
+   "photoKey": "alejandrogarnachocelebrationinyouthfacup",
+   "photoNumber": null,
+   "passed": [
+    "in \"Alejandro Garnacho > Alejandro Garnacho in 2022\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "1120 x 764: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Alejandro Garnacho goal FA Youth Cup final.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Alejandro_Garnacho_goal_FA_Youth_Cup_final.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Alejandro_Garnacho_goal_FA_Youth_Cup_final.png/500px-Alejandro_Garnacho_goal_FA_Youth_Cup_final.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 329,
+    "original": false
+   },
+   "original": {
+    "w": 1121,
+    "h": 737,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Alejandro_Garnacho_goal_FA_Youth_Cup_final.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jonathan Browning",
+   "date": "2022-06-02",
+   "object": "Alejandro Garnacho goal FA Youth Cup final",
+   "desc": "Manchester United U23 play against Nottingham Forest U23s in the 2022 FA Youth Cup Final",
+   "cats": [
+    "Aaron Bott",
+    "Alejandro Garnacho in 2022"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Alejandro Garnacho",
+     "Alejandro Garnacho in 2022"
+    ]
+   ],
+   "photoKey": "alejandrogarnachogoalfayouthcupfinal",
+   "photoNumber": null,
+   "passed": [
+    "in \"Alejandro Garnacho > Alejandro Garnacho in 2022\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "1121 x 737: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Alejandro Garnacho celebrating his goal in FA Youth Cup final.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Alejandro_Garnacho_celebrating_his_goal_in_FA_Youth_Cup_final.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Alejandro_Garnacho_celebrating_his_goal_in_FA_Youth_Cup_final.png/500px-Alejandro_Garnacho_celebrating_his_goal_in_FA_Youth_Cup_final.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 1125,
+    "h": 748,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Alejandro_Garnacho_celebrating_his_goal_in_FA_Youth_Cup_final.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jonathan Browning",
+   "date": "2022-06-02",
+   "object": "Alejandro Garnacho celebrating his goal in FA Youth Cup final",
+   "desc": "Manchester United U23 play against Nottingham Forest U23s in the 2022 FA Youth Cup Final",
+   "cats": [
+    "Alejandro Garnacho in 2022",
+    "Celebrations of Manchester United FC",
+    "Marc Jurado"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Alejandro Garnacho",
+     "Alejandro Garnacho in 2022"
+    ]
+   ],
+   "photoKey": "alejandrogarnachocelebratinghisgoalinfayouthcupfinal",
+   "photoNumber": null,
+   "passed": [
+    "in \"Alejandro Garnacho > Alejandro Garnacho in 2022\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "1125 x 748: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:14:55.959Z"
+}

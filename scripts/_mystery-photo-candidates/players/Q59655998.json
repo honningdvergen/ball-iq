@@ -1,0 +1,49 @@
+{
+ "id": "Q59655998",
+ "name": "Randal Kolo Muani",
+ "era": "playing now",
+ "rank": 1628,
+ "category": "Randal Kolo Muani",
+ "categoriesOnRecord": [
+  "Randal Kolo Muani"
+ ],
+ "p18": [
+  "Randal Kolo Muani 2020.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Randal Kolo Muani"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "someoneElse": [
+  [
+   "RC Lens - FC Nantes (25-11-2020) 13.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "doubts": [
+  [
+   "Randal Kolo Muani 2020.jpg",
+   "description: another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:53:15.259Z"
+}

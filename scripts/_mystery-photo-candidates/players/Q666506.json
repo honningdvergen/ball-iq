@@ -1,0 +1,226 @@
+{
+ "id": "Q666506",
+ "name": "Ricardo Rodriguez",
+ "era": "playing now",
+ "rank": 868,
+ "category": "Ricardo Rodríguez (association football player)",
+ "categoriesOnRecord": [
+  "Ricardo Rodríguez (association football player)"
+ ],
+ "p18": [
+  "Ricardo Rodríguez 2018.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "file name: a joining word": 6,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ricardo Rodríguez (association football player)"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Lens - Torino FC (02-08-2023) 17.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Torino FC (02-08-2023) 18.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Torino FC (02-08-2023) 29.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lionel Messi (L), Ricardo Rodriguez (R) - Switzerland vs. Argentina, 29th February 2012.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Ricardo Rodriguez (L), Eduardo Salvio (R) - Switzerland vs. Argentina, 29th February 2012.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Ricardo Rodriguez (R) - Switzerland vs. Argentina, 29th February 2012.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Ricardo Rodriguez - Switzerland vs. Argentina, 29th February 2012.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Saelemaekers 2 Milan-Torino 2021-22.jpg",
+   "another player's last name",
+   "saelemaekers"
+  ],
+  [
+   "Saelemaekers Milan-Torino 2021-22.jpg",
+   "another player's last name",
+   "saelemaekers"
+  ],
+  [
+   "Sergio Agüero (L), Ricardo Rodriguez (C), Valentin Stocker (R) - Switzerland vs. Argentina, 29th February 2012.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Suisse vs Argentine - équipe de Suisse.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ricardo Rodríguez 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Rodr%C3%ADguez_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Ricardo_Rodr%C3%ADguez_2018.jpg/500px-Ricardo_Rodr%C3%ADguez_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 658,
+    "original": false
+   },
+   "original": {
+    "w": 760,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Ricardo_Rodr%C3%ADguez_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-27 19:40:38",
+   "object": "Ricardo Rodríguez 2018",
+   "desc": "Швейцария играет вничью с Коста-Рикой и выходит в плей-офф ЧМ со второго места в группе",
+   "cats": [
+    "2018 FIFA World Cup Match 42, Switzerland v Costa Rica",
+    "Ricardo Rodríguez (association football player)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ricardo Rodríguez (association football player)"
+    ]
+   ],
+   "photoKey": "ricardorodriguez2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "760 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ricardo Rodríguez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Rodr%C3%ADguez.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ricardo_Rodr%C3%ADguez.jpg/500px-Ricardo_Rodr%C3%ADguez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 732,
+    "original": false
+   },
+   "original": {
+    "w": 732,
+    "h": 1072,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ricardo_Rodr%C3%ADguez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-16 14:54:42",
+   "object": "Ricardo Rodríguez",
+   "desc": "Бразилия и Швейцария готовятся к очной встрече на «Ростов Арене»",
+   "cats": [
+    "2018 FIFA World Cup Match 9, Brazil v Switzerland",
+    "Ricardo Rodríguez (association football player)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ricardo Rodríguez (association football player)"
+    ]
+   ],
+   "photoKey": "ricardorodriguez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ricardo Rodríguez (association football player)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "732 x 1072: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ricardo Rodríguez (football).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Rodr%C3%ADguez_(football).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ricardo_Rodr%C3%ADguez_%28football%29.JPG/500px-Ricardo_Rodr%C3%ADguez_%28football%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 827,
+    "original": false
+   },
+   "original": {
+    "w": 864,
+    "h": 1429,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ricardo_Rodr%C3%ADguez_%28football%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2014-05-25 14:29:37",
+   "object": "Ricardo Rodríguez (football)",
+   "desc": "Le footballeur suisse Ricardo Rodríguez.",
+   "cats": [
+    "Ricardo Rodríguez (association football player)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ricardo Rodríguez (association football player)"
+    ]
+   ],
+   "photoKey": "ricardorodriguezfootball",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ricardo Rodríguez (association football player)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "864 x 1429: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:41:51.259Z"
+}

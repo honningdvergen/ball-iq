@@ -79,7 +79,7 @@ import { headCrop, HEAD_SHARE, HEAD_MID } from '../src/lib/photoCrop.js';
 import { SHIRT, YAW_MAX, SHARP_MIN } from './lib/mystery-photo-rules.mjs';
 
 const [OUT, PHASE, ...ARGS] = process.argv.slice(2);
-if (!OUT || !['plan', 'candidates', 'summary', 'faces', 'sheet', 'wider', 'photographers', 'second', 'secondsheet', 'third', 'onename'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-candidates.mjs <outdir> plan | candidates [all|now|recent|older|ids…] [--check] [--fetch-thumbs] | summary | faces [ids…] | sheet | wider [ids…] [--check] | photographers [ids…] [--check] | second [ids…] [--check] | secondsheet | third [ids…] [--check] | onename [--check]'); process.exit(1); }
+if (!OUT || !['plan', 'candidates', 'summary', 'faces', 'sheet', 'wider', 'photographers', 'second', 'secondsheet', 'third', 'onename', 'facelook'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-candidates.mjs <outdir> plan | candidates [all|now|recent|older|ids…] [--check] [--fetch-thumbs] | summary | faces [ids…] | sheet | wider [ids…] [--check] | photographers [ids…] [--check] | second [ids…] [--check] | secondsheet | third [ids…] [--check] | onename [--check] | facelook [ids…] [--check]'); process.exit(1); }
 const WORK = process.env.WORK || join(OUT, 'work');
 const DATA_REF = process.env.DATA_REF || null;
 const CHECK = ARGS.includes('--check');
@@ -134,7 +134,8 @@ const live = (id) => !!(reviewed[id] && lean[id]);
 // SCOPE=bank (3 Dec 2026, Alex: "all current premier league players … la liga
 // … bundesliga … all legends of stature … get the big names in first"): every
 // pool player with no live photo who plays now at a 2026–27 club of the big
-// five leagues (an open career spell begun 2016 or later, at a club in
+// five leagues (an open career spell begun 2016 or later, or any open spell
+// for a player born 1988 or later, e.g. Luke Shaw at United since 2014; at a club in
 // <outdir>/leagues-2026-27.json, read from each league's season article), or
 // whose fame is at least FAME_MIN (default 55), any era. Most famous first.
 // Without SCOPE the targets are the answers, in pass 3's order, as before.
@@ -144,7 +145,7 @@ const LEAGUES = existsSync(`${OUT}/leagues-2026-27.json`) ? read(`${OUT}/leagues
 const clubLeague = new Map(Object.entries(LEAGUES).flatMap(([lg, cs]) => cs.flatMap((c) => [c.article, ...c.labels].map((n) => [n, lg]))));
 /** The big-five league he plays in now, by his career's open spells; null if none. */
 const leagueNow = (id) => {
-  for (const [c, from, to] of careers.p?.[id] || []) if (to == null && from >= 2016 && clubLeague.has(careers.c[c])) return clubLeague.get(careers.c[c]);
+  for (const [c, from, to] of careers.p?.[id] || []) if (to == null && (from >= 2016 || (byId.get(id)?.born || 0) >= 1988) && clubLeague.has(careers.c[c])) return clubLeague.get(careers.c[c]);
   return null;
 };
 // In the pool but famous for something else (their Wikidata description, read
@@ -206,7 +207,7 @@ function saveStats() {
 const S = { meta: {}, m: {} };
 // "faces": the cloud stand-in for the Mac's portrait tool, behind a small wrapper.
 let PORTRAIT = '/nonexistent/portrait-is-mac-only';
-if (['faces', 'second', 'third'].includes(PHASE) || (PHASE === 'sheet' && process.env.MP_PYTHON)) {
+if (['faces', 'second', 'third', 'facelook'].includes(PHASE) || (PHASE === 'sheet' && process.env.MP_PYTHON)) {
   const py = process.env.MP_PYTHON;
   if (!py || !existsSync(py)) { console.error('faces: set MP_PYTHON to a python with mediapipe 0.10.21 (e.g. uv venv -p 3.12; uv pip install mediapipe==0.10.21 opencv-python-headless)'); process.exit(1); }
   PORTRAIT = resolve(WORK, 'portrait-mp.sh');
@@ -1100,7 +1101,7 @@ if (PHASE === 'sheet') {
     // His own list, then the second and third looks (separate lists the Mac
     // import does not read): the best frame of all three, marked where it came from.
     const from = (list, how) => (list || []).filter((c) => c.cloud?.ok && existsSync(thumbPath(id, c))).map((c) => ({ c, how }));
-    const pool = [...from(man.candidates, ''), ...from(man.secondLook?.list, 'second look'), ...from(man.thirdLook?.list, 'third look: a name check set this aside; check it is him')];
+    const pool = [...from(man.candidates, ''), ...from(man.secondLook?.list, 'second look'), ...from(man.thirdLook?.list, 'third look: a name check set this aside; check it is him'), ...from(man.faceLook?.list, 'identity by face, not by name: its name and description do not name him; check it is him')];
     const best = (a, b) => (isNow(man) ? (yearOf(b.c.date) || 0) - (yearOf(a.c.date) || 0) : 0) || b.c.cloud.score - a.c.cloud.score;
     const t = pool.filter((x) => isTop(x.c, man)).sort((a, b) => facePxOrig(b.c) * b.c.cloud.measures.sharp - facePxOrig(a.c) * a.c.cloud.measures.sharp)[0];
     const g = t || pool.filter((x) => isGood(x.c, man)).sort(best)[0];
@@ -1136,6 +1137,203 @@ h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:22px;margin:28px 0
   const sheetOut = `${WORK}/${process.env.SHEET_OUT || 'cloud-picks.html'}`;
   writeFileSync(sheetOut, html);
   console.log(`${sheetOut}: ${tops.length} at the top level, ${good.length} good, ${short.length} short of the bar, ${none.length} with nothing`);
+}
+
+// ── phase: facelook ─────────────────────────────────────────────────────────
+// The face pilot (3 Dec 2026, the owner: "yes start the face pilot on united").
+// Match photos are often filed under a player without his name in the file's
+// name or description ("FC Salzburg gegen SV Ried 82.jpg"), and pass 3's
+// identity rule drops them. Here, and only here, that ONE rule is replaced by
+// his face: every file anywhere in his own category tree (pass 3's walk) that
+// passes every other rule, measured, and at the top level (TOP), is kept only
+// if its face is his. "His" face is the faces in his photos that ARE his by
+// name (his measured one-face candidates), cleaned: references that do not
+// agree with the others are dropped, and two that agree are needed. A frame is
+// his when it is close to his references (FACE_SAME, 1 - cosine similarity,
+// OpenCV SFace) AND clearly closer to them than to anyone else's references
+// (FACE_MARGIN): every player of the same squad file, or all done players.
+// Like the second and third looks, a separate list (man.faceLook) that pass 3's
+// import does not read, for the owner to check by eye. FACE_MODELS: the folder
+// with OpenCV's YuNet and SFace files (huggingface.co/opencv, Apache 2.0).
+const FACE_VERSION = 1;
+const FACE_SAME = 0.45, FACE_AGREE = 0.5, FACE_MARGIN = 0.15;
+const faceTool = () => { const py = process.env.MP_PYTHON; return (paths) => {
+  const res = new Map();
+  for (let i = 0; i < paths.length; i += 40) {
+    let out = ''; try { out = execFileSync(py, [resolve('scripts/facebox/face_embed.py'), ...paths.slice(i, i + 40)], { encoding: 'utf8', maxBuffer: 64 << 20, env: { ...process.env } }); } catch (e) { console.error('face_embed failed', e.message); }
+    for (const l of out.split('\n').filter(Boolean)) { const r = JSON.parse(l); res.set(r.file, r); }
+  }
+  return res;
+}; };
+const cosd = (a, b) => 1 - a.reduce((s, x, i) => s + x * b[i], 0);
+/** A player's reference faces: photos that are his BY NAME — his Wikidata image
+ *  and every file in his list (pass 3's name rules passed), whatever their
+ *  quality — one face each, and only those that agree with another of them. */
+async function referencesOf(id, embed) {
+  const keep = `${WORK}/faces/refs-${id}.json`;
+  if (existsSync(keep)) return read(keep).refs;
+  if (!existsSync(manifestPath(id))) return [];
+  const man = read(manifestPath(id));
+  const files = [...new Set([...(read(PLAN).records[id]?.p18 || []), ...(man.candidates || []).map((c) => c.file)])].slice(0, 24);
+  const pathOf = (f) => `${WORK}/thumbs/${id}/${thumbName(f)}`;
+  const missing = files.filter((f) => !existsSync(pathOf(f)));
+  if (missing.length) {
+    S.meta = {};
+    for (let i = 0; i < missing.length; i += 8) await metaFor(missing.slice(i, i + 8));
+    for (const f of missing) {
+      const u = S.meta[title(f)]?.thumb600; if (!u) continue;
+      const b = await net.get(u, `img ${f}`, true);
+      if (b) { mkdirSync(`${WORK}/thumbs/${id}`, { recursive: true }); writeFileSync(pathOf(f), Buffer.from(b)); }
+    }
+  }
+  const paths = files.map(pathOf).filter((p) => existsSync(p));
+  const got = embed(paths);
+  const ds = paths.map((p) => got.get(p)).filter((r) => r?.faces?.length === 1).map((r) => ({ p: r.file, d: r.faces[0].d }));
+  // Keep the references that agree with at least one other; drop the odd ones out.
+  let refs = ds.filter((a) => ds.some((b) => b !== a && cosd(a.d, b.d) <= FACE_AGREE));
+  // Fewer than two that agree: his Wikidata image alone (chosen by Wikidata's
+  // editors as his picture), else his only by-name face, marked single — then
+  // a frame also needs another new frame that agrees (faceLookOf). Two faces
+  // that disagree and no Wikidata image to settle it: none.
+  let single = false;
+  if (refs.length < 2) {
+    const p18 = new Set((read(PLAN).records[id]?.p18 || []).map(pathOf));
+    const fromP18 = ds.filter((x) => p18.has(x.p));
+    refs = fromP18.length === 1 ? fromP18 : ds.length === 1 ? ds : [];
+    single = refs.length === 1;
+  }
+  refs = refs.map((x) => ({ ...x, single }));
+  mkdirSync(`${WORK}/faces`, { recursive: true });
+  write(keep, { version: FACE_VERSION, files: files.length, oneFace: ds.length, single, refs }, 0);
+  return refs;
+}
+async function faceLookOf(id, refs, embed) {
+  const man = read(manifestPath(id)); const player = byId.get(id); const category = man.category;
+  const names = wholeNames(player, category);
+  const mine = refs.get(id) || [];
+  const out = { version: FACE_VERSION, rule: `anywhere in his own category tree; every rule but "his whole name in its name or description", which his face replaces (within ${FACE_SAME} of his references, ${FACE_MARGIN} closer than anyone else's); one face, at the top level`, references: mine.length, listed: 0, removed: {}, measured: 0, kept: 0, list: [] };
+  const bump = (k, n = 1) => { if (n) out.removed[k] = (out.removed[k] || 0) + n; };
+  const single = mine.length === 1 && mine[0].single;
+  out.single = single;
+  if (mine.length < 2 && !single) { out.at = new Date().toISOString(); out.none = 'no reference photo of his face to match (none by name, or two that disagree with no Wikidata image to settle it)'; man.faceLook = out; write(manifestPath(id), man, 1); console.log(`${stamp()} ${man.name}: ${out.none}`); return; }
+  const cache = existsSync(cachePath(id)) ? read(cachePath(id)) : {};
+  current = { id, cache };
+  S.meta = cache.meta || {}; cache.meta = S.meta;
+  if (!cache.walk) {
+    const w = await walk(player, category, names);
+    if (w.broken) { console.log(`  ! ${id}: could not finish reading "${w.broken}", left for the next run`); saveCache(); current = null; return; }
+    cache.walk = w; saveCache();
+  }
+  const all = Object.keys(cache.walk.files); out.listed = all.length;
+  const inLists = [...man.candidates, ...(man.secondLook?.list || []), ...(man.thirdLook?.list || [])];
+  const seen = new Set(inLists.map((c) => c.file)); const keys = new Set(inLists.map((c) => photoKey(c.file)));
+  const no = rejectedFiles(id), theirs = othersFiles(id);
+  const files = [];
+  for (const f of all) {
+    if (seen.has(f) || keys.has(photoKey(f))) bump('already in his lists');
+    else if (!isPicture(f)) bump('not a picture');
+    else if (sameAsAny(f, no)) bump('the owner rejected this photograph (an earlier pick of his, not approved)');
+    else if (sameAsAny(f, theirs)) bump('shown for another player');
+    else if (ART.test(f)) bump('art, by its name');
+    else if (SCENE.test(f)) bump('a scene, by its name');
+    else { const x = nameDoubt(f, player); if (x) bump(`file name: ${x.how}`); else files.push(f); }
+  }
+  for (let i = 0; i < files.length; i += 8) await metaFor(files.slice(i, i + 8));
+  saveCache();
+  if (files.some((f) => !(title(f) in S.meta))) { console.log(`  ! ${id}: some file records could not be read, left for the next run`); current = null; return; }
+  const years = careerYears(player, careers);
+  const metas = [];
+  for (const f of files) {
+    const m = S.meta[title(f)];
+    if (!m) { bump('no record on Commons'); continue; }
+    if (sameAsAny(m.file, no) || sameAsAny(m.file, theirs)) { bump('rejected, or shown for another player'); continue; }
+    const y = yearOf(m.date);
+    if (!/jpe?g|png|tiff?/i.test(m.mime || '') || !FREE.test(m.licence) || NOTFREE.test(m.licence) || !m.author || /unknown/i.test(m.author)) { bump('licence or author'); continue; }
+    if (ART.test(`${m.file} ${m.desc} ${m.object} ${m.author} ${(m.cats || []).join(' ')}`)) { bump('art, by its text or categories'); continue; }
+    if (SCENE.test(`${m.file} ${m.desc} ${m.object}`)) { bump('a scene, by its text'); continue; }
+    if (y && !(y >= player.born + 15)) { bump('dated before he was 15'); continue; }
+    if (y && years && (y < years.from - 1 || y > years.to + 1)) { bump('dated outside his playing years ±1'); continue; }
+    if (isNow(man) && !(y >= TOP.recentFrom)) { bump(`playing now: not dated ${TOP.recentFrom} or later`); continue; }
+    if (!(m.w >= 400 && m.h >= 400 && m.w / m.h <= 1.6)) { bump('under 400 px, or very wide'); continue; }
+    const paths = cache.walk.files[f] || []; const direct = paths.some((p) => p.length === 1);
+    const ctx = { player, category, names, index, byId, careers, paths, direct, isP18: false };
+    const first = identityDoubt(m, ctx);
+    if (!first) { bump('passes everything: belongs in the main list, left for "candidates"'); continue; }
+    if (first.step !== WHOLE) { bump(first.step); continue; }
+    const d = identityDoubt({ ...m, object: `${names[0]} | ${m.object || ''}` }, ctx);
+    if (d) { bump(d.step); continue; }
+    if (metas.some((x2) => photoKey(x2.file) === photoKey(m.file))) { bump('the same photograph twice'); continue; }
+    metas.push({ ...m, paths, direct, isP18: false, how: 'face match' });
+  }
+  const list = measureOrder(metas, player).map((m, i) => candidate(m, i, player, names)).filter(isStandardThumb);
+  bump('no standard-width thumbnail', metas.length - list.length);
+  S.m = cache.m || {}; cache.m = S.m;
+  for (const c of list) { const m = metaOf(c); S.meta[c.file] = { ...m, object: `${names[0]} | ${m.object || ''}` }; }
+  const todo = list.filter((c) => !(c.file in S.m)).map((c) => c.file);
+  for (let i = 0; i < todo.length; i += 10) { await pass.measureBatch(todo.slice(i, i + 10)); saveCache(); }
+  const top = [];
+  for (const c of list) {
+    const f = S.m[c.file];
+    if (!f) { bump('thumbnail not fetched'); continue; }
+    const v = pass.judge(c.file, player, 'category');
+    const flags = v.ok ? Object.entries(v.flags).filter(([, b]) => b).map(([k]) => k) : [];
+    if (v.ok && (f.pitch ?? 0) > 15) flags.push('lookingDown');
+    out.measured++;
+    if (!v.ok) { bump(`face: ${v.strike}`); continue; }
+    if (f.faces !== 1) { bump('more than one face in the picture'); continue; }
+    if (flags.length) { bump(`face: ${flags.join(', ')}`); continue; }
+    c.cloud = { ok: true, clean: true, flags: [], measures: { ...v.measures, pitch: f.pitch != null ? Math.round(f.pitch) : null, faces: f.faces, facePx: f.facePx ?? null },
+      face: v.face, crop: { x: v.crop.x, y: v.crop.y, s: v.crop.s, side: v.crop.side, serves: v.crop.serves }, score: Math.round(cloudScore(f, v, player)) };
+    if (!isTop(c, man)) { bump('below the top level'); continue; }
+    top.push(c);
+  }
+  // Whose face is it? Only the top-level frames are asked.
+  const got = embed(top.map((c) => `${WORK}/thumbs/${id}/${thumbName(c.file)}`));
+  for (const c of top) {
+    const r = got.get(`${WORK}/thumbs/${id}/${thumbName(c.file)}`);
+    if (r?.faces?.length !== 1) { bump('face match: not exactly one face found by the matcher'); continue; }
+    const d = r.faces[0].d;
+    const near = (rs) => rs.map((x) => cosd(d, x.d)).sort((a, b) => a - b);
+    const his = near(mine);
+    let other = { id: null, d: 2 };
+    for (const [oid, rs] of refs) if (oid !== id && rs.length) { const n = near(rs)[0]; if (n < other.d) other = { id: oid, d: n }; }
+    const close = his.filter((x) => x <= FACE_SAME).length;
+    if (close < Math.min(2, mine.length) || close === 0) { bump(`face match: not his face (nearest of his references ${his[0].toFixed(2)})`); continue; }
+    if (!(other.d - his[0] >= FACE_MARGIN)) { bump(`face match: too close to ${byId.get(other.id)?.name || other.id} (${other.d.toFixed(2)} against his ${his[0].toFixed(2)})`); continue; }
+    c.faceMatch = { his: his.slice(0, 3).map((x) => Number(x.toFixed(3))), close, of: mine.length, nearestOther: { id: other.id, name: byId.get(other.id)?.name || null, d: Number(other.d.toFixed(3)) } };
+    c.passed[0] = `in his own category tree; his whole name is NOT in its file name or description, but its face is his: within ${FACE_SAME} of ${close} of his ${mine.length} reference photos, nearest other player ${c.faceMatch.nearestOther.name} at ${c.faceMatch.nearestOther.d}`;
+    out.list.push(c);
+  }
+  // One reference only: a frame also needs another kept frame that agrees with it.
+  if (single) {
+    const dOf = new Map(out.list.map((c) => [c, got.get(`${WORK}/thumbs/${id}/${thumbName(c.file)}`).faces[0].d]));
+    const alone = out.list.filter((c) => !out.list.some((o) => o !== c && cosd(dOf.get(c), dOf.get(o)) <= FACE_AGREE));
+    bump('face match: one reference only, and no other frame agrees with it', alone.length);
+    out.list = out.list.filter((c) => !alone.includes(c));
+  }
+  out.list.sort((a, b) => facePxOrig(b) * b.cloud.measures.sharp - facePxOrig(a) * a.cloud.measures.sharp);
+  out.list.forEach((c, i) => { c.cloud.rank = i + 1; });
+  out.kept = out.list.length; out.at = new Date().toISOString();
+  man.faceLook = out;
+  write(manifestPath(id), man, 1);
+  rmSync(cachePath(id), { force: true });
+  current = null;
+  console.log(`${stamp()} ${man.name}: ${out.listed} in his category tree, ${metas.length} pass the other rules, ${out.measured} measured, ${top.length} at the top level, ${out.kept} his face · ${net.stats.s429} 429s so far\n    ${Object.entries(out.removed).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([k, v]) => `${v} ${k}`).join(' · ')}`);
+}
+if (PHASE === 'facelook') {
+  const ids = ARGS.filter((a) => !a.startsWith('--'));
+  const list = (ids.length ? targets.filter((i) => ids.includes(i)) : targets).filter((id) => facesDone(id) && !read(manifestPath(id)).faceLook && !hasTop(read(manifestPath(id))));
+  // Whose faces to tell him apart from: the squad named (FACE_SQUAD=<squads/<name>.txt>, plus its top players), else every player asked for.
+  const others = process.env.FACE_SQUAD ? readFileSync(`${OUT}/squads/${process.env.FACE_SQUAD}.txt`, 'utf8').split(/\s+/).filter(Boolean) : [];
+  const pool2 = [...new Set([...ids, ...others, ...(process.env.FACE_ALSO || '').split(/[\s,]+/).filter(Boolean)])].filter((i) => byId.has(i));
+  if (CHECK) { console.log(`${list.length} players for the face look: ${list.map((i) => byId.get(i).name).join(', ')}; references from ${pool2.length} players; nothing was sent`); process.exit(0); }
+  const embed = faceTool();
+  const refs = new Map();
+  for (const i of pool2) refs.set(i, await referencesOf(i, embed));
+  console.log(`${stamp()} references: ${[...refs].map(([i, r]) => `${byId.get(i).name} ${r.length}`).join(', ')}`);
+  for (const id of list) await faceLookOf(id, refs, embed);
+  saveStats();
+  writeSummary();
 }
 
 // ── phase: summary ──────────────────────────────────────────────────────────

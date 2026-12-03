@@ -1,0 +1,80 @@
+{
+ "id": "Q62015814",
+ "name": "Nico Schlotterbeck",
+ "era": "playing now",
+ "rank": 2043,
+ "category": "Nico Schlotterbeck",
+ "categoriesOnRecord": [
+  "Nico Schlotterbeck"
+ ],
+ "p18": [
+  "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–069.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 3,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nico Schlotterbeck"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nico Schlotterbeck.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nico_Schlotterbeck.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Nico_Schlotterbeck.jpg/500px-Nico_Schlotterbeck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1029,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 1647,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Nico_Schlotterbeck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Hossein Zohrevand",
+   "date": "2022-11-23",
+   "object": "Nico Schlotterbeck",
+   "desc": "Germany and Japan competing in the 2022 FIFA World Cup.",
+   "cats": [
+    "2022 FIFA World Cup Match 10, Germany v Japan",
+    "Nico Schlotterbeck"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nico Schlotterbeck"
+    ]
+   ],
+   "photoKey": "nicoschlotterbeck",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nico Schlotterbeck\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "800 x 1647: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:15:11.906Z"
+}

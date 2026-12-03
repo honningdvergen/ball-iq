@@ -1,0 +1,191 @@
+{
+ "id": "Q15220993",
+ "name": "Federico Bernardeschi",
+ "era": "playing now",
+ "rank": 1061,
+ "category": "Federico Bernardeschi",
+ "categoriesOnRecord": [
+  "Federico Bernardeschi"
+ ],
+ "p18": [
+  "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 17 (Federico Bernardeschi).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 11,
+  "under 400 px, or very wide": 3,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Federico Bernardeschi"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 25,
+ "someoneElse": [
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 05.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 17 (Federico Bernardeschi).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 17.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 29.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 39.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 56.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Federico Bernardeschi and Andrey Mostovoy.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Federico Bernardeschi e Mattarella.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 16.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 17.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 18.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Federico Bernardeschi 2.jpg",
+   "description: another player's last name",
+   "under"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Federico Bernardeschi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Federico_Bernardeschi.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Federico_Bernardeschi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 500,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 500,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Federico_Bernardeschi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Violachioma",
+   "date": "2014-01-15 16:22:12",
+   "object": "Federico Bernardeschi",
+   "desc": "Federico Bernardeschi with U-21 Italy national football team shirt",
+   "cats": [
+    "Federico Bernardeschi",
+    "Men's association football players from Italy",
+    "Players of ACF Fiorentina"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Bernardeschi"
+    ]
+   ],
+   "photoKey": "federicobernardeschi",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Bernardeschi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "500 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Bernardeschi Nazionale 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernardeschi_Nazionale_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bernardeschi_Nazionale_2021.jpg/500px-Bernardeschi_Nazionale_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 419,
+    "original": false
+   },
+   "original": {
+    "w": 1671,
+    "h": 1399,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Bernardeschi_Nazionale_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-06 20:50:57",
+   "object": "Bernardeschi Nazionale 2021",
+   "desc": "Giocatore Federico Bernardeschi alla semifinale di UEFA Nations League 2021 Italia-Spagna.",
+   "cats": [
+    "Federico Bernardeschi",
+    "Italy - Spain, 6 October 2021 (Italy national association football team)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Bernardeschi"
+    ]
+   ],
+   "photoKey": "bernardeschinazionale2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Bernardeschi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1671 x 1399: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T17:45:58.924Z"
+}

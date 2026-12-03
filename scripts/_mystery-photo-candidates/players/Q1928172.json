@@ -1,0 +1,123 @@
+{
+ "id": "Q1928172",
+ "name": "Akira Nishino",
+ "era": "everyone else",
+ "rank": 583,
+ "category": "Akira Nishino",
+ "categoriesOnRecord": [
+  "Akira Nishino"
+ ],
+ "p18": [
+  "Akira Nishino 2018 (cropped).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Akira Nishino"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Akira Nishino.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Akira_Nishino.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Akira_Nishino.jpg/500px-Akira_Nishino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 965,
+    "original": false
+   },
+   "original": {
+    "w": 607,
+    "h": 1172,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Akira_Nishino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2011-07-10 20:45",
+   "object": "Akira Nishino",
+   "desc": "Akira Nishino, Gamba Osaka manager, 2011.07.10 Omiya Ardija 2-3 Gamba Osaka_309",
+   "cats": [
+    "Akira Nishino",
+    "Omiya Ardija vs Gamba Osaka 10th July 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Akira Nishino"
+    ]
+   ],
+   "photoKey": "akiranishino",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Akira Nishino\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "607 x 1172: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Akira Nishino 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Akira_Nishino_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Akira_Nishino_2018.jpg/500px-Akira_Nishino_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 514,
+    "h": 771,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Akira_Nishino_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-29 14:38:29",
+   "object": "Akira Nishino 2018",
+   "desc": "Япония проиграла Польше, но вышла в плей-офф",
+   "cats": [
+    "2018 FIFA World Cup Match 47, Japan v Poland",
+    "Akira Nishino"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Akira Nishino"
+    ]
+   ],
+   "photoKey": "akiranishino2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Akira Nishino\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "514 x 771: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T17:39:36.634Z"
+}

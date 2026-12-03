@@ -1,0 +1,181 @@
+{
+ "id": "Q20641319",
+ "name": "Kalvin Phillips",
+ "era": "playing now",
+ "rank": 2019,
+ "category": "Kalvin Phillips",
+ "categoriesOnRecord": [
+  "Kalvin Phillips"
+ ],
+ "p18": [
+  "Kalvin Phillips 2022-11-21 1.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 14
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kalvin Phillips"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "Manchester City dressing room 2022 (Julián Álvarez).jpg",
+   "another player's whole name",
+   "julian alvarez"
+  ],
+  [
+   "Manchester City dressing room 2022.jpg",
+   "another player's last name",
+   "room"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kalvin-Phillips-2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kalvin-Phillips-2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Kalvin-Phillips-2023.jpg/500px-Kalvin-Phillips-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 542,
+    "h": 723,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Kalvin-Phillips-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "pantkiewicz",
+   "date": "2023-07-23 21:04:56",
+   "object": "Kalvin-Phillips-2023",
+   "desc": "Tokyo National Stadium",
+   "cats": [
+    "Kalvin Phillips",
+    "Yokohama F. Marinos vs Manchester City, 23 July 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kalvin Phillips"
+    ]
+   ],
+   "photoKey": "kalvinphillips2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kalvin Phillips\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "542 x 723: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kalvin Phillips Leeds United.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kalvin_Phillips_Leeds_United.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Kalvin_Phillips_Leeds_United.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 413,
+    "h": 584,
+    "original": true
+   },
+   "original": {
+    "w": 413,
+    "h": 584,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Kalvin_Phillips_Leeds_United.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rccousins",
+   "date": "2015-08-16",
+   "object": "Kalvin Phillips Leeds United",
+   "desc": "English footballer Kalvin Phillips",
+   "cats": [
+    "Kalvin Phillips"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kalvin Phillips"
+    ]
+   ],
+   "photoKey": "kalvinphillipsleedsunited",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kalvin Phillips\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "413 x 584: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Yokohama F. Marinos - Manchester City (3-5) - 53075276949 (Kalvin Phillips).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yokohama_F._Marinos_-_Manchester_City_(3-5)_-_53075276949_(Kalvin_Phillips).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Yokohama_F._Marinos_-_Manchester_City_%283-5%29_-_53075276949_%28Kalvin_Phillips%29.jpg/500px-Yokohama_F._Marinos_-_Manchester_City_%283-5%29_-_53075276949_%28Kalvin_Phillips%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 824,
+    "original": false
+   },
+   "original": {
+    "w": 927,
+    "h": 1527,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Yokohama_F._Marinos_-_Manchester_City_%283-5%29_-_53075276949_%28Kalvin_Phillips%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "pantkiewicz",
+   "date": "2023-07-23 19:03:39",
+   "object": "Yokohama F. Marinos - Manchester City (3-5) - 53075276949 (Kalvin Phillips)",
+   "desc": "Tokyo National Stadium",
+   "cats": [
+    "Kalvin Phillips",
+    "Yokohama F. Marinos vs Manchester City, 23 July 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kalvin Phillips"
+    ]
+   ],
+   "photoKey": "yokohamafmarinosmanchestercity3553075276949kalvinphillips",
+   "photoNumber": "53075276949",
+   "passed": [
+    "in his own category \"Kalvin Phillips\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "927 x 1527: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:14:17.976Z"
+}

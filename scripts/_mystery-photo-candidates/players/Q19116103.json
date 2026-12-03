@@ -1,0 +1,827 @@
+{
+ "id": "Q19116103",
+ "name": "André Onana",
+ "era": "playing now",
+ "rank": 915,
+ "category": "André Onana",
+ "categoriesOnRecord": [
+  "André Onana"
+ ],
+ "p18": [
+  "André Onana.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 18,
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 31,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "André Onana"
+   ],
+   "files": 62,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 62,
+ "someoneElse": [
+  [
+   "1 er et 2 eme gardien de but du Cameroun.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "1-2 finale Cameroun vs Egypte-18.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "1-2 finale Cameroun vs Egypte-19.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Anguissa.jpg",
+   "another player's last name",
+   "anguissa"
+  ],
+  [
+   "Cameroon Vs Ethiopia-26.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-31.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-32.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-33.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-34.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-39.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-99.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Match d'ouverture Cameroune VS Burkina (1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Match d'ouverture Cameroune VS Burkina (25).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Match d'ouverture Cameroune VS Burkina (26).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Match d'ouverture Cameroune VS Burkina (3).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Match d'ouverture Cameroune VS Burkina (6).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Match d'ouverture Cameroune VS Burkina (7).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ONANA et SONGHO.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Onze entrant Macth Cameroun vs Comores.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "André Onana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Onana.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Andr%C3%A9_Onana.jpg/500px-Andr%C3%A9_Onana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2257,
+    "h": 3386,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Andr%C3%A9_Onana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-01-24",
+   "object": "André Onana",
+   "desc": "02-04-01996 Ajax Amsterdam (Nld)",
+   "cats": [
+    "André Onana",
+    "Cameroon vs. Comoros, 24 January 2022"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "André Onana"
+    ]
+   ],
+   "photoKey": "andreonana",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2257 x 3386: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.278,
+     "sharp": 1012,
+     "quality": null,
+     "lum": 85,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 231
+    },
+    "face": {
+     "x": 0.39313846826553345,
+     "y": 0.2846192717552185,
+     "w": 0.46146684885025024,
+     "h": 0.307766318321228,
+     "conf": 0.7297967672348022
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "André onana (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_onana_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Andr%C3%A9_onana_%28cropped%29.jpg/500px-Andr%C3%A9_onana_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1023,
+    "original": false
+   },
+   "original": {
+    "w": 1176,
+    "h": 2406,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Andr%C3%A9_onana_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Jeanpierrekepseu",
+   "date": "2022-02-03 22:44:57",
+   "object": "André onana (cropped)",
+   "desc": "Le gardien de l'équipe du Cameroun lors du match d'ouverture Cameroun- Burkina-Faso",
+   "cats": [
+    "André Onana",
+    "Cameroon vs. Burkina Faso, 9 January 2022"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Onana"
+    ]
+   ],
+   "photoKey": "andreonana",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Onana\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1176 x 2406: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 0,
+     "roll": -15,
+     "eyes": 2,
+     "noseOffset": 0.038,
+     "sharp": 1398,
+     "quality": null,
+     "lum": 168,
+     "faceShare": 0.42,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 122
+    },
+    "face": {
+     "x": 0.3128528594970703,
+     "y": 0.09398988634347916,
+     "w": 0.24442338943481445,
+     "h": 0.1194579228758812,
+     "conf": 0.9323931932449341
+    },
+    "crop": {
+     "x": 0.144,
+     "y": 0,
+     "s": 0.582,
+     "side": 684,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 78,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "ANDRE ONANA.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ANDRE_ONANA.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/ANDRE_ONANA.jpg/500px-ANDRE_ONANA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/ANDRE_ONANA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-24 20:56:25",
+   "object": "ANDRE ONANA",
+   "desc": "ANDRE ONANA, gardien de but du Cameroun",
+   "cats": [
+    "André Onana",
+    "Cameroon vs. Comoros, 24 January 2022"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Onana"
+    ]
+   ],
+   "photoKey": "andreonana",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Onana\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3000 x 4500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 24,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.232,
+     "sharp": 930,
+     "quality": null,
+     "lum": 62,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 154
+    },
+    "face": {
+     "x": 0.46009016036987305,
+     "y": 0.1909441351890564,
+     "w": 0.3085801601409912,
+     "h": 0.20567107200622559,
+     "conf": 0.7981887459754944
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Andre Onana 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andre_Onana_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Andre_Onana_2016.jpg/500px-Andre_Onana_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 815,
+    "original": false
+   },
+   "original": {
+    "w": 1403,
+    "h": 2286,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Andre_Onana_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Femke Kruize",
+   "date": "2016-07-10 21:20",
+   "object": "Andre Onana 2016",
+   "desc": "Ajax Open Training",
+   "cats": [
+    "2016-07-10 AFC Ajax open training",
+    "André Onana"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Onana"
+    ]
+   ],
+   "photoKey": "andreonana2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Onana\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1403 x 2286: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Andre Onana 2016 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andre_Onana_2016_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Andre_Onana_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 469,
+    "h": 537,
+    "original": true
+   },
+   "original": {
+    "w": 469,
+    "h": 537,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Andre_Onana_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Femke Kruize",
+   "date": "2016-07-10 21:20",
+   "object": "Andre Onana 2016 (cropped)",
+   "desc": "Ajax Open Training",
+   "cats": [
+    "2016-07-10 AFC Ajax open training",
+    "André Onana"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Onana"
+    ]
+   ],
+   "photoKey": "andreonana2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Onana\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "469 x 537: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 6,
+   "file": "André onana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_onana.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Andr%C3%A9_onana.jpg/500px-Andr%C3%A9_onana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4512,
+    "h": 3008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Andr%C3%A9_onana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Jeanpierrekepseu",
+   "date": "2022-02-03 22:44:57",
+   "object": "André onana",
+   "desc": "Le gardien de l'équipe du Cameroun lors du match d'ouverture Cameroun- Burkina-Faso",
+   "cats": [
+    "André Onana",
+    "Cameroon vs. Burkina Faso, 9 January 2022"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Onana"
+    ]
+   ],
+   "photoKey": "andreonana",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Onana\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4512 x 3008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 3,
+     "roll": -17,
+     "eyes": 2,
+     "noseOffset": 0.003,
+     "sharp": 81,
+     "quality": null,
+     "lum": 104,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.31503963470458984,
+     "y": 0.27190884947776794,
+     "w": 0.06238880753517151,
+     "h": 0.09369891881942749,
+     "conf": 0.8293823003768921
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "ANDRE ONANA, ballon en main.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ANDRE_ONANA,_ballon_en_main.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/ANDRE_ONANA%2C_ballon_en_main.jpg/500px-ANDRE_ONANA%2C_ballon_en_main.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/ANDRE_ONANA%2C_ballon_en_main.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-24 20:18:09",
+   "object": "ANDRE ONANA, ballon en main",
+   "desc": "ANDRE ONANA, ballon en main",
+   "cats": [
+    "André Onana",
+    "Cameroon vs. Comoros, 24 January 2022"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Onana"
+    ]
+   ],
+   "photoKey": "andreonanaballonenmain",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Onana\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3000 x 4500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Echauffement du gardien.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Echauffement_du_gardien.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Echauffement_du_gardien.jpg/500px-Echauffement_du_gardien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Echauffement_du_gardien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-24 20:25:03",
+   "object": "Echauffement du gardien",
+   "desc": "échauffement du gardien de but Andre Onana",
+   "cats": [
+    "André Onana",
+    "Cameroon vs. Comoros, 24 January 2022"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Onana"
+    ]
+   ],
+   "photoKey": "echauffementdugardien",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Onana\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3000 x 4500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "ANDRE ONANA, gardien de but.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ANDRE_ONANA,_gardien_de_but.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/ANDRE_ONANA%2C_gardien_de_but.jpg/500px-ANDRE_ONANA%2C_gardien_de_but.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4500,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/ANDRE_ONANA%2C_gardien_de_but.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-24 20:25:48",
+   "object": "ANDRE ONANA, gardien de but",
+   "desc": "ANDRE ONANA arrête le ballon",
+   "cats": [
+    "André Onana",
+    "Cameroon vs. Comoros, 24 January 2022"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Onana"
+    ]
+   ],
+   "photoKey": "andreonanagardiendebut",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Onana\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4500 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Conciliabule de gardiens.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Conciliabule_de_gardiens.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Conciliabule_de_gardiens.jpg/500px-Conciliabule_de_gardiens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4500,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Conciliabule_de_gardiens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-24 20:24:56",
+   "object": "Conciliabule de gardiens",
+   "desc": "conciliabule entre Omossola et Andre Onana",
+   "cats": [
+    "André Onana",
+    "Cameroon vs. Comoros, 24 January 2022",
+    "Simon Omossola"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Onana"
+    ]
+   ],
+   "photoKey": "conciliabuledegardiens",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Onana\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4500 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -13,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.134,
+     "sharp": 461,
+     "quality": null,
+     "lum": 90,
+     "faceShare": 0.42,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.5006782412528992,
+     "y": 0.19782179594039917,
+     "w": 0.13567060232162476,
+     "h": 0.20370766520500183,
+     "conf": 0.9148874878883362
+    },
+    "crop": {
+     "x": 0.4227,
+     "y": 0.0319,
+     "s": 0.323,
+     "side": 1454,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 59,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-03T17:42:29.270Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T17:59:03.361Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 9,
+  "pass": 2,
+  "clean": 1,
+  "best": "André onana (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T18:02:30.566Z"
+ }
+}
