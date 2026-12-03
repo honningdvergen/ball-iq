@@ -3029,5 +3029,26 @@
   },
   "added": 0,
   "at": "2026-12-03T10:25:31.938Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 403,
+  "removed": {
+   "already in his lists": 376,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+   "also in another person's category": 16,
+   "the same photograph twice": 1,
+   "under 400 px, or very wide": 2,
+   "description: another player's last name": 2,
+   "face: profile: not facing the camera": 1,
+   "face: no face": 1,
+   "face: more than one face": 1
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:37:41.019Z",
+  "sharpFloor": 600
  }
 }
