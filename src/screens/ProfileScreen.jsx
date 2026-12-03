@@ -2724,7 +2724,8 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
                       {r.sub ? <span style={{ fontSize: 11.5, color: "var(--t3)", fontWeight: 700 }}>{r.sub}</span> : null}
                       <span style={{ fontSize: 15, fontWeight: 800, color: r.color }}>{r.value}</span>
                       {r.action && (
-                        <button type="button" onClick={r.action.onTap} aria-label={t("pf.playQuiz", { c: r.action.name })}
+                        <button type="button" className="hit44" onClick={r.action.onTap} aria-label={t("pf.playQuiz", { c: r.action.name })}
+                          // 51 by 29 to the eye, 44 tall to the thumb (.hit44; round 7, 3 Dec 2026).
                           // Lifted toward white: the PL's #3D195B is invisible on --s1 as-is.
                           // 15px clear of the value (9 + 6): Alex, 11 Nov 2026, "CLUBS · 70 sits a bit too close to Play".
                           style={{ marginLeft: 6, padding: "6px 12px", borderRadius: 999, fontSize: 12, fontWeight: 800, fontFamily: "inherit", cursor: "pointer", flexShrink: 0,

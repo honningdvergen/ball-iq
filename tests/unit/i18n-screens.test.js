@@ -35,6 +35,11 @@
 // "Nice, you’re a natural", and "It&#x27;s Cristiano Ronaldo — the all-time record holder. You&#x27;ll pick
 // these up fast!" becomes "It’s Cristiano Ronaldo, the all-time record holder. You’ll pick these up fast!"
 // (no dash, curly apostrophes). Script: ball-iq-audit/2026-12-03/onboarding2-build/how/golden.py, rule copy_no_dash.
+// INTENDED CHANGE, 3 Dec 2026 (round 7, the scouting report's Play is 44 tall to the thumb): one
+// entry was replaced, and only that one: "profile: anonymous invite player, rated". The golden was
+// proven to re-serialise byte for byte, and each of the 96 old entries, rewritten by one rule, equals
+// its new render byte for byte (95 unchanged). The rule: the button whose aria-label is "Play a ...
+// quiz" and whose style starts margin-left:6px gains class="hit44" before its aria-label.
 // INTENDED CHANGE, 3 Dec 2026 (round 7, the blocked Daily reminders switch): a switch that cannot
 // be used is drawn off with a lined track and a grey knob, not the live switch at 0.4; the row keeps
 // its line clear of the switch; the blocked lines lose their dash. Four entries were replaced, and
