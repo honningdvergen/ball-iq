@@ -15,33 +15,39 @@ import React, { useLayoutEffect, useRef, useState } from "react";
 
 const SMALL_LH = 1.2;
 // The ways to draw a name, tried in order until one fits: the row's own size on
-// one line; each of `steps` (px) on one line; `small` (px) on up to two lines;
-// last, as that, with a single word too long for the column allowed to break
-// (seen only with Larger Text at 320: "Bournemouth" was cut at its last letter).
+// one line; each of `steps` (px) on one line; `small` (px) on up to two lines.
 const styles = (steps, small) => [
   { fontSize: "", lineHeight: "", whiteSpace: "nowrap", overflowWrap: "" },
   ...steps.map((px) => ({ fontSize: `${px}px`, lineHeight: "", whiteSpace: "nowrap", overflowWrap: "" })),
   { fontSize: `${small}px`, lineHeight: String(SMALL_LH), whiteSpace: "normal", overflowWrap: "" },
-  { fontSize: `${small}px`, lineHeight: String(SMALL_LH), whiteSpace: "normal", overflowWrap: "anywhere" },
 ];
+// Last of all, a single word wider than the column even at `small` (seen only
+// with Larger Text at 320: "Bournemouth") is drawn smaller still, so the word
+// stays whole. Breaking it read "Bournemout / h". Only if that cannot fit either
+// may the word break.
+const shrunk = (px) => ({ fontSize: `${px}px`, lineHeight: String(SMALL_LH), whiteSpace: "normal", overflowWrap: "" });
+const broken = (px) => ({ ...shrunk(px), overflowWrap: "anywhere" });
+const MIN_PX = 8;
 
 export function FitName({ className = "", steps = [], small = 11, children }) {
   const ref = useRef(null);
   const key = steps.join(",");
   const ways = React.useMemo(() => styles(key ? key.split(",").map(Number) : [], small), [key, small]);
-  const [level, setLevel] = useState(0);
+  const [style, setStyle] = useState(ways[0]);
   useLayoutEffect(() => {
     const el = ref.current;
     if (!el) return undefined;
+    const fits = (st) => { Object.assign(el.style, st); return el.scrollWidth <= el.clientWidth + 0.5; };
     const fit = () => {
-      let next = 0;
-      for (; next < ways.length; next++) {
-        Object.assign(el.style, ways[next]);
-        if (el.scrollWidth <= el.clientWidth + 0.5) break;
+      let next = ways.find(fits);
+      if (!next) {
+        // At `small` the widest word overflows by scrollWidth / clientWidth; the
+        // size scales by the same ratio (Larger Text scales both alike).
+        const px = Math.max(MIN_PX, Math.floor((small * el.clientWidth) / el.scrollWidth * 2) / 2);
+        next = fits(shrunk(px)) ? shrunk(px) : broken(px);
       }
-      next = Math.min(next, ways.length - 1);
-      Object.assign(el.style, ways[next]);
-      setLevel(next);
+      Object.assign(el.style, next);
+      setStyle((prev) => (JSON.stringify(prev) === JSON.stringify(next) ? prev : next));
     };
     fit();
     let ro;
@@ -63,6 +69,6 @@ export function FitName({ className = "", steps = [], small = 11, children }) {
       try { fonts?.removeEventListener?.("loadingdone", again); } catch { /* no font API */ }
       if (raf) cancelAnimationFrame(raf);
     };
-  }, [children, ways]);
-  return <span ref={ref} className={`fit-name ${className}`} style={ways[level]}>{children}</span>;
+  }, [children, ways, small]);
+  return <span ref={ref} className={`fit-name ${className}`} style={style}>{children}</span>;
 }
