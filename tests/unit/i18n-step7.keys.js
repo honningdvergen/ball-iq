@@ -709,7 +709,7 @@ export const STEP7_EN = {
   'ts.notEnough': 'Not enough questions available for this mode',
   'ts.noneFound': 'No questions found. Try a different category or difficulty',
   'ts.modeFail': 'The questions did not load. Check your connection.',
-  'ts.packDone': 'You know the {name} pack inside out — a few of these will come round again',
+  'ts.packDone': 'You know the {name} pack inside out. A few of these will come round again',
   'ts.noClubQs': 'No questions yet for this club',
   'ts.clubFail': 'Couldn\'t start club quiz',
   'ts.noCompQs': 'No questions yet for this competition',
