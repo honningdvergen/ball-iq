@@ -153,6 +153,10 @@
 .lg-pg .lg-tb.no-today .lg-lab,.lg-pg .lg-tb.no-today .lg-r{grid-template-columns:28px minmax(0,1fr) 44px;}
 .lg-pg .lg-lab{height:32px;align-items:center;font-size:12px;line-height:15px;font-weight:700;letter-spacing:0.02em;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 .lg-pg .lg-lab span{justify-self:end;white-space:nowrap;}
+/* Round 10 (3 Dec 2026): the header cells hold the screen-reader names. Without a
+   positioned cell WebKit placed those 1px boxes past the right edge, and the page
+   was 394 wide at 393, so it moved sideways. */
+.lg-pg .lg-lab > span{position:relative;}
 .lg-pg .lg-r{position:relative;min-height:44px;align-items:baseline;font-size:13.5px;line-height:17px;}
 .lg-pg .lg-lab + .lg-r:not(.is-me)::before,.lg-pg .lg-r + .lg-r:not(.is-me)::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:rgba(255,255,255,0.07);}
 .lg-pg .lg-r.is-me + .lg-r::before{display:none;}
