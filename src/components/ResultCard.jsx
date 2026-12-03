@@ -10,10 +10,11 @@
 //   top row    the game and its day on the left, balliq.app on the right
 //   the score  about 72px, with the verdict BESIDE it, not under it
 //   the strip  the game's own picture. Daily 7: its seven questions as a
-//              row of filled dots, green for right and red for wrong (the
-//              marks Alex agreed on 24 Nov 2026; until then a white disc and
-//              an empty ring). No ticks or crosses: six crosses on a bad day
-//              is noise.
+//              row of marks, a solid green dot for right and an empty red
+//              ring for wrong (design batch 3, 3 Dec 2026, so the row reads
+//              without colour; from 24 Nov both were filled dots, green and
+//              red, and before that a white disc and an empty ring). No ticks
+//              or crosses: six crosses on a bad day is noise.
 //   one line   the best true thing to say, also on a bad day
 //
 // WHAT THE STRIP SAYS ABOUT EACH QUESTION, in order of preference:
