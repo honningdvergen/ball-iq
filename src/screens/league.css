@@ -127,18 +127,19 @@
 /* The quiet button on the pitch: the app's tinted pill (onlineHub.css), one flat colour so no stripe shows through. */
 .lg-pg .lg-pitch .lg-pills{margin-top:16px;justify-content:center;}
 .lg-pg .lg-qt{display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-height:44px;padding:0 20px;box-sizing:border-box;border:0;border-radius:999px;background:#16491A;color:var(--grn-soft);-webkit-text-fill-color:var(--grn-soft);font-family:inherit;font-size:13.5px;line-height:17px;font-weight:700;text-align:center;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
-/* The table card. Places right-aligned 64 from the screen's edge, names at 76 under the league's name. */
+/* The table card. Places right-aligned 64 from the screen's edge, names at 76 under the league's name.
+   Column labels, the "you" tag and the rules sheet's labels are 12, the house minimum (3 Dec 2026, round 6). */
 .lg-pg .lg-tb{margin-top:24px;display:flex;flex-direction:column;background:var(--s1);border-radius:20px;overflow:hidden;}
 .lg-pg .lg-lab,.lg-pg .lg-r{display:grid;grid-template-columns:28px minmax(0,1fr) 40px 40px;column-gap:12px;padding:0 16px;}
 .lg-pg .lg-tb.no-today .lg-lab,.lg-pg .lg-tb.no-today .lg-r{grid-template-columns:28px minmax(0,1fr) 40px;}
-.lg-pg .lg-lab{height:36px;align-items:center;font-size:11px;line-height:14px;font-weight:700;letter-spacing:0.02em;color:var(--t3);-webkit-text-fill-color:var(--t3);}
+.lg-pg .lg-lab{height:36px;align-items:center;font-size:12px;line-height:15px;font-weight:700;letter-spacing:0.02em;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 .lg-pg .lg-lab span{justify-self:end;white-space:nowrap;}
 .lg-pg .lg-r{position:relative;min-height:44px;align-items:baseline;font-size:13.5px;line-height:17px;}
 .lg-pg .lg-lab + .lg-r:not(.is-me)::before,.lg-pg .lg-r + .lg-r:not(.is-me)::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:rgba(255,255,255,0.07);}
 .lg-pg .lg-r.is-me + .lg-r::before{display:none;}
 .lg-pg .lg-pl{font-weight:600;color:var(--t2);-webkit-text-fill-color:var(--t2);text-align:right;}
 .lg-pg .lg-nm{min-width:0;padding:12px 0;font-size:16px;line-height:20px;font-weight:600;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow-wrap:anywhere;}
-.lg-pg .lg-yo{margin-left:4px;font-size:11px;line-height:14px;font-weight:700;white-space:nowrap;}
+.lg-pg .lg-yo{margin-left:4px;font-size:12px;line-height:15px;font-weight:700;white-space:nowrap;}
 .lg-pg .lg-td{text-align:right;font-weight:500;color:var(--t1);-webkit-text-fill-color:var(--t1);}
 .lg-pg .lg-td.is-z{color:var(--t3);-webkit-text-fill-color:var(--t3);}
 .lg-pg .lg-pt{text-align:right;font-size:16px;line-height:20px;font-weight:700;color:var(--t1);-webkit-text-fill-color:var(--t1);}
@@ -192,7 +193,7 @@
 .lg-pg .lg-st::after,.lg-pg .lg-st-h::before,.lg-pg .lg-sr::before{content:"";position:absolute;left:0;right:0;height:1px;background:rgba(255,255,255,0.07);}
 .lg-pg .lg-st::after{bottom:0;}
 .lg-pg .lg-st-h::before,.lg-pg .lg-sr::before{top:0;}
-.lg-pg .lg-st-h{position:relative;display:flex;justify-content:space-between;align-items:center;height:34px;padding:0 var(--bl);font-size:11px;line-height:14px;font-weight:700;letter-spacing:0.02em;color:var(--t2);-webkit-text-fill-color:var(--t2);}
+.lg-pg .lg-st-h{position:relative;display:flex;justify-content:space-between;align-items:center;height:34px;padding:0 var(--bl);font-size:12px;line-height:15px;font-weight:700;letter-spacing:0.02em;color:var(--t2);-webkit-text-fill-color:var(--t2);}
 .lg-pg .lg-sr{position:relative;display:grid;grid-template-columns:32px minmax(0,1fr) auto;column-gap:12px;row-gap:2px;align-items:center;padding:12px var(--bl);}
 .lg-pg .lg-si{grid-column:1;grid-row:1;width:32px;height:32px;border-radius:10px;box-sizing:border-box;background:rgba(var(--mr),0.14);box-shadow:inset 0 0 0 1px rgba(var(--mr),0.3);color:var(--m);-webkit-text-fill-color:var(--m);display:grid;place-items:center;}
 .lg-pg .lg-sf{font-size:16px;line-height:1;font-weight:800;}
@@ -232,6 +233,6 @@
 .lg-pg .lg-rs-more{display:none;position:absolute;z-index:2;left:50%;bottom:calc(8px + env(safe-area-inset-bottom, 0px));width:44px;height:28px;margin-left:-22px;color:var(--t3);-webkit-text-fill-color:var(--t3);place-items:center;pointer-events:none;}
 .lg-pg .lg-rs-w[data-more] .lg-rs-more{display:grid;}
 /* "On the table": a hairline edge to edge 16 under the second note, the label 12 under it, its first note 8 under. */
-.lg-pg .lg-rs-k{position:relative;margin:16px calc(-1 * var(--bl)) 0;padding:12px var(--bl) 0;font-size:11px;line-height:14px;font-weight:700;letter-spacing:0.02em;color:var(--t2);-webkit-text-fill-color:var(--t2);}
+.lg-pg .lg-rs-k{position:relative;margin:16px calc(-1 * var(--bl)) 0;padding:12px var(--bl) 0;font-size:12px;line-height:15px;font-weight:700;letter-spacing:0.02em;color:var(--t2);-webkit-text-fill-color:var(--t2);}
 .lg-pg .lg-rs-k::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:rgba(255,255,255,0.07);}
 .lg-pg .lg-rs-k + .lg-rn{margin-top:8px;}
