@@ -2,7 +2,7 @@
 // only, and the crop for a turned head (1 Dec 2026).
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'fs';
-import { faceCrop, headCrop, approvedPick, YAW_SHIFT, MIN_ROOM_SIDE, FACE_SHARE } from '../../src/lib/photoCrop.js';
+import { faceCrop, headCrop, approvedPick, YAW_SHIFT, MIN_ROOM_SIDE, FACE_SHARE, HEAD_SHARE, HEAD_MID, HAIR_LIFT, HAIR_MAX, FACE_SHARE_MAX } from '../../src/lib/photoCrop.js';
 import {
   wholeNames, namesWhole, nameCarriedOn, relativeIn, nameIndex, otherPlayerIn,
   subcategorySkip, identityDoubt, sameAsAny, eraOf,
@@ -144,6 +144,42 @@ describe('headCrop: a turned head is centred on the head, not the face box', () 
       expect(c.ok, p.id).toBe(true);
       expect(Math.abs(place(c) - place(p.owner)), p.id).toBeLessThan(0.03);
     }
+  });
+});
+
+describe('headCrop with the head top: the whole head, hair included, sets the crop', () => {
+  // A 600 x 600 px face box in a 3000 x 4000 picture; its top at 1200 px.
+  const img = { w: 3000, h: 4000 }, face = { x: 0.4, y: 0.3, w: 0.2, h: 0.15 };
+  const top = (hair) => (1200 - hair * 600) / 4000;
+  const head = (c, hair) => { const t = 1200 - hair * 600, b = 1800; return { share: (b - t) / c.side, mid: ((t + b) / 2 - c.top) / c.side }; };
+  it('is the old crop, number for number, with no head top', () => {
+    for (const yaw of [0, 20, -30]) for (const headTop of [null, undefined, NaN]) expect(headCrop(face, img, yaw, { headTop })).toEqual(headCrop(face, img, yaw));
+  });
+  it('makes the whole head HEAD_SHARE of the circle, its middle HEAD_MID of the way down', () => {
+    for (const hair of [0.3, 0.4, 0.5]) {
+      const c = headCrop(face, img, 0, { headTop: top(hair) });
+      expect(c.ok).toBe(true);
+      expect(head(c, hair).share).toBeCloseTo(HEAD_SHARE, 2);
+      expect(head(c, hair).mid).toBeCloseTo(HEAD_MID, 2);
+    }
+  });
+  it('counts no less hair than HAIR_LIFT and no more than HAIR_MAX', () => {
+    const bald = headCrop(face, img, 0, { headTop: top(0.05) }), lift = headCrop(face, img, 0, { headTop: top(HAIR_LIFT) });
+    expect(bald).toEqual(lift);
+    const tall = headCrop(face, img, 0, { headTop: top(1.2) }), most = headCrop(face, img, 0, { headTop: top(HAIR_MAX) });
+    expect(tall).toEqual(most);
+  });
+  it('never lets the face fill more than FACE_SHARE_MAX of the circle', () => {
+    const wide = { x: 0.3, y: 0.3, w: 0.3, h: 0.15 };
+    const c = headCrop(wide, img, 0, { headTop: top(HAIR_LIFT) });
+    expect(c.ok).toBe(true);
+    expect(900 / c.side).toBeCloseTo(FACE_SHARE_MAX, 2);
+  });
+  it('still keeps the head inside the picture, or refuses', () => {
+    const c = headCrop({ x: 0.4, y: 0.05, w: 0.2, h: 0.15 }, img, 0, { headTop: 0.01 });
+    if (c.ok) expect(c.top).toBeGreaterThanOrEqual(0);
+    const small = headCrop({ x: 0.3, y: 0.3, w: 0.4, h: 0.3 }, { w: 1000, h: 1000 }, 0, { headTop: 0.1 });
+    if (small.ok) expect(small.side).toBeLessThanOrEqual(1000);
   });
 });
 

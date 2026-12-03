@@ -196,7 +196,7 @@ const pass = photoPass({
   cands: CANDS, descMax: 3000, followContinue: true, thumbWidth: THUMB_W, get: keepThumb,
   // As pass 3: its file-name rule, and its crop that centres a turned head.
   othersNamedRule: (f, player) => !!nameDoubt(f, player),
-  cropFor: (f, img) => headCrop(f, img, f.yaw),
+  cropFor: (f, img) => headCrop(f, img, f.yaw, { headTop: f.headTop }),
 });
 const { get, metaFor } = pass;
 const PLAN = `${OUT}/plan.json`;

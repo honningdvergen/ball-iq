@@ -191,7 +191,7 @@ const pass = photoPass({
   ...politeHooks({ line: (l) => appendFileSync(`${WORK}/requests.log`, l + '\n'), stop }), exits: { blocked: EXIT.blocked, limited: EXIT.limited },
   othersNamedRule: (f, player) => !!nameDoubt(f, player),
   // judge() hands the crop rule a measured face, which carries its yaw.
-  cropFor: (f, img) => headCrop(f, img, f.yaw),
+  cropFor: (f, img) => headCrop(f, img, f.yaw, { headTop: f.headTop }),
 });
 const { get, metaFor, measureBatch, judge } = pass;
 
