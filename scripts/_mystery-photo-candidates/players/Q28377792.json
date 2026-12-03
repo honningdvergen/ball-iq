@@ -1,0 +1,31 @@
+{
+ "id": "Q28377792",
+ "name": "Patrick Cutrone",
+ "era": "playing now",
+ "rank": 3045,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Patrick Cutrone 2021.png"
+ ],
+ "removed": {
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "doubts": [
+  [
+   "Patrick Cutrone 2021.png",
+   "description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:39:03.652Z"
+}
