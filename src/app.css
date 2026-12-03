@@ -318,7 +318,7 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
 /* ── The Profile's wrappers (base = phone). They are display:contents (no box, the phone's flow),
    and the page's heading shows from 1024 up only. The wide window is the phone's page in two
    columns (round 8; the Profile block from 1024 up, further down, says how). */
-.profile-col-main,.profile-col-below,.profile-mobile-identity{display:contents;}
+.profile-col-main,.profile-mobile-identity{display:contents;}
 .pd-hdr{display:none;}
 /* ── desktop-web-refresh: Daily two-column structure (base = mobile) ──
    Same pattern as Home/Profile. The existing mobile markup lives inside
@@ -3308,9 +3308,9 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
    a second badge grid); that went. What is here:
    - One reading width. The page stops at 960, left under its heading as
      Settings is: a bigger window gets room beside the page, not a wider card.
-   - A signed-in player's two columns are markup (ProfileScreen.jsx,
-     signedPhone, `wide`; signedProfile.css), one block across the grid here.
-     A not-signed-in player's are drawn here from the phone's markup: the card
+   - A player's two columns are markup once there is a kit (ProfileScreen.jsx,
+     signedPhone and guestKit, `wide`; signedProfile.css), one block across the
+     grid here. A first-timer's are drawn here from the phone's markup: the card
      on the left, and everything after it, whatever the phone puts there, in
      the right column, one row each. The card spans those rows and a last 1fr
      row, so when it is the taller one its extra height goes to that last row
@@ -3326,8 +3326,7 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
   .pd-hdr { display: block; grid-column: 1 / -1; grid-row: 1; margin: 0 0 20px; font-size: 24px; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: var(--t1); }
   .profile-screen .profile-mobile-identity > .sp { grid-column: 1 / -1; grid-row: 2 / -1; min-width: 0; }
   .profile-screen .profile-mobile-identity > :first-child:not(.sp) { grid-column: 1; grid-row: 2 / -1; min-width: 0; }
-  .profile-screen .profile-mobile-identity > :not(:first-child),
-  .profile-screen .profile-col-below > * { grid-column: 2; min-width: 0; }
+  .profile-screen .profile-mobile-identity > :not(:first-child) { grid-column: 2; min-width: 0; }
 
   .screen:has(> .journey-section) { display: grid; grid-template-columns: 1.15fr 0.85fr; grid-template-rows: auto auto auto auto 1fr; column-gap: 24px; max-width: 960px; align-items: start; }
   .screen:has(> .journey-section) > * { grid-column: 1; }
@@ -3549,7 +3548,7 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
      merged card + scouting, no desktop header / rating card / league grid /
      right column). */
   .profile-screen { display: block !important; max-width: none !important; }
-  .profile-col-main, .profile-col-below, .profile-mobile-identity { display: contents !important; }
+  .profile-col-main, .profile-mobile-identity { display: contents !important; }
   .pd-hdr { display: none !important; }
   .screen:has(> .journey-section) { display: block !important; max-width: none !important; }
   /* desktop-web-refresh: installed PWA on >=1024 desktop hardware matches the
