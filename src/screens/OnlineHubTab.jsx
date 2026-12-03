@@ -337,7 +337,7 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, displ
             same there"); it said "Local pass & play" with a grey gamepad. */}
         <div className="todays-seven-secondary mp-row is-pass" role="group" aria-label={t("home.pass.title")}
           style={{ "--mode-rgb": "168,120,240", "--mode": "#B994F5" }}>
-          <button type="button" className="mp-row-open" onClick={() => startMode("local")} aria-label={t("oh.localOpen")}>
+          <button type="button" className="mp-row-open" onClick={() => startMode("local")}>
             <span className="t7s-icon" aria-hidden="true"><ArrowLeftRight size={22} strokeWidth={2} /></span>
             <span className="t7s-body">
               <span className="t7s-title"><span className="t7s-name">{t("home.pass.title")}</span></span>

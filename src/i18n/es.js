@@ -1477,7 +1477,6 @@ export default {
   'oh.viewProfile': 'Ver el perfil de {name}',
   'oh.challengeBtn': 'Retar',
   'oh.localAria': 'Multijugador local en un móvil',
-  'oh.localOpen': 'Jugar en local con un solo móvil',
   'oh.local': 'Multijugador local',
   'oh.localSub': 'Mismo sofá · hasta 6 jugadores',
   'oh.more': 'Más formas de jugar',

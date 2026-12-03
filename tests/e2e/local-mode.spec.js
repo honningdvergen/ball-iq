@@ -37,9 +37,10 @@ async function enterLocalSetup(page) {
   await page.goto('/play?tab=online');
   await page.waitForLoadState('networkidle');
   await page.waitForTimeout(500);
-  // By the row's own spoken name, which did not change when the row was renamed
-  // "Pass and play" on 27 Nov 2026 (the old text selector broke on that day).
-  await page.getByRole('button', { name: 'Play locally on one phone' }).first().click();
+  // By the row's spoken name, which is its own words since 3 Dec 2026: it was
+  // "Play locally on one phone", which the visible "Pass and play" did not
+  // match (WCAG 2.5.3).
+  await page.getByRole('button', { name: /^Pass and play\b/ }).first().click();
   await page.waitForTimeout(500);
 }
 

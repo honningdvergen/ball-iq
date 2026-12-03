@@ -1489,7 +1489,6 @@ export default registerEnglish({
   'oh.viewProfile': 'View {name}\'s profile',
   'oh.challengeBtn': 'Challenge',
   'oh.localAria': 'Local pass and play',
-  'oh.localOpen': 'Play locally on one phone',
   'oh.local': 'Local pass & play',
   'oh.localSub': 'Same couch · up to 6 players',
   'oh.more': 'More ways to play',
