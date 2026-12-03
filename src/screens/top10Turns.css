@@ -104,10 +104,13 @@
 
 /* ── The ten, in one column ────────────────────────────────────────────── */
 .tt-list { margin-top: 2px; }
-.tt-r { display: flex; align-items: center; gap: 12px; height: var(--tt-row); padding: 0 14px; transition: background-color .7s ease; }
+.tt-r { display: flex; align-items: center; gap: 12px; min-height: var(--tt-row); padding: 10px 14px; transition: background-color .7s ease; }
 .tt-r + .tt-r { box-shadow: inset 0 1px 0 rgba(255,255,255,.07); }
 .tt-r u { flex: none; width: 26px; height: 26px; border-radius: 8px; background: #1E222C; color: #9BA0B8; display: grid; place-items: center; font: 700 13.5px/1 var(--font); text-decoration: none; font-variant-numeric: tabular-nums; transition: background-color .3s, color .3s; }
-.tt-r b { flex: 1; min-width: 0; font: 600 16px/1 var(--font); color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: opacity .13s; }
+/* A long name wraps onto a second line and the row grows, never "..." (round 6,
+   3 Dec 2026: at 320 three names on the end table lost their ends). A
+   one-line row stays 46 tall. */
+.tt-r b { flex: 1; min-width: 0; font: 600 16px/1.25 var(--font); color: #fff; overflow-wrap: break-word; text-wrap: pretty; transition: opacity .13s; }
 .tt-r b.q { font-weight: 500; color: #7E828C; }
 .tt-r i { flex: none; font: 500 13.5px/1 var(--font); font-style: normal; color: #7E828C; font-variant-numeric: tabular-nums; }
 .tt-tail { flex: none; display: flex; margin-right: -2px; }
