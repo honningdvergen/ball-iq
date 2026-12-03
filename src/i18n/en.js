@@ -2349,7 +2349,7 @@ export default registerEnglish({
   'race.another': 'Play another',
   'race.rules': 'Take turns, one guess each: every guess is ranked, and its four tiles compare it with the secret player. The first to name the player wins. No hints.',
   'race.said': '{who}: {name}, rank {r}.',
-  'race.loadFail': 'Couldn\'t load the players.',
+  'race.loadFail': 'Couldn’t load the players.',
   // Top 10 played alone, the play screen redrawn (28 Nov 2026, top10-solo-4): the (i) and its
   // sheet, the count over the field, and the two quiet pills (they replace top10.hint and
   // top10.giveUp on this screen; top10.giveUpArmed is unchanged).
