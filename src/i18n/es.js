@@ -965,8 +965,6 @@ export default {
 
   // ── i18n step 5 ──
   'hs.header': 'Crono',
-  'hs.pts': 'pts',
-  'hs.skip': 'toca para saltar →',
   'ib.label': 'Instalar Ball IQ',
   'ib.title': 'Que no se te pase ni un día',
   'ib.native': 'Instálala y te avisamos cada día cuando salgan los retos nuevos.',
@@ -2462,4 +2460,7 @@ export default {
   'au.existsB': '{email} ya está registrado. Inicia sesión con tu contraseña.',
   'au.existsBack': 'Usar otro correo',
   'au.err.email': 'Esa dirección de correo no parece correcta. Revísala y vuelve a probar.',
+  // Los puntos de Crono, «1 pt» y «2 pts» (3 Dec 2026). Not yet read by a native reviewer.
+  'hs.pts_one': 'pt',
+  'hs.pts_other': 'pts',
 };

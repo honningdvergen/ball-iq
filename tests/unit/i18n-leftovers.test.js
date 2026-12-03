@@ -152,10 +152,11 @@ describe('a Spanish player shares in Spanish', () => {
 describe('the in-game chrome and the banners print through t()', () => {
   const APP = read('src/App.jsx');
   const body = (fn) => APP.slice(APP.indexOf(fn), APP.indexOf('\n}\n', APP.indexOf(fn)));
-  it('Hot Streak: the header and "pts" (and the hold\'s words) are keys now', () => {
+  // 3 Dec 2026: the hold's words (hs.skip, quiz.why) left Hot Streak's play with the Why box (design batch 3).
+  it('Hot Streak: the header and "pts" are keys now', () => {
     const hs = body('function HotStreakEngine(');
     for (const lit of ['⚡🔥 Hot Streak', '>pts<', 'tap to skip', '"30 seconds left"', 'aria-label="Go back"', '> Why?<']) expect(hs, lit).not.toContain(lit);
-    for (const k of ['hs.header', 'hs.pts', 'hs.skip', 'quiz.why', 'quiz.secsLeft', 'game.goBack', 'game.howTo']) expect(hs, k).toContain(`t("${k}"`);
+    for (const k of ['hs.header', 'hs.pts', 'quiz.secsLeft', 'game.goBack', 'game.howTo']) expect(hs, k).toContain(`t("${k}"`);
   });
   it('True or False: label, buttons and verdict', () => {
     const tf = body('function TrueFalseEngine(');

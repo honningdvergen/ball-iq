@@ -1079,8 +1079,6 @@ export default registerEnglish({
   // ── i18n step 5 (pinned in tests/unit/i18n-leftovers.keys.js) ──
   // Hot Streak's and True or False's in-game chrome (App.jsx's two engines).
   'hs.header': 'Hot Streak',
-  'hs.pts': 'pts',
-  'hs.skip': 'tap to skip →',
   // The install banner and the Footle store badge's caption (App.jsx).
   'ib.label': 'Install Ball IQ',
   'ib.title': 'Never miss a day',
@@ -2592,4 +2590,8 @@ export default registerEnglish({
   'au.existsB': '{email} is already signed up. Log in with your password.',
   'au.existsBack': 'Use a different email',
   'au.err.email': 'That email address doesn’t look right. Check it and try again.',
+  // Hot Streak's score as "1 pt" and "2 pts" (3 Dec 2026, design batch 3; Alex: "Yes, build them"). Replaced hs.pts;
+  // hs.skip ("tap to skip") went with the Why box, which left play.
+  'hs.pts_one': 'pt',
+  'hs.pts_other': 'pts',
 });

@@ -28,6 +28,7 @@ import { useModalA11y, closeTopModal, anyModalOpen } from './useModalA11y.js';
 import VersionBanner from './VersionBanner.jsx';
 import { useInstallPrompt, useInstallBanner } from './installPrompt.js';
 import { FOOTLE_SHORT } from './lib/modeCopy.js';
+import { noBreakScores } from './lib/noBreakScore.js';
 import { APP_NAME, LEVELS, getLevelInfo, computeBadges, getXPForResult } from './lib/scoring.js';
 import { levelName } from './i18n/names.js';
 import { dateToYMD, keyForDate, dayIndexForDate, msToNextLocalMidnight, formatCountdown } from './lib/date.js';
@@ -1148,7 +1149,17 @@ function SETTINGS_DEFAULTS() {
 }
 
 // ─── HOT STREAK ENGINE ────────────────────────────────────────────────────────
+// ON THE QUIZ'S TILES (3 Dec 2026, design batch 3; Alex: "Yes, build them").
+// The answers are the Quiz phone's filled tiles with a key well, and they flow
+// under the card; the reveal is the Quiz's (the right answer filled green with a
+// tick, a wrong tap ringed red with a cross, the rest in grey at full strength).
+// The category is a quiet line inside the card, the score is white, the clock's
+// bar is grey until the last twenty seconds. The "Why?" box and "tap to skip"
+// left play (Alex's choice): every miss and its explanation is listed on the
+// finish (HotStreakResults, the Quiz's WrongAnswersReview), so the run is only
+// answers.
 const HOT_STREAK_MISS_S = 3;
+const HS_LETTERS = ['A', 'B', 'C', 'D'];
 function HotStreakEngine({ questions, onComplete, onBack, onHowToPlay, rulesOpen }) {
   const t = useT();
   const [idx, setIdx] = useState(0);
@@ -1190,22 +1201,13 @@ function HotStreakEngine({ questions, onComplete, onBack, onHowToPlay, rulesOpen
   /**
    * ⚠️ THE SPRINT SPENT ~45% OF ITS CLOCK ON A WALL YOU COULD NOT SKIP.
    *
-   * Scouting report #4 measured the wrong-answer reveal at 1,825ms and 1,820ms
-   * with the 60s clock running straight through it (39 → 38 → 37), and
-   * confirmed card tap, body click, Enter and Space ALL failed to advance. In
-   * the one mode whose entire identity is speed, a player spent about as long
-   * watching as playing — and Hot Streak has the worst repeat rate of any core
-   * mode (1.75 plays/user against Survival's 6.6).
-   *
-   * The hold itself is right: it exists so a miss teaches you something, and
-   * the explanation is the app's whole differentiator. What was wrong is that
-   * it was COMPULSORY. Now it is a maximum, not a minimum — anyone who has read
-   * it, or does not want to, taps or presses a key and moves on.
+   * Scouting report #4 measured the wrong-answer reveal at 1,825ms with the 60s
+   * clock running straight through it, and no tap or key advanced it. The hold
+   * is a maximum, not a minimum: a tap or a key moves on at once.
    *
    * ⚠️ Deliberately NOT shortened, and deliberately NOT pausing the clock.
-   * Shortening takes the explanation away from the player who wanted it;
-   * pausing the clock inflates every score and makes existing personal bests
-   * incomparable. Skipping costs neither.
+   * Pausing the clock inflates every score and makes existing personal bests
+   * incomparable. The explanation it once held is on the finish now.
    */
   const advance = useCallback(() => {
     clearTimeout(advanceTimeoutRef.current);
@@ -1229,8 +1231,9 @@ function HotStreakEngine({ questions, onComplete, onBack, onHowToPlay, rulesOpen
       clearInterval(timerRef.current); setTimeLeft(0); setDone(true);
     } else setTimeLeft(t => Math.max(0, t - HOT_STREAK_MISS_S));
     setPicked({ choice: i, correct });
-    // Give the player time to read the hint on a wrong answer; otherwise advance
-    // quickly. Both are now a CEILING — see advance().
+    // Today's timing: a right answer moves on after 400ms; a miss on a question
+    // that has an explanation holds the reveal for up to 1.8s. Both are a
+    // CEILING — see advance().
     const delay = !correct && q.hint ? 1800 : 400;
     advanceTimeoutRef.current = setTimeout(advance, delay);
   };
@@ -1258,86 +1261,95 @@ function HotStreakEngine({ questions, onComplete, onBack, onHowToPlay, rulesOpen
   };
 
   const pct = (timeLeft / 60) * 100;
-  const barColor = timeLeft > 20 ? 'var(--accent)' : timeLeft > 10 ? 'var(--gold)' : 'var(--red)';
+  const barColor = timeLeft > 20 ? '#C9CCD6' : timeLeft > 10 ? 'var(--gold)' : 'var(--red)';
   // What the player reads (i18n/questionText.js); scoring above keeps `q`.
   const qv = useLiveQuestion(q);
 
+  // THE FIT RULE. Measured with the page at the top, after the tiles have laid
+  // out: if the last answer ends within 16px of the bottom (the safe area
+  // counted), the question steps down from 20 to 17 (never under the answers'
+  // 17). If it still does not fit (about 1 in 100 questions, small phones only)
+  // the page scrolls as normal and the clock row and the Hot Streak row stay
+  // pinned at the top, so the time never leaves the screen. Run again on every
+  // new question, on resize and once the font has loaded; never on a reveal.
+  const wrapRef = useRef(null);
+  const fitKey = `${idx}|${qv.q}`;
+  const [fit, setFit] = useState({ key: "", step: 0, n: 0 });
+  const step = fit.key === fitKey ? fit.step : 0;
+  useLayoutEffect(() => {
+    const wrap = wrapRef.current;
+    const tiles = wrap ? wrap.querySelectorAll(".hs-o") : [];
+    const last = tiles[tiles.length - 1];
+    if (!last) return;
+    const safe = wrap.querySelector(".hs-sab")?.getBoundingClientRect().height || 0;
+    const fits = last.getBoundingClientRect().bottom + window.scrollY <= window.innerHeight - safe - 16;
+    if (!fits && step < 2) setFit({ key: fitKey, step: step + 1, n: fit.n });
+    else if (fit.key !== fitKey) setFit({ key: fitKey, step, n: fit.n });
+  }, [fitKey, step, fit.n]);
+  useEffect(() => {
+    const refit = () => setFit((f) => ({ key: "", step: 0, n: f.n + 1 }));
+    window.addEventListener("resize", refit);
+    try { document.fonts?.ready?.then(refit); } catch {}
+    return () => window.removeEventListener("resize", refit);
+  }, []);
+  // A new question starts at the top (only a pinned, scrolled page is not there).
+  useLayoutEffect(() => {
+    if (idx > 0 && window.scrollY > 0) window.scrollTo({ top: 0, behavior: "instant" });
+  }, [idx]);
+
   return (
-    <div className="quiz-wrap" onClick={onHoldTap}>
+    <div ref={wrapRef} className={`quiz-wrap hs${step > 0 ? " is-long" : ""}${step > 1 ? " is-stick" : ""}`} onClick={onHoldTap}>
       {/* SR countdown at thresholds only — same pattern as QuizEngine.
           Hot Streak runs a 60s clock, so add a 30s waypoint. */}
       <div className="sr-only" role="timer" aria-live="assertive" aria-atomic="true">
         {timeLeft === 30 || timeLeft === 10 || timeLeft === 5 ? t("quiz.secsLeft", { n: timeLeft }) : timeLeft === 0 ? t("quiz.timesUp") : ""}
       </div>
-      <div className="q-top">
-        <button className="back-btn" onClick={() => { clearInterval(timerRef.current); onBack(); }} aria-label={t("game.goBack")}><BackArrow /></button>
-        <div className="prog-wrap"><div className="prog-bar" style={{width:`${pct}%`, background:barColor, transition:'width 1s linear'}} /></div>
-        {picked && !picked.correct && <span className="hs-miss" aria-hidden="true">&minus;{HOT_STREAK_MISS_S}s</span>}
-        <span className="q-ctr" style={{color: timeLeft <= 10 ? 'var(--red)' : 'var(--t2)', fontWeight: timeLeft <= 10 ? 800 : 500}}>{timeLeft}s</span>
-        {onHowToPlay && <button className="icon-btn" onClick={onHowToPlay} aria-label={t("game.howTo")} title={t("game.howTo")}>?</button>}
+      <div className="hs-head">
+        <div className="q-top">
+          <button className="back-btn" onClick={() => { clearInterval(timerRef.current); onBack(); }} aria-label={t("game.goBack")}><BackArrow /></button>
+          <div className="prog-wrap"><div className="prog-bar" style={{width:`${pct}%`, background:barColor, transition:'width 1s linear'}} /></div>
+          {picked && !picked.correct && <span className="hs-miss" aria-hidden="true">&minus;{HOT_STREAK_MISS_S}s</span>}
+          <span className="q-ctr" style={{color: timeLeft <= 10 ? 'var(--red)' : 'var(--t2)', fontWeight: timeLeft <= 10 ? 800 : 500}}>{timeLeft}s</span>
+          {onHowToPlay && <button className="icon-btn" onClick={onHowToPlay} aria-label={t("game.howTo")} title={t("game.howTo")}>?</button>}
+        </div>
+        <div className="hs-row">
+          {/* The mode's own icon (the Flame Home shows for Hot Streak), not the
+              two emoji that stood here: "looks really bad and not in our design"
+              (Alex, 23 Nov 2026). */}
+          <span className="hs-mode"><Flame size={14} strokeWidth={2.25} aria-hidden="true" />{t("hs.header")}</span>
+          {/* "1 pt", "2 pts". The space rides in the small type: about the 4px drawn. */}
+          <span className="hs-score">{score}<span>{" "}{t("hs.pts", { count: score })}</span></span>
+        </div>
       </div>
-      <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',marginBottom:12}}>
-        {/* The mode's own icon (the Flame Home shows for Hot Streak), not the
-            two emoji that stood here: "looks really bad and not in our design"
-            (Alex, 23 Nov 2026). */}
-        <div style={{display:'flex',alignItems:'center',gap:6,fontSize:12,fontWeight:600,color:'var(--t2)',fontFamily:"'Inter',sans-serif",letterSpacing:1}}><Flame size={14} strokeWidth={2.25} aria-hidden="true" style={{color:'var(--gold)',flex:'none'}} />{t("hs.header")}</div>
-        <div style={{fontFamily:"var(--font)",fontVariantNumeric:"tabular-nums",fontSize:22,fontWeight:700,color:'var(--accent)'}}>{score} <span style={{fontFamily:"'Inter',sans-serif",fontSize:13,color:'var(--t3)',fontWeight:500}}>{t("hs.pts")}</span></div>
+      <div className="hs-card">
+        <div className="hs-cat">{chipLabel(t, q.cat)}</div>
+        {/* noBreakScores: display only (keeps "2025-26" and "6-1" whole); q.q is untouched. */}
+        <div className="hs-q">{noBreakScores(qv.q)}</div>
       </div>
-      <div className="q-card">
-        <div className="q-tag">{chipLabel(t, q.cat)}</div>
-        <div className="q-text">{qv.q}</div>
-      </div>
-      <div className="opts">
+      <div className="hs-os">
         {qv.o.map((opt, i) => {
-          let cls = 'opt';
-          if (picked) {
-            if (i === picked.choice) cls += picked.correct ? ' correct' : ' wrong';
-            else if (!picked.correct && i === q.a) cls += ' correct';
-          }
-          // ⚠️ COLOUR WAS THE ONLY SIGNAL HERE. Every other mode swaps the
-          // letter badge for a tick or a cross after answering — QuizEngine
-          // does it in one line, True/False does it, local multiplayer does it.
-          // Hot Streak kept showing A/B/C/D and said right-vs-wrong purely by a
-          // green or red tint, which simulates to a contrast ratio of 1.06
-          // between the two states for a deuteranope: indistinguishable.
-          // Settings has a "Colour-blind tiles" toggle, so an audit asking "is
-          // there a colour-blind mode?" ticks the box — it recolours Footle and
-          // nothing else. Two characters of information fixes this for every
-          // colour-blind player AND every screen-reader user at once, since the
-          // glyph is real text in the accessibility tree where a tint is not.
-          const mark = picked
-            ? (i === q.a ? '✓' : i === picked.choice ? '✗' : ['A','B','C','D'][i])
-            : ['A','B','C','D'][i];
+          const isRight = !!picked && i === q.a;
+          const isMiss = !!picked && !picked.correct && i === picked.choice;
+          const cls = !picked ? "hs-o" : isRight ? "hs-o is-ok" : isMiss ? "hs-o is-no" : "hs-o is-dim";
+          // ⚠️ COLOUR IS NEVER THE ONLY SIGNAL. After a tap the right answer's
+          // well holds a tick and a wrong tap's a cross (lucide, as the Quiz
+          // draws them), and each says so in words to a screen reader: a green
+          // or red tint alone simulates to a contrast ratio of 1.06 between the
+          // two states for a deuteranope.
+          const mark = isRight
+            ? <><Check size={18} strokeWidth={3} aria-hidden="true" /><span className="sr-only">{t("quiz.rightWord")}</span></>
+            : isMiss
+              ? <><X size={16} strokeWidth={3} aria-hidden="true" /><span className="sr-only">{t("quiz.wrongWord")}</span></>
+              : HS_LETTERS[i];
           return (
             <button key={`${idx}-${i}`} className={cls} onClick={() => answer(i)} disabled={!!picked}>
-              <span className="opt-l">{mark}</span>{opt}
+              <span className="hs-w">{mark}</span><span className="hs-ot">{noBreakScores(opt)}</span>
             </button>
           );
         })}
       </div>
-      {picked && !picked.correct && qv.hint && (
-        <div style={{
-          marginTop:10,
-          padding:"10px 14px",
-          background:"var(--s1)",
-          border:"1px solid var(--border)",
-          borderRadius:10,
-          fontSize:13,
-          lineHeight:1.5,
-          color:"var(--t2)",
-          animation:"fadeIn 0.3s ease-out"
-        }}>
-          <div style={{display:"flex",justifyContent:"space-between",alignItems:"baseline",gap:10,marginBottom:4}}>
-            <div style={{fontSize:12,fontWeight:700,color:"var(--t3)",letterSpacing:0.2,fontFamily:"'Inter',sans-serif",display:"flex",alignItems:"center",gap:4}}><Lightbulb size={12} strokeWidth={2.5} aria-hidden="true" /> {t("quiz.why")}</div>
-            {/* ⚠️ A skip nobody can see is not a skip. The hold is capped at
-                1.8s, but a player racing a 60-second clock has no way to know
-                a tap will work unless we say so. Muted on purpose — this is
-                permission, not an instruction. */}
-            <div style={{fontSize:12,fontWeight:600,color:"var(--t3)",fontFamily:"'Inter',sans-serif",whiteSpace:"nowrap"}}>{t("hs.skip")}</div>
-          </div>
-          <div>{qv.hint}</div>
-        </div>
-      )}
+      {/* The bottom safe area, measured by the fit rule above. */}
+      <span className="hs-sab" aria-hidden="true" />
     </div>
   );
 }

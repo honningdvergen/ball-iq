@@ -33,8 +33,10 @@ describe('no dotted zero where a player reads a number', () => {
 
   it('scores and timers drawn inline use the app font with tabular figures', () => {
     const app = read('src/App.jsx');
-    const hs = app.slice(app.indexOf('function HotStreakEngine('), app.indexOf('function HotStreakEngine(') + 9000);
-    expect(hs).toContain('fontFamily:"var(--font)",fontVariantNumeric:"tabular-nums",fontSize:22');
+    // Hot Streak's score moved into app.css on 3 Dec 2026 (design batch 3): 20px, the app font, tabular figures.
+    const hs = app.slice(app.indexOf('function HotStreakEngine('), app.indexOf('function HotStreakEngine(') + 20000);
+    expect(hs).toContain('<span className="hs-score">{score}');
+    expect(strip(read('src/app.css'))).toContain('.hs-score{font:700 20px/24px var(--font);font-variant-numeric:tabular-nums;');
     expect(read('src/screens/OnlineMultiplayer.jsx')).toContain('const MONO = "var(--font)";');
     for (const f of ['src/screens/DailyScreen.jsx', 'src/screens/LocalPlay.jsx']) expect(read(f), f).not.toMatch(/fontFamily:\s*["`'][^\n]{0,4}JetBrains Mono/);
     expect(strip(read('src/games/footle.css'))).toMatch(/\.wd-countdown-time\{font-family:var\(--font\);font-variant-numeric:tabular-nums/);

@@ -4,8 +4,6 @@
 // purpose.
 export const STEP5_EN = {
   'hs.header': "Hot Streak",
-  'hs.pts': "pts",
-  'hs.skip': "tap to skip →",
   'ib.label': "Install Ball IQ",
   'ib.title': "Never miss a day",
   'ib.native': "Install for a daily reminder when new puzzles drop.",

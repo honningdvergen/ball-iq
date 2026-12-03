@@ -55,7 +55,8 @@ describe.each(['HotStreakEngine', 'TrueFalseEngine'])('%s reveal can be skipped'
     // during the hold, and advancing on those would eat the tap meant to leave.
     expect(/e\.target\.closest\("button"\)/.test(SRC),
       'a tap on a real control must not be swallowed as a skip').toBe(true);
-    expect(/className="quiz-wrap" onClick=\{onHoldTap\}/.test(SRC),
+    // Hot Streak's wrap carries its own classes since 3 Dec 2026 ("quiz-wrap hs" and the fit rule's).
+    expect(/className=(?:"quiz-wrap"|\{`quiz-wrap[^`]*`\}) onClick=\{onHoldTap\}/.test(SRC),
       'the handler has to actually be wired to the wrap').toBe(true);
   });
 
@@ -77,12 +78,16 @@ describe.each(['HotStreakEngine', 'TrueFalseEngine'])('%s reveal can be skipped'
   });
 });
 
-describe('the skip is discoverable', () => {
-  it('Hot Streak tells the player the hold can be skipped', () => {
-    // A skip nobody can see is not a skip — especially while a clock runs.
-    // The words are hs.skip since i18n step 5 (en.js and en.home.js).
-    expect(engine('HotStreakEngine').includes('t("hs.skip")')).toBe(true);
+// INTENDED CHANGE, 3 Dec 2026 (design batch 3; Alex: "Yes, build them"). The "Why?" box and its "tap to
+// skip" left Hot Streak's play by Alex's choice: the explanations are listed on the finish now. With nothing
+// to read during the hold there is nothing to tell, so the words went with the box. The hold is still a
+// ceiling, and a tap or Enter still ends it (the tests above).
+describe('Hot Streak shows nothing to read during the hold', () => {
+  it('no Why box and no "tap to skip" in play', () => {
+    const SRC = engine('HotStreakEngine');
+    expect(SRC.includes('t("hs.skip")')).toBe(false);
+    expect(SRC.includes('t("quiz.why")')).toBe(false);
     const en = readFileSync(fileURLToPath(new URL('../../src/i18n/en.home.js', import.meta.url)), 'utf8');
-    expect(en).toContain("'hs.skip': 'tap to skip →',");
+    expect(en).not.toContain("'hs.skip'");
   });
 });

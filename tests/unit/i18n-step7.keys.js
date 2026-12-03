@@ -1259,4 +1259,8 @@ export const STEP7_EN = {
   'au.existsB': '{email} is already signed up. Log in with your password.',
   'au.existsBack': 'Use a different email',
   'au.err.email': 'That email address doesn’t look right. Check it and try again.',
+  // 3 Dec 2026, Hot Streak on the Quiz's tiles (design batch 3; Alex: "Yes, build them"): the score's unit by
+  // count, new words that replace hs.pts ("pts" for every count). hs.skip went with the Why box.
+  'hs.pts_one': 'pt',
+  'hs.pts_other': 'pts',
 };

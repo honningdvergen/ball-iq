@@ -91,11 +91,13 @@ describe('structural accessibility', () => {
     // indistinguishable. Settings has a "Colour-blind tiles" toggle that
     // recolours Footle and nothing else, so any audit asking "is there a
     // colour-blind mode?" ticked the box while this mode stayed unreadable.
+    // Since 3 Dec 2026 (design batch 3) the tick and the cross are lucide's, drawn in the key well as the
+    // Quiz draws them, and each carries its word for a screen reader (the icons are aria-hidden).
     const start = appSrc.indexOf('function HotStreakEngine');
     expect(start, 'HotStreakEngine not found').toBeGreaterThan(-1);
-    const body = appSrc.slice(start, start + 9000);
+    const body = appSrc.slice(start, appSrc.indexOf('\nfunction ', start + 10));
     expect(body, 'Hot Streak options carry no tick/cross after answering')
-      .toMatch(/['"]✓['"]/);
-    expect(body).toMatch(/['"]✗['"]/);
+      .toMatch(/<Check size=\{18\}[^>]*\/><span className="sr-only">\{t\("quiz\.rightWord"\)\}<\/span>/);
+    expect(body).toMatch(/<X size=\{16\}[^>]*\/><span className="sr-only">\{t\("quiz\.wrongWord"\)\}<\/span>/);
   });
 });
