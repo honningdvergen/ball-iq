@@ -1546,5 +1546,26 @@
   },
   "added": 0,
   "at": "2026-12-03T10:26:35.180Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 249,
+  "removed": {
+   "already in his lists": 205,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 24,
+   "a scene, by its text": 3,
+   "its text names another player": 3,
+   "under 400 px, or very wide": 1,
+   "description: another player's last name": 9,
+   "face: low face confidence": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:42:10.148Z",
+  "sharpFloor": 600
  }
 }
