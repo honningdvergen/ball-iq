@@ -293,3 +293,12 @@ describe('the "+1" is placed after the reveal scroll (3 Dec 2026)', () => {
     expect(qe).toContain('}, [gotIt, idx, wide, panelUp]);');
   });
 });
+
+describe('a "+1" that does not fly sits inside its tile (3 Dec 2026)', () => {
+  it('is drawn in the right tile, absolutely placed, so any later scroll carries it', () => {
+    const qe = read('screens/QuizEngine.jsx'), css = read('screens/quizQuestion.css');
+    expect(qe.match(/\{fly\?\.stay && gotIt && isCorrect && <span key=\{`fly-\$\{idx\}`\} className="qq-fly is-stay"/g)).toHaveLength(2);
+    expect(qe).toContain('{fly && gotIt && !fly.stay && <span key={`fly-${idx}`} className="qq-fly"');
+    expect(css).toContain('.quiz-wrap.qq .qq-o .qq-fly.is-stay{position:absolute;left:auto;top:50%;right:16px;margin-top:-14px;}');
+  });
+});

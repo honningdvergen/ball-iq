@@ -1435,6 +1435,8 @@ const CTA_INSET = (() => {
                 onPointerLeave={e => { e.currentTarget.style.transform = ""; }}>
                 <span className="qq-w">{isAnswered && isCorrect ? <Check size={18} strokeWidth={3} aria-hidden="true" /> : isAnswered && isChosen ? <X size={16} strokeWidth={3} aria-hidden="true" /> : null}</span>
                 <span className="qq-ot">{t(val ? "quiz.trueWord" : "quiz.falseWord")}</span>
+                {/* A "+1" that does not fly sits inside its own tile, so a later scroll carries it along. */}
+                {fly?.stay && gotIt && isCorrect && <span key={`fly-${idx}`} className="qq-fly is-stay" aria-hidden="true" onAnimationEnd={() => setFly(null)}>{PLUS_ONE}</span>}
               </button>
             );
           })}
@@ -1464,6 +1466,8 @@ const CTA_INSET = (() => {
               >
                 <span className="qq-w">{answered && isCorrect ? <Check size={18} strokeWidth={3} aria-hidden="true" /> : answered && isChosen ? <X size={16} strokeWidth={3} aria-hidden="true" /> : LETTERS[i]}</span>
                 <span className="qq-ot">{noBreakScores(opt)}</span>
+                {/* A "+1" that does not fly sits inside its own tile, so a later scroll carries it along. */}
+                {fly?.stay && gotIt && isCorrect && <span key={`fly-${idx}`} className="qq-fly is-stay" aria-hidden="true" onAnimationEnd={() => setFly(null)}>{PLUS_ONE}</span>}
               </button>
             );
           })}
@@ -1482,7 +1486,7 @@ const CTA_INSET = (() => {
 
       {/* The "+1" of a right answer, on its way from your tile to your step. Decoration: the
           verdict below says it in words. */}
-      {fly && gotIt && <span key={`fly-${idx}`} className={`qq-fly${fly.stay ? " is-stay" : ""}`} aria-hidden="true" style={fly.style} onAnimationEnd={() => setFly(null)}>{PLUS_ONE}</span>}
+      {fly && gotIt && !fly.stay && <span key={`fly-${idx}`} className="qq-fly" aria-hidden="true" style={fly.style} onAnimationEnd={() => setFly(null)}>{PLUS_ONE}</span>}
 
       {/* The verdict panel, pinned to the bottom: the icon and the word (seen now on every
           answer, and still a status for a screen reader), a typed miss's answer, the question's
