@@ -1,0 +1,121 @@
+{
+ "id": "Q123289726",
+ "name": "Franco Mastantuono",
+ "era": "playing now",
+ "rank": 3287,
+ "category": "Franco Mastantuono",
+ "categoriesOnRecord": [
+  "Franco Mastantuono"
+ ],
+ "p18": [
+  "Franco Mastantuono in 2025 (cropped).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Franco Mastantuono"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Franco Mastantuono in 2025 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Franco_Mastantuono_in_2025_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Franco_Mastantuono_in_2025_%28cropped%29.jpg/500px-Franco_Mastantuono_in_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 726,
+    "original": false
+   },
+   "original": {
+    "w": 541,
+    "h": 785,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Franco_Mastantuono_in_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Crispybeatle",
+   "date": "11 May 2025 (according to Exif data)",
+   "object": "Franco Mastantuono in 2025 (cropped)",
+   "desc": "Franco Mastantuono in 2025",
+   "cats": [
+    "Association football in Argentina in 2025",
+    "Franco Mastantuono"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Franco Mastantuono"
+    ]
+   ],
+   "photoKey": "francomastantuonoin2025",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "541 x 785: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Franco Mastantuono in 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Franco_Mastantuono_in_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Franco_Mastantuono_in_2025.jpg/500px-Franco_Mastantuono_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 729,
+    "original": false
+   },
+   "original": {
+    "w": 1363,
+    "h": 1988,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Franco_Mastantuono_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Crispybeatle",
+   "date": "11 May 2025 (according to Exif data)",
+   "object": "Franco Mastantuono in 2025",
+   "desc": "Franco Mastantuono in 2025",
+   "cats": [
+    "Association football in Argentina in 2025",
+    "Franco Mastantuono"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Franco Mastantuono"
+    ]
+   ],
+   "photoKey": "francomastantuonoin2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Franco Mastantuono\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1363 x 1988: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:46:39.602Z"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "Q65029821",
+ "name": "Wesley Fofana",
+ "era": "playing now",
+ "rank": 3300,
+ "category": "Wesley Fofana (association football player)",
+ "categoriesOnRecord": [
+  "Wesley Fofana (association football player)"
+ ],
+ "p18": [
+  "Wesley Fofana 2022.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Wesley Fofana (association football player)"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "someoneElse": [
+  [
+   "Illan Meslier France U21 Serbie U21.jpg",
+   "another player's whole name",
+   "illan meslier"
+  ]
+ ],
+ "doubts": [
+  [
+   "Wesley Fofana 2022.jpg",
+   "description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:46:43.633Z"
+}

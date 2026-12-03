@@ -1,0 +1,226 @@
+{
+ "id": "Q248228",
+ "name": "Luis Alberto",
+ "era": "playing now",
+ "rank": 3318,
+ "category": "Luis Alberto Romero",
+ "categoriesOnRecord": [
+  "Luis Alberto Romero"
+ ],
+ "p18": [
+  "DK-Lazio (3).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 8,
+  "under 400 px, or very wide": 5,
+  "description: another player's last name": 3,
+  "his whole name is not in its name or description": 23
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luis Alberto Romero"
+   ],
+   "files": 42,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 42,
+ "someoneElse": [
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 005.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 013.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 019.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 022.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Tractor vs Al Duhail 12 (Mehr, 22 December 2025).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tractor vs Al Duhail 13 (Mehr, 22 December 2025).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tractor vs Al Duhail 19 (Mehr, 22 December 2025).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tractor vs Al Duhail 21 (Mehr, 22 December 2025).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Luis Alberto (crop).jpg",
+   "description: another player's last name",
+   "romero"
+  ],
+  [
+   "Luis Alberto.jpg",
+   "description: another player's last name",
+   "romero"
+  ],
+  [
+   "DK-Lazio (7).jpg",
+   "description: another player's last name",
+   "romero"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2012 2013 - Luis Alberto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_Luis_Alberto.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2012_2013_-_Luis_Alberto.jpg/500px-2012_2013_-_Luis_Alberto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 4320,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/2012_2013_-_Luis_Alberto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Castroquini",
+   "date": "2012-11-25 12:40:42",
+   "object": "2012 2013 - Luis Alberto",
+   "desc": "Foto realizada por Javier Segura (@castroquini en Twitter)",
+   "cats": [
+    "Luis Alberto Romero"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luis Alberto Romero"
+    ]
+   ],
+   "photoKey": "20122013luisalberto",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luis Alberto Romero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3240 x 4320: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "LuisAlberto.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:LuisAlberto.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/LuisAlberto.JPG/500px-LuisAlberto.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3072,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/LuisAlberto.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mjazick",
+   "date": "2015-11-19 16:50:39",
+   "object": "LuisAlberto",
+   "desc": "Luis Alberto",
+   "cats": [
+    "Luis Alberto Romero"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luis Alberto Romero"
+    ]
+   ],
+   "photoKey": "luisalberto",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luis Alberto Romero\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3072 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "2012 2013 - Luis Alberto - Flickr - Castroquini-FCB.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_Luis_Alberto_-_Flickr_-_Castroquini-FCB.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2012_2013_-_Luis_Alberto_-_Flickr_-_Castroquini-FCB.jpg/500px-2012_2013_-_Luis_Alberto_-_Flickr_-_Castroquini-FCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/2012_2013_-_Luis_Alberto_-_Flickr_-_Castroquini-FCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Castroquini-FCB",
+   "date": "2012-11-25 12:40",
+   "object": "2012 2013 - Luis Alberto - Flickr - Castroquini-FCB",
+   "desc": "Foto realizada por Javier Segura (@castroquini)",
+   "cats": [
+    "Luis Alberto Romero"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luis Alberto Romero"
+    ]
+   ],
+   "photoKey": "20122013luisalbertoflickrcastroquinifcb",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luis Alberto Romero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:46:52.300Z"
+}

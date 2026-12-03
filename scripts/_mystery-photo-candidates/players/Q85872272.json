@@ -1,0 +1,219 @@
+{
+ "id": "Q85872272",
+ "name": "Julio César Enciso",
+ "era": "playing now",
+ "rank": 3301,
+ "category": "Julio Enciso",
+ "categoriesOnRecord": [
+  "Julio Enciso"
+ ],
+ "p18": [
+  "Julio Enciso France v Paraguay 4 July 2026-039.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Julio Enciso"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Julio Enciso con Ignacio Villalba (cropped).jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Julio Enciso con Ignacio Villalba.jpg",
+   "a joining word",
+   "con"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Julio Enciso France v Paraguay 4 July 2026-039.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Julio_Enciso_France_v_Paraguay_4_July_2026-039.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Julio_Enciso_France_v_Paraguay_4_July_2026-039.jpg/500px-Julio_Enciso_France_v_Paraguay_4_July_2026-039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Julio_Enciso_France_v_Paraguay_4_July_2026-039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 16:19:36",
+   "object": "Julio Enciso France v Paraguay 4 July 2026-039",
+   "desc": "Julio Enciso during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "julioencisofrancevparaguay4july2026039",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Enciso 220826.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enciso_220826.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Enciso_220826.jpg/500px-Enciso_220826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1011,
+    "h": 1349,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Enciso_220826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "COYB123",
+   "date": "2026-08-22 17:52:41",
+   "object": "Enciso 220826",
+   "desc": "Julio Enciso",
+   "cats": [
+    "Ipswich Town v Sunderland, 22 August 2026",
+    "Julio Enciso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julio Enciso"
+    ]
+   ],
+   "photoKey": "enciso220826",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julio Enciso\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1011 x 1349: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Julio Enciso Ignacio Villalba.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Julio_Enciso_Ignacio_Villalba.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Julio_Enciso_Ignacio_Villalba.jpg/500px-Julio_Enciso_Ignacio_Villalba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Julio_Enciso_Ignacio_Villalba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mundo arte Paraguay",
+   "date": "2026-05-22 19:32:21",
+   "object": "Julio Enciso Ignacio Villalba",
+   "desc": "Julio Enciso con un regalo de Ignacio Villalba",
+   "cats": [
+    "Ignacio Villalba",
+    "Julio Enciso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julio Enciso"
+    ]
+   ],
+   "photoKey": "julioencisoignaciovillalba",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julio Enciso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Enciso in a Brighton shirt.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Enciso_in_a_Brighton_shirt.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Enciso_in_a_Brighton_shirt.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 500,
+    "h": 500,
+    "original": true
+   },
+   "original": {
+    "w": 500,
+    "h": 500,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Enciso_in_a_Brighton_shirt.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "HarunErsoy 99",
+   "date": "2024-01-24",
+   "object": "Enciso in a Brighton shirt",
+   "desc": "Photo of football player Julio Enciso.",
+   "cats": [
+    "Julio Enciso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julio Enciso"
+    ]
+   ],
+   "photoKey": "encisoinabrightonshirt",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julio Enciso\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "500 x 500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:46:47.673Z"
+}
