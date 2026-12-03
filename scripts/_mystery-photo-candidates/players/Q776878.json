@@ -1527,5 +1527,203 @@
   },
   "added": 0,
   "at": "2026-12-03T10:59:57.559Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 946,
+  "removed": {
+   "already in his lists": 151,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "description: another player's last name": 4,
+   "also in another person's category": 300,
+   "under 400 px, or very wide": 185,
+   "a scene, by its text": 13,
+   "its text names another player": 1,
+   "face: more than one face": 64,
+   "face: profile: not facing the camera": 98,
+   "not sharp enough (under 600)": 21,
+   "face: crop: tight": 1,
+   "face: wide, lookingDown": 2,
+   "face: no face": 42,
+   "face: low face confidence": 10,
+   "face: soft or blurred face": 35,
+   "face: lookingDown": 12,
+   "face: offCentre": 2,
+   "face: wide": 1,
+   "face: a scene, not a portrait (\"Supporters\")": 1
+  },
+  "measured": 291,
+  "kept": 2,
+  "list": [
+   {
+    "order": 187,
+    "file": "FC Salzburg gegen Liverpool FC (UEFA Champions League 10.Dezember 2019) 66.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Liverpool_FC_(UEFA_Champions_League_10.Dezember_2019)_66.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/FC_Salzburg_gegen_Liverpool_FC_%28UEFA_Champions_League_10.Dezember_2019%29_66.jpg/500px-FC_Salzburg_gegen_Liverpool_FC_%28UEFA_Champions_League_10.Dezember_2019%29_66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 701,
+     "original": false
+    },
+    "original": {
+     "w": 724,
+     "h": 1015,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/FC_Salzburg_gegen_Liverpool_FC_%28UEFA_Champions_League_10.Dezember_2019%29_66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2019-12-10 18:40:40",
+    "object": "FC Salzburg gegen Liverpool FC (UEFA Champions League 10.Dezember 2019) 66",
+    "desc": "UEFA Champions League 6th round Group stage",
+    "cats": [
+     "FC Salzburg gegen Liverpool FC (UEFA Champions League 10.Dezember 2019)",
+     "Takumi Minamino in 2019"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Takumi Minamino",
+      "Takumi Minamino by year",
+      "Takumi Minamino in 2019"
+     ]
+    ],
+    "photoKey": "fcsalzburggegenliverpoolfcuefachampionsleague10dezember201966",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Takumi Minamino in 2019\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2019, after he was 15",
+     "724 x 1015: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 6,
+      "roll": -7,
+      "eyes": 2,
+      "noseOffset": 0.045,
+      "sharp": 764,
+      "quality": null,
+      "lum": 100,
+      "faceShare": 0.42,
+      "pitch": 7,
+      "faces": 1,
+      "facePx": 132
+     },
+     "face": {
+      "x": 0.36785122752189636,
+      "y": 0.15202267467975616,
+      "w": 0.26456740498542786,
+      "h": 0.18869547545909882,
+      "conf": 0.8408424854278564
+     },
+     "crop": {
+      "x": 0.1722,
+      "y": 0,
+      "s": 0.6299,
+      "side": 456,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 61,
+     "rank": 1
+    }
+   },
+   {
+    "order": 47,
+    "file": "FC RB Salzburg versus Wolfsberger AC (24. April 2019) 31.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_versus_Wolfsberger_AC_(24._April_2019)_31.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/FC_RB_Salzburg_versus_Wolfsberger_AC_%2824._April_2019%29_31.jpg/500px-FC_RB_Salzburg_versus_Wolfsberger_AC_%2824._April_2019%29_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 878,
+     "original": false
+    },
+    "original": {
+     "w": 1312,
+     "h": 2303,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/FC_RB_Salzburg_versus_Wolfsberger_AC_%2824._April_2019%29_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2019-04-24 19:49:13",
+    "object": "FC RB Salzburg versus Wolfsberger AC (24. April 2019) 31",
+    "desc": "league match Austrian Bundesliga",
+    "cats": [
+     "FC RB Salzburg gegen Wolfsberger AC (24. April 2019)",
+     "Takumi Minamino in 2019"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Takumi Minamino",
+      "Takumi Minamino by year",
+      "Takumi Minamino in 2019"
+     ]
+    ],
+    "photoKey": "fcrbsalzburgversuswolfsbergerac24april201931",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Takumi Minamino in 2019\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2019, after he was 15",
+     "1312 x 2303: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -24,
+      "roll": 1,
+      "eyes": 2,
+      "noseOffset": 0.174,
+      "sharp": 1139,
+      "quality": null,
+      "lum": 146,
+      "faceShare": 0.42,
+      "pitch": 8,
+      "faces": 1,
+      "facePx": 121
+     },
+     "face": {
+      "x": 0.34998196363449097,
+      "y": 0.10651151090860367,
+      "w": 0.2429407238960266,
+      "h": 0.13838618993759155,
+      "conf": 0.9559422135353088
+     },
+     "crop": {
+      "x": 0.2309,
+      "y": 0,
+      "s": 0.5784,
+      "side": 759,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 53,
+     "rank": 2
+    }
+   }
+  ],
+  "at": "2026-12-03T11:36:58.789Z",
+  "sharpFloor": 600
  }
 }
