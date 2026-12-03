@@ -193,6 +193,12 @@ export default function Top10({ date = new Date(), listId, onBack, onReport, onM
     const tm = setTimeout(() => setSlow(true), 8000);
     return () => clearTimeout(tm);
   }, [data, failed]);
+  // On a short phone the slow line lands under the fold (320x568: "Try again" ran 528 to 580):
+  // when it appears, the page moves just enough to show all of it.
+  const slowRef = useRef(null);
+  useEffect(() => {
+    if (slow) slowRef.current?.scrollIntoView?.({ block: "nearest" });
+  }, [slow]);
 
   if (!data && !failed) {
     return (
@@ -205,7 +211,7 @@ export default function Top10({ date = new Date(), listId, onBack, onReport, onM
         </div>
         {/* The kit's slow line and pill (design batch 5p, 3 Dec 2026), under the board. */}
         {slow && (
-          <div role="status" className="state-slow t10-slow">
+          <div ref={slowRef} role="status" className="state-slow t10-slow">
             <p className="state-body">{t("ld.slow")}</p>
             <button type="button" className="state-pill" onClick={retry}>{t("pf.retry")}</button>
           </div>
