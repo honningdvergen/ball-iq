@@ -4,6 +4,7 @@ import { sentryVitePlugin } from '@sentry/vite-plugin'
 import { execSync } from 'node:child_process'
 import { writeFileSync, readFileSync, readdirSync, rmSync, existsSync } from 'node:fs'
 import { resolve } from 'node:path'
+import { retryableImportPlugin } from './src/lib/retryableImport.js'
 
 // Capture the short git SHA at build time and inject it as VITE_GIT_SHA so
 // Sentry events carry a release tag matching the actual code on production.
@@ -184,6 +185,8 @@ export default defineConfig(async ({ command }) => {
   return {
   plugins: [
     react(),
+    // A failed question file can be fetched again (src/lib/retryableImport.js).
+    retryableImportPlugin(),
     versionJsonPlugin(gitSha),
     preloadGameRootPlugin(),
     // Sentry: debug IDs in EVERY build, source-map upload when there is a token.
