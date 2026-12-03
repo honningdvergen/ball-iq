@@ -2419,6 +2419,9 @@ html.biq-offline .toast,html.biq-offline body.biq-web .toast,html.biq-offline .s
 html.biq-offline .streak-toast{animation:fadeIn 0.18s ease;}
 /* ...and the page gets the pill's room at its foot, so the last row can scroll clear of it. */
 html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-notice-h, 44px) + 10px);}
+/* The large well (round 7, 3 Dec 2026): 64 with a 30 icon, where the mark opens a whole screen
+   and replaces an emoji of about 46 to 48 (multiplayer's entry and finish). */
+.mark-well.is-lg{width:64px;height:64px;}
 /* THE BRAND LINE at the top of Help and FAQ, Known issues and Privacy (round 4, 2 Dec 2026): the app's
    own mark (icon-192.png, as Settings' About card and the sign-in screen use it), not a ⚽ emoji, beside
    the name in the accent green. The words and their size are as before. */
