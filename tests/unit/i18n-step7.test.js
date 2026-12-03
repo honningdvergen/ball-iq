@@ -289,6 +289,12 @@ describe('the strings kept outside the tables match them', () => {
       expect(CRASH_COPY[lang]).toEqual({ title: table['eb.title'], body: table['eb.body'], restart: table['eb.restart'] });
     }
   });
+  it('the splash slow line (main.jsx, before any table loads) says ld.slow and ld.reload in each language', async () => {
+    const { SLOW_COPY } = await import('../../src/components/ErrorBoundary.jsx');
+    for (const [lang, table] of [['en', en], ['es', es]]) {
+      expect(SLOW_COPY[lang]).toEqual({ body: table['ld.slow'], reload: table['ld.reload'] });
+    }
+  });
   it('every club section has a cq.sec key printing its English label', async () => {
     const { CLUB_LEAGUE_SECTIONS } = await import('../../src/data/clubPacks.js');
     for (const s of CLUB_LEAGUE_SECTIONS) {

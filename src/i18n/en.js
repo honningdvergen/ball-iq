@@ -2596,4 +2596,7 @@ export default registerEnglish({
   // Top 10's failure screen, the state card (3 Dec 2026, design batch 5p; replaced top10.loadFail).
   'top10.failT': 'Today’s Top 10 didn’t load',
   'top10.failB': 'Check your connection and try again.',
+  // The splash's way out when the game never arrives (3 Dec 2026, bug note 4). Printed from
+  // ErrorBoundary.jsx's SLOW_COPY, which the step 7 test holds to this key.
+  'ld.reload': 'Reload',
 });

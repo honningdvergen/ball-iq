@@ -21,9 +21,16 @@ export const CRASH_COPY = {
   en: { title: "Something went wrong", body: "Even the best teams have bad days. Restart and you’re straight back in.", restart: "Restart" },
   es: { title: "Algo ha ido mal", body: "Hasta los mejores equipos tienen un mal día. Reinicia y vuelves al momento.", restart: "Reiniciar" },
 };
-const crashCopy = () => {
-  try { return CRASH_COPY[/^es/i.test(document.documentElement.lang || "") ? "es" : "en"]; } catch { return CRASH_COPY.en; }
+// The splash's slow line (main.jsx), inline for the same reason: ld.slow and
+// ld.reload, held to the tables by the same test.
+export const SLOW_COPY = {
+  en: { body: "This is taking longer than usual. It may need a better connection.", reload: "Reload" },
+  es: { body: "Esto está tardando más de lo normal. Puede que necesite mejor conexión.", reload: "Recargar" },
 };
+const pickLang = (table) => {
+  try { return table[/^es/i.test(document.documentElement.lang || "") ? "es" : "en"]; } catch { return table.en; }
+};
+const crashCopy = () => pickLang(CRASH_COPY);
 // THE STATE CARD, INLINE (design batch 5p, 3 Dec 2026; Alex: "yes, build them").
 // The kit's classes live in app.css, which arrives with the game's own chunk;
 // this card must draw when that chunk is the thing that failed, and over the
@@ -38,6 +45,19 @@ const S = {
   title: { margin: "18px 0 0", font: "800 24px/30px var(--font)", letterSpacing: "-0.02em", color: "#fff", textWrap: "balance" },
   body: { margin: "8px 0 0", font: "400 16px/1.5 var(--font)", color: "var(--t2)", maxWidth: "34ch", textWrap: "pretty" },
   pill: { marginTop: 28, width: "100%", maxWidth: 320, minHeight: 52, boxSizing: "border-box", padding: "0 20px", border: 0, borderRadius: 999, background: "var(--accent)", color: "var(--grn-ink)", font: "800 16px/1.2 var(--font)", cursor: "pointer" },
+};
+// THE SPLASH'S WAY OUT (bug note 4, 3 Dec 2026). When the game's chunk never
+// arrives on the web (hotel or in-flight Wi-Fi), main.jsx's splash shows this
+// after 8 s: the kit's slow line and one lime "Reload" pill. It is placed
+// under the wordmark and bar without moving them.
+export const SplashSlow = () => {
+  const copy = pickLang(SLOW_COPY);
+  return (
+    <div role="status" style={{ position: "absolute", left: 0, right: 0, top: "calc(48% + 56px)", display: "flex", flexDirection: "column", alignItems: "center", padding: "0 24px", textAlign: "center", letterSpacing: "normal" }}>
+      <p style={S.body}>{copy.body}</p>
+      <button type="button" onClick={() => { try { window.location.reload(); } catch {} }} style={S.pill}>{copy.reload}</button>
+    </div>
+  );
 };
 const CircleAlertMark = () => (
   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

@@ -22,7 +22,7 @@ import { initAds } from './lib/ads.js'
 // That failure mode hid a chronic e2e misconfig for weeks (2026-08-11) and
 // would equally hide a misconfigured prod deploy, so the boundary must live
 // HERE, above the lazy roots, in the statically-imported entry chunk.
-import { ErrorBoundary } from './components/ErrorBoundary.jsx'
+import { ErrorBoundary, SplashSlow } from './components/ErrorBoundary.jsx'
 import { normalizeSupabaseError } from './lib/sentryNormalize.js'
 import { scrubBreadcrumb, scrubEvent } from './lib/sentryScrub.js'
 
@@ -341,12 +341,20 @@ else if (!_barePlay) loadFrontDoor()
 // visually seamless — no blank flash on web/PWA game paths. On native the
 // chunk is bundled locally and resolves within a frame, so this shows only
 // momentarily before AppGate takes over.
-const SplashFallback = () => (
-  <div className="biq-splash" aria-label="Loading Ball IQ">
-    <div className="biq-splash-mark">Ball <em>IQ</em></div>
-    <div className="biq-splash-dot"></div>
-  </div>
-)
+// After 8 s (ScreenLoading's SCREEN_SLOW_MS) it gains a way out: the slow line
+// and a Reload pill (bug note 4, 3 Dec 2026; web and PWA only in practice).
+const SPLASH_SLOW_MS = 8000
+const SplashFallback = () => {
+  const [slow, setSlow] = React.useState(false)
+  React.useEffect(() => { const id = setTimeout(() => setSlow(true), SPLASH_SLOW_MS); return () => clearTimeout(id) }, [])
+  return (
+    <div className="biq-splash" aria-label="Loading Ball IQ">
+      <div className="biq-splash-mark">Ball <em>IQ</em></div>
+      <div className="biq-splash-dot"></div>
+      {slow && <SplashSlow />}
+    </div>
+  )
+}
 
 // Full-bleed surfaces (marketing + the new Play dashboard preview) drop the
 // game-nav gutter and match the #0B0C10 canvas. (The desktop landing chrome

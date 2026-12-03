@@ -2468,4 +2468,6 @@ export default {
   // La pantalla de fallo del Top 10 (3 Dec 2026, design batch 5p). Not yet read by a native reviewer.
   'top10.failT': 'El Top 10 de hoy no ha cargado',
   'top10.failB': 'Revisa tu conexión y vuelve a intentarlo.',
+  // La salida del arranque cuando el juego no llega (3 Dec 2026). Not yet read by a native reviewer.
+  'ld.reload': 'Recargar',
 };

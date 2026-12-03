@@ -1269,4 +1269,6 @@ export const STEP7_EN = {
   // Top 10's failure screen (3 Dec 2026, design batch 5p; replaced top10.loadFail).
   'top10.failT': 'Today’s Top 10 didn’t load',
   'top10.failB': 'Check your connection and try again.',
+  // The splash's way out (3 Dec 2026, bug note 4).
+  'ld.reload': 'Reload',
 };
