@@ -138,7 +138,9 @@
 /* The quiet button on the pitch: the app's tinted pill (onlineHub.css), one flat colour so no stripe shows through. */
 .lg-pg .lg-pitch .lg-pills{margin-top:16px;justify-content:center;}
 .lg-pg .lg-qt{display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-height:44px;padding:0 20px;box-sizing:border-box;border:0;border-radius:999px;background:#16491A;color:var(--grn-soft);-webkit-text-fill-color:var(--grn-soft);font-family:inherit;font-size:13.5px;line-height:17px;font-weight:700;text-align:center;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
-/* The table card. Places right-aligned 64 from the screen's edge, names at 76 under the league's name.
+/* The table card. Places start at the card's 16 padding, left-aligned, so "1", "=2" and "=12" share one clean
+   left edge (3 Dec 2026, round 7; Alex: "start the numbers, the 1 and 2 a bit further to the left"; they were
+   right-aligned 64 from the screen's edge). Names stay at 76, under the league's name.
    ONE ROW HEIGHT (3 Dec 2026, round 7; Alex: "i hate when lines have different spacing"). A name that does not
    fit on one line takes the 13.5 step (data-fit="s"); one that still does not fit runs to two lines at 13.5 in
    the same 44 (data-fit="w", fitTable in LeagueScreen.jsx). Only when a row still comes out taller (very large
@@ -152,7 +154,7 @@
 .lg-pg .lg-r{position:relative;min-height:44px;align-items:baseline;font-size:13.5px;line-height:17px;}
 .lg-pg .lg-lab + .lg-r:not(.is-me)::before,.lg-pg .lg-r + .lg-r:not(.is-me)::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:rgba(255,255,255,0.07);}
 .lg-pg .lg-r.is-me + .lg-r::before{display:none;}
-.lg-pg .lg-pl{font-weight:600;color:var(--t2);-webkit-text-fill-color:var(--t2);text-align:right;}
+.lg-pg .lg-pl{font-weight:600;color:var(--t2);-webkit-text-fill-color:var(--t2);text-align:left;white-space:nowrap;}
 .lg-pg .lg-nm{min-width:0;padding:12px 0;font-size:16px;line-height:20px;font-weight:600;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow-wrap:anywhere;}
 .lg-pg .lg-r[data-fit] .lg-nm{font-size:13.5px;line-height:20px;}
 .lg-pg .lg-r[data-fit="w"]{align-items:center;}
