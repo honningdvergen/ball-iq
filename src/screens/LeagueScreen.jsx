@@ -464,8 +464,8 @@ function fitPitchPage(root) {
   }
 }
 
-// The table's rows are one height (3 Dec 2026, round 7): a name that runs past one line takes the 13.5
-// step, then two lines at 13.5 in the same 44 (league.css .lg-r[data-fit]). If a row still comes out
+// The table's rows are one height (3 Dec 2026, round 7): if a name runs past one line, every name takes
+// the 13.5 step, and a name still too long runs to two lines at 13.5 in the same 44 (league.css .lg-r[data-fit]). If a row still comes out
 // taller than the others (very large text), every row takes the tallest one's height.
 function fitTable(root) {
   const tb = root.querySelector(".lg-tb:not(.lg-tb-sk)");
@@ -473,12 +473,12 @@ function fitTable(root) {
   delete tb.dataset.tall;
   tb.style.removeProperty("--lg-rh");
   const rows = [...tb.querySelectorAll(".lg-r")];
-  for (const r of rows) {
-    const nm = r.querySelector(".lg-nm");
-    delete r.dataset.fit;
-    if (!nm || lines(nm) <= 1) continue;
-    r.dataset.fit = "s";
-    if (lines(nm) > 1) r.dataset.fit = "w";
+  rows.forEach((r) => delete r.dataset.fit);
+  // One size for the whole table: if any name runs past one line, every name takes the 13.5 step.
+  const nm = (r) => r.querySelector(".lg-nm");
+  if (rows.some((r) => nm(r) && lines(nm(r)) > 1)) {
+    rows.forEach((r) => { r.dataset.fit = "s"; });
+    rows.forEach((r) => { if (nm(r) && lines(nm(r)) > 1) r.dataset.fit = "w"; });
   }
   const hs = rows.map((r) => r.getBoundingClientRect().height);
   const top = Math.max(0, ...hs);

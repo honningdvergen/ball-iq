@@ -141,9 +141,9 @@
 /* The table card. Places start at the card's 16 padding, left-aligned, so "1", "=2" and "=12" share one clean
    left edge (3 Dec 2026, round 7; Alex: "start the numbers, the 1 and 2 a bit further to the left"; they were
    right-aligned 64 from the screen's edge). Names stay at 76, under the league's name.
-   ONE ROW HEIGHT (3 Dec 2026, round 7; Alex: "i hate when lines have different spacing"). A name that does not
-   fit on one line takes the 13.5 step (data-fit="s"); one that still does not fit runs to two lines at 13.5 in
-   the same 44 (data-fit="w", fitTable in LeagueScreen.jsx). Only when a row still comes out taller (very large
+   ONE ROW HEIGHT (3 Dec 2026, round 7; Alex: "i hate when lines have different spacing"). If a name does not
+   fit on one line, every name takes the 13.5 step (data-fit="s": one size for the table); one that still does
+   not fit runs to two lines at 13.5 in the same 44 (data-fit="w", fitTable in LeagueScreen.jsx). Only when a row still comes out taller (very large
    text) does every row take the tallest row's height (data-tall), so no row is ever taller than another.
    The card sits 16 under the pitch card and its label row is 32 high (was 24 and 36): the spacing pass.
    The small labels (Today, Points, the "You" tag, and the rules sheet's two) are 12, the house minimum (were 11). */
