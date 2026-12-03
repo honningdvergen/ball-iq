@@ -2428,6 +2428,9 @@ html.is-android .notice-pill.over-tabs,html.is-android .toast.over-tabs,html.is-
   .notice-pill.over-tabs,.toast.over-tabs,.streak-toast.over-tabs{bottom:calc(max(calc(env(safe-area-inset-bottom, 0px) - 12px), 16px) + 66px);}
   html.is-android .notice-pill.over-tabs,html.is-android .toast.over-tabs,html.is-android .streak-toast.over-tabs{bottom:122px;}
 }
+/* A screen with its own bottom bar and no tab bar (Footle's keyboard; lib/bottomBar.js keeps
+   --biq-bar-h): every toast and notice pill stands 10 above that bar, not 24 above the safe area. */
+html.biq-bar .toast:not(.over-tabs),html.biq-bar .streak-toast:not(.over-tabs),html.biq-bar .notice-pill:not(.over-tabs){bottom:calc(var(--biq-bar-h, 0px) + 10px);}
 /* With the offline pill up, a failed load's pill (and any toast) stands on top of it rather than over it. */
 html.biq-offline .toast,html.biq-offline body.biq-web .toast,html.biq-offline .streak-toast,html.biq-offline .notice-pill.is-fail{transform:translateX(-50%) translateY(calc(-1 * (var(--biq-notice-h, 44px) + 10px)));}
 /* The streak toast's pop animates transform, which would draw it below the pill and then jump up: it fades in there. */

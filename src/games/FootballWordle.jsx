@@ -31,6 +31,7 @@ import { t, useT, fmtLocaleEnglish } from '../i18n/index.js';
 import '../i18n/en.js'; // the full English table: not on Home's eager path
 import { rich } from '../i18n/rich.jsx';
 import BackArrow from '../components/BackArrow.jsx';
+import { useBottomBar } from '../lib/bottomBar.js';
 import './footle.css';
 
 // Per-tile flip duration; the reveal waits for the whole row to turn.
@@ -495,6 +496,10 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
   // "Share my 3/6" never opened its sheet.
   const playingRef = useRef(state.status === "playing");
   playingRef.current = state.status === "playing";
+  // The keyboard is this screen's bottom bar: a toast or a notice pill stands 10 above it
+  // (lib/bottomBar.js), not on ENTER (3 Dec 2026).
+  const keyboardRef = useRef(null);
+  useBottomBar(keyboardRef, state.status === "playing");
 
   // ⚠️ THE KEYS TYPE ON CLICK, AS THEY ALWAYS DID. On 13 Oct they were moved
   // to pointerup to cure letters lost in a fast burst of taps. That loss was
@@ -836,7 +841,7 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
       )}
 
       {state.status === "playing" && (
-        <div className="wd-keyboard">
+        <div className="wd-keyboard" ref={keyboardRef}>
           {WORDLE_KB_ROWS.map((row, ri) => (
             <div className="wd-kb-row" key={ri}>
               {row.map((k) => {
