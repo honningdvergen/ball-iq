@@ -3907,6 +3907,12 @@ html.biq-cb .fh-tile-yellow{background:#85C0F9;color:#04203A;-webkit-text-fill-c
 }
 
 
+/* The Ball IQ card without the signed-in kit (a guest's card, a mate's card; components/BallIqCardFace.jsx
+   reads these). Under 360 wide its sides are 14 where they were 20, its two columns 10 apart where they
+   were 20, and each row's dot, label and rating 6 apart where they were 9: "NATIONS", "LEGENDS" and
+   "RECORDS" (67 to 70 at 13) had a 59 box and ended in "…"; now 76. The rows keep their 42. */
+@media (max-width:359px){:root{--bq-face-pad:14px;--bq-face-gap:10px;--bq-face-rg:6px;}}
+
 /* ── Friend profile: Ball IQ rating card ────────────────────────────────────
    The friend profile rendered a bare stat grid and no card at all, which is
    the one thing worth opening someone's profile for. Reuses .pd-leagues-grid
