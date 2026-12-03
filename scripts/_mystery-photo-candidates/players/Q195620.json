@@ -73,7 +73,47 @@
     "716 x 940: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.035,
+     "sharp": 1080,
+     "quality": null,
+     "lum": 97,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.5308524370193481,
+     "y": 0.08440721780061722,
+     "w": 0.15943318605422974,
+     "h": 0.12150975316762924,
+     "conf": 0.9062245488166809
+    },
+    "crop": {
+     "x": 0.4147,
+     "y": 0,
+     "s": 0.3796,
+     "side": 272,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 2
+   }
   },
   {
    "order": 2,
@@ -116,7 +156,45 @@
     "1171 x 2311: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 19,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.164,
+     "sharp": 156,
+     "quality": null,
+     "lum": 128,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 93
+    },
+    "face": {
+     "x": 0.4519582688808441,
+     "y": 0.11249372363090515,
+     "w": 0.1855091154575348,
+     "h": 0.0939474105834961,
+     "conf": 0.8531398773193359
+    },
+    "crop": {
+     "x": 0.2934,
+     "y": 0.0358,
+     "s": 0.4417,
+     "side": 517,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 31,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -160,9 +238,31 @@
     "552 x 1032: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-03T17:37:08.755Z"
+ "at": "2026-12-03T17:37:08.755Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:52:03.166Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 1,
+  "best": "YuyaOsako.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
