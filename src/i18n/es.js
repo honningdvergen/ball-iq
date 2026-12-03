@@ -1702,9 +1702,9 @@ export default {
   'mp.ending': 'Terminando…',
   'mp.advancing': 'Avanzando…',
   // Iniciar sesión y crear cuenta
-  'au.err.creds': 'Ese correo y esa contraseña no coinciden. Revisa la contraseña o toca «¿La has olvidado?» para restablecerla.',
+  'au.err.creds': 'Ese correo y esa contraseña no coinciden. Revisa la contraseña o toca «¿La has olvidado?» para restablecerla.', // Reworded 3 Dec 2026, not yet read by a native reviewer.
   'au.err.confirm': 'Ya casi está: primero confirma tu correo. Mira en tu bandeja de entrada (y en spam) el enlace que te hemos enviado.',
-  'au.err.rate': 'Demasiados intentos ahora mismo. Espera un minuto y vuelve a probar.',
+  'au.err.rate': 'Demasiados intentos ahora mismo. Espera un minuto y vuelve a probar.', // Reworded 3 Dec 2026, not yet read by a native reviewer.
   'au.err.noUser': 'No encontramos ninguna cuenta con ese correo. ¿Te registras?',
   'au.p.online': 'Regístrate para jugar online',
   'au.p.online.s': 'Crea una cuenta gratis para retar a tus amigos en 1 contra 1 en directo, y conserva tus estadísticas y tu racha.',
@@ -1719,15 +1719,15 @@ export default {
   'au.p.upgrade.s': 'Añade un correo y una contraseña para conservar tus estadísticas, XP y partidas: todo lo que jugaste como invitado se viene contigo, y te avisaremos cuando salgan los retos de mañana.',
   'au.codeShort': 'Ese código parece demasiado corto: revísalo y vuelve a probar.',
   'au.guestOff': 'Ahora mismo no se puede entrar como invitado: regístrate gratis, es un minuto.',
-  'au.emailFirst': 'Escribe primero tu correo y luego toca «¿La has olvidado?»',
+  'au.emailFirst': 'Escribe primero tu correo y luego toca «¿La has olvidado?»', // Reworded 3 Dec 2026, not yet read by a native reviewer.
   'au.resetFail': 'No se ha podido enviar el correo para restablecerla: revisa la dirección y vuelve a probar.',
   'au.resetSent': 'Enlace enviado a {email}: mira en tu bandeja de entrada (y en spam).',
-  'au.userShort': 'Usa al menos 3 caracteres.',
+  'au.userShort': 'Usa al menos 3 caracteres.', // Reworded 3 Dec 2026, not yet read by a native reviewer.
   'au.userBad': 'Ese nombre de usuario no está permitido. Elige otro.',
   'au.pwShort': 'La contraseña debe tener al menos 6 caracteres',
   'au.saveFail': 'No se ha podido guardar tu cuenta: revisa tus datos y vuelve a probar.',
-  'au.upTaken': '{name} estaba cogido, así que puedes elegir otro nombre de usuario en tu Perfil.',
-  'au.userTaken': 'Ese nombre de usuario ya está cogido. Prueba con otro.',
+  'au.upTaken': '{name} estaba cogido, así que puedes elegir otro nombre de usuario en tu Perfil.', // Reworded 3 Dec 2026, not yet read by a native reviewer.
+  'au.userTaken': 'Ese nombre de usuario ya está cogido. Prueba con otro.', // Reworded 3 Dec 2026, not yet read by a native reviewer.
   'au.createFail': 'No se ha podido crear tu cuenta: revisa tus datos y vuelve a probar.',
   'au.loginFail': 'No se ha podido iniciar sesión: revisa tu conexión y vuelve a probar.',
   'au.loginUnfinished': 'No se ha podido terminar de iniciar sesión: vuelve a probar.',

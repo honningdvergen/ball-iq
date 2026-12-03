@@ -61,7 +61,9 @@ describe('the email view', () => {
     expect(login).toMatch(/setDone\(\{ kind: 'exists', email: sentTo \}\)/);
     expect(login).toMatch(/setDone\(\{ kind: 'check', email: sentTo, name: username\.trim\(\) \}\)/);
     expect(login).not.toMatch(/au\.checkEmail|au\.exists'|au\.upDone/);
-    expect(login).toMatch(/<Mail size=\{26\}/);
+    // The mail mark sits in the app's one icon circle, not a tile of its own (design session, 3 Dec 2026).
+    expect(login).toContain('<span className="mark-well" aria-hidden="true"><Mail size={24} strokeWidth={2.2} /></span>');
+    expect(login).not.toContain('biql-done-ic');
   });
   it('one way out: "All sign-in options" is gone', () => {
     expect(login).not.toContain('au.allOptions');

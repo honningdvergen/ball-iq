@@ -90,11 +90,11 @@ const LOGIN_CSS = `
 .biql .biql-age:checked { background-color:var(--tx2); border-color:var(--tx2); background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B0C10' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E"); }
 .biql .biql-age.biql-bad { box-shadow:none !important; }
 /* "Check your email" and "You already have an account": their own screen,
-   centred both ways, one lime pill, one way back. It never shrinks below its
+   centred both ways, the mail mark in the shared round well, one lime pill,
+   one way back. It never shrinks below its
    words (flex:0 0 auto): with large text at 320 the centred block was cut off
    at the top, where no scroll reaches. */
 .biql-done { flex:0 0 auto; min-height:calc(100vh - 140px); min-height:calc(100dvh - 140px); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding-bottom:24px; }
-.biql-done-ic { width:64px; height:64px; border-radius:20px; background:var(--s1); color:var(--tx); display:grid; place-items:center; flex:0 0 auto; }
 .biql-done h2 { margin:20px 0 0; font-size:24px; font-weight:800; line-height:30px; letter-spacing:-0.02em; color:#fff; outline:none; }
 .biql-done p { margin:8px auto 0; max-width:36ch; font-size:16px; line-height:1.5; color:var(--t2); overflow-wrap:anywhere; }
 .biql-done p strong { color:#fff; font-weight:600; }
@@ -565,7 +565,8 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
 
             {done ? (
               <div className="biql-done">
-                <span className="biql-done-ic"><Mail size={26} strokeWidth={2} aria-hidden="true" /></span>
+                {/* The app's one icon circle (.mark-well), as on the username sheet and the error card. */}
+                <span className="mark-well" aria-hidden="true"><Mail size={24} strokeWidth={2.2} /></span>
                 <h2 ref={doneTitleRef} tabIndex={-1}>{t(dk.title)}</h2>
                 <p>{rich(t(dk.body), { email: <strong>{done.email}</strong> })}</p>
                 {done.name && <p>{rich(t('au.upTaken'), { name: <strong>{done.name}</strong> })}</p>}
