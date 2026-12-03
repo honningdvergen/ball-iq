@@ -7,7 +7,7 @@ import { useMultiplayerRoom } from '../useMultiplayerRoom.js';
 import { supabase } from '../supabase.js';
 import { useProfilePhotos } from '../lib/profilePhotos.js';
 import { useAuth } from '../useAuth.jsx';
-import { gameEverStarted } from '../lib/mpRoom.js';
+import { gameEverStarted, mpOutcome } from '../lib/mpRoom.js';
 import { useMpRetryStatus, mpCreateRoom, mpClaimRematch, mpJoinRoom, mpRevealQuestion, mpSetPlayerName, mpSetPlayerReady, mpStartNextRound } from '../multiplayerRpc.js';
 import { LETTERS, QUESTION_DURATION_MS, INVITE_BASE_URL, buildInviteUrl, pickMultiplayerQuestions, recordMpQuestionsSeen, readMpHistory, recordMpResult, getMpXP, setGuestDisplayName } from '../App.jsx';
 import { Confetti } from '../components/Confetti.jsx';
@@ -345,7 +345,9 @@ function MultiplayerLobby({ code, onExit, defaultName, defaultAvatar, onRematch,
       const rows = players.map(p => ({ id: p.user_id, name: p.name, avatar: p.avatar || "", score: p.score || 0, m: metric(p) }));
       const mine = rows.find(r => r.id === myPlayer.user_id);
       const opps = rows.filter(r => r.id !== myPlayer.user_id);
-      const iWon = !!mine && opps.length > 0 && mine.m > Math.max(...opps.map(o => o.m));
+      // The rule lives in mpOutcome (lib/mpRoom.js) since round 8, so the
+      // results screen reads the same one: a level score is not a win.
+      const iWon = mpOutcome(players, myPlayer.user_id, gameMode).won;
       recordMpResult({
         roomId: room.id,
         at: Date.now(),
@@ -1361,7 +1363,13 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
     && friendableOpponents(players, myUserId).length > 0);
   const myRank = myUserId ? sorted.findIndex(p => p.user_id === myUserId) + 1 : 0;
   const winner = sorted[0];
-  const isWinner = !!myUserId && !!winner && winner.user_id === myUserId;
+  // ⚠️ A LEVEL SCORE IS A DRAW (round 8, 3 Dec 2026). Ties sort by who joined
+  // first, so a race that ended level used to tell the earlier joiner "You
+  // won!" with confetti and the winner's XP; only the survival draw was
+  // handled. mpOutcome is the rule the XP award reads too.
+  const outcome = mpOutcome(players, myUserId, isSurvival ? 'survival' : 'race');
+  const isDraw = gamePlayed && outcome.level;
+  const isWinner = !!myUserId && !!winner && winner.user_id === myUserId && !isDraw;
   const [reportedQs, setReportedQs] = useState(() => new Set());
   // Review collapsed by default — the rematch board owns the screen.
   const [reviewOpen, setReviewOpen] = useState(false);
@@ -1403,12 +1411,12 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
   const reviewAskedRef = useRef(false);
   useEffect(() => {
     if (reviewAskedRef.current) return;
-    if (gamePlayed && isWinner && !survivalDraw && (players?.length || 0) >= 2) {
+    if (gamePlayed && isWinner && (players?.length || 0) >= 2) {
       reviewAskedRef.current = true;
       const t = setTimeout(() => { maybeRequestReview(); }, 3500);
       return () => clearTimeout(t);
     }
-  }, [gamePlayed, isWinner, survivalDraw, players]);
+  }, [gamePlayed, isWinner, players]);
 
   // The winner's sensory beat: confetti already falls (below), but the screen
   // was silent to the hand and ear while every SOLO win pulses + chords —
@@ -1418,12 +1426,12 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
   const winBeatRef = useRef(false);
   useEffect(() => {
     if (winBeatRef.current) return;
-    if (gamePlayed && isWinner && !survivalDraw) {
+    if (gamePlayed && isWinner) {
       winBeatRef.current = true;
       haptic("hardCorrect");
       try { playSound("daily_complete"); } catch { /* audio unavailable */ }
     }
-  }, [gamePlayed, isWinner, survivalDraw]);
+  }, [gamePlayed, isWinner]);
 
   // ── STAY IN THE ROOM AND READY UP ─────────────────────────────────────────
   //
@@ -1564,7 +1572,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
     if (rematching) return; // a rematch room is already being created via the other button
     const opp = sorted.find(p => p.user_id !== myUserId);
     const opp1 = opp?.name ? tNow("share.mpAgainst", { name: opp.name }) : "";
-    const text = tNow(survivalDraw ? "share.mpDraw" : isWinner ? "share.mpWon" : "share.mpLost", { opp: opp1, app: APP_NAME });
+    const text = tNow(isDraw ? "share.mpDraw" : isWinner ? "share.mpWon" : "share.mpLost", { opp: opp1, app: APP_NAME });
     // The copy promises a rematch but the link used to be the bare homepage —
     // an ended room isn't joinable, so spin up the rematch room FIRST (same
     // create as handleRematch) and share its canonical /join/CODE link.
@@ -1666,16 +1674,16 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
   // gold accent regardless of whether the viewer is the winner.
   function rowStyle(player, idx) {
     const isMe = !!myUserId && player.user_id === myUserId;
-    const isFirst = idx === 0 && !survivalDraw;
+    const isFirst = idx === 0 && !isDraw;
     let borderColor = 'var(--border)';
     let background = 'var(--s1)';
     if (isFirst) {
       borderColor = 'rgba(234,179,8,0.45)'; // gold
       background = 'rgba(234,179,8,0.06)';
-    } else if (idx === 1 && !survivalDraw) {
+    } else if (idx === 1 && !isDraw) {
       borderColor = 'rgba(148,163,184,0.4)'; // silver
       background = 'rgba(148,163,184,0.05)';
-    } else if (idx === 2 && !survivalDraw) {
+    } else if (idx === 2 && !isDraw) {
       borderColor = 'rgba(196,132,72,0.4)'; // bronze
       background = 'rgba(196,132,72,0.05)';
     }
@@ -1711,7 +1719,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
   // (❤️ / 💀 Qn) and render directly without a count.
   const meCount = useCountUp(!isSurvival && twoPlayer ? (meP?.score || 0) : 0, { delay: 700 });
   const oppCount = useCountUp(!isSurvival && twoPlayer ? (oppP?.score || 0) : 0, { delay: 700 });
-  const showPodium = !twoPlayer && sorted.length >= 3 && !survivalDraw;
+  const showPodium = !twoPlayer && sorted.length >= 3 && !isDraw;
   const p1Count = useCountUp(!isSurvival && showPodium ? (sorted[0]?.score || 0) : 0, { delay: 950 });
   const p2Count = useCountUp(!isSurvival && showPodium ? (sorted[1]?.score || 0) : 0, { delay: 750 });
   const p3Count = useCountUp(!isSurvival && showPodium ? (sorted[2]?.score || 0) : 0, { delay: 550 });
@@ -1744,7 +1752,8 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
   // showed "3–0" — every prior game counted, the one just finished missing.
   // Reading live board state removes the race entirely.
   const h2h = useMemo(() => {
-    if (!twoPlayer || !oppP?.user_id) return null;
+    // A room nobody played is not a game: it must not count as a draw.
+    if (!gamePlayed || !twoPlayer || !oppP?.user_id) return null;
     try {
       const prior = readMpHistory().filter(e =>
         e.roomId !== room?.id && (e.opponents || []).some(o => o.id === oppP.user_id));
@@ -1768,7 +1777,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
         draws: d,
       };
     } catch { return null; }
-  }, [twoPlayer, oppP?.user_id, oppP?.name, room?.id, iWonBoard, boardDraw]);
+  }, [gamePlayed, twoPlayer, oppP?.user_id, oppP?.name, room?.id, iWonBoard, boardDraw]);
   const vsSide = (p, mine, won, display, cls) => (
     <div className={cls} style={{
       flex: 1, minWidth: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8,
@@ -1809,7 +1818,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
     <div className="screen">
       {/* Multiplayer winners deserve the same celebration solo wins get.
           (Not for a draw — nobody outlasted anybody.) */}
-      {gamePlayed && isWinner && !survivalDraw && <Confetti />}
+      {gamePlayed && isWinner && <Confetti />}
       <div className="page-hdr">
         <div className="page-title">{tNow('mp.gameOver')}</div>
       </div>
@@ -1822,14 +1831,14 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
               right"). Now: a trophy for a win and a crown for outlasting everyone, in
               gold; an equals sign for a draw; a medal for a place behind the winner; an
               open door when nobody scored. The pop and the winner's glow stay. */}
-          <div className={'mp-go-emoji' + (gamePlayed && isWinner && !survivalDraw ? ' mp-go-winner' : '')} style={{ lineHeight: 0, marginBottom: 12 }} aria-hidden="true">
+          <div className={'mp-go-emoji' + (gamePlayed && isWinner ? ' mp-go-winner' : '')} style={{ lineHeight: 0, marginBottom: 12 }} aria-hidden="true">
             {!gamePlayed ? <span className="mark-well is-lg"><DoorOpen size={30} strokeWidth={2.2} /></span>
-              : survivalDraw ? <span className="mark-well is-lg"><Equal size={30} strokeWidth={2.4} /></span>
+              : isDraw ? <span className="mark-well is-lg"><Equal size={30} strokeWidth={2.4} /></span>
                 : isWinner ? <span className="mark-well is-lg is-gold">{survivalLastStanding ? <Crown size={30} strokeWidth={2.2} /> : <Trophy size={30} strokeWidth={2.2} />}</span>
                   : <span className="mark-well is-lg"><Medal size={30} strokeWidth={2.2} /></span>}
           </div>
           <div className="mp-go-headline" style={{ fontSize: 18, fontWeight: 800, color: 'var(--text)', marginBottom: 4 }}>
-            {!gamePlayed ? tNow('mp.leftEarly') : survivalDraw ? tNow('mp.draw') : winner ? (isWinner ? (survivalLastStanding ? tNow('mp.youLongest') : tNow('mp.youWon')) : tNow(survivalLastStanding ? 'mp.theyLongest' : 'mp.theyWin', { name: winner.name || tNow('pf.player') })) : tNow('mp.gameOver')}
+            {!gamePlayed ? tNow('mp.leftEarly') : isDraw ? tNow('mp.draw') : winner ? (isWinner ? (survivalLastStanding ? tNow('mp.youLongest') : tNow('mp.youWon')) : tNow(survivalLastStanding ? 'mp.theyLongest' : 'mp.theyWin', { name: winner.name || tNow('pf.player') })) : tNow('mp.gameOver')}
           </div>
           {!gamePlayed ? (
             <div className="mp-go-sub" style={{ fontSize: 13, color: 'var(--t2)' }}>
@@ -1839,7 +1848,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
             <div className="mp-go-sub" style={{ fontSize: 13, color: 'var(--t2)' }}>
               {tNow('mp.allOut', { q: (winner.eliminated_at_q ?? 0) + 1 })}
             </div>
-          ) : myRank > 0 && !isWinner && (
+          ) : myRank > 0 && !isWinner && !(isDraw && outcome.metric(sorted[myRank - 1]) === outcome.metric(winner)) && (
             <div className="mp-go-sub" style={{ fontSize: 13, color: 'var(--t2)' }}>
               {tNow('mp.finished', { r: ordinalText(myRank, enOrdinal) })}
             </div>
@@ -1852,7 +1861,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
               must never be the thing that pays it. */}
           {gamePlayed && myPlayer && (
             <div style={{ marginTop: 10, fontSize: 14, fontWeight: 800, color: 'var(--accent)' }}>
-              {tNow('mp.xp', { n: getMpXP(isWinner && !survivalDraw, myPlayer.score || 0) })}
+              {tNow('mp.xp', { n: getMpXP(isWinner, myPlayer.score || 0) })}
             </div>
           )}
         </div>
@@ -1897,7 +1906,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
           }}>
             {isSurvival ? tNow('mp.lastStanding') : tNow('mp.finalScores')}
           </div>
-          {isSurvival && !survivalDraw && (
+          {isSurvival && !isDraw && (
             <div style={{ fontSize: 11, color: 'var(--t3)', paddingLeft: 4, marginBottom: 6 }}>
               {tNow('mp.koRule')}
             </div>
@@ -1949,7 +1958,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
                   fontFamily: MONO, fontSize: 15,
                   fontWeight: 800, fontVariantNumeric: 'tabular-nums',
                   width: 32, textAlign: 'center',
-                  color: idx === 0 && !survivalDraw ? 'var(--gold)' : 'var(--t2)',
+                  color: idx === 0 && !isDraw ? 'var(--gold)' : 'var(--t2)',
                 }}>
                   {rankBadge(idx)}
                 </div>
