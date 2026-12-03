@@ -578,5 +578,30 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-03T19:25:53.356Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 5,
+  "listed": 49,
+  "removed": {
+   "file name: another player's whole name": 1,
+   "already in his lists": 6,
+   "file name: a joining word": 1,
+   "its text names another player": 1,
+   "under 400 px, or very wide": 3,
+   "face: more than one face": 10,
+   "face: profile: not facing the camera": 9,
+   "face: lookingDown": 1,
+   "face: soft or blurred face": 5,
+   "face: no face": 10,
+   "face: a scene, not a portrait (\"supporters\")": 1,
+   "face: low face confidence": 1
+  },
+  "measured": 37,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:55:50.464Z"
  }
 }

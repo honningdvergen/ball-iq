@@ -132,5 +132,19 @@
   },
   "added": 0,
   "at": "2026-12-03T19:10:46.468Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 1,
+  "removed": {
+   "already in his lists": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:53:00.184Z"
  }
 }

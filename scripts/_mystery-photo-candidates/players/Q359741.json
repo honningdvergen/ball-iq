@@ -55,5 +55,21 @@
   },
   "added": 0,
   "at": "2026-12-03T19:10:25.268Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 4,
+  "removed": {
+   "a scene, by its name": 1,
+   "under 400 px, or very wide": 2,
+   "a scene, by its text": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:52:33.107Z"
  }
 }

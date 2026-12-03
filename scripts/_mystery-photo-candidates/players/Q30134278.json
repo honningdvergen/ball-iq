@@ -1613,5 +1613,37 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-03T19:25:53.358Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 5,
+  "listed": 695,
+  "removed": {
+   "already in his lists": 11,
+   "file name: its name is about a club or a place, not him": 59,
+   "file name: a joining word": 37,
+   "file name: another player's last name": 11,
+   "a scene, by its name": 5,
+   "file name: another player's whole name": 1,
+   "playing now: not dated 2020 or later": 490,
+   "a scene, by its text": 9,
+   "under 400 px, or very wide": 10,
+   "its text names another player": 12,
+   "the same photograph twice": 1,
+   "face: profile: not facing the camera": 15,
+   "face: smallFace, lookingDown": 1,
+   "face: no face": 11,
+   "face: more than one face": 12,
+   "face: soft or blurred face": 7,
+   "face: offCentre, lookingDown": 1,
+   "face: lookingDown": 1,
+   "below the top level": 1
+  },
+  "measured": 49,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:48:15.228Z"
  }
 }

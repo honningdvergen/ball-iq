@@ -977,5 +977,31 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-03T19:25:00.337Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 4,
+  "listed": 67,
+  "removed": {
+   "file name: another player's last name": 7,
+   "a scene, by its name": 3,
+   "file name: a joining word": 22,
+   "already in his lists": 12,
+   "file name: another player's whole name": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "not a picture": 1,
+   "the same photograph twice": 1,
+   "under 400 px, or very wide": 10,
+   "dated outside his playing years ±1": 2,
+   "its text names another player": 1,
+   "face: low face confidence": 2,
+   "face: no face": 4
+  },
+  "measured": 6,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:48:45.041Z"
  }
 }

@@ -387,5 +387,25 @@
   "list": [],
   "at": "2026-12-03T19:23:59.571Z",
   "sharpFloor": 600
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 2,
+  "listed": 59,
+  "removed": {
+   "a scene, by its name": 4,
+   "file name: a joining word": 42,
+   "already in his lists": 1,
+   "file name: another player's last name": 5,
+   "licence or author": 3,
+   "playing now: not dated 2020 or later": 3,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:56:03.305Z"
  }
 }

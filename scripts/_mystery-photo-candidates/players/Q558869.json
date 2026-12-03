@@ -373,5 +373,26 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-03T19:25:33.335Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 4,
+  "listed": 43,
+  "removed": {
+   "already in his lists": 5,
+   "not a picture": 1,
+   "shown for another player": 1,
+   "dated outside his playing years ±1": 31,
+   "its text names another player": 1,
+   "under 400 px, or very wide": 1,
+   "face: no face": 1,
+   "face: more than one face": 2
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:52:55.343Z"
  }
 }

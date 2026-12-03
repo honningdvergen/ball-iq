@@ -139,5 +139,18 @@
   "list": [],
   "at": "2026-12-03T19:17:48.892Z",
   "sharpFloor": 300
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 0,
+  "listed": 0,
+  "removed": {},
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:50:33.105Z",
+  "none": "no reference photo of his face to match (none by name, or two that disagree with no Wikidata image to settle it)"
  }
 }

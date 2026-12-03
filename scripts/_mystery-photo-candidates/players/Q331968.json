@@ -131,5 +131,23 @@
   "clean": 1,
   "best": "Nakazawa 20080622.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 11,
+  "removed": {
+   "already in his lists": 1,
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 7,
+   "face: more than one face": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:50:11.358Z"
  }
 }

@@ -161,5 +161,21 @@
   "list": [],
   "at": "2026-12-03T19:20:16.899Z",
   "sharpFloor": 300
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 3,
+  "removed": {
+   "already in his lists": 1,
+   "file name: another player's whole name": 1,
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:52:25.091Z"
  }
 }

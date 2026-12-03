@@ -75,5 +75,21 @@
   "list": [],
   "at": "2026-12-03T19:23:39.079Z",
   "sharpFloor": 600
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 3,
+  "removed": {
+   "file name: another player's whole name": 1,
+   "the same photograph twice": 1,
+   "no standard-width thumbnail": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:55:54.035Z"
  }
 }

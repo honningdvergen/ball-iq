@@ -416,5 +416,26 @@
   "list": [],
   "at": "2026-12-03T19:24:53.142Z",
   "sharpFloor": 600
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 2,
+  "listed": 21,
+  "removed": {
+   "already in his lists": 4,
+   "file name: another player's last name": 3,
+   "file name: a joining word": 5,
+   "file name: another player's whole name": 3,
+   "its text names another player": 2,
+   "playing now: not dated 2020 or later": 2,
+   "face: more than one face": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:48:28.945Z"
  }
 }

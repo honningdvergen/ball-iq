@@ -296,5 +296,21 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-03T19:25:23.790Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 2,
+  "listed": 8,
+  "removed": {
+   "already in his lists": 4,
+   "file name: another player's whole name": 1,
+   "playing now: not dated 2020 or later": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:50:41.100Z"
  }
 }

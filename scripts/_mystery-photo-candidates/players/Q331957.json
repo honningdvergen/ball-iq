@@ -453,5 +453,23 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-03T19:25:17.725Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 4,
+  "listed": 12,
+  "removed": {
+   "file name: a joining word": 1,
+   "file name: another player's whole name": 3,
+   "already in his lists": 4,
+   "under 400 px, or very wide": 1,
+   "face: more than one face": 3
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:50:01.408Z"
  }
 }

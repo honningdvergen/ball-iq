@@ -278,5 +278,24 @@
   "list": [],
   "at": "2026-12-03T19:20:12.960Z",
   "sharpFloor": 300
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 2,
+  "listed": 13,
+  "removed": {
+   "already in his lists": 3,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 1,
+   "art, by its text or categories": 1,
+   "dated outside his playing years ±1": 6,
+   "licence or author": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:51:53.144Z"
  }
 }

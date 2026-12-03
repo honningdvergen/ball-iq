@@ -78,5 +78,21 @@
   "list": [],
   "at": "2026-12-03T19:17:44.865Z",
   "sharpFloor": 300
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 4,
+  "removed": {
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 2,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:50:29.488Z"
  }
 }

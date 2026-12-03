@@ -140,5 +140,20 @@
   "list": [],
   "at": "2026-12-03T19:18:50.849Z",
   "sharpFloor": 300
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 2,
+  "removed": {
+   "already in his lists": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:51:25.493Z"
  }
 }

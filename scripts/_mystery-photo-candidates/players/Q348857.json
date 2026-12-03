@@ -285,5 +285,27 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-03T19:25:05.701Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 20,
+  "removed": {
+   "file name: another player's last name": 2,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his lists": 2,
+   "file name: a joining word": 5,
+   "the same photograph twice": 1,
+   "passes every rule by its name and date (the main list removes it only for a reason checked later, or has it already)": 1,
+   "a scene, by its text": 2,
+   "dated outside his playing years ±1": 4,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:49:25.055Z"
  }
 }

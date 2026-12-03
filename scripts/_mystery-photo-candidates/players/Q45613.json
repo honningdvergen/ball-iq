@@ -343,5 +343,26 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-03T19:25:00.340Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 3,
+  "listed": 21,
+  "removed": {
+   "file name: another player's last name": 3,
+   "file name: a joining word": 6,
+   "file name: its name is about a club or a place, not him": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his lists": 3,
+   "the same photograph twice": 1,
+   "dated outside his playing years ±1": 1,
+   "face: no face": 5
+  },
+  "measured": 5,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:48:58.885Z"
  }
 }

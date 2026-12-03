@@ -68,5 +68,21 @@
   "list": [],
   "at": "2026-12-03T19:20:58.074Z",
   "sharpFloor": 600
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 39,
+  "removed": {
+   "face: no face": 29,
+   "face: profile: not facing the camera": 9,
+   "face: low face confidence": 1
+  },
+  "measured": 39,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:54:26.804Z"
  }
 }

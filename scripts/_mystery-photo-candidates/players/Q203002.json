@@ -1005,5 +1005,26 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-03T19:25:01.468Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 13,
+  "listed": 58,
+  "removed": {
+   "file name: another player's whole name": 2,
+   "file name: a joining word": 14,
+   "already in his lists": 13,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "not a picture": 1,
+   "shown for another player": 1,
+   "playing now: not dated 2020 or later": 25,
+   "licence or author": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:49:16.738Z"
  }
 }
