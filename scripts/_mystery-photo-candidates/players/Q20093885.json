@@ -1,0 +1,174 @@
+{
+ "id": "Q20093885",
+ "name": "Borna Sosa",
+ "era": "playing now",
+ "rank": 4031,
+ "category": "Borna Sosa",
+ "categoriesOnRecord": [
+  "Borna Sosa"
+ ],
+ "p18": [
+  "Borna sosa.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Borna Sosa"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Utrecht v Ajax 2023 van der Hoorn and Sosa.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Borna sosa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Borna_sosa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Borna_sosa.jpg/500px-Borna_sosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 626,
+    "original": false
+   },
+   "original": {
+    "w": 639,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Borna_sosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Jeollo von VfB-exklusiv.de",
+   "date": "2018-07-07",
+   "object": "Borna sosa",
+   "desc": "Borna Sosa beim offiziellen Trainingsauftakt. Aufgenommen von www.VfB-exklusiv.de",
+   "cats": [
+    "Borna Sosa"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Borna Sosa"
+    ]
+   ],
+   "photoKey": "bornasosa",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "639 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Borna Sosa).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Borna_Sosa).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Borna_Sosa%29.jpg/500px-Borna_Sosa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 857,
+    "original": false
+   },
+   "original": {
+    "w": 1415,
+    "h": 2426,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Borna_Sosa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2024-01-14 15:15:06",
+   "object": "Borna Sosa)",
+   "desc": "Deventer, zondag 14 januari 2024, seizoen 2023 / 2024 , competitiewedstrijd tussen Go Ahead Eagles en Ajax, einduitslag 2-3 (1-2)",
+   "cats": [
+    "Association football players in the rain",
+    "Borna Sosa",
+    "Go Ahead Eagles v Ajax, 14 January 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Borna Sosa"
+    ]
+   ],
+   "photoKey": "bornasosa",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Borna Sosa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1415 x 2426: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 B28 (Borna Sosa).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fredrikstad_Fotballklubb_v_Crystal_Palace_FC,_28_August_2025_B28_(Borna_Sosa).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_B28_%28Borna_Sosa%29.jpg/500px-Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_B28_%28Borna_Sosa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 757,
+    "original": false
+   },
+   "original": {
+    "w": 807,
+    "h": 1221,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_B28_%28Borna_Sosa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "MichaelEmilio",
+   "date": "2025-08-28 18:57:02",
+   "object": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 B28 (Borna Sosa)",
+   "desc": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 A01.jpg",
+   "cats": [
+    "Borna Sosa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Borna Sosa"
+    ]
+   ],
+   "photoKey": "fredrikstadfotballklubbvcrystalpalacefc28august2025b28bornasosa",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Borna Sosa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "807 x 1221: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:41:38.588Z"
+}

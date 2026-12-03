@@ -1,0 +1,515 @@
+{
+ "id": "Q18157457",
+ "name": "Kristoffer Ajer",
+ "era": "playing now",
+ "rank": 4023,
+ "category": "Kristoffer Ajer",
+ "categoriesOnRecord": [
+  "Kristoffer Ajer"
+ ],
+ "p18": [
+  "Kristoffer Vassbakk Ajer France v Norway 26 June 26-013.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 43,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 2,
+  "description: another player's whole name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kristoffer Ajer"
+   ],
+   "files": 68,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 68,
+ "someoneElse": [
+  [
+   "Alex Scott and Kristoffer Ajer 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brentford and Sunderland Players waiting 05092026 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Granit Xhaka and Kristoffer Ajer 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Igor Thiago, Kevin Schade and Kristoffer Ajer 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Kristoffer Ajer Alexander Sorloth Morocco v Norway 7 June 2026-132.jpg",
+   "another player's whole name",
+   "alexander sorloth"
+  ],
+  [
+   "Kristoffer Ajer, Jannik Schuster and Daniel Ballard 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Kristoffer Ajer, Nordi Mukiele and Jannik Schuster 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mathias Jensen and Kristoffer Ajer 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Norway Italy - June 2025 E 21 (cropped).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Norway Italy - June 2025 E 21.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Yehor Yarmolyuk, Nathan Collins, Marcos Senesi and Kristoffer Ajer 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Brentford v Sunderland 05092026 (05).jpg",
+   "its text names another player",
+   "\"kevin danso\""
+  ],
+  [
+   "Brentford v Sunderland 05092026 (06).jpg",
+   "description: another player's whole name",
+   "keane lewis potter"
+  ],
+  [
+   "Brentford v Sunderland 05092026 (10).jpg",
+   "description: another player's whole name",
+   "enzo le fee"
+  ],
+  [
+   "Brentford v Sunderland 05092026 (11).jpg",
+   "its text names another player",
+   "\"thomas meunier\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kristoffer Ajer 05092026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kristoffer_Ajer_05092026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Kristoffer_Ajer_05092026_%281%29.jpg/500px-Kristoffer_Ajer_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 502,
+    "original": false
+   },
+   "original": {
+    "w": 3875,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Kristoffer_Ajer_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 13:23:24",
+   "object": "Kristoffer Ajer 05092026 (1)",
+   "desc": "Kristoffer Ajer arriving at Brentford Community Stadium prior to the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Kristoffer Ajer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kristoffer Ajer"
+    ]
+   ],
+   "photoKey": "kristofferajer050920261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kristoffer Ajer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3875 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kristoffer Ajer 02082025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kristoffer_Ajer_02082025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Kristoffer_Ajer_02082025_%281%29.jpg/500px-Kristoffer_Ajer_02082025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Kristoffer_Ajer_02082025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02 17:32:41",
+   "object": "Kristoffer Ajer 02082025 (1)",
+   "desc": "Kristoffer Ajer pictured after the match between Queens Park Rangers and Brentford on 2 August 2025.",
+   "cats": [
+    "Kristoffer Ajer",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kristoffer Ajer"
+    ]
+   ],
+   "photoKey": "kristofferajer020820251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kristoffer Ajer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Kristoffer Ajer Morocco v Norway 7 June 2026-57 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kristoffer_Ajer_Morocco_v_Norway_7_June_2026-57_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kristoffer_Ajer_Morocco_v_Norway_7_June_2026-57_%28cropped%29.jpg/500px-Kristoffer_Ajer_Morocco_v_Norway_7_June_2026-57_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 1624,
+    "h": 2162,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Kristoffer_Ajer_Morocco_v_Norway_7_June_2026-57_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 15:00:00",
+   "object": "Kristoffer Ajer Morocco v Norway 7 June 2026-57 (cropped)",
+   "desc": "Kristoffer Ajer during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Kristoffer Ajer",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kristoffer Ajer"
+    ]
+   ],
+   "photoKey": "kristofferajermoroccovnorway7june202657",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kristoffer Ajer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1624 x 2162: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Kristoffer Ajer Morocco v Norway 7 June 2026-159.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kristoffer_Ajer_Morocco_v_Norway_7_June_2026-159.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Kristoffer_Ajer_Morocco_v_Norway_7_June_2026-159.jpg/500px-Kristoffer_Ajer_Morocco_v_Norway_7_June_2026-159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 18916,
+    "h": 28380,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Kristoffer_Ajer_Morocco_v_Norway_7_June_2026-159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 16:28:56",
+   "object": "Kristoffer Ajer Morocco v Norway 7 June 2026-159",
+   "desc": "Kristoffer Ajer during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Kristoffer Ajer",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kristoffer Ajer"
+    ]
+   ],
+   "photoKey": "kristofferajermoroccovnorway7june2026159",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kristoffer Ajer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "18916 x 28380: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Kristoffer Ajer Morocco v Norway 7 June 2026-57.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kristoffer_Ajer_Morocco_v_Norway_7_June_2026-57.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Kristoffer_Ajer_Morocco_v_Norway_7_June_2026-57.jpg/500px-Kristoffer_Ajer_Morocco_v_Norway_7_June_2026-57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Kristoffer_Ajer_Morocco_v_Norway_7_June_2026-57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 15:00:00",
+   "object": "Kristoffer Ajer Morocco v Norway 7 June 2026-57",
+   "desc": "Kristoffer Ajer during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Kristoffer Ajer",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kristoffer Ajer"
+    ]
+   ],
+   "photoKey": "kristofferajermoroccovnorway7june202657",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kristoffer Ajer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Kristoffer Ajer 02082025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kristoffer_Ajer_02082025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Kristoffer_Ajer_02082025_%282%29.jpg/500px-Kristoffer_Ajer_02082025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Kristoffer_Ajer_02082025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02 17:32:43",
+   "object": "Kristoffer Ajer 02082025 (2)",
+   "desc": "Kristoffer Ajer pictured after the match between Queens Park Rangers and Brentford on 2 August 2025.",
+   "cats": [
+    "Kristoffer Ajer",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kristoffer Ajer"
+    ]
+   ],
+   "photoKey": "kristofferajer020820252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kristoffer Ajer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Kristoffer Ajer Morocco v Norway 7 June 2026-7.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kristoffer_Ajer_Morocco_v_Norway_7_June_2026-7.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Kristoffer_Ajer_Morocco_v_Norway_7_June_2026-7.jpg/500px-Kristoffer_Ajer_Morocco_v_Norway_7_June_2026-7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Kristoffer_Ajer_Morocco_v_Norway_7_June_2026-7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 14:26:54",
+   "object": "Kristoffer Ajer Morocco v Norway 7 June 2026-7",
+   "desc": "Kristoffer Ajer during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Kristoffer Ajer",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kristoffer Ajer"
+    ]
+   ],
+   "photoKey": "kristofferajermoroccovnorway7june20267",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kristoffer Ajer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Kristoffer Ajer 02082025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kristoffer_Ajer_02082025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Kristoffer_Ajer_02082025_%283%29.jpg/500px-Kristoffer_Ajer_02082025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Kristoffer_Ajer_02082025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02 17:32:44",
+   "object": "Kristoffer Ajer 02082025 (3)",
+   "desc": "Kristoffer Ajer pictured after the match between Queens Park Rangers and Brentford on 2 August 2025.",
+   "cats": [
+    "Kristoffer Ajer",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kristoffer Ajer"
+    ]
+   ],
+   "photoKey": "kristofferajer020820253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kristoffer Ajer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Kristoffer Ajer 02082025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kristoffer_Ajer_02082025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kristoffer_Ajer_02082025_%284%29.jpg/500px-Kristoffer_Ajer_02082025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Kristoffer_Ajer_02082025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02 17:32:45",
+   "object": "Kristoffer Ajer 02082025 (4)",
+   "desc": "Kristoffer Ajer pictured after the match between Queens Park Rangers and Brentford on 2 August 2025.",
+   "cats": [
+    "Kristoffer Ajer",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kristoffer Ajer"
+    ]
+   ],
+   "photoKey": "kristofferajer020820254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kristoffer Ajer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-03T23:41:26.685Z"
+}

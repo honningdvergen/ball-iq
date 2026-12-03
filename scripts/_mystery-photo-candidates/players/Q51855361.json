@@ -1,0 +1,129 @@
+{
+ "id": "Q51855361",
+ "name": "Moussa Diaby",
+ "era": "playing now",
+ "rank": 4075,
+ "category": "Moussa Diaby",
+ "categoriesOnRecord": [
+  "Moussa Diaby"
+ ],
+ "p18": [
+  "Moussa Diaby, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Moussa Diaby"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "FC Salzburg gegen Paris St. Germain (UEFA Youth League-21. Februar 2017) 24.jpg",
+   "another player's last name",
+   "germain"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Moussa Diaby, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moussa_Diaby,_2022-07-31,_Saisoner%C3%B6ffnung_Bayer_04,_Leverkusen_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Moussa_Diaby%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg/500px-Moussa_Diaby%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 863,
+    "original": false
+   },
+   "original": {
+    "w": 2248,
+    "h": 3880,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Moussa_Diaby%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pyaet",
+   "date": "2022-07-31 13:29:16",
+   "object": "Moussa Diaby, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1)",
+   "desc": "Moussa Diaby auf der Saisoneröffnung 2022/23 von Bayer 04 Leverkusen",
+   "cats": [
+    "Moussa Diaby"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Moussa Diaby"
+    ]
+   ],
+   "photoKey": "moussadiaby20220731saisoneroffnungbayer04leverkusen1",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2248 x 3880: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Moussa Diaby, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moussa_Diaby,_2022-07-31,_Saisoner%C3%B6ffnung_Bayer_04,_Leverkusen_(1)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Moussa_Diaby%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29_%28cropped%29.jpg/500px-Moussa_Diaby%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 661,
+    "original": false
+   },
+   "original": {
+    "w": 1459,
+    "h": 1930,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Moussa_Diaby%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pyaet",
+   "date": "2022-07-31 13:29:16",
+   "object": "Moussa Diaby, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1) (cropped)",
+   "desc": "Moussa Diaby auf der Saisoneröffnung 2022/23 von Bayer 04 Leverkusen",
+   "cats": [
+    "Moussa Diaby"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moussa Diaby"
+    ]
+   ],
+   "photoKey": "moussadiaby20220731saisoneroffnungbayer04leverkusen1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moussa Diaby\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1459 x 1930: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:42:50.638Z"
+}

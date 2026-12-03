@@ -1,0 +1,133 @@
+{
+ "id": "Q27839155",
+ "name": "Ben White",
+ "era": "playing now",
+ "rank": 4042,
+ "category": "Ben White (association football player born 1997)",
+ "categoriesOnRecord": [
+  "Ben White (association football player born 1997)"
+ ],
+ "p18": [
+  "Ben White 2018.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 28,
+  "under 400 px, or very wide": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ben White (association football player born 1997)"
+   ],
+   "files": 39,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 39,
+ "someoneElse": [
+  [
+   "Jakub Kiwior Arsenal (cropped).jpg",
+   "another player's whole name",
+   "jakub kiwior"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ben White 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ben_White_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Ben_White_2018.jpg/500px-Ben_White_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1990,
+    "h": 2656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Ben_White_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2018-08-03 19:19",
+   "object": "Ben White 2018",
+   "desc": "BHA v FC Nantes pre season 03 08 2018-34.jpg",
+   "cats": [
+    "Ben White (association football player born 1997)",
+    "Brighton & Hove Albion vs FC Nantes, 3 August 2018"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ben White (association football player born 1997)"
+    ]
+   ],
+   "photoKey": "benwhite2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1990 x 2656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ben White 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ben_White_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Ben_White_2015.jpg/500px-Ben_White_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1713,
+    "h": 2285,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Ben_White_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2015-07-18 14:17",
+   "object": "Ben White 2015",
+   "desc": "Lewes 0 BHA 0 18 July 2015-047.jpg",
+   "cats": [
+    "Ben White (association football player born 1997)",
+    "Lewes v Brighton Hove & Albion, 2015-07-18"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ben White (association football player born 1997)"
+    ]
+   ],
+   "photoKey": "benwhite2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ben White (association football player born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1713 x 2285: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:42:10.768Z"
+}

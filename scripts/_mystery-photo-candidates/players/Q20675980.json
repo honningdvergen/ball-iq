@@ -1,0 +1,921 @@
+{
+ "id": "Q20675980",
+ "name": "Sander Berge",
+ "era": "playing now",
+ "rank": 4033,
+ "category": "Sander Berge",
+ "categoriesOnRecord": [
+  "Sander Berge"
+ ],
+ "p18": [
+  "Sander Berge France v Norway 26 June 26-025.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 41,
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: another player's whole name": 1,
+  "a scene, by its text": 4,
+  "his whole name is not in its name or description": 80,
+  "under 400 px, or very wide": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sander Berge"
+   ],
+   "files": 151,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 151,
+ "someoneElse": [
+  [
+   "Aaron Wan-Bissaka, Mark Robson, Sander Berge and Issa Diop 04032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Alex Iwobi, Nico González and Sander Berge 07112026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Amar Dedić and Sander Berge 07112026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ashley Barnes, Sander Berge and Chris Kavanagh 21032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Benjamin Lecomte, Josh King, Sander Berge and Harry Wilson 01112025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Bruno Guimarães, Lewis Hall, Sander Berge, Sven Botman and Rodrigo Muniz 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Dan Burn and Sander Berge 07112026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "David Affengruber, Konstantinos Tzolakis, Oli McBurnie and Sander Berge 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "David Affengruber, Sander Berge and Josh King 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "David Affengruber, Sander Berge and Shea Charles 07112026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Emile Smith Rowe and Sander Berge 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Fulham v West Ham United 14092024 (8).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Fulham vs Brighton & Hove Albion 24012026 (4).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham vs Burnley on 23 December 2023 (1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham vs Burnley on 23 December 2023 (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham vs Burnley on 23 December 2023 (3).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Joachim Andersen, Sander Berge and Alex Iwobi 13092025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Kylian Mbappe France v Norway 26 June 26-040.jpg",
+   "another player's whole name",
+   "kylian mbappe"
+  ],
+  [
+   "Lucas Herrington, Regan Slater, Shea Charles and Sander Berge 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mark Robson and Sander Berge 04032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Norway Italy - June 2025 E 05.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Norway Italy - June 2025 E 25 (cropped).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Norway Italy - June 2025 E 25.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Oscar Bobb, Calvin Bassey and Sander Berge 07112026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Oscar Bobb, Dan Burn and Sander Berge 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Regan Slater, Josh King and Sander Berge 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sander Berge and Blake Antrobus 07112026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sander Berge and David Affengruber 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sander Berge and Malick Thiaw 07112026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sander Berge and Nick Woltemade 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sander Berge and Regan Slater 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sander Berge and Robert Jones 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sander Berge and Rodrigo Muniz 07112026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sander Berge and Sean Neave 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sander Berge and Sven Botman 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sander Berge, Antonee Robinson and Timothy Castagne 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sander Berge, Bruno Guimarães and Emile Smith Rowe 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sander Berge, Harry Wilson and Josh King 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sander Berge, Malick Thiaw and Nico González 07112026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sander Berge, Regan Slater and Lucas Herrington 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sander Berge, William Osula, Lewis Hall and Lukáš Horníček 07112026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sorba Thomas and Sander Berge 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "William Osula, Sander Berge and Amar Dedić 07112026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sander Berge France v Norway 26 June 26-025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sander_Berge_France_v_Norway_26_June_26-025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sander_Berge_France_v_Norway_26_June_26-025.jpg/500px-Sander_Berge_France_v_Norway_26_June_26-025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Sander_Berge_France_v_Norway_26_June_26-025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-26 14:33:19",
+   "object": "Sander Berge France v Norway 26 June 26-025",
+   "desc": "Sander Berge during France v Norway on 26 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 61, Norway v France",
+    "Sander Berge",
+    "WikiPortraits at 2026 FIFA World Cup (France v Norway, 26 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sander Berge"
+    ]
+   ],
+   "photoKey": "sanderbergefrancevnorway26june26025",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Sander Berge 01112025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sander_Berge_01112025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Sander_Berge_01112025_%281%29.jpg/500px-Sander_Berge_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 772,
+    "original": false
+   },
+   "original": {
+    "w": 1367,
+    "h": 2111,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Sander_Berge_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 13:30:49",
+   "object": "Sander Berge 01112025 (1)",
+   "desc": "Sander Berge arriving at Craven Cottage prior to the match between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Fulham v Wolverhampton Wanderers, 1 November 2025",
+    "Sander Berge"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sander Berge"
+    ]
+   ],
+   "photoKey": "sanderberge011120251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sander Berge\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1367 x 2111: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Sander Berge 01112025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sander_Berge_01112025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Sander_Berge_01112025_%282%29.jpg/500px-Sander_Berge_01112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 729,
+    "original": false
+   },
+   "original": {
+    "w": 1777,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Sander_Berge_01112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 14:23:16",
+   "object": "Sander Berge 01112025 (2)",
+   "desc": "Sander Berge training prior to the match between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Fulham v Wolverhampton Wanderers, 1 November 2025",
+    "Sander Berge"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sander Berge"
+    ]
+   ],
+   "photoKey": "sanderberge011120252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sander Berge\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1777 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Sander Berge 0604202 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sander_Berge_0604202_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Sander_Berge_0604202_%281%29.jpg/500px-Sander_Berge_0604202_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 688,
+    "original": false
+   },
+   "original": {
+    "w": 1786,
+    "h": 2459,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Sander_Berge_0604202_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:36:24",
+   "object": "Sander Berge 0604202 (1)",
+   "desc": "Sander Berge arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025.",
+   "cats": [
+    "Fulham v Liverpool, 6 April 2025",
+    "Sander Berge"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sander Berge"
+    ]
+   ],
+   "photoKey": "sanderberge06042021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sander Berge\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1786 x 2459: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Sander Berge 07112026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sander_Berge_07112026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Sander_Berge_07112026_%281%29.jpg/500px-Sander_Berge_07112026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 816,
+    "original": false
+   },
+   "original": {
+    "w": 2381,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Sander_Berge_07112026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-11-07 16:06:52",
+   "object": "Sander Berge 07112026 (1)",
+   "desc": "Sander Berge during the match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 7 November 2026",
+    "Sander Berge"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sander Berge"
+    ]
+   ],
+   "photoKey": "sanderberge071120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sander Berge\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2381 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Sander Berge 13092025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sander_Berge_13092025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Sander_Berge_13092025_%281%29.jpg/500px-Sander_Berge_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 483,
+    "original": false
+   },
+   "original": {
+    "w": 2683,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Sander_Berge_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:30:41",
+   "object": "Sander Berge 13092025 (1)",
+   "desc": "Sander Berge arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Sander Berge"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sander Berge"
+    ]
+   ],
+   "photoKey": "sanderberge130920251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sander Berge\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2683 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Sander Berge 13092025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sander_Berge_13092025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Sander_Berge_13092025_%282%29.jpg/500px-Sander_Berge_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 534,
+    "original": false
+   },
+   "original": {
+    "w": 2426,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Sander_Berge_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:30:41",
+   "object": "Sander Berge 13092025 (2)",
+   "desc": "Sander Berge arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Sander Berge"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sander Berge"
+    ]
+   ],
+   "photoKey": "sanderberge130920252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sander Berge\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2426 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Sander Berge 14092024 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sander_Berge_14092024_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Sander_Berge_14092024_%281%29.jpg/500px-Sander_Berge_14092024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 634,
+    "original": false
+   },
+   "original": {
+    "w": 2131,
+    "h": 2703,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Sander_Berge_14092024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-09-14 18:03:41",
+   "object": "Sander Berge 14092024 (1)",
+   "desc": "Sander Berge signing autographs after the Premier League match between Fulham FC and West Ham United FC",
+   "cats": [
+    "Fulham v West Ham United, 14 September 2024",
+    "Photographs by Timmy96 in September 2024",
+    "Sander Berge"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sander Berge"
+    ]
+   ],
+   "photoKey": "sanderberge140920241",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sander Berge\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2131 x 2703: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Sander Berge 14092024 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sander_Berge_14092024_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sander_Berge_14092024_%282%29.jpg/500px-Sander_Berge_14092024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 539,
+    "original": false
+   },
+   "original": {
+    "w": 2357,
+    "h": 2541,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Sander_Berge_14092024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-09-14 18:03:44",
+   "object": "Sander Berge 14092024 (2)",
+   "desc": "Sander Berge signing autographs after the Premier League match between Fulham FC and West Ham United FC",
+   "cats": [
+    "Fulham v West Ham United, 14 September 2024",
+    "Photographs by Timmy96 in September 2024",
+    "Sander Berge"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sander Berge"
+    ]
+   ],
+   "photoKey": "sanderberge140920242",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sander Berge\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2357 x 2541: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Sander Berge 14092024 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sander_Berge_14092024_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sander_Berge_14092024_%283%29.jpg/500px-Sander_Berge_14092024_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 620,
+    "original": false
+   },
+   "original": {
+    "w": 1284,
+    "h": 1593,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sander_Berge_14092024_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-09-14 18:04:00",
+   "object": "Sander Berge 14092024 (3)",
+   "desc": "Sander Berge signing autographs after the Premier League match between Fulham FC and West Ham United FC",
+   "cats": [
+    "Fulham v West Ham United, 14 September 2024",
+    "Photographs by Timmy96 in September 2024",
+    "Sander Berge"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sander Berge"
+    ]
+   ],
+   "photoKey": "sanderberge140920243",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sander Berge\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1284 x 1593: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Sander Berge 20042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sander_Berge_20042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sander_Berge_20042025_%281%29.jpg/500px-Sander_Berge_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 569,
+    "original": false
+   },
+   "original": {
+    "w": 1267,
+    "h": 1442,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Sander_Berge_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:28:23",
+   "object": "Sander Berge 20042025 (1)",
+   "desc": "Sander Berge arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Sander Berge"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sander Berge"
+    ]
+   ],
+   "photoKey": "sanderberge200420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sander Berge\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1267 x 1442: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Sander Berge 24012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sander_Berge_24012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Sander_Berge_24012026_%281%29.jpg/500px-Sander_Berge_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 758,
+    "original": false
+   },
+   "original": {
+    "w": 2280,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Sander_Berge_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 13:24:06",
+   "object": "Sander Berge 24012026 (1)",
+   "desc": "Sander Berge arriving at Craven Cottage prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Sander Berge"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sander Berge"
+    ]
+   ],
+   "photoKey": "sanderberge240120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sander Berge\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2280 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Sander Berge 24052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sander_Berge_24052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Sander_Berge_24052026_%281%29.jpg/500px-Sander_Berge_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 781,
+    "original": false
+   },
+   "original": {
+    "w": 2488,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Sander_Berge_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 17:09:39",
+   "object": "Sander Berge 24052026 (1)",
+   "desc": "Sander Berge looking on during the match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 24 May 2026",
+    "Sander Berge"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sander Berge"
+    ]
+   ],
+   "photoKey": "sanderberge240520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sander Berge\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2488 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Sander Berge 04032026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sander_Berge_04032026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Sander_Berge_04032026_%281%29.jpg/500px-Sander_Berge_04032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 346,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Sander_Berge_04032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-04 19:28:47",
+   "object": "Sander Berge 04032026 (1)",
+   "desc": "Sander Berge looking on during the match between Fulham and West Ham United.",
+   "cats": [
+    "Fulham v West Ham United, 4 March 2026",
+    "Sander Berge"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sander Berge"
+    ]
+   ],
+   "photoKey": "sanderberge040320261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sander Berge\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Sander Berge 24012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sander_Berge_24012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Sander_Berge_24012026_%282%29.jpg/500px-Sander_Berge_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Sander_Berge_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 15:58:54",
+   "object": "Sander Berge 24012026 (2)",
+   "desc": "Sander Berge walking to his way to the pitch, as the second-half match between Fulham and Brighton and Hove Albion about to begin.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Sander Berge"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sander Berge"
+    ]
+   ],
+   "photoKey": "sanderberge240120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sander Berge\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 15,
+ "at": "2026-12-03T23:41:52.853Z"
+}

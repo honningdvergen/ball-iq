@@ -1,0 +1,307 @@
+{
+ "id": "Q14856634",
+ "name": "Vincent Janssen",
+ "era": "playing now",
+ "rank": 3999,
+ "category": "Vincent Janssen",
+ "categoriesOnRecord": [
+  "Vincent Janssen"
+ ],
+ "p18": [
+  "20160604 AUT NED 8898.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Vincent Janssen"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Gomis and Neustädter in a header duel (October 2017).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20160604 AUT NED 8898.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20160604_AUT_NED_8898.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/20160604_AUT_NED_8898.jpg/500px-20160604_AUT_NED_8898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1100,
+    "h": 1467,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/20160604_AUT_NED_8898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2016-06-04 20:27:12",
+   "object": "20160604 AUT NED 8898",
+   "desc": "Wien, 4.6.2016, ÖFB Laenderspiel - Österreich vs Niederlande. Bild zeigt Vincent Janssen (NED).",
+   "cats": [
+    "Austria - Netherlands, 4 Juni 2016",
+    "Vincent Janssen"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Vincent Janssen"
+    ]
+   ],
+   "photoKey": "20160604autned8898",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1100 x 1467: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Vincent Janssen Penalty (25866552990).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincent_Janssen_Penalty_(25866552990).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Vincent_Janssen_Penalty_%2825866552990%29.jpg/500px-Vincent_Janssen_Penalty_%2825866552990%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3534,
+    "h": 2355,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Vincent_Janssen_Penalty_%2825866552990%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "cchana from London, UK",
+   "date": "2016-03-29 20:15",
+   "object": "Vincent Janssen Penalty (25866552990)",
+   "desc": "Vincent Janssen lining up to take a penalty against England at Wembley for the Netherlands.",
+   "cats": [
+    "Vincent Janssen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vincent Janssen"
+    ]
+   ],
+   "photoKey": "vincentjanssenpenalty25866552990",
+   "photoNumber": "25866552990",
+   "passed": [
+    "in his own category \"Vincent Janssen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3534 x 2355: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Vincent Janssen at Timbers v Dynamo 1 November 2026 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincent_Janssen_at_Timbers_v_Dynamo_1_November_2026_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Vincent_Janssen_at_Timbers_v_Dynamo_1_November_2026_04.jpg/500px-Vincent_Janssen_at_Timbers_v_Dynamo_1_November_2026_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 546,
+    "original": false
+   },
+   "original": {
+    "w": 3646,
+    "h": 3978,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vincent_Janssen_at_Timbers_v_Dynamo_1_November_2026_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Joe Peacock",
+   "date": "2026-11-01 22:01:26",
+   "object": "Vincent Janssen at Timbers v Dynamo 1 November 2026 04",
+   "desc": "Vincent Janssen at the MLS game between the Portland Timbers and Houston Dynamo on 1 November 2026",
+   "cats": [
+    "Vincent Janssen",
+    "WikiPortraits at 2026 Major League Soccer season (Portland Timbers v Houston Dynamo, 1 November 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vincent Janssen"
+    ]
+   ],
+   "photoKey": "vincentjanssenattimbersvdynamo1november202604",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vincent Janssen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3646 x 3978: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Vincent Janssen at Timbers v Dynamo 1 November 2026 05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincent_Janssen_at_Timbers_v_Dynamo_1_November_2026_05.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Vincent_Janssen_at_Timbers_v_Dynamo_1_November_2026_05.jpg/500px-Vincent_Janssen_at_Timbers_v_Dynamo_1_November_2026_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 936,
+    "original": false
+   },
+   "original": {
+    "w": 2730,
+    "h": 5113,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Vincent_Janssen_at_Timbers_v_Dynamo_1_November_2026_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Joe Peacock",
+   "date": "2026-11-01 20:17:57",
+   "object": "Vincent Janssen at Timbers v Dynamo 1 November 2026 05",
+   "desc": "Vincent Janssen at the MLS game between the Portland Timbers and Houston Dynamo on 1 November 2026",
+   "cats": [
+    "Vincent Janssen",
+    "WikiPortraits at 2026 Major League Soccer season (Portland Timbers v Houston Dynamo, 1 November 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vincent Janssen"
+    ]
+   ],
+   "photoKey": "vincentjanssenattimbersvdynamo1november202605",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vincent Janssen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2730 x 5113: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Netherlands starting XI (26047000842) Vincent Janssen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Netherlands_starting_XI_(26047000842)_Vincent_Janssen.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Netherlands_starting_XI_%2826047000842%29_Vincent_Janssen.jpg/500px-Netherlands_starting_XI_%2826047000842%29_Vincent_Janssen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1003,
+    "original": false
+   },
+   "original": {
+    "w": 630,
+    "h": 1264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Netherlands_starting_XI_%2826047000842%29_Vincent_Janssen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "cchana from London, UK",
+   "date": "2016-03-29 19:01",
+   "object": "Netherlands starting XI (26047000842) Vincent Janssen",
+   "desc": "Netherlands starting XI",
+   "cats": [
+    "Vincent Janssen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vincent Janssen"
+    ]
+   ],
+   "photoKey": "netherlandsstartingxi26047000842vincentjanssen",
+   "photoNumber": "26047000842",
+   "passed": [
+    "in his own category \"Vincent Janssen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "630 x 1264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Finn Surman at Timbers v Dynamo 1 November 2026 05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Finn_Surman_at_Timbers_v_Dynamo_1_November_2026_05.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Finn_Surman_at_Timbers_v_Dynamo_1_November_2026_05.jpg/500px-Finn_Surman_at_Timbers_v_Dynamo_1_November_2026_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 420,
+    "original": false
+   },
+   "original": {
+    "w": 4070,
+    "h": 3416,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Finn_Surman_at_Timbers_v_Dynamo_1_November_2026_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Joe Peacock",
+   "date": "2026-11-01 21:19:31",
+   "object": "Finn Surman at Timbers v Dynamo 1 November 2026 05",
+   "desc": "Finn Surman and Vincent Janssen at the MLS game between the Portland Timbers and Houston Dynamo on 1 November 2026",
+   "cats": [
+    "Finn Surman",
+    "Vincent Janssen",
+    "WikiPortraits at 2026 Major League Soccer season (Portland Timbers v Houston Dynamo, 1 November 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vincent Janssen"
+    ]
+   ],
+   "photoKey": "finnsurmanattimbersvdynamo1november202605",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vincent Janssen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4070 x 3416: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T23:41:16.614Z"
+}

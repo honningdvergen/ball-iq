@@ -1,0 +1,47 @@
+{
+ "id": "Q110483835",
+ "name": "Jobe Bellingham",
+ "era": "playing now",
+ "rank": 4070,
+ "category": "Jobe Bellingham",
+ "categoriesOnRecord": [
+  "Jobe Bellingham"
+ ],
+ "p18": [
+  "Jobe Bellingham May 2022.jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jobe Bellingham"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "doubts": [
+  [
+   "Jobe Bellingham Jan 2022.png",
+   "description: another player's last name",
+   "andrew"
+  ],
+  [
+   "Jobe Bellingham May 2022.jpg",
+   "description: another player's last name",
+   "andrew"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:42:40.552Z"
+}

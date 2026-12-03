@@ -1,0 +1,113 @@
+{
+ "id": "Q99328435",
+ "name": "Amadou Onana",
+ "era": "playing now",
+ "rank": 4076,
+ "category": "Amadou Onana",
+ "categoriesOnRecord": [
+  "Amadou Onana"
+ ],
+ "p18": [
+  "Amadou Onana USMNT v Belgium Mar 28 2026-96 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "file name: a joining word": 3,
+  "file name: another player's whole name": 1,
+  "also in another person's category": 2,
+  "description: another player's last name": 4,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Amadou Onana"
+   ],
+   "files": 22,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 22,
+ "someoneElse": [
+  [
+   "RC Lens - Lille OSC (17-09-2021) 10.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 41.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 9 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 9.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 08 (Célio Pompeu, Amadou Onana).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 08.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tim Ream USMNT v Belgium Mar 28 2026-165.jpg",
+   "another player's whole name",
+   "tim ream"
+  ]
+ ],
+ "doubts": [
+  [
+   "Amadou Onana Belgium v USA 6 July 2026-070.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Weston McKennie\")"
+  ],
+  [
+   "Amadou Onana USMNT v Belgium Mar 28 2026-135.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Amadou Onana USMNT v Belgium Mar 28 2026-77.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Amadou Onana USMNT v Belgium Mar 28 2026-96 (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Amadou Onana USMNT v Belgium Mar 28 2026-96.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Amadou Onana WC2022.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Stephen Eustáquio\")"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:42:54.736Z"
+}

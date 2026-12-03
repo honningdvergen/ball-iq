@@ -1,0 +1,175 @@
+{
+ "id": "Q694852",
+ "name": "Mitchell Weiser",
+ "era": "playing now",
+ "rank": 4213,
+ "category": "Mitchell Weiser",
+ "categoriesOnRecord": [
+  "Mitchell Weiser"
+ ],
+ "p18": [
+  "Mitchell-Weiser-2018-08-19.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mitchell Weiser"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "2017083195656 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0029 - DV3P6355 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083195657 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0030 - DV3P6356 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083195658 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0032 - DV3P6358 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083195700 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0034 - DV3P6360 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083200950 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0144 - DV3P6470 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083202327 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0161 - AK8I2974 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083202509 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0318 - DV3P6644 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083202511 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0327 - DV3P6653 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083202512 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0330 - DV3P6656 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083202516 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0342 - DV3P6668 mod.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mitchell-Weiser-2018-08-19.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mitchell-Weiser-2018-08-19.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mitchell-Weiser-2018-08-19.jpg/500px-Mitchell-Weiser-2018-08-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Mitchell-Weiser-2018-08-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fuguito",
+   "date": "2018-08-19 14:20:23",
+   "object": "Mitchell-Weiser-2018-08-19",
+   "desc": "Mitchell Weiser, deutscher Fußballspieler.",
+   "cats": [
+    "Mitchell Weiser"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mitchell Weiser"
+    ]
+   ],
+   "photoKey": "mitchellweiser20180819",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "900 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "2014-05-18 Mitchell Weiser.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-05-18_Mitchell_Weiser.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2014-05-18_Mitchell_Weiser.jpg/500px-2014-05-18_Mitchell_Weiser.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 688,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 963,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/2014-05-18_Mitchell_Weiser.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Michael Lucan",
+   "date": "2014-05-18",
+   "object": "2014-05-18 Mitchell Weiser",
+   "desc": "Der Fußballspieler Mitchell Weiser während der Double-Feier des FC Bayern auf dem Münchner Rathaus-Balkon.",
+   "cats": [
+    "Files by Michael Lucan",
+    "Mitchell Weiser"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mitchell Weiser"
+    ]
+   ],
+   "photoKey": "20140518mitchellweiser",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mitchell Weiser\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "700 x 963: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:43:32.601Z"
+}

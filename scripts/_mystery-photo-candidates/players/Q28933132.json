@@ -1,0 +1,469 @@
+{
+ "id": "Q28933132",
+ "name": "Jørgen Strand Larsen",
+ "era": "playing now",
+ "rank": 4044,
+ "category": "Jørgen Strand Larsen",
+ "categoriesOnRecord": [
+  "Jørgen Strand Larsen"
+ ],
+ "p18": [
+  "Jorgen Strand Larsen France v Norway 26 June 26-152.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's whole name": 3,
+  "a scene, by its text": 3,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jørgen Strand Larsen"
+   ],
+   "files": 29,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 29,
+ "someoneElse": [
+  [
+   "António Ascensão and Jørgen Strand Larsen 01112025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea and Wolves teams line up 20 January 2025.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Dayot Upamecano Jorgen Strand Larsen France v Norway 26 June 26-098.jpg",
+   "another player's whole name",
+   "dayot upamecano"
+  ],
+  [
+   "Jorgen Strand Larsen Dayot Upamecano France v Norway 26 June 26-129.jpg",
+   "another player's whole name",
+   "dayot upamecano"
+  ],
+  [
+   "Ladislav Krejčí and Jørgen Strand Larsen 01112025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Manu Kone Jorgen Strand Larsen Maxence Lacroix France v Norway 26 June 26-146.jpg",
+   "another player's whole name",
+   "manu kone"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jorgen Strand Larsen France v Norway 26 June 26-152.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jorgen_Strand_Larsen_France_v_Norway_26_June_26-152.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Jorgen_Strand_Larsen_France_v_Norway_26_June_26-152.jpg/500px-Jorgen_Strand_Larsen_France_v_Norway_26_June_26-152.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Jorgen_Strand_Larsen_France_v_Norway_26_June_26-152.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-26 16:43:48",
+   "object": "Jorgen Strand Larsen France v Norway 26 June 26-152",
+   "desc": "Jorgen Strand Larsen during France v Norway on 26 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 61, Norway v France",
+    "Jørgen Strand Larsen",
+    "WikiPortraits at 2026 FIFA World Cup (France v Norway, 26 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jørgen Strand Larsen"
+    ]
+   ],
+   "photoKey": "jorgenstrandlarsenfrancevnorway26june26152",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jørgen Strand Larsen 01112025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:J%C3%B8rgen_Strand_Larsen_01112025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/J%C3%B8rgen_Strand_Larsen_01112025_%282%29.jpg/500px-J%C3%B8rgen_Strand_Larsen_01112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 954,
+    "original": false
+   },
+   "original": {
+    "w": 1214,
+    "h": 2316,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/J%C3%B8rgen_Strand_Larsen_01112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 14:46:56",
+   "object": "Jørgen Strand Larsen 01112025 (2)",
+   "desc": "Jørgen Strand Larsen training prior to the match between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Fulham v Wolverhampton Wanderers, 1 November 2025",
+    "Jørgen Strand Larsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jørgen Strand Larsen"
+    ]
+   ],
+   "photoKey": "jorgenstrandlarsen011120252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jørgen Strand Larsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1214 x 2316: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Jørgen Strand Larsen 01112025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:J%C3%B8rgen_Strand_Larsen_01112025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/J%C3%B8rgen_Strand_Larsen_01112025_%283%29.jpg/500px-J%C3%B8rgen_Strand_Larsen_01112025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 4284,
+    "h": 5712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/J%C3%B8rgen_Strand_Larsen_01112025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 17:55:52",
+   "object": "Jørgen Strand Larsen 01112025 (3)",
+   "desc": "Jørgen Strand Larsen pictured after the match between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Fulham v Wolverhampton Wanderers, 1 November 2025",
+    "Jørgen Strand Larsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jørgen Strand Larsen"
+    ]
+   ],
+   "photoKey": "jorgenstrandlarsen011120253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jørgen Strand Larsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "4284 x 5712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Jorgen Strand Larsen France v Norway 26 June 26-133.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jorgen_Strand_Larsen_France_v_Norway_26_June_26-133.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Jorgen_Strand_Larsen_France_v_Norway_26_June_26-133.jpg/500px-Jorgen_Strand_Larsen_France_v_Norway_26_June_26-133.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Jorgen_Strand_Larsen_France_v_Norway_26_June_26-133.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-26 16:27:04",
+   "object": "Jorgen Strand Larsen France v Norway 26 June 26-133",
+   "desc": "Jorgen Strand Larsen during France v Norway on 26 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 61, Norway v France",
+    "Jørgen Strand Larsen",
+    "WikiPortraits at 2026 FIFA World Cup (France v Norway, 26 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jørgen Strand Larsen"
+    ]
+   ],
+   "photoKey": "jorgenstrandlarsenfrancevnorway26june26133",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jørgen Strand Larsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Jørgen Strand Larsen Morocco v Norway 7 June 2026-205.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:J%C3%B8rgen_Strand_Larsen_Morocco_v_Norway_7_June_2026-205.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/J%C3%B8rgen_Strand_Larsen_Morocco_v_Norway_7_June_2026-205.jpg/500px-J%C3%B8rgen_Strand_Larsen_Morocco_v_Norway_7_June_2026-205.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/J%C3%B8rgen_Strand_Larsen_Morocco_v_Norway_7_June_2026-205.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 16:57:21",
+   "object": "Jørgen Strand Larsen Morocco v Norway 7 June 2026-205",
+   "desc": "Jørgen Strand Larsen during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Jørgen Strand Larsen",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jørgen Strand Larsen"
+    ]
+   ],
+   "photoKey": "jorgenstrandlarsenmoroccovnorway7june2026205",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jørgen Strand Larsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Jørgen Strand Larsen Morocco v Norway 7 June 2026-41.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:J%C3%B8rgen_Strand_Larsen_Morocco_v_Norway_7_June_2026-41.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/J%C3%B8rgen_Strand_Larsen_Morocco_v_Norway_7_June_2026-41.jpg/500px-J%C3%B8rgen_Strand_Larsen_Morocco_v_Norway_7_June_2026-41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/J%C3%B8rgen_Strand_Larsen_Morocco_v_Norway_7_June_2026-41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 14:59:06",
+   "object": "Jørgen Strand Larsen Morocco v Norway 7 June 2026-41",
+   "desc": "Jørgen Strand Larsen during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Jørgen Strand Larsen",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jørgen Strand Larsen"
+    ]
+   ],
+   "photoKey": "jorgenstrandlarsenmoroccovnorway7june202641",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jørgen Strand Larsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Jorn Strand Larsen Morocco v Norway 7 June 2026-206.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jorn_Strand_Larsen_Morocco_v_Norway_7_June_2026-206.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Jorn_Strand_Larsen_Morocco_v_Norway_7_June_2026-206.jpg/500px-Jorn_Strand_Larsen_Morocco_v_Norway_7_June_2026-206.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Jorn_Strand_Larsen_Morocco_v_Norway_7_June_2026-206.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 16:57:31",
+   "object": "Jorn Strand Larsen Morocco v Norway 7 June 2026-206",
+   "desc": "Jørgen Strand Larsen during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Jørgen Strand Larsen",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jørgen Strand Larsen"
+    ]
+   ],
+   "photoKey": "jornstrandlarsenmoroccovnorway7june2026206",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jørgen Strand Larsen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Jørgen Strand Larsen 01112025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:J%C3%B8rgen_Strand_Larsen_01112025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/J%C3%B8rgen_Strand_Larsen_01112025_%284%29.jpg/500px-J%C3%B8rgen_Strand_Larsen_01112025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 4284,
+    "h": 5712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/J%C3%B8rgen_Strand_Larsen_01112025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 17:56:12",
+   "object": "Jørgen Strand Larsen 01112025 (4)",
+   "desc": "Jørgen Strand Larsen signing autographs after the match between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Fulham v Wolverhampton Wanderers, 1 November 2025",
+    "Jørgen Strand Larsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jørgen Strand Larsen"
+    ]
+   ],
+   "photoKey": "jorgenstrandlarsen011120254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jørgen Strand Larsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "4284 x 5712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Jørgen Strand Larsen 01112025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:J%C3%B8rgen_Strand_Larsen_01112025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/J%C3%B8rgen_Strand_Larsen_01112025_%281%29.jpg/500px-J%C3%B8rgen_Strand_Larsen_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/J%C3%B8rgen_Strand_Larsen_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 13:37:35",
+   "object": "Jørgen Strand Larsen 01112025 (1)",
+   "desc": "Jørgen Strand Larsen arriving at Craven Cottage prior to the match between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Fulham v Wolverhampton Wanderers, 1 November 2025",
+    "Jørgen Strand Larsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jørgen Strand Larsen"
+    ]
+   ],
+   "photoKey": "jorgenstrandlarsen011120251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jørgen Strand Larsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-03T23:42:14.621Z"
+}

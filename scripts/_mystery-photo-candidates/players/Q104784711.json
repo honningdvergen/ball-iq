@@ -1,0 +1,575 @@
+{
+ "id": "Q104784711",
+ "name": "Fábio Carvalho",
+ "era": "playing now",
+ "rank": 4079,
+ "category": "Fábio Carvalho",
+ "categoriesOnRecord": [
+  "Fábio Carvalho"
+ ],
+ "p18": [
+  "2022-07-21 Fabio Carvalho (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 9,
+  "description: another player's last name": 1,
+  "a scene, by its text": 1,
+  "its text names another player": 6,
+  "also in another person's category": 2,
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 12
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fábio Carvalho"
+   ],
+   "files": 45,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 45,
+ "someoneElse": [
+  [
+   "Dino Kaiser, Logan Cooke and Fábio Carvalho 18102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FC RB Salzburg vs. Liverpool FC (2022-07-27, Testspiel) 08.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. Liverpool FC (2022-07-27, Testspiel) 31.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Fábio Carvalho, Alfie White and Nazim Benchaita 18102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Fábio Carvalho, Nazim Benchaita and Alfie White 18102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Logan Cooke, Fábio Carvalho, Nazim Benchaita and Markuss Gomins 18102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nazim Benchaita and Fábio Carvalho 18102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tolu Sangowawa, Tom Olyott, Kim Ji-soo, Riley Owen and Fábio Carvalho 18102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tom Olyott, Riley Owen, Fábio Carvalho, Jose Sani and Ollie Shield 18102026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "2022-07-21 Fabio Carvalho (cropped).jpg",
+   "description: another player's last name",
+   "steffen"
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2181 by Stepro.jpg",
+   "its text names another player",
+   "\"curtis jones\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2182 by Stepro.jpg",
+   "its text names another player",
+   "\"curtis jones\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2193 by Stepro.jpg",
+   "its text names another player",
+   "\"lukas klostermann\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2206 by Stepro.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Stefan Bajcetic in 2022\")"
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2207 by Stepro.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Stefan Bajcetic in 2022\")"
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2208 by Stepro.jpg",
+   "its text names another player",
+   "\"amadou haidara\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2209 by Stepro.jpg",
+   "its text names another player",
+   "\"amadou haidara\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool IMG 5938 by Stepro.jpg",
+   "its text names another player",
+   "\"konrad laimer\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Fábio Carvalho 02082025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:F%C3%A1bio_Carvalho_02082025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/F%C3%A1bio_Carvalho_02082025_%281%29.jpg/500px-F%C3%A1bio_Carvalho_02082025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 488,
+    "original": false
+   },
+   "original": {
+    "w": 2658,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/F%C3%A1bio_Carvalho_02082025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02 17:43:30",
+   "object": "Fábio Carvalho 02082025 (1)",
+   "desc": "Fábio Carvalho pictured after the match between Queens Park Rangers and Brentford on 2 August 2025.",
+   "cats": [
+    "Fábio Carvalho",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fábio Carvalho"
+    ]
+   ],
+   "photoKey": "fabiocarvalho020820251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fábio Carvalho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2658 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Fábio Carvalho 18102026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:F%C3%A1bio_Carvalho_18102026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/F%C3%A1bio_Carvalho_18102026_%281%29.jpg/500px-F%C3%A1bio_Carvalho_18102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 601,
+    "original": false
+   },
+   "original": {
+    "w": 2118,
+    "h": 2545,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/F%C3%A1bio_Carvalho_18102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-18 12:40:31",
+   "object": "Fábio Carvalho 18102026 (1)",
+   "desc": "Fábio Carvalho warming up prior to Brentford U21 and Fulham U21 match.",
+   "cats": [
+    "Brentford U21 v Fulham U21, 18 October 2026",
+    "Fábio Carvalho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fábio Carvalho"
+    ]
+   ],
+   "photoKey": "fabiocarvalho181020261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fábio Carvalho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2118 x 2545: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2212 by Stepro (Fábio Carvalho).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2212_by_Stepro_(F%C3%A1bio_Carvalho).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2212_by_Stepro_%28F%C3%A1bio_Carvalho%29.jpg/500px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2212_by_Stepro_%28F%C3%A1bio_Carvalho%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 712,
+    "original": false
+   },
+   "original": {
+    "w": 1477,
+    "h": 2102,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2212_by_Stepro_%28F%C3%A1bio_Carvalho%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-21",
+   "object": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2212 by Stepro (Fábio Carvalho)",
+   "desc": "Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool: Fabio Carvalho (FC Liverpool, 28); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2022-07-21 RB Leipzig - FC Liverpool",
+    "Fábio Carvalho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fábio Carvalho"
+    ]
+   ],
+   "photoKey": "20220721fussballmannerfreundschaftsspielrbleipzigfcliverpool1dx2212bysteprofabiocarvalho",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fábio Carvalho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1477 x 2102: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2228 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2228_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2228_by_Stepro.jpg/500px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2228_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3162,
+    "h": 3162,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2228_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-21",
+   "object": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2228 by Stepro",
+   "desc": "Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool: Fabio Carvalho (FC Liverpool, 28)",
+   "cats": [
+    "2022-07-21 RB Leipzig - FC Liverpool",
+    "Fábio Carvalho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fábio Carvalho"
+    ]
+   ],
+   "photoKey": "20220721fussballmannerfreundschaftsspielrbleipzigfcliverpool1dx2228bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fábio Carvalho\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3162 x 3162: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2212 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2212_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2212_by_Stepro.jpg/500px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2212_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2212_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-21",
+   "object": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2212 by Stepro",
+   "desc": "Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool: Fabio Carvalho (FC Liverpool, 28); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2022-07-21 RB Leipzig - FC Liverpool",
+    "Fábio Carvalho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fábio Carvalho"
+    ]
+   ],
+   "photoKey": "20220721fussballmannerfreundschaftsspielrbleipzigfcliverpool1dx2212bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fábio Carvalho\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3872 x 2581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Fábio Carvalho 18102026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:F%C3%A1bio_Carvalho_18102026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/F%C3%A1bio_Carvalho_18102026_%282%29.jpg/500px-F%C3%A1bio_Carvalho_18102026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 903,
+    "original": false
+   },
+   "original": {
+    "w": 1853,
+    "h": 3345,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/F%C3%A1bio_Carvalho_18102026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-18 12:40:35",
+   "object": "Fábio Carvalho 18102026 (2)",
+   "desc": "Fábio Carvalho warming up prior to Brentford U21 and Fulham U21 match.",
+   "cats": [
+    "Brentford U21 v Fulham U21, 18 October 2026",
+    "Fábio Carvalho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fábio Carvalho"
+    ]
+   ],
+   "photoKey": "fabiocarvalho181020262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fábio Carvalho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1853 x 3345: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2213 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2213_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2213_by_Stepro.jpg/500px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2213_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2213_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-21",
+   "object": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2213 by Stepro",
+   "desc": "Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool: Fabio Carvalho (FC Liverpool, 28); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2022-07-21 RB Leipzig - FC Liverpool",
+    "Fábio Carvalho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fábio Carvalho"
+    ]
+   ],
+   "photoKey": "20220721fussballmannerfreundschaftsspielrbleipzigfcliverpool1dx2213bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fábio Carvalho\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3872 x 2581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Fábio Carvalho 18102026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:F%C3%A1bio_Carvalho_18102026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/F%C3%A1bio_Carvalho_18102026_%283%29.jpg/500px-F%C3%A1bio_Carvalho_18102026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 920,
+    "original": false
+   },
+   "original": {
+    "w": 1907,
+    "h": 3508,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/F%C3%A1bio_Carvalho_18102026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-18 12:40:44",
+   "object": "Fábio Carvalho 18102026 (3)",
+   "desc": "Fábio Carvalho warming up prior to Brentford U21 and Fulham U21 match.",
+   "cats": [
+    "Brentford U21 v Fulham U21, 18 October 2026",
+    "Fábio Carvalho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fábio Carvalho"
+    ]
+   ],
+   "photoKey": "fabiocarvalho181020263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fábio Carvalho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1907 x 3508: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Fábio Carvalho 18102026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:F%C3%A1bio_Carvalho_18102026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/F%C3%A1bio_Carvalho_18102026_%284%29.jpg/500px-F%C3%A1bio_Carvalho_18102026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 805,
+    "original": false
+   },
+   "original": {
+    "w": 2070,
+    "h": 3334,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/F%C3%A1bio_Carvalho_18102026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-18 12:40:47",
+   "object": "Fábio Carvalho 18102026 (4)",
+   "desc": "Fábio Carvalho warming up prior to Brentford U21 and Fulham U21 match.",
+   "cats": [
+    "Brentford U21 v Fulham U21, 18 October 2026",
+    "Fábio Carvalho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fábio Carvalho"
+    ]
+   ],
+   "photoKey": "fabiocarvalho181020264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fábio Carvalho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2070 x 3334: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Fábio Carvalho 05092026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:F%C3%A1bio_Carvalho_05092026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/F%C3%A1bio_Carvalho_05092026_%281%29.jpg/500px-F%C3%A1bio_Carvalho_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 402,
+    "original": false
+   },
+   "original": {
+    "w": 3941,
+    "h": 3166,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/F%C3%A1bio_Carvalho_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 13:23:31",
+   "object": "Fábio Carvalho 05092026 (1)",
+   "desc": "Fábio Carvalho arriving at Brentford Community Stadium prior to the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Fábio Carvalho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fábio Carvalho"
+    ]
+   ],
+   "photoKey": "fabiocarvalho050920261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fábio Carvalho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3941 x 3166: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-03T23:43:02.863Z"
+}

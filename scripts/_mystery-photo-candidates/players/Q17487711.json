@@ -1,0 +1,125 @@
+{
+ "id": "Q17487711",
+ "name": "Jakub Jankto",
+ "era": "playing now",
+ "rank": 4017,
+ "category": "Jakub Jankto",
+ "categoriesOnRecord": [
+  "Jakub Jankto"
+ ],
+ "p18": [
+  "Jankto Udinese (cropped).JPG"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jakub Jankto"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jakub Jankto, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jakub_Jankto,_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Jakub_Jankto%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg/500px-Jakub_Jankto%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1661,
+    "h": 2491,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Jakub_Jankto%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-06-10 20:54",
+   "object": "Jakub Jankto, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019",
+   "desc": "Jakub Jankto at EURO 2020 Qualifying Round Czech Republic-Montenegro (10/6/2019, Ander Stadium, Olomouc)",
+   "cats": [
+    "Czech Republic v Montenegro (10 June 2019)",
+    "Jakub Jankto",
+    "Number 14 on sports jerseys"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jakub Jankto"
+    ]
+   ],
+   "photoKey": "jakubjanktoczechrpmontenegroeuro2020qr10062019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jakub Jankto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1661 x 2491: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jakub Jankto, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jakub_Jankto,_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Jakub_Jankto%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%282%29.jpg/500px-Jakub_Jankto%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3330,
+    "h": 2220,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Jakub_Jankto%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-06-10 20:54",
+   "object": "Jakub Jankto, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (2)",
+   "desc": "Jakub Jankto at EURO 2020 Qualifying Round Czech Republic-Montenegro (10/6/2019, Ander Stadium, Olomouc)",
+   "cats": [
+    "Czech Republic v Montenegro (10 June 2019)",
+    "Jakub Jankto",
+    "Number 14 on sports jerseys"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jakub Jankto"
+    ]
+   ],
+   "photoKey": "jakubjanktoczechrpmontenegroeuro2020qr100620192",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jakub Jankto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3330 x 2220: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:41:20.548Z"
+}

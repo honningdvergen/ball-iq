@@ -1,0 +1,173 @@
+{
+ "id": "Q75993",
+ "name": "Ermin Bičakčić",
+ "era": "playing now",
+ "rank": 4197,
+ "category": "Ermin Bičakčić",
+ "categoriesOnRecord": [
+  "Ermin Bičakčić"
+ ],
+ "p18": [
+  "20150331 2025 AUT BIH 2132.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 3,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ermin Bičakčić"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Snajperiinjo with Ermin Bicakcic.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "ErminBicakcic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ErminBicakcic.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/ErminBicakcic.jpg/500px-ErminBicakcic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 987,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 2368,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/ErminBicakcic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-05-11 15:12:51",
+   "object": "ErminBicakcic",
+   "desc": "Der Fussballprofi Ermin Bičakčić im Trikot der TSG 1899 Hoffenheim beim Heimspiel gegen den SV Werder Bremen am 11.05.2019.",
+   "cats": [
+    "Ermin Bičakčić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ermin Bičakčić"
+    ]
+   ],
+   "photoKey": "erminbicakcic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ermin Bičakčić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1200 x 2368: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Bičakčić, Ermin BS 12-13 WP (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Bi%C4%8Dak%C4%8Di%C4%87,_Ermin_BS_12-13_WP_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Bi%C4%8Dak%C4%8Di%C4%87%2C_Ermin_BS_12-13_WP_%28cropped%29.JPG/500px-Bi%C4%8Dak%C4%8Di%C4%87%2C_Ermin_BS_12-13_WP_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 742,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 913,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Bi%C4%8Dak%C4%8Di%C4%87%2C_Ermin_BS_12-13_WP_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2013-05-12",
+   "object": "Bičakčić, Ermin BS 12-13 WP (cropped)",
+   "desc": "Ermin Bičakčić as Player from Eintracht Braunschweig",
+   "cats": [
+    "Ermin Bičakčić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ermin Bičakčić"
+    ]
+   ],
+   "photoKey": "bicakcicerminbs1213wp",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ermin Bičakčić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "615 x 913: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Bičakčić, Ermin BS 12-13 WP.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Bi%C4%8Dak%C4%8Di%C4%87,_Ermin_BS_12-13_WP.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Bi%C4%8Dak%C4%8Di%C4%87%2C_Ermin_BS_12-13_WP.JPG/500px-Bi%C4%8Dak%C4%8Di%C4%87%2C_Ermin_BS_12-13_WP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1691,
+    "h": 2537,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Bi%C4%8Dak%C4%8Di%C4%87%2C_Ermin_BS_12-13_WP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2013-05-12",
+   "object": "Bičakčić, Ermin BS 12-13 WP",
+   "desc": "Ermin Bičakčić as Player from Eintracht Braunschweig",
+   "cats": [
+    "Ermin Bičakčić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ermin Bičakčić"
+    ]
+   ],
+   "photoKey": "bicakcicerminbs1213wp",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ermin Bičakčić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1691 x 2537: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:43:28.655Z"
+}

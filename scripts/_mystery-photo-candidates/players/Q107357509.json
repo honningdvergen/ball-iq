@@ -1,0 +1,274 @@
+{
+ "id": "Q107357509",
+ "name": "Antonio Nusa",
+ "era": "playing now",
+ "rank": 4081,
+ "category": "Antonio Nusa",
+ "categoriesOnRecord": [
+  "Antonio Nusa"
+ ],
+ "p18": [
+  "Antonio Nusa Morocco v Norway 7 June 2026-110 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 49
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Antonio Nusa"
+   ],
+   "files": 57,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 57,
+ "someoneElse": [
+  [
+   "Antonio Nusa Achraf Hakimi Morocco v Norway 7 June 2026-67.jpg",
+   "another player's whole name",
+   "achraf hakimi"
+  ],
+  [
+   "Norway Italy - June 2025 E 22.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Norway Italy - June 2025 E 23.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Antonio Nusa Morocco v Norway 7 June 2026-110 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Nusa_Morocco_v_Norway_7_June_2026-110_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Antonio_Nusa_Morocco_v_Norway_7_June_2026-110_%28cropped%29.jpg/500px-Antonio_Nusa_Morocco_v_Norway_7_June_2026-110_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 1606,
+    "h": 2140,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Antonio_Nusa_Morocco_v_Norway_7_June_2026-110_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 15:43:29",
+   "object": "Antonio Nusa Morocco v Norway 7 June 2026-110 (cropped)",
+   "desc": "Antonio Nusa during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Antonio Nusa",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Antonio Nusa"
+    ]
+   ],
+   "photoKey": "antonionusamoroccovnorway7june2026110",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1606 x 2140: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Antonio Nusa Norway.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Nusa_Norway.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Antonio_Nusa_Norway.jpg/500px-Antonio_Nusa_Norway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 4267,
+    "h": 5334,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Antonio_Nusa_Norway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Jahrenvisuals",
+   "date": "2026-06-01 19:31:31",
+   "object": "Antonio Nusa Norway",
+   "desc": "Antonio Nusa during Norways Nations League 2026/2027.",
+   "cats": [
+    "Antonio Nusa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonio Nusa"
+    ]
+   ],
+   "photoKey": "antonionusanorway",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonio Nusa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4267 x 5334: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Antonio Nusa France v Norway 26 June 26-009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Nusa_France_v_Norway_26_June_26-009.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Antonio_Nusa_France_v_Norway_26_June_26-009.jpg/500px-Antonio_Nusa_France_v_Norway_26_June_26-009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Antonio_Nusa_France_v_Norway_26_June_26-009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-26 14:25:13",
+   "object": "Antonio Nusa France v Norway 26 June 26-009",
+   "desc": "Antonio Nusa during France v Norway on 26 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 61, Norway v France",
+    "Antonio Nusa",
+    "WikiPortraits at 2026 FIFA World Cup (France v Norway, 26 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonio Nusa"
+    ]
+   ],
+   "photoKey": "antonionusafrancevnorway26june26009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonio Nusa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Antonio Nusa Morocco v Norway 7 June 2026-110.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Nusa_Morocco_v_Norway_7_June_2026-110.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Antonio_Nusa_Morocco_v_Norway_7_June_2026-110.jpg/500px-Antonio_Nusa_Morocco_v_Norway_7_June_2026-110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Antonio_Nusa_Morocco_v_Norway_7_June_2026-110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 15:43:29",
+   "object": "Antonio Nusa Morocco v Norway 7 June 2026-110",
+   "desc": "Antonio Nusa during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Antonio Nusa",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonio Nusa"
+    ]
+   ],
+   "photoKey": "antonionusamoroccovnorway7june2026110",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonio Nusa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Antonio Nusa Morocco v Norway 7 June 2026-59.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Nusa_Morocco_v_Norway_7_June_2026-59.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Antonio_Nusa_Morocco_v_Norway_7_June_2026-59.jpg/500px-Antonio_Nusa_Morocco_v_Norway_7_June_2026-59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Antonio_Nusa_Morocco_v_Norway_7_June_2026-59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 15:00:26",
+   "object": "Antonio Nusa Morocco v Norway 7 June 2026-59",
+   "desc": "Antonio Nusa during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Antonio Nusa",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonio Nusa"
+    ]
+   ],
+   "photoKey": "antonionusamoroccovnorway7june202659",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonio Nusa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T23:43:12.741Z"
+}

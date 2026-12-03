@@ -1,0 +1,68 @@
+{
+ "id": "Q218937",
+ "name": "Marco Bizot",
+ "era": "playing now",
+ "rank": 4103,
+ "category": "Marco Bizot",
+ "categoriesOnRecord": [
+  "Marco Bizot"
+ ],
+ "p18": [
+  "Marco-bizot-1379534362.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marco Bizot"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "FC Salzburg vs. Stade Brest (2024-10-01 Champions League) 57.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Stade Brest (2024-10-01 Champions League) 68.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Stade Brest (2024-10-01 Champions League) 72.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Stade Brest (2024-10-01 Champions League) 81.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Stade Brest (2024-10-01 Champions League) 85.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 04.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:43:24.565Z"
+}

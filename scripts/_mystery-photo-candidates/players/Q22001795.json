@@ -1,0 +1,78 @@
+{
+ "id": "Q22001795",
+ "name": "Arnaut Danjuma",
+ "era": "playing now",
+ "rank": 4038,
+ "category": "Arnaut Danjuma",
+ "categoriesOnRecord": [
+  "Arnaut Danjuma"
+ ],
+ "p18": [
+  "Arnaut danjuma groeneveld-1589618839.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Arnaut Danjuma"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Arnaut danjuma groeneveld-1589618839.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arnaut_danjuma_groeneveld-1589618839.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Arnaut_danjuma_groeneveld-1589618839.jpg/500px-Arnaut_danjuma_groeneveld-1589618839.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 772,
+    "original": false
+   },
+   "original": {
+    "w": 679,
+    "h": 1049,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Arnaut_danjuma_groeneveld-1589618839.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Corne van Rossum",
+   "date": null,
+   "object": "Arnaut danjuma groeneveld-1589618839",
+   "desc": "Bij het trainingsveld van Bournemouth",
+   "cats": [
+    "Arnaut Danjuma"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Arnaut Danjuma"
+    ]
+   ],
+   "photoKey": "arnautdanjumagroeneveld1589618839",
+   "photoNumber": "1589618839",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "679 x 1049: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:42:06.550Z"
+}

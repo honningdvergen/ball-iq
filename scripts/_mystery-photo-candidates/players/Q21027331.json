@@ -1,0 +1,139 @@
+{
+ "id": "Q21027331",
+ "name": "Pablo Fornals",
+ "era": "playing now",
+ "rank": 4036,
+ "category": "Pablo Fornals",
+ "categoriesOnRecord": [
+  "Pablo Fornals"
+ ],
+ "p18": [
+  "Pablo Fornals.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "file name: a joining word": 6,
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pablo Fornals"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "Bournemouth v West Ham 2023 line up.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Bournemouth v West Ham 2023.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Fulham v West Ham 0423.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (047).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (096).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (162).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (163).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (177).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (216).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "West Ham v TSC Bačka Topola.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "West Ham warmup Leicester away.jpeg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pablo Fornals.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pablo_Fornals.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Pablo_Fornals.jpg/500px-Pablo_Fornals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 794,
+    "original": false
+   },
+   "original": {
+    "w": 572,
+    "h": 908,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pablo_Fornals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-10-04 16:37:04",
+   "object": "Pablo Fornals",
+   "desc": "Битва на «Открытие-Арене». «Спартак» поделил очки с «Вильярреалом»",
+   "cats": [
+    "Pablo Fornals",
+    "Spartak Moscow VS. Villarreal CF 4 October 2018"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Pablo Fornals"
+    ]
+   ],
+   "photoKey": "pablofornals",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "572 x 908: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:42:02.565Z"
+}

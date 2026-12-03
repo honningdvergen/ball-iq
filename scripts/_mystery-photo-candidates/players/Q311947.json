@@ -1,0 +1,155 @@
+{
+ "id": "Q311947",
+ "name": "Dani Pacheco",
+ "era": "playing now",
+ "rank": 4098,
+ "category": "Daniel Pacheco",
+ "categoriesOnRecord": [
+  "Daniel Pacheco"
+ ],
+ "p18": [
+  "Daniel Pacheco (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 2,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daniel Pacheco"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Adam Morgan.jpg",
+   "another player's last name",
+   "adam"
+  ],
+  [
+   "Dani Pacheco Liverpool vs TFC.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Jack Robinson and Dani Pacheco.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Leiva, Pacheco, Bradley.jpg",
+   "another player's last name",
+   "leiva"
+  ]
+ ],
+ "doubts": [
+  [
+   "LFC players warming up.jpg",
+   "its text names another player",
+   "\"fabio borini\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Danielpacheco.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Danielpacheco.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Danielpacheco.JPG/500px-Danielpacheco.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2448,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Danielpacheco.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jamietullett",
+   "date": null,
+   "object": "Danielpacheco",
+   "desc": "Daniel Pacheco in a Spanish Hotel before the Liverpool preseason game with Vilarreal in 2008",
+   "cats": [
+    "Daniel Pacheco"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniel Pacheco"
+    ]
+   ],
+   "photoKey": "danielpacheco",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniel Pacheco\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "2448 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Daniel Pacheco.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_Pacheco.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Daniel_Pacheco.jpg/500px-Daniel_Pacheco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 853,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Daniel_Pacheco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Bernard Chan",
+   "date": "2012-07-21 06:13:08",
+   "object": "Daniel Pacheco",
+   "desc": "Daniel Pacheco during Liverpool training session in Toronto, 21-07-2012.",
+   "cats": [
+    "Daniel Pacheco",
+    "LFC Tour 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniel Pacheco"
+    ]
+   ],
+   "photoKey": "danielpacheco",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniel Pacheco\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1280 x 853: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:43:20.941Z"
+}

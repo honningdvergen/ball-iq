@@ -1,0 +1,58 @@
+{
+ "id": "Q19973701",
+ "name": "Robert Skov",
+ "era": "playing now",
+ "rank": 4030,
+ "category": "Robert Skov",
+ "categoriesOnRecord": [
+  "Robert Skov"
+ ],
+ "p18": [
+  "Robert Skov, Dinamarca x África do Sul - Olimpíadas Rio 2016 (cropped).jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 2,
+  "also in another person's category": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Robert Skov"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "doubts": [
+  [
+   "Robert Skov, Dinamarca x África do Sul - Olimpíadas Rio 2016 (cropped).jpg",
+   "description: another player's last name",
+   "mane"
+  ],
+  [
+   "Dinamarca x África do Sul - Futebol masculino - Olimpíadas Rio 2016 (28731014422).jpg",
+   "description: another player's last name",
+   "mane"
+  ],
+  [
+   "Dinamarca x África do Sul - Futebol masculino - Olimpíadas Rio 2016 (28759743051).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jacob Bruun Larsen\")"
+  ],
+  [
+   "Dinamarca x África do Sul - Futebol masculino - Olimpíadas Rio 2016 (28759744731).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jacob Bruun Larsen\")"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:41:34.531Z"
+}
