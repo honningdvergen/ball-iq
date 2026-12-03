@@ -2281,6 +2281,9 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
 .mark-well.is-grn{background:rgba(88,204,2,0.12);border-color:rgba(88,204,2,0.28);color:var(--grn-soft);}
 .mark-well.is-red{background:rgba(255,71,71,0.10);border-color:rgba(255,71,71,0.28);color:var(--wrong);}
 .mark-well.is-gold{background:rgba(255,193,7,0.12);border-color:rgba(255,193,7,0.28);color:var(--gold);}
+/* The large well (round 7, 3 Dec 2026): 64 with a 30 icon, where the mark opens a whole screen
+   and replaces an emoji of about 46 to 48 (multiplayer's entry and finish). */
+.mark-well.is-lg{width:64px;height:64px;}
 /* THE BRAND LINE at the top of Help and FAQ, Known issues and Privacy (round 4, 2 Dec 2026): the app's
    own mark (icon-192.png, as Settings' About card and the sign-in screen use it), not a ⚽ emoji, beside
    the name in the accent green. The words and their size are as before. */
