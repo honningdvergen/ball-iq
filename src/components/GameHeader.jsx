@@ -28,9 +28,10 @@
  *   children  the second line: a <GameLine>, or a mate's score to beat
  *             (<ChallengeBanner> round it), which takes the whole line
  *   wrapName  THE LEAGUE PAGE ONLY (2 Dec 2026, screens/LeagueScreen.jsx): a
- *             league's own name, up to 32 characters, runs to three lines and
- *             then ends in "…". Everywhere else the name is one line. The tiles
- *             stay level with the top of the name (.gh > .gh-tile)
+ *             league's own name, up to 32 characters, wraps and is never cut;
+ *             past one line it takes a smaller step (3 Dec 2026, round 7).
+ *             Everywhere else the name is one line. The tiles stay level with
+ *             the top of the name (.gh > .gh-tile)
  */
 import BackArrow from "./BackArrow.jsx";
 import { useT } from "../i18n/index.js";

@@ -105,6 +105,9 @@
 /* The header: the shared GameHeader (wrapName), the name as the page's one h1, the invite tile on the right. */
 .lg-pg .lg-h1{display:inline;margin:0;font:inherit;letter-spacing:inherit;color:inherit;-webkit-text-fill-color:inherit;}
 .lg-pg .lg-keep{flex:none;width:44px;height:44px;align-self:flex-start;}
+/* A long league name (3 Dec 2026, round 7; Alex: "can we make the font smaller perhaps?"): a name that runs
+   past one line at 20 takes the 16 step and wraps, never cut (fitPitchPage sets data-step). */
+.lg-pg .gh.is-wrap .gh-name[data-step]{font-size:16px;line-height:20px;}
 .lg-pg .lg-hl{margin:3px 0 0;font-size:13.5px;line-height:17px;font-weight:500;color:var(--t2);-webkit-text-fill-color:var(--t2);}
 .lg-pg .lg-hl-s,.lg-pg .lg-hl[data-short] .lg-hl-l{display:none;}
 .lg-pg .lg-hl[data-short] .lg-hl-s{display:inline;}
@@ -113,10 +116,14 @@
 .lg-pg .lg-pitch{margin-top:8px;padding:16px 20px 16px;border-radius:24px;text-align:center;color:#fff;-webkit-text-fill-color:#fff;background:repeating-linear-gradient(90deg,#092B1B 0 var(--sw,46px),#0B3421 var(--sw,46px) calc(var(--sw,46px) * 2));display:flex;flex-direction:column;align-items:center;box-sizing:border-box;}
 .lg-pg .lg-pitch.is-act{padding-bottom:20px;}
 .lg-pg .lg-hd{margin:0;padding:0 12px;width:100%;box-sizing:border-box;font-size:24px;line-height:28px;font-weight:800;letter-spacing:-0.02em;text-wrap:balance;overflow-wrap:anywhere;color:#fff;-webkit-text-fill-color:#fff;}
+.lg-pg .lg-hd[data-step]{font-size:20px;line-height:24px;}
 .lg-pg .lg-hd.is-won{color:var(--gold);-webkit-text-fill-color:var(--gold);}
 .lg-pg .lg-hd-s,.lg-pg .lg-hd[data-short] .lg-hd-l{display:none;}
 .lg-pg .lg-hd[data-short] .lg-hd-s{display:inline;}
-.lg-pg .lg-nw{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom;}
+/* A rival's name in the headline is never cut (3 Dec 2026, round 7: "Fernández…" at large text). Its words wrap
+   with the sentence; a headline that still runs past two lines takes the 20 step (data-step, fitPitchPage), and
+   a single word wider than the card breaks inside itself as the last resort. */
+.lg-pg .lg-nw{overflow-wrap:anywhere;}
 .lg-pg .lg-small{margin:8px 0 0;width:100%;font-size:13.5px;line-height:17px;font-weight:500;color:rgba(255,255,255,0.74);-webkit-text-fill-color:rgba(255,255,255,0.74);text-wrap:balance;}
 .lg-pg .lg-f{white-space:nowrap;}
 .lg-pg .lg-f:only-child,.lg-pg .lg-small[data-two] .lg-f{white-space:normal;}
