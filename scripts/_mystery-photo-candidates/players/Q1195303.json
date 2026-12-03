@@ -68,7 +68,47 @@
     "4272 x 2848: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -20,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.191,
+     "sharp": 1093,
+     "quality": null,
+     "lum": 148,
+     "faceShare": 0.42,
+     "pitch": -11,
+     "faces": 1,
+     "facePx": 126
+    },
+    "face": {
+     "x": 0.3991425633430481,
+     "y": 0.23769453167915344,
+     "w": 0.25175219774246216,
+     "h": 0.3780003488063812,
+     "conf": 0.8898328542709351
+    },
+    "crop": {
+     "x": 0.2679,
+     "y": 0,
+     "s": 0.5994,
+     "side": 2561,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 66,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -121,7 +161,19 @@
     "1024 x 768: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -165,7 +217,48 @@
     "3984 x 2656: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": 34,
+     "eyes": 2,
+     "noseOffset": 0.068,
+     "sharp": 198,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.42,
+     "pitch": 43,
+     "faces": 1,
+     "facePx": 54
+    },
+    "face": {
+     "x": 0.4474290907382965,
+     "y": 0.32779988646507263,
+     "w": 0.10883089900016785,
+     "h": 0.16342788934707642,
+     "conf": 0.7981147766113281
+    },
+    "crop": {
+     "x": 0.3615,
+     "y": 0.1947,
+     "s": 0.2591,
+     "side": 1032,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 25,
+    "rank": 2
+   }
   },
   {
    "order": 4,
@@ -210,9 +303,46 @@
     "3984 x 2656: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.235,
+     "sharp": 148,
+     "quality": null,
+     "lum": 139,
+     "pitch": -9,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.444693922996521,
+     "y": 0.3181774914264679,
+     "w": 0.10190659761428833,
+     "h": 0.15300989151000977,
+     "conf": 0.8300521373748779
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-03T17:40:53.159Z"
+ "at": "2026-12-03T17:40:53.159Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:55:01.143Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 0,
+  "best": "Shoji Jo Visa ゴォーーール・デイ.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

@@ -111,7 +111,19 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -154,7 +166,34 @@
     "2842 x 3789: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.236,
+     "sharp": 57,
+     "quality": null,
+     "lum": 100,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.33406925201416016,
+     "y": 0.09297936409711838,
+     "w": 0.1146668791770935,
+     "h": 0.08593884855508804,
+     "conf": 0.6857209801673889
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -197,7 +236,47 @@
     "932 x 1176: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 15,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.105,
+     "sharp": 1809,
+     "quality": null,
+     "lum": 89,
+     "faceShare": 0.42,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 164
+    },
+    "face": {
+     "x": 0.32536718249320984,
+     "y": 0.162936732172966,
+     "w": 0.3289046585559845,
+     "h": 0.2605763077735901,
+     "conf": 0.7813320755958557
+    },
+    "crop": {
+     "x": 0.0551,
+     "y": 0,
+     "s": 0.7831,
+     "side": 730,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 50,
+    "rank": 2
+   }
   },
   {
    "order": 4,
@@ -241,9 +320,57 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 16,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.15,
+     "sharp": 1069,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 186
+    },
+    "face": {
+     "x": 0.35315918922424316,
+     "y": 0.1538969725370407,
+     "w": 0.3714451193809509,
+     "h": 0.2476145476102829,
+     "conf": 0.9234641790390015
+    },
+    "crop": {
+     "x": 0.0442,
+     "y": 0,
+     "s": 0.8844,
+     "side": 2948,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 74,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-03T17:42:55.176Z"
+ "at": "2026-12-03T17:42:55.176Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:59:19.156Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 1,
+  "best": "Marcos Llorente Argentina v Spain 19 July 2026-011.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

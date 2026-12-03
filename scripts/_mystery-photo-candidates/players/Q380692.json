@@ -80,7 +80,34 @@
     "619 x 739: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.218,
+     "sharp": 833,
+     "quality": null,
+     "lum": 71,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 130
+    },
+    "face": {
+     "x": 0.4089050889015198,
+     "y": 0.1228102594614029,
+     "w": 0.26070845127105713,
+     "h": 0.21836377680301666,
+     "conf": 0.8030282258987427
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -124,7 +151,34 @@
     "654 x 1670: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.207,
+     "sharp": 460,
+     "quality": null,
+     "lum": 105,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 101
+    },
+    "face": {
+     "x": 0.4118192791938782,
+     "y": 0.06591151654720306,
+     "w": 0.20184361934661865,
+     "h": 0.07903927564620972,
+     "conf": 0.6344016790390015
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -168,7 +222,45 @@
     "701 x 1465: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -11,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.096,
+     "sharp": 231,
+     "quality": null,
+     "lum": 124,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 103
+    },
+    "face": {
+     "x": 0.20002484321594238,
+     "y": 0.07985269278287888,
+     "w": 0.20671695470809937,
+     "h": 0.09888581186532974,
+     "conf": 0.9090576171875
+    },
+    "crop": {
+     "x": 0.0774,
+     "y": 0,
+     "s": 0.4922,
+     "side": 345,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 1
+   }
   },
   {
    "order": 4,
@@ -212,9 +304,46 @@
     "569 x 1126: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 49,
+     "roll": -17,
+     "eyes": 2,
+     "noseOffset": 0.337,
+     "sharp": 22,
+     "quality": null,
+     "lum": 120,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.4396798014640808,
+     "y": 0.11554484069347382,
+     "w": 0.1452639102935791,
+     "h": 0.07343551516532898,
+     "conf": 0.7171285152435303
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-03T17:39:24.664Z"
+ "at": "2026-12-03T17:39:24.664Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:53:59.199Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 1,
+  "best": "Ryoichi Maeda - 3.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
