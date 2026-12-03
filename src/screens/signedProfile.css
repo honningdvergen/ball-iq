@@ -169,7 +169,11 @@ html.pf-sub .hdr:not(.sp-top){display:none !important;} /* !important: an instal
   .profile-screen .sp{--bq-pad:14px;--bq-gap:10px;--bq-rg:6px;--bq-ls:0.08em;--bq-ls-long:-0.02em;--bq-rg-long:5px;--bq-chev:3px;}
   .profile-screen .sp .gp-list{padding-left:12px;padding-right:12px;}
   .profile-screen .sp .gp-list > .todays-seven-secondary,.profile-screen .sp .mp-row-open,.profile-screen .sp-mate,.profile-screen .sp-seat-open{gap:10px;}
-  .profile-screen .sp .gp-list > .todays-seven-secondary .t7s-cta{padding:0 12px;font-size:13.5px;}
+  .profile-screen .sp .gp-list > .todays-seven-secondary .t7s-cta{padding:0 10px;font-size:13.5px;}
+  /* A kit row with a pill: 8 either side of the text, the pill's own padding 10 (3 Dec 2026, round 8).
+     "Today's Daily 7" beside Play, on a not-signed-in player's column, was 6px short at 320 wide
+     with the phone's text at 120%; this gives it 8. The pill stays 36 high, its tap 44. */
+  .profile-screen .sp .gp-list > .todays-seven-secondary{gap:8px;}
   .profile-screen .sp-invite{padding:0 12px;}
   .profile-screen .sp .gp-card{padding-left:14px;padding-right:14px;}
   /* The tiles' side padding 3 where it was 6: "Perfeccionista" then stands on one line at 320. */
