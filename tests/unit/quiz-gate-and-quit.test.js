@@ -21,7 +21,8 @@ describe('timed quiz start + quit (2026-09-06)', () => {
     // both numbers, each in <strong>.
     expect(APP).toMatch(/\{t\("quiz\.leave"\)\}/);
     expect(en['quiz.leave']).toBe('Leave this quiz?');
-    expect(APP).toMatch(/rich\(t\("quiz\.leaveBody"\), \{ score: <strong>\{score\}<\/strong>, n: <strong>\{doneN\}<\/strong> \}\)/);
+    // lastTwoTied (2 Dec 2026): the line's last word never stands alone; the words are the key's.
+    expect(APP).toMatch(/rich\(lastTwoTied\(t\("quiz\.leaveBody"\)\), \{ score: <strong>\{score\}<\/strong>, n: <strong>\{doneN\}<\/strong> \}\)/);
     // The question on screen counts once answered (2 Dec 2026: three answered read "2 answered").
     expect(APP).toContain('const doneN = idx + (answered ? 1 : 0);');
     expect(en['quiz.leaveBody']).toBe('{score} right from {n} answered — that\'s lost if you quit.');

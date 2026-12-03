@@ -371,6 +371,11 @@ export function QuizEngine({ questions, mode, diff, timerEnabled, timerSecondsOv
   // the final question's just-added bonus rather than a pre-bonus stale value.
   useEffect(() => { prevTimeLeftRef.current = timeLeft; timeLeftRef.current = timeLeft; }, [timeLeft]);
   const [showQuit, setShowQuit] = useState(false);
+  // THE CLOCK STOPS UNDER THE LEAVE SHEET (3 Dec 2026, design ruling). The question's one
+  // deadline lives here; while the sheet is open its remaining time is held and nothing counts,
+  // and "Keep playing" starts the same time again. The sheet's scrim already blurs the board
+  // (app.css .modal-overlay, blur 10), so the pause is no free look at the answers.
+  const clockRef = useRef({ at: 0, held: null });
   // Focus trap + Escape + back-gesture for the quit sheet. The App-wide
   // dialog/hook count masked this sheet having none until the engine got its
   // own file (E16, brick 9) and the a11y-structure test counted it alone.
@@ -529,6 +534,8 @@ export function QuizEngine({ questions, mode, diff, timerEnabled, timerSecondsOv
   const panelRef = useRef(null);
   const hintRef = useRef(null);
   const [hintScrolls, setHintScrolls] = useState(false);
+  // More of the explanation below the panel's fold: a 24px fade says so, gone at its end.
+  const [hintMore, setHintMore] = useState(false);
   const [fly, setFly] = useState(null);
   useEffect(() => {
     const el = whyRef.current;
@@ -592,19 +599,22 @@ const CTA_INSET = (() => {
       try {
         wrap.style.setProperty("--qq-room", `${Math.ceil(panel.getBoundingClientRect().height)}px`);
         const h = hintRef.current;
-        setHintScrolls(!!h && h.scrollHeight > h.clientHeight + 1);
+        const scrolls = !!h && h.scrollHeight > h.clientHeight + 1;
+        setHintScrolls(scrolls);
+        setHintMore(scrolls && h.scrollTop + h.clientHeight < h.scrollHeight - 1);
       } catch { /* older WebViews */ }
     };
     measure();
-    // The answer must not end behind the panel. On most questions it never does; a long
-    // question on a small phone (seven lines at 320 by 568) leaves the tiles under it. Then
-    // the page moves by the least that brings the marked tiles (the right answer, and your
-    // tap) 12 clear of the panel. At once, not smoothly (the note on the effect above says
+    // No answer may end behind the panel. On most questions none does; a long question on a
+    // small phone (seven lines at 320 by 568) leaves tiles under it. Then the page moves by the
+    // least that brings the LAST tile 12 clear of the panel, so every answer shows, not only the
+    // marked ones (3 Dec 2026, design review: at 320 a right tap on A scrolled A into view and left
+    // three answers under the panel). At once, not smoothly (the note on the effect above says
     // why), and once per reveal.
     try {
       const top = window.innerHeight - panel.getBoundingClientRect().height;
       let low = 0;
-      wrap.querySelectorAll(".qq-o.correct, .qq-o.wrong, .qq-o.is-ok, .qq-o.is-no").forEach((el) => { low = Math.max(low, el.getBoundingClientRect().bottom); });
+      wrap.querySelectorAll(".qq-o").forEach((el) => { low = Math.max(low, el.getBoundingClientRect().bottom); });
       const over = low - (top - 12);
       if (low && over > 0) window.scrollBy({ top: Math.ceil(over), behavior: "auto" });
     } catch { /* older WebViews */ }
@@ -627,7 +637,10 @@ const CTA_INSET = (() => {
       if (!tile || !to || !to.getClientRects().length) return;
       const r = tile.getBoundingClientRect(), g = to.getBoundingClientRect();
       const midY = r.top + r.height / 2;
-      setFly({ left: r.right - 64, top: midY - 14, "--dx": `${g.left + g.width / 2 - (r.right - 44)}px`, "--dy": `${g.top - midY}px` });
+      // A step scrolled off the top (320 by 568) is no place to fly: the "+1" pops on the tile
+      // and fades there, and the step lights on its own (3 Dec 2026, design review).
+      if (g.bottom < 0 || g.top > window.innerHeight) { setFly({ stay: true, style: { left: r.right - 64, top: midY - 14 } }); return; }
+      setFly({ stay: false, style: { left: r.right - 64, top: midY - 14, "--dx": `${g.left + g.width / 2 - (r.right - 44)}px`, "--dy": `${g.top - midY}px` } });
     } catch { /* no window */ }
   }, [gotIt, idx, wide]);
 
@@ -812,10 +825,12 @@ const CTA_INSET = (() => {
     // "absolutely hated" those (6 Sept). The bar simply stays full for
     // READ_GRACE_MS and then runs its whole length. Same single deadline for
     // the display and the timeout, as the note above requires.
-    const deadline = Date.now() + READ_GRACE_MS + timerDuration * 1000;
+    clockRef.current = { at: Date.now() + READ_GRACE_MS + timerDuration * 1000, held: null };
     let warned = false;
     timerRef.current = setInterval(() => {
-      const left = Math.min(timerDuration, Math.max(0, Math.ceil((deadline - Date.now()) / 1000)));
+      const c = clockRef.current;
+      if (c.held != null) return; // the leave sheet is open: nothing counts
+      const left = Math.min(timerDuration, Math.max(0, Math.ceil((c.at - Date.now()) / 1000)));
       // Fire the 5-second warning on the CROSSING, not on an exact equality —
       // a stall can jump straight past any single value.
       if (!warned && left <= 5 && left > 0) { warned = true; try { haptic("select"); } catch {} }
@@ -824,7 +839,12 @@ const CTA_INSET = (() => {
     }, 250);
     // Separate effect watches for timeout (avoids stale closure entirely)
     const timeoutMs = READ_GRACE_MS + (timerDuration * 1000) + 100;
-    answerTimeoutRef.current = setTimeout(() => {
+    const fire = () => {
+      // The deadline can have moved (a pause under the leave sheet): wait on, never early.
+      const c = clockRef.current;
+      if (c.held != null) { answerTimeoutRef.current = setTimeout(fire, 250); return; }
+      const wait = c.at + 100 - Date.now();
+      if (wait > 0) { answerTimeoutRef.current = setTimeout(fire, wait); return; }
       // Phase 5x: capture timeout into allAnswers so the Daily review
       // screen renders this question with a "timed out" tag instead of
       // dropping it. Same shape as a wrong MCQ answer; userIdx=-1.
@@ -886,9 +906,17 @@ const CTA_INSET = (() => {
         });
         return s;
       });
-    }, timeoutMs);
+    };
+    answerTimeoutRef.current = setTimeout(fire, timeoutMs);
     return () => { clearInterval(timerRef.current); clearTimeout(answerTimeoutRef.current); };
   }, [idx, timed, done, isTyped, armed]);
+  // Hold the clock while the leave sheet is open, and give the same time back when it closes.
+  useEffect(() => {
+    const c = clockRef.current;
+    if (!timed || !c.at) return;
+    if (showQuit && c.held == null) c.held = Math.max(0, c.at - Date.now());
+    else if (!showQuit && c.held != null) { c.at = Date.now() + c.held; c.held = null; }
+  }, [showQuit, timed]);
 
   if (done) return null;
   if (!q) return (
@@ -1530,7 +1558,7 @@ const CTA_INSET = (() => {
 
       {/* The "+1" of a right answer, on its way from your tile to your step. Decoration: the
           verdict below says it in words. */}
-      {fly && gotIt && <span key={`fly-${idx}`} className="qq-fly" aria-hidden="true" style={fly} onAnimationEnd={() => setFly(null)}>{PLUS_ONE}</span>}
+      {fly && gotIt && <span key={`fly-${idx}`} className={`qq-fly${fly.stay ? " is-stay" : ""}`} aria-hidden="true" style={fly.style} onAnimationEnd={() => setFly(null)}>{PLUS_ONE}</span>}
 
       {/* The verdict panel, pinned to the bottom: the icon and the word (seen now on every
           answer, and still a status for a screen reader), a typed miss's answer, the question's
@@ -1546,7 +1574,8 @@ const CTA_INSET = (() => {
             </span>
           </div>
           {/* A scrolling region must be reachable from a keyboard, so it takes focus only then. */}
-          {qv?.hint && <p ref={hintRef} className="qq-v-why" tabIndex={hintScrolls ? 0 : undefined}>{qv.hint}</p>}
+          {qv?.hint && <p ref={hintRef} className={`qq-v-why${hintMore ? " is-more" : ""}`} tabIndex={hintScrolls ? 0 : undefined}
+            onScroll={(e) => { const h = e.currentTarget; setHintMore(h.scrollTop + h.clientHeight < h.scrollHeight - 1); }}>{qv.hint}</p>}
           {onReport && (
             <ReportButton
               key={q?._histKey || (q?.id != null ? String(q.id) : q?.q)}

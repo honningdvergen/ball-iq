@@ -241,3 +241,26 @@ describe('club quizzes, Legends and Chaos under the shared header', () => {
     expect(read('screens/QuizEngine.jsx')).toMatch(/const wideBanner = wide && \(/);
   });
 });
+
+// The answer reveal's fixes from the design review (3 Dec 2026).
+describe('the answer reveal after its design review', () => {
+  const qe = read('screens/QuizEngine.jsx'), css = read('screens/quizQuestion.css');
+  it('the page moves so the LAST tile clears the panel, not only the marked ones', () => {
+    expect(qe).toMatch(/wrap\.querySelectorAll\("\.qq-o"\)\.forEach/);
+    expect(qe).not.toMatch(/querySelectorAll\("\.qq-o\.correct, \.qq-o\.wrong/);
+  });
+  it('a capped explanation fades at its fold while there is more, and is two lines under 600 tall', () => {
+    expect(css).toMatch(/\.qq \.qq-v-why\.is-more\{-webkit-mask-image:linear-gradient\(#000 calc\(100% - 24px\),transparent\)/);
+    expect(css).toMatch(/@media \(max-height: 599px\)\{\s*\.qq \.qq-v-why\{max-height:calc\(1\.45em \* 2\);\}/);
+  });
+  it('the "+1" does not fly to a step that is off screen; it pops in place', () => {
+    expect(qe).toMatch(/g\.bottom < 0 \|\| g\.top > window\.innerHeight\) \{ setFly\(\{ stay: true/);
+    expect(css).toMatch(/\.qq \.qq-fly\.is-stay\{animation:qqPop/);
+  });
+  it('the clock holds while the leave sheet is open and gives the same time back', () => {
+    expect(qe).toMatch(/if \(c\.held != null\) return; \/\/ the leave sheet is open/);
+    expect(qe).toMatch(/if \(showQuit && c\.held == null\) c\.held = Math\.max\(0, c\.at - Date\.now\(\)\)/);
+    expect(qe).toMatch(/else if \(!showQuit && c\.held != null\) \{ c\.at = Date\.now\(\) \+ c\.held; c\.held = null; \}/);
+    expect(qe).toMatch(/const wait = c\.at \+ 100 - Date\.now\(\);/);
+  });
+});
