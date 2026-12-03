@@ -99,5 +99,18 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"masashi nakayama\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "art, by its name": 2,
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T19:06:47.105Z"
  }
 }

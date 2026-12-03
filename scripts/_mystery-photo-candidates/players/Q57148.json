@@ -463,5 +463,26 @@
   "clean": 0,
   "best": "Cacau Meisterfeier.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"cacau\" filetype:bitmap filew:>499"
+  ],
+  "found": 190,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: another player's last name": 10,
+   "file name: a joining word": 10,
+   "art, by its name": 3,
+   "shown for another player": 1,
+   "outside his category: his whole name not in its file name or title": 131,
+   "art, by its text or categories": 13,
+   "licence or author": 5,
+   "under 400 px, or very wide": 10,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T19:05:46.152Z"
  }
 }

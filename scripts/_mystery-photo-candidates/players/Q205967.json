@@ -46,5 +46,17 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kazuya yamamura\" filetype:bitmap filew:>499"
+  ],
+  "found": 142,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 142
+  },
+  "added": 0,
+  "at": "2026-12-03T19:08:25.976Z"
  }
 }

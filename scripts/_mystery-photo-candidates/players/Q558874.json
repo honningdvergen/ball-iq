@@ -294,18 +294,62 @@
     "score": 62,
     "rank": 2
    }
+  },
+  {
+   "order": 4,
+   "file": "Shuichi Gonda 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shuichi_Gonda_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Shuichi_Gonda_2026.jpg/500px-Shuichi_Gonda_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1001,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 1281,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Shuichi_Gonda_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "RuinDig/Yuki Uchida",
+   "date": "2026-06-13 18:54:37",
+   "object": "Shuichi Gonda 2026",
+   "desc": "日本の東京都新宿区、国立競技場(MUFGスタジアム)で開催された『JリーグオールスターDAZNカップ』の様子。J1EAST対J1WESTの試合。",
+   "cats": [
+    "J.LEAGUE ALL-STAR DAZN CUP"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "shuichigonda2026",
+   "photoNumber": null,
+   "query": "shuichi gonda",
+   "passed": [
+    "found by a search of all of Commons for \"shuichi gonda\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "640 x 1281: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-03T17:38:56.695Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-03T18:53:33.081Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 2,
-  "clean": 2,
-  "best": "Shuichi Gonda.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"shuichi gonda\" filetype:bitmap filew:>499"
+  ],
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "outside his category: his whole name not in its file name or title": 7,
+   "under 400 px, or very wide": 1
+  },
+  "added": 1,
+  "at": "2026-12-03T19:06:53.733Z"
  }
 }
