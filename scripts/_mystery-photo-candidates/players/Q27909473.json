@@ -1,0 +1,76 @@
+{
+ "id": "Q27909473",
+ "name": "Musa Al-Taamari",
+ "era": "playing now",
+ "rank": 3067,
+ "category": "Musa Al-Taamari",
+ "categoriesOnRecord": [
+  "Musa Al-Taamari"
+ ],
+ "p18": [
+  "Al taamari asse mhsc 2425.png"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Musa Al-Taamari"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Asian Nations Cup - Jordan and South Korea (10).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Asian Nations Cup - Jordan and South Korea (21).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Asian Nations Cup - Jordan and South Korea (26).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Asian Nations Cup - Jordan and South Korea (33) (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Asian Nations Cup - Jordan and South Korea (43).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Asian Nations Cup - Jordan and South Korea (67).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Musa Al-Taamari 1.png",
+   "description: another player's last name",
+   "jordan"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:40:15.815Z"
+}

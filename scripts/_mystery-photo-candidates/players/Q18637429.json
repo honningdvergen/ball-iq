@@ -1,0 +1,550 @@
+{
+ "id": "Q18637429",
+ "name": "Serhou Guirassy",
+ "era": "playing now",
+ "rank": 3058,
+ "category": "Serhou Guirassy",
+ "categoriesOnRecord": [
+  "Serhou Guirassy"
+ ],
+ "p18": [
+  "Serhou Guirassy 2024 (cropped).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 89
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Serhou Guirassy"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Serhou Guirassy",
+    "Serhou Guirassy by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Serhou Guirassy",
+    "Serhou Guirassy by year",
+    "Serhou Guirassy in 2015"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Serhou Guirassy",
+    "Serhou Guirassy by year",
+    "Serhou Guirassy in 2018"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Serhou Guirassy",
+    "Serhou Guirassy by year",
+    "Serhou Guirassy in 2022"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Serhou Guirassy",
+    "Serhou Guirassy by year",
+    "Serhou Guirassy in 2023"
+   ],
+   "files": 18,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Serhou Guirassy",
+    "Serhou Guirassy by year",
+    "Serhou Guirassy in 2024"
+   ],
+   "files": 69,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Serhou Guirassy",
+    "Serhou Guirassy by year",
+    "Serhou Guirassy in 2025"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 99,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Serhou Guirassy 2024 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serhou_Guirassy_2024_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Serhou_Guirassy_2024_%28cropped%29.jpg/500px-Serhou_Guirassy_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 702,
+    "original": false
+   },
+   "original": {
+    "w": 1063,
+    "h": 1493,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Serhou_Guirassy_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "feguifoot",
+   "date": "2024-01-14",
+   "object": "Serhou Guirassy 2024 (cropped)",
+   "desc": "Сборная Гвинеи",
+   "cats": [
+    "Guinea Photoshoot Session for CAN 2023",
+    "Serhou Guirassy in 2024"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Serhou Guirassy",
+     "Serhou Guirassy by year",
+     "Serhou Guirassy in 2024"
+    ]
+   ],
+   "photoKey": "serhouguirassy2024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1063 x 1493: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Serhou Guirassy 2024 2 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serhou_Guirassy_2024_2_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Serhou_Guirassy_2024_2_%28cropped%29.jpg/500px-Serhou_Guirassy_2024_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 662,
+    "original": false
+   },
+   "original": {
+    "w": 1136,
+    "h": 1503,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Serhou_Guirassy_2024_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Fédération Guinéenne Football",
+   "date": "2024-01-14 23:14",
+   "object": "Serhou Guirassy 2024 2 (cropped)",
+   "desc": "B24AMSM0152",
+   "cats": [
+    "Guinea Photoshoot Session for CAN 2023",
+    "Serhou Guirassy in 2024"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Serhou Guirassy",
+     "Serhou Guirassy by year",
+     "Serhou Guirassy in 2024"
+    ]
+   ],
+   "photoKey": "serhouguirassy20242",
+   "photoNumber": null,
+   "passed": [
+    "in \"Serhou Guirassy > Serhou Guirassy by year > Serhou Guirassy in 2024\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15, agreeing with its subcategory's year",
+    "1136 x 1503: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Serhou Guirassy 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serhou_Guirassy_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Serhou_Guirassy_2.jpg/500px-Serhou_Guirassy_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 772,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 1235,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Serhou_Guirassy_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Mamadou Saliou Barry - Fédération Guinéenne de Football",
+   "date": "2024-01-23",
+   "object": "Serhou Guirassy 2",
+   "desc": "Serhou Guirassy avec la Guinée à la CAN 2023",
+   "cats": [
+    "Serhou Guirassy in 2024"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Serhou Guirassy",
+     "Serhou Guirassy by year",
+     "Serhou Guirassy in 2024"
+    ]
+   ],
+   "photoKey": "serhouguirassy2",
+   "photoNumber": null,
+   "passed": [
+    "in \"Serhou Guirassy > Serhou Guirassy by year > Serhou Guirassy in 2024\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15, agreeing with its subcategory's year",
+    "800 x 1235: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Serhou guirassy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serhou_guirassy.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Serhou_guirassy.jpg/500px-Serhou_guirassy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 621,
+    "original": false
+   },
+   "original": {
+    "w": 644,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Serhou_guirassy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Jeollo von VfB-exklusiv.de",
+   "date": "2022-09",
+   "object": "Serhou guirassy",
+   "desc": "Serhou Guirassy",
+   "cats": [
+    "Serhou Guirassy in 2022"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Serhou Guirassy",
+     "Serhou Guirassy by year",
+     "Serhou Guirassy in 2022"
+    ]
+   ],
+   "photoKey": "serhouguirassy",
+   "photoNumber": null,
+   "passed": [
+    "in \"Serhou Guirassy > Serhou Guirassy by year > Serhou Guirassy in 2022\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "644 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Serhou Guirassy 1. FC Köln (32881367617).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serhou_Guirassy_1._FC_K%C3%B6ln_(32881367617).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Serhou_Guirassy_1._FC_K%C3%B6ln_%2832881367617%29.jpg/500px-Serhou_Guirassy_1._FC_K%C3%B6ln_%2832881367617%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4160,
+    "h": 6240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Serhou_Guirassy_1._FC_K%C3%B6ln_%2832881367617%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dronepicr",
+   "date": "2018-07-29 15:01",
+   "object": "Serhou Guirassy 1. FC Köln (32881367617)",
+   "desc": "Serhou Guirassy 1. FC Köln",
+   "cats": [
+    "Serhou Guirassy in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Serhou Guirassy",
+     "Serhou Guirassy by year",
+     "Serhou Guirassy in 2018"
+    ]
+   ],
+   "photoKey": "serhouguirassy1fckoln32881367617",
+   "photoNumber": "32881367617",
+   "passed": [
+    "in \"Serhou Guirassy > Serhou Guirassy by year > Serhou Guirassy in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "4160 x 6240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Serhou Guirassy 1. FC Köln (47772372062).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serhou_Guirassy_1._FC_K%C3%B6ln_(47772372062).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Serhou_Guirassy_1._FC_K%C3%B6ln_%2847772372062%29.jpg/500px-Serhou_Guirassy_1._FC_K%C3%B6ln_%2847772372062%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4160,
+    "h": 6240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Serhou_Guirassy_1._FC_K%C3%B6ln_%2847772372062%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dronepicr",
+   "date": "2018-07-29 15:01",
+   "object": "Serhou Guirassy 1. FC Köln (47772372062)",
+   "desc": "Serhou Guirassy.",
+   "cats": [
+    "Serhou Guirassy in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Serhou Guirassy",
+     "Serhou Guirassy by year",
+     "Serhou Guirassy in 2018"
+    ]
+   ],
+   "photoKey": "serhouguirassy1fckoln47772372062",
+   "photoNumber": "47772372062",
+   "passed": [
+    "in \"Serhou Guirassy > Serhou Guirassy by year > Serhou Guirassy in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "4160 x 6240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Serhou Guirassy Botswana v Guinea, 21 November 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serhou_Guirassy_Botswana_v_Guinea,_21_November_2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Serhou_Guirassy_Botswana_v_Guinea%2C_21_November_2023.jpg/500px-Serhou_Guirassy_Botswana_v_Guinea%2C_21_November_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Serhou_Guirassy_Botswana_v_Guinea%2C_21_November_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Fédération Guinéenne Football",
+   "date": "2023-11-21 13:13",
+   "object": "Serhou Guirassy Botswana v Guinea, 21 November 2023",
+   "desc": "0K8A4636",
+   "cats": [
+    "Botswana v Guinea, 21 November 2023",
+    "Serhou Guirassy in 2023"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Serhou Guirassy",
+     "Serhou Guirassy by year",
+     "Serhou Guirassy in 2023"
+    ]
+   ],
+   "photoKey": "serhouguirassybotswanavguinea21november2023",
+   "photoNumber": null,
+   "passed": [
+    "in \"Serhou Guirassy > Serhou Guirassy by year > Serhou Guirassy in 2023\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15, agreeing with its subcategory's year",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Serhou Guirassy1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serhou_Guirassy1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Serhou_Guirassy1.jpg/500px-Serhou_Guirassy1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 794,
+    "original": false
+   },
+   "original": {
+    "w": 1083,
+    "h": 1719,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Serhou_Guirassy1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Mamadou Saliou Barry - Fédération Guinéenne de Football",
+   "date": "2024-01-19",
+   "object": "Serhou Guirassy1",
+   "desc": "Serhou Guirassy avec la Guinée en match amical contre le Nigéria à Abu Dhabi.",
+   "cats": [
+    "Serhou Guirassy in 2024"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Serhou Guirassy",
+     "Serhou Guirassy by year",
+     "Serhou Guirassy in 2024"
+    ]
+   ],
+   "photoKey": "serhouguirassy1",
+   "photoNumber": null,
+   "passed": [
+    "in \"Serhou Guirassy > Serhou Guirassy by year > Serhou Guirassy in 2024\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15, agreeing with its subcategory's year",
+    "1083 x 1719: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Serhou Guirassy 1. FC Köln (48569400102) (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serhou_Guirassy_1._FC_K%C3%B6ln_(48569400102)_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Serhou_Guirassy_1._FC_K%C3%B6ln_%2848569400102%29_%281%29.jpg/500px-Serhou_Guirassy_1._FC_K%C3%B6ln_%2848569400102%29_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 721,
+    "original": false
+   },
+   "original": {
+    "w": 3328,
+    "h": 4800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Serhou_Guirassy_1._FC_K%C3%B6ln_%2848569400102%29_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dronepicr",
+   "date": "2018-07-29 15:01:17",
+   "object": "Serhou Guirassy 1. FC Köln (48569400102) (1)",
+   "desc": "Serhou Guirassy",
+   "cats": [
+    "Serhou Guirassy in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Serhou Guirassy",
+     "Serhou Guirassy by year",
+     "Serhou Guirassy in 2018"
+    ]
+   ],
+   "photoKey": "serhouguirassy1fckoln485694001021",
+   "photoNumber": "48569400102",
+   "passed": [
+    "in \"Serhou Guirassy > Serhou Guirassy by year > Serhou Guirassy in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "3328 x 4800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Serhou Guirassy 1. FC Köln (48569400102).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serhou_Guirassy_1._FC_K%C3%B6ln_(48569400102).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Serhou_Guirassy_1._FC_K%C3%B6ln_%2848569400102%29.jpg/500px-Serhou_Guirassy_1._FC_K%C3%B6ln_%2848569400102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4160,
+    "h": 6240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Serhou_Guirassy_1._FC_K%C3%B6ln_%2848569400102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dronepicr",
+   "date": "2018-07-29 15:01",
+   "object": "Serhou Guirassy 1. FC Köln (48569400102)",
+   "desc": "1. FC Köln",
+   "cats": [
+    "Serhou Guirassy in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Serhou Guirassy",
+     "Serhou Guirassy by year",
+     "Serhou Guirassy in 2018"
+    ]
+   ],
+   "photoKey": "serhouguirassy1fckoln48569400102",
+   "photoNumber": "48569400102",
+   "passed": [
+    "in \"Serhou Guirassy > Serhou Guirassy by year > Serhou Guirassy in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "4160 x 6240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-03T18:40:00.341Z"
+}

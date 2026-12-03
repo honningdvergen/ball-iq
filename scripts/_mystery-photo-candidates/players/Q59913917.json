@@ -1,0 +1,369 @@
+{
+ "id": "Q59913917",
+ "name": "Curtis Jones",
+ "era": "playing now",
+ "rank": 3068,
+ "category": "Curtis Jones (association football player)",
+ "categoriesOnRecord": [
+  "Curtis Jones (association football player)"
+ ],
+ "p18": [
+  "Curtis Jones in 2022.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "its text names another player": 5,
+  "his whole name is not in its name or description": 7,
+  "a scene, by its text": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Curtis Jones (association football player)"
+   ],
+   "files": 27,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "Curtis Jones, Conor Bradley, Virgil van Dijk and Florian Wirtz 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FC RB Salzburg vs. Liverpool FC (2022-07-27, Testspiel) 07.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. Liverpool FC (2022-07-27, Testspiel) 08.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Raúl Jiménez, Curtis Jones and Ryan Gravenberch 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Timothy Castagne and Curtis Jones 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Timothy Castagne, Virgil van Dijk and Curtis Jones 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Virgil van Dijk, Curtis Jones and Harry Wilson 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2181 by Stepro.jpg",
+   "its text names another player",
+   "\"fabio carvalho\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2182 by Stepro.jpg",
+   "its text names another player",
+   "\"fabio carvalho\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool IMG 5939 by Stepro.jpg",
+   "its text names another player",
+   "\"amadou haidara\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool IMG 5940 by Stepro.jpg",
+   "its text names another player",
+   "\"amadou haidara\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool IMG 5945 by Stepro.jpg",
+   "its text names another player",
+   "\"amadou haidara\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Curtis Jones in 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Curtis_Jones_in_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Curtis_Jones_in_2022.jpg/500px-Curtis_Jones_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 998,
+    "h": 1330,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Curtis_Jones_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2022-07-27 19:23:47",
+   "object": "Curtis Jones in 2022",
+   "desc": "Testspiel",
+   "cats": [
+    "Curtis Jones (association football player)",
+    "FC RB Salzburg vs. Liverpool FC (2022-07-27)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Curtis Jones (association football player)"
+    ]
+   ],
+   "photoKey": "curtisjonesin2022",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "998 x 1330: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Curtis Jones 06042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Curtis_Jones_06042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Curtis_Jones_06042025_%281%29.jpg/500px-Curtis_Jones_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 788,
+    "original": false
+   },
+   "original": {
+    "w": 1516,
+    "h": 2388,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Curtis_Jones_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:44:07",
+   "object": "Curtis Jones 06042025 (1)",
+   "desc": "Curtis Jones arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025",
+   "cats": [
+    "Curtis Jones (association football player)",
+    "Fulham v Liverpool, 6 April 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Curtis Jones (association football player)"
+    ]
+   ],
+   "photoKey": "curtisjones060420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Curtis Jones (association football player)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1516 x 2388: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Curtis Jones 2022 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Curtis_Jones_2022_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Curtis_Jones_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 442,
+    "h": 800,
+    "original": true
+   },
+   "original": {
+    "w": 442,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Curtis_Jones_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Stepro",
+   "date": "2022-07-31",
+   "object": "Curtis Jones 2022 (cropped)",
+   "desc": "Curtis Jones playing for Liverpool against RB Leipzig in 2022.",
+   "cats": [
+    "2022-07-21 RB Leipzig - FC Liverpool",
+    "Curtis Jones (association football player)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Curtis Jones (association football player)"
+    ]
+   ],
+   "photoKey": "curtisjones2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Curtis Jones (association football player)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "442 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Curtis Jones 04012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Curtis_Jones_04012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Curtis_Jones_04012026_%281%29.jpg/500px-Curtis_Jones_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Curtis_Jones_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 15:47:01",
+   "object": "Curtis Jones 04012026 (1)",
+   "desc": "The ongoing match between Fulham and Liverpool.",
+   "cats": [
+    "Curtis Jones (association football player)",
+    "Fulham v Liverpool, 4 January 2026",
+    "Number 17 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Curtis Jones (association football player)"
+    ]
+   ],
+   "photoKey": "curtisjones040120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Curtis Jones (association football player)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Curtis Jones 04012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Curtis_Jones_04012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Curtis_Jones_04012026_%282%29.jpg/500px-Curtis_Jones_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 431,
+    "original": false
+   },
+   "original": {
+    "w": 3762,
+    "h": 3242,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Curtis_Jones_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 16:41:24",
+   "object": "Curtis Jones 04012026 (2)",
+   "desc": "The ongoing match between Fulham and Liverpool.",
+   "cats": [
+    "Curtis Jones (association football player)",
+    "Fulham v Liverpool, 4 January 2026",
+    "Number 17 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Curtis Jones (association football player)"
+    ]
+   ],
+   "photoKey": "curtisjones040120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Curtis Jones (association football player)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3762 x 3242: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Curtis Jones 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Curtis_Jones_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Curtis_Jones_2017.jpg/500px-Curtis_Jones_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 595,
+    "original": false
+   },
+   "original": {
+    "w": 1344,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Curtis_Jones_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kane Brooker",
+   "date": "2017-12-09 18:30",
+   "object": "Curtis Jones 2017",
+   "desc": "Curtis Jones during the U18 Premier League match at The Cliff, Salford, England on Saturday 9 December 2017.",
+   "cats": [
+    "Curtis Jones (association football player)",
+    "Players of Liverpool FC"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Curtis Jones (association football player)"
+    ]
+   ],
+   "photoKey": "curtisjones2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Curtis Jones (association football player)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1344 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T18:40:19.817Z"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "Q102292155",
+ "name": "Óscar Mingueza",
+ "era": "playing now",
+ "rank": 3070,
+ "category": "Óscar Mingueza",
+ "categoriesOnRecord": [
+  "Óscar Mingueza"
+ ],
+ "p18": [
+  "Матч «Динамо» - «Барселона» 0-1. 2 ноября 2021 года. II — 1289659 (cropped).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Óscar Mingueza"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:40:23.819Z"
+}
