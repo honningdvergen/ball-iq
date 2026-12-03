@@ -415,5 +415,23 @@
   "clean": 1,
   "best": "POST-CARD-MONTAGEM-RODRYGO.png",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 20,
+  "removed": {
+   "already in his lists": 12,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "also in another person's category": 4,
+   "under 400 px, or very wide": 1,
+   "art, by its text or categories": 1,
+   "description: another player's last name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:39:30.057Z",
+  "sharpFloor": 600
  }
 }
