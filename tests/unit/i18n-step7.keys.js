@@ -754,7 +754,6 @@ export const STEP7_EN = {
   'tt.stadiums': 'Stadiums',
   'tt.review': 'Question review',
   'tt.dailyReview': 'Daily review',
-  'tt.puzzleReview': 'Puzzle review',
   'tt.friendProfile': 'Friend profile',
   'tt.blocked': 'Blocked users',
   'tt.clubQuiz': 'Club quiz',

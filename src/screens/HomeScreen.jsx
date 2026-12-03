@@ -107,7 +107,6 @@ function HomeScreenImpl({
   setNameEditNonce,
   setScreen,
   showToast,
-  viewPuzzleStatus,
   viewDailyScore,
   startMode,
   shareCard,

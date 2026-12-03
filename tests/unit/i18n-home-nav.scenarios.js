@@ -41,7 +41,7 @@ const baseState = () => ({
 const home = (props = {}) => React.createElement(HomeScreen, {
   profile: null, loginStreak: 0, streakPulsing: false, bestLoginStreak: 0, stats: {}, xp: 0, dailyHistory: [],
   dailyDone: false, dailyScore: 0, setTab: noop, setNameEditNonce: noop, setScreen: noop, showToast: noop,
-  viewPuzzleStatus: noop, viewDailyScore: noop, startMode: noop, shareCard: noop, challenge: null,
+  viewDailyScore: noop, startMode: noop, shareCard: noop, challenge: null,
   onPlayChallenge: noop, onDismissChallenge: noop, setOnlineAutoCreate: noop,
   ...props,
 });

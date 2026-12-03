@@ -28,7 +28,8 @@ function derivePrefill(user, authProfile) {
   const current = (authProfile?.username || "").trim();
   // The server may already have derived a real name from the identity — if so,
   // confirm that rather than re-deriving.
-  if (!isDefaultName(current)) return current;
+  // Capped like the rest (3 Dec 2026): a 28-letter derived name clipped at both edges at 320.
+  if (!isDefaultName(current)) return current.slice(0, 24);
   const m = user?.user_metadata || {};
   const candidates = [
     m.full_name,
@@ -53,7 +54,10 @@ export function UsernameSetupModal({ user, authProfile, onSaved, onEvent }) {
   useT();
   const initial = useMemo(() => derivePrefill(user, authProfile), [user, authProfile]);
   const modalRef = useRef(null);
-  useModalA11y({ isOpen: true, onClose: noDismiss, ref: modalRef });
+  // focusContainer (3 Dec 2026, design batch 4): the sheet takes the first focus, not the name
+  // field, so the keyboard does not open by itself after a first Apple or Google sign-in and
+  // cover Continue. The name is pre-filled; a tap on the field still opens the keyboard.
+  useModalA11y({ isOpen: true, onClose: noDismiss, ref: modalRef, focusContainer: true });
   const [draft, setDraft] = useState(initial);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");

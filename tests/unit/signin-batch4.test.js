@@ -1,0 +1,24 @@
+// Design batch 4 (3 Dec 2026): four plain bugs on the sign-in path.
+import { describe, it, expect } from 'vitest';
+import { readFileSync } from 'node:fs';
+const read = (p) => readFileSync(new URL(`../../src/${p}`, import.meta.url), 'utf8');
+
+describe('the sign-in path after design batch 4', () => {
+  const sheet = read('components/UsernameSetupModal.jsx'), login = read('Login.jsx');
+  it('the username sheet takes the first focus itself, so the keyboard does not open by itself', () => {
+    expect(sheet).toMatch(/useModalA11y\(\{ isOpen: true, onClose: noDismiss, ref: modalRef, focusContainer: true \}\)/);
+  });
+  it('a name the server already derived is capped at 24 like the rest', () => {
+    expect(sheet).toMatch(/if \(!isDefaultName\(current\)\) return current\.slice\(0, 24\);/);
+  });
+  it('gotrue\'s generic trigger error alone no longer means "username taken": the name is looked up', () => {
+    expect(login).toMatch(/let isDupUsername = \/profiles_username_key\|duplicate key\|already \(\?:registered\|taken\)\/i\.test\(raw\)/);
+    expect(login).not.toMatch(/already \(\?:registered\|taken\)\|database error saving new user\/i/);
+    expect(login).toMatch(/if \(!isDupUsername && \/database error saving new user\/i\.test\(raw\)\)/);
+    expect(login).toMatch(/supabase\.from\('profiles'\)\.select\('id'\)\.eq\('username', username\.trim\(\)\)\.maybeSingle\(\)/);
+  });
+  it('the terms line is 12, the floor', () => {
+    expect(login).not.toMatch(/fontSize: 11\.5, lineHeight: 1\.5, color: C\.legal/);
+    expect(login).toMatch(/fontSize: 12, lineHeight: 1\.5, color: C\.legal/);
+  });
+});

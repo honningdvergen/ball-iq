@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { useAuth } from './useAuth.jsx'
+import { supabase } from './supabase.js'
 import { isProfaneUsername } from './lib/profanity.js'
 import './i18n/en.js' // the full English table: not on Home's eager path
 import { t, useT } from './i18n/index.js'
@@ -247,7 +248,16 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
           // handle_new_user trigger fails signup when username collides with the
           // profiles.username UNIQUE constraint; map both Postgres + gotrue forms.
           const raw = error.message || ''
-          const isDupUsername = /profiles_username_key|duplicate key|already (?:registered|taken)|database error saving new user/i.test(raw)
+          let isDupUsername = /profiles_username_key|duplicate key|already (?:registered|taken)/i.test(raw)
+          // gotrue says "Database error saving new user" for ANY failure in the signup trigger, an
+          // outage included, so it alone told people their name was taken (3 Dec 2026, design batch
+          // 4). Then ask whether the name really is taken (profiles are readable by anyone).
+          if (!isDupUsername && /database error saving new user/i.test(raw)) {
+            try {
+              const { data: hit } = await supabase.from('profiles').select('id').eq('username', username.trim()).maybeSingle()
+              isDupUsername = !!hit
+            } catch { /* unknown: the general message below */ }
+          }
           setError(isDupUsername
             ? t('au.userTaken', { name: username.trim() })
             : authErrorCopy(error, t('au.createFail')))
@@ -476,7 +486,7 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
                     "Maybe later" is honest without being a brush-off. */}
                 {prompt?.hardGate ? t('au.later') : t('au.guest')}
               </button>
-              <div style={{ textAlign: 'center', fontSize: 11.5, lineHeight: 1.5, color: C.legal, marginTop: 4 }}>
+              <div style={{ textAlign: 'center', fontSize: 12, lineHeight: 1.5, color: C.legal, marginTop: 4 }}>
                 {rich(t('au.termsAge'), {
                   terms: <a href="/privacy.html" target="_blank" rel="noopener" style={{ color: C.t2, textDecoration: 'none' }}>{t('au.termsLink')}</a>,
                   privacy: <a href="/privacy.html" target="_blank" rel="noopener" style={{ color: C.t2, textDecoration: 'none' }}>{t('au.privacyLink')}</a>,
