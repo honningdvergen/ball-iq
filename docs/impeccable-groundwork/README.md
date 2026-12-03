@@ -40,10 +40,15 @@ Nothing here changes the app. Only this folder was added. HQ builds any change l
 | 7 | Stump a mate (the side that opens the link) | batch-7-stump.md | 12 | 24 ok |
 | 7 | Top 10 in turns | batch-7-top10-turns.md | 15 | 30 ok |
 | 7 | Daily review (and the unreachable Footle review) | batch-7-reviews.md | 10 | 18 ok, 2 skipped |
+| 8 | Profile tab on a phone, refreshed on main | batch-8-profile.md | 28 | 56 ok |
+| 8 | Settings, Help, Known issues, Privacy, refreshed on main | batch-8-settings.md | 31 | 58 ok, 4 skipped (4 ok on a second build with a dummy push key) |
+| 8 | Profile tab on a wide window (1024 and 1280) | batch-8-profile-wide.md | 17 | 32 ok, 2 skipped |
 
 All four batches are done. Batch 5 was added on 2 December 2026 at Alex's request. In batch 3 the two skipped captures are true or false "time's up", which does not exist: a true or false question has no clock (`QuizEngine.jsx:466`). In batch 5 the four skipped captures are the Daily reminders row and its blocked form, which only appear in a build with the web push key (`VITE_VAPID_PUBLIC_KEY`). Signed-in states in batches 4 and 5 use a made-up session; nothing reaches a real server. Live online play that needs a second player or realtime is not captured (see the Multiplayer note). Each note lists the states it could not capture and why, with a recipe for the Mac.
 
 Batch 7 was added on 2 December 2026, run with `node docs/impeccable-groundwork/capture-batch-7.mjs` on the final build: 128 captures, 126 ok, 0 failed, 2 skipped. The two skipped are the Footle review, which no tap reaches. League tables are made-up fixtures served by routing the league RPCs. The review, Stump and Top 10 in turns captures use questions and lists picked at run time that no current or future daily can hold; none is written in a note. The batch 6 rows are not in this table yet.
+
+Batch 8 was added on 3 December 2026, run on current main (300497f7) with `node docs/impeccable-groundwork/capture-batch-8.mjs`: 152 captures, 146 ok, 6 skipped, 0 failed, then the 4 skipped reminder states ok on a second build. It refreshes batch 5's Profile and Settings and marks each batch 5 finding NEW, STILL OPEN or FIXED, and adds the wide-window Profile, which nothing had reviewed. Each batch 8 note ends with a REVIEW section: an Impeccable critique against `critique-rubric.md` with ranked findings. The harness gained two wide sizes (1024 and 1280), per-state `widths` and `isMobile`, and `BIQ_STATES`. Key pictures are in `batch-8-pictures/`.
 
 ## How to run it on the Mac
 
@@ -62,7 +67,8 @@ The same for batches 3 and 4. Pictures land in `docs/impeccable-groundwork/out/b
 Useful knobs:
 
 - `BIQ_ONLY=footle` runs one screen (the screen names are in each note).
-- `BIQ_WIDTHS=320` runs one width.
+- `BIQ_WIDTHS=320` runs one width (`1024` and `1280` are the wide sizes).
+- `BIQ_STATES=a,b` runs only the named states.
 - `BIQ_BROWSER=chromium` uses Chromium instead of WebKit.
 - `BIQ_OUT=<folder>` writes somewhere else.
 - `BIQ_HEADED=1` shows the browser.
