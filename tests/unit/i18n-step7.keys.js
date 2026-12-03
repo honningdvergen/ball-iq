@@ -758,7 +758,6 @@ export const STEP7_EN = {
   'tt.friendProfile': 'Friend profile',
   'tt.blocked': 'Blocked users',
   'tt.clubQuiz': 'Club quiz',
-  'tt.stump': 'Stump a mate',
   'tt.online': 'Online multiplayer',
   'tt.lobby': 'Lobby',
   'tt.local': 'Pass and play',

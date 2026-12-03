@@ -679,7 +679,7 @@
          WHO NEVER SEES IT: the unhide script below returns early for native,
          the marketing path, anyone with biq_onboarded=1, and every deep-link
          entry that defers onboarding in-app (/join/, /c/, ?join/?c/?club/
-         ?quiz/?stump) — mirroring the deferral list in App.jsx. A 12s
+         ?quiz) — mirroring the deferral list in App.jsx. A 12s
          failsafe removes it even if the app never boots, so an error screen
          can never be buried under it.
 
@@ -733,7 +733,7 @@
       if(!standalone)return;
       if(localStorage.getItem('biq_onboarded')==='1')return;
       if(/^\/(join|c)\//.test(p))return;
-      if(/[?&](join|c|club|quiz|stump)=/.test(location.search))return;
+      if(/[?&](join|c|club|quiz)=/.test(location.search))return;
       var el=document.getElementById('preboot-onboard');
       if(!el)return;
       /* SPANISH (i18n step 5). The same rule as src/i18n/index.js resolveLang:

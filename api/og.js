@@ -54,38 +54,6 @@ const brandMark = (color) => h('div', { style: { display: 'flex', alignItems: 'c
   h('img', { src: `${ORIGIN}/icon-192.png`, width: 40, height: 40, style: { width: 40, height: 40, borderRadius: 10 } }),
   h('div', { style: { fontSize: 30, fontWeight: 800, color, display: 'flex' } }, 'Ball IQ'));
 
-// Stump-a-mate card (?t=stump): the question, answer redacted — paired with
-// api/q.js. Same 1200×630 canvas, app palette (near-black + brand green).
-function stumpCard(sp) {
-  const qt = (sp.get('qt') || 'A football question is doing the rounds…').slice(0, 160);
-  const cat = (sp.get('c') || '').slice(0, 24);
-  // Long questions get a smaller face so they never clip the canvas.
-  const qSize = qt.length > 110 ? 44 : qt.length > 70 ? 52 : 62;
-
-  const tree = h('div', {
-    style: {
-      width: '100%', height: '100%', display: 'flex', flexDirection: 'column',
-      background: 'linear-gradient(135deg,#101710 0%,#0B0C10 60%)',
-      fontFamily: 'Inter', position: 'relative',
-      padding: '0 72px',
-    },
-  },
-    h('div', { style: { position: 'absolute', top: 30, left: 44, right: 44, display: 'flex', alignItems: 'center', justifyContent: 'space-between' } },
-      brandMark('#F0F1F5'),
-      h('div', { style: { fontSize: 22, fontWeight: 500, color: '#F0F1F5', opacity: 0.6, display: 'flex' } }, 'balliq.app'),
-    ),
-    h('div', { style: { flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 26 } },
-      h('div', { style: { fontSize: 26, fontWeight: 800, letterSpacing: 4, color: '#58CC02', display: 'flex' } }, 'CAN YOU GET THIS ONE?'),
-      h('div', { style: { fontSize: qSize, fontWeight: 900, lineHeight: 1.15, color: '#FFFFFF', display: 'flex' } }, qt),
-      h('div', { style: { display: 'flex', alignItems: 'center', gap: 18, marginTop: 8 } },
-        h('div', { style: { display: 'flex', fontSize: 24, fontWeight: 800, color: '#0B0C10', background: '#58CC02', padding: '12px 26px', borderRadius: 999 } }, 'Tap to answer'),
-        h('div', { style: { display: 'flex', fontSize: 22, fontWeight: 600, color: '#9BA0B8' } }, cat ? `${cat} · free, no sign-up` : 'Free, no sign-up'),
-      ),
-    ),
-  );
-  return tree;
-}
-
 // ── THE CHALLENGE PICTURES (25 Nov 2026) ────────────────────────────────────
 // What a mate sees when a /c/ link lands in a chat: Daily 7 (?t=challenge) and
 // Footle, Transfer Trail and Top 10 (?t=gch). Alex gave the earlier pictures
@@ -517,7 +485,6 @@ export default async function handler(req) {
 // Every card is a plain element tree; the handler turns it into the PNG.
 function cardTree(sp) {
   if (sp.get('t') === 'iq') return scoreCard(sp);
-  if (sp.get('t') === 'stump') return stumpCard(sp);
   if (sp.get('t') === 'challenge') return challengeCard(sp);
   if (sp.get('t') === 'gch') return gameChallengeCard(sp);
   if (sp.get('t') === 'invite') return inviteCard(sp);
