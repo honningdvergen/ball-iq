@@ -200,3 +200,13 @@
   .tt-pin { margin: 0; padding: 0 0 2px; }
   .tt-scs.is-many { margin: 0; padding: 18px 0 0; scroll-padding: 0; }
 }
+
+/* The web page under 1024 (round 10, 3 Dec 2026). The pin and the chip line
+   reach out to the screen's edges by the page's side gutter, which is 20 in
+   the app but clamp(16px, 4vw, 44px) on the web (app.css, body.biq-web .app).
+   Reaching out 20 past a 16 gutter made the page 4 wider than a phone, so it
+   moved sideways under a thumb (the Mystery Player race, 397 at 393). */
+@media (max-width: 1023px) {
+  body.biq-web .tt-pin, body.biq-web .tt-scs.is-many { --tt-gut: clamp(16px, 4vw, 44px); margin-left: calc(-1 * var(--tt-gut)); margin-right: calc(-1 * var(--tt-gut)); padding-left: var(--tt-gut); padding-right: var(--tt-gut); }
+  body.biq-web .tt-scs.is-many { scroll-padding: 0 var(--tt-gut); }
+}
