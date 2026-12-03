@@ -37,4 +37,14 @@ describe('errors that used to be silent or a dead end', () => {
     expect(s).toContain('note === "signin" ? tl("ap.offlineSignIn")');
     expect(s).toContain('root.classList.toggle("biq-offline", !online);');
   });
+  // 3 Dec 2026, bug note 6: a deep link whose game failed to load reloaded onto Home in silence.
+  it('a healing reload reopens the deep link the app cut from the address a moment ago', () => {
+    const s = read('App.jsx');
+    expect(s).toContain('if (gameSlug || clubSlug || quizSlug) sessionStorage.setItem("biq_deeplink", JSON.stringify({ u: window.location.pathname + window.location.search + window.location.hash, t: Date.now() }));');
+    const m = read('main.jsx');
+    const heal = m.slice(m.indexOf('const heal = '), m.indexOf("window.addEventListener('vite:preloadError'"));
+    expect(heal).toMatch(/sessionStorage\.getItem\('biq_deeplink'\)[\s\S]{0,200}sessionStorage\.removeItem\('biq_deeplink'\)[\s\S]{0,300}window\.history\.replaceState\(window\.history\.state, '', d\.u\)[\s\S]{0,200}window\.location\.reload\(\)/);
+    // only after the guard: a guarded (second) failure never rewrites the address
+    expect(heal.indexOf("sessionStorage.getItem('biq_deeplink')")).toBeGreaterThan(heal.indexOf('if (!guarded) return'));
+  });
 });

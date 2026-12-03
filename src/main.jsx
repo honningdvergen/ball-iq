@@ -228,6 +228,14 @@ try {
         guarded = sessionStorage.getItem(RELOAD_FLAG) != null
       } catch { guarded = false }
       if (!guarded) return
+      // A deep link the app cut from the address a moment ago goes back on it,
+      // so the reload opens the linked game again instead of Home (bug note 6;
+      // App.jsx writes biq_deeplink). Same-origin paths only.
+      try {
+        const d = JSON.parse(sessionStorage.getItem('biq_deeplink') || 'null')
+        sessionStorage.removeItem('biq_deeplink')
+        if (d && typeof d.u === 'string' && /^\/(?!\/)/.test(d.u) && Date.now() - (Number(d.t) || 0) < 20 * 1000) window.history.replaceState(window.history.state, '', d.u)
+      } catch { /* the reload still heals; it just lands on Home */ }
       // Boundaries read this to stay quiet while the page is going away.
       window.__biqReloading = true
       window.location.reload()

@@ -5562,6 +5562,13 @@ function AppInner() {
       const tabSlug = (sp.get("tab") || "").toLowerCase();
       const listSlug = (sp.get("list") || "").trim().toLowerCase(); // only read with ?game=top10
       if (!clubSlug && !quizSlug && !gameSlug && !stumpId && !tabSlug) return;
+      // THE LINK, KEPT FOR A HEALING RELOAD (bug note 6, 3 Dec 2026). If the
+      // linked game's chunk fails, main.jsx's heal reloads the page, and with
+      // the address already cut to /play the player used to land on Home in
+      // silence. heal puts this back on the address first (within 20 s), so
+      // the reload opens the link again, and a second failure shows the
+      // screen's state card instead of nothing.
+      try { if (gameSlug || clubSlug || quizSlug) sessionStorage.setItem("biq_deeplink", JSON.stringify({ u: window.location.pathname + window.location.search + window.location.hash, t: Date.now() })); } catch {}
       try {
         const u = new URL(window.location.href);
         u.searchParams.delete("club"); u.searchParams.delete("quiz"); u.searchParams.delete("game"); u.searchParams.delete("stump"); u.searchParams.delete("tab"); u.searchParams.delete("list");
