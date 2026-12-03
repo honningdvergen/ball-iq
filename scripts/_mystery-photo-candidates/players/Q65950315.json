@@ -516,5 +516,32 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-03T18:02:33.651Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 446,
+  "removed": {
+   "already in his lists": 75,
+   "also in another person's category": 122,
+   "under 400 px, or very wide": 75,
+   "the same photograph twice": 5,
+   "its text names another player": 2,
+   "no standard-width thumbnail": 2,
+   "face: profile: not facing the camera": 58,
+   "not sharp enough (under 600)": 6,
+   "face: no face": 29,
+   "face: more than one face": 44,
+   "face: soft or blurred face": 11,
+   "face: lookingDown": 7,
+   "face: low face confidence": 8,
+   "face: offCentre": 1,
+   "face: a scene, not a portrait (\"Supporters\")": 1
+  },
+  "measured": 165,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T18:10:44.419Z",
+  "sharpFloor": 600
  }
 }
