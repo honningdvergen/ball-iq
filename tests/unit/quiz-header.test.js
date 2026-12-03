@@ -253,10 +253,6 @@ describe('the answer reveal after its design review', () => {
     expect(css).toMatch(/\.qq \.qq-v-why\.is-more\{-webkit-mask-image:linear-gradient\(#000 calc\(100% - 10px\),transparent\)/);
     expect(css).toMatch(/@media \(max-height: 599px\)\{\s*\.qq \.qq-v-why\{max-height:calc\(1\.45em \* 2\);\}/);
   });
-  it('the "+1" does not fly to a step that is off screen; it pops in place', () => {
-    expect(qe).toMatch(/g\.bottom < 0 \|\| g\.top > window\.innerHeight\) \{ setFly\(\{ stay: true/);
-    expect(css).toMatch(/\.qq \.qq-fly\.is-stay\{animation:qqPop/);
-  });
   it('the clock holds while the leave sheet is open and gives the same time back', () => {
     expect(qe).toMatch(/if \(c\.held != null\) return; \/\/ the leave sheet is open/);
     expect(qe).toMatch(/if \(showQuit && c\.held == null\) c\.held = Math\.max\(0, c\.at - Date\.now\(\)\)/);
@@ -286,19 +282,15 @@ describe('true or false on the phone (3 Dec 2026)', () => {
   });
 });
 
-describe('the "+1" is placed after the reveal scroll (3 Dec 2026)', () => {
-  it('waits for the panel, whose effect may scroll the page, before measuring the tile and the step', () => {
-    const qe = read('screens/QuizEngine.jsx');
-    expect(qe).toMatch(/if \(!gotIt \|\| wide\) \{ setFly\(null\); return; \}[\s\S]{0,300}if \(!panelUp\) return;/);
-    expect(qe).toContain('}, [gotIt, idx, wide, panelUp]);');
-  });
-});
 
-describe('a "+1" that does not fly sits inside its tile (3 Dec 2026)', () => {
-  it('is drawn in the right tile, absolutely placed, so any later scroll carries it', () => {
+
+describe('the "+1" has one home: inside its tile (3 Dec 2026, design review)', () => {
+  it('pops inside the right tile at its right end, on every width, and never flies', () => {
     const qe = read('screens/QuizEngine.jsx'), css = read('screens/quizQuestion.css');
+    expect(qe).toMatch(/if \(!gotIt \|\| wide \|\| !panelUp\) \{ setFly\(null\); return; \}/);
+    expect(qe).toContain('setFly({ stay: true });');
     expect(qe.match(/\{fly\?\.stay && gotIt && isCorrect && <span key=\{`fly-\$\{idx\}`\} className="qq-fly is-stay"/g)).toHaveLength(2);
-    expect(qe).toContain('{fly && gotIt && !fly.stay && <span key={`fly-${idx}`} className="qq-fly"');
+    expect(qe).not.toContain('className="qq-fly" aria-hidden="true" style={fly.style}');
     expect(css).toContain('.quiz-wrap.qq .qq-o .qq-fly.is-stay{position:absolute;left:auto;top:50%;right:16px;margin-top:-14px;}');
   });
 });

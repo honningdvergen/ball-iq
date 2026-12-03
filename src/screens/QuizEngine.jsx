@@ -577,27 +577,15 @@ const CTA_INSET = (() => {
       for (const px of [18, 17]) { if (fits()) break; h.style.fontSize = `${px}px`; }
     } catch { /* no window */ }
   }, [idx, wide]);
-  // The "+1" of a right answer: from the right end of your tile to your step (Survival has no
-  // steps: to its run's count in the header). Measured once, after the reveal has painted.
-  // Never for a player who asked for less motion, and never when either end is missing (a
-  // typed answer has no tile).
+  // The "+1" of a right answer: it pops inside your tile, vertically centred at its right end,
+  // and fades there; your step lights on its own. One home on every width (3 Dec 2026, design
+  // review: a +1 that flew to the step straddled the tile's edge like a sticker at 393, and sat
+  // inside the tile at 320). Never for a player who asked for less motion.
   useEffect(() => {
-    if (!gotIt || wide) { setFly(null); return; }
-    // Measured once the panel is up: its effect (above) may scroll the page to clear the last tile,
-    // and a "+1" placed before that scroll floated over the panel's edge at 320 (3 Dec 2026).
-    if (!panelUp) return;
+    if (!gotIt || wide || !panelUp) { setFly(null); return; }
     try {
       if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
-      const wrap = wrapRef.current;
-      const tile = wrap?.querySelector(".qq-o.correct, .qq-o.is-ok");
-      const to = wrap?.querySelector(".qq-steps i.is-new, .qq-run");
-      if (!tile || !to || !to.getClientRects().length) return;
-      const r = tile.getBoundingClientRect(), g = to.getBoundingClientRect();
-      const midY = r.top + r.height / 2;
-      // A step scrolled off the top (320 by 568) is no place to fly: the "+1" pops on the tile
-      // and fades there, and the step lights on its own (3 Dec 2026, design review).
-      if (g.bottom < 0 || g.top > window.innerHeight) { setFly({ stay: true, style: { left: r.right - 64, top: midY - 14 } }); return; }
-      setFly({ stay: false, style: { left: r.right - 64, top: midY - 14, "--dx": `${g.left + g.width / 2 - (r.right - 44)}px`, "--dy": `${g.top - midY}px` } });
+      setFly({ stay: true });
     } catch { /* no window */ }
   }, [gotIt, idx, wide, panelUp]);
 
@@ -1486,9 +1474,6 @@ const CTA_INSET = (() => {
         }} />
       )}
 
-      {/* The "+1" of a right answer, on its way from your tile to your step. Decoration: the
-          verdict below says it in words. */}
-      {fly && gotIt && !fly.stay && <span key={`fly-${idx}`} className="qq-fly" aria-hidden="true" style={fly.style} onAnimationEnd={() => setFly(null)}>{PLUS_ONE}</span>}
 
       {/* The verdict panel, pinned to the bottom: the icon and the word (seen now on every
           answer, and still a status for a screen reader), a typed miss's answer, the question's
