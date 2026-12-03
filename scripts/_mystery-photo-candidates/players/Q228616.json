@@ -12,7 +12,8 @@
  ],
  "removed": {
   "file name: a joining word": 2,
-  "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 3
  },
  "done": true,
  "rules": 2,
@@ -674,113 +675,6 @@
    }
   },
   {
-   "order": 11,
-   "file": "Kristen Edmonds Marta.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Kristen_Edmonds_Marta.jpg",
-   "thumb": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Kristen_Edmonds_Marta.jpg/500px-Kristen_Edmonds_Marta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "w": 500,
-    "h": 335,
-    "original": false
-   },
-   "original": {
-    "w": 3872,
-    "h": 2592,
-    "mime": "image/jpeg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Kristen_Edmonds_Marta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   "licence": "CC BY-SA 4.0",
-   "author": "Hmlarson",
-   "date": "2017-05-21 18:32:01",
-   "object": "Kristen Edmonds Marta",
-   "desc": "Seattle Reign vs Orlando Pride, May 21, 2017",
-   "cats": [
-    "Kristen Edmonds",
-    "Marta Vieira da Silva in 2017",
-    "Seattle Reign FC vs Orlando Pride, 21 May 2017"
-   ],
-   "how": "commons search",
-   "paths": [],
-   "photoKey": "kristenedmondsmarta",
-   "photoNumber": null,
-   "passed": [
-    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
-    "his whole name in its file name",
-    "free licence and a named author",
-    "no art or scene word in its name, text or categories",
-    "dated 2017, after he was 15",
-    "3872 x 2592: at least 400 px, not very wide",
-    "no other player, relative or namesake in its name, text or categories",
-    "not a file the owner rejected, nor one shown for another player, under any name"
-   ],
-   "cloud": {
-    "ok": false,
-    "strike": "no face",
-    "flags": [],
-    "clean": false,
-    "measures": {
-     "faces": 0
-    },
-    "face": null,
-    "crop": null,
-    "score": null
-   }
-  },
-  {
-   "order": 12,
-   "file": "Marta Kristen Edmonds.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Marta_Kristen_Edmonds.jpg",
-   "thumb": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Marta_Kristen_Edmonds.jpg/500px-Marta_Kristen_Edmonds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "w": 500,
-    "h": 335,
-    "original": false
-   },
-   "original": {
-    "w": 3872,
-    "h": 2592,
-    "mime": "image/jpeg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Marta_Kristen_Edmonds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   "licence": "CC BY-SA 4.0",
-   "author": "Hmlarson",
-   "date": "2017-05-21 18:32:04",
-   "object": "Marta Kristen Edmonds",
-   "desc": "Seattle Reign vs Orlando Pride, May 21, 2017",
-   "cats": [
-    "Kristen Edmonds",
-    "Marta Vieira da Silva in 2017",
-    "Seattle Reign FC vs Orlando Pride, 21 May 2017",
-    "Steph Catley"
-   ],
-   "how": "commons search",
-   "paths": [],
-   "photoKey": "martakristenedmonds",
-   "photoNumber": null,
-   "passed": [
-    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
-    "his whole name in its file name",
-    "free licence and a named author",
-    "no art or scene word in its name, text or categories",
-    "dated 2017, after he was 15",
-    "3872 x 2592: at least 400 px, not very wide",
-    "no other player, relative or namesake in its name, text or categories",
-    "not a file the owner rejected, nor one shown for another player, under any name"
-   ],
-   "cloud": {
-    "ok": false,
-    "strike": "no face",
-    "flags": [],
-    "clean": false,
-    "measures": {
-     "faces": 0
-    },
-    "face": null,
-    "crop": null,
-    "score": null
-   }
-  },
-  {
    "order": 13,
    "file": "Marta goal celebration.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Marta_goal_celebration.jpg",
@@ -895,59 +789,6 @@
      "h": 0.3242734670639038,
      "conf": 0.9058531522750854
     },
-    "crop": null,
-    "score": null
-   }
-  },
-  {
-   "order": 15,
-   "file": "Gislaine, Marta, Fabiana.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Gislaine,_Marta,_Fabiana.jpg",
-   "thumb": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Gislaine%2C_Marta%2C_Fabiana.jpg/500px-Gislaine%2C_Marta%2C_Fabiana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "w": 500,
-    "h": 334,
-    "original": false
-   },
-   "original": {
-    "w": 800,
-    "h": 535,
-    "mime": "image/jpeg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Gislaine%2C_Marta%2C_Fabiana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   "licence": "CC BY 2.0",
-   "author": "Anders Henrikson",
-   "date": "2013-06-19 17:22",
-   "object": "Gislaine, Marta, Fabiana",
-   "desc": "Brazilian footballers Gislaine (13), Marta (10) and Fabiana (19)",
-   "cats": [
-    "Fabiana Simões",
-    "Gislaine",
-    "Marta Vieira da Silva in 2013"
-   ],
-   "how": "commons search",
-   "paths": [],
-   "photoKey": "gislainemartafabiana",
-   "photoNumber": null,
-   "passed": [
-    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
-    "his whole name in its file name",
-    "free licence and a named author",
-    "no art or scene word in its name, text or categories",
-    "dated 2013, after he was 15",
-    "800 x 535: at least 400 px, not very wide",
-    "no other player, relative or namesake in its name, text or categories",
-    "not a file the owner rejected, nor one shown for another player, under any name"
-   ],
-   "cloud": {
-    "ok": false,
-    "strike": "more than one face",
-    "flags": [],
-    "clean": false,
-    "measures": {
-     "faces": 2
-    },
-    "face": null,
     "crop": null,
     "score": null
    }
@@ -1810,6 +1651,21 @@
    "Marta (10), meio-campista, craque, genial, DSC00982.jpg",
    "description: another player's last name",
    "vieira"
+  ],
+  [
+   "Kristen Edmonds Marta.jpg",
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")",
+   ""
+  ],
+  [
+   "Marta Kristen Edmonds.jpg",
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")",
+   ""
+  ],
+  [
+   "Gislaine, Marta, Fabiana.jpg",
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")",
+   ""
   ]
  ],
  "wider": {

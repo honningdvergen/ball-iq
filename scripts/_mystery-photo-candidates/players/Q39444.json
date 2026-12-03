@@ -16,7 +16,8 @@
   "not a picture": 2,
   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
   "under 400 px, or very wide": 2,
-  "his whole name is not in its name or description": 2
+  "his whole name is not in its name or description": 2,
+  "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 3
  },
  "done": true,
  "rules": 2,
@@ -376,61 +377,6 @@
    }
   },
   {
-   "order": 6,
-   "file": "Ronaldinho Barça-Hearts.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_Bar%C3%A7a-Hearts.jpg",
-   "thumb": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Ronaldinho_Bar%C3%A7a-Hearts.jpg/500px-Ronaldinho_Bar%C3%A7a-Hearts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "w": 500,
-    "h": 375,
-    "original": false
-   },
-   "original": {
-    "w": 2048,
-    "h": 1536,
-    "mime": "image/jpeg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Ronaldinho_Bar%C3%A7a-Hearts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   "licence": "CC BY 2.0",
-   "author": "Justin Brockie",
-   "date": "2007-07-28",
-   "object": "Ronaldinho Barça-Hearts",
-   "desc": "Ronaldinho xuta un penal al partit Heart of Midlothian-FC Barcelona IMG_0269[1]",
-   "cats": [
-    "FC Barcelona matches in 2007",
-    "Heart of Midlothian F.C.",
-    "Penalty kick (association football)",
-    "Players of FC Barcelona 2007/2008",
-    "Ronaldinho Gaúcho in 2007"
-   ],
-   "how": "commons search",
-   "paths": [],
-   "photoKey": "ronaldinhobarcahearts",
-   "photoNumber": null,
-   "passed": [
-    "found by a search of all of Commons for \"ronaldinho gaucho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
-    "his whole name in its file name",
-    "free licence and a named author",
-    "no art or scene word in its name, text or categories",
-    "dated 2007, after he was 15",
-    "2048 x 1536: at least 400 px, not very wide",
-    "no other player, relative or namesake in its name, text or categories",
-    "not a file the owner rejected, nor one shown for another player, under any name"
-   ],
-   "cloud": {
-    "ok": false,
-    "strike": "no face",
-    "flags": [],
-    "clean": false,
-    "measures": {
-     "faces": 0
-    },
-    "face": null,
-    "crop": null,
-    "score": null
-   }
-  },
-  {
    "order": 7,
    "file": "Ronaldinho - FC Barcelona (30836164).jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_-_FC_Barcelona_(30836164).jpg",
@@ -554,75 +500,6 @@
    }
   },
   {
-   "order": 9,
-   "file": "Ronaldinho Real Madrid-Milan.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_Real_Madrid-Milan.jpg",
-   "thumb": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ronaldinho_Real_Madrid-Milan.jpg/500px-Ronaldinho_Real_Madrid-Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "w": 500,
-    "h": 334,
-    "original": false
-   },
-   "original": {
-    "w": 1200,
-    "h": 801,
-    "mime": "image/jpeg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Ronaldinho_Real_Madrid-Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   "licence": "CC BY-SA 2.0",
-   "author": "Jan S0L0",
-   "date": "2010-10-19",
-   "object": "Ronaldinho Real Madrid-Milan",
-   "desc": "Ronaldinho during Real Madrid CF-AC Milan, 2010–11 UEFA Champions League",
-   "cats": [
-    "A.C. Milan team jerseys (adidas)",
-    "People with Adidas Finale",
-    "Real Madrid CF vs AC Milan, 19 October, 2010",
-    "Ronaldinho Gaúcho in 2010"
-   ],
-   "how": "commons search",
-   "paths": [],
-   "photoKey": "ronaldinhorealmadridmilan",
-   "photoNumber": null,
-   "passed": [
-    "found by a search of all of Commons for \"ronaldinho gaucho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
-    "his whole name in its file name",
-    "free licence and a named author",
-    "no art or scene word in its name, text or categories",
-    "dated 2010, after he was 15",
-    "1200 x 801: at least 400 px, not very wide",
-    "no other player, relative or namesake in its name, text or categories",
-    "not a file the owner rejected, nor one shown for another player, under any name"
-   ],
-   "cloud": {
-    "ok": false,
-    "strike": "profile: not facing the camera",
-    "flags": [],
-    "clean": false,
-    "measures": {
-     "yaw": 48,
-     "roll": 7,
-     "eyes": 2,
-     "noseOffset": 0.315,
-     "sharp": 14,
-     "quality": null,
-     "lum": 103,
-     "pitch": 4,
-     "faces": 1,
-     "facePx": 30
-    },
-    "face": {
-     "x": 0.40762537717819214,
-     "y": 0.17689287662506104,
-     "w": 0.059610217809677124,
-     "h": 0.08922657370567322,
-     "conf": 0.69856196641922
-    },
-    "crop": null,
-    "score": null
-   }
-  },
-  {
    "order": 10,
    "file": "Ronaldinho corner brazil.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_corner_brazil.jpg",
@@ -689,58 +566,6 @@
     "crop": null,
     "score": null
    }
-  },
-  {
-   "order": 11,
-   "file": "Penalty Ronaldinho Montreal Impact-AC Milan.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Penalty_Ronaldinho_Montreal_Impact-AC_Milan.jpg",
-   "thumb": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Penalty_Ronaldinho_Montreal_Impact-AC_Milan.jpg/500px-Penalty_Ronaldinho_Montreal_Impact-AC_Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "w": 500,
-    "h": 332,
-    "original": false
-   },
-   "original": {
-    "w": 1871,
-    "h": 1243,
-    "mime": "image/jpeg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Penalty_Ronaldinho_Montreal_Impact-AC_Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   "licence": "CC BY 2.0",
-   "author": "abdallahh",
-   "date": "2010-06-02",
-   "object": "Penalty Ronaldinho Montreal Impact-AC Milan",
-   "desc": "Penalty by Ronaldinho , friendly match Montreal Impact-AC Milan",
-   "cats": [
-    "A.C. Milan team jerseys (adidas)",
-    "Ronaldinho Gaúcho in 2010"
-   ],
-   "how": "commons search",
-   "paths": [],
-   "photoKey": "penaltyronaldinhomontrealimpactacmilan",
-   "photoNumber": null,
-   "passed": [
-    "found by a search of all of Commons for \"ronaldinho gaucho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
-    "his whole name in its file name",
-    "free licence and a named author",
-    "no art or scene word in its name, text or categories",
-    "dated 2010, after he was 15",
-    "1871 x 1243: at least 400 px, not very wide",
-    "no other player, relative or namesake in its name, text or categories",
-    "not a file the owner rejected, nor one shown for another player, under any name"
-   ],
-   "cloud": {
-    "ok": false,
-    "strike": "no face",
-    "flags": [],
-    "clean": false,
-    "measures": {
-     "faces": 0
-    },
-    "face": null,
-    "crop": null,
-    "score": null
-   }
   }
  ],
  "measuredOnMac": 1,
@@ -750,6 +575,21 @@
    "Forcejeo de Ronaldinho (5098208088).jpg",
    "also in another person's category",
    "also in a category of another player (\"Xabi Alonso\")"
+  ],
+  [
+   "Ronaldinho Barça-Hearts.jpg",
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")",
+   ""
+  ],
+  [
+   "Ronaldinho Real Madrid-Milan.jpg",
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")",
+   ""
+  ],
+  [
+   "Penalty Ronaldinho Montreal Impact-AC Milan.jpg",
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")",
+   ""
   ]
  ],
  "wider": {

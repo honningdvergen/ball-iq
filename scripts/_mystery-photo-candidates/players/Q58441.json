@@ -18,7 +18,8 @@
   "file name: another player's whole name": 1,
   "under 400 px, or very wide": 1,
   "his whole name is not in its name or description": 4,
-  "its text names another player": 1
+  "its text names another player": 1,
+  "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 1
  },
  "done": true,
  "rules": 2,
@@ -151,6 +152,11 @@
    "City v Chelsea 130908 warmup1.jpg",
    "its text names another player",
    "\"shaun wright phillips\""
+  ],
+  [
+   "Robinho Columbus Crew SC Meet the Team 2019.jpg",
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")",
+   ""
   ]
  ],
  "candidates": [
@@ -705,90 +711,6 @@
     "face": null,
     "crop": null,
     "score": null
-   }
-  },
-  {
-   "order": 9,
-   "file": "Robinho Columbus Crew SC Meet the Team 2019.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Robinho_Columbus_Crew_SC_Meet_the_Team_2019.jpg",
-   "thumb": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Robinho_Columbus_Crew_SC_Meet_the_Team_2019.jpg/500px-Robinho_Columbus_Crew_SC_Meet_the_Team_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "w": 500,
-    "h": 593,
-    "original": false
-   },
-   "original": {
-    "w": 1159,
-    "h": 1374,
-    "mime": "image/jpeg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Robinho_Columbus_Crew_SC_Meet_the_Team_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   "licence": "CC BY-SA 4.0",
-   "author": "Jay eyem",
-   "date": "2019-02-26 20:04:11",
-   "object": "Robinho Columbus Crew SC Meet the Team 2019",
-   "desc": "Picture of Robinho at a Columbus Crew SC Meet the Team event in 2019.",
-   "cats": [
-    "Men's association football midfielders from Brazil",
-    "Players of Ceará Sporting Club",
-    "Players of Columbus Crew",
-    "Players of Esporte Clube Novo Hamburgo",
-    "Players of Orlando City SC",
-    "Players of Santa Cruz FC"
-   ],
-   "how": "commons search",
-   "paths": [],
-   "photoKey": "robinhocolumbuscrewscmeettheteam2019",
-   "photoNumber": null,
-   "passed": [
-    "found by a search of all of Commons for \"robinho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
-    "his whole name in its file name",
-    "free licence and a named author",
-    "no art or scene word in its name, text or categories",
-    "dated 2019, after he was 15",
-    "1159 x 1374: at least 400 px, not very wide",
-    "no other player, relative or namesake in its name, text or categories",
-    "not a file the owner rejected, nor one shown for another player, under any name"
-   ],
-   "cloud": {
-    "ok": true,
-    "strike": null,
-    "flags": [
-     "offCentre"
-    ],
-    "clean": false,
-    "measures": {
-     "yaw": 0,
-     "roll": -7,
-     "eyes": 2,
-     "noseOffset": 0.016,
-     "sharp": 298,
-     "quality": null,
-     "lum": 143,
-     "faceShare": 0.42,
-     "pitch": 8,
-     "faces": 1,
-     "facePx": 206
-    },
-    "face": {
-     "x": 0.19842380285263062,
-     "y": 0.19473835825920105,
-     "w": 0.4127223491668701,
-     "h": 0.3479849398136139,
-     "conf": 0.8422737717628479
-    },
-    "crop": {
-     "x": 0,
-     "y": 0,
-     "s": 0.9827,
-     "side": 1139,
-     "serves": {
-      "hero": true,
-      "list": true
-     }
-    },
-    "score": 62,
-    "rank": 1
    }
   }
  ],

@@ -18,7 +18,8 @@
   "also in another person's category": 2,
   "description: another player's last name": 1,
   "under 400 px, or very wide": 5,
-  "his whole name is not in its name or description": 6
+  "his whole name is not in its name or description": 6,
+  "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 3
  },
  "done": true,
  "rules": 2,
@@ -92,6 +93,21 @@
    "Fabinho Brazil V Morocco 13 June 2026-154.jpg",
    "also in another person's category",
    "also in a category of another player (\"Azzedine Ounahi\")"
+  ],
+  [
+   "Fabinho F7 exibindo sua camisa 7 no vestiário.jpg",
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")",
+   ""
+  ],
+  [
+   "Fabinho F7 jogador do Náutico comemorando seu passe para o gol.jpg",
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")",
+   ""
+  ],
+  [
+   "Fabinho F7 VR.jpg",
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")",
+   ""
   ]
  ],
  "candidates": [
@@ -533,190 +549,6 @@
      "faces": 0
     },
     "face": null,
-    "crop": null,
-    "score": null
-   }
-  },
-  {
-   "order": 8,
-   "file": "Fabinho F7 exibindo sua camisa 7 no vestiário.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Fabinho_F7_exibindo_sua_camisa_7_no_vesti%C3%A1rio.jpg",
-   "thumb": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Fabinho_F7_exibindo_sua_camisa_7_no_vesti%C3%A1rio.jpg/500px-Fabinho_F7_exibindo_sua_camisa_7_no_vesti%C3%A1rio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "w": 500,
-    "h": 500,
-    "original": false
-   },
-   "original": {
-    "w": 1423,
-    "h": 1423,
-    "mime": "image/jpeg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Fabinho_F7_exibindo_sua_camisa_7_no_vesti%C3%A1rio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   "licence": "CC BY-SA 4.0",
-   "author": "Fsete",
-   "date": "2015-09-13",
-   "object": "Fabinho F7 exibindo sua camisa 7 no vestiário",
-   "desc": "Fabinho F7 exibindo sua camisa 7 no vestiário",
-   "cats": [
-    "Association football midfielders"
-   ],
-   "how": "commons search",
-   "paths": [],
-   "photoKey": "fabinhof7exibindosuacamisa7novestiario",
-   "photoNumber": null,
-   "passed": [
-    "found by a search of all of Commons for \"fabinho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
-    "his whole name in its file name",
-    "free licence and a named author",
-    "no art or scene word in its name, text or categories",
-    "dated 2015, after he was 15",
-    "1423 x 1423: at least 400 px, not very wide",
-    "no other player, relative or namesake in its name, text or categories",
-    "not a file the owner rejected, nor one shown for another player, under any name"
-   ],
-   "cloud": {
-    "ok": false,
-    "strike": "no face",
-    "flags": [],
-    "clean": false,
-    "measures": {
-     "faces": 0
-    },
-    "face": null,
-    "crop": null,
-    "score": null
-   }
-  },
-  {
-   "order": 9,
-   "file": "Fabinho F7 jogador do Náutico comemorando seu passe para o gol.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Fabinho_F7_jogador_do_N%C3%A1utico_comemorando_seu_passe_para_o_gol.jpg",
-   "thumb": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Fabinho_F7_jogador_do_N%C3%A1utico_comemorando_seu_passe_para_o_gol.jpg/500px-Fabinho_F7_jogador_do_N%C3%A1utico_comemorando_seu_passe_para_o_gol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "w": 500,
-    "h": 889,
-    "original": false
-   },
-   "original": {
-    "w": 1080,
-    "h": 1920,
-    "mime": "image/jpeg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Fabinho_F7_jogador_do_N%C3%A1utico_comemorando_seu_passe_para_o_gol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   "licence": "CC BY-SA 4.0",
-   "author": "Fsete",
-   "date": "2015-09-13",
-   "object": "Fabinho F7 jogador do Náutico comemorando seu passe para o gol",
-   "desc": "Fabinho F7 jogador do Náutico comemorando seu passe para o gol",
-   "cats": [
-    "Association football midfielders"
-   ],
-   "how": "commons search",
-   "paths": [],
-   "photoKey": "fabinhof7jogadordonauticocomemorandoseupasseparaogol",
-   "photoNumber": null,
-   "passed": [
-    "found by a search of all of Commons for \"fabinho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
-    "his whole name in its file name",
-    "free licence and a named author",
-    "no art or scene word in its name, text or categories",
-    "dated 2015, after he was 15",
-    "1080 x 1920: at least 400 px, not very wide",
-    "no other player, relative or namesake in its name, text or categories",
-    "not a file the owner rejected, nor one shown for another player, under any name"
-   ],
-   "cloud": {
-    "ok": false,
-    "strike": "soft or blurred face",
-    "flags": [],
-    "clean": false,
-    "measures": {
-     "yaw": 14,
-     "roll": 7,
-     "eyes": 2,
-     "noseOffset": 0.08,
-     "sharp": 35,
-     "quality": null,
-     "lum": 108,
-     "pitch": 16,
-     "faces": 1,
-     "facePx": 41
-    },
-    "face": {
-     "x": 0.49791035056114197,
-     "y": 0.33002230525016785,
-     "w": 0.08237066864967346,
-     "h": 0.04631879925727844,
-     "conf": 0.703057587146759
-    },
-    "crop": null,
-    "score": null
-   }
-  },
-  {
-   "order": 10,
-   "file": "Fabinho F7 VR.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Fabinho_F7_VR.jpg",
-   "thumb": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Fabinho_F7_VR.jpg/500px-Fabinho_F7_VR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "w": 500,
-    "h": 375,
-    "original": false
-   },
-   "original": {
-    "w": 640,
-    "h": 480,
-    "mime": "image/jpeg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Fabinho_F7_VR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   "licence": "CC BY-SA 3.0",
-   "author": "F7christopher",
-   "date": "2011-10-17",
-   "object": "Fabinho F7 VR",
-   "desc": "Fabinho Atacante F7",
-   "cats": [
-    "Fabinho Atacante F7",
-    "Group photographs of association football teams"
-   ],
-   "how": "commons search",
-   "paths": [],
-   "photoKey": "fabinhof7vr",
-   "photoNumber": null,
-   "passed": [
-    "found by a search of all of Commons for \"fabinho\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
-    "his whole name in its file name",
-    "free licence and a named author",
-    "no art or scene word in its name, text or categories",
-    "dated 2011, after he was 15",
-    "640 x 480: at least 400 px, not very wide",
-    "no other player, relative or namesake in its name, text or categories",
-    "not a file the owner rejected, nor one shown for another player, under any name"
-   ],
-   "cloud": {
-    "ok": false,
-    "strike": "low face confidence",
-    "flags": [],
-    "clean": false,
-    "measures": {
-     "yaw": null,
-     "roll": null,
-     "eyes": 0,
-     "noseOffset": null,
-     "sharp": 16,
-     "quality": null,
-     "lum": 157,
-     "pitch": null,
-     "faces": 1,
-     "facePx": 24
-    },
-    "face": {
-     "x": 0.4335467517375946,
-     "y": 0.38373905420303345,
-     "w": 0.048101574182510376,
-     "h": 0.06407320499420166,
-     "conf": 0.6373887658119202
-    },
     "crop": null,
     "score": null
    }

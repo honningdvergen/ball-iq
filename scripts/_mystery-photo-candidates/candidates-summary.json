@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T12:11:37.628Z",
+ "generated": "2026-12-03T12:16:48.485Z",
  "data": {
   "ref": "origin/main",
   "commit": "069a35ffd74e750503fa313c7711853cbeb0655e"
@@ -7,12 +7,12 @@
  "thumbWidth": 500,
  "userAgent": "BallIQ-photo-candidates/1.0 (+https://balliq.app)",
  "rules": 2,
- "rulesHash": "6d53ecaa8fda",
+ "rulesHash": "23ef1b54bdd5",
  "targets": 265,
  "done": 265,
  "notDone": [],
  "candidates": {
-  "total": 2564,
+  "total": 2547,
   "min": 0,
   "median": 6,
   "max": 126
@@ -145,6 +145,13 @@
    "why": "no file passes the text rules"
   },
   {
+   "id": "Q220283",
+   "name": "Rivelino",
+   "era": "everyone else",
+   "rank": 363,
+   "why": "no file passes the text rules"
+  },
+  {
    "id": "Q213879",
    "name": "Gordon Banks",
    "era": "everyone else",
@@ -223,8 +230,8 @@
   }
  ],
  "requests": {
-  "lines": 8596,
-  "ok": 8532,
+  "lines": 8675,
+  "ok": 8611,
   "s429": 1,
   "s503": 0,
   "noAnswer": 0
@@ -248,6 +255,7 @@
   "art, by its name": 49,
   "a relative": 40,
   "shown for another player": 27,
+  "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 17,
   "its date and its subcategory's year disagree": 14,
   "dated before he was 15": 4,
   "description: another player's whole name": 1
@@ -296,7 +304,7 @@
    {
     "id": "Q228616",
     "name": "Marta",
-    "candidates": 29
+    "candidates": 26
    },
    {
     "id": "Q66743376",
@@ -421,7 +429,7 @@
    {
     "id": "Q641425",
     "name": "Fabinho",
-    "candidates": 10
+    "candidates": 7
    },
    {
     "id": "Q13306",
@@ -731,7 +739,7 @@
    {
     "id": "Q220283",
     "name": "Rivelino",
-    "candidates": 1
+    "candidates": 0
    },
    {
     "id": "Q192749",
@@ -1315,7 +1323,7 @@
    "rank": 300,
    "category": "Marta Vieira da Silva",
    "listed": 4,
-   "candidates": 29,
+   "candidates": 26,
    "measuredOnMac": 1,
    "cloudPass": 0,
    "cloudClean": 0
@@ -1795,7 +1803,7 @@
    "rank": 695,
    "category": "Fábio Henrique Tavares",
    "listed": 30,
-   "candidates": 10,
+   "candidates": 7,
    "measuredOnMac": 7,
    "cloudPass": 0,
    "cloudClean": 0
@@ -1915,7 +1923,7 @@
    "rank": 16,
    "category": "Ronaldinho Gaúcho",
    "listed": 10,
-   "candidates": 11,
+   "candidates": 8,
    "measuredOnMac": 1,
    "cloudPass": 1,
    "cloudClean": 1
@@ -2143,7 +2151,7 @@
    "rank": 123,
    "category": "Robinho",
    "listed": 37,
-   "candidates": 9,
+   "candidates": 8,
    "measuredOnMac": 8,
    "cloudPass": 1,
    "cloudClean": 0
@@ -2671,7 +2679,7 @@
    "rank": 373,
    "category": "Oscar (footballer born 1991)",
    "listed": 126,
-   "candidates": 19,
+   "candidates": 13,
    "measuredOnMac": 13,
    "cloudPass": 3,
    "cloudClean": 2
@@ -3691,7 +3699,7 @@
    "rank": 363,
    "category": "Roberto Rivelino",
    "listed": 9,
-   "candidates": 1,
+   "candidates": 0,
    "measuredOnMac": 0,
    "cloudPass": 0,
    "cloudClean": 0

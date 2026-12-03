@@ -70,7 +70,7 @@ import { join, resolve } from 'path';
 import { withCareerFixes } from '../src/lib/mysteryCareer.js';
 import { normaliseName } from '../src/lib/mysteryPlayer.js';
 import { photoPass, API, ART, SCENE, FREE, NOTFREE, title, yearOf } from './lib/mystery-photo-rules.mjs';
-import { wholeNames, nameIndex, subcategorySkip, identityDoubt, namesWhole, sameAsAny, careerYears, eraOf, ERAS, photoKey, photoNumber } from './lib/mystery-photo-identity.mjs';
+import { wholeNames, nameIndex, subcategorySkip, identityDoubt, namesWhole, oneWordNameAlone, sameAsAny, careerYears, eraOf, ERAS, photoKey, photoNumber } from './lib/mystery-photo-identity.mjs';
 import { peopleIndex, knownNames, nameSources, fileNameDoubt, otherInDescription } from './lib/mystery-photo-people.mjs';
 import { politeWiki } from './lib/polite-wiki.mjs';
 import { STADIUM_LEAGUES } from '../src/data/stadiums.js';
@@ -79,7 +79,7 @@ import { headCrop } from '../src/lib/photoCrop.js';
 import { SHIRT, YAW_MAX, SHARP_MIN } from './lib/mystery-photo-rules.mjs';
 
 const [OUT, PHASE, ...ARGS] = process.argv.slice(2);
-if (!OUT || !['plan', 'candidates', 'summary', 'faces', 'sheet', 'wider', 'photographers', 'second', 'secondsheet', 'third'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-candidates.mjs <outdir> plan | candidates [all|now|recent|older|ids…] [--check] [--fetch-thumbs] | summary | faces [ids…] | sheet | wider [ids…] [--check] | photographers [ids…] [--check] | second [ids…] [--check] | secondsheet | third [ids…] [--check]'); process.exit(1); }
+if (!OUT || !['plan', 'candidates', 'summary', 'faces', 'sheet', 'wider', 'photographers', 'second', 'secondsheet', 'third', 'onename'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-candidates.mjs <outdir> plan | candidates [all|now|recent|older|ids…] [--check] [--fetch-thumbs] | summary | faces [ids…] | sheet | wider [ids…] [--check] | photographers [ids…] [--check] | second [ids…] [--check] | secondsheet | third [ids…] [--check] | onename [--check]'); process.exit(1); }
 const WORK = process.env.WORK || join(OUT, 'work');
 const DATA_REF = process.env.DATA_REF || null;
 const CHECK = ARGS.includes('--check');
@@ -115,6 +115,15 @@ const reviewed = data('src/data/mysteryPhotoReviewed.json').ids || {};
 const lean = data('src/data/mysteryPhotoLean.json');
 const picks = data('scripts/_mystery-photo-picks.json');
 const careers = withCareerFixes(data('src/data/mysteryCareers.json'), data('src/data/mysteryCareerFixes.json'));
+// Words that may stand beside a one-word name in a file found outside his own
+// category (oneWordNameAlone): nations, his own clubs, football words, months.
+const words = (t) => normaliseName(String(t)).split(' ').filter(Boolean);
+const SAFE_COMMON = new Set([...data('src/data/mysteryNations.json').n.flatMap(words),
+  ...words('v vs versus and at in with for of the against fc cf sc ac afc club team national squad training match game friendly final semi quarter cup league world copa euro olympic olympics u17 u19 u20 u21 u23 women men portrait press conference warm up warmup camp celebrates celebration goal gol golo scores scored scoring penalty corner free kick header player football soccer futbol'),
+  ...words('january february march april may june july august september october november december jan feb mar apr jun jul aug sep sept oct nov dec')]);
+// The file name and its title are read apart: joined, one's last word sits beside the other's first.
+const aloneIn = (m, names, safe) => [title(m.file).replace(/\.[a-z]+$/i, ''), m.object || ''].some((t) => oneWordNameAlone(t, names, safe));
+const safeFor = (id) => new Set([...SAFE_COMMON, ...words(byId.get(id)?.nat || ''), ...((careers.p?.[id]) || []).flatMap(([c]) => words(careers.c?.[c] || ''))]);
 const byId = new Map(pool.map((p) => [p.id, p]));
 const index = nameIndex(pool);
 const rank = new Map([...pool].sort((a, b) => (b.fame || 0) - (a.fame || 0)).map((p, i) => [p.id, i + 1]));
@@ -604,6 +613,7 @@ async function addFrom(id, man, player, names, hits, w, how, foundKey) {
     if (SCENE.test(`${m.file} ${m.desc} ${m.object}`)) { bump('a scene, by its text'); continue; }
     if (!(m.w >= 400 && m.h >= 400 && m.w / m.h <= 1.6)) { bump('under 400 px, or very wide'); continue; }
     if (!namesWhole(`${title(m.file).replace(/\.[a-z]+$/i, '')} | ${m.object || ''}`, names)) { bump('outside his category: his whole name not in its file name or title'); continue; }
+    if (!aloneIn(m, names, safeFor(id))) { bump('outside his category: a one-word name with another name beside it (e.g. "Oscar Verhoeven")'); continue; }
     if (!y || !years || y < years.from - 1 || y > years.to + 1) { bump('outside his category: no date, or a date outside his playing years'); continue; }
     if (!FOOTBALL.test(`${(m.cats || []).join(' | ')} | ${m.desc || ''} | ${m.object || ''}`)) { bump('outside his category: no football word in its categories or text'); continue; }
     const d = identityDoubt(m, { player, category: man.category, names, index, byId, careers, paths: [], direct: false, isP18: false });
@@ -833,6 +843,35 @@ if (PHASE === 'second') {
   writeSummary();
 }
 
+// ── phase: onename ──────────────────────────────────────────────────────────
+// 3 Dec 2026: the photographers' search took "Oscar Verhoeven Red Bulls v San
+// Diego" for Oscar (Q19497), whose whole name is one word. The search steps now
+// apply oneWordNameAlone; this phase applies it to what they found before, with
+// no request: files found outside his category (wider search, photographers,
+// third look) that fail it leave his lists and are kept in man.doubts.
+if (PHASE === 'onename') {
+  const OUTSIDE = new Set(['photographer', 'commons search']);
+  const WHY = 'outside his category: a one-word name with another name beside it (e.g. "Oscar Verhoeven")';
+  let n = 0;
+  for (const id of targets.filter(isDone)) {
+    const man = read(manifestPath(id)); const names = wholeNames(byId.get(id), man.category); const safe = safeFor(id);
+    const bad = (c) => !aloneIn(c, names, safe);
+    const out = [...man.candidates.filter((c) => OUTSIDE.has(c.how) && bad(c)), ...(man.thirdLook?.list || []).filter(bad)];
+    if (!out.length) continue;
+    n += out.length;
+    console.log(`${man.name}: ${out.map((c) => c.file).join(' · ')}`);
+    if (CHECK) continue;
+    const gone = new Set(out.map((c) => c.file));
+    man.candidates = man.candidates.filter((c) => !gone.has(c.file));
+    if (man.thirdLook) { man.thirdLook.list = man.thirdLook.list.filter((c) => !gone.has(c.file)); man.thirdLook.kept = man.thirdLook.list.length; }
+    man.removed[WHY] = (man.removed[WHY] || 0) + out.length;
+    for (const c of out) (man.doubts ||= []).push([c.file, WHY, '']);
+    write(manifestPath(id), man, 1);
+  }
+  console.log(`${n} files found outside a player's category fail the one-word name check${CHECK ? '; nothing was changed' : ' and left his lists'}`);
+  if (!CHECK) writeSummary();
+}
+
 // ── phase: third ────────────────────────────────────────────────────────────
 // The owner's bar (3 Dec 2026): every player at the level of the Dembélé, Leão
 // and Ferran Torres frames (Bryan Berlin's 2026 match photos). TOP says what
@@ -873,6 +912,7 @@ async function thirdOf(id) {
     out.looked++;
     if (seen.has(f) || keys.has(photoKey(f))) bump('already in his lists');
     else if (!namesWhole(f.replace(/\.[a-z]+$/i, '').replace(/[_()-]/g, ' '), names)) bump('his whole name is not in its file name');
+    else if (!oneWordNameAlone(f.replace(/\.[a-z]+$/i, ''), names, safeFor(id))) bump('a one-word name with another name beside it in its file name');
     else if (sameAsAny(f, no)) bump('the owner rejected this photograph (an earlier pick of his, not approved)');
     else if (sameAsAny(f, theirs)) bump('shown for another player');
     else why.set(f, `${r}${d ? ` (${d})` : ''}`);
