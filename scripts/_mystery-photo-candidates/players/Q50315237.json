@@ -1,0 +1,87 @@
+{
+ "id": "Q50315237",
+ "name": "Riqui Puig",
+ "era": "playing now",
+ "rank": 2676,
+ "category": "Riqui Puig",
+ "categoriesOnRecord": [
+  "Riqui Puig"
+ ],
+ "p18": [
+  "Riqui Puig against Portland Timbers (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 3,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Riqui Puig"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Barça Napoli 12 (cropped).jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça Napoli 12.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça Napoli 13.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça Napoli 14.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Ricard \"Riqui\" Puig Martí waves post match.jpg",
+   "another player's last name",
+   "ricard"
+  ],
+  [
+   "Матч «Динамо» - «Барселона» 0-4. 24 ноября 2020 года — 1166934 (Francisco Trincão, Martin Braithwaite, Riqui Puig).jpg",
+   "another player's whole name",
+   "francisco trincao"
+  ]
+ ],
+ "doubts": [
+  [
+   "Riqui Puig against Portland Timbers (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Riqui Puig against Portland Timbers (cropped2).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Riqui Puig against Portland Timbers.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:24:53.301Z"
+}

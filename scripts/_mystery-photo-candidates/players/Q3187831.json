@@ -1,0 +1,139 @@
+{
+ "id": "Q3187831",
+ "name": "Jordi Masip",
+ "era": "playing now",
+ "rank": 2811,
+ "category": "Jordi Masip",
+ "categoriesOnRecord": [
+  "Jordi Masip"
+ ],
+ "p18": [
+  "Real Valladolid-Valencia CF, 2019-05-18 (103) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "his whole name is not in its name or description": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jordi Masip"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Barça - Napoli - 20140806 - Jordi Masip.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (103) (cropped).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (103).jpg",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2012 2013 - Jordi Masip.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_Jordi_Masip.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/2012_2013_-_Jordi_Masip.jpg/500px-2012_2013_-_Jordi_Masip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 4320,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/2012_2013_-_Jordi_Masip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Castroquini",
+   "date": "2012-11-25 11:59:54",
+   "object": "2012 2013 - Jordi Masip",
+   "desc": "Jugador del FCB B en la temporada 2012-2013",
+   "cats": [
+    "Jordi Masip"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jordi Masip"
+    ]
+   ],
+   "photoKey": "20122013jordimasip",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jordi Masip\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3240 x 4320: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jordi Masip Barcelona B.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jordi_Masip_Barcelona_B.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Jordi_Masip_Barcelona_B.jpg/500px-Jordi_Masip_Barcelona_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Jordi_Masip_Barcelona_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Castroquini-FCB",
+   "date": "2012-11-25 11:59:54",
+   "object": "Jordi Masip Barcelona B",
+   "desc": "Jordi Masip, player of FC Barcelona B",
+   "cats": [
+    "Jordi Masip"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jordi Masip"
+    ]
+   ],
+   "photoKey": "jordimasipbarcelonab",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jordi Masip\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:27:03.005Z"
+}

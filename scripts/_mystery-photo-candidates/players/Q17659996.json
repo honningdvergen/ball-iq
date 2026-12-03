@@ -1,0 +1,44 @@
+{
+ "id": "Q17659996",
+ "name": "Mahmoud Dahoud",
+ "era": "playing now",
+ "rank": 2840,
+ "category": "Mahmoud Dahoud",
+ "categoriesOnRecord": [
+  "Mahmoud Dahoud"
+ ],
+ "p18": [
+  "FC Salzburg gegen Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 20.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 2,
+  "licence or author": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mahmoud Dahoud"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 20.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:27:24.849Z"
+}

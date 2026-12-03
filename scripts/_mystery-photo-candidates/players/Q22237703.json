@@ -1,0 +1,46 @@
+{
+ "id": "Q22237703",
+ "name": "Gianluca Scamacca",
+ "era": "playing now",
+ "rank": 2851,
+ "category": "Gianluca Scamacca",
+ "categoriesOnRecord": [
+  "Gianluca Scamacca"
+ ],
+ "p18": [
+  "Scamacca (cropped).jpeg"
+ ],
+ "removed": {
+  "description: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gianluca Scamacca"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "doubts": [
+  [
+   "Scamacca (cropped).jpeg",
+   "description: another player's last name",
+   "villa"
+  ],
+  [
+   "Scamacca.jpeg",
+   "description: another player's last name",
+   "villa"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:27:42.833Z"
+}

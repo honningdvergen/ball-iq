@@ -1,0 +1,159 @@
+{
+ "id": "Q15410320",
+ "name": "Nabil Bentaleb",
+ "era": "playing now",
+ "rank": 2832,
+ "category": "Nabil Bentaleb",
+ "categoriesOnRecord": [
+  "Nabil Bentaleb"
+ ],
+ "p18": [
+  "Nabil Bentaleb.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 51,
+  "file name: a joining word": 2,
+  "file name: another player's last name": 3,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nabil Bentaleb"
+   ],
+   "files": 64,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 64,
+ "someoneElse": [
+  [
+   "Match Algérie vs Belgique, Coupe du Monde 2014, Brésil (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Match Algérie vs Belgique, Coupe du Monde 2014, Brésil.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "RC Lens - Lille OSC (08-10-2023) 18.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (08-10-2023) 19 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (08-10-2023) 19.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Riyad Mahrez - 2014 World Cup.jpg",
+   "another player's whole name",
+   "riyad mahrez"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nabil Bentaleb.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nabil_Bentaleb.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Nabil_Bentaleb.jpg/500px-Nabil_Bentaleb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 942,
+    "original": false
+   },
+   "original": {
+    "w": 520,
+    "h": 980,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Nabil_Bentaleb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2018-10-01 20:04:05",
+   "object": "Nabil Bentaleb",
+   "desc": "«Шальке» провел тренировку перед матчем с «Локомотивом»",
+   "cats": [
+    "FC Lokomotiv Moscow vs. FC Schalke 04, 3 October 2018",
+    "Nabil Bentaleb"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nabil Bentaleb"
+    ]
+   ],
+   "photoKey": "nabilbentaleb",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "520 x 980: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Nabil Bentaleb 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nabil_Bentaleb_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Nabil_Bentaleb_2014.jpg/500px-Nabil_Bentaleb_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 713,
+    "original": false
+   },
+   "original": {
+    "w": 957,
+    "h": 1364,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Nabil_Bentaleb_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker",
+   "date": "2014-01-04 17:14:18",
+   "object": "Nabil Bentaleb 2014",
+   "desc": "Nabil Bentaleb playing for Tottenham Hotspur.",
+   "cats": [
+    "FA Cup 2013-2014",
+    "Nabil Bentaleb"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nabil Bentaleb"
+    ]
+   ],
+   "photoKey": "nabilbentaleb2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nabil Bentaleb\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "957 x 1364: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:27:16.879Z"
+}

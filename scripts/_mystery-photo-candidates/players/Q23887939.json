@@ -1,0 +1,197 @@
+{
+ "id": "Q23887939",
+ "name": "Nikola Milenković",
+ "era": "playing now",
+ "rank": 2667,
+ "category": "Nikola Milenković",
+ "categoriesOnRecord": [
+  "Nikola Milenković"
+ ],
+ "p18": [
+  "Nikola Milenković 2018.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "under 400 px, or very wide": 3,
+  "also in another person's category": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 8,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nikola Milenković"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "Brazil vs Serbia WC2022 Serbian players struggling.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs Serbia WC2022 Vinicius Jr and serbian players.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Callum Hudson-Odoi, Omari Hutchinson and Nikola Milenković 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Callum Hudson-Odoi, Omari Hutchinson and Nikola Milenković 22122025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 023.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 100.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Morgan Gibbs-White and Nikola Milenković 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Morgan Gibbs-White and Nikola Milenković 22122025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nikola Milenkovic and Joe Barone.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nikola Milenković and Raúl Jiménez 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Nikola Milenković.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Branislav Ivanović\")"
+  ],
+  [
+   "Rinnovo Nikola Milenkovic.jpg",
+   "description: another player's last name",
+   "barone"
+  ],
+  [
+   "Utakmica između Crne Gore i Srbije 37.jpg",
+   "its text names another player",
+   "\"nemanja gudelj\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nikola Milenković 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikola_Milenkovi%C4%87_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Nikola_Milenkovi%C4%87_2018.jpg/500px-Nikola_Milenkovi%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Nikola_Milenkovi%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2018-06-27 20:39:03",
+   "object": "Nikola Milenković 2018",
+   "desc": "Сборная Бразилии оставляет Сербию за бортом ЧМ-2018 и выходит в плей-офф",
+   "cats": [
+    "2018 FIFA World Cup Match 41, Serbia v Brazil",
+    "Nikola Milenković"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nikola Milenković"
+    ]
+   ],
+   "photoKey": "nikolamilenkovic2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "600 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Nikola Milenković 22122025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikola_Milenkovi%C4%87_22122025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Nikola_Milenkovi%C4%87_22122025_%281%29.jpg/500px-Nikola_Milenkovi%C4%87_22122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 580,
+    "original": false
+   },
+   "original": {
+    "w": 2308,
+    "h": 2675,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Nikola_Milenkovi%C4%87_22122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-22 19:43:59",
+   "object": "Nikola Milenković 22122025 (1)",
+   "desc": "Nikola Milenković warming up prior to the match between Fulham and Nottingham Forest",
+   "cats": [
+    "Fulham v Nottingham Forest, 22 December 2025",
+    "Nikola Milenković"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nikola Milenković"
+    ]
+   ],
+   "photoKey": "nikolamilenkovic221220251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nikola Milenković\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2308 x 2675: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:24:09.066Z"
+}
