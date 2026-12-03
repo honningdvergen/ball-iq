@@ -1489,5 +1489,27 @@
   },
   "added": 0,
   "at": "2026-12-03T11:02:51.589Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 83,
+  "removed": {
+   "already in his lists": 61,
+   "a scene, by its name": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 9,
+   "a scene, by its text": 1,
+   "under 400 px, or very wide": 3,
+   "face: profile: not facing the camera": 1,
+   "face: no face": 3,
+   "face: soft or blurred face": 1,
+   "face: more than one face": 1
+  },
+  "measured": 6,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:59:03.148Z",
+  "sharpFloor": 300
  }
 }

@@ -476,5 +476,26 @@
   },
   "added": 0,
   "at": "2026-12-03T10:29:57.315Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 79,
+  "removed": {
+   "already in his lists": 45,
+   "a scene, by its name": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "licence or author": 27,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 1,
+   "dated outside his playing years ±1": 1,
+   "face: profile: not facing the camera": 1,
+   "face: a hand-tinted magazine print, not a photograph (read on the before/after sheet)": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T12:11:31.468Z",
+  "sharpFloor": 300
  }
 }

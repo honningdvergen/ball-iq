@@ -503,5 +503,104 @@
   },
   "added": 0,
   "at": "2026-12-03T10:29:34.162Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 26,
+  "removed": {
+   "already in his lists": 14,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "shown for another player": 1,
+   "under 400 px, or very wide": 5,
+   "a scene, by its text": 3,
+   "description: another player's last name": 1
+  },
+  "measured": 1,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "欧文 (2013).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E6%AC%A7%E6%96%87_(2013).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/%E6%AC%A7%E6%96%87_%282013%29.jpg/500px-%E6%AC%A7%E6%96%87_%282013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 751,
+     "original": false
+    },
+    "original": {
+     "w": 1680,
+     "h": 2525,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/%E6%AC%A7%E6%96%87_%282013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 2.5",
+    "author": "mR.Hom",
+    "date": "2013-08-27",
+    "object": "欧文 (2013)",
+    "desc": "​欧文 (2013)",
+    "cats": [
+     "Michael Owen"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Michael Owen"
+     ]
+    ],
+    "photoKey": "2013",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Michael Owen\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2013, after he was 15",
+     "1680 x 2525: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 9,
+      "roll": 0,
+      "eyes": 2,
+      "noseOffset": 0.089,
+      "sharp": 891,
+      "quality": null,
+      "lum": 100,
+      "faceShare": 0.42,
+      "pitch": 1,
+      "faces": 1,
+      "facePx": 133
+     },
+     "face": {
+      "x": 0.5109533071517944,
+      "y": 0.2501871883869171,
+      "w": 0.26639068126678467,
+      "h": 0.17732828855514526,
+      "conf": 0.8978754878044128
+     },
+     "crop": {
+      "x": 0.3055,
+      "y": 0.1057,
+      "s": 0.6343,
+      "side": 1066,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 71,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-03T12:10:13.341Z",
+  "sharpFloor": 300
  }
 }
