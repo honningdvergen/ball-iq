@@ -68,9 +68,12 @@
 .profile-screen .gp-list > .todays-seven-secondary{min-height:68px;margin:0;padding:11px 0;border:0;border-radius:0;background:none;box-shadow:none;}
 .profile-screen .gp-list > .todays-seven-secondary:active{transform:none;}
 @media (hover: hover){.profile-screen .gp-list > .todays-seven-secondary:hover{transform:none;box-shadow:none;}}
-.profile-screen .gp-list .t7s-title{display:flex;flex-wrap:wrap;align-items:baseline;align-content:flex-start;row-gap:12px;box-sizing:content-box;height:1.1em;padding-bottom:3px;margin-bottom:-3px;overflow:hidden;white-space:nowrap;text-overflow:clip;}
+/* One line each, exactly as tall as its line (1lh; the em value is for a browser without lh). With
+   the phone's Larger Text on, -webkit-text-size-adjust grows the line but not the em, so an em
+   height cut the descenders off "650 XP to go" at 120% (3 Dec 2026, round 8: 18 high for a 21 line). */
+.profile-screen .gp-list .t7s-title{display:flex;flex-wrap:wrap;align-items:baseline;align-content:flex-start;row-gap:12px;box-sizing:content-box;height:1.1em;height:1lh;padding-bottom:3px;margin-bottom:-3px;overflow:hidden;white-space:nowrap;text-overflow:clip;}
 .profile-screen .gp-list .t7s-name{flex:none;box-sizing:content-box;max-width:100%;padding-bottom:3px;margin-bottom:-3px;overflow:hidden;text-overflow:ellipsis;}
-.profile-screen .gp-list .t7s-sub{display:flex;flex-wrap:wrap;align-content:flex-start;row-gap:12px;height:1.3em;line-height:1.3;overflow:hidden;white-space:nowrap;text-overflow:clip;}
+.profile-screen .gp-list .t7s-sub{display:flex;flex-wrap:wrap;align-content:flex-start;row-gap:12px;height:1.3em;height:1lh;line-height:1.3;overflow:hidden;white-space:nowrap;text-overflow:clip;}
 .profile-screen .gp-list .t7s-p{flex:none;max-width:100%;white-space:pre;overflow:hidden;text-overflow:ellipsis;}
 .profile-screen .gp-list > .todays-seven-secondary .t7s-cta{height:36px;padding:0 16px;border:0;border-radius:999px;background:rgba(var(--mode-rgb),0.16);color:var(--mode);-webkit-text-fill-color:var(--mode);font-size:13.5px;line-height:1;font-weight:800;white-space:nowrap;}
 
