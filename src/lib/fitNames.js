@@ -1,7 +1,8 @@
 // A NAME IS FITTED, NEVER CUT, AND A ROW NEVER GROWS ON ITS OWN (3 Dec 2026, round 7).
 //
-// Top 10 in turns prints list names in rows that used to end in "…" when they
-// did not fit. Alex turned down letting one row wrap and grow ("i hate
+// Pass and play's two lazy modes (Top 10 in turns and the Mystery Player race)
+// print players' names in chips and list names in rows that used to end in "…"
+// when they did not fit. Alex turned down letting one row wrap and grow ("i hate
 // when lines have different spacing, 8 is bigger than 7 and 9"). So a name that
 // does not fit first takes a smaller step on one line, and only then wraps, and
 // a list's rows all take one height. Everything here is decided by measured
@@ -17,6 +18,26 @@ const textWidth = (el) => {
 };
 /** The text is wider than its box (measured on the text itself, which WebKit's scrollWidth is not). */
 export const overflows = (el) => textWidth(el) > el.getBoundingClientRect().width + 0.5;
+
+/**
+ * The chips' names (top10Turns.css .tt-sc-t b): 15 on one line; else every
+ * chip's name takes the 13.5 step (data-fit="s"), so two names side by side
+ * are never two sizes; a name that still does not fit runs to two lines
+ * (data-fit="w"). With `narrow` (Top 10 in
+ * turns' two chips), a name that does not fit first gives both chips the
+ * narrow layout (data-narrow on the row): the name takes the chip's top line
+ * to its right edge and the count drops beside the strike marks.
+ */
+export function fitChipNames(row, { narrow = false } = {}) {
+  if (!row) return;
+  const names = [...row.querySelectorAll(".tt-sc-t b")];
+  delete row.dataset.narrow;
+  for (const b of names) delete b.dataset.fit;
+  if (narrow && names.some(overflows)) row.dataset.narrow = "";
+  if (!names.some(overflows)) return;
+  for (const b of names) b.dataset.fit = "s";
+  for (const b of names) if (overflows(b)) b.dataset.fit = "w";
+}
 
 /**
  * Top 10 in turns' ten rows (top10Turns.css .tt-r). Every name is measured up

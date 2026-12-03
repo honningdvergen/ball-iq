@@ -34,6 +34,23 @@
 .tt-sc.is-out .pp-disc, .tt-sc.is-out .tt-stk, .tt-sc.is-out .tt-sc-n { opacity: .6; }
 .tt-sc-t { min-width: 0; display: flex; flex-direction: column; gap: 7px; }
 .tt-sc-t b { font: 700 15px/1 var(--font); color: var(--t1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* A NAME IN A CHIP IS NEVER CUT (3 Dec 2026, round 7: "Jugador 1" lost its end
+   at 375 and 320, every name at large text). Measured (lib/fitNames.js
+   fitChipNames): a name that fits keeps today's chip. When one of Top 10 in
+   turns' two chips cannot fit its name, both go narrow (data-narrow): the
+   name takes the chip's top line to its right edge, the strike marks and the
+   count share the line under it, the disc stays at the left. If a name still
+   does not fit, every chip's name takes the 13.5 step, and only then does a
+   name wrap. The race's
+   chips and three to six chips keep their layout and only step down. */
+.tt-sc-t b[data-fit] { font-size: 13.5px; }
+.tt-sc-t b[data-fit="w"] { white-space: normal; text-overflow: clip; overflow-wrap: anywhere; text-wrap: balance; line-height: 1.15; }
+.tt-scs[data-narrow] .tt-sc { row-gap: 6px; }
+.tt-scs[data-narrow] .tt-sc-t { display: contents; }
+.tt-scs[data-narrow] .tt-sc > .pp-disc { grid-column: 1; grid-row: 1 / 3; }
+.tt-scs[data-narrow] .tt-sc-t b { grid-column: 2 / 4; grid-row: 1; }
+.tt-scs[data-narrow] .tt-stk { grid-column: 2; grid-row: 2; }
+.tt-scs[data-narrow]:not(.is-many) .tt-sc-n { grid-column: 3; grid-row: 2; font-size: 20px; }
 /* Three marks under the name: a solid red disc with a white cross for a strike
    used, an empty ring for one left. */
 .tt-stk { display: flex; gap: 5px; }
