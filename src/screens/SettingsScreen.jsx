@@ -544,9 +544,12 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
               <div className="sr-right"><div className="sr-arrow">›</div></div>
             </button>
           ) : (
-            <div className="settings-row" style={{cursor:"default",opacity:0.5}}>
+            // A guest has no account to delete. The row was dimmed with opacity 0.5, which put
+            // the line that says why at 2.7:1 (axe, 3 Dec 2026). That line is the useful part,
+            // so it keeps its normal grey; only the label is quiet, in --t3 (4.5:1 or more).
+            <div className="settings-row" style={{cursor:"default"}}>
               <div className="sr-left">
-                <div className="sr-label">{t("st.delete")}</div>
+                <div className="sr-label" style={{color:"var(--t3)"}}>{t("st.delete")}</div>
                 <div className="sr-desc">{t("st.deleteGuest")}</div>
               </div>
             </div>
