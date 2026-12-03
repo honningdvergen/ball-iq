@@ -262,6 +262,14 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
           setLoading(false)
           return
         }
+        // ASK FIRST (3 Dec 2026). A taken name fails the signup trigger, and gotrue answers that with a
+        // 500 that auth-js turns into an empty message, so the error alone cannot say "taken" (the
+        // sign-in builder's finding). Profiles are readable by anyone: a name already there is
+        // "taken" before anything is sent. If the lookup itself fails, sign up and let the server decide.
+        try {
+          const { data: taken } = await supabase.from('profiles').select('id').eq('username', username.trim()).maybeSingle()
+          if (taken) { fail('au.userTaken'); setLoading(false); return }
+        } catch { /* unknown: carry on */ }
         const { data, error } = await signUp(email, password, username.trim())
         if (error) {
           // handle_new_user trigger fails signup when username collides with the

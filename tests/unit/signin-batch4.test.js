@@ -21,4 +21,10 @@ describe('the sign-in path after design batch 4', () => {
     expect(login).not.toMatch(/fontSize: 11\.5, lineHeight: 1\.5, color: C\.legal/);
     expect(login).toMatch(/fontSize: 12, lineHeight: 1\.5, color: C\.legal/);
   });
+  it('the name is checked BEFORE sign-up (a 500 from gotrue reaches the app as an empty message)', () => {
+    const i = login.indexOf("const { data: taken } = await supabase.from('profiles').select('id').eq('username', username.trim()).maybeSingle()");
+    const j = login.indexOf('const { data, error } = await signUp(email, password, username.trim())');
+    expect(i).toBeGreaterThan(0); expect(j).toBeGreaterThan(i);
+    expect(login).toContain("if (taken) { fail('au.userTaken'); setLoading(false); return }");
+  });
 });
