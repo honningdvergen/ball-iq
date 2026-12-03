@@ -473,5 +473,24 @@
   "list": [],
   "at": "2026-12-03T19:21:33.454Z",
   "sharpFloor": 600
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 4,
+  "listed": 30,
+  "removed": {
+   "file name: a joining word": 5,
+   "already in his lists": 6,
+   "playing now: not dated 2020 or later": 10,
+   "under 400 px, or very wide": 2,
+   "face: no face": 6,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 7,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:42:42.685Z"
  }
 }

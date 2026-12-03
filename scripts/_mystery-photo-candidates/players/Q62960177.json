@@ -92,5 +92,21 @@
   "list": [],
   "at": "2026-12-03T19:18:20.848Z",
   "sharpFloor": 600
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 6,
+  "removed": {
+   "file name: a joining word": 4,
+   "dated outside his playing years ±1": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:42:20.562Z"
  }
 }

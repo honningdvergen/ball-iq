@@ -116,5 +116,25 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-03T19:25:53.354Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 50,
+  "removed": {
+   "file name: a joining word": 2,
+   "under 400 px, or very wide": 1,
+   "playing now: not dated 2020 or later": 37,
+   "below the top level": 1,
+   "face: no face": 7,
+   "face: low face confidence": 1,
+   "face: more than one face": 1
+  },
+  "measured": 10,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:43:14.700Z"
  }
 }

@@ -171,5 +171,27 @@
   "list": [],
   "at": "2026-12-03T19:23:49.481Z",
   "sharpFloor": 600
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 24,
+  "removed": {
+   "file name: another player's last name": 2,
+   "already in his lists": 1,
+   "file name: a joining word": 2,
+   "playing now: not dated 2020 or later": 9,
+   "under 400 px, or very wide": 1,
+   "art, by its text or categories": 1,
+   "face: no face": 6,
+   "face: low face confidence": 1,
+   "face: more than one face": 1
+  },
+  "measured": 8,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:43:38.550Z"
  }
 }

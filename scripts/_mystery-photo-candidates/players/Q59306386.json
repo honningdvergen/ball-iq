@@ -604,5 +604,31 @@
   "list": [],
   "at": "2026-12-03T19:15:57.145Z",
   "sharpFloor": 600
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 6,
+  "listed": 46,
+  "removed": {
+   "already in his lists": 7,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 4,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "file name: another player's whole name": 4,
+   "a scene, by its text": 1,
+   "playing now: not dated 2020 or later": 1,
+   "under 400 px, or very wide": 7,
+   "face: no face": 8,
+   "face: soft or blurred face": 2,
+   "face: low face confidence": 1,
+   "face: profile: not facing the camera": 2,
+   "face: more than one face": 6
+  },
+  "measured": 19,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:41:26.740Z"
  }
 }
