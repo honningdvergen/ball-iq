@@ -937,5 +937,26 @@
   },
   "added": 0,
   "at": "2026-12-03T19:04:13.707Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 67,
+  "removed": {
+   "already in his lists": 44,
+   "a scene, by its name": 3,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "not a picture": 1,
+   "also in another person's category": 5,
+   "under 400 px, or very wide": 10,
+   "dated outside his playing years ±1": 1,
+   "face: low face confidence": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:15:39.152Z",
+  "sharpFloor": 300
  }
 }

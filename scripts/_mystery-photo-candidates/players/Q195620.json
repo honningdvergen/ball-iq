@@ -279,5 +279,26 @@
   },
   "added": 0,
   "at": "2026-12-03T19:04:43.686Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 20,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his lists": 3,
+   "also in another person's category": 5,
+   "under 400 px, or very wide": 1,
+   "face: no face": 3,
+   "face: dark, wide, lookingDown": 1,
+   "face: more than one face": 4,
+   "face: profile: not facing the camera": 1,
+   "face: low face confidence": 1
+  },
+  "measured": 10,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:16:39.480Z",
+  "sharpFloor": 600
  }
 }

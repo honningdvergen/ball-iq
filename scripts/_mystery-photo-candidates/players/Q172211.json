@@ -242,5 +242,27 @@
   },
   "added": 0,
   "at": "2026-12-03T19:04:59.735Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 36,
+  "removed": {
+   "already in his lists": 23,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "a scene, by its name": 2,
+   "art, by its name": 1,
+   "art, by its text or categories": 1,
+   "a scene, by its text": 1,
+   "under 400 px, or very wide": 3,
+   "also in another person's category": 1,
+   "face: more than one face": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:17:15.130Z",
+  "sharpFloor": 300
  }
 }

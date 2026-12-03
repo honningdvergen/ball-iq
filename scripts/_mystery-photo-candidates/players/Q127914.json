@@ -637,5 +637,19 @@
   "clean": 5,
   "best": "1 Sead Kolašinac 2018 (cropped2).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sead kolasinac\" filetype:bitmap filew:>499"
+  ],
+  "found": 25,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "outside his category: his whole name not in its file name or title": 11,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T19:12:41.356Z"
  }
 }

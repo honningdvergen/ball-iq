@@ -964,5 +964,26 @@
   },
   "added": 0,
   "at": "2026-12-03T19:04:37.675Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 58,
+  "removed": {
+   "already in his lists": 32,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "not a picture": 1,
+   "shown for another player": 1,
+   "also in another person's category": 6,
+   "under 400 px, or very wide": 14,
+   "licence or author": 1,
+   "face: more than one face": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:16:13.208Z",
+  "sharpFloor": 600
  }
 }

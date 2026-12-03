@@ -204,6 +204,11 @@
    "Uruguay 4 - Bolivia 2 - Camino a Rusia! - 171011-0378-jikatu (23776233708).jpg",
    "its text names another player",
    "\"jose maria gimenez\""
+  ],
+  [
+   "Rodrigo Bentancur 2022.jpg",
+   "description: another player's last name",
+   "trafford"
   ]
  ],
  "candidates": [
@@ -590,5 +595,23 @@
   "clean": 1,
   "best": "20171114 AUT URU 4518 - Rodrigo Bentancur (cropped) 2.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"rodrigo bentancur\" filetype:bitmap filew:>499"
+  ],
+  "found": 60,
+  "removed": {
+   "already in his list, or already set aside there": 25,
+   "file name: a joining word": 1,
+   "file name: another player's whole name": 4,
+   "outside his category: his whole name not in its file name or title": 25,
+   "under 400 px, or very wide": 3,
+   "description: another player's last name": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T19:13:21.480Z"
  }
 }

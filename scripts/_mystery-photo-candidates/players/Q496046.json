@@ -183,5 +183,18 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yutaka akita\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "shown for another player": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T19:09:34.483Z"
  }
 }

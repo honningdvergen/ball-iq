@@ -337,5 +337,26 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dante\" filetype:bitmap filew:>499",
+   "\"dante bonfim costa santos\" filetype:bitmap filew:>499"
+  ],
+  "found": 225,
+  "removed": {
+   "file name: another player's last name": 47,
+   "art, by its name": 31,
+   "file name: a joining word": 39,
+   "not a picture": 1,
+   "already in his list, or already set aside there": 18,
+   "outside his category: his whole name not in its file name or title": 46,
+   "licence or author": 5,
+   "art, by its text or categories": 36,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T19:15:15.546Z"
  }
 }

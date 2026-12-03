@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T19:00:17.445Z",
+ "generated": "2026-12-03T19:15:27.003Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -603,7 +603,7 @@
   "Q134513932"
  ],
  "candidates": {
-  "total": 4549,
+  "total": 4553,
   "min": 0,
   "median": 4,
   "max": 126
@@ -1409,8 +1409,8 @@
   }
  ],
  "requests": {
-  "lines": 11448,
-  "ok": 11376,
+  "lines": 11808,
+  "ok": 11727,
   "s429": 2,
   "s503": 1,
   "noAnswer": 0
@@ -1443,8 +1443,8 @@
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
   "measuredPlayers": 380,
-  "withCleanFrame": 120,
-  "withPassingFrame": 188,
+  "withCleanFrame": 121,
+  "withPassingFrame": 189,
   "noPassingFrame": [
    {
     "id": "Q45901",
@@ -1749,7 +1749,7 @@
    {
     "id": "Q331957",
     "name": "Yasuyuki Konno",
-    "candidates": 4
+    "candidates": 5
    },
    {
     "id": "Q213879",
@@ -1804,7 +1804,7 @@
    {
     "id": "Q331984",
     "name": "Yuki Abe",
-    "candidates": 3
+    "candidates": 4
    },
    {
     "id": "Q331991",
@@ -2020,11 +2020,6 @@
     "id": "Q499652",
     "name": "Toshihiro Aoyama",
     "candidates": 0
-   },
-   {
-    "id": "Q558890",
-    "name": "Shusaku Nishikawa",
-    "candidates": 1
    },
    {
     "id": "Q1091933",
@@ -2441,9 +2436,9 @@
   ]
  },
  "wider": {
-  "searched": 228,
-  "withNew": 16,
-  "added": 58
+  "searched": 314,
+  "withNew": 20,
+  "added": 62
  },
  "players": [
   {
@@ -4541,7 +4536,7 @@
    "rank": 428,
    "category": "Yasuyuki Konno",
    "listed": 12,
-   "candidates": 4,
+   "candidates": 5,
    "measuredOnMac": 4,
    "cloudPass": 0,
    "cloudClean": 0
@@ -4733,7 +4728,7 @@
    "rank": 462,
    "category": "Yuki Abe",
    "listed": 6,
-   "candidates": 3,
+   "candidates": 4,
    "measuredOnMac": 3,
    "cloudPass": 0,
    "cloudClean": 0
@@ -5069,7 +5064,7 @@
    "rank": 522,
    "category": "Shuichi Gonda",
    "listed": 21,
-   "candidates": 3,
+   "candidates": 4,
    "measuredOnMac": 3,
    "cloudPass": 2,
    "cloudClean": 2
@@ -5429,10 +5424,10 @@
    "rank": 579,
    "category": "Shusaku Nishikawa",
    "listed": 4,
-   "candidates": 1,
+   "candidates": 2,
    "measuredOnMac": 1,
-   "cloudPass": 0,
-   "cloudClean": 0
+   "cloudPass": 1,
+   "cloudClean": 1
   },
   {
    "id": "Q1091933",

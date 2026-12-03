@@ -568,5 +568,25 @@
   "clean": 1,
   "best": "Andy Robertson Scotland v Bolivia 6 June 2026-34.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"andy robertson\" filetype:bitmap filew:>499",
+   "\"andrew robertson\" filetype:bitmap filew:>499"
+  ],
+  "found": 116,
+  "removed": {
+   "already in his list, or already set aside there": 20,
+   "art, by its name": 5,
+   "file name: another player's last name": 34,
+   "file name: a joining word": 7,
+   "a scene, by its name": 2,
+   "outside his category: his whole name not in its file name or title": 32,
+   "under 400 px, or very wide": 7,
+   "art, by its text or categories": 9
+  },
+  "added": 0,
+  "at": "2026-12-03T19:11:55.498Z"
  }
 }

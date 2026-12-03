@@ -388,5 +388,18 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marc bartra\" filetype:bitmap filew:>499"
+  ],
+  "found": 21,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "outside his category: his whole name not in its file name or title": 6
+  },
+  "added": 0,
+  "at": "2026-12-03T19:14:45.358Z"
  }
 }

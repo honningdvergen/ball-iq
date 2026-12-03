@@ -141,5 +141,29 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"neto\" filetype:bitmap filew:>499",
+   "\"norberto murara neto\" filetype:bitmap filew:>499"
+  ],
+  "found": 209,
+  "removed": {
+   "file name: another player's whole name": 5,
+   "file name: another player's last name": 40,
+   "file name: a joining word": 27,
+   "shown for another player": 2,
+   "art, by its name": 1,
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 79,
+   "under 400 px, or very wide": 13,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 24,
+   "art, by its text or categories": 8,
+   "licence or author": 4,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T19:12:35.616Z"
  }
 }

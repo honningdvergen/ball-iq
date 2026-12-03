@@ -309,5 +309,34 @@
   "clean": 1,
   "best": "Ricardo Rodríguez (football).JPG",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Ricardo-rodriguez-wikipedia.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Ricardo Rodríguez (association football coach)\")"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ricardo rodriguez\" filetype:bitmap filew:>499"
+  ],
+  "found": 119,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "file name: another player's last name": 31,
+   "file name: a joining word": 11,
+   "a scene, by its name": 1,
+   "file name: another player's whole name": 1,
+   "also in another person's category": 1,
+   "outside his category: his whole name not in its file name or title": 39,
+   "outside his category: no date, or a date outside his playing years": 6,
+   "outside his category: no football word in its categories or text": 4,
+   "licence or author": 2,
+   "under 400 px, or very wide": 7
+  },
+  "added": 0,
+  "at": "2026-12-03T19:13:11.539Z"
  }
 }

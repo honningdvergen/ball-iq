@@ -354,5 +354,20 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"breel embolo\" filetype:bitmap filew:>499"
+  ],
+  "found": 58,
+  "removed": {
+   "already in his list, or already set aside there": 48,
+   "a scene, by its name": 4,
+   "licence or author": 3,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-03T19:14:07.363Z"
  }
 }
