@@ -274,7 +274,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
               ) : (
                 /* A short rule, not an em-dash: at this size a dash beside a
                    label reads as a hyphen. This reads as an empty slot. */
-                <span aria-label={t("cf.unrated", { c: compName(r) })} style={{ width: 20, height: 3, borderRadius: 2, background: pal.text, opacity: 0.3, flexShrink: 0 }} />
+                <span role="img" aria-label={t("cf.unrated", { c: compName(r) })} style={{ width: 20, height: 3, borderRadius: 2, background: pal.text, opacity: 0.3, flexShrink: 0 }} />
               )}
             </Row>
           );
