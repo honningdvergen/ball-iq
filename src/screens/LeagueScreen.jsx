@@ -575,8 +575,9 @@ function LeaguePitchPage({ meta, rows, card, play, onPlay, days, last, alone, on
       ) : (
         <div className={`lg-tb${showToday ? "" : " no-today"}`} role="table" aria-label={t(final ? "lg.ariaFinal" : "lg.ariaWeek", { name: meta.name })}>
           <div className="lg-lab" role="row">
-            <span role="columnheader" />
-            <span role="columnheader" />
+            {/* Read by screen readers only (2 Dec 2026): the two columns had no name. */}
+            <span role="columnheader"><span className="sr-only">{t("mp.position")}</span></span>
+            <span role="columnheader"><span className="sr-only">{t("pf.player")}</span></span>
             {showToday && <span role="columnheader">{t("lg.today")}</span>}
             <span role="columnheader">{t(final ? "lg.finalPts" : "lg.points")}</span>
           </div>
@@ -869,8 +870,11 @@ export function LeagueJoinSheet({ token, displayName = "", isGuest = false, ensu
       </Sheet>
     );
   }
+  // calm (2 Dec 2026), as the create sheet since 17 Nov: the first focus went to
+  // the name field, so on a phone the keyboard came up over the first screen a
+  // stranger sees. The sheet now opens at rest; tapping the name brings the keyboard.
   return (
-    <Sheet label={t("lg.joinAria", { name: invite.name || t("lg.theLeague") })} onClose={dismiss} full>
+    <Sheet label={t("lg.joinAria", { name: invite.name || t("lg.theLeague") })} onClose={dismiss} full calm>
       <span className="lg-well" aria-hidden="true"><Trophy size={24} strokeWidth={2.2} /></span>
       <p className="lg-sub lg-c">{t("lg.invited", { name: invite.inviter || t("su.aMate") })}</p>
       <h2 className="lg-join-name">{invite.name || t("lg.aLeague")}</h2>

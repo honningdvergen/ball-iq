@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { softHyphens, softLabel, pitchName, PITCH_SHORT } from '../../src/lib/draftNames.js';
+import { softHyphens, softLabel, pitchName, PITCH_SHORT, shortName, SHORT_NAME } from '../../src/lib/draftNames.js';
 
 const shown = (s) => s.replace(/­/g, '·');
 
@@ -28,5 +28,25 @@ describe('the finished Draft pitch names (design session, 2 Dec 2026)', () => {
     const raw = JSON.parse(readFileSync(new URL('../../src/data/draftSquads.json', import.meta.url), 'utf8'));
     const ids = new Set(raw.squads.flatMap((s) => s[10].map((r) => String(r[0]))));
     for (const id of Object.keys(PITCH_SHORT)) expect(ids.has(id), id).toBe(true);
+  });
+  it('the short name is the team-sheet name (3 Dec 2026): two given names, one-name players, Korean family names', () => {
+    expect(shortName(18976, 'Ole Gunnar Solskjær')).toBe('Solskjær');
+    expect(shortName(166984, 'Mikel John Obi')).toBe('Mikel');
+    expect(shortName(50603, 'Park Ji-Sung')).toBe('Park');
+    expect(shortName(439722, 'Son Heung-min')).toBe('Son');
+    expect(shortName(0, 'Trent Alexander-Arnold')).toBe('Alexander-Arnold');
+    expect(shortName(0, 'Virgil van Dijk')).toBe('van Dijk');
+    expect(shortName(0, 'Fabinho')).toBe('Fabinho');
+    expect(shortName(0, 'Jørgen Strand Larsen')).toBe('Strand Larsen');
+  });
+  it('every exception is a real Draft player, and its name comes from his own label (two named exceptions)', () => {
+    const raw = JSON.parse(readFileSync(new URL('../../src/data/draftSquads.json', import.meta.url), 'utf8'));
+    const label = new Map(raw.squads.flatMap((s) => s[10].map((r) => [String(r[0]), r[1]])));
+    const fold = (x) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const OWN_NAME_ELSEWHERE = new Set(['de la Cruz', 'Brereton Díaz']); // Ulises de la Cruz; Ben Brereton Díaz since 2021
+    for (const [id, short] of Object.entries(SHORT_NAME)) {
+      expect(label.has(id), id).toBe(true);
+      if (!OWN_NAME_ELSEWHERE.has(short)) expect(fold(label.get(id)).includes(fold(short)), `${label.get(id)} -> ${short}`).toBe(true);
+    }
   });
 });
