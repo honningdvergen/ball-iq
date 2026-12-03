@@ -235,7 +235,7 @@ describe('d. the Spanish gaps', () => {
     expect(t('share.footleStreak', { count: 9, n: 9 })).toBe('🔥 Racha de 9 días en Footle');
   });
   it('every Footle share builds its streak line from that key, FootleHero included', () => {
-    for (const f of ['src/games/FootballWordle.jsx', 'src/screens/ReviewScreens.jsx', 'src/components/FootleHero.jsx']) {
+    for (const f of ['src/games/FootballWordle.jsx', 'src/components/FootleHero.jsx']) {
       expect(read(f), f).toContain('t("share.footleStreak", { count: streak, n: streak })');
       expect(read(f), f).not.toContain('-day Footle streak`');
     }

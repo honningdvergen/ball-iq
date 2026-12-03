@@ -16,6 +16,9 @@
 //     row for a player's first days: "dd: footle won in 3, everything on,
 //     loading" and the two Daily 7 results. DailyDone.jsx says why. The only
 //     difference in each is that button.)
+// INTENDED CHANGE, 3 Dec 2026: the Footle review screen (PuzzleReviewScreen) is deleted. No tap had
+// reached it since Home's Footle card left on 6 Sept 2026; Alex: "delete it, we already have a result
+// screen". Its five entries ("review: footle ...") are removed and no other entry changed.
 // INTENDED CHANGE, 2 Dec 2026 (Profile: no badge under Next up; Alex: "why do we have the survivor stuff
 // at all there"). Eleven entries were replaced, and only those: every signed-in "profile: ..." entry.
 // One rule rewrote each, and the new render matched it byte for byte: the one Next up row styled
@@ -468,9 +471,6 @@ describe('English that only appears after a tap or is built from parts', () => {
     expect(t('pf.reqSent', { name: 'Sam' })).toBe('Friend request sent to Sam ✉️');
     expect(t('st.signOutBody', { app: 'Ball IQ' })).toBe('Sign out of your Ball IQ account on this device? Your progress stays synced — sign back in any time to pick up where you left off.');
     expect(t('ob.wrong', { a: ONBOARD_SAMPLE.o[ONBOARD_SAMPLE.a] })).toBe("It's Cristiano Ronaldo — the all-time record holder. You'll pick these up fast!");
-    expect(t('rw.solvedIn', { count: 1 })).toBe('Solved in 1 guess');
-    expect(t('rw.solvedIn', { count: 4 })).toBe('Solved in 4 guesses');
-    expect([1, 2, 3, 4, 5, 6].map((n) => t(`rw.t${n}`))).toEqual(['Incredible', 'Excellent', 'Great', 'Good', 'Phew', 'Just made it']);
     expect(t('dd.shieldsAria', { count: 1 })).toBe('1 streak shield banked: each covers one missed day');
     expect(t('dd.shieldsAria', { count: 2 })).toBe('2 streak shields banked: each covers one missed day');
     expect(t('dd.today', { g: 'Top 10' }) + ' / ' + t('dd.contToday', { g: 'Footle' })).toBe("Today's Top 10 / Continue today's Footle");
@@ -542,8 +542,6 @@ describe('Spanish (biq_lang=es)', () => {
   it('the review', () => {
     const r = unq(now['review: daily 7 today, full review, day 1 streak']);
     for (const s of ['>Hoy · martes, 20 de octubre<', '>Repaso completo<', '>VERDADERO<', '>Tu respuesta: ', '>Se acabó el tiempo<', '>Escribiste: <', '>mié<']) expect(r, s).toContain(s);
-    expect(unq(now['review: footle lost'])).toContain('>Mañana será otro día<');
-    expect(unq(now['review: footle won in 4, clue, hard'])).toContain('>Resuelto en 4 intentos<');
   });
   it('History', () => {
     const h = unq(now['history: two weeks with gaps, yesterday open']);

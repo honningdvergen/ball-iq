@@ -143,7 +143,6 @@ const HotStreakResults = withSuspense(lazyNamed(() => import('./screens/ModeResu
 const TrueFalseResults = withSuspense(lazyNamed(() => import('./screens/ModeResults.jsx'), 'TrueFalseResults'), "Loading results");
 const SettingsScreen = withSuspense(lazyNamed(() => import('./screens/SettingsScreen.jsx'), 'SettingsScreen'), "Loading settings");
 const DailyReviewScreen = withSuspense(lazyNamed(() => import('./screens/ReviewScreens.jsx'), 'DailyReviewScreen'), "Loading review");
-const PuzzleReviewScreen = withSuspense(lazyNamed(() => import('./screens/ReviewScreens.jsx'), 'PuzzleReviewScreen'), "Loading review");
 const ClubQuizScreen = withSuspense(lazyNamed(() => import('./screens/ClubQuizScreen.jsx'), 'ClubQuizScreen'), "Loading clubs");
 // The Quiz screen (16 Oct 2026): one door for Classic, Legends, the clubs
 // (30 Nov 2026), the league/tournament/theme quizzes and Stadiums. Lazy so Home
@@ -3611,7 +3610,7 @@ function AppInner() {
     home: "tab.home", quiz: "tt.quiz", results: "tt.results", settings: "tt.settings",
     wordle: "tt.wordle", trail: "tt.trail", top10: "tt.top10", draft: "tt.draft", mystery: "tt.mystery",
     stadiums: "tt.stadiums", review: "tt.review", "daily-review": "tt.dailyReview",
-    "puzzle-review": "tt.puzzleReview", "friend-profile": "tt.friendProfile",
+    "friend-profile": "tt.friendProfile",
     "blocked-users": "tt.blocked", "club-quiz": "tt.clubQuiz",
     "quiz-topics": "tt.quiz", stump: "tt.stump",
     "online-stage1": "tt.online", "online-stage1-lobby": "tt.lobby",
@@ -3645,7 +3644,6 @@ function AppInner() {
   const [result, setResult] = useState(null);
   const [wrongAnswers, setWrongAnswers] = useState([]);
   const [dailyReviewState, setDailyReviewState] = useState(null);
-  const [puzzleReviewState, setPuzzleReviewState] = useState(null);
   const [cardDeltaState, setCardDelta] = useState(null); // what the last round did to the card (results screen)
   const [stats, setStats] = useState(() => {
     try {
@@ -7490,7 +7488,7 @@ function AppInner() {
       if (screen === "blocked-users" || screen === "review") { setScreen("settings"); return; }
       // Review screens keep the current tab (their visible back only flips
       // screen), unlike goHome which would also reset the tab to home.
-      if (screen === "daily-review" || screen === "puzzle-review") { setScreen("home"); return; }
+      if (screen === "daily-review") { setScreen("home"); return; }
       if (screen === "friend-profile") { closeFriendProfile(); return; }
       if (screen === "stump") { setStumpRow(null); goHome(); return; }
       if (screen === "club-quiz") { leaveClubList(); return; }
@@ -7552,31 +7550,6 @@ function AppInner() {
     } catch {}
     setDailyReviewState({ date, score, wrongAnswers, allAnswers });
     setScreen("daily-review");
-  }, []);
-
-  const viewPuzzleStatus = useCallback((ws) => {
-    // Phase 5z — navigate to PuzzleReviewScreen instead of firing a thin
-    // toast. Read the persisted guesses + status from biq_wordle_<ymd>;
-    // localStorage is the read primary (Phase 5v hydrate writes the
-    // synced value back on cross-device sign-in).
-    if (ws?.kind !== "won" && ws?.kind !== "lost") return;
-    const date = new Date();
-    const ymd = dateToYMD(date);
-    let guesses = [];
-    let status = ws.kind;
-    let clue = false, hard = false;
-    try {
-      const raw = localStorage.getItem(`biq_wordle_${ymd}`);
-      if (raw) {
-        const p = JSON.parse(raw);
-        if (Array.isArray(p?.guesses)) guesses = p.guesses;
-        if (typeof p?.status === "string") status = p.status;
-        clue = !!p?.clue;
-        hard = !!p?.hard;
-      }
-    } catch {}
-    setPuzzleReviewState({ date, guesses, status, clue, hard });
-    setScreen("puzzle-review");
   }, []);
 
   return (
@@ -7750,7 +7723,7 @@ function AppInner() {
                 phone: "an old bug up top left"). `stitch` joined on 30 Nov 2026,
                 the same mistake a third time (Alex, on a picture of it). A test
                 now holds every screen to this list: wordmark-screens.test.js. */}
-            {!["settings", "home", "league", "online-stage1", "online-stage1-lobby", "club-quiz", "results", "local-setup", "local-results", "wordle", "trail", "top10", "top10lib", "draft", "mystery", "stadiums", "quiz-topics", "stump", "daily-review", "puzzle-review", "review", "blocked-users", "friend-profile", "ballpark", "stitch"].includes(screen) && (
+            {!["settings", "home", "league", "online-stage1", "online-stage1-lobby", "club-quiz", "results", "local-setup", "local-results", "wordle", "trail", "top10", "top10lib", "draft", "mystery", "stadiums", "quiz-topics", "stump", "daily-review", "review", "blocked-users", "friend-profile", "ballpark", "stitch"].includes(screen) && (
               <button
                 className="logo"
                 onClick={handleHomeClick}
@@ -8124,7 +8097,6 @@ function AppInner() {
               setNameEditNonce={setNameEditNonce}
               setScreen={setScreen}
               showToast={showToast}
-              viewPuzzleStatus={viewPuzzleStatus}
               viewDailyScore={viewDailyScore}
               startMode={startMode}
               shareCard={shareCard}
@@ -8257,16 +8229,6 @@ function AppInner() {
             allAnswers={dailyReviewState.allAnswers}
             dailyHistory={dailyHistory}
             loginStreak={loginStreak}
-            onBack={() => setScreen("home")}
-          />
-        )}
-        {!inGame && screen === "puzzle-review" && puzzleReviewState && (
-          <PuzzleReviewScreen
-            date={puzzleReviewState.date}
-            guesses={puzzleReviewState.guesses}
-            status={puzzleReviewState.status}
-            clue={puzzleReviewState.clue}
-            hard={puzzleReviewState.hard}
             onBack={() => setScreen("home")}
           />
         )}

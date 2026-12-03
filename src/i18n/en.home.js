@@ -610,7 +610,6 @@ export default {
   'tt.local': 'Pass and play',
   'tt.mystery': 'Mystery Player',
   'tt.online': 'Online multiplayer',
-  'tt.puzzleReview': 'Puzzle review',
   'tt.quiz': 'Quiz',
   'tt.results': 'Results',
   'tt.review': 'Question review',
