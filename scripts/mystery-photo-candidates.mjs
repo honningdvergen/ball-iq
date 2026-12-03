@@ -1114,7 +1114,7 @@ h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:22px;margin:28px 0
 // Like the second and third looks, a separate list (man.faceLook) that pass 3's
 // import does not read, for the owner to check by eye. FACE_MODELS: the folder
 // with OpenCV's YuNet and SFace files (huggingface.co/opencv, Apache 2.0).
-const FACE_VERSION = 3; // 2: 2020 on for current players 25 or older; pass 3's description rule. 3: files also filed under another player (Alex, 3 Dec 2026: "just get us full coverage with top level")
+const FACE_VERSION = 4; // 4: Alex's bar as the top level. // 2: 2020 on for current players 25 or older; pass 3's description rule. 3: files also filed under another player (Alex, 3 Dec 2026: "just get us full coverage with top level")
 const FACE_SAME = 0.45, FACE_AGREE = 0.5, FACE_MARGIN = 0.15;
 const faceTool = () => { const py = process.env.MP_PYTHON; return (paths) => {
   const res = new Map();
