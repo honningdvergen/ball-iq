@@ -231,11 +231,17 @@ try {
       // A deep link the app cut from the address a moment ago goes back on it,
       // so the reload opens the linked game again instead of Home (bug note 6;
       // App.jsx writes biq_deeplink). Same-origin paths only.
+      let relinked = false
       try {
         const d = JSON.parse(sessionStorage.getItem('biq_deeplink') || 'null')
         sessionStorage.removeItem('biq_deeplink')
-        if (d && typeof d.u === 'string' && /^\/(?!\/)/.test(d.u) && Date.now() - (Number(d.t) || 0) < 20 * 1000) window.history.replaceState(window.history.state, '', d.u)
+        if (d && typeof d.u === 'string' && /^\/(?!\/)/.test(d.u) && Date.now() - (Number(d.t) || 0) < 20 * 1000) { window.history.replaceState(window.history.state, '', d.u); relinked = true }
       } catch { /* the reload still heals; it just lands on Home */ }
+      // A SCREEN OPENED INSIDE THE APP lands back on Home after this reload, so
+      // App.jsx says why in the notice pill (biq_heal_note, read once on mount).
+      // Only after a tap in the game in the last 10 s: a background warm-up
+      // that failed was nothing the player asked for.
+      try { if (!relinked && window.__biqAppUp && Date.now() - (window.__biqTapAt || 0) < 10 * 1000) sessionStorage.setItem('biq_heal_note', String(Date.now())) } catch { /* no note, as before */ }
       // Boundaries read this to stay quiet while the page is going away.
       window.__biqReloading = true
       window.location.reload()
@@ -245,6 +251,9 @@ try {
     // React.lazy then crashes on `undefined.default` (BALL-IQ-4, 37 users) —
     // and when the one-reload guard was already spent, that crash was all the
     // player ever saw. Letting it throw gives the boundaries a real chunk error.
+    const tapped = () => { window.__biqTapAt = Date.now() }
+    window.addEventListener('pointerdown', tapped, true)
+    window.addEventListener('keydown', tapped, true)
     window.addEventListener('vite:preloadError', (e) => heal(e?.payload?.message, true))
     window.addEventListener('unhandledrejection', (e) => heal(e?.reason?.message || e?.reason))
   }

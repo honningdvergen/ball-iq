@@ -4001,6 +4001,14 @@ function AppInner() {
   const showToast = useCallback((msg, duration = 2800, kind = null) => {
     toastQueueRef.current.push("plain", { msg, kind }, duration);
   }, []);
+  // After the self-heal's reload (main.jsx) a screen the player opened lands
+  // back on Home; the notice pill says why, once, within a minute of it.
+  useEffect(() => {
+    window.__biqAppUp = true;
+    let at = 0;
+    try { at = Number(sessionStorage.getItem("biq_heal_note")) || 0; sessionStorage.removeItem("biq_heal_note"); } catch { /* no note */ }
+    if (at && Date.now() - at < 60 * 1000) showToast(tl("ap.healNote"), 4200, "fail");
+  }, [showToast]);
 
   // Phase G (audit finding 2.1): server-authoritative login streak.
   // Replaces the mount-effect-vs-hydrate race that could silently truncate

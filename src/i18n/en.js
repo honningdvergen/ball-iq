@@ -2589,4 +2589,7 @@ export default registerEnglish({
   'mp.midGame': 'Mid-game',
   'mp.beforeLeft_one': '{n} point before they went',
   'mp.beforeLeft_other': '{n} points before they went',
+  // The notice pill after the self-heal's reload put the player back on Home (3 Dec 2026, round 9):
+  // a screen they opened failed to load its file. Printed by App.jsx.
+  'ap.healNote': 'That screen didn’t load. Try it again.',
 });

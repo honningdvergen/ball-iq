@@ -1287,4 +1287,6 @@ export const STEP7_EN = {
   'mp.midGame': 'Mid-game',
   'mp.beforeLeft_one': '{n} point before they went',
   'mp.beforeLeft_other': '{n} points before they went',
+  // The notice pill after the self-heal's reload (3 Dec 2026, round 9).
+  'ap.healNote': 'That screen didn’t load. Try it again.',
 };
