@@ -119,7 +119,8 @@
 .rc-clubs li em{flex:none;font-size:12.5px;line-height:1;font-weight:700;font-style:normal;white-space:nowrap;color:rgba(255,255,255,0.6);-webkit-text-fill-color:rgba(255,255,255,0.6);}
 .rc-clubs li.is-got{background:#58CC02;}
 .rc-clubs li.is-got b{color:#06230C;-webkit-text-fill-color:#06230C;}
-.rc-clubs li.is-got em,.rc-clubs li.is-got small,.rc-clubs li.is-got small.is-loan{color:rgba(6,35,12,0.72);-webkit-text-fill-color:rgba(6,35,12,0.72);}
+/* "Got him here" and the years take the row's ink in full: at 72% they read 4.42:1 on the green. */
+.rc-clubs li.is-got em,.rc-clubs li.is-got small,.rc-clubs li.is-got small.is-loan{color:var(--grn-ink);-webkit-text-fill-color:var(--grn-ink);}
 .rc-clubs li.is-off{background:rgba(0,0,0,0.26);}
 .rc-clubs li.is-off b{color:rgba(255,255,255,0.6);-webkit-text-fill-color:rgba(255,255,255,0.6);}
 /* TOP 10 (.rc-q, .rc-ten, .rc-tried): the list's title, then all ten in ONE
