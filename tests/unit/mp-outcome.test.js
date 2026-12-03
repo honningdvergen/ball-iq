@@ -52,3 +52,12 @@ describe('mpOutcome', () => {
     expect(MP).toContain("getMpXP(outcome.won, myPlayer.score || 0)");
   });
 });
+
+describe('alone in the room after a game', () => {
+  it('has its own headline, no win, and a new room as the play button', () => {
+    expect(MP).toContain("tNow('mp.leftMid')");
+    expect(MP).toMatch(/const isWinner = [^;]*&& !outcome\.alone;/);
+    expect(MP).toContain('const cantReady = totalHere < 2 && !!onRematch;');
+    expect(MP).toContain("tNow('mp.newRoom')");
+  });
+});

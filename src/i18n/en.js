@@ -2582,4 +2582,11 @@ export default registerEnglish({
   'mp.noGame': 'No game',
   'mp.addThem': 'Add them as a mate',
   'mp.sentShort': 'Sent',
+  // The Multiplayer finish when the opponent left mid-game (round 8, 3 Dec 2026): its own headline, and a new room as the play button.
+  'mp.leftMid': 'Your mate left mid-game',
+  'mp.newRoom': 'Start a new room',
+  'mp.leftShort': 'Left',
+  'mp.midGame': 'Mid-game',
+  'mp.beforeLeft_one': '{n} point before they went',
+  'mp.beforeLeft_other': '{n} points before they went',
 });

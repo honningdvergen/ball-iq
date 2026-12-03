@@ -2452,4 +2452,11 @@ export default {
   'mp.noGame': 'Sin partida',
   'mp.addThem': 'Añádelo como colega',
   'mp.sentShort': 'Enviada',
+  // El final del multijugador cuando el rival se fue a mitad de partida (3 Dec 2026). Not yet read by a native reviewer.
+  'mp.leftMid': 'Tu colega se fue a mitad de partida',
+  'mp.newRoom': 'Abre una sala nueva',
+  'mp.leftShort': 'Se fue',
+  'mp.midGame': 'A mitad de partida',
+  'mp.beforeLeft_one': '{n} punto antes de que se fuera',
+  'mp.beforeLeft_other': '{n} puntos antes de que se fuera',
 };

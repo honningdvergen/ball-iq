@@ -1280,4 +1280,11 @@ export const STEP7_EN = {
   'mp.noGame': 'No game',
   'mp.addThem': 'Add them as a mate',
   'mp.sentShort': 'Sent',
+  // 3 Dec 2026, round 8: the Multiplayer finish when the opponent left mid-game. New words.
+  'mp.leftMid': 'Your mate left mid-game',
+  'mp.newRoom': 'Start a new room',
+  'mp.leftShort': 'Left',
+  'mp.midGame': 'Mid-game',
+  'mp.beforeLeft_one': '{n} point before they went',
+  'mp.beforeLeft_other': '{n} points before they went',
 };

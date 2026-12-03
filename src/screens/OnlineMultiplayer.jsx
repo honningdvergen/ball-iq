@@ -1423,7 +1423,10 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
   // handled. mpOutcome is the rule the XP award reads too.
   const outcome = mpOutcome(players, myUserId, isSurvival ? 'survival' : 'race');
   const isDraw = gamePlayed && outcome.level;
-  const isWinner = !!myUserId && !!winner && winner.user_id === myUserId && !isDraw;
+  // Alone in the room after a game (the opponent left mid-game) is not a win
+  // either: the award pays nobody the winner's rate for it, and the screen used
+  // to say "You won!" over a list of one (round 8, 3 Dec 2026).
+  const isWinner = !!myUserId && !!winner && winner.user_id === myUserId && !isDraw && !outcome.alone;
   const [reportedQs, setReportedQs] = useState(() => new Set());
   // Review collapsed by default — the rematch board owns the screen.
   const [reviewOpen, setReviewOpen] = useState(false);
@@ -1509,6 +1512,9 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
   // Matches start_next_round's escape hatch: if the host closed the app, the
   // room must not be stuck forever, so anyone left can start it.
   const iCanStart = iAmHost || !hostPresent;
+  // Alone in the room: I'm ready can never start anything. Only with a way to
+  // open a new room (onRematch), or the board would leave no way to play on.
+  const cantReady = totalHere < 2 && !!onRematch;
   const [readyBusy, setReadyBusy] = useState(false);
   const [nextBusy, setNextBusy] = useState(false);
   const [nextError, setNextError] = useState("");
@@ -1626,7 +1632,8 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
     if (rematching) return; // a rematch room is already being created via the other button
     const opp = sorted.find(p => p.user_id !== myUserId);
     const opp1 = opp?.name ? tNow("share.mpAgainst", { name: opp.name }) : "";
-    const text = tNow(isDraw ? "share.mpDraw" : isWinner ? "share.mpWon" : "share.mpLost", { opp: opp1, app: APP_NAME });
+    // Alone after a game keeps the share it always had (the opponent walked off).
+    const text = tNow(isDraw ? "share.mpDraw" : (isWinner || outcome.alone) ? "share.mpWon" : "share.mpLost", { opp: opp1, app: APP_NAME });
     // The copy promises a rematch but the link used to be the bare homepage —
     // an ended room isn't joinable, so spin up the rematch room FIRST (same
     // create as handleRematch) and share its canonical /join/CODE link.
@@ -1838,14 +1845,18 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
       };
     } catch { return null; }
   }, [gamePlayed, twoPlayer, oppP?.user_id, oppP?.name, room?.id, iWonBoard, boardDraw]);
+  // The 1v1 card, and the same card when I am the only one left in the room
+  // (they left mid-game, or before kick-off): their half is an open door.
+  const lone = outcome.alone;
+  const showRes = (twoPlayer && !!meP && !!oppP) || (lone && !!meP);
   // One half of the 1v1 card (Direction A, round 8, 3 Dec 2026): a 48 face,
   // the name, and the points at 30 in tabular figures. The winner wears a gold
   // ring and a crown; the loser's points go grey. Totals run to four figures,
   // so they sit under each face rather than between the two. In survival the
   // line under the points says who lasted: "Survived" or "Out at Q7".
   const resSide = (p, mine, display) => {
-    const won = gamePlayed && !boardDraw && (mine ? iWonBoard : !iWonBoard);
-    const lost = gamePlayed && !boardDraw && !won;
+    const won = twoPlayer && gamePlayed && !boardDraw && (mine ? iWonBoard : !iWonBoard);
+    const lost = twoPlayer && gamePlayed && !boardDraw && !won;
     return (
       <div className={'mp-res-side' + (won ? ' is-win' : lost ? ' is-lose' : '')}>
         <span className="mp-res-face">
@@ -1882,7 +1893,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
             overall head to head as its footer. It replaces the 64 mark, the
             two tall boxes with a VS between them and the chip under them, and
             wins back the height that pushed I'm ready under the fold. */}
-        {twoPlayer && meP && oppP && (
+        {showRes && (
           <section className="mp-res">
             <h2 className="mp-res-h mp-go-headline">
               {gamePlayed && isWinner && (survivalLastStanding
@@ -1890,19 +1901,28 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
                 : <Trophy size={22} strokeWidth={2.2} aria-hidden="true" />)}
               <span>
                 {!gamePlayed ? tNow('mp.leftEarly')
+                  : outcome.alone ? tNow('mp.leftMid')
                   : isDraw ? tNow('mp.draw')
                     : isWinner ? (survivalLastStanding ? tNow('mp.youLongest') : tNow('mp.youWon'))
                       : tNow(survivalLastStanding ? 'mp.theyLongest' : 'mp.theyWin', { name: winner?.name || tNow('pf.player') })}
               </span>
             </h2>
             <p className="mp-res-sub mp-go-sub">
-              {!gamePlayed ? tNow('mp.nothingScored') : tNow('mp.subXp', { what: boardMargin, n: xpPaid })}
+              {!gamePlayed ? tNow('mp.nothingScored')
+                : tNow('mp.subXp', { what: outcome.alone ? tNow('mp.beforeLeft', { count: meP?.score || 0, n: fmtN(meP?.score) }) : boardMargin, n: xpPaid })}
             </p>
             <div className="mp-res-card mp-go-sub">
               <div className="mp-res-vs">
-                {resSide(meP, true, isSurvival ? meP?.score : meCount)}
+                {resSide(meP, true, isSurvival || !twoPlayer ? meP?.score : meCount)}
                 <i aria-hidden="true" />
-                {resSide(oppP, false, isSurvival ? oppP?.score : oppCount)}
+                {oppP ? resSide(oppP, false, isSurvival ? oppP?.score : oppCount) : (
+                  /* Nobody on the other side: they left. An open door where the face was. */
+                  <div className="mp-res-side">
+                    <span className="mp-res-face mp-res-door"><DoorOpen size={24} strokeWidth={2} aria-hidden="true" /></span>
+                    <span className="mp-res-name mp-res-gone">{tNow('mp.leftShort')}</span>
+                    <span className="mp-res-none">{gamePlayed ? tNow('mp.midGame') : tNow('mp.noGame')}</span>
+                  </div>
+                )}
               </div>
               {h2h && (
                 <div className="mp-res-foot">
@@ -1914,7 +1934,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
           </section>
         )}
         {/* Headline — winner / your-result framing (rooms of three or more, and an empty room) */}
-        {!twoPlayer && (
+        {!showRes && (
         <div style={{ textAlign: 'center', padding: '8px 12px 20px' }}>
           {/* The moment's mark, drawn (round 7, 3 Dec 2026), was a 48px emoji: 🏆 a win,
               🏅 the last one standing, 🤝 a draw and 👋 for everything else, so a loss
@@ -1966,7 +1986,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
 
         {/* Final scores (3+ players): stepped podium for the top 3, list for the rest.
             Draws and tiny rooms keep the flat list — a podium implies separation. */}
-        {!twoPlayer && (
+        {!twoPlayer && !showRes && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 8, marginBottom: 24 }}>
           <div style={{
             fontSize: 11, color: 'var(--t2)',
@@ -2119,6 +2139,22 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
               the same label, the same gap and the same row (s2, 26 face, 14.5
               name), and the state is a pill: green when ready, grey while waiting.
               A long name steps down rather than ending in "..." (FitName). */}
+          {/* ⚠️ NOBODY LEFT TO READY UP WITH (round 8, 3 Dec 2026). With the
+              opponent gone the board was a list of one, "0/1 ready", and an I'm
+              ready that could never start a round (start_next_round needs two).
+              The board goes and Start a new room, the claim_rematch path that
+              was the small link under it, becomes the green button. */}
+          {cantReady ? (
+            <button
+              type="button"
+              className="btn-3d"
+              onClick={handleRematch}
+              disabled={rematching}
+              style={{ marginTop: 14, marginBottom: 12 }}
+            >
+              {rematching ? tNow('mp.settingUpShort') : tNow('mp.newRoom')}
+            </button>
+          ) : (
           <div style={{ marginTop: 14, marginBottom: 12 }}>
             <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 12, marginBottom: 8 }}>
               <div style={{ fontSize: 11.5, fontWeight: 700, letterSpacing: '.06em', textTransform: 'uppercase', color: 'var(--t3)' }}>{tNow('lp.again')}</div>
@@ -2181,10 +2217,11 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
               <div style={{ color: '#FF6B6B', fontSize: 12.5, textAlign: 'center', marginTop: 8 }}>{nextError}</div>
             )}
           </div>
+          )}
           {/* Fallback for a room somebody has actually left — mints a fresh room
               and pulls them back by notification. Demoted below the board: it is
               the answer to "they're gone", not to "let's go again". */}
-          {onRematch && (
+          {onRematch && !cantReady && (
             <button
               onClick={handleRematch}
               disabled={rematching}
