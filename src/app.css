@@ -2399,7 +2399,7 @@ body.biq-web .state-area.is-screen{position:relative;top:auto;right:auto;bottom:
    lime (the lime is kept for the button), and its label 16 below. */
 .state-spin{width:32px;height:32px;flex:none;border-radius:50%;border:3px solid var(--line, var(--border2));border-top-color:var(--tx2);animation:biqSpin 0.9s linear infinite;}
 .state-label{margin-top:16px;font:600 16px/1.4 var(--font);color:var(--t2);}
-.state-slow{width:100%;display:flex;flex-direction:column;align-items:center;}
+.state-slow{width:100%;display:flex;flex-direction:column;align-items:center;text-align:center;}
 /* THE NOTICE PILL (same pass): the offline line, "Back online" and a failed question load are
    one dark pill with a drawn icon, 10 above the tab bar where there is one, 24 above the safe
    area where there is not. Its words wrap "pretty": balance left a dead gap at the right. */
