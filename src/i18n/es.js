@@ -396,7 +396,6 @@ export default {
   'top10.typeNation': 'Escribe un país…',
   'top10.lives': 'Te quedan {n} de {max} vidas',
   'top10.sub': 'Nombra los diez. Tres vidas.',
-  'top10.loadFail': 'No se pudo cargar la lista de hoy. Revisa tu conexión y vuelve a intentarlo.',
   'top10.soon': 'Una lista nueva de diez cada día. Muy pronto.',
   'top10.countsAs': '{name} cuenta como {shown}',
   'top10.ords': '1.º 2.º 3.º 4.º 5.º 6.º 7.º 8.º 9.º 10.º',
@@ -2463,4 +2462,7 @@ export default {
   // La línea bajo una pantalla o pestaña que ha fallado (3 Dec 2026, design batch 5p). Not yet read by a native reviewer.
   'ap.snagSubScreen': 'El resto de la app funciona. Prueba otra vez o vuelve al inicio.',
   'ap.snagSubTab': 'El resto de la app funciona. Prueba otra vez o elige otra pestaña.',
+  // La pantalla de fallo del Top 10 (3 Dec 2026, design batch 5p). Not yet read by a native reviewer.
+  'top10.failT': 'El Top 10 de hoy no ha cargado',
+  'top10.failB': 'Revisa tu conexión y vuelve a intentarlo.',
 };

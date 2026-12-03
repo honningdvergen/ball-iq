@@ -1266,4 +1266,7 @@ export const STEP7_EN = {
   // The state card (3 Dec 2026, design batch 5p; replaced ap.snagSub).
   'ap.snagSubScreen': 'The rest of the app is fine. Try\u00a0again, or go back to Home.',
   'ap.snagSubTab': 'The rest of the app is fine. Try\u00a0again, or pick another tab.',
+  // Top 10's failure screen (3 Dec 2026, design batch 5p; replaced top10.loadFail).
+  'top10.failT': 'Today’s Top 10 didn’t load',
+  'top10.failB': 'Check your connection and try again.',
 };

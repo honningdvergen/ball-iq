@@ -7,7 +7,8 @@ describe('errors that used to be silent or a dead end', () => {
   it('Top 10\'s failure screen offers Try again (the hook always returned retry)', () => {
     const s = read('screens/Top10.jsx');
     expect(s).toContain('const { data, failed, retry } = useTop10Data(date, listId);');
-    expect(s).toMatch(/\{failed && <button type="button" className="t10-ghost t10lib-retry"[^>]*onClick=\{retry\}>\{t\("pf\.retry"\)\}<\/button>\}/);
+    // INTENDED CHANGE, 3 Dec 2026 (the errors kit, design batch 5p): the retry is the state card's pill.
+    expect(s).toMatch(/if \(!list && failed\) \{[\s\S]{0,900}<button type="button" className="state-pill" onClick=\{retry\}>\{t\("pf\.retry"\)\}<\/button>/);
   });
   it('a league join with no session says why instead of returning in silence', () => {
     const s = read('screens/LeagueScreen.jsx');

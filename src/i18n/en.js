@@ -491,7 +491,6 @@ export default registerEnglish({
   'top10.typeNation': 'Type a country…',
   'top10.lives': '{n} of {max} lives left',
   'top10.sub': 'Name all ten. Three lives.',
-  'top10.loadFail': 'Could not load today’s list. Check your connection and try again.',
   'top10.soon': 'A new list of ten to name every day. Coming soon.',
   'top10.countsAs': '{name} counts as {shown}',
   // The ten places, 1st … 10th, one space-separated string.
@@ -2594,4 +2593,7 @@ export default registerEnglish({
   // A no-break space keeps "Try again" on one line.
   'ap.snagSubScreen': 'The rest of the app is fine. Try\u00a0again, or go back to Home.',
   'ap.snagSubTab': 'The rest of the app is fine. Try\u00a0again, or pick another tab.',
+  // Top 10's failure screen, the state card (3 Dec 2026, design batch 5p; replaced top10.loadFail).
+  'top10.failT': 'Today’s Top 10 didn’t load',
+  'top10.failB': 'Check your connection and try again.',
 });

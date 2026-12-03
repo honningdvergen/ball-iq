@@ -14,7 +14,7 @@
 import GameHeader, { GameLine } from "../components/GameHeader.jsx";
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import ChallengeBanner from "../components/ChallengeBanner.jsx";
-import { Heart, Info, Search } from "lucide-react";
+import { Heart, Info, Search, WifiOff } from "lucide-react";
 import { useModalA11y } from "../useModalA11y.js";
 import { dateToYMD } from "../lib/date.js";
 import {
@@ -203,27 +203,44 @@ export default function Top10({ date = new Date(), listId, onBack, onReport, onM
             <div key={i} className="t10-cell is-open is-skeleton"><span className="t10-rank">{i + 1}</span></div>
           ))}
         </div>
+        {/* The kit's slow line and pill (design batch 5p, 3 Dec 2026), under the board. */}
         {slow && (
-          <div role="status" style={{ textAlign: "center", padding: "16px 24px 0" }}>
-            <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.55, color: "var(--t2)" }}>{t("ld.slow")}</p>
-            <button type="button" className="t10-ghost t10lib-retry" style={{ marginTop: 12 }} onClick={retry}>{t("pf.retry")}</button>
+          <div role="status" className="state-slow t10-slow">
+            <p className="state-body">{t("ld.slow")}</p>
+            <button type="button" className="state-pill" onClick={retry}>{t("pf.retry")}</button>
           </div>
         )}
       </div>
     );
   }
-  // Before launch day, past the end of the schedule a build carries, or offline
-  // on the first open: say so rather than draw an empty board.
+  // Offline on the first open, or the lists would not come: the state card
+  // (design batch 5p, 3 Dec 2026), centred on the screen under the back arrow,
+  // which stays above it. The "Top 10" title line went.
+  if (!list && failed) {
+    return (
+      <div className="screen t10" style={{ ...SKIN, padding: 24 }}>
+        {onBack && <button className="back-btn t10-fail-back" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>}
+        <div className="state-area is-screen">
+          <div className="state-col">
+            <span className="mark-well" aria-hidden="true"><WifiOff size={24} strokeWidth={2.2} /></span>
+            <h2 className="state-title">{t("top10.failT")}</h2>
+            <p className="state-body">{t("top10.failB")}</p>
+            <button type="button" className="state-pill" onClick={retry}>{t("pf.retry")}</button>
+          </div>
+        </div>
+      </div>
+    );
+  }
+  // Before launch day, or past the end of the schedule a build carries: say so
+  // rather than draw an empty board.
   if (!list) {
     return (
       <div className="screen t10" style={{ ...SKIN, padding: 24, textAlign: "center" }}>
         {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>}
         <div style={{ marginTop: 60, fontSize: 20, fontWeight: 800, color: "var(--t1)" }}>Top 10</div>
         <div style={{ fontSize: 14, color: "var(--t2)", marginTop: 8 }}>
-          {t(failed ? "top10.loadFail" : "top10.soon")}
+          {t("top10.soon")}
         </div>
-        {/* The hook could always load again; the screen never offered it (3 Dec 2026, design errors pass). */}
-        {failed && <button type="button" className="t10-ghost t10lib-retry" style={{ marginTop: 16 }} onClick={retry}>{t("pf.retry")}</button>}
       </div>
     );
   }

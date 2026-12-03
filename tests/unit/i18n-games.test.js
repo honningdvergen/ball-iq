@@ -346,6 +346,15 @@ const { formatAsOf } = await import('../../src/lib/top10.js');
 // INTENDED CHANGE, 3 Dec 2026 (Top 10's failure screen offers Try again; design errors pass). One entry,
 // "top10: could not load", and only it: the new render equals the old with exactly one
 // <button type="button" class="t10-ghost t10lib-retry" style="margin-top:16px">Try again</button> added.
+// INTENDED CHANGE, 3 Dec 2026 (the errors kit, design batch 5p; Alex: "yes, build them"). One entry,
+// "top10: could not load", and only it. The rule: the screen loses text-align:center, its back arrow
+// gains class t10-fail-back, and everything after the back arrow (the "Top 10" title line, the
+// failure line and the quiet retry) becomes the state card: div.state-area.is-screen > div.state-col
+// holding the mark-well with lucide-wifi-off, h2.state-title "Today’s Top 10 didn’t load",
+// p.state-body "Check your connection and try again." and button.state-pill "Try again". The new
+// render was dumped with a temporary copy of this test; 71 of 72 entries were byte-identical, and
+// ball-iq-audit/2026-12-03/errors-build/golden-games.py rewrote the old entry by that rule and
+// asserted it equals the new one byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-games.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 const html2 = (node) => renderToStaticMarkup(React.createElement(React.Fragment, null, node));
@@ -607,7 +616,8 @@ describe('Spanish (biq_lang=es)', () => {
     expect(unq(now['top10: perfect, one life spare'])).toContain('>Con 1 vida de sobra<');
     expect(unq(now['top10: perfect, two lives spare'])).toContain('>Con 2 vidas de sobra<');
     expect(unq(now['top10: three found, one miss, one near'])).toContain('>No están entre los diez: <');
-    expect(unq(now['top10: could not load'])).toContain('No se pudo cargar la lista de hoy');
+    // 3 Dec 2026 (design batch 5p): the failure screen's new title.
+    expect(unq(now['top10: could not load'])).toContain('El Top 10 de hoy no ha cargado');
   });
   it('plurals and lines built from parts, in Spanish word order', () => {
     expect(t('game.left', { count: 1 })).toBe('1 intento');

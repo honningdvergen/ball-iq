@@ -312,6 +312,10 @@
 .t10lib-empty{color:var(--t3);font-size:14px;line-height:1.45;margin:2px 4px 6px;}
 /* The failure line's Try again: the screen's own quiet pill (.t10-ghost). */
 .t10lib-retry{align-self:flex-start;margin:10px 4px 0;padding:6px 22px;}
+/* The failure screen's back arrow stays above the state card that fills the screen (app.css
+   .state-area.is-screen, z 900), and the slow line sits under the skeleton board (3 Dec 2026). */
+.t10-fail-back{position:relative;z-index:901;}
+.t10-slow{padding:8px 24px 24px;}
 .t10lib-mark{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:26px;padding:0 5px;border-radius:7px;color:#fff;-webkit-text-fill-color:#fff;font-size:11px;font-weight:800;letter-spacing:.04em;}
 .t10lib-mark.is-light{color:#14161c;-webkit-text-fill-color:#14161c;box-shadow:inset 0 0 0 1px rgba(0,0,0,0.18);}
 .t10lib-mark.is-daily{background:rgba(var(--t10-rgb),0.22);color:var(--t10);-webkit-text-fill-color:var(--t10);font-size:14px;}

@@ -239,7 +239,6 @@ export const STEP3_EN = {
   'top10.typeNation': "Type a country…",
   'top10.lives': "{n} of {max} lives left",
   'top10.sub': "Name all ten. Three lives.",
-  'top10.loadFail': "Could not load today’s list. Check your connection and try again.",
   'top10.soon': "A new list of ten to name every day. Coming soon.",
   'top10.countsAs': "{name} counts as {shown}",
   'top10.ords': "1st 2nd 3rd 4th 5th 6th 7th 8th 9th 10th",
