@@ -75,7 +75,7 @@ import { peopleIndex, knownNames, nameSources, fileNameDoubt, otherInDescription
 import { politeWiki } from './lib/polite-wiki.mjs';
 import { STADIUM_LEAGUES } from '../src/data/stadiums.js';
 import { CLUB_NICKNAMES } from '../src/lib/clubSearch.js';
-import { headCrop } from '../src/lib/photoCrop.js';
+import { headCrop, HEAD_SHARE, HEAD_MID } from '../src/lib/photoCrop.js';
 import { SHIRT, YAW_MAX, SHARP_MIN } from './lib/mystery-photo-rules.mjs';
 
 const [OUT, PHASE, ...ARGS] = process.argv.slice(2);
@@ -175,7 +175,7 @@ function saveStats() {
 const S = { meta: {}, m: {} };
 // "faces": the cloud stand-in for the Mac's portrait tool, behind a small wrapper.
 let PORTRAIT = '/nonexistent/portrait-is-mac-only';
-if (['faces', 'second'].includes(PHASE)) {
+if (['faces', 'second'].includes(PHASE) || (PHASE === 'sheet' && process.env.MP_PYTHON)) {
   const py = process.env.MP_PYTHON;
   if (!py || !existsSync(py)) { console.error('faces: set MP_PYTHON to a python with mediapipe 0.10.21 (e.g. uv venv -p 3.12; uv pip install mediapipe==0.10.21 opencv-python-headless)'); process.exit(1); }
   PORTRAIT = resolve(WORK, 'portrait-mp.sh');
@@ -875,27 +875,60 @@ ${rows.map(({ man, shown }) => `<div class="p"><h2>${esc(man.name)}${man.era ===
 if (PHASE === 'sheet') {
   const { default: sharp } = await import('sharp');
   const esc = (x) => String(x ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const crop = async (id, c, px) => {
-    const path = `${WORK}/thumbs/${id}/${thumbName(c.file)}`; if (!existsSync(path)) return null;
-    const md = await sharp(path).metadata(); const k = c.cloud.crop; const side = Math.round(k.s * md.width);
-    const left = Math.round(k.x * md.width), top = Math.round(k.y * md.height);
-    const buf = await sharp(path).rotate().extract({ left, top, width: Math.min(side, md.width - left), height: Math.min(side, md.height - top) }).resize(px, px).jpeg({ quality: 82 }).toBuffer();
-    return `data:image/jpeg;base64,${buf.toString('base64')}`;
+  // The circle is cut as the app will cut it: sized on the whole head when
+  // the face tool measures the head top (MP_PYTHON set), and from a
+  // thumbnail big enough that the circle has at least SHEET_PX pixels across.
+  // A 500 px thumbnail leaves 250-350, which makes sharp photos look soft.
+  // Bigger thumbnails go through the same polite reader and request log,
+  // kept in WORK/thumbs-big; never an original.
+  const SHEET_PX = Number(process.env.SHEET_PX || 480), STEPS = [960, 1280, 1920];
+  const thumbPath = (id, c) => `${WORK}/thumbs/${id}/${thumbName(c.file)}`;
+  const heads = new Map();
+  const measureHeads = (paths) => {
+    if (!process.env.MP_PYTHON) return;
+    for (let i = 0; i < paths.length; i += 40) {
+      let out = ''; try { out = execFileSync(PORTRAIT, paths.slice(i, i + 40), { encoding: 'utf8', maxBuffer: 64 << 20 }); } catch (e) { console.error('face tool failed', e.message); }
+      for (const l of out.split('\n').filter(Boolean)) { const r = JSON.parse(l); heads.set(r.file, r); }
+    }
   };
-  const good = [], short = [], none = [];
+  const crop = async (id, c, px) => {
+    const path = thumbPath(id, c); if (!existsSync(path)) return null;
+    const md = await sharp(path).metadata();
+    const r = heads.get(path);
+    const whole = r?.ok && Number.isFinite(r.headTop) ? headCrop(r, { w: md.width, h: md.height }, r.yaw, { headTop: r.headTop }) : null;
+    const k = whole?.ok ? whole : c.cloud.crop;
+    let src = path;
+    const need = SHEET_PX / k.s, step = STEPS.find((w) => w >= need) || STEPS[STEPS.length - 1];
+    const below = STEPS.filter((x) => x < (c.original?.w || 0)), w = below.length ? Math.min(step, below[below.length - 1]) : 0;
+    if (need > md.width && w > md.width && c.thumb?.url?.includes(`/${md.width}px-`)) {
+      const big = `${WORK}/thumbs-big/${id}/${thumbName(c.file).replace('.jpg', `-${w}.jpg`)}`;
+      if (!existsSync(big)) { const b = await net.get(c.thumb.url.replace(`/${md.width}px-`, `/${w}px-`), `big ${c.file}`, true); if (b) { mkdirSync(`${WORK}/thumbs-big/${id}`, { recursive: true }); writeFileSync(big, Buffer.from(b)); } }
+      if (existsSync(big)) src = big;
+    }
+    const bm = src === path ? md : await sharp(src).metadata();
+    const side = Math.round(k.s * bm.width), left = Math.round(k.x * bm.width), top = Math.round(k.y * bm.height);
+    const buf = await sharp(src).rotate().extract({ left, top, width: Math.min(side, bm.width - left), height: Math.min(side, bm.height - top) }).resize(px, px).jpeg({ quality: 86 }).toBuffer();
+    return { src: `data:image/jpeg;base64,${buf.toString('base64')}`, whole: !!whole?.ok, px: Math.min(side, bm.width - left) };
+  };
+  const picks = [], none = [];
   for (const id of targets.filter(facesDone)) {
     const man = read(manifestPath(id));
     const ranked = man.candidates.filter((c) => c.cloud?.ok).sort((a, b) => a.cloud.rank - b.cloud.rank);
     const g = ranked.filter((c) => isGood(c, man)).sort((a, b) => (yearOf(b.date) || 0) * (isNow(man) ? 1 : 0) - (yearOf(a.date) || 0) * (isNow(man) ? 1 : 0) || b.cloud.score - a.cloud.score)[0];
-    if (g) { const src = await crop(id, g, 240); if (src) { good.push({ man, c: g, src }); continue; } }
-    const best = ranked[0];
-    if (best) { const src = await crop(id, best, 240); if (src) { short.push({ man, c: best, src, why: shortOf(best, man) || 'no thumbnail' }); continue; } }
-    none.push(man);
+    const pick = g || ranked[0];
+    if (pick && existsSync(thumbPath(id, pick))) picks.push({ id, man, c: pick, good: !!g }); else none.push(man);
+  }
+  measureHeads(picks.map((x) => thumbPath(x.id, x.c)));
+  const good = [], short = [];
+  for (const x of picks) {
+    const cut = await crop(x.id, x.c, 320);
+    if (!cut) { none.push(x.man); continue; }
+    if (x.good) good.push({ ...x, ...cut }); else short.push({ ...x, ...cut, why: shortOf(x.c, x.man) || 'no thumbnail' });
   }
   const order = (x, y) => ERAS.indexOf(x.man.era) - ERAS.indexOf(y.man.era) || x.man.rank - y.man.rank;
   good.sort(order); short.sort(order);
   const m = (c) => c.cloud.measures;
-  const card = (x, warn) => `<div class="c"><a href="${esc(x.c.page)}" target="_blank" rel="noopener"><img alt="${esc(x.man.name)}" src="${x.src}"></a><b>${esc(x.man.name)}${isNow(x.man) ? '<span class="tag">now</span>' : ''}</b><span>${yearOf(x.c.date) || 'undated'} · turn ${m(x.c).yaw}° · tilt ${m(x.c).pitch}° · sharp ${m(x.c).sharp}${warn ? `<br><i class="f">${esc(warn)}</i>` : ''}</span></div>`;
+  const card = (x, warn) => `<div class="c"><a href="${esc(x.c.page)}" target="_blank" rel="noopener"><img alt="${esc(x.man.name)}" src="${x.src}"></a><b>${esc(x.man.name)}${isNow(x.man) ? '<span class="tag">now</span>' : ''}</b><span>${yearOf(x.c.date) || 'undated'} · circle ${x.px} px${x.whole ? '' : ' (face crop)'} · turn ${m(x.c).yaw}° · tilt ${m(x.c).pitch}° · sharp ${m(x.c).sharp}${warn ? `<br><i class="f">${esc(warn)}</i>` : ''}</span></div>`;
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mystery photo cloud picks</title>
 <style>:root{--bg:#e7e4df;--ink:#121110;--panel:#fff;--mute:#5b5650;--line:#d3cec7;--brick:#c8371e}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171513;--ink:#eeeae4;--panel:#221f1c;--mute:#a9a39b;--line:#3a3531}}
@@ -906,7 +939,7 @@ h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:22px;margin:28px 0
 .c b{display:block;font-size:14px;margin-top:6px}.c span{font-size:12px;color:var(--mute)}.f{color:var(--brick)}a{color:inherit}
 .tag{display:inline-block;font-size:10px;padding:0 5px;border:1px solid var(--brick);color:var(--brick);border-radius:8px;margin-left:5px;vertical-align:middle;font-weight:400}</style></head><body>
 <h1>The cloud's best frame per player</h1>
-<p>Good means: one clean, frontal face on the cloud's measures, sharpness at least ${SHARP_GOOD}, and for a player playing now, sharpness at least ${SHARP_GOOD_NOW} and a photo from ${RECENT_FROM} or later. Measured with MediaPipe, not Apple Vision: the Mac measures again, and Alex reviews every one. Nothing here is approved. Tap a face for its Commons page.</p>
+<p>Good means: one clean, frontal face on the cloud's measures, sharpness at least ${SHARP_GOOD}, and for a player playing now, sharpness at least ${SHARP_GOOD_NOW} and a photo from ${RECENT_FROM} or later. Each circle is cut as the app will cut it (the whole head ${Math.round(100 * HEAD_SHARE)}% of the circle, its middle ${Math.round(100 * HEAD_MID)}% of the way down), from a copy big enough to show it sharp; "circle N px" is how many pixels of the photo it holds. Measured with MediaPipe, not Apple Vision: the Mac measures again, and Alex reviews every one. Nothing here is approved. Tap a face for its Commons page.</p>
 <h2>Good (${good.length})</h2><div class="g">${good.map((x) => card(x)).join('')}</div>
 <h2>Best we have, but not good enough (${short.length})</h2><p>Each player's best frame, and why it falls short. These need a better photo.</p><div class="g">${short.map((x) => card(x, x.why)).join('')}</div>
 <h2>No frame passes at all (${none.length})</h2><p>${none.map((x) => esc(x.name)).join(' · ')}</p></body></html>`;
