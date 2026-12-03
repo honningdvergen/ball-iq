@@ -931,5 +931,27 @@
   },
   "added": 0,
   "at": "2026-12-03T10:26:46.974Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 162,
+  "removed": {
+   "already in his lists": 113,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 28,
+   "a scene, by its text": 2,
+   "under 400 px, or very wide": 5,
+   "no standard-width thumbnail": 1,
+   "face: no face": 2,
+   "face: profile: not facing the camera": 5,
+   "face: more than one face": 2,
+   "face: lookingDown": 2
+  },
+  "measured": 11,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:43:18.174Z",
+  "sharpFloor": 600
  }
 }
