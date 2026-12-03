@@ -396,12 +396,13 @@ describe('the XP on the card is the XP the app pays', () => {
 
 describe('the look that was agreed (the drawings\' measures)', () => {
   const css = read('src/components/resultCard.css');
+  // The badge's letters went from 11 to 12 on 3 Dec 2026 (design session ruling: three letters fit at 12, nothing under 12).
   it('Transfer Trail\'s rows: 44 tall, 8 apart, a dark wash; the badge 32 by 28; the name 16/700', () => {
     expect(rule(css, '.rc-clubs')).toContain('display:grid;gap:8px');
     const li = rule(css, '.rc-clubs li');
     for (const s of ['display:flex', 'align-items:center', 'gap:12px', 'min-height:44px', 'border-radius:12px', 'background:rgba(0,0,0,0.42)']) expect(li, s).toContain(s);
     const badge = rule(css, '.rc-clubs li i');
-    for (const s of ['width:32px', 'height:28px', 'border-radius:8px', 'font-size:11px', 'font-weight:800', 'letter-spacing:0.02em']) expect(badge, s).toContain(s);
+    for (const s of ['width:32px', 'height:28px', 'border-radius:8px', 'font-size:12px', 'font-weight:800', 'letter-spacing:0.02em']) expect(badge, s).toContain(s);
     const name = rule(css, '.rc-clubs li b');
     for (const s of ['flex:1', 'font-size:16px', 'font-weight:700']) expect(name, s).toContain(s);
     expect(name).not.toMatch(/ellipsis|nowrap/);                            // a long name takes a second line
