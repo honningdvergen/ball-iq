@@ -46,7 +46,8 @@ import { tierName, compName } from "../i18n/names.js";
  * @param {function}  [onPickLeague] owner only — makes the FIRST row (the
  *   league face) a button that opens the league picker. Omitted on a friend's
  *   card and in the canvas share render, which are read-only.
- * @param {boolean}   [kit] the signed-in Profile on a phone only (25 Nov 2026).
+ * @param {boolean}   [kit] the Profile on a phone only (25 Nov 2026; a player who
+ *   is not signed in has it too since 3 Dec 2026).
  *   The same card, the same parts in the same order, set in that screen's type
  *   sizes: 11 for the capitals, 16 for the six ratings, 24 for the name the
  *   caller passes, 92 for the rating; rows 40 high; padding 20 all round.

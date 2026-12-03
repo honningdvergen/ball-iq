@@ -16,8 +16,10 @@
    type at 11 / 13.5 / 16 / 24 and nothing between) and the few parts no other screen has: a mates
    row, a rung of the ladder, a badge tile.
    Every rule starts at .sp (the signed-in phone column) or at a class only that column draws, so
-   the not-signed-in Profile, the wide window and every other screen stay as they are. This file
-   rides in the Profile's own chunk. */
+   the wide window and every other screen stay as they are. This file rides in the Profile's own
+   chunk. Since 3 Dec 2026 (round 8) a player who is not signed in but has played is on this column
+   too (.sp.gp-kit, the account where MATES is; guestProfile.css has the few lines that are theirs
+   alone), so what is set here is set for them as well. */
 
 /* ── A screen behind a row. While one is open the strip over the tab (App.jsx's bell and gear)
    steps aside and the screen's own strip, with the back arrow, stands exactly where it stood: it
