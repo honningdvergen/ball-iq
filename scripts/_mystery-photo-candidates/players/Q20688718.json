@@ -1,0 +1,126 @@
+{
+ "id": "Q20688718",
+ "name": "Angeliño",
+ "era": "playing now",
+ "rank": 3032,
+ "category": "José Ángel Esmorís Tasende",
+ "categoriesOnRecord": [
+  "José Ángel Esmorís Tasende"
+ ],
+ "p18": [
+  "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3678 by Stepro.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 10,
+  "its text names another player": 6,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José Ángel Esmorís Tasende"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "doubts": [
+  [
+   "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3678 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1151 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1156 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1175 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1226 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1267 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1514 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1517 by Stepro.jpg",
+   "its text names another player",
+   "\"thomas meunier\""
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1518 by Stepro.jpg",
+   "its text names another player",
+   "\"thomas meunier\""
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1584 by Stepro.jpg",
+   "its text names another player",
+   "\"thomas meunier\""
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1644 by Stepro.jpg",
+   "its text names another player",
+   "\"thomas meunier\""
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1656 by Stepro.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Yussuf Poulsen\")"
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2841 by Stepro.jpg",
+   "its text names another player",
+   "\"mohamed simakan\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2100 by Stepro-2.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2100 by Stepro.jpg",
+   "its text names another player",
+   "\"trent alexander arnold\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2111 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2187 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:38:33.782Z"
+}

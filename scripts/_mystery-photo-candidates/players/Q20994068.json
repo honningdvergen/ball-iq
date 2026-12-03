@@ -1,0 +1,197 @@
+{
+ "id": "Q20994068",
+ "name": "Pervis Estupiñán",
+ "era": "playing now",
+ "rank": 3033,
+ "category": "Pervis Estupiñán",
+ "categoriesOnRecord": [
+  "Pervis Estupiñán"
+ ],
+ "p18": [
+  "Pervis Estupinan Cote D'Ivoire v Ecuador 14 June 2026-73.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "not a picture": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 7,
+  "a scene, by its text": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pervis Estupiñán"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "ECUADOR VS BRASIL 8 MAV (32499347761).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ECUADOR VS BRASIL 9 MAV (32242831130).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ECUADOR VS CHILE SUDAMERICANO SUB 20 (32469007775) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ecuador vs Qatar WC2022 Estupiñan and Pedro Miguel.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ECUADOR vs VENEZUELA SUDAMERICANO SUB 20 (31865362343).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pervis Estupinan Cote D'Ivoire v Ecuador 14 June 2026-73.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pervis_Estupinan_Cote_D%27Ivoire_v_Ecuador_14_June_2026-73.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Pervis_Estupinan_Cote_D%27Ivoire_v_Ecuador_14_June_2026-73.jpg/500px-Pervis_Estupinan_Cote_D%27Ivoire_v_Ecuador_14_June_2026-73.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Pervis_Estupinan_Cote_D%27Ivoire_v_Ecuador_14_June_2026-73.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 18:54:38",
+   "object": "Pervis Estupinan Cote D'Ivoire v Ecuador 14 June 2026-73",
+   "desc": "Pervis Estupinan during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Pervis Estupiñán",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Pervis Estupiñán"
+    ]
+   ],
+   "photoKey": "pervisestupinancotedivoirevecuador14june202673",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Pervis Estupiñán 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pervis_Estupi%C3%B1%C3%A1n_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Pervis_Estupi%C3%B1%C3%A1n_2015.jpg/500px-Pervis_Estupi%C3%B1%C3%A1n_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 724,
+    "original": false
+   },
+   "original": {
+    "w": 950,
+    "h": 1376,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Pervis_Estupi%C3%B1%C3%A1n_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Agencia de Noticias ANDES",
+   "date": "2015-11-21 11:34:14",
+   "object": "Pervis Estupiñán 2015",
+   "desc": "Pervis Estupiñán",
+   "cats": [
+    "Pervis Estupiñán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pervis Estupiñán"
+    ]
+   ],
+   "photoKey": "pervisestupinan2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pervis Estupiñán\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "950 x 1376: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Pervis Estupinan 00-00-54.40.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Pervis_Estupinan_00-00-54.40.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Pervis_Estupinan_00-00-54.40.png/500px-Pervis_Estupinan_00-00-54.40.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 626,
+    "original": false
+   },
+   "original": {
+    "w": 844,
+    "h": 1056,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Pervis_Estupinan_00-00-54.40.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2023/09/25",
+   "object": "Pervis Estupinan 00-00-54.40",
+   "desc": "Pervis Estupiñán in the Brighton 3-1 AFC Bournemouth match on September 25, 2023",
+   "cats": [
+    "Pervis Estupiñán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pervis Estupiñán"
+    ]
+   ],
+   "photoKey": "pervisestupinan00005440",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pervis Estupiñán\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "844 x 1056: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:38:37.735Z"
+}
