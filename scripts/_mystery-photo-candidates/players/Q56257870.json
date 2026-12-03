@@ -1,0 +1,534 @@
+{
+ "id": "Q56257870",
+ "name": "Ryan Gravenberch",
+ "era": "playing now",
+ "rank": 1483,
+ "category": "Ryan Gravenberch",
+ "categoriesOnRecord": [
+  "Ryan Gravenberch"
+ ],
+ "p18": [
+  "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3342 by Stepro (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "a scene, by its text": 1,
+  "its text names another player": 3,
+  "his whole name is not in its name or description": 13,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ryan Gravenberch"
+   ],
+   "files": 35,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 35,
+ "someoneElse": [
+  [
+   "Dominik Szoboszlai and Ryan Gravenberch 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Dominik Szoboszlai and Ryan Gravenberch 04012026 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Dominik Szoboszlai, Virgil van Dijk and Ryan Gravenberch 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Raúl Jiménez, Curtis Jones and Ryan Gravenberch 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ryan Gravenberch and Dominik Szoboszlai 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ryan Gravenberch, Alexis Mac Allister and Freddie Woodman 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ryan Gravenberch, Dominik Szoboszlai and Conor Bradley 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3324 by Stepro.jpg",
+   "its text names another player",
+   "\"dominik szoboszlai\""
+  ],
+  [
+   "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3326 by Stepro.jpg",
+   "its text names another player",
+   "\"dominik szoboszlai\""
+  ],
+  [
+   "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3327 by Stepro.jpg",
+   "its text names another player",
+   "\"dominik szoboszlai\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3342 by Stepro (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3342_by_Stepro_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3342_by_Stepro_%28cropped%29.jpg/500px-2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3342_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 589,
+    "h": 786,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3342_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "crop by Sepguilherme",
+   "date": "2022-07-30",
+   "object": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3342 by Stepro (cropped)",
+   "desc": "Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München: Ryan Gravenberch (FC Bayern München, 38)",
+   "cats": [
+    "2022-07-30 DFL-Supercup RB Leipzig - FC Bayern München",
+    "Ryan Gravenberch"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ryan Gravenberch"
+    ]
+   ],
+   "photoKey": "20220730fussballmannerdflsupercuprbleipzigfcbayernmunchen1dx3342bystepro",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "589 x 786: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ryan Gravenberch 04012026 (4) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Gravenberch_04012026_(4)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Ryan_Gravenberch_04012026_%284%29_%28cropped%29.jpg/500px-Ryan_Gravenberch_04012026_%284%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 910,
+    "original": false
+   },
+   "original": {
+    "w": 1520,
+    "h": 2765,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Ryan_Gravenberch_04012026_%284%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 15:25:29",
+   "object": "Ryan Gravenberch 04012026 (4) (cropped)",
+   "desc": "The ongoing match between Fulham and Liverpool.",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Ryan Gravenberch"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Gravenberch"
+    ]
+   ],
+   "photoKey": "ryangravenberch040120264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Gravenberch\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1520 x 2765: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ryan Gravenberch 06042025 (1) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Gravenberch_06042025_(1)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ryan_Gravenberch_06042025_%281%29_%28cropped%29.jpg/500px-Ryan_Gravenberch_06042025_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 714,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 857,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ryan_Gravenberch_06042025_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:44:18",
+   "object": "Ryan Gravenberch 06042025 (1) (cropped)",
+   "desc": "Ryan Gravenberch arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025",
+   "cats": [
+    "Fulham v Liverpool, 6 April 2025",
+    "Ryan Gravenberch"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Gravenberch"
+    ]
+   ],
+   "photoKey": "ryangravenberch060420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Gravenberch\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "600 x 857: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Ryan Gravenberch 04012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Gravenberch_04012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Ryan_Gravenberch_04012026_%281%29.jpg/500px-Ryan_Gravenberch_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 509,
+    "original": false
+   },
+   "original": {
+    "w": 2065,
+    "h": 2103,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Ryan_Gravenberch_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:41:13",
+   "object": "Ryan Gravenberch 04012026 (1)",
+   "desc": "Ryan Gravenberch arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Ryan Gravenberch"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Gravenberch"
+    ]
+   ],
+   "photoKey": "ryangravenberch040120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Gravenberch\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2065 x 2103: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Ryan Gravenberch 04012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Gravenberch_04012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Ryan_Gravenberch_04012026_%282%29.jpg/500px-Ryan_Gravenberch_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 553,
+    "original": false
+   },
+   "original": {
+    "w": 2072,
+    "h": 2293,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Ryan_Gravenberch_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:41:13",
+   "object": "Ryan Gravenberch 04012026 (2)",
+   "desc": "Ryan Gravenberch arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Ryan Gravenberch"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Gravenberch"
+    ]
+   ],
+   "photoKey": "ryangravenberch040120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Gravenberch\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2072 x 2293: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3342 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3342_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3342_by_Stepro.jpg/500px-2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3342_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2645,
+    "h": 2645,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3342_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-30",
+   "object": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3342 by Stepro",
+   "desc": "Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München: Ryan Gravenberch (FC Bayern München, 38)",
+   "cats": [
+    "2022-07-30 DFL-Supercup RB Leipzig - FC Bayern München",
+    "Number 38 on association football kits",
+    "Ryan Gravenberch"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Gravenberch"
+    ]
+   ],
+   "photoKey": "20220730fussballmannerdflsupercuprbleipzigfcbayernmunchen1dx3342bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Gravenberch\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2645 x 2645: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3343 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3343_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3343_by_Stepro.jpg/500px-2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3343_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2645,
+    "h": 2645,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3343_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-30",
+   "object": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3343 by Stepro",
+   "desc": "Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München: Ryan Gravenberch (FC Bayern München, 38)",
+   "cats": [
+    "2022-07-30 DFL-Supercup RB Leipzig - FC Bayern München",
+    "Ryan Gravenberch"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Gravenberch"
+    ]
+   ],
+   "photoKey": "20220730fussballmannerdflsupercuprbleipzigfcbayernmunchen1dx3343bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Gravenberch\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2645 x 2645: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Ryan Gravenberch 04012026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Gravenberch_04012026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Ryan_Gravenberch_04012026_%283%29.jpg/500px-Ryan_Gravenberch_04012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 517,
+    "original": false
+   },
+   "original": {
+    "w": 2257,
+    "h": 2332,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Ryan_Gravenberch_04012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:41:13",
+   "object": "Ryan Gravenberch 04012026 (3)",
+   "desc": "Ryan Gravenberch arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Ryan Gravenberch"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Gravenberch"
+    ]
+   ],
+   "photoKey": "ryangravenberch040120263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Gravenberch\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2257 x 2332: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Ryan Gravenberch 06042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Gravenberch_06042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Ryan_Gravenberch_06042025_%281%29.jpg/500px-Ryan_Gravenberch_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1290,
+    "original": false
+   },
+   "original": {
+    "w": 1186,
+    "h": 3059,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Ryan_Gravenberch_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:44:18",
+   "object": "Ryan Gravenberch 06042025 (1)",
+   "desc": "Ryan Gravenberch arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025",
+   "cats": [
+    "Fulham v Liverpool, 6 April 2025",
+    "Ryan Gravenberch"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Gravenberch"
+    ]
+   ],
+   "photoKey": "ryangravenberch060420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Gravenberch\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1186 x 3059: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Ryan Gravenberch 04012026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Gravenberch_04012026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ryan_Gravenberch_04012026_%284%29.jpg/500px-Ryan_Gravenberch_04012026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Ryan_Gravenberch_04012026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 15:25:29",
+   "object": "Ryan Gravenberch 04012026 (4)",
+   "desc": "The ongoing match between Fulham and Liverpool.",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Ryan Gravenberch"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Gravenberch"
+    ]
+   ],
+   "photoKey": "ryangravenberch040120264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Gravenberch\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-03T17:50:21.244Z"
+}
