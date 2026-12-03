@@ -67,7 +67,7 @@ describe('the multiplayer game-over screen asks for an account once', () => {
     expect(MP).toMatch(/\{opponents\.length === 1 \? tNow\('mp\.saveAddOne'/);
     expect(EN).toContain("'mp.saveAddOne': 'Save your stats and add {name} as a friend',");
     expect(MP).toContain("{tNow('mp.guestSave')}");
-    expect(EN).toContain("'mp.guestSave': 'Playing as a guest — save your stats with a free account',");
+    expect(EN).toContain("'mp.guestSave': 'Playing as a guest. Save your stats with a free account',");
   });
 
   it('both asks use the upgrade prompt, which is the honest one for a guest', () => {

@@ -8,6 +8,16 @@
 //     markup the same scenarios produced on main before step 3 (d5d4cbc7). Do
 //     not regenerate the golden to make this pass: a diff here IS an English
 //     regression.
+//     INTENDED CHANGE, 2 Dec 2026 (the Multiplayer copy pass: no em dashes, no emoji). One entry was
+//     replaced, and only that one: "mystery: no puzzle today", whose "No Mystery Player today — check
+//     back tomorrow." becomes "No Mystery Player today. Check back tomorrow." The old golden rewritten
+//     by that one swap equals the new render byte for byte.
+//     INTENDED CHANGE, 2 Dec 2026 (round 4: emoji drawn as pictures become lucide icons). One entry
+//     was replaced, and only that one: "quiz: no questions (could not load)", whose
+//     <div style="font-size:36px">⚽</div> becomes <span class="mark-well" aria-hidden="true"> around
+//     lucide's CircleAlert at 24, stroke 2.2 (drawn here, as every icon in these tests, without its inner
+//     shapes). The old golden rewritten by that one swap equals the
+//     new render byte for byte.
 //     INTENDED CHANGE, 2 Dec 2026 (the won finishes, design session batch 2; Alex: "yes build them
 //     all"). Twelve entries were replaced, and only those, each proven to equal the old entry with
 //     these rules applied: a won Footle's and Trail's "The answer was X" / "It was X" note became

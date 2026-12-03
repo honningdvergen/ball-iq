@@ -7,7 +7,7 @@ import { useModalA11y } from "../useModalA11y.js";
 import { questionSeconds } from "../lib/quiz.js";
 import { Results } from "../screens/ResultsScreen.jsx";
 import * as Sentry from "@sentry/react";
-import { Lightbulb, Flame, Flag, ArrowRight, Check, X, Trophy, Timer, Heart, CircleHelp } from "lucide-react";
+import { Lightbulb, Flame, Flag, ArrowRight, Check, X, Trophy, Timer, Heart, CircleHelp, CircleAlert } from "lucide-react";
 import ReportButton from "../components/ReportButton.jsx";
 import { QUIZ_LEAGUE_FLAGS, QUIZ_TOPIC_ICONS, LEGENDS_ICON, topicAnswersQuestion } from "../lib/quizTopicMarks.js";
 import { questionCardStyle } from "../lib/questionAccent.js";
@@ -946,7 +946,7 @@ const CTA_INSET = (() => {
   if (done) return null;
   if (!q) return (
     <div style={{display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",minHeight:"60vh",gap:14,padding:"0 24px",textAlign:"center"}}>
-      <div style={{fontSize:36}}>⚽</div>
+      <span className="mark-well" aria-hidden="true"><CircleAlert size={24} strokeWidth={2.2} /></span>
       <div style={{fontFamily:"'Inter',sans-serif",fontSize:16,fontWeight:700,color:"var(--text)"}}>{t("quiz.loadFail")}</div>
       <div style={{fontFamily:"'Inter',sans-serif",fontSize:13,color:"var(--t2)",lineHeight:1.5}}>{t("quiz.tryAgain")}</div>
       <button onClick={onBack} className="btn-3d" style={{marginTop:6,maxWidth:240}}>{t("quiz.backHome")}</button>

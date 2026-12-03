@@ -333,11 +333,13 @@ describe('the league table', () => {
     expect(solids(html) + gos(html)).toBeLessThanOrEqual(1);
   });
 
-  it('only the league page asks for the three-line name; every other header keeps one line', () => {
+  // INTENDED CHANGE, 3 Dec 2026 (round 6: the league's name is never cut). The rule pinned below lost its
+  // three-line clamp: display:-webkit-box, -webkit-box-orient, -webkit-line-clamp:3 and line-clamp:3 are gone.
+  it('only the league page asks for the wrapping name; every other header keeps one line', () => {
     const SRC = read('../../src/screens/LeagueScreen.jsx');
     expect(SRC.match(/<GameHeader\s+wrapName/g)).toHaveLength(3); // the page, loading, cannot load
     for (const f of ['Ballpark', 'Draft', 'MysteryPlayer', 'QuizEngine', 'TransferTrail', 'Top10']) expect(read(`../../src/screens/${f}.jsx`), f).not.toContain('wrapName');
-    expect(read('../../src/app.css')).toContain('.gh.is-wrap .gh-name{white-space:normal;text-overflow:clip;overflow-wrap:anywhere;text-wrap:balance;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;}');
+    expect(read('../../src/app.css')).toContain('.gh.is-wrap .gh-name{white-space:normal;text-overflow:clip;overflow-wrap:anywhere;text-wrap:balance;}');
   });
 });
 

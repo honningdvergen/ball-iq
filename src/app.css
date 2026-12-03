@@ -1138,7 +1138,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .size-btn.on{background:var(--accent-dim);border-color:var(--accent-b);color:var(--accent);}
 /* ── INSTALL CARD (Sprint #34 BB2) ── */
 .install-card-header{display:flex;align-items:flex-start;gap:14px;padding:14px 16px;border-bottom:1px solid var(--border);}
-.install-card-icon{font-size:30px;line-height:1;flex-shrink:0;}
+.install-card-icon{width:40px;height:40px;border-radius:10px;flex-shrink:0;display:block;}
 .install-card-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;}
 .install-card-title{font-size:15px;font-weight:700;color:var(--t1);letter-spacing:-0.1px;}
 .install-card-desc{font-size:12px;color:var(--t2);line-height:1.4;}
@@ -1159,7 +1159,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .install-card-pair{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;}
 /* ── INSTALL BANNER (Sprint #64 FF1) — post-Footle solve ── */
 .install-banner{margin:14px 0 0;padding:12px 14px;border-radius:12px;background:linear-gradient(180deg,rgba(88,204,2,0.08),rgba(88,204,2,0.02));border:1px solid rgba(88,204,2,0.20);display:flex;gap:12px;align-items:center;}
-.install-banner-icon{font-size:22px;line-height:1;flex-shrink:0;}
+.install-banner-icon{width:32px;height:32px;border-radius:8px;flex-shrink:0;display:block;}
 .install-banner-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;}
 .install-banner-title{font-size:13px;font-weight:700;color:var(--t1);letter-spacing:-0.05px;}
 .install-banner-desc{font-size:11.5px;color:var(--t2);line-height:1.35;}
@@ -1497,16 +1497,19 @@ html.is-android .tab-bar{ bottom:56px; }
 .fix-score.is-empty{color:var(--t3);font-weight:500;}
 
 /* ── DAILY REVIEW MINI-STRIP (last 7 days) ── */
-.m7-strip{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-bottom:18px;}
+.m7-strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-bottom:18px;}
 .m7-col{display:flex;flex-direction:column;align-items:center;gap:6px;}
-.m7-cell{width:100%;aspect-ratio:1;max-width:38px;border-radius:8px;border:1px solid var(--border);background:var(--s2);}
+.m7-cell{position:relative;width:100%;aspect-ratio:1;max-width:38px;border-radius:8px;border:1px solid var(--border);background:var(--s2);}
 .m7-cell::before{content:"";display:block;padding-top:100%;}  /* Sprint #67 II1 aspect-ratio fallback */
 .m7-cell.m7-done{background:var(--accent);border-color:var(--accent);}
-.m7-cell.m7-miss{background:rgba(239,68,68,0.04);border-color:rgba(239,68,68,0.10);}
+/* A missed day: the wrong-answer red at a readable strength, and a cross (round 6). */
+.m7-cell.m7-miss:not(.m7-today){background:var(--red-l);border-color:rgba(255,71,71,0.45);}
+.m7-x{position:absolute;inset:0;margin:auto;color:var(--wrong);}
 .m7-cell.m7-pre{background:transparent;border-color:var(--border);opacity:0.45;}
 .m7-cell.m7-today{border-width:2px;border-color:var(--accent);}
 .m7-cell.m7-today.m7-done{box-shadow:inset 0 0 0 2px var(--accent-dim);}
-.m7-label{font-size:10px;font-weight:700;color:var(--t3);letter-spacing:0.5px;font-family:var(--font);text-transform:uppercase;}
+/* 12px, the house minimum for readable text (round 6, was 10px). */
+.m7-label{font-size:12px;font-weight:700;color:var(--t3);letter-spacing:0.2px;font-family:var(--font);text-transform:uppercase;}
 
 
 /* ── PROFILE SCREEN ── */
@@ -1855,7 +1858,9 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
   flex-shrink:0;box-shadow:0 4px 14px -4px rgba(88,204,2,0.7);}
 @keyframes onboardFbPop{from{opacity:0;transform:scale(0.86)}to{opacity:1;transform:scale(1)}}
 .onboard-step-top{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;}
-.onboard-icon{font-size:88px;line-height:1;filter:drop-shadow(0 6px 16px rgba(0,0,0,0.35));margin-bottom:18px;}
+/* The username sheet's opening mark: a drawn icon in the round well (.mark-well), no longer an 88px
+   ⚽️ with a drop shadow (round 4, 2 Dec 2026). */
+.onboard-icon{margin-bottom:18px;}
 .onboard-title{font-size:26px;font-weight:900;letter-spacing:-0.6px;color:var(--text);margin-bottom:10px;}
 .onboard-body{font-size:15px;color:var(--t2);line-height:1.6;max-width:320px;margin-bottom:24px;}
 .onboard-btn{position:relative;width:100%;max-width:340px;padding:16px;background:var(--accent);border:none;border-radius:999px;box-shadow:var(--btn-shine), var(--btn-glow);font-family:inherit;font-size:16px;font-weight:800;color:var(--grn-ink);cursor:pointer;letter-spacing:0.01em;transition:opacity 120ms ease,filter 120ms ease;-webkit-appearance:none;appearance:none;-webkit-text-fill-color:var(--grn-ink);}
@@ -2268,6 +2273,20 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
   top:50%;left:50%;transform:translate(-50%,-50%);
   min-width:44px;min-height:44px;width:100%;height:100%;
 }
+/* A DRAWN MARK IN A ROUND WELL (2 Dec 2026, round 4). Where a screen stood an emoji
+   up as its picture (an empty or failed state, a sheet's opening, a finish), a lucide
+   icon now sits in this well: the league page's shape (.lg-well, 52 round), tinted by
+   what the moment means. Neutral by default; .is-grn for done, .is-red for broken,
+   .is-gold for a win. The icon inside is 24 at stroke 2.2, as on the league page. */
+.mark-well{width:52px;height:52px;border-radius:50%;flex:none;display:inline-flex;align-items:center;justify-content:center;background:var(--s2);border:1px solid var(--border2);color:var(--t2);-webkit-text-fill-color:currentColor;}
+.mark-well.is-grn{background:rgba(88,204,2,0.12);border-color:rgba(88,204,2,0.28);color:var(--grn-soft);}
+.mark-well.is-red{background:rgba(255,71,71,0.10);border-color:rgba(255,71,71,0.28);color:var(--wrong);}
+.mark-well.is-gold{background:rgba(255,193,7,0.12);border-color:rgba(255,193,7,0.28);color:var(--gold);}
+/* THE BRAND LINE at the top of Help and FAQ, Known issues and Privacy (round 4, 2 Dec 2026): the app's
+   own mark (icon-192.png, as Settings' About card and the sign-in screen use it), not a ⚽ emoji, beside
+   the name in the accent green. The words and their size are as before. */
+.brand-line{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:900;color:var(--accent);margin-bottom:8px;}
+.brand-line img{width:28px;height:28px;border-radius:7px;flex:none;display:block;}
 /* ⚠️ ELIMINATED KEYS MUST RECEDE, AND THESE ADVANCED. Untried keys sit on
    --s3 (#232631); this was #3a3f55 — LIGHTER, and blue-tinted. Ruling a letter
    out made it the most prominent thing on the keyboard, which is backwards in
@@ -3299,7 +3318,7 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
   .pd-leagues-title { font-size: 12px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #6E7180; margin-bottom: 12px; }
   .pd-leagues-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .pd-league { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 14px; background: var(--s1); border: 1px solid var(--border); min-width: 0; }
-  .pd-league-flag { font-size: 22px; flex: 0 0 auto; }
+  .pd-league-flag { font-size: 22px; flex: 0 0 auto; width: 26px; display: inline-flex; justify-content: center; color: var(--t2); }
   .pd-league-name { flex: 1; min-width: 0; font-size: 14px; font-weight: 700; color: #E8EAF0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .pd-league-rating { font-family: var(--font); font-size: 18px; font-weight: 800; color: #fff; font-variant-numeric: tabular-nums; flex: 0 0 auto; }
   .pd-league-rating.is-top { color: #8AE042; }
@@ -3658,6 +3677,9 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
 .mp-podium-1 .mp-podium-block { height:92px; background:linear-gradient(180deg, rgba(234,179,8,0.30), rgba(234,179,8,0.08)); border:1px solid rgba(234,179,8,0.45); border-bottom:none; animation-delay:0.65s; }
 .mp-podium-2 .mp-podium-block { height:64px; background:linear-gradient(180deg, rgba(148,163,184,0.26), rgba(148,163,184,0.07)); border:1px solid rgba(148,163,184,0.4); border-bottom:none; animation-delay:0.42s; }
 .mp-podium-3 .mp-podium-block { height:46px; background:linear-gradient(180deg, rgba(196,132,72,0.26), rgba(196,132,72,0.07)); border:1px solid rgba(196,132,72,0.4); border-bottom:none; animation-delay:0.22s; }
+/* The place as a number, not a medal emoji (2 Dec 2026): gold for the winner, quiet for the rest. */
+.mp-podium-block { font-size:20px; font-weight:800; color:var(--t2); font-variant-numeric:tabular-nums; }
+.mp-podium-1 .mp-podium-block { color:var(--gold); }
 .mp-podium-1 .mp-podium-who { animation-delay:0.82s; }
 .mp-podium-2 .mp-podium-who { animation-delay:0.58s; }
 .mp-podium-3 .mp-podium-who { animation-delay:0.38s; }
@@ -3966,6 +3988,28 @@ html.biq-cb .fh-tile-yellow{background:#85C0F9;color:#04203A;-webkit-text-fill-c
   .home-mates .lg-dots{gap:3px;}
   .home-mates .lg-dots i{width:6px;height:6px;}
 }
+/* A LEAGUE'S NAME ON HOME IS NEVER CUT (3 Dec 2026, round 6). It is the players' own name, up to 32
+   characters, and ended in "..." beside the week's dots ("The Thursday Five-a-..." at 393); the
+   race line gave way to "=2nd" alone. On phones the row is a grid: the name and the grey line take
+   the whole width to the arrow, each wraps where it must, and the week's dots sit on a line of their
+   own under them (.lg-home-body is display:contents, so its two lines are the grid's own rows). The
+   row grows past the card's 68 only when it has to. The league of one lets its two lines wrap
+   beside the Invite pill the same way. Every other row on Home keeps its one line. */
+.home-screen .lg-home-name,.home-screen .lg-home-line{height:auto;overflow:visible;}
+.home-screen .lg-home-name .t7s-name{flex:0 1 auto;white-space:normal;overflow:visible;overflow-wrap:anywhere;text-overflow:clip;}
+.home-screen .lg-home-line{display:block;white-space:normal;}
+.home-screen .lg-home-line .t7s-p{display:inline;white-space:normal;overflow:visible;text-overflow:clip;}
+@media (max-width: 1023px){
+  .home-mates > .lg-home{display:grid;grid-template-columns:46px minmax(0,1fr) auto;grid-template-areas:"ic name chev" "ic line chev" "ic dots chev";column-gap:12px;row-gap:1px;align-items:center;align-content:center;}
+  .home-mates > .lg-home .lg-home-ic{grid-area:ic;align-self:center;}
+  .home-mates > .lg-home .lg-home-body{display:contents;}
+  .home-mates > .lg-home .lg-home-name{grid-area:name;}
+  .home-mates > .lg-home .lg-home-line{grid-area:line;}
+  .home-mates > .lg-home .lg-dots{grid-area:dots;margin-top:4px;}
+  .home-mates > .lg-home .lg-home-chev{grid-area:chev;}
+}
+/* The smallest phones' row gap (gap:10px, below) is for the columns only: the rows keep 1. */
+@media (max-width: 359px){.home-mates > .lg-home.lg-home{column-gap:10px;row-gap:1px;}}
 /* THREE ROWS, ONE CARD (27 Nov 2026). Pass and play is the card's last row, under Play online.
    Alex, on the mock where the middle row kept the rounded bottom it had as the last row: "look a
    the corneers here though, they are not right". A row with a row above it and a row below it is
@@ -4151,9 +4195,11 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
    where there is room. */
 .gh.is-over .gh-t{flex:0 1 auto;margin-right:-4px;}
 /* THE LEAGUE PAGE'S NAME (2 Dec 2026, GameHeader wrapName; screens/LeagueScreen.jsx): a league's own
-   name runs to three balanced lines, then "…". Only that page opts in; every other name stays one line.
-   The tiles are already held to the top (.gh > .gh-tile), so a taller name grows downwards beside them. */
-.gh.is-wrap .gh-name{white-space:normal;text-overflow:clip;overflow-wrap:anywhere;text-wrap:balance;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;}
+   name runs on balanced lines and is never cut (3 Dec 2026: it was cut after three lines at large text,
+   "Five-a-…"; the name is at most 32 characters, so four lines at most). Only that page opts in; every
+   other name stays one line. The tiles are already held to the top (.gh > .gh-tile), so a taller name
+   grows downwards beside them. */
+.gh.is-wrap .gh-name{white-space:normal;text-overflow:clip;overflow-wrap:anywhere;text-wrap:balance;}
 /* A Stitch-up alone (HQ's ruling, 30 Nov 2026): its line says who set the puzzle, so it is never cut
    ("Johannes stitched you up" is 166 wide, 320pt has 147; in Spanish it is longer still). It wraps
    on whole words, a name that fits no line breaks as the last resort, and only the room under it

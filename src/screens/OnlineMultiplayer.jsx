@@ -16,12 +16,16 @@ import { loopEvent } from '../lib/funnel.js';
 import { topicMeta, TopicPickerSheet } from '../components/TopicPickerSheet.jsx';
 import { maybeRequestReview } from '../lib/review.js';
 import { ProfilePic } from '../components/ProfilePic.jsx';
-import { Dices, Flag, Gamepad2, Link2, Pencil, Skull, Target, Zap } from 'lucide-react';
+import { ordinalText } from '../i18n/names.js';
+import { Dices, Flag, Gamepad2, Hand, Handshake, Link2, Medal, Pencil, Skull, Swords, Target, Trophy, Zap } from 'lucide-react';
 // The invite and result share texts are in the sharer's language (i18n step
 // 6), and since step 7 the whole lobby, game and podium (the mp.* keys; each
 // component subscribes with useT and prints through tNow). The questions are
 // the server's, and stay English.
 import '../i18n/en.js'; // the full English table: not on Home's eager path
+
+// 1st, 2nd, 3rd, 4th: the English place after a game (Spanish takes ord.n, "3.º").
+const enOrdinal = (n) => { const v = n % 100; return `${n}${v >= 11 && v <= 13 ? 'th' : ({ 1: 'st', 2: 'nd', 3: 'rd' }[n % 10] || 'th')}`; };
 import { t as tNow, useT, getLang } from '../i18n/index.js';
 import { rich } from '../i18n/rich.jsx';
 import BackArrow from "../components/BackArrow.jsx";
@@ -195,7 +199,7 @@ function OnlineEntry({ onBack, onLobbyEnter, defaultName, defaultAvatar, autoJoi
       </div>
       <div style={{ maxWidth: 360, margin: "0 auto", padding: "0 4px", minHeight: "66vh", display: "flex", flexDirection: "column", justifyContent: "center" }}>
         <div style={{ textAlign: "center", marginBottom: 30 }}>
-          <div style={{ fontSize: 46, lineHeight: 1, marginBottom: 12 }}>⚔️</div>
+          <span className="mark-well is-grn" style={{ marginBottom: 14 }} aria-hidden="true"><Swords size={24} strokeWidth={2.2} /></span>
           <div style={{ fontSize: 21, fontWeight: 800, color: "var(--text)", marginBottom: 6, letterSpacing: "-0.3px" }}>{tNow("mp.entryH")}</div>
           <div style={{ fontSize: 13.5, color: "var(--t2)", lineHeight: 1.5 }}>{tNow("mp.entrySub")}</div>
         </div>
@@ -830,7 +834,8 @@ function LobbyView({ room, players, isHost, isMe, onCopy, onShareInvite, onStart
                 <button
                   onClick={saveName}
                   disabled={savingName}
-                  style={{ padding: "10px 14px", borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)", background: "var(--accent)", color: "#0a1a00", border: "none", fontFamily: "inherit", fontSize: 13, fontWeight: 800, cursor: "pointer", WebkitTextFillColor: "#0a1a00", opacity: savingName ? 0.6 : 1 }}
+                  // The soft green, no glow (2 Dec 2026): Start below is the lobby's one solid green.
+                  style={{ padding: "10px 14px", borderRadius:999, background: "rgba(88,204,2,0.16)", color: "var(--grn-soft)", border: "none", fontFamily: "inherit", fontSize: 13, fontWeight: 800, cursor: "pointer", WebkitTextFillColor: "var(--grn-soft)", opacity: savingName ? 0.6 : 1 }}
                 >
                   {savingName ? "…" : tNow("lg.save")}
                 </button>
@@ -1297,8 +1302,9 @@ function AddFriendRow({ players, myUserId, isAnonUser, openAuthPrompt }) {
                 disabled={done || busy.has(p.user_id)}
                 aria-label={done ? tNow('mp.sentTo', { name: p.name || tNow('mp.playerLc') }) : tNow('mp.addAria', { name: p.name || tNow('mp.playerLc') })}
                 style={{ flexShrink: 0, padding: '8px 14px', borderRadius: 10, border: 'none',
-                         background: done ? 'var(--s3)' : 'var(--accent)',
-                         color: done ? 'var(--t2)' : 'var(--grn-ink)',
+                         // The soft green (2 Dec 2026): it was one solid green per opponent, beside the finish's own main button.
+                         background: done ? 'var(--s3)' : 'rgba(88,204,2,0.16)',
+                         color: done ? 'var(--t2)' : 'var(--grn-soft)',
                          fontFamily: 'inherit', fontSize: 13, fontWeight: 800,
                          cursor: done ? 'default' : 'pointer' }}
               >
@@ -1642,11 +1648,9 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
     } : {};
   };
 
-  // Medal emoji for podium positions; numeric rank thereafter.
+  // The place as a number in the results list (was medal emoji for the top three, 2 Dec 2026:
+  // emoji drawn as pictures are off the house rules; the podium above shows the places too).
   function rankBadge(idx) {
-    if (idx === 0) return '🥇';
-    if (idx === 1) return '🥈';
-    if (idx === 2) return '🥉';
     return String(idx + 1);
   }
 
@@ -1805,7 +1809,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
       <div style={{ padding: '12px 4px', maxWidth: 480, margin: '0 auto' }}>
         {/* Headline — winner / your-result framing */}
         <div style={{ textAlign: 'center', padding: '8px 12px 20px' }}>
-          <div className={'mp-go-emoji' + (gamePlayed && isWinner && !survivalDraw ? ' mp-go-winner' : '')} style={{ fontSize: 48, marginBottom: 8 }}>{!gamePlayed ? '\u{1F44B}' : survivalDraw ? '\u{1F91D}' : isWinner ? (survivalLastStanding ? '\u{1F3C5}' : '\u{1F3C6}') : '\u{1F44B}'}</div>
+          <div className={'mp-go-emoji' + (gamePlayed && isWinner && !survivalDraw ? ' mp-go-winner' : '')} style={{ lineHeight: 0, marginBottom: 10 }} aria-hidden="true">{!gamePlayed ? <span className="mark-well"><Hand size={24} strokeWidth={2.2} /></span> : survivalDraw ? <span className="mark-well"><Handshake size={24} strokeWidth={2.2} /></span> : isWinner ? <span className="mark-well is-gold">{survivalLastStanding ? <Medal size={24} strokeWidth={2.2} /> : <Trophy size={24} strokeWidth={2.2} />}</span> : <span className="mark-well"><Hand size={24} strokeWidth={2.2} /></span>}</div>
           <div className="mp-go-headline" style={{ fontSize: 18, fontWeight: 800, color: 'var(--text)', marginBottom: 4 }}>
             {!gamePlayed ? tNow('mp.leftEarly') : survivalDraw ? tNow('mp.draw') : winner ? (isWinner ? (survivalLastStanding ? tNow('mp.youLongest') : tNow('mp.youWon')) : tNow(survivalLastStanding ? 'mp.theyLongest' : 'mp.theyWin', { name: winner.name || tNow('pf.player') })) : tNow('mp.gameOver')}
           </div>
@@ -1819,7 +1823,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
             </div>
           ) : myRank > 0 && !isWinner && (
             <div className="mp-go-sub" style={{ fontSize: 13, color: 'var(--t2)' }}>
-              {tNow(myRank >= 4 ? 'mp.finishedPlace' : 'mp.finished', { r: rankBadge(myRank - 1) })}
+              {tNow('mp.finished', { r: ordinalText(myRank, enOrdinal) })}
             </div>
           )}
           {/* The progression payoff every other ending has and this one did
@@ -1902,7 +1906,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
                         {isSurvival ? metricText(p) : podiumCounts[rank]}
                       </span>
                     </div>
-                    <div className="mp-podium-block">{['🥇', '🥈', '🥉'][rank]}</div>
+                    <div className="mp-podium-block">{rank + 1}</div>
                   </div>
                 );
               })}
@@ -1923,10 +1927,10 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
             return (
               <div key={`${p.room_id}:${p.user_id}`} {...cardProps(p)} style={{ ...rowStyle(p, idx), ...(cardProps(p).style || {}) }}>
                 <div style={{
-                  fontSize: idx < 3 ? 24 : 14,
-                  fontWeight: 700,
+                  fontFamily: MONO, fontSize: 15,
+                  fontWeight: 800, fontVariantNumeric: 'tabular-nums',
                   width: 32, textAlign: 'center',
-                  color: 'var(--text)',
+                  color: idx === 0 && !survivalDraw ? 'var(--gold)' : 'var(--t2)',
                 }}>
                   {rankBadge(idx)}
                 </div>

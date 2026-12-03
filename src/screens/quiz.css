@@ -137,6 +137,11 @@ html.native-app .qz-screen { --qz-foot-pb: var(--foot-clear, 50px); }
 .qz-screen.is-list .qz-row + .qz-row{box-shadow:inset 0 1px 0 rgba(255,255,255,0.07);}
 .qz-screen.is-list .qz-row.is-big{height:64px;}
 .qz-screen.is-list .qz-name{min-width:0;font-size:16px;line-height:1.2;font-weight:600;color:#E4E6EC;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+/* A club, league or theme you can choose shows its whole name: "Borussia Mönchengladbach" read
+   "Borussia Mönchenglad…" at 320 (found 2 Dec 2026). A long one wraps and its row grows; one
+   line still sits in the row's 50. */
+.qz-screen.is-list .qz-row.qz-chip{height:auto;min-height:50px;padding-top:12px;padding-bottom:12px;}
+.qz-screen.is-list .qz-chip > .qz-name{white-space:normal;overflow-wrap:break-word;}
 .qz-screen.is-list .qz-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;}
 .qz-screen.is-list .qz-txt.is-line{flex-direction:row;align-items:baseline;gap:10px;}
 .qz-screen.is-list .qz-sub,.qz-screen.is-list .qz-era{font-size:13.5px;line-height:1.2;font-weight:500;color:var(--t2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
@@ -204,3 +209,17 @@ html.native-app .qz-screen { --qz-foot-pb: var(--foot-clear, 50px); }
   .qz-screen.is-list .qz-in{padding-left:48px;}
   .qz-screen.is-list .qz-none{padding:15px 12px 15px 48px;}
 }
+
+/* ── THE ALL-CLUBS SCREEN (ClubQuizScreen.jsx, 2 Dec 2026). The phone list above, one tap on
+   from the Quiz screen's "All N clubs" row, at every width (it has no wide window). Only what
+   differs is here: the line is a sentence, so it stands under the title row; a group's name carries its
+   count; the last row of a group shows the rest; the closing note is a plain card. */
+.qz-screen.is-list.cq-screen{padding-bottom:24px;}
+.qz-screen.is-list .cq-intro{margin:12px 4px 0;font-size:13.5px;line-height:1.4;font-weight:500;color:var(--t2);}
+.qz-screen.is-list .gp-list.qz-card.cq-find{margin-top:18px;}
+.qz-screen.is-list .home-section-title.cq-sec{display:flex;align-items:baseline;justify-content:space-between;gap:12px;}
+.qz-screen.is-list .cq-count{letter-spacing:0;font-variant-numeric:tabular-nums;}
+.qz-screen.is-list .cq-more .qz-name{color:var(--t2);}
+.qz-screen.is-list .gp-list.qz-card.cq-missing{margin-top:20px;padding:16px;}
+.qz-screen.is-list .cq-missing-h{margin:0 0 6px;font-size:16px;line-height:1.25;font-weight:600;color:var(--t1);}
+.qz-screen.is-list .cq-missing-p{margin:0;font-size:13.5px;line-height:1.4;font-weight:500;color:var(--t2);}

@@ -5,6 +5,8 @@
 export const STEP5_EN = {
   'hs.header': "Hot Streak",
   'hs.pts': "pts",
+  'hs.pts_one': "pt",
+  'hs.pts_other': "pts",
   'hs.skip': "tap to skip →",
   'ib.label': "Install Ball IQ",
   'ib.title': "Never miss a day",

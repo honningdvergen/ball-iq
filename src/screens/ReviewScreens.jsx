@@ -1,14 +1,15 @@
 // The Daily 7 and club-quiz review screens — extracted from App.jsx on
 // 2026-09-06 (review E16, brick 10).
 import { dateToYMD } from "../lib/date.js";
-import { Home, Share, Flame } from "lucide-react";
+import { Home, Share, Flame, Check, X } from "lucide-react";
 import { useMemo } from "react";
 import { DailyHeroCountdown, InstallBanner, ReviewQuestionCard, TIMINGS } from "../App.jsx";
 import { useT, fmtLocale } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { useQuestionText } from "../i18n/questionText.js";
 import { rich } from "../i18n/rich.jsx";
-import BackArrow from "../components/BackArrow.jsx";
+import GameHeader from "../components/GameHeader.jsx";
+import ResultFoot from "../components/ResultFoot.jsx";
 
 export function Mini7Strip({ history, today }) {
   const t = useT();
@@ -36,17 +37,25 @@ export function Mini7Strip({ history, today }) {
     cells.push({ d, isCompleted, isToday, isPreJoin });
   }
   return (
-    <div className="m7-strip" aria-label={t("rw.last7")}>
+    // A list with a label (2 Dec 2026): the label sat on a div with no role, so it
+    // was not read, and played or missed showed by colour alone. Each day now
+    // says which, for screen readers only.
+    <div className="m7-strip" role="list" aria-label={t("rw.last7")}>
       {cells.map((c, i) => {
         let cls = "m7-cell";
         if (c.isCompleted) cls += " m7-done";
         else if (c.isPreJoin) cls += " m7-pre";
         else cls += " m7-miss";
         if (c.isToday) cls += " m7-today";
+        // A missed day carries a cross as well as the red (round 6, 3 Dec 2026):
+        // the 4% red tint alone was close to invisible. Today unplayed is pending,
+        // not missed, so it has no cross.
+        const missed = !c.isCompleted && !c.isPreJoin && !c.isToday;
         return (
-          <div key={i} className="m7-col">
-            <div className={cls} />
+          <div key={i} className="m7-col" role="listitem">
+            <div className={cls}>{missed && <X className="m7-x" size={14} strokeWidth={3} aria-hidden="true" />}</div>
             <div className="m7-label">{c.d.toLocaleDateString(fmtLocale(), { weekday: "short" })}</div>
+            <span className="sr-only">{t(c.isCompleted ? "rw.dayPlayed" : c.isPreJoin ? "hi.pre" : c.isToday ? "hi.pending" : "hi.missedDay")}</span>
           </div>
         );
       })}
@@ -82,24 +91,25 @@ export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, daily
     return <><Flame size={14} strokeWidth={2.4} aria-hidden="true" />{rich(t("rw.streakN"), { n: loginStreak })}</>;
   })();
 
+  // THE SHARED KIT (round 3, 2 Dec 2026): the header every game has
+  // (components/GameHeader.jsx) in place of .page-hdr, type on the house set
+  // 11 / 13.5 / 16 / 20 / 24 (the score at 24, the lines at 13.5, no italic),
+  // and lucide marks in place of the text ticks.
   return (
     <div className="screen">
-      <div className="page-hdr">
-        <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>
-        <div className="page-title">{t("rw.title")}</div>
-      </div>
+      <GameHeader title={t("rw.title")} onBack={onBack} />
       <div className="settings-card" style={{padding:"22px 20px", textAlign:"center", marginBottom:18}}>
-        <div style={{fontSize:13, fontWeight:600, color:"var(--t2)", marginBottom:14}}>
+        <div style={{fontSize:13.5, fontWeight:600, color:"var(--t2)", marginBottom:14}}>
           {dateLabel}
         </div>
-        <div style={{fontSize:22, fontWeight:700, color:"var(--t1)", letterSpacing:"-0.4px", marginBottom:6}}>
+        <div style={{fontSize:24, fontWeight:700, color:"var(--t1)", letterSpacing:"-0.4px", marginBottom:6}}>
           {rich(t("rw.scored"), { s: <span style={{color: score >= 5 ? "var(--accent)" : "var(--t1)", fontWeight:800}}>{score}/7</span> })}
         </div>
-        <div style={{fontSize:13, color:"var(--t3)"}}>
+        <div style={{fontSize:13.5, color:"var(--t3)"}}>
           {rich(t("rw.nextIn"), { c: <DailyHeroCountdown /> })}
         </div>
         {streakLine && (
-          <div style={{fontSize:13, color:"var(--t2)", marginTop:12, fontWeight:600}}>
+          <div style={{fontSize:13.5, color:"var(--t2)", marginTop:12, fontWeight:600}}>
             {streakLine}
           </div>
         )}
@@ -111,9 +121,10 @@ export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, daily
       <Mini7Strip history={dailyHistory} today={today} />
       {hasAll ? (
         <>
-          <div className="ds-eyebrow settings-section-title" style={{display:"flex", alignItems:"center", justifyContent:"space-between", gap:12}}>
+          {/* The eyebrow and its count at 12px, the house minimum (round 6, were 11). */}
+          <div className="ds-eyebrow settings-section-title" style={{display:"flex", alignItems:"center", justifyContent:"space-between", gap:12, fontSize:12}}>
             <span>{t("rw.full")}</span>
-            <span style={{color:"var(--t3)", fontSize:11, fontWeight:600, letterSpacing:0.4, textTransform:"none"}}>{rich(t("rw.correct7"), { n: score })}</span>
+            <span style={{color:"var(--t3)", fontSize:12, fontWeight:600, letterSpacing:0.4, textTransform:"none"}}>{rich(t("rw.correct7"), { n: score })}</span>
           </div>
           <div className="wrong-review">
             {allAnswers.map((a, i) => <ReviewQuestionCard key={i} a={a} index={i} />)}
@@ -122,7 +133,7 @@ export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, daily
       ) : hasWrong ? (
         <>
           {/* Legacy Phase 5u–5w fallback: missed-answers-only block. */}
-          <div className="ds-eyebrow settings-section-title">
+          <div className="ds-eyebrow settings-section-title" style={{fontSize:12}}>
             {rich(t("rw.missed"), { w: t("rs.answers", { count: wrongAnswers.length }) })}
           </div>
           <div className="wrong-review">
@@ -131,26 +142,31 @@ export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, daily
                 <div className="wr-q">{w.q}</div>
                 {w.user && (
                   <div className="wr-user">
-                    <span className="wr-x">✗</span>{w.user}
+                    <X className="wr-x" size={12} strokeWidth={3} aria-hidden="true" style={{verticalAlign:"-1px", marginRight:4}} />{w.user}
                   </div>
                 )}
-                <div className="wr-a"><span className="wr-tick">✓</span>{w.correct}</div>
+                <div className="wr-a"><Check className="wr-tick" size={14} strokeWidth={3} aria-hidden="true" style={{verticalAlign:"-1px", marginRight:4}} />{w.correct}</div>
                 {w.hint && <div className="wr-why">{w.hint}</div>}
               </div>
             ); })}
           </div>
         </>
       ) : (
-        <div style={{
-          fontSize:13,
-          color:"var(--t3)",
-          fontStyle:"italic",
-          textAlign:"center",
-          padding:"4px 16px",
-          lineHeight:1.5,
-        }}>
-          {t("rw.noRecord")}
-        </div>
+        // Nothing recorded for the day: say so, then the way out the finishes
+        // use, the quiet "Back to Home" pill (round 6, 3 Dec 2026; it was a
+        // dead end with only the arrow at the top). onBack goes Home.
+        <>
+          <div style={{
+            fontSize:13.5,
+            color:"var(--t3)",
+            textAlign:"center",
+            padding:"4px 16px",
+            lineHeight:1.5,
+          }}>
+            {t("rw.noRecord")}
+          </div>
+          <ResultFoot onHome={onBack} pill />
+        </>
       )}
     </div>
   );

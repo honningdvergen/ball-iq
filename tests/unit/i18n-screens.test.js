@@ -348,6 +348,88 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // align-items:center;gap: becomes <button type="button" class="bq-pick" aria-label="X" style="display:
 // flex;align-items:center;gap: where X ends in "change your league" (or "cambiar tu liga"). The old
 // golden rewritten by it equals the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 3: the red confirm buttons in Settings reach 4.5:1). Four
+// entries, the Settings sheets that draw one, and only those. The rule, exact, inside one style
+// attribute: background:var(--red);color:#fff;<rest>-webkit-text-fill-color:#fff becomes
+// background:var(--red);color:var(--bg);<rest>-webkit-text-fill-color:var(--bg). The old golden
+// rewritten by it equals the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 3: the Daily 7 review moves onto the shared kit). Four entries,
+// the ones named "review: daily 7 ...", and only those. The rules, exact, each applied to every match
+// in those four:
+//   <div class="page-hdr"><button class="back-btn" aria-label="Back">SVG</button><div class="page-title">
+//   Daily review</div></div> becomes <div class="gh"><button type="button" class="gh-tile"
+//   aria-label="Back">SVG</button><div class="gh-t"><div class="gh-name">Daily review</div></div></div>,
+//   SVG unchanged;
+//   font-size:13px;font-weight:600;color:var(--t2);margin-bottom:14px takes font-size:13.5px;
+//   font-size:22px;font-weight:700;color:var(--t1);letter-spacing:-0.4px;margin-bottom:6px takes 24px;
+//   style="font-size:13px;color:var(--t3)" takes 13.5px;
+//   font-size:13px;color:var(--t2);margin-top:12px;font-weight:600 takes 13.5px;
+//   font-size:13px;color:var(--t3);font-style:italic;text-align:center;padding:4px 16px;line-height:1.5
+//   becomes font-size:13.5px;color:var(--t3);text-align:center;padding:4px 16px;line-height:1.5;
+//   <span class="wr-x">✗</span> becomes <svg ... width="12" height="12" ... stroke-width="3" ...
+//   class="lucide lucide-x wr-x" aria-hidden="true" style="vertical-align:-1px;margin-right:4px"></svg>
+//   and <span class="wr-tick">✓</span> the same with width and height 14 and class
+//   "lucide lucide-check wr-tick" (the ... are lucide's own attributes, as on every icon here).
+// The old golden rewritten by them equals the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 3 copy: Title Case to sentence case). Nine entries, the
+// "settings: ..." ones, and only those. The rules, exact, each applied to every match: "Sound
+// Effects" becomes "Sound effects", "Privacy Policy" "Privacy policy", "Clear My Stats" "Clear my
+// stats", "Delete Account" "Delete account", "Delete Forever" "Delete forever". The old golden
+// rewritten by them equals the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 3 copy: History's em dashes). Two entries, "history: two weeks
+// with gaps, yesterday open" and "history: all done today, yesterday open, streak broke", and only
+// those. The rules, exact, each applied to every match: "Catch up — play yesterday&#x27;s Daily 7"
+// becomes "Play yesterday&#x27;s Daily 7", and "miss a day — earn one every 200 XP" becomes "miss a
+// day. Earn one every 200 XP". The old golden rewritten by them equals the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 4: History's wide repair banner draws lucide's HeartCrack, as
+// the phone layout already does, not 💔). Two entries, "history: all done today, yesterday open,
+// streak broke" and "history: streak broke, yesterday all done", and only those. The rule, exact:
+// <span style="font-size:22px" aria-hidden="true">💔</span> becomes lucide's heart-crack svg at 22,
+// stroke 2, stroke var(--wrong), aria-hidden, style flex:none. The old golden rewritten by it equals
+// the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 4: the scouting report's league row draws a line icon for
+// the faces whose emoji were pictures, not 📊 📜 🛡️ ⭐ 🌍; league flags stay). One entry,
+// "profile: anonymous invite player, rated", and only it. The rule, exact: in the row's 22px icon
+// cell, font-size:16px">📜</div> becomes lucide's scroll-text svg at 17, stroke 2.2, stroke
+// var(--t1) (the row's colour), then </div>. The league ratings grid above keeps its emoji, and
+// ballIqCard.js keeps them for the share card. The old golden rewritten by it equals the new
+// render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 4: the desktop league ratings grid draws the same line
+// icons as the scouting report for the five faces; league flags stay). The rule, exact: every
+// class="pd-league-flag">X</span> becomes class="pd-league-flag" aria-hidden="true">Y</span>,
+// where Y is X for a flag, and for ⭐ 🌍 🛡️ 📜 📊 lucide's trophy, globe, shield, scroll-text
+// and bar-chart svg at 20, stroke 2, as the test renders it. The old golden rewritten by it
+// equals the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 5: a right answer in the review list is announced as
+// right; the tick that marks it is aria-hidden). The rule, exact: in each wr-item whose wr-n
+// holds the lucide check svg, <span class="sr-only">Correct!</span> goes straight after the
+// wr-a div. One entry moves. Nothing shows. The old golden rewritten by it equals the new
+// render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (round 5: the Daily review's 7-day strip is a labelled list,
+// and each day says played or missed to screen readers). The rule, exact: <div class="m7-strip"
+// aria-label="Last 7 days"> gains role="list" before aria-label; each <div class="m7-col"> gains
+// role="listitem", and after its m7-label div comes <span class="sr-only">S</span>, where S is
+// Played for m7-done, Before your first puzzle for m7-pre, Pending for m7-miss with m7-today,
+// else Missed. Five strips, 35 days. Nothing shows. The old golden rewritten by it equals the
+// new render byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (round 6: a missed day in the 7-day strip carries a cross, not the
+// faint red alone). The rule, exact: every <div class="m7-cell m7-miss"></div> (a cell without
+// m7-today) holds lucide's x svg at 14, stroke 3, class "lucide lucide-x m7-x", aria-hidden, as
+// the test renders it. Five strips, 20 cells. Today unplayed (m7-miss m7-today) stays empty. The
+// old golden rewritten by it equals the new render byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (round 6: the Daily review's eyebrow and its count at 12px, the
+// house minimum, not 11). The rule, exact: the "Full review" eyebrow's style gains
+// ;font-size:12px after gap:12px, and its count span's font-size:11px becomes 12px (one entry);
+// the "Missed ..." eyebrow div gains style="font-size:12px" (two entries). The 7-day strip's
+// day names move from 10px to 12px in app.css only. The old golden rewritten by it equals the
+// new render byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (round 6: the Daily review with nothing recorded offers the way
+// out, not a dead end). One entry, "review: daily 7, nothing recorded", and only it. The rule,
+// exact: straight after the "Full review wasn&#x27;t recorded for this day.</div>" comes
+// ResultFoot's pill foot as it renders with onHome and pill: <div style="margin-top:18px;
+// display:flex;justify-content:center"> holding <button type="button" class="rf-pill"> with
+// the PILL style and the text Back to Home. The copy above it is unchanged. The old golden
+// rewritten by it equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

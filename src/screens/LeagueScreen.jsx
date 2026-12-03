@@ -400,9 +400,8 @@ function LeagueMissing({ onBack, onRetry, retrying = false }) {
 // resize (fitPitchPage, below): the card's stripes, whether the small line's
 // two facts share a line, the headline's short form, the header line's.
 
-// A rival's name in the headline: each word may shorten on its own ("…") so a
-// very long name never pushes the sentence off the card. The words stay whole
-// in the page, so a screen reader says the name in full.
+// A rival's name in the headline, a span per word. Since 3 Dec 2026 no word is
+// shortened: the name wraps with the sentence and is never cut (league.css .lg-nw).
 const headParts = (parts) => parts.map((p, i) => (typeof p === "string" ? p : (
   <span key={i}>{p.name.split(" ").map((w, j) => <React.Fragment key={j}>{j > 0 ? " " : null}<span className="lg-nw">{w}</span></React.Fragment>)}</span>
 )));

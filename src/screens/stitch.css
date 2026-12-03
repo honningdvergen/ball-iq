@@ -9,9 +9,9 @@
 .st-top{display:flex;align-items:center;min-height:44px;}
 .st-back{width:44px;height:44px;margin-left:-10px;display:inline-flex;align-items:center;justify-content:center;border:0;background:none;color:var(--t1);-webkit-text-fill-color:var(--t1);cursor:pointer;border-radius:12px;-webkit-tap-highlight-color:transparent;}
 .st-head{display:flex;flex-direction:column;gap:5px;}
-.st-title{margin:0;font-size:26px;line-height:1.15;font-weight:900;letter-spacing:-0.5px;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow-wrap:anywhere;}
+.st-title{margin:0;font-size:24px;line-height:1.15;font-weight:800;letter-spacing:-0.5px;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow-wrap:anywhere;}
 .st-sub{margin:0;font-size:13.5px;line-height:1.45;font-weight:500;color:var(--t2);-webkit-text-fill-color:var(--t2);}
-.st-label{margin:0 0 8px;font-size:13px;font-weight:800;color:var(--t1);-webkit-text-fill-color:var(--t1);}
+.st-label{margin:0 0 8px;font-size:13.5px;font-weight:800;color:var(--t1);-webkit-text-fill-color:var(--t1);}
 .st-quiet{color:var(--t3);-webkit-text-fill-color:var(--t3);font-weight:600;}
 
 .st-input{width:100%;box-sizing:border-box;background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:13px 15px;color:var(--t1);-webkit-text-fill-color:var(--t1);font-size:16px;font-family:inherit;outline:none;}
@@ -24,25 +24,31 @@
 .st-list{border:1px solid var(--border);border-radius:14px;overflow:hidden;background:var(--s1);}
 .st-pick{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:10px 14px;border:0;border-top:1px solid var(--border);background:none;font-family:inherit;text-align:left;cursor:pointer;color:var(--t1);-webkit-text-fill-color:var(--t1);-webkit-tap-highlight-color:transparent;}
 .st-pick:first-child{border-top:0;}
-.st-pick-name{flex:1;min-width:0;font-size:15px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-.st-pick-meta{flex-shrink:0;font-size:12px;font-weight:700;color:var(--t3);-webkit-text-fill-color:var(--t3);font-variant-numeric:tabular-nums;}
+/* Names are never cut: a long one takes two balanced lines (draft.css:207). */
+.st-pick-name{flex:1;min-width:0;font-size:16px;font-weight:800;overflow-wrap:break-word;text-wrap:balance;}
+.st-pick-meta{flex-shrink:0;font-size:13.5px;font-weight:700;color:var(--t3);-webkit-text-fill-color:var(--t3);font-variant-numeric:tabular-nums;}
 .st-pick svg{flex-shrink:0;color:var(--t3);}
-.st-empty{margin:0;padding:14px;font-size:13px;color:var(--t3);-webkit-text-fill-color:var(--t3);}
+.st-empty{margin:0;padding:14px;font-size:13.5px;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 
 /* The career, as the Trail draws it: shown clubs bright, the rest held back. */
 .st-career{display:flex;flex-direction:column;gap:8px;}
 .st-club{position:relative;display:flex;align-items:center;gap:11px;border-radius:12px;padding:10px 13px;border:1px solid var(--border);background:var(--s1);transition:opacity .15s;}
-.st-club.is-hidden{opacity:0.42;border-style:dashed;background:transparent;}
+/* Held back by colour, not by fading the whole row: at opacity .42 the club
+   name was 3.73:1, "hidden" 1.97:1 and "loan" 2.89:1. Now the name and tags
+   are --t3 or brighter (4.5:1 and up) and only the crest, a picture, fades. */
+.st-club.is-hidden{border-style:dashed;background:transparent;}
+.st-club.is-hidden .st-crest{opacity:0.42;}
+.st-club.is-hidden .st-club-name{font-weight:600;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 .st-club-n{width:14px;flex-shrink:0;font-size:11px;font-weight:700;color:var(--t3);-webkit-text-fill-color:var(--t3);font-variant-numeric:tabular-nums;}
-.st-crest{width:28px;height:28px;flex-shrink:0;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:800;}
-.st-club-name{flex:1;min-width:0;font-size:15px;font-weight:700;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.st-crest{width:28px;height:28px;flex-shrink:0;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;}
+.st-club-name{flex:1;min-width:0;font-size:16px;line-height:1.25;font-weight:700;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow-wrap:break-word;text-wrap:balance;}
 .st-club-tag{flex-shrink:0;display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;color:var(--t3);-webkit-text-fill-color:var(--t3);}
-.st-cut{display:flex;align-items:center;gap:8px;margin:2px 0;font-size:11.5px;font-weight:700;color:var(--st);-webkit-text-fill-color:var(--st);}
+.st-cut{display:flex;align-items:center;gap:8px;margin:2px 0;font-size:11px;font-weight:700;color:var(--st);-webkit-text-fill-color:var(--st);}
 .st-cut::before,.st-cut::after{content:"";flex:1;height:1px;background:rgba(var(--st-rgb),0.45);}
 
 /* How many clubs show: a stepper, not a slider (thumb targets at 375px). */
 .st-step{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border:1px solid var(--border);border-radius:14px;background:var(--s1);}
-.st-step-tx{font-size:14px;font-weight:700;color:var(--t1);-webkit-text-fill-color:var(--t1);}
+.st-step-tx{font-size:13.5px;font-weight:700;color:var(--t1);-webkit-text-fill-color:var(--t1);}
 .st-step-tx strong{font-variant-numeric:tabular-nums;}
 .st-step-btns{display:flex;align-items:center;gap:6px;}
 .st-round{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;border:1px solid var(--border2);background:var(--s2);color:var(--t1);-webkit-text-fill-color:var(--t1);cursor:pointer;-webkit-tap-highlight-color:transparent;}
@@ -50,7 +56,7 @@
 
 /* Twelve taunts as chips; the chosen one tinted, never filled. */
 .st-taunts{display:flex;flex-wrap:wrap;gap:7px;}
-.st-taunt{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:8px 13px;border-radius:999px;border:1px solid var(--border);background:transparent;font-family:inherit;font-size:13px;font-weight:700;color:var(--t2);-webkit-text-fill-color:var(--t2);cursor:pointer;text-align:left;-webkit-tap-highlight-color:transparent;}
+.st-taunt{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:8px 13px;border-radius:999px;border:1px solid var(--border);background:transparent;font-family:inherit;font-size:13.5px;font-weight:700;color:var(--t2);-webkit-text-fill-color:var(--t2);cursor:pointer;text-align:left;-webkit-tap-highlight-color:transparent;}
 .st-taunt[aria-checked="true"]{border-color:rgba(var(--st-rgb),0.75);background:rgba(var(--st-rgb),0.12);color:var(--t1);-webkit-text-fill-color:var(--t1);}
 .st-taunt svg{color:var(--st);}
 /* 44-point taps, nothing moves: the chips are 38 and the links 32, so each
@@ -59,21 +65,21 @@
 .st-taunt,.st-link{position:relative;}
 .st-taunt::after,.st-link::after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:100%;height:44px;min-width:44px;}
 
-.st-solid{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;padding:12px 18px;border-radius:999px;border:0;background:var(--accent);color:var(--grn-ink);-webkit-text-fill-color:var(--grn-ink);font-family:inherit;font-size:15.5px;font-weight:800;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
+.st-solid{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;padding:12px 18px;border-radius:999px;border:0;background:var(--accent);color:var(--grn-ink);-webkit-text-fill-color:var(--grn-ink);font-family:inherit;font-size:16px;font-weight:800;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
 .st-solid:disabled{opacity:0.5;cursor:default;}
 .st-solid:active{transform:scale(0.98);}
 .st-actions{display:flex;flex-direction:column;gap:12px;}
 .st-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;}
-.st-link{display:inline-flex;align-items:center;gap:5px;padding:6px 0;min-height:32px;border:0;background:none;font-family:inherit;font-size:13px;font-weight:700;color:var(--t2);-webkit-text-fill-color:var(--t2);text-decoration:underline;text-underline-offset:3px;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
-.st-note{margin:0;text-align:center;font-size:12.5px;font-weight:700;color:var(--grn-soft);-webkit-text-fill-color:var(--grn-soft);}
-.st-err{margin:6px 0 0;font-size:12.5px;font-weight:700;color:var(--red);-webkit-text-fill-color:var(--red);}
+.st-link{display:inline-flex;align-items:center;gap:5px;padding:6px 0;min-height:32px;border:0;background:none;font-family:inherit;font-size:13.5px;font-weight:700;color:var(--t2);-webkit-text-fill-color:var(--t2);text-decoration:underline;text-underline-offset:3px;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
+.st-note{margin:0;text-align:center;font-size:13.5px;font-weight:700;color:var(--grn-soft);-webkit-text-fill-color:var(--grn-soft);}
+.st-err{margin:6px 0 0;font-size:13.5px;font-weight:700;color:var(--red);-webkit-text-fill-color:var(--red);}
 
 /* What the mate will see: the card, in words. */
 .st-card{display:flex;flex-direction:column;gap:8px;padding:16px;border-radius:16px;border:1px solid rgba(var(--st-rgb),0.45);background:linear-gradient(135deg,rgba(var(--st-rgb),0.12),rgba(var(--st-rgb),0.02) 70%);}
-.st-card-line{margin:0;font-size:18px;line-height:1.25;font-weight:900;color:var(--t1);-webkit-text-fill-color:var(--t1);}
-.st-card-taunt{margin:0;font-size:14.5px;font-weight:700;color:var(--st);-webkit-text-fill-color:var(--st);}
-.st-card-meta{margin:0;font-size:12.5px;font-weight:600;color:var(--t2);-webkit-text-fill-color:var(--t2);}
-.st-url{display:block;padding:11px 13px;border-radius:12px;border:1px solid var(--border);background:var(--s1);font-size:13px;font-weight:600;color:var(--t2);-webkit-text-fill-color:var(--t2);overflow-wrap:anywhere;user-select:all;-webkit-user-select:all;}
+.st-card-line{margin:0;font-size:20px;line-height:1.25;font-weight:800;color:var(--t1);-webkit-text-fill-color:var(--t1);}
+.st-card-taunt{margin:0;font-size:13.5px;font-weight:700;color:var(--st);-webkit-text-fill-color:var(--st);}
+.st-card-meta{margin:0;font-size:13.5px;font-weight:600;color:var(--t2);-webkit-text-fill-color:var(--t2);}
+.st-url{display:block;padding:11px 13px;border-radius:12px;border:1px solid var(--border);background:var(--s1);font-size:13.5px;font-weight:600;color:var(--t2);-webkit-text-fill-color:var(--t2);overflow-wrap:anywhere;user-select:all;-webkit-user-select:all;}
 
 /* The receiver's taunt, above the board; and the head-to-head after it. */
 .st-taunt-in{display:flex;align-items:flex-start;gap:10px;margin:2px 0 8px;padding:11px 13px;border-radius:12px;border:1px solid rgba(var(--st-rgb),0.4);background:rgba(var(--st-rgb),0.08);}
@@ -83,5 +89,5 @@
 .st-h2h{display:flex;flex-direction:column;gap:3px;margin-top:14px;padding:12px 14px;border-radius:14px;border:1px solid var(--border);background:var(--s1);text-align:center;}
 .st-h2h.is-win{border-color:rgba(88,204,2,0.45);background:rgba(88,204,2,0.08);}
 .st-h2h.is-loss{border-color:rgba(255,82,82,0.4);background:rgba(255,82,82,0.07);}
-.st-h2h-score{font-size:20px;font-weight:900;color:var(--t1);-webkit-text-fill-color:var(--t1);font-variant-numeric:tabular-nums;}
-.st-h2h-line{font-size:13px;font-weight:600;color:var(--t2);-webkit-text-fill-color:var(--t2);}
+.st-h2h-score{font-size:20px;font-weight:800;color:var(--t1);-webkit-text-fill-color:var(--t1);font-variant-numeric:tabular-nums;}
+.st-h2h-line{font-size:13.5px;font-weight:600;color:var(--t2);-webkit-text-fill-color:var(--t2);}

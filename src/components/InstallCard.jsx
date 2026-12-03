@@ -25,7 +25,7 @@ export function InstallCard() {
       <div className="ds-eyebrow settings-section-title">{t("ic.install")}</div>
       <div className="settings-card install-card">
         <div className="install-card-header">
-          <div className="install-card-icon" aria-hidden="true">⚽</div>
+          <img className="install-card-icon" src="/icon-192.png" alt="" width="40" height="40" />
           <div className="install-card-body">
             <div className="install-card-title">{t("ic.title")}</div>
             <div className="install-card-desc">{t("ic.desc")}</div>

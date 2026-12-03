@@ -8,7 +8,7 @@
 // and never touches the day.
 import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { ChevronDown, Lock, Star } from "lucide-react";
-import GameTitle from "../components/GameTitle.jsx";
+import GameHeader, { GameLine } from "../components/GameHeader.jsx";
 import { getTop10Number, TOP10_ANCHOR_DAY } from "../lib/top10.js";
 import { groupTop10Lists, listStatus, myTop10Club, setMyTop10Club } from "../lib/top10Library.js";
 import { useTop10Data } from "./Top10.jsx";
@@ -18,7 +18,6 @@ import { swatchEdge } from "../lib/colourMath.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { t, useT, getLang, fmtLocale } from "../i18n/index.js";
 import { rich } from "../i18n/rich.jsx";
-import BackArrow from "../components/BackArrow.jsx";
 
 // The words are t() since i18n step 7 (the tl.* keys). The lists themselves
 // (titles, notes) are the game's data, like the question bank's English.
@@ -156,13 +155,14 @@ export default function Top10Library({ onBack, onPlay, clubInfo }) {
 
   return (
     <div ref={rootRef} className="t10 t10lib" style={SKIN}>
-      <div className="t10-head">
-        {onBack && <button className="back-btn" onClick={onBack} aria-label={t("game.back")}><BackArrow /></button>}
-        <div style={{ flex: 1, minWidth: 0 }}>
-          <GameTitle no={0} className="t10-head-title">{t("tl.title")}</GameTitle>
-          <div className="t10-head-sub">{t("tl.sub")}</div>
-        </div>
-      </div>
+      {/* The one header every game draws (components/GameHeader.jsx), as the
+          Top 10 screen a list opens in does: the back tile no longer moves and
+          changes shape between the two (2 Dec 2026). It was .t10-head with an
+          outlined .back-btn. `tall`: the line is a sentence, which wraps at
+          320 and in Spanish rather than ending in "…". */}
+      <GameHeader title={t("tl.title")} onBack={onBack} tall>
+        <GameLine text={t("tl.sub")} />
+      </GameHeader>
 
       {/* The line says "try again": the button is that (found 2 Dec 2026). */}
       {failed && (
@@ -180,7 +180,7 @@ export default function Top10Library({ onBack, onPlay, clubInfo }) {
               The star on a club's row makes it yours; yours then sits here. */}
           <div className="t10lib-h">{t("tl.yourClub")}</div>
           {myLists ? (
-            <div className="t10lib-card is-mine" style={{ "--club": info(mine).color || "var(--t10)" }}>
+            <div className="t10lib-card is-mine">
               <div className="t10lib-card-head"><ClubMark info={info(mine)} /><span>{info(mine).name}</span><em>{plural(myLists.length)}</em>
                 <StarButton on name={info(mine).name} onClick={() => pick(mine)} /></div>
               {myLists.map((l) => <ListRow key={l.id} list={l} onPlay={onPlay} />)}

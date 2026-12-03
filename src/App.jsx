@@ -21,7 +21,7 @@ import { appDayEvent, playDays } from './lib/cohort.js';
 // on the same Daily 7. See tests/unit/quiz.test.js.
 import { seededShuffle, pickAvoidingConflicts, TOPICAL_PACK, RETIRED_TAGS, optionOrder } from './lib/quiz.js';
 import { MYSTERY_ENABLED, loadMysteryResult } from './lib/mysteryPlayer.js';
-import { Timer, Flame, Zap, ScrollText, Brain, Sparkles, Trophy, Share, Home, CalendarDays, User, Globe, Users, KeyRound, Gamepad2, Settings, Bell, Lightbulb, Star, Mail, ArrowUpRight, Check, X, ClipboardList, Route, ListOrdered, UserRoundSearch, CircleX, CircleHelp, Pencil, Moon, BrickWall, Flag, Handshake, Smartphone } from 'lucide-react';
+import { CircleAlert, Timer, Flame, Zap, ScrollText, Brain, Sparkles, Trophy, Share, Home, CalendarDays, User, Globe, Users, KeyRound, Gamepad2, Settings, Bell, Lightbulb, Star, Mail, ArrowUpRight, Check, X, ClipboardList, Route, ListOrdered, UserRoundSearch, CircleX, CircleHelp, Pencil, Moon, BrickWall, Flag, Handshake, Smartphone } from 'lucide-react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 import { mpCreateRoom, mpJoinRoom, mpLeaveRoom, mpLookupRoom, useMpRetryStatus } from './multiplayerRpc.js';
 import { useModalA11y, closeTopModal, anyModalOpen } from './useModalA11y.js';
@@ -1281,7 +1281,7 @@ function HotStreakEngine({ questions, onComplete, onBack, onHowToPlay, rulesOpen
             two emoji that stood here: "looks really bad and not in our design"
             (Alex, 23 Nov 2026). */}
         <div style={{display:'flex',alignItems:'center',gap:6,fontSize:12,fontWeight:600,color:'var(--t2)',fontFamily:"'Inter',sans-serif",letterSpacing:1}}><Flame size={14} strokeWidth={2.25} aria-hidden="true" style={{color:'var(--gold)',flex:'none'}} />{t("hs.header")}</div>
-        <div style={{fontFamily:"var(--font)",fontVariantNumeric:"tabular-nums",fontSize:22,fontWeight:700,color:'var(--accent)'}}>{score} <span style={{fontFamily:"'Inter',sans-serif",fontSize:13,color:'var(--t3)',fontWeight:500}}>{t("hs.pts")}</span></div>
+        <div style={{fontFamily:"var(--font)",fontVariantNumeric:"tabular-nums",fontSize:22,fontWeight:700,color:'var(--accent)'}}>{score} <span style={{fontFamily:"'Inter',sans-serif",fontSize:13,color:'var(--t3)',fontWeight:500}}>{t("hs.pts", { count: score })}</span></div>
       </div>
       <div className="q-card">
         <div className="q-tag">{chipLabel(t, q.cat)}</div>
@@ -1964,6 +1964,9 @@ export function ReviewQuestionCard({ a, index }) {
         <div className="wr-body">
           <div className="wr-q">{q}</div>
           <div className="wr-a">{right}</div>
+          {/* The tick above is hidden from screen readers, so a right answer was not
+              announced as right (2 Dec 2026). Nothing shows. */}
+          {isCorrect && <span className="sr-only">{t('quiz.rightWord')}</span>}
           {said && <div className="wr-user">{t('rs.youSaid', { a: said })}</div>}
           {!isCorrect && !said && timedOut && <div className="wr-user">{t('rw.timedOutLine')}</div>}
         </div>
@@ -2074,7 +2077,7 @@ function ResetPasswordOverlay() {
   return (
     <div style={{position:"fixed",top:0,right:0,bottom:0,left:0,inset:0,zIndex:1200,background:"var(--bg)",display:"flex",alignItems:"center",justifyContent:"center",padding:20}}>
       <div style={{width:"100%",maxWidth:360,textAlign:"center"}}>
-        <div style={{fontSize:40,marginBottom:10}}>{done ? "✅" : "🔒"}</div>
+        <span className={`mark-well${done ? " is-grn" : ""}`} style={{marginBottom:14}} aria-hidden="true">{done ? <Check size={24} strokeWidth={2.2} /> : <KeyRound size={24} strokeWidth={2.2} />}</span>
         <div style={{fontSize:20,fontWeight:900,color:"var(--t1)",marginBottom:6}}>{done ? tl("ap.pwUpdated") : tl("ap.pwSet")}</div>
         {done ? (
           <div style={{fontSize:14,color:"var(--t2)"}}>{tl("ap.pwWelcome")}</div>
@@ -2112,7 +2115,7 @@ export function InstallBanner() {
   if (!showBanner) return null;
   return (
     <div className="install-banner" role="region" aria-label={t("ib.label")}>
-      <span className="install-banner-icon" aria-hidden="true">⚽</span>
+      <img className="install-banner-icon" src="/icon-192.png" alt="" width="32" height="32" />
       <div className="install-banner-body">
         <div className="install-banner-title">{t("ib.title")}</div>
         <div className="install-banner-desc">
@@ -2293,7 +2296,7 @@ const HelpScreen = React.memo(function HelpScreen({ onClose }) {
         <div style={{fontSize: 17, fontWeight: 800, letterSpacing: "-0.3px"}}>{tl("faq.title")}</div>
       </div>
       <div style={{maxWidth: 680, margin: "0 auto", padding: "28px 20px 80px", lineHeight: 1.7}}>
-        <div style={{fontSize: 22, fontWeight: 900, color: "var(--accent)", marginBottom: 8}}>⚽ {APP_NAME}</div>
+        <div className="brand-line"><img src="/icon-192.png" alt="" width="28" height="28" />{APP_NAME}</div>
         <div style={{fontSize: 13, color: "var(--t2)", marginBottom: 28}}>{tl("faq.sub")}</div>
         {/* Phase 6d Issue 3: reuse privacyH2/privacyP from PrivacyScreen so
             Help and Privacy read as visual siblings (same h2 weight/color,
@@ -2368,7 +2371,7 @@ const KnownIssuesScreen = React.memo(function KnownIssuesScreen({ onClose }) {
         <div style={{fontSize: 17, fontWeight: 800, letterSpacing: "-0.3px"}}>{tl("ki.title")}</div>
       </div>
       <div style={{maxWidth: 680, margin: "0 auto", padding: "28px 20px 80px", lineHeight: 1.7}}>
-        <div style={{fontSize: 22, fontWeight: 900, color: "var(--accent)", marginBottom: 8}}>⚽ {tl("ki.title")}</div>
+        <div className="brand-line"><img src="/icon-192.png" alt="" width="28" height="28" />{tl("ki.title")}</div>
         <div style={{fontSize: 13, color: "var(--t2)", marginBottom: 28}}>
           {tl("ki.sub")}
         </div>
@@ -2617,7 +2620,7 @@ class TabErrorBoundary extends React.Component {
           alignItems:"center", justifyContent:"center", padding:"48px 24px",
           textAlign:"center"
         }}>
-          <div style={{fontSize:40, marginBottom:14}}>⚽</div>
+          <div style={{marginBottom:14}}><span className="mark-well" aria-hidden="true"><CircleAlert size={24} strokeWidth={2.2} /></span></div>
           <div style={{fontSize:17, fontWeight:800, color:"var(--t1)", marginBottom:6, letterSpacing:"-0.3px"}}>
             {this.props.onExit ? tl("ap.snagScreen") : tl("ap.snagTab")}
           </div>
@@ -7739,7 +7742,7 @@ function AppInner() {
         {askShareName && (
           <div style={{position:"fixed",top:0,right:0,bottom:0,left:0,inset:0,background:"rgba(0,0,0,0.75)",zIndex:998,display:"flex",alignItems:"flex-end",animation:"fadeIn 0.2s ease"}} onClick={cancelShareName}>
             <div ref={shareNameRef} tabIndex={-1} role="dialog" aria-modal="true" aria-label={t("sn.aria")} style={{width:"100%",maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderRadius:"20px 20px 0 0",padding:"28px 24px calc(40px + env(safe-area-inset-bottom, 34px))",textAlign:"center",animation:"slideUp 0.3s cubic-bezier(0.22,1,0.36,1)"}} onClick={e => e.stopPropagation()}>
-              <div style={{fontSize:44,marginBottom:10}}>⚽</div>
+              <div style={{marginBottom:12}}><span className="mark-well is-grn" aria-hidden="true"><Share size={22} strokeWidth={2.2} /></span></div>
               <div style={{fontSize:20,fontWeight:900,marginBottom:8,color:"var(--t1)"}}>{t("sn.title")}</div>
               <div style={{fontSize:14,color:"var(--t2)",lineHeight:1.6,marginBottom:20}}>
                 {rich(t("sn.body"), { b: <b style={{color:"var(--t1)"}}>{t("sn.quote", { n: dailyScore || 0 })}</b> })}
@@ -7767,7 +7770,7 @@ function AppInner() {
             <div ref={ratePromptRef} tabIndex={-1} role="dialog" aria-modal="true" aria-label={t("rt.aria", { app: APP_NAME })} style={{width:"100%",maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderRadius:"20px 20px 0 0",padding:"28px 24px calc(48px + env(safe-area-inset-bottom, 34px))",textAlign:"center"}} onClick={e => e.stopPropagation()}>
               {rateView === "ask" ? (
                 <>
-                  <div style={{fontSize:48,marginBottom:12}}>⚽</div>
+                  <div style={{marginBottom:12}}><img src="/icon-192.png" alt="" width="56" height="56" style={{borderRadius:14,display:"inline-block"}} /></div>
                   <div style={{fontSize:20,fontWeight:900,marginBottom:8,color:"var(--t1)"}}>{t("rt.enjoying", { app: APP_NAME })}</div>
                   <div style={{fontSize:14,color:"var(--t2)",lineHeight:1.7,marginBottom:24}}>{t("rt.sub")}</div>
                   <button className="btn btn-p" style={{marginBottom:10}} onClick={() => { loopEvent("rate-prompt-loving"); setRateView("store"); }}>{t("rt.loving")}</button>

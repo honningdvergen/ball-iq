@@ -398,9 +398,9 @@ function StadiumBoard({ league, onExit, shareCard }) {
                 onBlur={() => setConfirmReset(false)}
                 aria-label={confirmReset ? t("sg.confirmAria", { league: league.name }) : t("sg.startAria", { league: league.name })}
                 style={{ padding: "9px 12px", borderRadius: 11, marginRight: 8,
-                  background: confirmReset ? "rgba(239,68,68,0.14)" : "transparent",
-                  border: `1px solid ${confirmReset ? "rgba(239,68,68,0.5)" : "var(--border)"}`,
-                  color: confirmReset ? "#ef4444" : "var(--t2)", fontFamily: "inherit",
+                  background: confirmReset ? "rgba(255,71,71,0.14)" : "transparent",
+                  border: `1px solid ${confirmReset ? "rgba(255,71,71,0.5)" : "var(--border)"}`,
+                  color: confirmReset ? "var(--wrong)" : "var(--t2)", fontFamily: "inherit",
                   fontSize: 12.5, fontWeight: 700, cursor: "pointer", whiteSpace: "nowrap" }}>
                 {confirmReset ? t("sg.tapAgain") : t("sg.startOver")}
               </button>
@@ -423,7 +423,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
           </div>
           <div style={{ display: "flex", gap: 8, justifyContent: "center", marginTop: 14, flexWrap: "wrap" }}>
             {!state.gaveUp && (
-              <button className="hit44" onClick={share} style={{ padding: "12px 22px", borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)", background: "var(--accent)", border: "none", color: "#0a1a00", fontFamily: "inherit", fontSize: 14, fontWeight: 800, cursor: "pointer" }}>
+              <button className="hit44" onClick={share} style={{ padding: "12px 22px", borderRadius: 999, background: "var(--accent)", border: "none", color: "var(--grn-ink)", fontFamily: "inherit", fontSize: 14, fontWeight: 800, cursor: "pointer" }}>
                 {t("sg.shareBtn")}
               </button>
             )}
@@ -491,10 +491,17 @@ function StadiumBoard({ league, onExit, shareCard }) {
                   border: col ? "none" : "1px solid var(--border)",
                 }}>{clubAbbr(c.club, CLUB_ABBR)}</span>
               )}
-              <div style={{ flex: "0 0 34%", minWidth: 0, fontSize: 13.5, fontWeight: 700, color: "var(--t2)", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
+              {/* Names wrap to a second line, never end in "..." (round 3, 2 Dec 2026:
+                  "Eintracht Frankfurt", "Tottenham Hotspur Stadium" and "Coventry
+                  Building Society Arena" were cut at 393 and 320). The club column
+                  is at least as wide as its longest word, so "Bournemouth" never
+                  splits inside the word at 320; the ground column gives way. A hint
+                  mask ("Cov····· ········ …") is not a name: it stays on one line. */}
+              <div style={{ flex: "0 0 34%", minWidth: "min-content", fontSize: 13.5, lineHeight: 1.25, fontWeight: 700, color: "var(--t2)" }}>
                 {named ? c.club : "•••"}
               </div>
-              <div style={{ flex: 1, minWidth: 0, fontSize: 14, fontWeight: 800, color: isSolved ? "var(--text)" : "var(--t2)", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", letterSpacing: isSolved ? 0 : "1px" }}>
+              <div style={{ flex: 1, minWidth: 0, fontSize: 14, lineHeight: 1.25, fontWeight: 800, color: isSolved ? "var(--text)" : "var(--t2)", letterSpacing: isSolved ? 0 : "1px",
+                ...(isSolved ? { overflowWrap: "break-word" } : { overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }) }}>
                 {isSolved ? c.stadium : (letters > 0 ? mask(c.stadium, letters) : "")}
               </div>
               {!isSolved && showClubs && (

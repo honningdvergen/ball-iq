@@ -1,15 +1,27 @@
 // Club quiz picker — extracted from App.jsx on 2026-09-06 (review E16, brick 10).
 // The club maps stay in App (they are the bank wiring) and come along the seam.
+//
+// Drawn with the Quiz screen's phone-list kit since 2 Dec 2026 (quiz.css,
+// .qz-screen.is-list): it is one tap from that screen's "All N clubs" row and
+// was still the older look (an outlined back button, a club-colour gradient on
+// every row with a glowing badge, text arrows). A club's colour is now only its
+// round badge, as on the Quiz screen (DESIGN.md: it never colours a button).
 import { findClubs } from "../lib/clubSearch.js";
 import { prefetchQuestions } from "../questions-loader.js";
-import React from "react";
-import { clubHexToRgba, clubInitials, clubReadableText } from "../App.jsx";
+import React, { useRef } from "react";
+import BackArrow from "../components/BackArrow.jsx";
+import { ChevronDown, ChevronRight, ChevronUp, Search, X } from "lucide-react";
 import { haptic } from "../lib/feedback.js";
-import { swatchEdge } from "../lib/colourMath.js";
-import { CLUB_ABBR, CLUB_LEAGUES, CLUB_LEAGUE_SECTIONS, CLUB_ORDER, CLUB_PACKS } from "../data/clubPacks.js";
+import { abbrDisc, abbrInk, swatchEdge } from "../lib/colourMath.js";
+import { CLUB_ABBR, CLUB_LEAGUES, CLUB_LEAGUE_SECTIONS, CLUB_ORDER, CLUB_PACKS, discLetters } from "../data/clubPacks.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { useT } from "../i18n/index.js";
-import BackArrow from "../components/BackArrow.jsx";
+import "./quiz.css";
+
+// The club's round badge, painted as the Quiz screen paints it (lib/colourMath.js).
+const discStyle = (c) => ({ background: abbrDisc(c), color: abbrInk(c), boxShadow: swatchEdge(c) || undefined });
+// Too wide for the badge at its usual size (quiz.css, is-tight).
+const tightDisc = (letters) => letters.length > 3 || /[WM]/.test(letters);
 
 // The words are t() since i18n step 7 (the cq.* keys). A section's heading is
 // cq.sec.<key> (CLUB_LEAGUE_SECTIONS: countries); club names stay as they are.
@@ -27,6 +39,7 @@ export function ClubQuizScreen({ onStart, onBack }) {
   // each collapsed to 2 — finding one club meant scrolling AND expanding. A query
   // bypasses the grouping entirely and shows a flat ranked list.
   const [clubQuery, setClubQuery] = React.useState("");
+  const inputRef = useRef(null);
   const toggleLeague = React.useCallback((key) => {
     setOpenLeagues((prev) => {
       const next = new Set(prev);
@@ -49,85 +62,60 @@ export function ClubQuizScreen({ onStart, onBack }) {
     prefetchQuestions();
   }, []);
   // Sprint #68 JJ4: ESC + focus-trap on the upsell modal.
+  // One club: its badge, its name (a long one wraps: .qz-chip, quiz.css), the way in.
+  const clubRow = (key, pack) => (
+    <button key={key} type="button" className="qz-row qz-chip" onClick={() => { haptic("select"); onStart(key); }}>
+      <span className={`qz-disc${tightDisc(discLetters(key)) ? " is-tight" : ""}`} style={discStyle(pack.color)} aria-hidden="true">{discLetters(key)}</span>
+      <span className="qz-name">{pack.name}</span>
+      <ChevronRight className="qz-go" size={18} strokeWidth={2.2} aria-hidden="true" />
+    </button>
+  );
+  const q = clubQuery.trim().toLowerCase();
+  // The Quiz picker's own rule (lib/clubSearch.js): the name, the short
+  // code or a nickname, so "BVB", "spurs" and "manchester" all land.
+  const matches = findClubs(CLUB_PACKS, CLUB_ABBR, clubQuery, Infinity).map((key) => ({ key, pack: CLUB_PACKS[key] }));
   return (
-    <div className="screen">
-      <div className="page-hdr">
+    <div className="screen qz-screen is-list cq-screen">
+      <header className="qz-top">
         <button className="back-btn" onClick={onBack} aria-label={t("game.goBack")}><BackArrow /></button>
-        <div className="page-title">{t("cq.title")}</div>
+        <div className="qz-id">
+          <h1 className="qz-title">{t("cq.title")}</h1>
+        </div>
+      </header>
+      {/* A sentence, not the Quiz screen's one-line hint: under the title row. */}
+      <p className="cq-intro">{t("cq.sub")}</p>
+      {/* The search is a row of its own card, the Quiz screen's; its matches
+          follow in the same card. */}
+      <div className="gp-list qz-card cq-find">
+        <div className="qz-row qz-find">
+          <span className="qz-lead is-quiet" aria-hidden="true"><Search size={20} strokeWidth={2.2} /></span>
+          <input
+            ref={inputRef}
+            type="search"
+            className="qz-in"
+            value={clubQuery}
+            onChange={(e) => setClubQuery(e.target.value)}
+            onKeyDown={(e) => { if (e.key === "Escape") setClubQuery(""); }}
+            placeholder={t("cq.searchPh", { n: Object.keys(CLUB_PACKS).length })}
+            aria-label={t("tp.searchClubs")}
+            // ⚠️ 16px is a HARD FLOOR (.qz-in): below it iOS auto-zooms on focus
+            // and WKWebView never restores the scale (fixed three times, 2026-07-30).
+            autoCapitalize="none"
+            autoCorrect="off"
+            autoComplete="off"
+            spellCheck={false}
+            enterKeyHint="search"
+          />
+          {clubQuery && (
+            <button type="button" className="qz-clear" aria-label={t("tp.clear")} onClick={() => { setClubQuery(""); inputRef.current?.focus(); }}><X size={18} strokeWidth={2.2} aria-hidden="true" /></button>
+          )}
+        </div>
+        {q && matches.length === 0 && <p className="qz-row qz-none" role="status">{t("cq.none", { q: clubQuery })}</p>}
+        {q && matches.map(({ key, pack }) => clubRow(key, pack))}
       </div>
-      <p style={{fontSize:13,color:"var(--t2)",lineHeight:1.7,marginBottom:20}}>
-        {t("cq.sub")}
-      </p>
-      {(() => {
-        const q = clubQuery.trim().toLowerCase();
-        // The Quiz picker's own rule (lib/clubSearch.js): the name, the short
-        // code or a nickname, so "BVB", "spurs" and "manchester" all land.
-        const matches = findClubs(CLUB_PACKS, CLUB_ABBR, clubQuery, Infinity).map((key) => ({ key, pack: CLUB_PACKS[key] }));
-        return (
-          <>
-            <div style={{ position: "relative", marginBottom: 16 }}>
-              <input
-                type="text"
-                value={clubQuery}
-                onChange={(e) => setClubQuery(e.target.value)}
-                placeholder={t("cq.searchPh", { n: Object.keys(CLUB_PACKS).length })}
-                aria-label={t("tp.searchClubs")}
-                autoCapitalize="none"
-                autoCorrect="off"
-                spellCheck={false}
-                enterKeyHint="search"
-                style={{
-                  width: "100%", boxSizing: "border-box", padding: "13px 38px 13px 14px",
-                  borderRadius: 12, background: "var(--s1)", border: "1px solid var(--border)",
-                  color: "var(--t1)",
-                  // ⚠️ 16px is a HARD FLOOR — below it iOS auto-zooms on focus and
-                  // WKWebView never restores the scale, leaving the whole app zoomed.
-                  // Three inputs had to be fixed for exactly this on 2026-07-30.
-                  fontSize: 16, fontFamily: "inherit", outline: "none",
-                }}
-              />
-              {clubQuery && (
-                <button type="button" className="hit44" onClick={() => setClubQuery("")} aria-label={t("tp.clear")}
-                  style={{ position: "absolute", right: 6, top: "50%", transform: "translateY(-50%)",
-                           width: 30, height: 30, borderRadius: 9, background: "transparent",
-                           border: "none", color: "var(--t2)", fontSize: 15, cursor: "pointer",
-                           fontFamily: "inherit" }}>✕</button>
-              )}
-            </div>
-            {q && (
-              <div style={{ marginBottom: 18 }}>
-                {matches.length === 0 ? (
-                  <div style={{ fontSize: 13.5, color: "var(--t2)", padding: "6px 2px" }}>
-                    {t("cq.none", { q: clubQuery })}
-                  </div>
-                ) : (
-                  <div className="mode-list">
-                    {matches.map(({ key, pack }) => {
-                      const lightClub = clubReadableText(pack.color) === "#0B0C10";
-                      const a1 = lightClub ? 0.20 : 0.32, a2 = lightClub ? 0.05 : 0.06;
-                      return (
-                        <button key={key} type="button" className="mode-item" onClick={() => { haptic("select"); onStart(key); }}
-                          style={{ background: `linear-gradient(90deg, ${clubHexToRgba(pack.color, a1)} 0%, ${clubHexToRgba(pack.color, a2)} 100%)`, borderColor: clubHexToRgba(pack.color, lightClub ? 0.5 : 0.4) }}>
-                          <div className="mi-icon" style={{ background: pack.color, borderRadius: 11, width: 44, height: 44, display: "flex", alignItems: "center", justifyContent: "center", padding: 0, flexShrink: 0, boxShadow: [swatchEdge(pack.color), `0 2px 8px ${clubHexToRgba(pack.color, 0.45)}`].filter(Boolean).join(", ") }}>
-                            <span style={{ fontWeight: 900, fontSize: 13, letterSpacing: 0.3, color: clubReadableText(pack.color) }}>{CLUB_ABBR[key] || clubInitials(pack.name)}</span>
-                          </div>
-                          <div className="mi-body">
-                            <div className="mi-name">{pack.name}</div>
-                          </div>
-                          <div className="mi-arrow">→</div>
-                        </button>
-                      );
-                    })}
-                  </div>
-                )}
-              </div>
-            )}
-          </>
-        );
-      })()}
       {/* League sections hide entirely while searching — two competing lists on
           one screen is worse than either alone. */}
-      {!clubQuery.trim() && CLUB_LEAGUE_SECTIONS.map((section) => {
+      {!q && CLUB_LEAGUE_SECTIONS.map((section) => {
         // ⚠️ Sorted by CLUB_ORDER, not by CLUB_PACKS insertion order. Only the
         // first two show before "Show all", so insertion order meant the most
         // RECENTLY ADDED clubs fronted every section — which is how ten new
@@ -140,52 +128,35 @@ export function ClubQuizScreen({ onStart, onBack }) {
         const shown = isOpen ? clubs : clubs.slice(0, CLUB_PREVIEW);
         const hidden = clubs.length - shown.length;
         return (
-          <div key={section.key} style={{ marginBottom: 16 }}>
-            <div style={{ fontSize: 12, fontWeight: 800, letterSpacing: "0.08em", textTransform: "uppercase", color: "var(--t2)", margin: "0 0 8px 2px", display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 10 }}>
+          <section key={section.key} aria-labelledby={`cq-h-${section.key}`}>
+            <h2 className="home-section-title cq-sec" id={`cq-h-${section.key}`}>
               <span>{t(`cq.sec.${section.key}`)}</span>
-              <span style={{ letterSpacing: 0, textTransform: "none", fontWeight: 600, color: "var(--t3)" }}>{clubs.length}</span>
+              <span className="cq-count">{clubs.length}</span>
+            </h2>
+            <div className="gp-list qz-card">
+              {shown.map(([key, pack]) => clubRow(key, pack))}
+              {/* Show all / Show fewer: the card's last row, 50 tall. */}
+              {(hidden > 0 || isOpen) && (
+                <button type="button" className="qz-row cq-more" aria-expanded={isOpen}
+                  onClick={() => { haptic("select"); toggleLeague(section.key); }}>
+                  <span className="qz-name">{isOpen ? t("cq.fewer") : t("cq.all", { n: clubs.length })}</span>
+                  {isOpen
+                    ? <ChevronUp className="qz-go" size={18} strokeWidth={2.2} aria-hidden="true" />
+                    : <ChevronDown className="qz-go" size={18} strokeWidth={2.2} aria-hidden="true" />}
+                </button>
+              )}
             </div>
-            <div className="mode-list">
-              {shown.map(([key, pack]) => {
-                const lightClub = clubReadableText(pack.color) === "#0B0C10";
-                const a1 = lightClub ? 0.20 : 0.32, a2 = lightClub ? 0.05 : 0.06;
-                return (
-                  <button key={key} type="button" className="mode-item" onClick={() => { haptic("select"); onStart(key); }}
-                    style={{ background: `linear-gradient(90deg, ${clubHexToRgba(pack.color, a1)} 0%, ${clubHexToRgba(pack.color, a2)} 100%)`, borderColor: clubHexToRgba(pack.color, lightClub ? 0.5 : 0.4) }}>
-                    <div className="mi-icon" style={{ background: pack.color, borderRadius: 11, width: 44, height: 44, display: "flex", alignItems: "center", justifyContent: "center", padding: 0, flexShrink: 0, boxShadow: [swatchEdge(pack.color), `0 2px 8px ${clubHexToRgba(pack.color, 0.45)}`].filter(Boolean).join(", ") }}>
-                      <span style={{ fontWeight: 900, fontSize: 13, letterSpacing: 0.3, color: clubReadableText(pack.color) }}>{CLUB_ABBR[key] || clubInitials(pack.name)}</span>
-                    </div>
-                    <div className="mi-body">
-                      <div className="mi-name">{pack.name}</div>
-                    </div>
-                    <div className="mi-arrow">→</div>
-                  </button>
-                );
-              })}
-            </div>
-            {(hidden > 0 || isOpen) && (
-              // .hit44: Show all / Show fewer drew 35 tall, the ✕ above 30 by 30;
-              // each now answers a 44-point touch without moving a pixel.
-              <button
-                type="button"
-                className="hit44"
-                onClick={() => { haptic("select"); toggleLeague(section.key); }}
-                style={{ marginTop: 7, width: "100%", background: "transparent", border: "1px solid var(--border)", borderRadius: 11, padding: "9px 12px", color: "var(--t2)", fontSize: 12.5, fontWeight: 700, fontFamily: "inherit", cursor: "pointer" }}
-                aria-expanded={isOpen}
-              >
-                {isOpen ? t("cq.fewer") : t("cq.all", { n: clubs.length })}
-              </button>
-            )}
-          </div>
+          </section>
         );
       })}
       {/* The card that used to sit here promised "Galatasaray, Benfica, Napoli,
           Fenerbahçe and more are on the way" — all four have been in the list
           directly above it since Wave A. It was telling users that clubs they
-          could already play were missing. Replaced with something true. */}
-      <div style={{marginTop:16,background:"linear-gradient(135deg,rgba(251,191,36,0.08),rgba(251,191,36,0.03))",border:"1px solid rgba(251,191,36,0.2)",borderRadius:16,padding:"18px 20px",textAlign:"center"}}>
-        <div style={{fontSize:15,fontWeight:800,color:"var(--t1)",marginBottom:4}}>{t("cq.missing")}</div>
-        <div style={{fontSize:13,color:"var(--t2)",lineHeight:1.6}}>{t("cq.missingSub")}</div>
+          could already play were missing. Replaced with something true. Now a
+          plain card of the kit (it was an amber gradient off the tokens). */}
+      <div className="gp-list qz-card cq-missing">
+        <p className="cq-missing-h">{t("cq.missing")}</p>
+        <p className="cq-missing-p">{t("cq.missingSub")}</p>
       </div>
     </div>
   );

@@ -3,6 +3,7 @@ import { supabase } from "../supabase.js";
 import { isProfaneUsername } from "../lib/profanity.js";
 import { useModalA11y } from "../useModalA11y.js";
 import { t as tl, useT } from "../i18n/index.js";
+import { UserRound } from "lucide-react";
 
 // 1.0.2 Feature E: one-time "pick your username" step shown right after a NEW
 // Apple/Google sign-up. Email sign-ups already choose a username at the Login
@@ -155,7 +156,7 @@ export function UsernameSetupModal({ user, authProfile, onSaved, onEvent }) {
       <div className="onboard-viewport">
         <div className="onboard-step" style={{ width: "100%" }}>
           <div className="onboard-step-top">
-            <div className="onboard-icon" aria-hidden="true">⚽️</div>
+            <span className="mark-well onboard-icon" aria-hidden="true"><UserRound size={24} strokeWidth={2.2} /></span>
             <div className="onboard-title">{tl("us.title")}</div>
             <div className="onboard-body">
               {tl("us.body")}
