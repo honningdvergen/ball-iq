@@ -517,6 +517,11 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // border-top:1px solid" becomes 36px (six per card); the footer's "position:relative;
 // margin-top:20px" before class="sp-share" becomes 16px. Nothing else. The old golden rewritten
 // by this rule equals the new render byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (round 8: a mate's page without the stray green; Alex said yes).
+// The six "friend: ..." entries, and only them. The rule, exact: each
+// <div class="st-val" style="color:var(--accent)"> becomes <div class="st-val" style="color:var(--t1)">
+// (three per entry: Correct, Accuracy and Best IQ). The Hot Streak value stays gold. The old golden
+// rewritten by this rule equals the new render byte for byte. (The journey's gold is app.css only.)
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

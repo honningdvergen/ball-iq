@@ -1125,13 +1125,13 @@ function FriendProfileScreenImpl({ friendId, onBack, onChallenge, onToast }) {
       return (
         <div className="stat-grid" style={{marginBottom:16}}>
           <div className="stat-tile"><div className="st-val">{gamesPlayed}</div><div className="ds-eyebrow st-key">{t("pf.games")}</div></div>
-          <div className="stat-tile"><div className="st-val" style={{color:"var(--accent)"}}>{fCorrect}</div><div className="ds-eyebrow st-key">{t("rs.correct")}</div></div>
+          <div className="stat-tile"><div className="st-val" style={{color:"var(--t1)"}}>{fCorrect}</div><div className="ds-eyebrow st-key">{t("rs.correct")}</div></div>
           <div className="stat-tile"><div className="st-val" style={{color:"var(--t1)"}}>{Math.min(10, friendStats.bestScore||0)}<span style={{fontSize:12,color:"var(--t3)"}}>/10</span></div><div className="ds-eyebrow st-key">{t("pf.bestScore")}</div></div>
           <div className="stat-tile"><div className="st-val" style={{color:"var(--t1)"}}>{friendStats.bestStreak||0}</div><div className="ds-eyebrow st-key">{t("pf.bestStreak")}</div></div>
-          <div className="stat-tile"><div className="st-val" style={{color:"var(--accent)"}}>{
+          <div className="stat-tile"><div className="st-val" style={{color:"var(--t1)"}}>{
             accuracyLabel(fCard, { totalCorrect, totalAnswered })
           }</div><div className="ds-eyebrow st-key">{t("home.rail.accuracy")}</div></div>
-          {friendStats.bestIQ > 0 && <div className="stat-tile"><div className="st-val" style={{color:"var(--accent)"}}>{friendStats.bestIQ}</div><div className="ds-eyebrow st-key">{t("pf.bestIq")}</div></div>}
+          {friendStats.bestIQ > 0 && <div className="stat-tile"><div className="st-val" style={{color:"var(--t1)"}}>{friendStats.bestIQ}</div><div className="ds-eyebrow st-key">{t("pf.bestIq")}</div></div>}
           {friendStats.bestHotStreak > 0 && <div className="stat-tile"><div className="st-val" style={{color:"var(--gold)"}}>{friendStats.bestHotStreak}</div><div className="ds-eyebrow st-key">{t("home.mode.hotstreak")}</div></div>}
           {friendStats.bestTrueFalse > 0 && <div className="stat-tile"><div className="st-val" style={{color:"var(--t1)"}}>{friendStats.bestTrueFalse}<span style={{fontSize:12,color:"var(--t3)"}}>/20</span></div><div className="ds-eyebrow st-key">{t("pf.tfBest")}</div></div>}
         </div>
