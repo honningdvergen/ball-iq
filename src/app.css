@@ -2414,8 +2414,9 @@ body.biq-web .state-area.is-screen{position:relative;top:auto;right:auto;bottom:
 .state-slow{width:100%;display:flex;flex-direction:column;align-items:center;text-align:center;}
 /* THE NOTICE PILL (same pass): the offline line, "Back online" and a failed question load are
    one dark pill with a drawn icon, 10 above the tab bar where there is one, 24 above the safe
-   area where there is not. Its words wrap "pretty": balance left a dead gap at the right. */
-.notice-pill{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:1300;display:flex;align-items:center;gap:10px;width:max-content;max-width:calc(100% - 32px);min-height:44px;padding:10px 16px 10px 12px;border-radius:22px;background:var(--s2);border:1px solid var(--border2);box-shadow:0 10px 30px rgba(0,0,0,0.5);font:600 13.5px/18px var(--font);color:var(--tx2);text-align:left;text-wrap:pretty;animation:fadeIn 0.18s ease;}
+   area where there is not. Its words wrap greedily, as in the drawing Alex approved (no text-wrap:
+   balance left a dead gap at the right, and pretty broke the lines differently from the drawing). */
+.notice-pill{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:1300;display:flex;align-items:center;gap:10px;width:max-content;max-width:calc(100% - 32px);min-height:44px;padding:10px 16px 10px 12px;border-radius:22px;background:var(--s2);border:1px solid var(--border2);box-shadow:0 10px 30px rgba(0,0,0,0.5);font:600 13.5px/18px var(--font);color:var(--tx2);text-align:left;animation:fadeIn 0.18s ease;}
 .notice-pill > svg{flex:none;}
 .notice-pill.is-offline > svg{color:#FFB37A;}
 .notice-pill.is-online > svg{color:var(--grn-soft);}
