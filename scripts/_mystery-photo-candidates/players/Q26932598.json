@@ -2985,5 +2985,20 @@
   },
   "added": 0,
   "at": "2026-12-03T10:26:04.131Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"achraf hakimi\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 179,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "outside his category: his whole name not in its file name or title": 19,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:57:37.098Z"
  }
 }

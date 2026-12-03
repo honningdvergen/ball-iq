@@ -2380,5 +2380,23 @@
   },
   "added": 0,
   "at": "2026-12-03T10:25:47.696Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"olivier giroud\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 74,
+   "a scene, by its name": 2,
+   "art, by its name": 1,
+   "file name: another player's last name": 6,
+   "outside his category: his whole name not in its file name or title": 102,
+   "under 400 px, or very wide": 13
+  },
+  "added": 0,
+  "at": "2026-12-03T10:56:59.318Z"
  }
 }
