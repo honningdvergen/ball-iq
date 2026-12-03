@@ -2432,6 +2432,11 @@ html.is-android .notice-pill.over-tabs,html.is-android .toast.over-tabs,html.is-
 /* A screen with its own bottom bar and no tab bar (Footle's keyboard; lib/bottomBar.js keeps
    --biq-bar-h): every toast and notice pill stands 10 above that bar, not 24 above the safe area. */
 html.biq-bar .toast:not(.over-tabs),html.biq-bar .streak-toast:not(.over-tabs),html.biq-bar .notice-pill:not(.over-tabs){bottom:calc(var(--biq-bar-h, 0px) + 10px);}
+/* Where the space under the bar holds 44 + 8 + 8 (html.biq-bar-below), they are centred in it
+   instead, clear of the board's rows. Offline, the pills keep the above-the-bar spot, where the
+   lift over the offline pill has room. The gold toast fades in there: its pop animates transform. */
+html.biq-bar.biq-bar-below:not(.biq-offline) .toast:not(.over-tabs),html.biq-bar.biq-bar-below:not(.biq-offline) .streak-toast:not(.over-tabs),html.biq-bar.biq-bar-below:not(.biq-offline) .notice-pill:not(.over-tabs){bottom:var(--biq-below-mid, 24px);transform:translateX(-50%) translateY(50%);}
+html.biq-bar.biq-bar-below:not(.biq-offline) .streak-toast:not(.over-tabs){animation:fadeIn 0.18s ease;}
 /* With the offline pill up, a failed load's pill (and any toast) stands on top of it rather than over it. */
 html.biq-offline .toast,html.biq-offline body.biq-web .toast,html.biq-offline .streak-toast,html.biq-offline .notice-pill.is-fail{transform:translateX(-50%) translateY(calc(-1 * (var(--biq-notice-h, 44px) + 10px)));}
 /* The streak toast's pop animates transform, which would draw it below the pill and then jump up: it fades in there. */
