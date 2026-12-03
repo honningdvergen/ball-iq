@@ -1,0 +1,778 @@
+{
+ "id": "Q36184031",
+ "name": "Gregor Kobel",
+ "era": "playing now",
+ "rank": 2503,
+ "category": "Gregor Kobel",
+ "categoriesOnRecord": [
+  "Gregor Kobel"
+ ],
+ "p18": [
+  "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–090.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 8,
+  "his whole name is not in its name or description": 1,
+  "its text names another player": 2,
+  "also in another person's category": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gregor Kobel"
+   ],
+   "files": 32,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "doubts": [
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1590 by Stepro.jpg",
+   "its text names another player",
+   "\"christopher nkunku\""
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1593 by Stepro.jpg",
+   "its text names another player",
+   "\"christopher nkunku\""
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1683 by Stepro.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Yussuf Poulsen\")"
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1689 by Stepro.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Yussuf Poulsen\")"
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1690 by Stepro.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Yussuf Poulsen\")"
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1691 by Stepro.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Yussuf Poulsen\")"
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1692 by Stepro.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Yussuf Poulsen\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "GregorKobel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GregorKobel.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/GregorKobel.jpg/500px-GregorKobel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 744,
+    "original": false
+   },
+   "original": {
+    "w": 1328,
+    "h": 1977,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/GregorKobel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-09-02 19:58:57",
+   "object": "GregorKobel",
+   "desc": "Der Fussballprofi Gregor Kobel im Trikot vom VfB Stuttgart beim Heimspiel gegen den VfL Bochum am 02.09.2019.",
+   "cats": [
+    "Gregor Kobel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregor Kobel"
+    ]
+   ],
+   "photoKey": "gregorkobel",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregor Kobel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1328 x 1977: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Gregor Kobel in October 2026, match against Sabah 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gregor_Kobel_in_October_2026,_match_against_Sabah_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_01.jpg/500px-Gregor_Kobel_in_October_2026%2C_match_against_Sabah_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 850,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 3060,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Aykhan Zayedzadeh",
+   "date": "2026-10-20 22:49:30",
+   "object": "Gregor Kobel in October 2026, match against Sabah 01",
+   "desc": "Gregor Kobel in October 2026, match against Sabah",
+   "cats": [
+    "Gregor Kobel",
+    "Sabah FK v Borussia Dortmund, 20 October 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregor Kobel"
+    ]
+   ],
+   "photoKey": "gregorkobelinoctober2026matchagainstsabah01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregor Kobel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1800 x 3060: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Gregor Kobel in October 2026, match against Sabah 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gregor_Kobel_in_October_2026,_match_against_Sabah_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_02.jpg/500px-Gregor_Kobel_in_October_2026%2C_match_against_Sabah_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 662,
+    "original": false
+   },
+   "original": {
+    "w": 1428,
+    "h": 1891,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Aykhan Zayedzadeh",
+   "date": "2026-10-20 22:49:31",
+   "object": "Gregor Kobel in October 2026, match against Sabah 02",
+   "desc": "Gregor Kobel in October 2026, match against Sabah",
+   "cats": [
+    "Gregor Kobel",
+    "Sabah FK v Borussia Dortmund, 20 October 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregor Kobel"
+    ]
+   ],
+   "photoKey": "gregorkobelinoctober2026matchagainstsabah02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregor Kobel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1428 x 1891: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1500 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-11-06_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Borussia_Dortmund_1DX_1500_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1500_by_Stepro.jpg/500px-2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1500_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2738,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1500_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1500 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Gregor Kobel (BVB, 1, Torwart, goalkeeper)",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Gregor Kobel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregor Kobel"
+    ]
+   ],
+   "photoKey": "20211106fussballmanner1bundesligarbleipzigborussiadortmund1dx1500bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregor Kobel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2738 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1547 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-11-06_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Borussia_Dortmund_1DX_1547_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1547_by_Stepro.jpg/500px-2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1547_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1547_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1547 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Gregor Kobel (BVB, 1, Torwart, goalkeeper) rettet",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Gregor Kobel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregor Kobel"
+    ]
+   ],
+   "photoKey": "20211106fussballmanner1bundesligarbleipzigborussiadortmund1dx1547bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregor Kobel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Gregor Kobel in October 2026, match against Sabah 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gregor_Kobel_in_October_2026,_match_against_Sabah_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_03.jpg/500px-Gregor_Kobel_in_October_2026%2C_match_against_Sabah_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 681,
+    "original": false
+   },
+   "original": {
+    "w": 1269,
+    "h": 1729,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Aykhan Zayedzadeh",
+   "date": "2026-10-20 22:49:35",
+   "object": "Gregor Kobel in October 2026, match against Sabah 03",
+   "desc": "Gregor Kobel in October 2026, match against Sabah",
+   "cats": [
+    "Gregor Kobel",
+    "Sabah FK v Borussia Dortmund, 20 October 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregor Kobel"
+    ]
+   ],
+   "photoKey": "gregorkobelinoctober2026matchagainstsabah03",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregor Kobel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1269 x 1729: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1548 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-11-06_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Borussia_Dortmund_1DX_1548_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1548_by_Stepro.jpg/500px-2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1548_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1548_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1548 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Gregor Kobel (BVB, 1, Torwart, goalkeeper) rettet",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Gregor Kobel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregor Kobel"
+    ]
+   ],
+   "photoKey": "20211106fussballmanner1bundesligarbleipzigborussiadortmund1dx1548bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregor Kobel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Gregor Kobel in October 2026, match against Sabah 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gregor_Kobel_in_October_2026,_match_against_Sabah_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_04.jpg/500px-Gregor_Kobel_in_October_2026%2C_match_against_Sabah_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 647,
+    "original": false
+   },
+   "original": {
+    "w": 1330,
+    "h": 1722,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Aykhan Zayedzadeh",
+   "date": "2026-10-20 22:49:36",
+   "object": "Gregor Kobel in October 2026, match against Sabah 04",
+   "desc": "Gregor Kobel in October 2026, match against Sabah",
+   "cats": [
+    "Gregor Kobel",
+    "Sabah FK v Borussia Dortmund, 20 October 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregor Kobel"
+    ]
+   ],
+   "photoKey": "gregorkobelinoctober2026matchagainstsabah04",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregor Kobel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1330 x 1722: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1553 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-11-06_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Borussia_Dortmund_1DX_1553_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1553_by_Stepro.jpg/500px-2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1553_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1553_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1553 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Gregor Kobel (BVB, 1, Torwart, goalkeeper) rettet",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Gregor Kobel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregor Kobel"
+    ]
+   ],
+   "photoKey": "20211106fussballmanner1bundesligarbleipzigborussiadortmund1dx1553bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregor Kobel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Gregor Kobel in October 2026, match against Sabah 05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gregor_Kobel_in_October_2026,_match_against_Sabah_05.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_05.jpg/500px-Gregor_Kobel_in_October_2026%2C_match_against_Sabah_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 628,
+    "original": false
+   },
+   "original": {
+    "w": 1278,
+    "h": 1604,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Aykhan Zayedzadeh",
+   "date": "2026-10-20 22:49:38",
+   "object": "Gregor Kobel in October 2026, match against Sabah 05",
+   "desc": "Gregor Kobel in October 2026, match against Sabah",
+   "cats": [
+    "Gregor Kobel",
+    "Sabah FK v Borussia Dortmund, 20 October 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregor Kobel"
+    ]
+   ],
+   "photoKey": "gregorkobelinoctober2026matchagainstsabah05",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregor Kobel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1278 x 1604: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1554 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-11-06_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Borussia_Dortmund_1DX_1554_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1554_by_Stepro.jpg/500px-2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1554_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1554_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1554 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Gregor Kobel (BVB, 1, Torwart, goalkeeper) rettet",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Gregor Kobel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregor Kobel"
+    ]
+   ],
+   "photoKey": "20211106fussballmanner1bundesligarbleipzigborussiadortmund1dx1554bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregor Kobel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Gregor Kobel in October 2026, match against Sabah 06.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gregor_Kobel_in_October_2026,_match_against_Sabah_06.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_06.jpg/500px-Gregor_Kobel_in_October_2026%2C_match_against_Sabah_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 581,
+    "original": false
+   },
+   "original": {
+    "w": 1429,
+    "h": 1661,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Aykhan Zayedzadeh",
+   "date": "2026-10-20 22:49:41",
+   "object": "Gregor Kobel in October 2026, match against Sabah 06",
+   "desc": "Gregor Kobel in October 2026, match against Sabah",
+   "cats": [
+    "Gregor Kobel",
+    "Sabah FK v Borussia Dortmund, 20 October 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregor Kobel"
+    ]
+   ],
+   "photoKey": "gregorkobelinoctober2026matchagainstsabah06",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregor Kobel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1429 x 1661: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1555 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-11-06_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Borussia_Dortmund_1DX_1555_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1555_by_Stepro.jpg/500px-2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1555_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1555_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1555 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Gregor Kobel (BVB, 1, Torwart, goalkeeper) rettet",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Gregor Kobel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregor Kobel"
+    ]
+   ],
+   "photoKey": "20211106fussballmanner1bundesligarbleipzigborussiadortmund1dx1555bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregor Kobel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Gregor Kobel in October 2026, match against Sabah 09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gregor_Kobel_in_October_2026,_match_against_Sabah_09.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_09.jpg/500px-Gregor_Kobel_in_October_2026%2C_match_against_Sabah_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 1124,
+    "h": 1998,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Aykhan Zayedzadeh",
+   "date": "2026-10-20 22:52:53",
+   "object": "Gregor Kobel in October 2026, match against Sabah 09",
+   "desc": "Gregor Kobel in October 2026, match against Sabah",
+   "cats": [
+    "Gregor Kobel",
+    "Sabah FK v Borussia Dortmund, 20 October 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregor Kobel"
+    ]
+   ],
+   "photoKey": "gregorkobelinoctober2026matchagainstsabah09",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregor Kobel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1124 x 1998: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Gregor Kobel in October 2026, match against Sabah 07.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gregor_Kobel_in_October_2026,_match_against_Sabah_07.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_07.jpg/500px-Gregor_Kobel_in_October_2026%2C_match_against_Sabah_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 958,
+    "original": false
+   },
+   "original": {
+    "w": 972,
+    "h": 1863,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Aykhan Zayedzadeh",
+   "date": "2026-10-20 22:50:31",
+   "object": "Gregor Kobel in October 2026, match against Sabah 07",
+   "desc": "Gregor Kobel in October 2026, match against Sabah",
+   "cats": [
+    "Gregor Kobel",
+    "Sabah FK v Borussia Dortmund, 20 October 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregor Kobel"
+    ]
+   ],
+   "photoKey": "gregorkobelinoctober2026matchagainstsabah07",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregor Kobel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "972 x 1863: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Gregor Kobel in October 2026, match against Sabah 08.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gregor_Kobel_in_October_2026,_match_against_Sabah_08.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_08.jpg/500px-Gregor_Kobel_in_October_2026%2C_match_against_Sabah_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 823,
+    "original": false
+   },
+   "original": {
+    "w": 984,
+    "h": 1620,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Gregor_Kobel_in_October_2026%2C_match_against_Sabah_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Aykhan Zayedzadeh",
+   "date": "2026-10-20 22:50:32",
+   "object": "Gregor Kobel in October 2026, match against Sabah 08",
+   "desc": "Gregor Kobel in October 2026, match against Sabah",
+   "cats": [
+    "Gregor Kobel",
+    "Sabah FK v Borussia Dortmund, 20 October 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregor Kobel"
+    ]
+   ],
+   "photoKey": "gregorkobelinoctober2026matchagainstsabah08",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregor Kobel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "984 x 1620: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 16,
+ "at": "2026-12-03T18:21:12.067Z"
+}

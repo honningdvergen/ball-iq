@@ -1,0 +1,49 @@
+{
+ "id": "Q25409292",
+ "name": "Eljif Elmas",
+ "era": "playing now",
+ "rank": 2497,
+ "category": "Elif Elmas",
+ "categoriesOnRecord": [
+  "Elif Elmas"
+ ],
+ "p18": [
+  "Elif Elmas 2021.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Elif Elmas"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "someoneElse": [
+  [
+   "FC Salzburg gegen SSC Napoli (Championsleague 3. Runde 23. Oktober 2019) 28.jpg",
+   "another player's last name",
+   "napoli"
+  ]
+ ],
+ "doubts": [
+  [
+   "Elif Elmas 2021.jpg",
+   "description: another player's last name",
+   "napoli"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:20:47.957Z"
+}

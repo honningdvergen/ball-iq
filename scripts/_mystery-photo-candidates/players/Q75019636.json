@@ -1,0 +1,59 @@
+{
+ "id": "Q75019636",
+ "name": "Giovanni Reyna",
+ "era": "playing now",
+ "rank": 2374,
+ "category": "Giovanni Reyna",
+ "categoriesOnRecord": [
+  "Giovanni Reyna"
+ ],
+ "p18": [
+  "Gio Reyna USMNT v Belgium Mar 28 2026-60 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 3,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Giovanni Reyna"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Borussia Dortmund vs FC Zenit 10-28-2020 (1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cristian Roldan Gio Reyna Auston Trusty Australia v USA 19 June 2026-39.jpg",
+   "another player's whole name",
+   "cristian roldan"
+  ],
+  [
+   "Hans Vanaken Gio Reyna Belgium v USA 6 July 2026-222.jpg",
+   "another player's whole name",
+   "hans vanaken"
+  ],
+  [
+   "Leandro Trossard Chris Richards Belgium v USA 6 July 2026-166.jpg",
+   "another player's whole name",
+   "leandro trossard"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:19:38.030Z"
+}

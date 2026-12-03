@@ -1,0 +1,240 @@
+{
+ "id": "Q30036972",
+ "name": "Pedro Neto",
+ "era": "playing now",
+ "rank": 2501,
+ "category": "Pedro Neto",
+ "categoriesOnRecord": [
+  "Pedro Neto"
+ ],
+ "p18": [
+  "Pedro Neto Croatia v Portugal 2 July 2026-113.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "file name: another player's whole name": 1,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 12
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pedro Neto"
+   ],
+   "files": 29,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 29,
+ "someoneElse": [
+  [
+   "Chelsea and Wolves teams line up 20 January 2025.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Eduard Spertsyan and Rúben Dias 2236 (Pedro Neto).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Eduard Spertsyan and Rúben Dias 2236.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "F20250713AH-3842 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1186 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1199 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1236 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Pedro Neto (cropped) WWFC vs Brighton & Hove Albion 4.3.2022 (1) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Pedro Neto (cropped) WWFC vs Brighton & Hove Albion 4.3.2022 (1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Pedro Neto watching from the Billy Wright stand.jpg",
+   "another player's whole name",
+   "billy wright"
+  ],
+  [
+   "WWFC vs Brighton & Hove Albion 4.3.2022 (1).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Pedro Neto USMNT v Portugal Mar 31 2026-48 (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Pedro Neto USMNT v Portugal Mar 31 2026-48.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pedro Neto Croatia v Portugal 2 July 2026-113.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pedro_Neto_Croatia_v_Portugal_2_July_2026-113.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Pedro_Neto_Croatia_v_Portugal_2_July_2026-113.jpg/500px-Pedro_Neto_Croatia_v_Portugal_2_July_2026-113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pedro_Neto_Croatia_v_Portugal_2_July_2026-113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 19:19:57",
+   "object": "Pedro Neto Croatia v Portugal 2 July 2026-113",
+   "desc": "Pedro Neto during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Pedro Neto",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Pedro Neto"
+    ]
+   ],
+   "photoKey": "pedronetocroatiavportugal2july2026113",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Pedro Neto 20042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pedro_Neto_20042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Pedro_Neto_20042025_%281%29.jpg/500px-Pedro_Neto_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 828,
+    "original": false
+   },
+   "original": {
+    "w": 1021,
+    "h": 1690,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Pedro_Neto_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:33:53",
+   "object": "Pedro Neto 20042025 (1)",
+   "desc": "Pedro Neto arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Pedro Neto"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pedro Neto"
+    ]
+   ],
+   "photoKey": "pedroneto200420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pedro Neto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1021 x 1690: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Pedro Neto Croatia v Portugal 2 July 2026-001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pedro_Neto_Croatia_v_Portugal_2_July_2026-001.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Pedro_Neto_Croatia_v_Portugal_2_July_2026-001.jpg/500px-Pedro_Neto_Croatia_v_Portugal_2_July_2026-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Pedro_Neto_Croatia_v_Portugal_2_July_2026-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 18:15:52",
+   "object": "Pedro Neto Croatia v Portugal 2 July 2026-001",
+   "desc": "Pedro Neto during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Pedro Neto",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pedro Neto"
+    ]
+   ],
+   "photoKey": "pedronetocroatiavportugal2july2026001",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pedro Neto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:21:04.077Z"
+}

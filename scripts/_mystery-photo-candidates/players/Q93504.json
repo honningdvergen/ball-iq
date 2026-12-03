@@ -1,0 +1,91 @@
+{
+ "id": "Q93504",
+ "name": "Roberto Pereyra",
+ "era": "stopped in 2015 or later",
+ "rank": 2416,
+ "category": "Roberto Pereyra",
+ "categoriesOnRecord": [
+  "Roberto Pereyra"
+ ],
+ "p18": [
+  "RobertoPereyra.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Roberto Pereyra"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Serie A 2014-15 - Juventus v Napoli - Roberto Pereyra.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Serie A 2014-15 - Juventus v Napoli.jpg",
+   "another player's last name",
+   "napoli"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "RobertoPereyra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:RobertoPereyra.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/RobertoPereyra.jpg/500px-RobertoPereyra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 747,
+    "original": false
+   },
+   "original": {
+    "w": 537,
+    "h": 802,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/RobertoPereyra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "File:Riverplate-clausura2011.jpg : Cazadoroculto derivative work: User:2ene11",
+   "date": "2011-07-14",
+   "object": "RobertoPereyra",
+   "desc": "Roberto Pereyra",
+   "cats": [
+    "Roberto Pereyra"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Roberto Pereyra"
+    ]
+   ],
+   "photoKey": "robertopereyra",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "537 x 802: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:19:45.959Z"
+}

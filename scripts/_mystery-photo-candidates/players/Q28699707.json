@@ -1,0 +1,89 @@
+{
+ "id": "Q28699707",
+ "name": "Kim Min-jae",
+ "era": "playing now",
+ "rank": 2499,
+ "category": "Kim Min-jae (footballer)",
+ "categoriesOnRecord": [
+  "Kim Min-jae (footballer)"
+ ],
+ "p18": [
+  "FC Red Bull Salzburg gegen Bayern München (2025-01-06 Testspiel) 26.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 1,
+  "not a picture": 3,
+  "file name: a joining word": 1,
+  "shown for another player": 1,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 10,
+  "his whole name is not in its name or description": 16
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kim Min-jae (footballer)"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Kim Min-jae (footballer)",
+    "Kim Min-jae (footballer) in 2019"
+   ],
+   "files": 11,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Kim Min-jae (footballer)",
+    "Kim Min-jae (footballer) in 2021"
+   ],
+   "files": 9,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Kim Min-jae (footballer)",
+    "Kim Min-jae (footballer) in 2025"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Kim Min-jae (footballer)",
+    "Kim Min-jae (footballer) in 2026"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 33,
+ "someoneElse": [
+  [
+   "Allianz Arena (25-11-2023) 09.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "South Korea & Bahrain 20190122, Asian Cup 2.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Enner Valencia at Penalty (2021-22 Süper Lig).png",
+   "another player's whole name",
+   "enner valencia"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:21:00.102Z"
+}

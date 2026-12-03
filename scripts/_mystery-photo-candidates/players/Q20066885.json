@@ -1,0 +1,100 @@
+{
+ "id": "Q20066885",
+ "name": "Artem Dovbyk",
+ "era": "playing now",
+ "rank": 2491,
+ "category": "Artem Dovbyk",
+ "categoriesOnRecord": [
+  "Artem Dovbyk"
+ ],
+ "p18": [
+  "Artem Dovbyk.jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 23
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Artem Dovbyk"
+   ],
+   "files": 23,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Artem Dovbyk",
+    "Artem Dovbyk in 2016"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "doubts": [
+  [
+   "Artem Dovbyk 2025 (cropped).jpeg",
+   "description: another player's last name",
+   "roma"
+  ],
+  [
+   "Artem Dovbyk 2025.jpeg",
+   "description: another player's last name",
+   "roma"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Artem Dovbyk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Artem_Dovbyk.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Artem_Dovbyk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 418,
+    "h": 695,
+    "original": true
+   },
+   "original": {
+    "w": 418,
+    "h": 695,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Artem_Dovbyk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "СТАНИСЛАВ ВЕДМИДЬ",
+   "date": "2016-08-27 01:43:17",
+   "object": "Artem Dovbyk",
+   "desc": "Днепр 2:0 Заря",
+   "cats": [
+    "2016-08-26 Dnipro vs Zorya Luhansk",
+    "Artem Dovbyk"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Artem Dovbyk"
+    ]
+   ],
+   "photoKey": "artemdovbyk",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "418 x 695: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:20:36.020Z"
+}
