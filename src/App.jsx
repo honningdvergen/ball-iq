@@ -99,12 +99,25 @@ const BlockedUsersScreen = React.lazy(() => import('./screens/ProfileScreen.jsx'
 // path load on demand. Each is wrapped in its own Suspense so the render
 // sites below stay one-liners; ScreenLoading is a hoisted declaration.
 const lazyNamed = (loader, name) => React.lazy(() => loader().then(m => ({ default: m[name] })));
+// THE STATE CARD KNOWS WHERE IT IS (design batch 5p, 3 Dec 2026). A screen's
+// card fills the screen; a tab's sits in the tab, with no "Back to Home" (the
+// tab bar is the way out). Two tabs come through here, named by their label so
+// the call sites stay one-liners. And an overlay that sits beside the app
+// rather than in it (sign-in) is closed too on the way out: its card now fills
+// the screen, and would otherwise stay up over the Home it sent the player to.
+const SUSPENSE_TABS = new Set(["Loading online", "Loading history"]);
+const SUSPENSE_CLOSE = { "Loading sign-in": "onClose" };
 const withSuspense = (Comp, label = "Loading") => function LazyScreen(props) {
   // Boundary + Suspense together: a chunk that fails to load, or a screen
   // that throws, offers the way out (the app's own go-home event) instead of
   // a dead end. TabErrorBoundary is a hoisted class, used at render time.
-  const exit = () => { try { window.dispatchEvent(new Event("biq:go-home")); } catch { /* no window */ } };
-  return <TabErrorBoundary name={label} onExit={exit}><React.Suspense fallback={<ScreenLoading label={label} />}><Comp {...props} /></React.Suspense></TabErrorBoundary>;
+  const inTab = SUSPENSE_TABS.has(label);
+  const exit = () => {
+    const close = SUSPENSE_CLOSE[label];
+    if (close) { try { props[close]?.(); } catch { /* the owner's close must not throw here */ } }
+    try { window.dispatchEvent(new Event("biq:go-home")); } catch { /* no window */ }
+  };
+  return <TabErrorBoundary name={label} onExit={inTab ? undefined : exit}><React.Suspense fallback={<ScreenLoading label={label} inTab={inTab} onExit={exit} />}><Comp {...props} /></React.Suspense></TabErrorBoundary>;
 };
 // Login is an ON-DEMAND OVERLAY, never on the boot path — guest-first means
 // AppInner always has a user||guest context and the sign-in screen appears
@@ -2533,6 +2546,33 @@ const LOADING_KEY = {
   "Loading Draft": "ld.draft", "Loading Mystery Player": "ld.mystery", "Loading Stadiums": "ld.stadiums",
   "Getting your questions": "ld.questions",
 };
+// A TAB'S STATE CARD FILLS THE TAB (design batch 5p, 3 Dec 2026). A tab pane is
+// `contain: content`, so a fixed card inside one would be held to the pane; the
+// card stays in the page instead and is given the height from where it starts to
+// the tab bar's top (or the screen's foot), so its content centres in that room.
+// A screen card (.is-screen) is fixed over the screen and needs none of this.
+// Measured when it mounts, and again when it is first shown: a tab that is not
+// the open one is display:none, and has no position to measure until it opens.
+// Large text in the harness is CSS zoom on <html>: rects are in screen pixels
+// there and styles in unzoomed ones, hence the divide.
+function fitStateAreaNow(el) {
+  if (!el.getClientRects().length) return; // not on screen yet
+  const z = parseFloat(getComputedStyle(document.documentElement).zoom) || 1;
+  const top = el.getBoundingClientRect().top + window.scrollY;
+  const bar = document.querySelector(".tab-bar");
+  // offsetTop, not the rect: a tucked bar is moved off the screen by a transform.
+  const room = bar && getComputedStyle(bar).display !== "none" ? Math.max(0, window.innerHeight - bar.offsetTop * z) : 0;
+  const h = Math.round((window.innerHeight - room - top) / z);
+  if (h > 200 && el.style.minHeight !== `${h}px`) el.style.minHeight = `${h}px`;
+}
+function fitStateArea(el) {
+  if (!el || el.classList.contains("is-screen")) return;
+  try {
+    fitStateAreaNow(el);
+    if (typeof ResizeObserver === "function") new ResizeObserver(() => { try { fitStateAreaNow(el); } catch { /* keep the last height */ } }).observe(el);
+  } catch { /* the 60dvh floor in app.css stands */ }
+}
+
 function ScreenLoading({ label = "Loading" }) {
   const t = useT();
   // ⚠️ A SPINNER WITH NO WAY OUT (Alex, 9 Oct 2026: he finished Daily 7 on a
@@ -2634,48 +2674,38 @@ class TabErrorBoundary extends React.Component {
   }
   render() {
     if (this.state.hasError) {
+      // The kit's state card (design batch 5p, 3 Dec 2026). A full-screen game
+      // fills the screen; a tab keeps its header row and its tab bar.
+      const screen = !!this.props.onExit;
       return (
-        <div style={{
-          minHeight:"60dvh", display:"flex", flexDirection:"column",
-          alignItems:"center", justifyContent:"center", padding:"48px 24px",
-          textAlign:"center"
-        }}>
-          <div style={{marginBottom:14}}><span className="mark-well" aria-hidden="true"><CircleAlert size={24} strokeWidth={2.2} /></span></div>
-          <div style={{fontSize:17, fontWeight:800, color:"var(--t1)", marginBottom:6, letterSpacing:"-0.3px"}}>
-            {this.props.onExit ? tl("ap.snagScreen") : tl("ap.snagTab")}
-          </div>
-          <div style={{fontSize:13.5, color:"var(--t2)", lineHeight:1.7, marginBottom:22, maxWidth:280}}>
-            {tl("ap.snagSub")}
-          </div>
-          <button
-            // A failed chunk: "Try again" was a dead button, because the lazy
-            // component keeps its rejection. The player asked; reload.
-            onClick={() => { if (this.state.chunk) { try { window.__biqReloading = true; window.location.reload(); return; } catch { /* fall through to a re-render */ } } this.setState({ hasError:false }); }}
-            style={{
-              padding:"11px 24px", background:"var(--accent)", border:"none",
-              borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)", fontFamily:"Inter,sans-serif", fontSize:13.5,
-              fontWeight:700, color:"var(--grn-ink)", cursor:"pointer"
-            }}
-          >
-            {tl("pf.retry")}
-          </button>
-          {/* ⚠️ A full-screen game is not a tab: it has no tab bar underneath
-              and nothing else on screen, so "Try again" on a deterministic
-              crash is a dead end with no way out. Tabs keep the bar and don't
-              need this; screens do. */}
-          {this.props.onExit && (
+        <div className={`state-area${screen ? " is-screen" : ""}`} ref={screen ? undefined : fitStateArea}>
+          <div className="state-col">
+            <span className="mark-well" aria-hidden="true"><CircleAlert size={24} strokeWidth={2.2} /></span>
+            <h2 className="state-title">{screen ? tl("ap.snagScreen") : tl("ap.snagTab")}</h2>
+            <p className="state-body">{screen ? tl("ap.snagSubScreen") : tl("ap.snagSubTab")}</p>
             <button
-              onClick={() => { this.setState({ hasError:false }); try { this.props.onExit(); } catch {} }}
-              style={{
-                marginTop:12, padding:"11px 24px", background:"transparent",
-                border:"1px solid var(--line, var(--border2))", borderRadius:11,
-                fontFamily:"Inter,sans-serif", fontSize:13.5, fontWeight:700,
-                color:"var(--t2)", cursor:"pointer"
-              }}
+              type="button"
+              className="state-pill"
+              // A failed chunk: "Try again" was a dead button, because the lazy
+              // component keeps its rejection. The player asked; reload.
+              onClick={() => { if (this.state.chunk) { try { window.__biqReloading = true; window.location.reload(); return; } catch { /* fall through to a re-render */ } } this.setState({ hasError:false }); }}
             >
-              {tl("quiz.backHome")}
+              {tl("pf.retry")}
             </button>
-          )}
+            {/* ⚠️ A full-screen game is not a tab: it has no tab bar underneath
+                and nothing else on screen, so "Try again" on a deterministic
+                crash is a dead end with no way out. Tabs keep the bar and don't
+                need this; screens do. */}
+            {screen && (
+              <button
+                type="button"
+                className="state-x"
+                onClick={() => { this.setState({ hasError:false }); try { this.props.onExit(); } catch {} }}
+              >
+                {tl("quiz.backHome")}
+              </button>
+            )}
+          </div>
         </div>
       );
     }

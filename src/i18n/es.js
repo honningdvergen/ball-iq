@@ -1967,7 +1967,6 @@ export default {
   'ld.slow': 'Esto está tardando más de la cuenta. Puede que necesite conexión.',
   'ap.snagScreen': 'Esta pantalla ha tenido un problema',
   'ap.snagTab': 'Esta pestaña ha tenido un problema',
-  'ap.snagSub': 'El resto de la app funciona: toca para recargar solo esta pantalla.',
   'ap.pwMismatch': 'Las contraseñas no coinciden',
   'ap.pwFail': 'No se ha podido cambiar la contraseña: vuelve a probar',
   'ap.pwUpdated': 'Contraseña actualizada',
@@ -2459,4 +2458,7 @@ export default {
   'rc.newBest': 'Nuevo récord personal',
   'rc.markRight': 'Pregunta {n}: acertada',
   'rc.markWrong': 'Pregunta {n}: fallada',
+  // La línea bajo una pantalla o pestaña que ha fallado (3 Dec 2026, design batch 5p). Not yet read by a native reviewer.
+  'ap.snagSubScreen': 'El resto de la app funciona. Prueba otra vez o vuelve al inicio.',
+  'ap.snagSubTab': 'El resto de la app funciona. Prueba otra vez o elige otra pestaña.',
 };

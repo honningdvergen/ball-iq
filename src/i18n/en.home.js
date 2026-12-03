@@ -384,7 +384,6 @@ export default {
   'ap.pwWelcome': 'You\'re signed in — welcome back!',
   'ap.saving': 'Saving…',
   'ap.snagScreen': 'This screen hit a snag',
-  'ap.snagSub': 'The rest of the app is fine — tap to reload just this screen.',
   'ap.snagTab': 'This tab hit a snag',
   'au.guestOff': 'Guest entry isn\'t available right now. Sign up free instead, it takes a minute.',
   'au.pwShort': 'Password must be at least 6 characters',
@@ -622,4 +621,7 @@ export default {
   'vb.text': '↻ A new version of Ball IQ is available.',
   // Ballpark's Home row in progress, preview builds only (29 Nov 2026; en.js has the why).
   'home.ballpark.open': '{n} of 3 guessed',
+  // The state card under a crashed screen or tab (3 Dec 2026, design batch 5p; en.js has the why).
+  'ap.snagSubScreen': 'The rest of the app is fine. Try\u00a0again, or go back to Home.',
+  'ap.snagSubTab': 'The rest of the app is fine. Try\u00a0again, or pick another tab.',
 };

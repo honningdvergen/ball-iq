@@ -2000,7 +2000,6 @@ export default registerEnglish({
   // App.jsx: error screens, password reset, offline, join errors, splash.
   'ap.snagScreen': 'This screen hit a snag',
   'ap.snagTab': 'This tab hit a snag',
-  'ap.snagSub': 'The rest of the app is fine — tap to reload just this screen.',
   'ap.pwMismatch': 'Passwords don\'t match',
   'ap.pwFail': 'Couldn\'t update the password — try again',
   'ap.pwUpdated': 'Password updated',
@@ -2591,4 +2590,8 @@ export default registerEnglish({
   'rc.newBest': 'New personal best',
   'rc.markRight': 'Question {n}: right',
   'rc.markWrong': 'Question {n}: wrong',
+  // The state card's line under a crashed screen or tab (3 Dec 2026, design batch 5p; replaced ap.snagSub).
+  // A no-break space keeps "Try again" on one line.
+  'ap.snagSubScreen': 'The rest of the app is fine. Try\u00a0again, or go back to Home.',
+  'ap.snagSubTab': 'The rest of the app is fine. Try\u00a0again, or pick another tab.',
 });

@@ -615,7 +615,6 @@ export const STEP7_EN = {
   'ld.slow': 'This is taking longer than it should. It may need a connection.',
   'ap.snagScreen': 'This screen hit a snag',
   'ap.snagTab': 'This tab hit a snag',
-  'ap.snagSub': 'The rest of the app is fine — tap to reload just this screen.',
   'ap.pwMismatch': 'Passwords don\'t match',
   'ap.pwFail': 'Couldn\'t update the password — try again',
   'ap.pwUpdated': 'Password updated',
@@ -1261,4 +1260,7 @@ export const STEP7_EN = {
   'rc.newBest': 'New personal best',
   'rc.markRight': 'Question {n}: right',
   'rc.markWrong': 'Question {n}: wrong',
+  // The state card (3 Dec 2026, design batch 5p; replaced ap.snagSub).
+  'ap.snagSubScreen': 'The rest of the app is fine. Try\u00a0again, or go back to Home.',
+  'ap.snagSubTab': 'The rest of the app is fine. Try\u00a0again, or pick another tab.',
 };
