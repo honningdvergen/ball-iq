@@ -31,6 +31,7 @@ import { FOOTLE_SHORT } from './lib/modeCopy.js';
 import { noBreakScores } from './lib/noBreakScore.js';
 import { APP_NAME, LEVELS, getLevelInfo, computeBadges, getXPForResult } from './lib/scoring.js';
 import { newHotStreakRun, hotStreakAnswer, hotStreakFinish } from './lib/hotStreakRun.js';
+import { HELD_KEY, holdToast, dropHeld, holdFinishCelebrations, nextHeld, heldToastFor, celebratedPatch } from './lib/heldToasts.js';
 import { levelName } from './i18n/names.js';
 import { dateToYMD, keyForDate, dayIndexForDate, msToNextLocalMidnight, formatCountdown } from './lib/date.js';
 import { bumpUsage } from './lib/usageCounters.js';
@@ -3942,6 +3943,42 @@ function AppInner() {
     return () => clearTimeout(t);
   }, [milestoneConfetti]);
 
+  // ⚠️ HELD TOASTS SHOW ON HOME, ONE PER VISIT (3 Dec 2026, HQ). Nothing is laid
+  // over a finish: a finish (and the streak tick a daily finish runs) only
+  // holds its milestone or streak note in lib/heldToasts.js. This shows the
+  // next one shortly after Home comes into view, and only then marks it
+  // celebrated (straight to storage, as the flags always were). heldTick moves
+  // when something is held, for a tick that lands while Home is already up.
+  const [heldTick, setHeldTick] = useState(0);
+  const homeInFront = screen === "home" && tab === "home";
+  const homeInFrontRef = useRef(homeInFront);
+  homeInFrontRef.current = homeInFront;
+  useEffect(() => {
+    if (!homeInFront) return undefined;
+    const timer = setTimeout(() => {
+      // Left Home in the meantime, or a sheet or the level-up is over it: kept for the next visit.
+      if (!homeInFrontRef.current || ratingAskHeld()) return;
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem("biq_stats") || "{}") || {}; } catch { /* unreadable: nothing is celebrated yet */ }
+      const item = nextHeld(saved);
+      if (!item) return;
+      const shown = heldToastFor(item);
+      dropHeld(item.id);
+      if (!shown) return;
+      showToast(tl(shown.key, { ...shown.vars, app: APP_NAME }), shown.duration);
+      if (shown.big) { haptic("heavy"); playSound("streak"); }
+      if (shown.confetti) setMilestoneConfetti(true);
+      setStats(p => {
+        const patch = celebratedPatch(item, p);
+        if (!patch) return p;
+        const next = { ...p, ...patch };
+        safeSetItem("biq_stats", JSON.stringify(next));
+        return next;
+      });
+    }, 900);
+    return () => clearTimeout(timer);
+  }, [homeInFront, heldTick, ratingAskHeld, showToast]);
+
   // Active repair offer ({fell, fellDay}) or null. Set by tickLoginStreak
   // when the RPC/guest tick reports an un-shielded break stamped today;
   // consumed by repairLoginStreak below.
@@ -4081,11 +4118,9 @@ function AppInner() {
         safeSetItem("biq_stats", JSON.stringify(updated));
         return updated;
       });
-      if (!toldAlready) {
-        showToast(tl("ts.shield", { n: result.streak }));
-        haptic("heavy");
-        playSound("streak");
-      }
+      // Held for Home (lib/heldToasts.js): this tick usually runs on a daily
+      // finish, and nothing is laid over a finish (3 Dec 2026, HQ).
+      if (!toldAlready && holdToast({ id: `shield:${result.lastDay}`, kind: "shield", n: result.streak })) setHeldTick(n => n + 1);
     } else if (result.ticked && result.streak > 1 && !toldAlready) {
       // ONE TELLING (11 Nov 2026). A finished daily lands on a panel whose
       // first row IS the streak ("3-day daily streak"); the gold toast said it
@@ -4112,7 +4147,8 @@ function AppInner() {
       if (!acked) {
         try { localStorage.setItem('biq_streak_death_ack', String(result.lastDay)); } catch {}
         const best = (typeof result.best === 'number' && result.best > 0) ? result.best : prevKnownStreak;
-        showToast(tl("ts.reset", { n: result.streak, best }), 4200);
+        // Held for Home, as the shield's note above.
+        if (holdToast({ id: `reset:${result.lastDay}`, kind: "reset", n: result.streak, best })) setHeldTick(n => n + 1);
       }
     }
     // Milestone celebration on the day-7/30/100 CROSSING itself (the tick),
@@ -4125,23 +4161,15 @@ function AppInner() {
     // Day 3 joined 2026-10-04: it is the first day a run reads as a habit
     // rather than a coincidence, and before this the first celebration was a
     // week away. Toast and haptic only; confetti stays for 7/30/100.
+    // ⚠️ HELD, NOT SHOWN (3 Dec 2026, HQ): this tick usually runs on a daily
+    // finish. The milestone waits in lib/heldToasts.js and shows on the next
+    // visit to Home, which is also where its flag is set (the Home drain
+    // below), so a milestone never counts as celebrated before it has shown.
     if (result.ticked && [3, 7, 30, 100].includes(result.streak)) {
       let persisted = {};
       try { persisted = JSON.parse(localStorage.getItem('biq_stats') || '{}') || {}; } catch {}
-      const flag = `streak${result.streak}Celebrated`;
-      if (!persisted[flag]) {
-        const msg = tl({ 3: "ts.streak3", 7: "ts.streak7", 30: "ts.streak30" }[result.streak] || "ts.streak100");
-        // 1200ms so it lands after the regular streak toast/pulse — same
-        // delay handleComplete's copy uses.
-        celebrationTimeoutsRef.current.push(setTimeout(() => { showToast(msg); haptic("heavy"); playSound("streak"); if (result.streak !== 3) setMilestoneConfetti(true); }, 1200));
-        setStats(p => {
-          const updated = { ...p, [flag]: true };
-          // Persist directly (setStats alone doesn't write storage) so a
-          // reload before the next saveStats can't replay the celebration.
-          safeSetItem("biq_stats", JSON.stringify(updated));
-          return updated;
-        });
-      }
+      if (!persisted[`streak${result.streak}Celebrated`]
+        && holdToast({ id: `streak:${result.streak}`, kind: "streak", n: result.streak })) setHeldTick(n => n + 1);
     }
   }, [user?.id]);
 
@@ -6334,44 +6362,17 @@ function AppInner() {
     // flip-flopping between a guest-local count and an account count, so the
     // same total could be re-crossed for days. A player screenshotted
     // "⚡ 175 games played" as the toast that "will not go away". Remember the
-    // highest milestone already celebrated and never replay it — persisted
-    // immediately, because the streak flags nearby once relied on the next
-    // save's spread and replayed after reload (2026-07-12 medical).
+    // highest milestone already celebrated and never replay it.
+    // ⚠️ NO TOAST OVER A FINISH (3 Dec 2026, HQ). The games and streak
+    // milestones are HELD (lib/heldToasts.js) and shown on the next visit to
+    // Home; lastGamesMilestone and streakNCelebrated are set only once they
+    // have shown there, so closing the app on the finish loses nothing.
     const newTotal = (stats.gamesPlayed || 0) + 1;
-    if (newTotal > (stats.lastGamesMilestone || 0)) {
-      let milestone = true;
-      if (newTotal === 10) showToast(tl("ts.games10"));
-      else if (newTotal === 50) showToast(tl("ts.games50", { app: APP_NAME }));
-      else if (newTotal === 100) showToast(tl("ts.games100", { app: APP_NAME }));
-      else if (newTotal % 25 === 0 && newTotal > 10) showToast(tl("ts.gamesN", { n: newTotal }));
-      else milestone = false;
-      if (milestone) {
-        setStats(p => {
-          const next = { ...p, lastGamesMilestone: newTotal };
-          safeSetItem("biq_stats", JSON.stringify(next));
-          return next;
-        });
-      }
-    }
+    if (holdFinishCelebrations({ games: newTotal, loginStreak, stats }).length) setHeldTick(n => n + 1);
 
-    // Streak milestones (independent of game count)
-    if (loginStreak === 3 && !stats.streak3Celebrated) {
-      celebrationTimeoutsRef.current.push(setTimeout(() => { showToast(tl("ts.streak3")); haptic("heavy"); playSound("streak"); }, 1200));
-      setStats(p => ({...p, streak3Celebrated: true}));
-    } else if (loginStreak === 7 && !stats.streak7Celebrated) {
-      celebrationTimeoutsRef.current.push(setTimeout(() => { showToast(tl("ts.streak7")); haptic("heavy"); playSound("streak"); setMilestoneConfetti(true); }, 1200));
-      setStats(p => ({...p, streak7Celebrated: true}));
-    } else if (loginStreak === 30 && !stats.streak30Celebrated) {
-      celebrationTimeoutsRef.current.push(setTimeout(() => { showToast(tl("ts.streak30")); haptic("heavy"); playSound("streak"); setMilestoneConfetti(true); }, 1200));
-      setStats(p => ({...p, streak30Celebrated: true}));
-    } else if (loginStreak === 100 && !stats.streak100Celebrated) {
-      celebrationTimeoutsRef.current.push(setTimeout(() => { showToast(tl("ts.streak100")); haptic("heavy"); playSound("streak"); setMilestoneConfetti(true); }, 1200));
-      setStats(p => ({...p, streak100Celebrated: true}));
-    }
-
-    // 🎉 PERFECT SCORE celebration
+    // 🎉 PERFECT SCORE: a haptic. No toast since 3 Dec 2026 (HQ): nothing is
+    // laid over a finish, and the card already shows every mark.
     if (res.score === res.total && res.total >= 5 && mode !== "survival") {
-      celebrationTimeoutsRef.current.push(setTimeout(() => showToast(tl("ts.perfect")), 800));
       haptic("levelup");
     }
 
@@ -6452,15 +6453,8 @@ function AppInner() {
       haptic("hardCorrect");
     }
 
-    // 🔄 COMEBACK celebration — got Q1 wrong, then nailed the rest
-    if (mode === "classic" && res.wrongAnswers && res.wrongAnswers.length === 1 && res.score >= 8) {
-      celebrationTimeoutsRef.current.push(setTimeout(() => showToast(tl("ts.comeback")), 1600));
-    }
-
-    // 🎖️ CATEGORY MASTERY — 10+ correct in a row from same category
-    if (mode === "hotstreak" && res.score >= 10 && cat && cat !== "All") {
-      celebrationTimeoutsRef.current.push(setTimeout(() => showToast(tl("ts.mastery", { cat: getLang() === "en" ? cat : catLabel(tl, cat), n: res.score })), 1600));
-    }
+    // The comeback and category-mastery toasts went on 3 Dec 2026 (HQ):
+    // nothing is laid over a finish.
 
 
     // SURVIVAL new best. ⚠️ Saved for EVERY new best, not only from 10 up: the
@@ -6734,6 +6728,8 @@ function AppInner() {
     setXp(0);
     // Never null: see the note on the profile state.
     setProfileState(emptyProfile());
+    // A milestone held for Home belonged to the deleted account.
+    try { localStorage.removeItem(HELD_KEY); } catch { /* nothing held */ }
     showToast(tl("ts.deleted"));
   }, [showToast]);
 
@@ -6775,7 +6771,7 @@ function AppInner() {
       safeSetItem("biq_stats", JSON.stringify(reset));
       // Prefix wipes collected first — removing while iterating localStorage
       // shifts the key indices and skips entries.
-      const doomed = ["biq_xp", "biq_login_streak", "biq_iq_history", "biq_hotstreak_best"];
+      const doomed = ["biq_xp", "biq_login_streak", "biq_iq_history", "biq_hotstreak_best", HELD_KEY];
       for (let i = 0; i < localStorage.length; i++) {
         const k = localStorage.key(i);
         if (k && (/^biq_daily_\d{4}-\d{2}-\d{2}$/.test(k) || /^biq_wordle_/.test(k))) doomed.push(k);

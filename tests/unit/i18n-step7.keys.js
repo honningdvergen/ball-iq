@@ -717,11 +717,8 @@ export const STEP7_EN = {
   'ts.games50': '50 games. Serious {app} energy',
   'ts.games100': '100 games. You\'re a {app} legend',
   'ts.gamesN': '{n} games played, keep going',
-  'ts.perfect': 'Perfect. Every question right',
   // ts.hotFirst and ts.hotBest went on 3 Dec 2026 with the Hot Streak best toast (the finish says it), and
   // ts.firstScore, ts.pb and ts.survivalBest with the Quiz's and Survival's (the card says it).
-  'ts.comeback': 'Great comeback. Only missed one after a slow start',
-  'ts.mastery': '{cat} mastery: {n} in a row',
   'ts.histCleared': 'Question history cleared',
   'ts.deleteFail': 'Couldn\'t delete account. Please try again',
   'ts.deleted': 'Your account has been deleted',

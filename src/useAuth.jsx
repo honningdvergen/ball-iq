@@ -92,6 +92,7 @@ const USER_SCOPED_STATIC_KEYS = [
   'biq_sync_owed', // a sync this phone owes the account (lib/syncOwed.js); another account must not inherit the mark
   'biq_ledger_reconcile_at', // per-user delta-reconcile throttle — a stale one would suppress the next user's reconcile
   'biq_league_home', // the Home league card's last answer (lib/leagues.js cachedLeagues): one account's league must not show for the next
+  'biq_held_toasts', // a milestone held for Home (lib/heldToasts.js): it was this account's, never the next one's
 ]
 const USER_SCOPED_PREFIXES = ['biq_daily_', 'biq_wordle_', 'biq_profile_row_']
 
