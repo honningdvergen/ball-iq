@@ -6,6 +6,10 @@
 // end) stays above the button. Login.jsx keeps the key, not the words, so the
 // place follows from the key and the words follow the language.
 
+// The keys below are English words off Home's eager path: the full table
+// comes with them (Login.jsx, the only importer, loads it too).
+import '../i18n/en.js';
+
 // key -> the field it is about. Anything not listed has no field.
 export const ERROR_FIELD = Object.freeze({
   'au.userShort': 'username',
@@ -19,7 +23,7 @@ export const ERROR_FIELD = Object.freeze({
 });
 
 export function errorField(key) {
-  return (key && Object.hasOwn(ERROR_FIELD, key)) ? ERROR_FIELD[key] : null;
+  return (key && Object.prototype.hasOwnProperty.call(ERROR_FIELD, key)) ? ERROR_FIELD[key] : null;
 }
 
 // gotrue always supplies a `message`, so any `|| 'fallback'` after
