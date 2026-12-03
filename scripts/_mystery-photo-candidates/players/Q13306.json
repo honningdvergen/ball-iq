@@ -392,5 +392,27 @@
   },
   "added": 0,
   "at": "2026-12-03T10:26:55.844Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 43,
+  "removed": {
+   "already in his lists": 15,
+   "not a picture": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "its text names another player": 1,
+   "also in another person's category": 11,
+   "under 400 px, or very wide": 7,
+   "face: profile: not facing the camera": 3,
+   "face: offCentre": 1,
+   "face: soft or blurred face": 2,
+   "face: no face": 1
+  },
+  "measured": 7,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:44:58.394Z",
+  "sharpFloor": 600
  }
 }
