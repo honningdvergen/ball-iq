@@ -390,7 +390,7 @@
   "at": "2026-12-03T18:42:52.105Z"
  },
  "faceLook": {
-  "version": 2,
+  "version": 4,
   "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
   "references": 2,
   "listed": 89,
@@ -401,13 +401,17 @@
    "file name: a joining word": 3,
    "under 400 px, or very wide": 8,
    "passes every rule by its name and date (the main list removes it only for a reason checked later, or has it already)": 7,
-   "also in another person's category": 47,
-   "description: another player's last name": 3
+   "description: another player's last name": 3,
+   "face: no face": 17,
+   "face: more than one face": 19,
+   "face: soft or blurred face": 4,
+   "face: profile: not facing the camera": 3,
+   "face: low face confidence": 4
   },
-  "measured": 0,
+  "measured": 47,
   "kept": 0,
   "list": [],
   "single": false,
-  "at": "2026-12-03T18:45:55.773Z"
+  "at": "2026-12-03T19:47:12.976Z"
  }
 }
