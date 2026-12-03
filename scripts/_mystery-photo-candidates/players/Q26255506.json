@@ -266,9 +266,106 @@
     "4480 x 6720: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -45,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.45,
+     "sharp": 410,
+     "quality": null,
+     "lum": 171,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 93
+    },
+    "face": {
+     "x": 0.339893102645874,
+     "y": 0.2237594872713089,
+     "w": 0.1852847933769226,
+     "h": 0.12351162731647491,
+     "conf": 0.8897889256477356
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-03T17:50:05.285Z"
+ "at": "2026-12-03T17:50:05.285Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T17:59:38.638Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"diogo dalot\" filetype:bitmap filew:>499"
+  ],
+  "found": 87,
+  "removed": {
+   "already in his list, or already set aside there": 30,
+   "outside his category: his whole name not in its file name or title": 50,
+   "under 400 px, or very wide": 7
+  },
+  "added": 0,
+  "at": "2026-12-03T18:00:48.810Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-03T18:02:31.912Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 89,
+  "removed": {
+   "already in his lists": 31,
+   "under 400 px, or very wide": 8,
+   "also in another person's category": 47,
+   "description: another player's last name": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T18:03:13.887Z",
+  "sharpFloor": 600
+ }
 }

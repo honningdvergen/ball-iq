@@ -90,7 +90,34 @@
     "869 x 1190: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.302,
+     "sharp": 543,
+     "quality": null,
+     "lum": 124,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 250
+    },
+    "face": {
+     "x": 0.35199689865112305,
+     "y": 0.23060044646263123,
+     "w": 0.5004791617393494,
+     "h": 0.36526980996131897,
+     "conf": 0.6819179058074951
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -133,7 +160,45 @@
     "807 x 969: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 7,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.062,
+     "sharp": 349,
+     "quality": null,
+     "lum": 79,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 107
+    },
+    "face": {
+     "x": 0.3155220150947571,
+     "y": 0.13063260912895203,
+     "w": 0.21400153636932373,
+     "h": 0.17830312252044678,
+     "conf": 0.9161877036094666
+    },
+    "crop": {
+     "x": 0.1547,
+     "y": 0,
+     "s": 0.5095,
+     "side": 411,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 49,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -176,7 +241,34 @@
     "3609 x 5052: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.279,
+     "sharp": 223,
+     "quality": null,
+     "lum": 126,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.3961605429649353,
+     "y": 0.06406714767217636,
+     "w": 0.12200242280960083,
+     "h": 0.08713790029287338,
+     "conf": 0.8395473957061768
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -219,9 +311,81 @@
     "4989 x 3564: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-03T17:58:09.286Z"
+ "at": "2026-12-03T17:58:09.286Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:00:14.745Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 1,
+  "best": "Tom Heaton.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Tom Heaton 2021.jpg",
+   "description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"tom heaton\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "file name: its name is about a club or a place, not him": 1,
+   "outside his category: his whole name not in its file name or title": 5,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T18:01:46.735Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-03T18:02:34.221Z"
+ }
 }

@@ -464,5 +464,57 @@
  ],
  "candidates": [],
  "measuredOnMac": 0,
- "at": "2026-12-03T17:56:26.194Z"
+ "at": "2026-12-03T17:56:26.194Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T17:59:55.259Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"benjamin sesko\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 28,
+   "outside his category: his whole name not in its file name or title": 151,
+   "under 400 px, or very wide": 21
+  },
+  "added": 0,
+  "at": "2026-12-03T18:01:41.093Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-03T18:02:33.651Z"
+ }
 }
