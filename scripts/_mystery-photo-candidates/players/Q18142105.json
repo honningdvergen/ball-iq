@@ -1,0 +1,827 @@
+{
+ "id": "Q18142105",
+ "name": "Paddy McNair",
+ "era": "playing now",
+ "rank": 3501,
+ "category": "Paddy McNair",
+ "categoriesOnRecord": [
+  "Paddy McNair"
+ ],
+ "p18": [
+  "Paddy McNair, CZE-NIR 2019-10-14 (2).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 20,
+  "file name: another player's whole name": 1,
+  "file name: its name is about a club or a place, not him": 1,
+  "a scene, by its text": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Paddy McNair"
+   ],
+   "files": 44,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 44,
+ "someoneElse": [
+  [
+   "Joe Gelhardt and Paddy McNair 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joe Gelhardt and Paddy McNair 17102026 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joe Gelhardt, Robinio Vaz, Ryan Giles and Paddy McNair 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Josef Hušbauer & Paddy McNair, CZE-NIR 2019-10-14 (1).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Josef Hušbauer & Paddy McNair, CZE-NIR 2019-10-14 (2).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Ladislav Krejčí & Paddy McNair, CZE-NIR 2019-10-14 (1).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Ladislav Krejčí & Paddy McNair, CZE-NIR 2019-10-14 (2).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Ladislav Krejčí & Paddy McNair, CZE-NIR 2019-10-14 (3).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Ladislav Krejčí, CZE-NIR 2019-10-14 (2).jpg",
+   "another player's whole name",
+   "ladislav krejci"
+  ],
+  [
+   "Ladislav Krejčí, Paddy McNair & Jan Kopic, CZE-NIR 2019-10-14.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Ladislav Krejčí, Paddy McNair, Lukáš Kalvach & Ondřej Kúdela, CZE-NIR 2019-10-14.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Northern Ireland national football team in 2021.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paddy McNair & Alex Král, CZE-NIR 2019-10-14 (1).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Paddy McNair & Alex Král, CZE-NIR 2019-10-14 (2).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Paddy McNair & Alex Král, CZE-NIR 2019-10-14 (3).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Paddy McNair & Ladislav Krejčí, CZE-NIR 2019-10-14.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Paddy McNair & Lukáš Kalvach, CZE-NIR 2019-10-14.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Paddy McNair and Robinio Vaz 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Paddy McNair and Robinio Vaz 17102026 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Paddy McNair, Joe Gelhardt and Ryan Giles 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Paddy McNair, Joe Gelhardt and Ryan Giles 17102026 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "QPR vs Boro.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Paddy McNair, CZE-NIR 2019-10-14 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paddy_McNair,_CZE-NIR_2019-10-14_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Paddy_McNair%2C_CZE-NIR_2019-10-14_%282%29.jpg/500px-Paddy_McNair%2C_CZE-NIR_2019-10-14_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2123,
+    "h": 3184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Paddy_McNair%2C_CZE-NIR_2019-10-14_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 19:06",
+   "object": "Paddy McNair, CZE-NIR 2019-10-14 (2)",
+   "desc": "Paddy McNair in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Paddy McNair",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Paddy McNair"
+    ]
+   ],
+   "photoKey": "paddymcnairczenir201910142",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2123 x 3184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Paddy McNair 17102026 (2) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paddy_McNair_17102026_(2)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Paddy_McNair_17102026_%282%29_%28cropped%29.jpg/500px-Paddy_McNair_17102026_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 2042,
+    "h": 3066,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Paddy_McNair_17102026_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 14:47:03",
+   "object": "Paddy McNair 17102026 (2) (cropped)",
+   "desc": "Paddy McNair warming up prior to the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Paddy McNair"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paddy McNair"
+    ]
+   ],
+   "photoKey": "paddymcnair171020262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paddy McNair\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2042 x 3066: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Paddy McNair 17102026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paddy_McNair_17102026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Paddy_McNair_17102026_%281%29.jpg/500px-Paddy_McNair_17102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1066,
+    "original": false
+   },
+   "original": {
+    "w": 1737,
+    "h": 3703,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Paddy_McNair_17102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 14:25:45",
+   "object": "Paddy McNair 17102026 (1)",
+   "desc": "Paddy McNair warming up prior to the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Paddy McNair"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paddy McNair"
+    ]
+   ],
+   "photoKey": "paddymcnair171020261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paddy McNair\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1737 x 3703: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Paddy McNair 17102026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paddy_McNair_17102026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Paddy_McNair_17102026_%282%29.jpg/500px-Paddy_McNair_17102026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 690,
+    "original": false
+   },
+   "original": {
+    "w": 2553,
+    "h": 3524,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Paddy_McNair_17102026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 14:47:03",
+   "object": "Paddy McNair 17102026 (2)",
+   "desc": "Paddy McNair warming up prior to the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Paddy McNair"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paddy McNair"
+    ]
+   ],
+   "photoKey": "paddymcnair171020262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paddy McNair\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2553 x 3524: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Paddy McNair, CZE-NIR 2019-10-14 (2) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paddy_McNair,_CZE-NIR_2019-10-14_(2)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Paddy_McNair%2C_CZE-NIR_2019-10-14_%282%29_%28cropped%29.jpg/500px-Paddy_McNair%2C_CZE-NIR_2019-10-14_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 705,
+    "original": false
+   },
+   "original": {
+    "w": 2123,
+    "h": 2993,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Paddy_McNair%2C_CZE-NIR_2019-10-14_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 19:06",
+   "object": "Paddy McNair, CZE-NIR 2019-10-14 (2) (cropped)",
+   "desc": "Paddy McNair in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Paddy McNair",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paddy McNair"
+    ]
+   ],
+   "photoKey": "paddymcnairczenir201910142",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paddy McNair\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2123 x 2993: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Paddy McNair, CZE-NIR 2019-10-14 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paddy_McNair,_CZE-NIR_2019-10-14_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Paddy_McNair%2C_CZE-NIR_2019-10-14_%281%29.jpg/500px-Paddy_McNair%2C_CZE-NIR_2019-10-14_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2072,
+    "h": 3108,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Paddy_McNair%2C_CZE-NIR_2019-10-14_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 19:05",
+   "object": "Paddy McNair, CZE-NIR 2019-10-14 (1)",
+   "desc": "Paddy McNair in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Paddy McNair",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paddy McNair"
+    ]
+   ],
+   "photoKey": "paddymcnairczenir201910141",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paddy McNair\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2072 x 3108: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Paddy McNair, CZE-NIR 2019-10-14 (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paddy_McNair,_CZE-NIR_2019-10-14_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Paddy_McNair%2C_CZE-NIR_2019-10-14_%2810%29.jpg/500px-Paddy_McNair%2C_CZE-NIR_2019-10-14_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1601,
+    "h": 2401,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Paddy_McNair%2C_CZE-NIR_2019-10-14_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 19:31",
+   "object": "Paddy McNair, CZE-NIR 2019-10-14 (10)",
+   "desc": "Paddy McNair in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Paddy McNair",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paddy McNair"
+    ]
+   ],
+   "photoKey": "paddymcnairczenir2019101410",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paddy McNair\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1601 x 2401: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Paddy McNair, CZE-NIR 2019-10-14 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paddy_McNair,_CZE-NIR_2019-10-14_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Paddy_McNair%2C_CZE-NIR_2019-10-14_%283%29.jpg/500px-Paddy_McNair%2C_CZE-NIR_2019-10-14_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1560,
+    "h": 2080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Paddy_McNair%2C_CZE-NIR_2019-10-14_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 19:08",
+   "object": "Paddy McNair, CZE-NIR 2019-10-14 (3)",
+   "desc": "Paddy McNair in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Michael Krmenčík in 2019",
+    "Paddy McNair",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paddy McNair"
+    ]
+   ],
+   "photoKey": "paddymcnairczenir201910143",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paddy McNair\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1560 x 2080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Paddy McNair, CZE-NIR 2019-10-14 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paddy_McNair,_CZE-NIR_2019-10-14_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Paddy_McNair%2C_CZE-NIR_2019-10-14_%284%29.jpg/500px-Paddy_McNair%2C_CZE-NIR_2019-10-14_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1372,
+    "h": 2058,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Paddy_McNair%2C_CZE-NIR_2019-10-14_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 19:08",
+   "object": "Paddy McNair, CZE-NIR 2019-10-14 (4)",
+   "desc": "Paddy McNair in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Paddy McNair",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paddy McNair"
+    ]
+   ],
+   "photoKey": "paddymcnairczenir201910144",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paddy McNair\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1372 x 2058: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Paddy McNair, CZE-NIR 2019-10-14 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paddy_McNair,_CZE-NIR_2019-10-14_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Paddy_McNair%2C_CZE-NIR_2019-10-14_%285%29.jpg/500px-Paddy_McNair%2C_CZE-NIR_2019-10-14_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1793,
+    "h": 2689,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Paddy_McNair%2C_CZE-NIR_2019-10-14_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 19:14",
+   "object": "Paddy McNair, CZE-NIR 2019-10-14 (5)",
+   "desc": "Paddy McNair in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Paddy McNair",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paddy McNair"
+    ]
+   ],
+   "photoKey": "paddymcnairczenir201910145",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paddy McNair\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1793 x 2689: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Paddy McNair, CZE-NIR 2019-10-14 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paddy_McNair,_CZE-NIR_2019-10-14_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Paddy_McNair%2C_CZE-NIR_2019-10-14_%286%29.jpg/500px-Paddy_McNair%2C_CZE-NIR_2019-10-14_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2039,
+    "h": 3058,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Paddy_McNair%2C_CZE-NIR_2019-10-14_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 19:14",
+   "object": "Paddy McNair, CZE-NIR 2019-10-14 (6)",
+   "desc": "Paddy McNair in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Paddy McNair",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paddy McNair"
+    ]
+   ],
+   "photoKey": "paddymcnairczenir201910146",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paddy McNair\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2039 x 3058: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Paddy McNair, CZE-NIR 2019-10-14 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paddy_McNair,_CZE-NIR_2019-10-14_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Paddy_McNair%2C_CZE-NIR_2019-10-14_%287%29.jpg/500px-Paddy_McNair%2C_CZE-NIR_2019-10-14_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1987,
+    "h": 2981,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Paddy_McNair%2C_CZE-NIR_2019-10-14_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 19:25",
+   "object": "Paddy McNair, CZE-NIR 2019-10-14 (7)",
+   "desc": "Paddy McNair in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Paddy McNair",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paddy McNair"
+    ]
+   ],
+   "photoKey": "paddymcnairczenir201910147",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paddy McNair\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1987 x 2981: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Paddy McNair, CZE-NIR 2019-10-14 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paddy_McNair,_CZE-NIR_2019-10-14_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Paddy_McNair%2C_CZE-NIR_2019-10-14_%288%29.jpg/500px-Paddy_McNair%2C_CZE-NIR_2019-10-14_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1577,
+    "h": 2365,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Paddy_McNair%2C_CZE-NIR_2019-10-14_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 19:27",
+   "object": "Paddy McNair, CZE-NIR 2019-10-14 (8)",
+   "desc": "Paddy McNair in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Jordan Thompson (footballer)",
+    "Paddy McNair",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paddy McNair"
+    ]
+   ],
+   "photoKey": "paddymcnairczenir201910148",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paddy McNair\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1577 x 2365: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Paddy McNair, CZE-NIR 2019-10-14 (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paddy_McNair,_CZE-NIR_2019-10-14_(9).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Paddy_McNair%2C_CZE-NIR_2019-10-14_%289%29.jpg/500px-Paddy_McNair%2C_CZE-NIR_2019-10-14_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1475,
+    "h": 2213,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Paddy_McNair%2C_CZE-NIR_2019-10-14_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 19:31",
+   "object": "Paddy McNair, CZE-NIR 2019-10-14 (9)",
+   "desc": "Paddy McNair in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Lukáš Kalvach",
+    "Paddy McNair",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paddy McNair"
+    ]
+   ],
+   "photoKey": "paddymcnairczenir201910149",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paddy McNair\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1475 x 2213: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Paddy McNair, CZE-NIR 2019-10-14 (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paddy_McNair,_CZE-NIR_2019-10-14_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Paddy_McNair%2C_CZE-NIR_2019-10-14_%2811%29.jpg/500px-Paddy_McNair%2C_CZE-NIR_2019-10-14_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5112,
+    "h": 3408,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Paddy_McNair%2C_CZE-NIR_2019-10-14_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 19:39",
+   "object": "Paddy McNair, CZE-NIR 2019-10-14 (11)",
+   "desc": "Paddy McNair in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Paddy McNair",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paddy McNair"
+    ]
+   ],
+   "photoKey": "paddymcnairczenir2019101411",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paddy McNair\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "5112 x 3408: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 15,
+ "at": "2026-12-03T18:47:25.770Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "Q28974273",
+ "name": "Nicolò Zaniolo",
+ "era": "playing now",
+ "rank": 3519,
+ "category": "Nicolò Zaniolo",
+ "categoriesOnRecord": [
+  "Nicolò Zaniolo"
+ ],
+ "p18": [
+  "Nicolò Zaniolo con l'Italia U19.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nicolò Zaniolo"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "someoneElse": [
+  [
+   "Nicolò Zaniolo con l'Italia U19.jpg",
+   "a joining word",
+   "con"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:48:54.465Z"
+}

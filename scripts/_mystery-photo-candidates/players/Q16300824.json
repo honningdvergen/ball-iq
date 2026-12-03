@@ -1,0 +1,154 @@
+{
+ "id": "Q16300824",
+ "name": "Jefferson Lerma",
+ "era": "playing now",
+ "rank": 3478,
+ "category": "Jefferson Lerma",
+ "categoriesOnRecord": [
+  "Jefferson Lerma"
+ ],
+ "p18": [
+  "Jefferson Lerma 2018.png"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 11,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jefferson Lerma"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Colômbia e Nigéria na Arena Corinthians em São Paulo 1036766-10082016-dsc 0001.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Colômbia e Nigéria na Arena Corinthians em São Paulo 1036787-10082016-dsc 2475.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "WWFC and Bournemouth AFC players lining up.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Jefferson Lerma Rio 2016.jpg",
+   "description: another player's last name",
+   "paulo"
+  ],
+  [
+   "Jefferson Lerma.jpg",
+   "description: another player's last name",
+   "paulo"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jefferson Lerma 2018.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Jefferson_Lerma_2018.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Jefferson_Lerma_2018.png/500px-Jefferson_Lerma_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 691,
+    "original": false
+   },
+   "original": {
+    "w": 519,
+    "h": 717,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Jefferson_Lerma_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2018-08-09",
+   "object": "Jefferson Lerma 2018",
+   "desc": "Jefferson Lerma in 2018",
+   "cats": [
+    "Jefferson Lerma"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jefferson Lerma"
+    ]
+   ],
+   "photoKey": "jeffersonlerma2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "519 x 717: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 032 (Jefferson Lerma).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_032_(Jefferson_Lerma).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_032_%28Jefferson_Lerma%29.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_032_%28Jefferson_Lerma%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 661,
+    "original": false
+   },
+   "original": {
+    "w": 732,
+    "h": 968,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_032_%28Jefferson_Lerma%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-03 22:27:35",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 032 (Jefferson Lerma)",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Jefferson Lerma"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Lerma"
+    ]
+   ],
+   "photoKey": "fwc2018roundof16colvengphoto032jeffersonlerma",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Lerma\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "732 x 968: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:47:17.697Z"
+}

@@ -1,0 +1,138 @@
+{
+ "id": "Q20047360",
+ "name": "Joelinton",
+ "era": "playing now",
+ "rank": 3502,
+ "category": "Joelinton",
+ "categoriesOnRecord": [
+  "Joelinton"
+ ],
+ "p18": [
+  "Joelinton (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 8,
+  "his whole name is not in its name or description": 20
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joelinton"
+   ],
+   "files": 32,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "20170701 SK Rapid Wien vs Celtic FC 1086.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Joelinton 2021-08-07 1.jpg",
+   "description: another player's last name",
+   "james"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Joelinton (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joelinton_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Joelinton_%28cropped%29.jpg/500px-Joelinton_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 686,
+    "original": false
+   },
+   "original": {
+    "w": 944,
+    "h": 1296,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Joelinton_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-05-11 16:07:10",
+   "object": "Joelinton (cropped)",
+   "desc": "Der Fussballprofi Joelinton im Trikot der TSG 1899 Hoffenheim beim Heimspiel gegen den SV Werder Bremen am 11.05.2019.",
+   "cats": [
+    "Joelinton"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Joelinton"
+    ]
+   ],
+   "photoKey": "joelinton",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "944 x 1296: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Joelinton.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joelinton.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Joelinton.jpg/500px-Joelinton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 958,
+    "original": false
+   },
+   "original": {
+    "w": 1707,
+    "h": 3270,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Joelinton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-05-11 16:07:10",
+   "object": "Joelinton",
+   "desc": "Der Fussballprofi Joelinton im Trikot der TSG 1899 Hoffenheim beim Heimspiel gegen den SV Werder Bremen am 11.05.2019.",
+   "cats": [
+    "Joelinton"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joelinton"
+    ]
+   ],
+   "photoKey": "joelinton",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joelinton\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1707 x 3270: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:47:29.745Z"
+}

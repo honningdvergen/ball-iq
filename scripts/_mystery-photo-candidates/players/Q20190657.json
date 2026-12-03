@@ -1,0 +1,993 @@
+{
+ "id": "Q20190657",
+ "name": "Xaver Schlager",
+ "era": "playing now",
+ "rank": 3503,
+ "category": "Xaver Schlager",
+ "categoriesOnRecord": [
+  "Xaver Schlager"
+ ],
+ "p18": [
+  "FC Liefering gegen Austria Lustenau SKY GO Liga 15.JPG"
+ ],
+ "removed": {
+  "file name: another player's last name": 58,
+  "file name: a joining word": 94,
+  "file name: its name is about a club or a place, not him": 7,
+  "a scene, by its name": 5,
+  "his whole name is not in its name or description": 503,
+  "under 400 px, or very wide": 145,
+  "a scene, by its text": 3,
+  "its text names another player": 3,
+  "also in another person's category": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Xaver Schlager"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Xaver Schlager",
+    "Xaver Schlager by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Xaver Schlager",
+    "Xaver Schlager by year",
+    "Xaver Schlager in 2015"
+   ],
+   "files": 115,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Xaver Schlager",
+    "Xaver Schlager by year",
+    "Xaver Schlager in 2016"
+   ],
+   "files": 184,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Xaver Schlager",
+    "Xaver Schlager by year",
+    "Xaver Schlager in 2017"
+   ],
+   "files": 162,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Xaver Schlager",
+    "Xaver Schlager by year",
+    "Xaver Schlager in 2018"
+   ],
+   "files": 276,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Xaver Schlager",
+    "Xaver Schlager by year",
+    "Xaver Schlager in 2019"
+   ],
+   "files": 68,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Xaver Schlager",
+    "Xaver Schlager by year",
+    "Xaver Schlager in 2022"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Xaver Schlager",
+    "Xaver Schlager by year",
+    "Xaver Schlager in 2023"
+   ],
+   "files": 10,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Xaver Schlager",
+    "Xaver Schlager by year",
+    "Xaver Schlager in 2024"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 821,
+ "someoneElse": [
+  [
+   "FC Liefering SV Horn 08.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering SV Horn 26.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering SV Horn 42.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering SV Horn 44.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering SV Horn 47.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering SV Horn 48.JPG",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering vs. SKN St. Pölten 12.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SKN St. Pölten 14.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SV Horn 15.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SV Horn 28.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SV Horn 33.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SV Horn 37.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz 17.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz 19.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz 01.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz 28.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz 42.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz 50.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen SV Horn (22. Juli 2016) 03.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (22. Juli 2016) 04.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (22. Juli 2016) 05.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (22. Juli 2016) 07.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (22. Juli 2016) 13.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (22. Juli 2016) 15.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (22. Juli 2016) 17.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (22. Juli 2016) 20.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (22. Juli 2016) 37.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (22. Juli 2016) 43.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (22. Juli 2016) 45.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (22. Juli 2016) 46.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering versus SV Horn (22. Juli 2016) 03.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering versus SV Horn (22. Juli 2016) 09.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering vs SC Wiener Neustadt (23. September 2016) 01.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Liefering vs. Floridsdorfer AC (April 2016) 03.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. Floridsdorfer AC (April 2016) 04.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. Floridsdorfer AC (April 2016) 07.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. Floridsdorfer AC (April 2016) 08.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. Floridsdorfer AC (August 2016) 01.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. Floridsdorfer AC (August 2016) 04.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SKN St. Pölten (26.2.2016) 04.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SKN St. Pölten (26.2.2016) 06.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SKN St. Pölten (26.2.2016) 09.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SKN St. Pölten (26.2.2016) 10.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SKN St. Pölten (26.2.2016) 33.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SKN St. Pölten (26.2.2016) 38.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. Wacker Innsbruck 16.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. Wacker Innsbruck 20.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg gegen Young Boys Bern (1.Juli 2016) 13.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 27.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 33.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 35.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 36.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 37.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg vs Wolfsberger AC (15. 5. 2016) 07.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs Wolfsberger AC (15. 5. 2016) 16.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEF Youth League FC Salzburg gegen AS Roma 09.JPG",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "UEF Youth League FC Salzburg gegen AS Roma 21.JPG",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "UEFA Youth League FC Salzburg vs. AS Roma 11.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Youth League FC Salzburg vs. AS Roma 21.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Youth League FC Salzburg vs. AS Roma 22.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Youth League FC Salzburg vs. AS Roma 24.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Youth League FC Salzburg vs. AS Roma 29.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Youth League FC Salzburg vs. AS Roma 30.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Youth League FC Salzburg vs. AS Roma 31.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Youth League FC Salzburg vs. AS Roma 35.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "WSG Wattens vs. FC Liefering 09.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "WSG Wattens vs. FC Liefering 11.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "WSG Wattens vs. FC Liefering 14.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "WSG Wattens vs. FC Liefering 16.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "WSG Wattens vs. FC Liefering 19.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "WSG Wattens vs. FC Liefering 25.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "WSG Wattens vs. FC Liefering 34.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "WSG Wattens vs. FC Liefering 44.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "WSG Wattens vs. FC Liefering 49.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 01.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 21.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 22.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 24.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 25.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 27.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs. SV Ried (29. April 2017) 07.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 17.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 19.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 20.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 22.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 23.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 24.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 34.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 35.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 36.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 41.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 42.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain (UEFA Youth League-21. Februar 2017) 12.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain (UEFA Youth League-21. Februar 2017) 18.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain (UEFA Youth League-21. Februar 2017) 23.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain (UEFA Youth League-21. Februar 2017) 25.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain (UEFA Youth League-21. Februar 2017) 39.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 08.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 09.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 19.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 22.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 25.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 33.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 38.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 39.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 44.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg versus Vitória Guimarães (UEFA Euroleague 23. November 2017) 28.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg versus Vitória Guimarães (UEFA Euroleague 23. November 2017) 38.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg versus Vitória Guimarães (UEFA Euroleague 23. November 2017) 40.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg versus Vitória Guimarães (UEFA Euroleague 23. November 2017) 41.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg versus Vitória Guimarães (UEFA Euroleague 23. November 2017) 44.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg vs. FC Viitorul Constanța (24. August 2017) 04.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Meet and Kick (26. Oktober 2017) 16.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Meet and Kick (26. Oktober 2017) 20.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Meet und Kick (26. Oktober 2017) 32.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Meet und Kick (26. Oktober 2017) 34.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Meet und Kick (26. Oktober 2017) 35.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Meet und Kick (26. Oktober 2017) 36.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Meet und Kick (26. Oktober 2017) 38.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Meet und Kick (26. Oktober 2017) 39.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Meet und Kick (26. Oktober 2017) 40.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 34.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 42.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 43.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180610 FIFA Friendly Match Austria vs. Brazil Schager Willian 850 2007.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180610 FIFA Friendly Match Austria vs. Brazil Schlager Danilo 850 0071.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180610 FIFA Friendly Match Austria vs. Brazil Xaver Schlager 850 1680.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (005).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (062).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (075).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (076).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (082).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering versus Young Violets Austria Wien (10. August 2018) 11.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Red Bull Salzburg vs. LASK 21.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. LASK 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. LASK 41.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. LASK 42.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 06.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 20.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 24.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 33.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 45.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 48.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 49.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 16.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 21.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs. Celtic FC (4. Oktober 2018 Gruppe B, 18. Spieltag).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Celtic FC (4. Oktober 2018 Gruppe B, 24. Spieltag).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Celtic FC (4. Oktober 2018 Gruppe B, 25. Spieltag).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Celtic FC (4. Oktober 2018 Gruppe B, 4. Spieltag).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. S.S. Lazio Rom Euroleague-Viertelfinale (12. April 2018) 01.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. S.S. Lazio Rom Euroleague-Viertelfinale (12. April 2018) 12.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 10.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 13.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 32.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 33.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 35.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 40.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 41.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 7977.jpg",
+   "its text names another player",
+   "\"andreas ulmer\""
+  ],
+  [
+   "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2650.jpg",
+   "its text names another player",
+   "\"manuel akanji\""
+  ],
+  [
+   "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2651.jpg",
+   "its text names another player",
+   "\"rico lewis\""
+  ],
+  [
+   "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2737.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Kyle Walker\")"
+  ],
+  [
+   "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2738.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Kyle Walker\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2189 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2189_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2189_by_Stepro.jpg/500px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2189_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2581,
+    "h": 3872,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2189_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-21",
+   "object": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2189 by Stepro",
+   "desc": "Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool: Xaver Schlager (RB Leipzig, 24); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2022-07-21 RB Leipzig - FC Liverpool",
+    "Xaver Schlager in 2022"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Xaver Schlager",
+     "Xaver Schlager by year",
+     "Xaver Schlager in 2022"
+    ]
+   ],
+   "photoKey": "20220721fussballmannerfreundschaftsspielrbleipzigfcliverpool1dx2189bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in \"Xaver Schlager > Xaver Schlager by year > Xaver Schlager in 2022\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "2581 x 3872: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:48:29.478Z"
+}

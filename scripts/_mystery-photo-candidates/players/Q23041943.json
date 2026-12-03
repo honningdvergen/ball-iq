@@ -1,0 +1,264 @@
+{
+ "id": "Q23041943",
+ "name": "Matty Cash",
+ "era": "playing now",
+ "rank": 3507,
+ "category": "Matty Cash",
+ "categoriesOnRecord": [
+  "Matty Cash"
+ ],
+ "p18": [
+  "Matty Cash (cropped).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 8,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 2,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Matty Cash"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (13).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (15) (cropped).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (15).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (26).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (27).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (37).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (39).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (45).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 04.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Matty Cash 2021.jpg",
+   "description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Matty Cash (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matty_Cash_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Matty_Cash_%28cropped%29.jpg/500px-Matty_Cash_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1412,
+    "h": 2119,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Matty_Cash_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Nottingham Forest F.C.",
+   "date": "2016-08-08 17:53:14",
+   "object": "Matty Cash (cropped)",
+   "desc": "Matty Cash in Nottingham Forest kit, 2016",
+   "cats": [
+    "Matty Cash"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Matty Cash"
+    ]
+   ],
+   "photoKey": "mattycash",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1412 x 2119: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Matty Cash.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matty_Cash.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Matty_Cash.jpg/500px-Matty_Cash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 746,
+    "original": false
+   },
+   "original": {
+    "w": 2460,
+    "h": 3672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Matty_Cash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Nottingham Forest F.C.",
+   "date": "2016-08-08 17:53:14",
+   "object": "Matty Cash",
+   "desc": "Matty Cash in Nottingham Forest kit, 2016",
+   "cats": [
+    "Matty Cash"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matty Cash"
+    ]
+   ],
+   "photoKey": "mattycash",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matty Cash\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "2460 x 3672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Cashfan (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cashfan_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Cashfan_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 491,
+    "h": 448,
+    "original": true
+   },
+   "original": {
+    "w": 491,
+    "h": 448,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Cashfan_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Conradoc15",
+   "date": "2023-03-14",
+   "object": "Cashfan (cropped)",
+   "desc": "Matty Cash z fanem",
+   "cats": [
+    "Matty Cash"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matty Cash"
+    ]
+   ],
+   "photoKey": "cashfan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matty Cash\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "491 x 448: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Cashfan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cashfan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Cashfan.jpg/500px-Cashfan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 512,
+    "original": false
+   },
+   "original": {
+    "w": 750,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Cashfan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Conradoc15",
+   "date": "2023-03-14",
+   "object": "Cashfan",
+   "desc": "Matty Cash z fanem",
+   "cats": [
+    "Matty Cash"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matty Cash"
+    ]
+   ],
+   "photoKey": "cashfan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matty Cash\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "750 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:48:40.532Z"
+}

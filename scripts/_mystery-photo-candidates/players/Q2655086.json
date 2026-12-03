@@ -1,0 +1,80 @@
+{
+ "id": "Q2655086",
+ "name": "Luis Advíncula",
+ "era": "stopped in 2015 or later",
+ "rank": 3445,
+ "category": "Luis Advíncula",
+ "categoriesOnRecord": [
+  "Luis Advíncula"
+ ],
+ "p18": [
+  "07 07 2019 Final da Copa América 2019 (48226619862) (cropped).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 11,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luis Advíncula"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Luis Advíncula Russia 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luis_Adv%C3%ADncula_Russia_2018.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Luis_Adv%C3%ADncula_Russia_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 442,
+    "h": 980,
+    "original": true
+   },
+   "original": {
+    "w": 442,
+    "h": 980,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Luis_Adv%C3%ADncula_Russia_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Александр Вепрёв",
+   "date": "2018-06-26",
+   "object": "Luis Advíncula Russia 2018",
+   "desc": "Luis Advíncula en Rusia 2018",
+   "cats": [
+    "2018 FIFA World Cup Match 38, Australia v Peru",
+    "Luis Advíncula"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luis Advíncula"
+    ]
+   ],
+   "photoKey": "luisadvincularussia2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luis Advíncula\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "442 x 980: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:47:07.717Z"
+}

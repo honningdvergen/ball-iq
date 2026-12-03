@@ -1,0 +1,82 @@
+{
+ "id": "Q6536506",
+ "name": "Lewis Dunk",
+ "era": "playing now",
+ "rank": 3455,
+ "category": "Lewis Dunk",
+ "categoriesOnRecord": [
+  "Lewis Dunk"
+ ],
+ "p18": [
+  "BHA 5 v Espanyol 1 pre season 30 07 2022 03.jpg",
+  "Lewis Dunk signing autograph 02032024 (1).jpg",
+  "Lewis Dunk signing autograph 02032024 (2).jpg",
+  "Lewis Dunk with a fan 020302024.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 3,
+  "a scene, by its name": 1,
+  "a scene, by its text": 2,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 13,
+  "his whole name is not in its name or description": 31
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lewis Dunk"
+   ],
+   "files": 54,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 54,
+ "someoneElse": [
+  [
+   "Enciso 2022 2.jpg",
+   "another player's last name",
+   "enciso"
+  ],
+  [
+   "Fulham vs Brighton & Hove Albion 24012026 (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham vs Brighton & Hove Albion 24012026 (3).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham vs Brighton & Hove Albion 24012026 (4).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "The Prime Minister visits St George's Park - 53248476680.jpg",
+   "another player's last name",
+   "george"
+  ]
+ ],
+ "doubts": [
+  [
+   "Lewis Dunk signing autograph 02032024 (1).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Lewis Dunk signing autograph 02032024 (2).jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:47:13.744Z"
+}
