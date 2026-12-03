@@ -721,5 +721,28 @@
   "list": [],
   "at": "2026-12-03T12:10:05.102Z",
   "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 1,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 18,
+   "pitch": 10,
+   "sharp": 1000,
+   "faceOrigPx": 600,
+   "recentFrom": 2022
+  },
+  "looked": 12,
+  "removed": {
+   "his whole name is not in its file name": 8,
+   "dated outside his playing years ±1": 1,
+   "face: dark, lookingDown": 1,
+   "face: more than one face": 1,
+   "face: no face": 1
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T12:26:18.393Z"
  }
 }

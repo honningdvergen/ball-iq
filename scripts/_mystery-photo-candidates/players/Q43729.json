@@ -2297,5 +2297,28 @@
   },
   "added": 0,
   "at": "2026-12-03T10:27:04.114Z"
+ },
+ "thirdLook": {
+  "version": 1,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 18,
+   "pitch": 10,
+   "sharp": 1000,
+   "faceOrigPx": 600,
+   "recentFrom": 2022
+  },
+  "looked": 13,
+  "removed": {
+   "already in his lists": 1,
+   "his whole name is not in its file name": 5,
+   "below the top level (turn, tilt, sharpness or face size)": 1,
+   "face: more than one face": 1,
+   "face: no face": 5
+  },
+  "measured": 7,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T12:19:17.812Z"
  }
 }
