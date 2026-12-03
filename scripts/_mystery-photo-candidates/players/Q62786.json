@@ -2168,5 +2168,109 @@
   },
   "added": 0,
   "at": "2026-12-03T10:58:53.866Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 79,
+  "removed": {
+   "already in his lists": 61,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "under 400 px, or very wide": 6,
+   "the same photograph twice": 1,
+   "also in another person's category": 1,
+   "no standard-width thumbnail": 1,
+   "face: smallFace": 3,
+   "face: profile: not facing the camera": 2,
+   "face: more than one face": 2
+  },
+  "measured": 8,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "ZenitSPB2015 (15).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ZenitSPB2015_(15).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/ZenitSPB2015_%2815%29.jpg/500px-ZenitSPB2015_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 652,
+     "original": false
+    },
+    "original": {
+     "w": 778,
+     "h": 1015,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/ZenitSPB2015_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 3.0",
+    "author": "Михаил Разуваев",
+    "date": "2015-07-31 13:39:29",
+    "object": "ZenitSPB2015 (15)",
+    "desc": "31.07.15. Россия, Санкт-Петербург, Удельный парк. Фотосессия игроков основного состава ФК «Зенит» для заявки в РФПЛ. На снимке: Халк, нападающий ФК «Зенит».",
+    "cats": [
+     "Hulk (footballer) in 2015"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Hulk (footballer)",
+      "Hulk (footballer) by year",
+      "Hulk (footballer) in 2015"
+     ]
+    ],
+    "photoKey": "zenitspb201515",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Hulk (footballer) in 2015\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2015, after he was 15",
+     "778 x 1015: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -1,
+      "roll": 2,
+      "eyes": 2,
+      "noseOffset": 0.013,
+      "sharp": 861,
+      "quality": null,
+      "lum": 103,
+      "faceShare": 0.5,
+      "pitch": 11,
+      "faces": 1,
+      "facePx": 250
+     },
+     "face": {
+      "x": 0.2574562430381775,
+      "y": 0.17726722359657288,
+      "w": 0.4997357130050659,
+      "h": 0.38324519991874695,
+      "conf": 0.8976113200187683
+     },
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "s": 1,
+      "side": 778,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 71,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-03T11:22:54.866Z",
+  "sharpFloor": 600
  }
 }
