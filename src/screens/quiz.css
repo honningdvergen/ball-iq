@@ -135,11 +135,14 @@ html.native-app .qz-screen { --qz-foot-pb: var(--foot-clear, 50px); }
    A hairline between rows, inside the row's own height. */
 .qz-screen.is-list .qz-row{display:flex;align-items:center;gap:12px;width:100%;height:50px;margin:0;padding:0 16px;border:0;border-radius:0;background:none;color:var(--t1);font-family:inherit;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
 .qz-screen.is-list .qz-row + .qz-row{box-shadow:inset 0 1px 0 rgba(255,255,255,0.07);}
-.qz-screen.is-list .qz-row.is-big{height:64px;}
+.qz-screen.is-list .qz-row.is-big{height:auto;min-height:64px;padding-top:12px;padding-bottom:12px;}
 .qz-screen.is-list .qz-name{min-width:0;font-size:16px;line-height:1.2;font-weight:600;color:#E4E6EC;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 .qz-screen.is-list .qz-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;}
 .qz-screen.is-list .qz-txt.is-line{flex-direction:row;align-items:baseline;gap:10px;}
 .qz-screen.is-list .qz-sub,.qz-screen.is-list .qz-era{font-size:13.5px;line-height:1.2;font-weight:500;color:var(--t2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+/* A stacked line (Stadiums' "Name every ground in a league") wraps rather than ending in "…":
+   it fits on one line at 100% at 320 and up, and under the phone's larger text it takes two. */
+.qz-screen.is-list .qz-sub{white-space:normal;overflow:visible;text-overflow:clip;}
 /* "pre-2000" is a word, not a figure: Inter's tabular hyphen would open a gap in it. The
    lighter grey of the drawing fell under 4.5:1 on the chosen row's wash; this one holds. */
 .qz-screen.is-list .qz-txt.is-line .qz-name{flex:none;}

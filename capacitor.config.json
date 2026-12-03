@@ -25,7 +25,8 @@
       "@capacitor/push-notifications",
       "@capacitor/share",
       "@capacitor/splash-screen",
-      "@capacitor/status-bar"
+      "@capacitor/status-bar",
+      "@capacitor/text-zoom"
     ]
   },
   "android": {

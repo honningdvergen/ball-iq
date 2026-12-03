@@ -339,6 +339,14 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // (255,155,90, was 255,138,60), two of them also with the repair card on --wrong (was #FF6B6B), and
 // seven "settings: ..." entries whose signed-in email loses its opacity:0.7. The old golden,
 // rewritten by those rules, equals the new render byte for byte.
+// INTENDED CHANGE, 2 Dec 2026 (Larger Text: two tiers; the classes only act under html.tz-on, so
+// nothing renders differently at 100%). Thirty entries were replaced, and only those, by four
+// rules, and the old golden rewritten by them equals the new render byte for byte: the Hot Streak
+// finish's 88px number gains the class "lt-display" beside "numeric"; the Ball IQ card's number
+// (86 or 92px) and its 72px "?" gain class="lt-display"; History's title gains "lt-title".
+// INTENDED CHANGE, 2 Dec 2026 (Larger Text: the Ball IQ card keeps its size). Nineteen entries,
+// every one that draws the card, and only those: the card's outer div gains class="lt-display".
+// The old golden rewritten by that one rule equals the new render byte for byte.
 // INTENDED CHANGE, 2 Dec 2026 (round 3: the Ball IQ card's league row reaches 44 to the thumb).
 // Twelve entries, every one whose card has the league row as a button, and only those: that button
 // gains class="bq-pick". The rule, exact: <button type="button" aria-label="X" style="display:flex;

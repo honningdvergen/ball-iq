@@ -334,3 +334,9 @@ html.biq-cb .wd-ct.is-yellow{background:#85C0F9;color:#04203A;-webkit-text-fill-
   @media (max-height:700px){.rc-pic .wd-cg.is-tall{--cap:40px;}}
 }
 .rc-pic .wd-cg .wd-ct:not(.is-green):not(.is-yellow){background:rgba(0,0,0,0.42);color:rgba(255,255,255,0.9);-webkit-text-fill-color:rgba(255,255,255,0.9);}
+
+/* Larger Text (2 Dec 2026, app.css "LARGER TEXT: TWO TIERS"): the board and the keyboard keep their
+   size under the phone's larger text, as iOS's own keyboard does; at 120% the key letters outgrew
+   their keys and the board's budget (--wd-chrome) is in px. The title takes the half step. */
+html.tz-on :is(.wd-grid,.wd-keyboard){-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+html.tz-on .wd-title{-webkit-text-size-adjust:var(--tz-title,100%);text-size-adjust:var(--tz-title,100%);}

@@ -51,7 +51,7 @@ export function HotStreakResults({ result, onRetry, onHome, onShare, prevBest })
           rest, and one solid button. */}
       <div style={{textAlign:"center", padding:"20px 0 8px"}}>
         <div className="ds-eyebrow">{t("home.mode.hotstreak")}</div>
-        <div className="numeric" style={{
+        <div className="numeric lt-display" style={{
           marginTop:8, fontSize:88, fontWeight:900, letterSpacing:"-0.03em", lineHeight:1,
           color: strong ? "var(--accent)" : score > 0 ? "var(--text)" : "var(--t2)",
           textShadow: strong ? "0 8px 32px rgba(88,204,2,0.18)" : "none",

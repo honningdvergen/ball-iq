@@ -98,7 +98,7 @@
    phone) the line breaks and only its last line, the date, is shown. The name may reach 8 into
    the first column, whose mark is centred there with more than that free beside it. */
 .hs .hs-row{height:52px;}
-.hs .hs-day{display:flex;flex-wrap:wrap;align-content:flex-end;column-gap:0.28em;height:20px;margin-right:-8px;overflow:hidden;font-size:16px;line-height:20px;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap;color:#C9CCD6;-webkit-text-fill-color:#C9CCD6;}
+.hs .hs-day{display:flex;flex-wrap:wrap;align-content:flex-end;column-gap:0.28em;height:20px;height:1lh;margin-right:-8px;overflow:hidden;font-size:16px;line-height:20px;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap;color:#C9CCD6;-webkit-text-fill-color:#C9CCD6;}
 .hs .hs-c{display:flex;align-items:baseline;justify-content:center;gap:1px;min-width:0;}
 .hs .hs-c > *{flex:none;}
 /* A score: the number in white, its "/7" or "/10" small and grey beside it. */

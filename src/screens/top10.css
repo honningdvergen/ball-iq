@@ -374,3 +374,6 @@
   background: rgba(255, 255, 255, 0.09); color: #fff; font: 700 16px/1 var(--font);
 }
 .t10 .t10-sheet-ok:focus-visible { outline: 2px solid rgba(var(--t10-rgb), 0.75); outline-offset: 2px; }
+
+/* Larger Text (2 Dec 2026, app.css "LARGER TEXT: TWO TIERS"): the list's title is a title, the half step. */
+html.tz-on .t10-q-title{-webkit-text-size-adjust:var(--tz-title,100%);text-size-adjust:var(--tz-title,100%);}

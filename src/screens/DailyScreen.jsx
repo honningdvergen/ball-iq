@@ -1082,7 +1082,7 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
             {/* No greeting here (2026-09-06): the tab is History; the header anchor lives on Home. */}
             <div className="hs-top">
               <div className="hs-id">
-                <div className="hs-title">{t("tab.daily")}</div>
+                <div className="hs-title lt-title">{t("tab.daily")}</div>
                 <div className="hs-count">{t("hi.newIn")} <b>{ko}</b></div>
               </div>
               {showSettings && (

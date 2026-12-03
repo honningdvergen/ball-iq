@@ -354,8 +354,8 @@ describe('a day\'s name is one line', () => {
 describe('what a phone shows', () => {
   it('the title\'s row: "History" over the countdown, and the tiles on the same row', () => {
     for (const [k, p] of Object.entries(ALL)) {
-      expect(p.slice(0, 260), k).toMatch(/^<div class="daily-col-mobile hs" style="--hs-colmax:54px"><div class="hs-top"><div class="hs-id"><div class="hs-title">History<\/div><div class="hs-count">New puzzles in <b>12h 0m<\/b><\/div><\/div>/);
-      expect((p.match(/class="hs-title"/g) || []).length, k).toBe(1);
+      expect(p.slice(0, 260), k).toMatch(/^<div class="daily-col-mobile hs" style="--hs-colmax:54px"><div class="hs-top"><div class="hs-id"><div class="hs-title lt-title">History<\/div><div class="hs-count">New puzzles in <b>12h 0m<\/b><\/div><\/div>/);
+      expect((p.match(/class="hs-title lt-title"/g) || []).length, k).toBe(1); // lt-title: Larger Text, 2 Dec 2026
     }
     // The app's shell: the gear as a tile, on that row. A signed-in player: the bell before it.
     expect(fresh).toContain('</div><div class="hs-tools"><button type="button" class="icon-btn hdr-ic hs-btn" aria-label="Settings">');

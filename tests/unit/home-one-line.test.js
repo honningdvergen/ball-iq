@@ -63,7 +63,9 @@ describe('app.css: both lines are a row one line high that wraps', () => {
     expect(css).toMatch(/\.home-screen \.t7s-name\{flex:none;[^}]*max-width:100%;[^}]*overflow:hidden;text-overflow:ellipsis;\}/);
   });
   it('the grey line: a piece that does not fit falls to a line that is not drawn; alone and too long, an ellipsis', () => {
-    expect(css).toMatch(/\.home-screen \.t7s-sub,\.home-screen \.lg-home-line\{display:flex;flex-wrap:wrap;[^}]*height:1\.3em;line-height:1\.3;overflow:hidden;/);
+    // One line tall in lh, with the em value first for a WebKit without lh (Larger Text, 2 Dec 2026:
+    // the phone's text size grows the text and its line height, not an em height).
+    expect(css).toMatch(/\.home-screen \.t7s-sub,\.home-screen \.lg-home-line\{display:flex;flex-wrap:wrap;[^}]*height:1\.3em;height:1lh;line-height:1\.3;overflow:hidden;/);
     expect(css).toMatch(/\.home-screen \.t7s-p\{flex:none;max-width:100%;white-space:pre;overflow:hidden;text-overflow:ellipsis;\}/);
   });
   it('the pill keeps its one line, and the font sizes are the ones they were', () => {
