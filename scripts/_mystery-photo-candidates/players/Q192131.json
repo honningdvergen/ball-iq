@@ -218,5 +218,25 @@
   },
   "added": 0,
   "at": "2026-12-03T10:29:36.933Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 43,
+  "removed": {
+   "not a picture": 1,
+   "already in his lists": 11,
+   "art, by its name": 2,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "licence or author": 22,
+   "under 400 px, or very wide": 1,
+   "dated outside his playing years ±1": 4,
+   "art, by its text or categories": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:53:36.083Z",
+  "sharpFloor": 300
  }
 }

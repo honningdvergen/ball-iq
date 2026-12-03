@@ -161,5 +161,21 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-03T10:29:38.435Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "not a picture": 3,
+   "licence or author": 1,
+   "dated outside his playing years ±1": 2,
+   "art, by its text or categories": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:53:52.039Z",
+  "sharpFloor": 300
  }
 }

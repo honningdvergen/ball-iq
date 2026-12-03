@@ -877,5 +877,22 @@
   },
   "added": 0,
   "at": "2026-12-03T10:29:38.639Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 66,
+  "removed": {
+   "already in his lists": 57,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "dated outside his playing years ±1": 6,
+   "licence or author": 1,
+   "art, by its text or categories": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:53:56.159Z",
+  "sharpFloor": 300
  }
 }

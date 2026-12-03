@@ -784,5 +784,30 @@
   },
   "added": 0,
   "at": "2026-12-03T10:27:37.874Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 126,
+  "removed": {
+   "a scene, by its name": 6,
+   "already in his lists": 30,
+   "not a picture": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+   "also in another person's category": 65,
+   "under 400 px, or very wide": 10,
+   "a scene, by its text": 1,
+   "the same photograph twice": 1,
+   "its text names another player": 3,
+   "face: a scene, not a portrait (\"trophy\")": 1,
+   "face: more than one face": 3,
+   "face: a scene, not a portrait (\"Trophy\")": 1,
+   "face: no face": 1
+  },
+  "measured": 6,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:46:22.337Z",
+  "sharpFloor": 300
  }
 }
