@@ -714,7 +714,7 @@ export default {
   'st.shareAria': 'Compartir Ball IQ',
   'st.feedbackAria': 'Enviar comentarios',
   'st.feedback': 'Opinión',
-  'st.built': 'Hecho por una sola persona en Noruega 🇳🇴',
+  'st.built': 'Hecho por una sola persona en Noruega',
   'st.data': 'Datos',
   'st.clear': 'Borrar mis estadísticas',
   'st.clearSub': 'Reinicia partidas, mejor resultado y racha',
