@@ -545,7 +545,7 @@
   "sharpFloor": 600
  },
  "faceLook": {
-  "version": 1,
+  "version": 4,
   "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
   "references": 1,
   "listed": 446,
@@ -555,21 +555,24 @@
    "file name: a joining word": 48,
    "playing now: not dated 2022 or later": 189,
    "under 400 px, or very wide": 37,
-   "also in another person's category": 58,
-   "the same photograph twice": 3,
+   "the same photograph twice": 4,
    "its text names another player": 2,
-   "face: profile: not facing the camera": 34,
+   "face: profile: not facing the camera": 45,
+   "face: soft or blurred face": 11,
    "below the top level": 2,
-   "face: no face": 16,
-   "face: more than one face": 20,
+   "face: no face": 30,
+   "face: more than one face": 40,
+   "face: wide": 1,
    "face: lookingDown": 3,
-   "face: soft or blurred face": 4,
-   "face: low face confidence": 3
+   "thumbnail not fetched": 1,
+   "face: low face confidence": 4,
+   "face: wide, lookingDown": 1,
+   "face: a scene, not a portrait (\"Supporters\")": 1
   },
-  "measured": 82,
+  "measured": 138,
   "kept": 0,
   "list": [],
   "single": true,
-  "at": "2026-12-03T18:36:27.540Z"
+  "at": "2026-12-03T20:15:44.777Z"
  }
 }
