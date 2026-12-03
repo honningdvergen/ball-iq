@@ -1755,5 +1755,121 @@
   },
   "added": 0,
   "at": "2026-12-03T10:25:33.709Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 707,
+  "removed": {
+   "already in his lists": 206,
+   "a scene, by its name": 13,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "also in another person's category": 255,
+   "under 400 px, or very wide": 111,
+   "art, by its text or categories": 2,
+   "description: another player's last name": 2,
+   "a scene, by its text": 4,
+   "its text names another player": 1,
+   "face: no face": 25,
+   "face: profile: not facing the camera": 52,
+   "face: low face confidence": 7,
+   "face: wide, lookingDown": 2,
+   "face: more than one face": 7,
+   "face: soft or blurred face": 10,
+   "not sharp enough (under 600)": 3,
+   "face: dark": 1,
+   "face: crop: face at the side edge": 1,
+   "face: offCentre, lookingDown": 1,
+   "face: lookingDown": 1,
+   "face: smallFace": 1
+  },
+  "measured": 112,
+  "kept": 1,
+  "list": [
+   {
+    "order": 98,
+    "file": "Bundesliga FC Red Bull Salzburg gegen SK Rapid Wien 24.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Bundesliga_FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_24.JPG",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bundesliga_FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_24.JPG/500px-Bundesliga_FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_24.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 1162,
+     "original": false
+    },
+    "original": {
+     "w": 711,
+     "h": 1653,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Bundesliga_FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_24.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC0",
+    "author": "Werner100359",
+    "date": "2014-03-02 15:58:00",
+    "object": "Bundesliga FC Red Bull Salzburg gegen SK Rapid Wien 24",
+    "desc": "Austrian Bundesliga round 25 2. März 2014",
+    "cats": [
+     "FC Red Bull Salzburg gegen SK Rapid Wien (2. März 2014)",
+     "Sadio Mané in 2014"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Sadio Mané",
+      "Sadio Mané in 2014"
+     ]
+    ],
+    "photoKey": "bundesligafcredbullsalzburggegenskrapidwien24",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Sadio Mané in 2014\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2014, after he was 15",
+     "711 x 1653: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 9,
+      "roll": 1,
+      "eyes": 2,
+      "noseOffset": 0.09,
+      "sharp": 1061,
+      "quality": null,
+      "lum": 112,
+      "faceShare": 0.421,
+      "pitch": 8,
+      "faces": 1,
+      "facePx": 107
+     },
+     "face": {
+      "x": 0.45473670959472656,
+      "y": 0.08124817907810211,
+      "w": 0.21351397037506104,
+      "h": 0.0918782651424408,
+      "conf": 0.9075203537940979
+     },
+     "crop": {
+      "x": 0.2914,
+      "y": 0.0064,
+      "s": 0.5084,
+      "side": 361,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 62,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-03T11:14:34.474Z",
+  "sharpFloor": 600
  }
 }
