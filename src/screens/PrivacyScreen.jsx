@@ -4,6 +4,8 @@ import { APP_NAME } from "../lib/scoring.js";
 import { privacyH2, privacyP, privacyLi } from "./privacyStyles.js";
 import { isNativeShell } from "../lib/inAppBrowser.js";
 import BackArrow from "../components/BackArrow.jsx";
+import { useT } from "../i18n/index.js";
+import "../i18n/en.js"; // the full English table: not on Home's eager path
 
 // ─── PRIVACY POLICY SCREEN ────────────────────────────────────────────────────
 // Full-screen in-app overlay. Content is hardcoded (no network fetch, no
@@ -28,6 +30,9 @@ function changeConsent() {
 
 export const PrivacyScreen = React.memo(function PrivacyScreen({ onClose }) {
   const native = isNativeShell();
+  // The header is the Settings row's own words (st.privacy), so the row and
+  // the page it opens say the same thing. The policy below stays English.
+  const t = useT();
   return (
     <div style={{
       position: "fixed",
@@ -68,7 +73,7 @@ export const PrivacyScreen = React.memo(function PrivacyScreen({ onClose }) {
             outline: "none",
           }}
         ><BackArrow /></button>
-        <div style={{fontSize: 17, fontWeight: 800, letterSpacing: "-0.3px"}}>Privacy Policy</div>
+        <div style={{fontSize: 17, fontWeight: 800, letterSpacing: "-0.3px"}}>{t("st.privacy")}</div>
       </div>
       <div style={{maxWidth: 680, margin: "0 auto", padding: "28px 20px 80px", lineHeight: 1.7}}>
         <div className="brand-line"><img src="/icon-192.png" alt="" width="28" height="28" />{APP_NAME}</div>
