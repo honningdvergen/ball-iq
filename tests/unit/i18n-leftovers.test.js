@@ -1,5 +1,6 @@
 // i18n step 5, the leftovers of step 4: share texts, the countdown, Hot
-// Streak's and True or False's chrome, the install banner, Stump a mate, the
+// Streak's and True or False's chrome, the install banner, Stump a mate (retired
+// 3 Dec 2026, its keys gone), the
 // pre-boot onboarding shell and the iOS language list.
 //
 //   • ENGLISH IS BYTE-IDENTICAL. Every share builder is run over a grid of
@@ -53,11 +54,8 @@ const OLD = {
     return `${head}\n${title}\n${squares} ${score}/${found.length}\n${hearts}${streakLine}\n\nhttps://balliq.app/top10`;
   },
   challenge: (what, edition, game, s) => `${what} No. ${edition}: ${scoreLabel(game, s)}. Can you beat it?`,
-  stump: (missed, link) => (missed ? `This one got me 🙈 bet you can't get it either ⚽ ${link}` : `I got this one — bet you can't 😏 ⚽ ${link}`),
-  stumpPass: (got, link) => (got ? `Got it ✅ your turn 😏 ⚽ ${link}` : `It got me too 🙈 can YOU get it? ⚽ ${link}`),
   app: '⚽ Ball IQ — the football quiz for real fans. https://balliq.app/get',
 };
-const LINK = 'https://balliq.app/q?id=q_1f5bf2&qt=Who%3F&c=UCL';
 
 let store;
 beforeAll(() => { store = stubGlobals(); });
@@ -111,14 +109,12 @@ describe('English share texts are byte-identical', () => {
       expect(buildTop10ShareText(o)).toBe(OLD.top10(o));
     }
   });
-  it('DailyDone\'s challenge, Results\' and Stump a mate\'s stump texts, Settings\' share-the-app text', () => {
+  it('DailyDone\'s challenge text, Settings\' share-the-app text', () => {
     for (const [game, what] of [['footle', 'Footle'], ['trail', 'Transfer Trail'], ['top10', 'Top 10']]) {
       for (const s of [0, 1, 2, 3, 6, 10]) {
         expect(t('share.challenge', { what, edition: 150, score: scoreLabel(game, s, t) })).toBe(OLD.challenge(what, 150, game, s));
       }
     }
-    for (const missed of [true, false]) expect(t(missed ? 'share.stumpMissed' : 'share.stumpGot', { link: LINK })).toBe(OLD.stump(missed, LINK));
-    for (const got of [true, false]) expect(t(got ? 'share.stumpPassGot' : 'share.stumpPassMissed', { link: LINK })).toBe(OLD.stumpPass(got, LINK));
     expect(t('share.app')).toBe(OLD.app);
   });
   it('the sites build them from these keys', () => {
@@ -126,9 +122,7 @@ describe('English share texts are byte-identical', () => {
     // share.challenge is no longer built anywhere; the key and its English above stay in the table.
     expect(read('src/components/DailyDone.jsx')).toContain('const { text, full } = shareMessage({ game, score: myScore, grid: challengeGrid, url });');
     expect(read('src/components/DailyDone.jsx')).not.toContain('share.challenge');
-    // 24 Nov 2026: the results screens no longer offer Stump a mate (26 shares and 2 answers since
-    // September). The keys stay for links already sent; StumpScreen still passes them on.
-    expect(read('src/screens/StumpScreen.jsx')).toContain('t(gotIt ? "share.stumpPassGot" : "share.stumpPassMissed", { link: stumpLink(row) })');
+    // 3 Dec 2026: Stump a mate is retired and its share keys are gone (tests/unit/stump-retired.test.js).
     expect(read('src/screens/SettingsScreen.jsx')).toContain('const text = t("share.app");');
   });
   it('the countdown: "12h 0m", "5m", "soon", as lib/date.js formats it', () => {
@@ -148,7 +142,6 @@ describe('a Spanish player shares in Spanish', () => {
     expect(buildTop10ShareText({ number: 12, title: 'X', found: [true], lives: 3, streak: 5 })).toContain('\n🔥 Racha de 5 días en Top 10\n');
     expect(t('share.challenge', { what: 'Transfer Trail', edition: 61, score: scoreLabel('trail', 2, t) })).toBe('Transfer Trail n.º 61: 2 clubes. ¿Me superas?');
     expect(t('share.app')).toBe('⚽ Ball IQ: el quiz de fútbol para los que saben. https://balliq.app/get');
-    expect(t('share.stumpGot', { link: LINK })).toContain(LINK);
   });
   it('the countdown reads "12 h 0 min"', () => {
     expect(countdownText(12 * 3600000)).toBe('12 h 0 min');

@@ -7,7 +7,9 @@
    His rulings, so they are not undone: the coloured edge down the card's left
    stays; "Why?" stays yellow; the question's type stays the live 20/700 on about
    1.42 (22/800 was "clumsy"); the answer states are the strong ones (green with a
-   tick, red with a cross, the rest at half).
+   tick, red with a cross, the rest at half). SINCE 2 DEC 2026 the solo quiz's reveal
+   is the one further down ("THE ANSWER REVEAL"): there the edge and the wash go once
+   the question is answered, and "Why?" has no label; pass and play keeps all of this.
    Everything starts at .qq, the engine's phone wrapper, so the other screens that
    share .opt, .q-sticky-foot and .next-btn-primary (pass and play, online
    multiplayer, the wrong-answers review, Hot Streak) render as they did. Where a
@@ -115,6 +117,10 @@
 .qq .qq-w{flex:none;width:34px;height:34px;border-radius:11px;background:#1E222C;color:var(--t2);display:grid;place-items:center;font:700 13.5px/1 var(--font);}
 .qq .qq-w svg{display:block;}
 .qq .qq-ot{min-width:0;overflow-wrap:break-word;}
+/* True or false: "True" and "False" at 16/700, and an empty well ringed in --bd2 until the reveal
+   fills it with the tick or the cross (3 Dec 2026). */
+.quiz-wrap.qq .qq-o.is-tf{font:700 16px/1.3 var(--font);}
+.quiz-wrap.qq .qq-o.is-tf:not(.is-ok):not(.is-no) .qq-w{background:transparent;box-shadow:inset 0 0 0 1.5px var(--bd2);}
 /* The reveal: the right answer fills green with a tick, a wrong pick red with a
    cross, the others dim to half. The pop and the shake are app.css's, as today. */
 .quiz-wrap.qq .qq-o.correct,.quiz-wrap.qq .qq-o.is-ok{background:linear-gradient(180deg,#3C9A1E,#2E7C15);color:#fff;}
@@ -125,25 +131,105 @@
 /* True or false had a 0.2s ease on everything; it keeps it. */
 .quiz-wrap.qq .qq-o:not(.opt){transition:all 0.2s;}
 
-/* The verdict, where it shows (time ran out, a typed answer): a filled line. */
-.quiz-wrap.qq .qq-fb{margin-top:12px;padding:12px 14px;border:0;border-radius:14px;font:700 13.5px/1.3 var(--font);}
-.quiz-wrap.qq .qq-fb.correct{background:rgba(88,204,2,0.12);color:var(--grn-soft);}
-.quiz-wrap.qq .qq-fb.wrong{background:rgba(255,71,71,0.12);color:#FF8A8A;}
-.qq .qq-fb-t{display:inline-flex;align-items:center;gap:7px;min-width:0;}
-
-/* "Why?": a plain card, the bulb and the word in yellow, the explanation in the
-   body colour. The 0.4s fade is the one it had. */
+/* "Why?" in pass and play (the solo quiz's explanation is in the verdict panel below): a plain
+   card, the bulb and the word in yellow, the explanation in the body colour. The 0.4s fade is the
+   one it had. */
 .qq .qq-why{margin-top:16px;padding:16px 16px 18px;border-radius:20px;background:var(--s1);animation:fadeIn 0.4s ease-out;}
 .qq .qq-why-h{display:flex;align-items:center;gap:7px;font:700 13.5px/1 var(--font);color:var(--gold);}
 .qq .qq-why p{margin:10px 0 0;font:500 15px/1.45 var(--font);color:#C9CCD6;}
 
-/* The foot: "Report a problem" quiet and grey, then the ONE solid green Next with
-   its arrow, 56 high, flat (no glow). The foot is solid from the end of its own top room (22,
-   app.css), where its fade ran on to 40% of it and an answer's words showed through behind
-   "Report a problem" on a question with no "Why?" (30 Nov 2026). Not in pass and play. */
-.quiz-wrap.qq:not(.pp) .qq-foot{background:linear-gradient(to bottom,rgba(11,12,16,0) 0,var(--bg) 22px);}
+/* Pass and play's foot: "Report a problem" quiet and grey, then the ONE solid green Next with
+   its arrow, 56 high, flat (no glow). The solo quiz's foot is the verdict panel below. */
 .quiz-wrap.qq .qq-next{min-height:56px;padding:16px;font-size:17px;gap:8px;box-shadow:none;}
 .qq .qq-next svg{display:block;flex:none;}
+
+/* THE ANSWER REVEAL IN THE SOLO QUIZ (2 Dec 2026). The brief and the moving prototype Alex said
+   "yes build it" to: ball-iq-audit/2026-12-02/answer-reveal/BUILD-BRIEF.md and proto.mjs. One rule:
+   green always marks the right answer (a flat fill), whether you tapped it, missed it or ran out of
+   time; a wrong tap keeps the plain tile and gets a red ring; the verdict, the explanation and Next
+   are in a panel at the bottom; a right answer is a small moment. Everything here says :not(.pp) or
+   hangs on a class only QuizEngine prints (is-rev, qq-panel, qq-fly), so pass and play, which wears
+   this file too, is as it was: 62 high tiles, the gradient fills, "Why?" and its own foot. */
+/* Compact tiles on every phone (Alex: less height helps small phones): 50 high, 8 apart. */
+.quiz-wrap.qq:not(.pp) .qq-os{gap:8px;margin-top:12px;}
+.quiz-wrap.qq:not(.pp) .qq-o{min-height:50px;padding:8px 14px;}
+.quiz-wrap.qq:not(.pp) .qq-w{width:30px;height:30px;}
+/* The right answer: flat green, white words (5.4 to 1), a white tick in a lighter well. */
+.quiz-wrap.qq:not(.pp) .qq-o.correct,.quiz-wrap.qq:not(.pp) .qq-o.is-ok{background:#2C7A14;color:#fff;}
+/* Your wrong tap: the tile's own surface, a red ring inside it, a soft red cross. */
+.quiz-wrap.qq:not(.pp) .qq-o.wrong,.quiz-wrap.qq:not(.pp) .qq-o.is-no{background:var(--s1);box-shadow:inset 0 0 0 2px #FF5A5F;color:#fff;}
+.quiz-wrap.qq:not(.pp) .qq-o.wrong .qq-w,.quiz-wrap.qq:not(.pp) .qq-o.is-no .qq-w{background:rgba(255,71,71,0.2);color:#FF8A8A;}
+/* The others: full strength, their words and letter in the quiet grey (not faded with opacity). */
+.quiz-wrap.qq:not(.pp) .qq-o.neutral-after,.quiz-wrap.qq:not(.pp) .qq-o.is-dim{opacity:1;color:var(--t3);}
+.quiz-wrap.qq:not(.pp) .qq-o.neutral-after .qq-w,.quiz-wrap.qq:not(.pp) .qq-o.is-dim .qq-w{color:var(--t3);}
+/* Once answered the card is plain: no topic bar, no wash. Before, it is as it was. */
+.quiz-wrap.qq.is-rev .qq-card.has-k{background:var(--s1);}
+.quiz-wrap.qq.is-rev .qq-card.has-k::before{display:none;}
+
+/* The verdict panel: pinned to the bottom, full width, the tile surface with a light tint of the
+   verdict (green 10%, red 7%), a hairline along its top and no coloured stripe. The engine gives
+   the page bottom room for it (--qq-room, the panel's measured height), so nothing ends behind it.
+   It is never taller than half the screen: a long explanation scrolls inside it. */
+.quiz-wrap.qq.is-rev{padding-bottom:calc(var(--qq-room, 0px) + 24px);}
+.quiz-wrap.qq .qq-panel{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;flex-direction:column;gap:12px;max-height:50vh;margin:0;padding:14px 20px max(14px, env(safe-area-inset-bottom,0px));border-top:1px solid rgba(255,255,255,0.08);border-radius:22px 22px 0 0;background:var(--s1);}
+.quiz-wrap.qq.is-right .qq-panel{background:linear-gradient(rgba(88,204,2,0.10),rgba(88,204,2,0.10)),var(--s1);}
+.quiz-wrap.qq.is-miss .qq-panel,.quiz-wrap.qq.is-out .qq-panel{background:linear-gradient(rgba(255,71,71,0.07),rgba(255,71,71,0.07)),var(--s1);}
+/* Row one: a 32 round icon (a tint, a coloured glyph), then the word at 20/24, 800. It leaves 40
+   on the right for the flag. A typed miss adds "The answer: X" under the word. */
+.qq .qq-v{flex:none;display:flex;align-items:center;gap:12px;min-width:0;padding-right:40px;}
+.qq .qq-v-i{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:rgba(88,204,2,0.18);color:var(--grn-soft);}
+.qq.is-miss .qq-v-i,.qq.is-out .qq-v-i{background:rgba(255,71,71,0.18);color:#FF8A8A;}
+.qq .qq-v-i svg{display:block;}
+.qq .qq-v-w{display:flex;flex-direction:column;gap:2px;min-width:0;}
+.qq .qq-v-t{font:800 20px/24px var(--font);color:#fff;}
+.qq .qq-v-a{font:500 13.5px/18px var(--font);color:var(--t2);overflow-wrap:break-word;}
+.qq .qq-v-a strong{font-weight:700;color:#fff;}
+/* The explanation, with no "Why?" over it (Alex: "the text under is very obviously why"). */
+.qq .qq-v-why{flex:0 1 auto;min-height:0;overflow:auto;margin:-2px 0 2px;font:500 14px/1.45 var(--font);color:#C9CCD6;overflow-wrap:break-word;}
+.qq .qq-v-why:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px;}
+/* More below the fold of a capped explanation: its last 10px fade out (the last line stays readable), so a line cut at
+   "like a gamecock;" says there is more. Gone once it is scrolled to its end (3 Dec 2026). */
+.qq .qq-v-why.is-more{-webkit-mask-image:linear-gradient(#000 calc(100% - 10px),transparent);mask-image:linear-gradient(#000 calc(100% - 10px),transparent);}
+/* "Report a problem" is a 44 square flag in the panel's corner (its box is set where it is drawn,
+   QuizEngine.jsx, as before; its words are there for a screen reader, so its content names it). */
+.qq .qq-panel > button:not(.qq-next) svg{display:block;}
+
+/* THE MOMENT (prototype's timings). Only for a player who has not asked for less motion: the app's
+   switch (app.css, the top) shortens animations but keeps their delays, so everything that waits
+   is inside this query, and without it the end state is simply there. Next and a tap on a tile
+   advance at once, whatever is still moving. Fills are "backwards" where the thing is pressed
+   afterwards (Next keeps its own press). */
+@keyframes qqLift{0%{transform:scale(1)}35%{transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes qqGlow{0%{box-shadow:0 0 0 0 rgba(138,224,66,0)}40%{box-shadow:0 0 0 3px rgba(138,224,66,0.55),0 10px 34px rgba(88,204,2,0.45)}100%{box-shadow:0 0 0 0 rgba(138,224,66,0)}}
+@keyframes qqStep{0%{background:#1E222C;box-shadow:none}70%{background:#9BF25A;box-shadow:0 0 10px 2px rgba(138,224,66,0.7)}100%{background:#66E61A;box-shadow:none}}
+@keyframes qqRise{from{transform:translateY(100%)}to{transform:none}}
+@keyframes qqIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes qqPop{0%{opacity:0;transform:scale(.6)}15%{opacity:1;transform:scale(1.1)}35%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1)}}
+@keyframes qqFly{0%{opacity:0;transform:scale(.6)}15%{opacity:1;transform:scale(1.1)}35%{opacity:1;transform:scale(1)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.5)}}
+/* The "+1": a solid lime pill, 28 high, on the right end of your tile, that flies to your step
+   (in Survival, to the run's count) and fades as it lands. Drawn only inside the query below. */
+.qq .qq-fly{display:none;position:fixed;z-index:50;height:28px;padding:0 11px;border-radius:999px;background:var(--accent);color:var(--grn-ink);font:800 15px/28px var(--font);font-variant-numeric:tabular-nums;pointer-events:none;}
+@media (prefers-reduced-motion: no-preference){
+  /* Your right tap: the tile pops (1 to 1.06 and back to its own size, 420 ms) under a lime glow
+     that rises and fades (900 ms). */
+  .quiz-wrap.qq.is-right:not(.pp) .qq-o.correct,.quiz-wrap.qq.is-right:not(.pp) .qq-o.is-ok{position:relative;z-index:2;animation:qqLift 420ms cubic-bezier(.2,.9,.3,1.2) both,qqGlow 900ms ease-out both;}
+  /* A miss or time's up: the right answer fills at once and pops 200 ms later. No glow. */
+  .quiz-wrap.qq.is-miss:not(.pp) .qq-o.correct,.quiz-wrap.qq.is-miss:not(.pp) .qq-o.is-ok,.quiz-wrap.qq.is-out:not(.pp) .qq-o.correct,.quiz-wrap.qq.is-out:not(.pp) .qq-o.is-ok{animation:qqLift 420ms cubic-bezier(.2,.9,.3,1.2) 200ms both;}
+  /* True or false's wrong tap shakes as a multiple-choice one does (app.css, .opt.wrong). */
+  .quiz-wrap.qq:not(.pp) .qq-o.is-no{animation:optWrongShake 260ms cubic-bezier(0.36,0.07,0.19,0.97);}
+  .qq .qq-fly{display:block;animation:qqFly 900ms cubic-bezier(.5,0,.3,1) 250ms both;}
+  /* Its step is off screen: the "+1" pops on the tile and fades in place. */
+  .qq .qq-fly.is-stay{animation:qqPop 900ms ease-out 250ms both;}
+  /* Your step stays its unanswered grey until the "+1" lands, then fills with a short brighten. */
+  .qq.is-right .qq-steps i.is-new{animation:qqStep 300ms ease-out 1000ms both;}
+  /* The panel rises at 180 ms (260 ms); Next fades up into it at 520 ms (220 ms). */
+  .quiz-wrap.qq .qq-panel{animation:qqRise 260ms cubic-bezier(.2,.8,.2,1) 180ms backwards;}
+  .quiz-wrap.qq .qq-panel .qq-next{animation:qqIn 220ms ease-out 520ms backwards;}
+}
+
+/* The leave sheet (QuizEngine.jsx): its first button takes focus as the sheet opens. The ring is
+   the keyboard's; the engine says when the last thing pressed was not a key. */
+.modal-box.qq-quiet .modal-btn:focus-visible{outline:none;}
 
 /* The hard-question moment, as before, with lucide's trophy for the emoji. */
 /* The badge for a hard question. It stood on the steps, where the title is now: its middle is in the
@@ -157,4 +243,18 @@
 @media (max-width: 359px){
   .qq .qq-hd{gap:10px;}
   .qq .qq-card{padding:20px 16px 22px 22px;}
+}
+/* Short phones (under 700 tall, an iPhone SE) in the solo quiz: ONE layout, nothing folds away. The
+   card is a little tighter and 14 under what is over it, from the first question on (so nothing
+   moves at the reveal), and the explanation is three lines at most and scrolls inside the panel,
+   so the panel never covers the last answer. After the rule above on purpose: at 320 by 568 this
+   one is the card's padding. */
+@media (max-height: 699px){
+  .quiz-wrap.qq:not(.pp) .qq-card{padding:16px 18px 18px 20px;}
+  .quiz-wrap.qq:not(.pp) .qq-steps.is-row ~ .qq-card,.quiz-wrap.qq:not(.pp) .qq-top ~ .qq-card{margin-top:14px;}
+  .qq .qq-v-why{max-height:calc(1.45em * 3);}
+}
+/* Under 600 tall (320 by 568) two lines, which gives the tiles about 20px back (3 Dec 2026). */
+@media (max-height: 599px){
+  .qq .qq-v-why{max-height:calc(1.45em * 2);}
 }

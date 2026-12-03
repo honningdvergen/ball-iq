@@ -730,9 +730,10 @@ describe('The player-facing faults of 13 Oct', () => {
   it('a timed question holds a full clock for a moment before it drains, on one deadline', () => {
     const quiz = read('screens/QuizEngine.jsx');
     expect(quiz).toMatch(/export const READ_GRACE_MS = \d+;/);
-    expect(quiz).toMatch(/const deadline = Date\.now\(\) \+ READ_GRACE_MS \+ timerDuration \* 1000;/);
+    // One deadline still, held in clockRef since 3 Dec 2026 so the leave sheet can pause it.
+    expect(quiz).toMatch(/clockRef\.current = \{ at: Date\.now\(\) \+ READ_GRACE_MS \+ timerDuration \* 1000, held: null \};/);
     expect(quiz).toMatch(/const timeoutMs = READ_GRACE_MS \+ \(timerDuration \* 1000\) \+ 100;/);
-    expect(quiz).toMatch(/Math\.min\(timerDuration, Math\.max\(0, Math\.ceil\(\(deadline - Date\.now\(\)\) \/ 1000\)\)\)/);
+    expect(quiz).toMatch(/Math\.min\(timerDuration, Math\.max\(0, Math\.ceil\(\(c\.at - Date\.now\(\)\) \/ 1000\)\)\)/);
   });
   it('Transfer Trail is a new screen on a new day, and History shows today to a player with no past days', () => {
     // (16 Nov 2026: the key also counts game challenge links opened in a native shell.)

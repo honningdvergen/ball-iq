@@ -11,8 +11,8 @@ const app = readFileSync(new URL('../../src/App.jsx', import.meta.url), 'utf8');
 describe('a stored league sheet does not open on top of a game', () => {
   it('a page opened on a game, quiz, challenge, room or tab is not a return to the sheet', () => {
     const re = new RegExp(app.match(/return \/(\[\?&\]\(game\|[^/]+)\/\.test\(window\.location\.search/)[1]);
-    for (const q of ['?game=daily', '?game=footle&x=1', '?utm=a&club=arsenal', '?quiz=premier-league', '?join=ABC234', '?c=xyz', '?tab=profile', '?stump=q_ab12']) expect(re.test(q), q).toBe(true);
-    for (const q of ['', '?code=abc&state=def', '?utm_source=x', '?gameplay=1', '?l=token']) expect(re.test(q), q).toBe(false);
+    for (const q of ['?game=daily', '?game=footle&x=1', '?utm=a&club=arsenal', '?quiz=premier-league', '?join=ABC234', '?c=xyz', '?tab=profile']) expect(re.test(q), q).toBe(true);
+    for (const q of ['', '?code=abc&state=def', '?utm_source=x', '?gameplay=1', '?l=token', '?stump=q_ab12']) expect(re.test(q), q).toBe(false);
   });
   it('the sheet is dropped, and cleared, when the page opened on something', () => {
     const init = app.slice(app.indexOf('const [leagueSheet, setLeagueSheetRaw] = useState(() => {'), app.indexOf('const setLeagueSheet = useCallback('));

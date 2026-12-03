@@ -1,7 +1,7 @@
 // Footle (Football Wordle) game utilities. The answer schedule, grading
 // algorithm, and solve-streak walker all live here so the FootballWordle
-// game screen, FootleHero card on Home, and PuzzleReviewScreen all read
-// from one source of truth.
+// game screen, the daily surfaces and the share builders all read from one
+// source of truth.
 
 import { dateToYMD } from "./date.js";
 
@@ -207,9 +207,8 @@ export const WORDLE_ANSWER_LOG = [
 ];
 
 // Answer lookup for a specific day index. Pulled out of getWordleAnswer()
-// so anywhere that needs the puzzle for a non-today date (e.g.
-// PuzzleReviewScreen reviewing an arbitrary date) shares one source of
-// truth. Days covered by WORDLE_ANSWER_LOG (Footle #1..#400) read the
+// so anywhere that needs the puzzle for a non-today date shares one source
+// of truth. Days covered by WORDLE_ANSWER_LOG (Footle #1..#400) read the
 // frozen log; only days beyond the horizon fall back to the stride formula
 // — extend the log before #400 arrives (~2027-06-07). The plain
 // `dayIndex % len` formula MUST NOT be used — it computes a different

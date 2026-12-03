@@ -26,7 +26,7 @@ const strict = process.argv.includes('--strict');
 // is not translatable text.
 const NAMES = [
   'Ball IQ', 'Footle', 'Daily 7', 'Transfer Trail', 'Mystery Player', 'Top 10', 'Draft', 'Stadiums',
-  'Hot Streak', 'Tiki Taka Toe', 'Shithousery HQ', 'Shithousery', 'Stump a mate', 'Stitch-up', 'Stitch up',
+  'Hot Streak', 'Tiki Taka Toe', 'Shithousery HQ', 'Shithousery', 'Stitch-up', 'Stitch up',
   'True or False', 'Premier League', 'La Liga', 'Bundesliga', 'Serie A', 'Ligue 1', 'Champions League',
   'Europa League', 'World Cup', 'Instagram', 'TikTok', 'WhatsApp', 'iMessage', 'Messenger', 'Telegram',
   'Facebook', 'Reddit', 'Threads', 'Bluesky', 'YouTube', 'Google', 'Apple', 'App Store', 'Google Play',

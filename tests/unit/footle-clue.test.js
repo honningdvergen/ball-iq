@@ -44,7 +44,7 @@ describe('footle clue', () => {
   });
 
   it('is the one head every share builder prints', () => {
-    for (const f of ['games/FootballWordle.jsx', 'components/FootleHero.jsx', 'screens/ReviewScreens.jsx']) {
+    for (const f of ['games/FootballWordle.jsx', 'components/FootleHero.jsx']) {
       const s = src(f);
       expect(s, f).toMatch(/footleShareHead\(/);
       expect(s, f).not.toMatch(/Footle\$\{tag\}/);

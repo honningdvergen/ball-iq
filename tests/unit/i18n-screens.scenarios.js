@@ -22,12 +22,11 @@ import ResultFoot, { ReportLink } from '../../src/components/ResultFoot.jsx';
 import ChallengeBanner from '../../src/components/ChallengeBanner.jsx';
 import { HotStreakResults, TrueFalseResults } from '../../src/screens/ModeResults.jsx';
 import { Results } from '../../src/screens/ResultsScreen.jsx';
-import { DailyReviewScreen, PuzzleReviewScreen, Mini7Strip } from '../../src/screens/ReviewScreens.jsx';
+import { DailyReviewScreen, Mini7Strip } from '../../src/screens/ReviewScreens.jsx';
 import { DailyTabScreen } from '../../src/screens/DailyScreen.jsx';
 import { ProfileScreen, FriendProfileScreen, BlockedUsersScreen } from '../../src/screens/ProfileScreen.jsx';
 import { SettingsScreen } from '../../src/screens/SettingsScreen.jsx';
 import { OnboardingScreen } from '../../src/screens/OnboardingScreen.jsx';
-import { footleAnswerFor } from '../../src/lib/wordle.js';
 import { getWordleDateKey } from '../../src/lib/wordleStatus.js';
 import { dateToYMD } from '../../src/lib/date.js';
 
@@ -145,21 +144,13 @@ const ALL = [
 ];
 const HIST = { [ymd(1)]: 5, [ymd(3)]: 7, [ymd(8)]: 2 };
 const review = (props) => () => React.createElement(DailyReviewScreen, { date: TODAY, score: 4, dailyHistory: HIST, onBack: noop, ...props });
-const puzzle = (props) => () => React.createElement(PuzzleReviewScreen, { date: TODAY, onBack: noop, ...props });
 const reviewScenarios = () => {
-  const a = footleAnswerFor(TODAY);
-  const miss = (n) => 'QWZXVJKYBP'.slice(0, a.length).split('').map((c, i) => (c === a[i] ? 'Q' : 'QWZXVJKYBP'[(i + n) % 10])).join('');
   return [
     ['review: daily 7 today, full review, day 1 streak', {}, review({ allAnswers: ALL, loginStreak: 1 })],
     ['review: daily 7 a past day, missed answers only, 4-day streak', {}, review({ date: day(3), score: 6, wrongAnswers: WRONG.slice(0, 1), loginStreak: 4 })],
     ['review: daily 7, two missed answers', {}, review({ date: day(1), score: 5, wrongAnswers: WRONG })],
     ['review: daily 7, nothing recorded', {}, review({ date: day(8), score: 2 })],
     ['review: the 7-day strip alone', {}, () => React.createElement(Mini7Strip, { history: HIST, today: TODAY })],
-    ['review: footle won in 1', {}, puzzle({ guesses: [a], status: 'won' })],
-    ['review: footle won in 4, clue, hard', {}, puzzle({ guesses: [miss(1), miss(2), miss(3), a], status: 'won', clue: true, hard: true })],
-    ['review: footle won in 6', {}, puzzle({ guesses: [miss(1), miss(2), miss(3), miss(4), miss(5), a], status: 'won' })],
-    ['review: footle lost', {}, puzzle({ guesses: [1, 2, 3, 4, 5, 6].map(miss), status: 'lost' })],
-    ['review: footle, nothing recorded', {}, puzzle({ guesses: [], status: 'playing' })],
   ];
 };
 

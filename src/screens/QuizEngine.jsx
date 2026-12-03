@@ -12,7 +12,7 @@ import ReportButton from "../components/ReportButton.jsx";
 import { QUIZ_LEAGUE_FLAGS, QUIZ_TOPIC_ICONS, LEGENDS_ICON, topicAnswersQuestion } from "../lib/quizTopicMarks.js";
 import { questionCardStyle } from "../lib/questionAccent.js";
 import "./quizQuestion.css";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { catLabel, chipLabel, clubHexToRgba, clubReadableText, LETTERS, TIMINGS, checkTyped, getACSuggestions, norm } from "../App.jsx";
 import { haptic, playSound } from "../lib/feedback.js";
 import { qTagStyle, qCardStyle } from "../lib/ballIqCard.js";
@@ -179,6 +179,13 @@ export function TypedInput({ question, diff, hintsEnabled, onAnswer }) {
 // ─── QUIZ ENGINE ──────────────────────────────────────────────────────────────
 // How long a timed question sits with a full clock before it starts to drain.
 export const READ_GRACE_MS = 800;
+
+// Display only: a no-break space before a sentence's last word, so that word is never alone on
+// the last line. The sentence itself is untouched.
+const lastTwoTied = (s) => String(s).replace(/ (\S+)$/, "\u00a0$1");
+
+// The figure a right answer sends to your step. A number, the same in every language.
+const PLUS_ONE = "+1";
 
 // THE PHONE AND THE WIDE WINDOW (26 Nov 2026). Under 1024 wide the question and
 // the reveal are the drawing Alex approved ("Yes, build it": ball-iq-audit/
@@ -364,11 +371,26 @@ export function QuizEngine({ questions, mode, diff, timerEnabled, timerSecondsOv
   // the final question's just-added bonus rather than a pre-bonus stale value.
   useEffect(() => { prevTimeLeftRef.current = timeLeft; timeLeftRef.current = timeLeft; }, [timeLeft]);
   const [showQuit, setShowQuit] = useState(false);
+  // THE CLOCK STOPS UNDER THE LEAVE SHEET (3 Dec 2026, design ruling). The question's one
+  // deadline lives here; while the sheet is open its remaining time is held and nothing counts,
+  // and "Keep playing" starts the same time again. The sheet's scrim already blurs the board
+  // (app.css .modal-overlay, blur 10), so the pause is no free look at the answers.
+  const clockRef = useRef({ at: 0, held: null });
   // Focus trap + Escape + back-gesture for the quit sheet. The App-wide
   // dialog/hook count masked this sheet having none until the engine got its
   // own file (E16, brick 9) and the a11y-structure test counted it alone.
   const quitRef = useRef(null);
   useModalA11y({ isOpen: showQuit, onClose: () => setShowQuit(false), ref: quitRef });
+  // The sheet's first button takes focus as it opens (the hook above), and WebKit drew the
+  // keyboard's focus ring on it for a player who had only touched the screen. The ring is for
+  // the keyboard: it shows when the last thing pressed was a key (2 Dec 2026).
+  const [keyNav, setKeyNav] = useState(false);
+  useEffect(() => {
+    const onKey = () => setKeyNav(true), onPtr = () => setKeyNav(false);
+    window.addEventListener("keydown", onKey, true);
+    window.addEventListener("pointerdown", onPtr, true);
+    return () => { window.removeEventListener("keydown", onKey, true); window.removeEventListener("pointerdown", onPtr, true); };
+  }, []);
   // First-session audit 2026-08-30 (#4): coming from the untimed Daily 7, a
   // timed run's clock was already draining before the player could read Q1 —
   // the first ~2 seconds of every club quiz were stolen. Timed modes now hold
@@ -483,6 +505,11 @@ export function QuizEngine({ questions, mode, diff, timerEnabled, timerSecondsOv
   const isTyped = q?.type === "typed";
   const isTF = q?.type === "tf";
   const answered = selected !== null || typedResult !== null;
+  // Your own right answer. A timeout also puts the right index in `selected` (so its tile can
+  // show), which is why the tile's class alone cannot say whether you got it.
+  const gotIt = answered && !timedOut && (isTF
+    ? ((selected === 1) === (q?.a === true || q?.a === 1))
+    : (selected === q?.a || typedResult === "correct"));
 
   // Bring the explanation to the player instead of hoping they scroll.
   //
@@ -500,6 +527,23 @@ export function QuizEngine({ questions, mode, diff, timerEnabled, timerSecondsOv
   // `center` parks the paragraph in open space with the CTA below it.
   // rAF because the panel has a 0.4s fadeIn and is not laid out at effect time.
   const whyRef = useRef(null);
+  // The phone's reveal (see "THE REVEAL" over the phone's markup): the wrapper and the panel,
+  // measured so the page gets bottom room equal to the panel's height; whether the explanation
+  // scrolls inside the panel; and the "+1" of a right answer.
+  const wrapRef = useRef(null);
+  const panelRef = useRef(null);
+  const hintRef = useRef(null);
+  const [hintScrolls, setHintScrolls] = useState(false);
+  // More of the explanation below the panel's fold: a 24px fade says so, gone at its end.
+  const [hintMore, setHintMore] = useState(false);
+  const [fly, setFly] = useState(null);
+  // THE QUESTION STEPS DOWN ON A SMALL SCREEN (3 Dec 2026, Alex: "yes add the step down"). On a
+  // phone under 700 tall the verdict panel takes about 182 (under 600) or 202 of the bottom, and
+  // the reveal scrolls the page so the last answer clears it; with a long question and Larger Text
+  // that pushed the question's first lines off the top. Before the answer, while the question
+  // card plus every answer is taller than the room above the panel, the question goes 20, 18, 17:
+  // never smaller than the answers (17). Decided once per question, so nothing moves at the reveal.
+  const qRef = useRef(null);
   useEffect(() => {
     const el = whyRef.current;
     if (!answered || !el) return undefined;
@@ -550,6 +594,80 @@ const CTA_INSET = (() => {
     });
     return () => cancelAnimationFrame(id);
   }, [answered, idx]);
+  // The page's bottom room is the panel's own height, kept true while the panel changes (a
+  // report sent, the phone turned), so nothing ends behind it. And the explanation takes
+  // keyboard focus only where it scrolls inside the panel.
+  const panelUp = answered && !!showNext;
+  useEffect(() => {
+    const wrap = wrapRef.current, panel = panelRef.current;
+    if (!wrap) return undefined;
+    if (!panel) { wrap.style.removeProperty("--qq-room"); setHintScrolls(false); return undefined; }
+    const measure = () => {
+      try {
+        wrap.style.setProperty("--qq-room", `${Math.ceil(panel.getBoundingClientRect().height)}px`);
+        const h = hintRef.current;
+        const scrolls = !!h && h.scrollHeight > h.clientHeight + 1;
+        setHintScrolls(scrolls);
+        setHintMore(scrolls && h.scrollTop + h.clientHeight < h.scrollHeight - 1);
+      } catch { /* older WebViews */ }
+    };
+    measure();
+    // No answer may end behind the panel. On most questions none does; a long question on a
+    // small phone (seven lines at 320 by 568) leaves tiles under it. Then the page moves by the
+    // least that brings the LAST tile 12 clear of the panel, so every answer shows, not only the
+    // marked ones (3 Dec 2026, design review: at 320 a right tap on A scrolled A into view and left
+    // three answers under the panel). At once, not smoothly (the note on the effect above says
+    // why), and once per reveal.
+    try {
+      const top = window.innerHeight - panel.getBoundingClientRect().height;
+      let low = 0;
+      wrap.querySelectorAll(".qq-o").forEach((el) => { low = Math.max(low, el.getBoundingClientRect().bottom); });
+      const over = low - (top - 12);
+      if (low && over > 0) window.scrollBy({ top: Math.ceil(over), behavior: "auto" });
+    } catch { /* older WebViews */ }
+    const ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(measure) : null;
+    ro?.observe(panel);
+    window.addEventListener("resize", measure);
+    return () => { ro?.disconnect(); window.removeEventListener("resize", measure); };
+  }, [panelUp, idx]);
+  useLayoutEffect(() => {
+    const h = qRef.current, wrap = wrapRef.current;
+    if (!h) return;
+    h.style.removeProperty("font-size");
+    if (!wrap || wide) return;
+    try {
+      const vh = window.innerHeight;
+      if (vh >= 700) return;
+      const room = vh - (vh < 600 ? 182 : 202) - 12;
+      const card = h.closest(".qq-card") || h;
+      const fits = () => {
+        const tiles = wrap.querySelectorAll(".qq-os .qq-o");
+        if (!tiles.length) return true;
+        return tiles[tiles.length - 1].getBoundingClientRect().bottom - card.getBoundingClientRect().top <= room;
+      };
+      for (const px of [18, 17]) { if (fits()) break; h.style.fontSize = `${px}px`; }
+    } catch { /* no window */ }
+  }, [idx, wide]);
+  // The "+1" of a right answer: from the right end of your tile to your step (Survival has no
+  // steps: to its run's count in the header). Measured once, after the reveal has painted.
+  // Never for a player who asked for less motion, and never when either end is missing (a
+  // typed answer has no tile).
+  useEffect(() => {
+    if (!gotIt || wide) { setFly(null); return; }
+    try {
+      if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
+      const wrap = wrapRef.current;
+      const tile = wrap?.querySelector(".qq-o.correct, .qq-o.is-ok");
+      const to = wrap?.querySelector(".qq-steps i.is-new, .qq-run");
+      if (!tile || !to || !to.getClientRects().length) return;
+      const r = tile.getBoundingClientRect(), g = to.getBoundingClientRect();
+      const midY = r.top + r.height / 2;
+      // A step scrolled off the top (320 by 568) is no place to fly: the "+1" pops on the tile
+      // and fades there, and the step lights on its own (3 Dec 2026, design review).
+      if (g.bottom < 0 || g.top > window.innerHeight) { setFly({ stay: true, style: { left: r.right - 64, top: midY - 14 } }); return; }
+      setFly({ stay: false, style: { left: r.right - 64, top: midY - 14, "--dx": `${g.left + g.width / 2 - (r.right - 44)}px`, "--dy": `${g.top - midY}px` } });
+    } catch { /* no window */ }
+  }, [gotIt, idx, wide]);
 
   // A NEW QUESTION STARTS AT THE TOP. The scroll above moves the page to show
   // the explanation, and nothing moved it back: the next question is shorter,
@@ -732,10 +850,12 @@ const CTA_INSET = (() => {
     // "absolutely hated" those (6 Sept). The bar simply stays full for
     // READ_GRACE_MS and then runs its whole length. Same single deadline for
     // the display and the timeout, as the note above requires.
-    const deadline = Date.now() + READ_GRACE_MS + timerDuration * 1000;
+    clockRef.current = { at: Date.now() + READ_GRACE_MS + timerDuration * 1000, held: null };
     let warned = false;
     timerRef.current = setInterval(() => {
-      const left = Math.min(timerDuration, Math.max(0, Math.ceil((deadline - Date.now()) / 1000)));
+      const c = clockRef.current;
+      if (c.held != null) return; // the leave sheet is open: nothing counts
+      const left = Math.min(timerDuration, Math.max(0, Math.ceil((c.at - Date.now()) / 1000)));
       // Fire the 5-second warning on the CROSSING, not on an exact equality —
       // a stall can jump straight past any single value.
       if (!warned && left <= 5 && left > 0) { warned = true; try { haptic("select"); } catch {} }
@@ -744,7 +864,12 @@ const CTA_INSET = (() => {
     }, 250);
     // Separate effect watches for timeout (avoids stale closure entirely)
     const timeoutMs = READ_GRACE_MS + (timerDuration * 1000) + 100;
-    answerTimeoutRef.current = setTimeout(() => {
+    const fire = () => {
+      // The deadline can have moved (a pause under the leave sheet): wait on, never early.
+      const c = clockRef.current;
+      if (c.held != null) { answerTimeoutRef.current = setTimeout(fire, 250); return; }
+      const wait = c.at + 100 - Date.now();
+      if (wait > 0) { answerTimeoutRef.current = setTimeout(fire, wait); return; }
       // Phase 5x: capture timeout into allAnswers so the Daily review
       // screen renders this question with a "timed out" tag instead of
       // dropping it. Same shape as a wrong MCQ answer; userIdx=-1.
@@ -806,9 +931,17 @@ const CTA_INSET = (() => {
         });
         return s;
       });
-    }, timeoutMs);
+    };
+    answerTimeoutRef.current = setTimeout(fire, timeoutMs);
     return () => { clearInterval(timerRef.current); clearTimeout(answerTimeoutRef.current); };
   }, [idx, timed, done, isTyped, armed]);
+  // Hold the clock while the leave sheet is open, and give the same time back when it closes.
+  useEffect(() => {
+    const c = clockRef.current;
+    if (!timed || !c.at) return;
+    if (showQuit && c.held == null) c.held = Math.max(0, c.at - Date.now());
+    else if (!showQuit && c.held != null) { c.at = Date.now() + c.held; c.held = null; }
+  }, [showQuit, timed]);
 
   if (done) return null;
   if (!q) return (
@@ -826,16 +959,18 @@ const CTA_INSET = (() => {
   const doneN = idx + (answered ? 1 : 0);
   const quitSheet = showQuit && (
         <div className="modal-overlay" onClick={() => setShowQuit(false)}>
-          <div ref={quitRef} tabIndex={-1} className="modal-box" role="dialog" aria-modal="true" aria-labelledby="quit-title" onClick={e => e.stopPropagation()}>
+          <div ref={quitRef} tabIndex={-1} className={`modal-box${keyNav ? "" : " qq-quiet"}`} role="dialog" aria-modal="true" aria-labelledby="quit-title" onClick={e => e.stopPropagation()}>
             <div className="modal-grab" aria-hidden="true" />
             {/* The stake, not a generic warning (2026-09-06, Alex: "this screen
                 also looks dull"): a sheet in the app's vocabulary — icon well,
                 what is actually on the line, one green primary, a quiet exit. */}
             <div className="modal-head">
               <div className="modal-title" id="quit-title">{t("quiz.leave")}</div>
+              {/* lastTwoTied: the line's last word never stands alone on a line of its own
+                  ("quit."). The words are the keys', unchanged. */}
               <div className="modal-body">{doneN > 0
-                ? rich(t("quiz.leaveBody"), { score: <strong>{score}</strong>, n: <strong>{doneN}</strong> })
-                : t("quiz.leaveLost")}</div>
+                ? rich(lastTwoTied(t("quiz.leaveBody")), { score: <strong>{score}</strong>, n: <strong>{doneN}</strong> })
+                : lastTwoTied(t("quiz.leaveLost"))}</div>
             </div>
             <div className="modal-btns">
               <button className="modal-btn modal-cancel" onClick={() => setShowQuit(false)}>{t("quiz.keepPlaying")}</button>
@@ -1298,7 +1433,7 @@ const CTA_INSET = (() => {
   const steps = !survival && (
     <div className="qq-steps is-row" role="img" aria-label={t("quiz.stepsAria", { n: idx + 1, total, right: score })}>
       {Array.from({ length: total }, (_, i) => (
-        <i key={i} className={i < marks.length ? (marks[i] ? "ok" : "no") : (i === marks.length && !answered ? "cur" : "")} />
+        <i key={i} className={i < marks.length ? (marks[i] ? (answered && i === marks.length - 1 ? "ok is-new" : "ok") : "no") : (i === marks.length && !answered ? "cur" : "")} />
       ))}
     </div>
   );
@@ -1339,8 +1474,13 @@ const CTA_INSET = (() => {
     return { id: q?.id, q: q?.q, picked, correct, mode };
   };
 
+  // THE REVEAL (2 Dec 2026; quizQuestion.css, "THE ANSWER REVEAL"). One verdict for the tiles,
+  // the card, the steps and the panel: right (your own right answer), miss, or out (of time).
+  const verdict = !answered ? "" : gotIt ? "right" : timedOut ? "out" : "miss";
+  const VerdictIcon = gotIt ? Check : timedOut ? Timer : X;
+
   return (
-    <div className="quiz-wrap qq">
+    <div ref={wrapRef} className={`quiz-wrap qq${verdict ? ` is-rev is-${verdict}` : ""}`}>
       {hardRightBurst && <HardRightBurst />}
       {/* The trophy is lucide's, not the 🏆 emoji the wide window still prints. */}
       {hardRightBurst && <div className="qq-hard"><Trophy size={14} strokeWidth={2.6} aria-hidden="true" />{t("quiz.hardNailedTxt")}</div>}
@@ -1373,7 +1513,7 @@ const CTA_INSET = (() => {
           <span className="q-ctr qq-n">{t("quiz.q", { n: idx + 1 })}</span>
         </div>}
         {/* noBreakScores: display only (keeps "6-1" on one line); q.q itself is untouched. */}
-        <h2 className="qq-q">{noBreakScores(qv.q)}</h2>
+        <h2 ref={qRef} className="qq-q">{noBreakScores(qv.q)}</h2>
       </section>
 
       {isTF ? (
@@ -1387,12 +1527,18 @@ const CTA_INSET = (() => {
             const isChosen = selected === (val ? 1 : 0);
             const st = !isAnswered ? "" : isCorrect ? " is-ok" : isChosen ? " is-no" : " is-dim";
             return (
-              <button key={`${idx}-${val}`} className={`qq-o${st}`} disabled={isAnswered}
-                onClick={() => { haptic("select"); handleMCQ(val ? 1 : 0); }}
+              // Sentence case and an empty well, no A or B (3 Dec 2026, Alex: "alright go ahead"); an
+              // answered tile advances on a tap, as a multiple-choice one does.
+              <button key={`${idx}-${val}`} className={`qq-o is-tf${st}`} aria-disabled={isAnswered || undefined}
+                onClick={() => {
+                  if (!isAnswered) { haptic("select"); handleMCQ(val ? 1 : 0); return; }
+                  if (showNext) doAdvance(showNext.ns, showNext.nb, showNext.correct);
+                }}
                 onPointerDown={e => { if (!isAnswered) e.currentTarget.style.transform = "scale(0.97)"; }}
-                onPointerUp={e => { e.currentTarget.style.transform = ""; }}>
-                <span className="qq-w">{isAnswered && isCorrect ? <Check size={18} strokeWidth={3} aria-hidden="true" /> : isAnswered && isChosen ? <X size={16} strokeWidth={3} aria-hidden="true" /> : LETTERS[k]}</span>
-                <span className="qq-ot">{t(val ? "quiz.true" : "quiz.false")}</span>
+                onPointerUp={e => { e.currentTarget.style.transform = ""; }}
+                onPointerLeave={e => { e.currentTarget.style.transform = ""; }}>
+                <span className="qq-w">{isAnswered && isCorrect ? <Check size={18} strokeWidth={3} aria-hidden="true" /> : isAnswered && isChosen ? <X size={16} strokeWidth={3} aria-hidden="true" /> : null}</span>
+                <span className="qq-ot">{t(val ? "quiz.trueWord" : "quiz.falseWord")}</span>
               </button>
             );
           })}
@@ -1441,50 +1587,39 @@ const CTA_INSET = (() => {
         }} />
       )}
 
-      {/* The verdict: heard when a tile already shows it, seen when none can
-          (time ran out, or a typed answer). Same rule as the wide branch. */}
-      {answered && (() => {
-        const gotIt = !timedOut && (isTF
-          ? ((selected === 1) === (q?.a === true || q?.a === 1))
-          : (selected === q?.a || typedResult === "correct"));
-        const Mark = gotIt ? Check : timedOut ? Timer : X;
-        return (
-          <div role="status" className={`feedback qq-fb ${gotIt ? "correct" : "wrong"}${!timedOut && !isTyped ? " sr-only" : ""}`}>
-            <span className="qq-fb-t"><Mark size={15} strokeWidth={2.6} aria-hidden="true" />{
-              gotIt ? t("quiz.rightWord")
-                : timedOut ? t("quiz.timesUp")
-                : isTyped ? q.typed_a
-                : t("quiz.wrongWord")
-            }</span>
-          </div>
-        );
-      })()}
+      {/* The "+1" of a right answer, on its way from your tile to your step. Decoration: the
+          verdict below says it in words. */}
+      {fly && gotIt && <span key={`fly-${idx}`} className={`qq-fly${fly.stay ? " is-stay" : ""}`} aria-hidden="true" style={fly.style} onAnimationEnd={() => setFly(null)}>{PLUS_ONE}</span>}
 
-      {/* "Why?": a plain card, the yellow bulb and word (Alex: "why in yellow is
-          good"), then the question's own explanation. Only when it has one. It
-          still brings itself into view (the effect on whyRef above). */}
-      {answered && qv?.hint && (
-        <div ref={whyRef} className="qq-why">
-          <div className="qq-why-h"><Lightbulb size={16} strokeWidth={2.2} aria-hidden="true" />{t("quiz.why")}</div>
-          <p>{qv.hint}</p>
-        </div>
-      )}
-
-      {/* The foot, as before: the quiet report row above the one solid button. */}
+      {/* The verdict panel, pinned to the bottom: the icon and the word (seen now on every
+          answer, and still a status for a screen reader), a typed miss's answer, the question's
+          own explanation with no "Why?" over it, the flag in the corner, then the one solid
+          Next. The old verdict line, the "Why?" card and the foot are not drawn on a phone. */}
       {answered && showNext && (
-        <div className="q-sticky-foot qq-foot">
+        <div ref={panelRef} className="qq-panel">
+          <div role="status" className="qq-v">
+            <span className="qq-v-i"><VerdictIcon size={18} strokeWidth={timedOut ? 2.6 : 3} aria-hidden="true" /></span>
+            <span className="qq-v-w">
+              <b className="qq-v-t">{t(gotIt ? "quiz.rightWord" : timedOut ? "quiz.timesUp" : "quiz.wrongWord")}</b>
+              {isTyped && !gotIt && q?.typed_a && <span className="qq-v-a">{rich(t("quiz.theAnswer"), { answer: <strong>{q.typed_a}</strong> })}</span>}
+            </span>
+          </div>
+          {/* A scrolling region must be reachable from a keyboard, so it takes focus only then. */}
+          {qv?.hint && <p ref={hintRef} className={`qq-v-why${hintMore ? " is-more" : ""}`} tabIndex={hintScrolls ? 0 : undefined}
+            onScroll={(e) => { const h = e.currentTarget; setHintMore(h.scrollTop + h.clientHeight < h.scrollHeight - 1); }}>{qv.hint}</p>}
           {onReport && (
             <ReportButton
               key={q?._histKey || (q?.id != null ? String(q.id) : q?.q)}
               onReport={onReport}
-              idle={<><Flag size={15} strokeWidth={2.2} aria-hidden="true" />{t("quiz.report")}</>}
+              idle={<><Flag size={18} strokeWidth={2.2} aria-hidden="true" /><span className="sr-only">{t("quiz.report")}</span></>}
+              sending={<><Flag size={18} strokeWidth={2.2} aria-hidden="true" /><span className="sr-only">{t("report.sending")}</span></>}
+              done={<><Check size={18} strokeWidth={2.6} aria-hidden="true" /><span className="sr-only">{t("report.done")}</span></>}
               idleColor="var(--t3)"
               info={reportInfo}
               style={{
-                display:"flex", alignItems:"center", justifyContent:"center", gap:7,
-                margin:"4px auto 0", padding:"12px 14px", minHeight:44,
-                background:"transparent", border:"none", borderRadius:10,
-                fontSize:13.5, fontWeight:500,
+                position:"absolute", top:6, right:6, display:"grid", placeItems:"center",
+                width:44, height:44, minHeight:44, margin:0, padding:0,
+                background:"transparent", border:"none", borderRadius:12,
               }}
             />
           )}

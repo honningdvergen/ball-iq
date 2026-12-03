@@ -92,14 +92,53 @@ describe('the quiz under the shared header', () => {
   });
 });
 
-describe('the foot after an answer', () => {
-  it('is solid from the end of its own top room, above "Report a problem", in the quiz alone', () => {
-    expect(read('screens/quizQuestion.css')).toContain('.quiz-wrap.qq:not(.pp) .qq-foot{background:linear-gradient(to bottom,rgba(11,12,16,0) 0,var(--bg) 22px);}');
-    // The room the fade must end in, and the old fade, which every other foot keeps.
+// 2 Dec 2026: the solo quiz's foot is the verdict panel now (the answer reveal; brief and moving
+// prototype in ball-iq-audit/2026-12-02/answer-reveal/, Alex: "yes build it"). The rule this
+// block pinned until then, ".quiz-wrap.qq:not(.pp) .qq-foot{background:...}" (a solid fade
+// over "Report a problem"), dressed a foot the phone no longer draws, so it is gone with it.
+// Pass and play keeps the old foot and app.css's fade, which the last lines still pin.
+describe('the verdict panel after an answer', () => {
+  const css = read('screens/quizQuestion.css'), src = read('screens/QuizEngine.jsx');
+  it('is the solo quiz\'s alone: pass and play keeps its foot, its "Why?" and its tiles', () => {
+    expect(css).not.toContain('.quiz-wrap.qq:not(.pp) .qq-foot');
+    expect(src).not.toContain('qq-foot'); // the wide window never had it
+    const lp = read('screens/LocalPlay.jsx');
+    expect(lp).toContain('className="quiz-wrap qq pp"');
+    expect(lp).toContain('className="q-sticky-foot qq-foot"');
+    expect(lp).not.toMatch(/qq-panel|is-rev/);
+    // Every new tile rule says :not(.pp); the old ones, which pass and play wears, are as they were.
+    expect(css).toContain('.quiz-wrap.qq .qq-o.correct,.quiz-wrap.qq .qq-o.is-ok{background:linear-gradient(180deg,#3C9A1E,#2E7C15);color:#fff;}');
+    expect(css).toContain('.quiz-wrap.qq:not(.pp) .qq-o.correct,.quiz-wrap.qq:not(.pp) .qq-o.is-ok{background:#2C7A14;color:#fff;}');
+    expect(css).toContain('.quiz-wrap.qq:not(.pp) .qq-o{min-height:50px;padding:8px 14px;}');
     const foot = read('app.css').split('\n').find((l) => l.startsWith('.q-sticky-foot{'));
     expect(foot).toContain('padding:22px 4px max(14px, env(safe-area-inset-bottom,0px));');
     expect(foot).toContain('background:linear-gradient(to bottom, rgba(11,12,16,0) 0%, var(--bg) 40%);');
-    expect(read('screens/LocalPlay.jsx')).toContain('className="quiz-wrap qq pp"');
+  });
+  it('says the verdict in the app\'s own words, as a status, and has no "Why?" label', () => {
+    expect(src).toContain('<b className="qq-v-t">{t(gotIt ? "quiz.rightWord" : timedOut ? "quiz.timesUp" : "quiz.wrongWord")}</b>');
+    expect(src).toMatch(/<div role="status" className="qq-v">/);
+    const phone = src.slice(src.indexOf('<div ref={wrapRef} className={`quiz-wrap qq'));
+    expect(phone).not.toContain('quiz.why');
+    expect(phone).not.toMatch(/qq-fb|qq-why/);
+  });
+  it('a timeout is not a right answer, though it puts the right index in `selected`', () => {
+    expect(src).toMatch(/const gotIt = answered && !timedOut && \(isTF/);
+    expect(src).toContain('const verdict = !answered ? "" : gotIt ? "right" : timedOut ? "out" : "miss";');
+  });
+  it('moves only for a player who has not asked for less motion (the app\'s switch keeps delays)', () => {
+    const q = css.indexOf('@media (prefers-reduced-motion: no-preference){');
+    expect(q).toBeGreaterThan(-1);
+    const outside = css.slice(0, q).replace(/\/\*[\s\S]*?\*\//g, '');
+    // Outside the query no rule runs one of the reveal's animations, and the "+1" is not drawn.
+    expect(outside).not.toMatch(/animation:[^;}]*\bqq(Lift|Glow|Step|Rise|In|Fly)\b/);
+    expect(outside).toContain('.qq .qq-fly{display:none;');
+    expect(src).toContain('if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;');
+    // Next keeps its own press after it has arrived.
+    expect(css).toContain('.quiz-wrap.qq .qq-panel .qq-next{animation:qqIn 220ms ease-out 520ms backwards;}');
+  });
+  it('only the step just answered waits for the "+1"', () => {
+    expect(src).toContain('(answered && i === marks.length - 1 ? "ok is-new" : "ok")');
+    expect(css).toContain('.qq.is-right .qq-steps i.is-new{animation:qqStep 300ms ease-out 1000ms both;}');
   });
 });
 
@@ -200,5 +239,49 @@ describe('club quizzes, Legends and Chaos under the shared header', () => {
     expect(engine({ mode: 'classic', quizLabel: 'Legends' })).toContain('qq-slot');
     expect(read('App.jsx')).not.toContain('t("qb.legends")');
     expect(read('screens/QuizEngine.jsx')).toMatch(/const wideBanner = wide && \(/);
+  });
+});
+
+// The answer reveal's fixes from the design review (3 Dec 2026).
+describe('the answer reveal after its design review', () => {
+  const qe = read('screens/QuizEngine.jsx'), css = read('screens/quizQuestion.css');
+  it('the page moves so the LAST tile clears the panel, not only the marked ones', () => {
+    expect(qe).toMatch(/wrap\.querySelectorAll\("\.qq-o"\)\.forEach/);
+    expect(qe).not.toMatch(/querySelectorAll\("\.qq-o\.correct, \.qq-o\.wrong/);
+  });
+  it('a capped explanation fades at its fold while there is more, and is two lines under 600 tall', () => {
+    expect(css).toMatch(/\.qq \.qq-v-why\.is-more\{-webkit-mask-image:linear-gradient\(#000 calc\(100% - 10px\),transparent\)/);
+    expect(css).toMatch(/@media \(max-height: 599px\)\{\s*\.qq \.qq-v-why\{max-height:calc\(1\.45em \* 2\);\}/);
+  });
+  it('the "+1" does not fly to a step that is off screen; it pops in place', () => {
+    expect(qe).toMatch(/g\.bottom < 0 \|\| g\.top > window\.innerHeight\) \{ setFly\(\{ stay: true/);
+    expect(css).toMatch(/\.qq \.qq-fly\.is-stay\{animation:qqPop/);
+  });
+  it('the clock holds while the leave sheet is open and gives the same time back', () => {
+    expect(qe).toMatch(/if \(c\.held != null\) return; \/\/ the leave sheet is open/);
+    expect(qe).toMatch(/if \(showQuit && c\.held == null\) c\.held = Math\.max\(0, c\.at - Date\.now\(\)\)/);
+    expect(qe).toMatch(/else if \(!showQuit && c\.held != null\) \{ c\.at = Date\.now\(\) \+ c\.held; c\.held = null; \}/);
+    expect(qe).toMatch(/const wait = c\.at \+ 100 - Date\.now\(\);/);
+  });
+});
+
+describe('the question steps down on a small screen (3 Dec 2026)', () => {
+  const qe = read('screens/QuizEngine.jsx');
+  it('under 700 tall the question goes 20, 18, 17 until it and every answer fit above the panel, decided before the answer', () => {
+    expect(qe).toMatch(/if \(vh >= 700\) return;/);
+    expect(qe).toMatch(/const room = vh - \(vh < 600 \? 182 : 202\) - 12;/);
+    expect(qe).toMatch(/for \(const px of \[18, 17\]\) \{ if \(fits\(\)\) break; h\.style\.fontSize = `\$\{px\}px`; \}/);
+    expect(qe).toContain('<h2 ref={qRef} className="qq-q">');
+  });
+});
+
+describe('true or false on the phone (3 Dec 2026)', () => {
+  const qe = read('screens/QuizEngine.jsx'), css = read('screens/quizQuestion.css');
+  it('sentence case, an empty ringed well, and an answered tile advances on a tap', () => {
+    expect(qe).toContain('<span className="qq-ot">{t(val ? "quiz.trueWord" : "quiz.falseWord")}</span>');
+    expect(qe).toMatch(/className=\{`qq-o is-tf\$\{st\}`\} aria-disabled=\{isAnswered \|\| undefined\}/);
+    expect(qe).toMatch(/if \(!isAnswered\) \{ haptic\("select"\); handleMCQ\(val \? 1 : 0\); return; \}\s*if \(showNext\) doAdvance/);
+    expect(css).toMatch(/\.quiz-wrap\.qq \.qq-o\.is-tf\{font:700 16px\/1\.3 var\(--font\);\}/);
+    expect(css).toMatch(/\.qq-o\.is-tf:not\(\.is-ok\):not\(\.is-no\) \.qq-w\{background:transparent;box-shadow:inset 0 0 0 1\.5px var\(--bd2\);\}/);
   });
 });

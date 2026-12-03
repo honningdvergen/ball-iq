@@ -343,6 +343,10 @@ const { formatAsOf } = await import('../../src/lib/top10.js');
 // render was dumped with a temporary copy of this test; 68 of 72 entries were byte-identical, and for
 // each of the four a script (ball-iq-audit/2026-11-28/xp-card/built/how/golden.py) deleted exactly
 // that one line from the old entry and asserted the result equals the new entry byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (true or false in sentence case; Alex: "alright go ahead"). One entry,
+// "quiz: true or false", and only it. The rule, exact, inside each of its two tiles: class="qq-o" becomes
+// class="qq-o is-tf"; the well's letter (A, B) goes, leaving <span class="qq-w"></span>; TRUE becomes True
+// and FALSE becomes False. The old golden rewritten by it equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-games.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 const html2 = (node) => renderToStaticMarkup(React.createElement(React.Fragment, null, node));
@@ -547,7 +551,7 @@ describe('Spanish (biq_lang=es)', () => {
     expect(unq(now['quiz: speed, club label'])).toContain('Quedan 10 segundos');
     expect(unq(now['quiz: legends, a typed question (easy, with the first-letter hint)'])).toContain('Empieza por "T"');
     expect(unq(now['quiz: legends, a typed question (easy, with the first-letter hint)'])).toContain('>Enviar →<');
-    expect(unq(now['quiz: true or false'])).toContain('>VERDADERO<');
+    expect(unq(now['quiz: true or false'])).toContain('>Verdadero<');
     expect(classic).not.toContain('Europa');
     expect(unq(now['quiz: managers category, local mode'])).not.toContain('Entrenadores');
     expect(unq(now['quiz: no questions (could not load)'])).toContain('>No se pudieron cargar las preguntas<');

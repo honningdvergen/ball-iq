@@ -250,7 +250,7 @@ export function useQuestionText() {
 
 /**
  * React, for the views that put ONE question in front of the player to answer
- * (the quiz engines, Hot Streak, True or False, local play, Stump a mate):
+ * (the quiz engines, Hot Streak, True or False, local play):
  * questionText.q(q), held English while it is on screen if it first printed
  * in English (holdOnScreen). Pass onScreen=false while the view has the
  * question but is not showing it (local play's hand-off). Lists and reviews

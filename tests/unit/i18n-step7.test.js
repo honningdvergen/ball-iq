@@ -175,7 +175,6 @@ describe('b. only questions actually displayed are held, and the hold is let go'
 
   it('the live views use useLiveQuestion; the toast and the lists pin nothing', () => {
     expect(read('src/screens/QuizEngine.jsx')).toContain('const qv = useLiveQuestion(q);');
-    expect(read('src/screens/StumpScreen.jsx')).toContain('const shown = useLiveQuestion(row);');
     expect(read('src/screens/LocalPlay.jsx')).toContain('const shownQ = useLiveQuestion(currentQ, phase === "question" || phase === "locked" || phase === "steal" || phase === "stealLocked" || phase === "reveal");');
     const app = read('src/App.jsx');
     expect(app).toContain('const qv = useLiveQuestion(q);'); // Hot Streak
@@ -235,7 +234,7 @@ describe('d. the Spanish gaps', () => {
     expect(t('share.footleStreak', { count: 9, n: 9 })).toBe('🔥 Racha de 9 días en Footle');
   });
   it('every Footle share builds its streak line from that key, FootleHero included', () => {
-    for (const f of ['src/games/FootballWordle.jsx', 'src/screens/ReviewScreens.jsx', 'src/components/FootleHero.jsx']) {
+    for (const f of ['src/games/FootballWordle.jsx', 'src/components/FootleHero.jsx']) {
       expect(read(f), f).toContain('t("share.footleStreak", { count: streak, n: streak })');
       expect(read(f), f).not.toContain('-day Footle streak`');
     }
