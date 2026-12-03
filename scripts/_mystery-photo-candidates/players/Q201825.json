@@ -165,5 +165,25 @@
   "list": [],
   "at": "2026-12-03T10:48:39.990Z",
   "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 1,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 18,
+   "pitch": 10,
+   "sharp": 1000,
+   "faceOrigPx": 600,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "face: lookingDown": 1,
+   "face: profile: not facing the camera": 2
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T12:22:49.708Z"
  }
 }
