@@ -50,6 +50,7 @@ import { syncWidget } from './lib/widgetBridge.js';
 import { computeCard, CARD_TIERS, recordAnswers, cardDelta, storeCardDelta, drainPendingRounds } from './lib/ballIqCard.js';
 // The club tables are LAZY (src/data/clubPacks.js); this is the only way in.
 import { loadClubData, useClubData } from './lib/clubData.js';
+import { retryImport } from './lib/retryImport.js';
 import { CLUB_INDEX } from './marketing/clubIndex.js';
 import { liveStreak, localDayNow, needsTodayCredit, owedStreakDays, shieldsAvailable, tickOwedStreak, tickStreakLocally } from './lib/streak.js';
 import { isNetFail, markSyncOwed } from './lib/syncOwed.js';
@@ -5365,13 +5366,15 @@ function AppInner() {
       // off the eager GameRoot chunk (see src/data/legacyClubQuestions.js).
       if (!qs) {
         let legacy = [];
-        try { legacy = (await import("./data/legacyClubQuestions.js")).LEGACY_CLUB_QUESTIONS[clubKey] || []; } catch { loadFailed = true; }
+        try { legacy = (await retryImport(() => import("./data/legacyClubQuestions.js"), import.meta.url)).LEGACY_CLUB_QUESTIONS[clubKey] || []; } catch { loadFailed = true; }
         qs = shuffle(legacy).slice(0, 10).map(q => ({ ...q, realCat: q.cat, type: "mcq", cat: "ClubQuiz" }));
       }
       // ⚠️ NO "TAP AGAIN" IN THE WORDS. In WebKit a question file that failed
-      // once is not fetched again by this page: a second tap fails with no
-      // request, even after the file is back (checked 2 Dec 2026 with the
-      // server answering 404). The retry belongs in the loader, not here.
+      // once was not fetched again by this page: a second tap failed with no
+      // request, even after the file was back (checked 2 Dec 2026 with the
+      // server answering 404). The loaders now ask again at a new address
+      // (lib/retryImport.js, 3 Dec 2026), so a second tap is a real request;
+      // the words still promise nothing, as the file may still be away.
       if (!qs.length) { showToast(tl(loadFailed ? "ts.clubLoadFail" : "ts.noClubQs"), loadFailed ? 4200 : undefined, loadFailed ? "fail" : null); return; }
       setActiveLeague(null);
       setActiveClub(clubKey);

@@ -29,7 +29,9 @@ const bankLoader = readFileSync(resolve(SRC, "questions-loader.js"), "utf8");
 
 describe("the card's club routes", () => {
   it("are registered the moment the club tables load, before anyone is told they have", () => {
-    const m = loader.match(/import\('\.\.\/data\/clubPacks\.js'\)\.then\(\(mod\) => \{([\s\S]*?)return mod;/);
+    // (3 Dec 2026: the import goes through retryImport, so a retry after a
+    // failure is a real request; the routes are still set in its .then.)
+    const m = loader.match(/retryImport\(\(\) => import\('\.\.\/data\/clubPacks\.js'\), import\.meta\.url\)\.then\(\(mod\) => \{([\s\S]*?)return mod;/);
     expect(m, "the clubPacks import() in lib/clubData.js was not found").toBeTruthy();
     const body = m[1];
     expect(body).toMatch(/setClubRoutes\(buildClubRoutes\(mod\.CLUB_PACK_TO_QB, mod\.CLUB_LEAGUES\)\);/);
@@ -42,7 +44,8 @@ describe("the card's club routes", () => {
     // 1. Bank rounds: no bank without the routes.
     // (i18n step 5 added the Spanish text, a no-op for English, as a fourth;
     // step 6 capped its wait, i18n-review-fixes.test.js.)
-    expect(bankLoader).toMatch(/Promise\.all\(\[import\('\.\/questions\.js'\), import\('\.\/questionConflicts\.js'\), loadClubData\(\), loadSpanishQuestionsCapped\(\)\]\)/);
+    // (3 Dec 2026: each file import goes through retryImport, lib/retryImport.js.)
+    expect(bankLoader).toMatch(/Promise\.all\(\[retryImport\(\(\) => import\('\.\/questions\.js'\), import\.meta\.url\), retryImport\(\(\) => import\('\.\/questionConflicts\.js'\), import\.meta\.url\), loadClubData\(\), loadSpanishQuestionsCapped\(\)\]\)/);
     // 2. The web's queued club-page rounds drain only once the tables have landed.
     expect(app).toMatch(/loadClubData\(\)\.then\(\(\) => \{\s*const pending = drainPendingRounds\(\);/);
     // 3. And the load starts at App.jsx module level, not on some later tap.
