@@ -35,6 +35,37 @@
 // "Nice, you’re a natural", and "It&#x27;s Cristiano Ronaldo — the all-time record holder. You&#x27;ll pick
 // these up fast!" becomes "It’s Cristiano Ronaldo, the all-time record holder. You’ll pick these up fast!"
 // (no dash, curly apostrophes). Script: ball-iq-audit/2026-12-03/onboarding2-build/how/golden.py, rule copy_no_dash.
+// INTENDED CHANGE, 3 Dec 2026 (round 7: "mates", never "friends", in English, the wide Profile
+// included). Nineteen entries moved (fifteen "profile: ..." and four "settings: ..."), 77 did not.
+// The golden was proven to re-serialise byte for byte; each of the 96 old entries was rewritten by
+// one rule (every English line that said friend or friends, HTML escaped, is the same line saying
+// mate or mates: "Your friends" is "Your mates", "Friends leaderboard" is "Mates leaderboard",
+// "Find a friend by username…" is "Find a mate by username…", and so on; "Friend profile" is
+// "Mate's profile" and "these players as a friend" is "these players as mates"), and this test holds
+// them all to the new render byte for byte. Class names (friends-row and the like) are not words.
+// INTENDED CHANGE, 3 Dec 2026 (round 7, the scouting report's Play is 44 tall to the thumb): one
+// entry was replaced, and only that one: "profile: anonymous invite player, rated". The golden was
+// proven to re-serialise byte for byte, and each of the 96 old entries, rewritten by one rule, equals
+// its new render byte for byte (95 unchanged). The rule: the button whose aria-label is "Play a ...
+// quiz" and whose style starts margin-left:6px gains class="hit44" before its aria-label.
+// INTENDED CHANGE, 3 Dec 2026 (round 7, the blocked Daily reminders switch): a switch that cannot
+// be used is drawn off with a lined track and a grey knob, not the live switch at 0.4; the row keeps
+// its line clear of the switch; the blocked lines lose their dash. Four entries were replaced, and
+// only those: the four "settings: ..." entries with a Daily reminders row. The golden was proven to
+// re-serialise byte for byte, and each of the 96 old entries, rewritten by one rule, equals its new
+// render byte for byte (92 unchanged). The rule: the row's class settings-row is settings-row
+// sr-remind; "Blocked — open" is "Blocked. Open" and "Blocked — allow" is "Blocked. Allow"; the
+// disabled switch loses style="opacity:0.4;cursor:default" and gains aria-checked="false" (it had
+// none, as its value was undefined).
+// INTENDED CHANGE, 3 Dec 2026 (round 7, the card's labels at 320): the Ball IQ card without the kit
+// (a mate's card, the invite-link player's card) reads three variables with today's values as their
+// fallbacks. Eight entries were replaced, and only those: "profile: anonymous invite player, rated"
+// and the seven "friend: ..." entries. The golden was proven to re-serialise byte for byte, and each
+// of the 96 old entries, rewritten by one rule, equals its new render byte for byte (88 unchanged).
+// The rule: padding:22px 20px 18px is padding:22px var(--bq-face-pad, 20px) 18px; the ratings grid's
+// column-gap:20px is column-gap:var(--bq-face-gap, 20px); each rating row's gap:9px (before
+// height:42px) is gap:var(--bq-face-rg, 9px). The same 20, 20 and 9 unless app.css brings them in
+// under 360 wide.
 // INTENDED CHANGE, 3 Dec 2026: the Footle review screen (PuzzleReviewScreen) is deleted. No tap had
 // reached it since Home's Footle card left on 6 Sept 2026; Alex: "delete it, we already have a result
 // screen". Its five entries ("review: footle ...") are removed and no other entry changed.
@@ -568,8 +599,8 @@ describe('English that only appears after a tap or is built from parts', () => {
     expect(reportLabel('Career')).toBe('Career looks wrong? Tell us');
   });
   it('the toasts and the sheets a tap opens', () => {
-    expect(t('pf.newReq', { name: 'Sam' })).toBe('📩 New friend request from Sam');
-    expect(t('pf.reqSent', { name: 'Sam' })).toBe('Friend request sent to Sam ✉️');
+    expect(t('pf.newReq', { name: 'Sam' })).toBe('📩 New mate request from Sam'); // "mate", not "friend", since round 7 (3 Dec 2026)
+    expect(t('pf.reqSent', { name: 'Sam' })).toBe('Mate request sent to Sam ✉️');
     expect(t('st.signOutBody', { app: 'Ball IQ' })).toBe('Sign out of your Ball IQ account on this device? Your progress stays synced — sign back in any time to pick up where you left off.');
     expect(t('ob.wrong', { a: ONBOARD_SAMPLE.o[ONBOARD_SAMPLE.a] })).toBe("It’s Cristiano Ronaldo, the all-time record holder. You’ll pick these up fast!");
     expect(t('dd.shieldsAria', { count: 1 })).toBe('1 streak shield banked: each covers one missed day');
@@ -671,7 +702,7 @@ describe('Spanish (biq_lang=es)', () => {
   });
   it('Profile, a friend, blocked users', () => {
     const p = unq(now['profile: signed in, rated, friends and requests']);
-    for (const s of ['>Perfil<', '>Tu Ball IQ<', ' Nivel europeo · 1640 XP<', '>MEDIA<', '>ORO<', '>Medias por liga<', '>Selecciones<', '>Informe del ojeador<', '>A mejorar<', ' Tu camino<', '>AQUÍ<', '>Faltan 1360 XP<', '>20.000 XP<', '>Solicitudes recibidas<', '>Puntos 900<', '>Clasificación de amigos<', '>TÚ<', '>Insignias: 4/12 conseguidas<', '>Velocista<', '>12 en Crono<', '>✓ Conseguida<']) expect(p, s).toContain(s);
+    for (const s of ['>Perfil<', '>Tu Ball IQ<', ' Nivel europeo · 1640 XP<', '>MEDIA<', '>ORO<', '>Medias por liga<', '>Selecciones<', '>Informe del ojeador<', '>A mejorar<', ' Tu camino<', '>AQUÍ<', '>Faltan 1360 XP<', '>20.000 XP<', '>Solicitudes recibidas<', '>Puntos 900<', '>Clasificación de colegas<', '>TÚ<', '>Insignias: 4/12 conseguidas<', '>Velocista<', '>12 en Crono<', '>✓ Conseguida<']) expect(p, s).toContain(s);
     // 25 Nov 2026: the signed-in phone column. The scouting report's heading and its quoted verdict
     // left it (the wide window keeps its own "Informe del ojeador"); the verdict is the card's second
     // line, and the Mates card, Next up and the Badges row are under it.

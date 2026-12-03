@@ -20,15 +20,19 @@ import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { rich } from "../i18n/rich.jsx";
 import BackArrow from "../components/BackArrow.jsx";
 
+// A switch that cannot be used (Daily reminders while the phone or the browser
+// blocks notifications) is drawn off, with a lined track and a grey knob
+// (app.css, .toggle:disabled). Until round 7 (3 Dec 2026) it was the live
+// switch at 0.4, whose track all but vanished: the knob read as a stray dot.
 export function SettingsToggle({ val, onChange, label, disabled }) {
+  const on = !!val && !disabled;
   return (
     <button
-      className={`toggle ${val ? "on" : "off"}`}
+      className={`toggle ${on ? "on" : "off"}`}
       role="switch"
-      aria-checked={val}
+      aria-checked={on}
       aria-label={label}
       disabled={disabled}
-      style={disabled ? { opacity: 0.4, cursor: "default" } : undefined}
       onClick={() => { if (!disabled) onChange(!val); }}
     >
       <div className="toggle-knob" />
@@ -119,6 +123,10 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
   // modal matching the existing Reset-stats / Delete-account design. Native
   // Apple-system dialog was off-brand.
   const [confirmSignOut, setConfirmSignOut] = useState(false);
+  // A failed delete says so inside the sheet, beside the button that failed, and the sheet stays
+  // open to try again. It was a toast after the sheet closed, and at 320 the toast sat over the
+  // Delete account row it was about (batch 8, 3 Dec 2026).
+  const [deleteFailed, setDeleteFailed] = useState(false); // after the others: the i18n scenarios set state by its order
   const clearStatsModalRef = useRef(null);
   const deleteModalRef = useRef(null);
   const signOutModalRef = useRef(null);
@@ -138,6 +146,7 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
   const performDelete = async () => {
     if (deleting) return;
     setDeleting(true);
+    setDeleteFailed(false);
     try {
       // Set sentinel BEFORE the server-side delete RPC. delete_user_account
       // invalidates the auth.users row server-side; any background refresh
@@ -148,9 +157,10 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
 
       const { error } = await supabase.rpc("delete_user_account");
       if (error) {
-        setDeleting(false);
-        setConfirmDelete(false);
-        if (typeof onAccountDeleted === "function") onAccountDeleted({ error });
+        if (mountedRef.current) {
+          setDeleting(false);
+          setDeleteFailed(true);
+        } else if (typeof onAccountDeleted === "function") onAccountDeleted({ error });
         return;
       }
       clearAllUserLocalStorage();
@@ -168,9 +178,8 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
     } catch (e) {
       if (mountedRef.current) {
         setDeleting(false);
-        setConfirmDelete(false);
-      }
-      if (typeof onAccountDeleted === "function") onAccountDeleted({ error: e });
+        setDeleteFailed(true);
+      } else if (typeof onAccountDeleted === "function") onAccountDeleted({ error: e });
     }
   };
 
@@ -330,7 +339,7 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
         <div className="settings-section">
           <div className="ds-eyebrow settings-section-title">{t("nav.notifications")}</div>
           <div className="settings-card">
-            <div className="settings-row">
+            <div className="settings-row sr-remind">
               <div className="sr-left">
                 <div className="sr-label">{t("st.remind")}</div>
                 <div className="sr-desc">
@@ -525,7 +534,7 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
       <div className="settings-section" style={{marginTop:24}}>
         <div className="settings-card">
           {user ? (
-            <button className="settings-row danger" style={{width:"100%",background:"none",border:"none",textAlign:"left"}} onClick={() => setConfirmDelete(true)}>
+            <button className="settings-row danger" style={{width:"100%",background:"none",border:"none",textAlign:"left"}} onClick={() => { setDeleteFailed(false); setConfirmDelete(true); }}>
               <div className="sr-left">
                 <div className="sr-label" style={{color:"var(--red, #FF5A5A)"}}>{t("st.delete")}</div>
                 <div className="sr-desc">{t("st.deleteSub")}</div>
@@ -629,6 +638,7 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
             <div style={{fontSize:14,color:"var(--t2)",lineHeight:1.5,marginBottom:18}}>
               {t("st.deleteBody")}
             </div>
+            {deleteFailed && <div role="alert" style={{fontSize:13.5,fontWeight:600,color:"var(--red)",lineHeight:1.4,marginBottom:12}}>{t("ts.deleteFail")}</div>}
             <button
               onClick={performDelete}
               disabled={deleting}

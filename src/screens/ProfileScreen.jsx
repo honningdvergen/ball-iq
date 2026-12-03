@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef, useCallback, useMemo } from "react";
+import React, { useState, useEffect, useLayoutEffect, useRef, useCallback, useMemo } from "react";
 const RECAL_KEY = "biq_card_recal_2026_09_10";
 import { createPortal } from "react-dom";
 import { useAuth } from "../useAuth.jsx";
@@ -159,6 +159,47 @@ import { loopEvent } from '../lib/funnel.js';
 const avatarFrame = (accent) => ({ border: "3px solid rgba(6,8,14,0.78)", boxShadow: `0 0 0 1.5px ${accent}, 0 12px 26px -12px ${accent}` });
 import BallIqCardFace from '../components/BallIqCardFace.jsx';
 import BackArrow from "../components/BackArrow.jsx";
+// NAMES SHOWN WHOLE (round 7, 3 Dec 2026). A mate's name ended in "…": "Jonas Bakke" in an
+// incoming request at 320 (97 in 83) and a long name at the top of a mate's page at both widths.
+// Where the name does not fit on one line at its full size it takes one step down: a row's name
+// is 13.5 where it was 16, in a title line of the same height, so the row keeps its height; the
+// page's name is 24 where it was 30 and may take a second line (it is a heading, not a row).
+// The test: drawn at the full size on one line, is the text wider than its box? It is asked
+// before the first paint, and again (from the full size) when the font is in or the window
+// changes. No window (a test's render) means the full size, so the markup is as it was.
+const useBeforePaintHere = typeof window === "undefined" ? useEffect : useLayoutEffect;
+function useOneLineFits(key) {
+  const el = useRef(null);
+  const [state, setState] = useState({ fits: true, pass: 0 });
+  useBeforePaintHere(() => {
+    if (state.fits && el.current && el.current.scrollWidth > el.current.clientWidth) setState((s) => ({ ...s, fits: false }));
+  }, [key, state.pass, state.fits]);
+  useEffect(() => {
+    let live = true;
+    const again = () => { if (live) setState((s) => ({ fits: true, pass: s.pass + 1 })); };
+    if (!state.fits) again();
+    document.fonts?.ready?.then(again);
+    window.addEventListener("resize", again);
+    return () => { live = false; window.removeEventListener("resize", again); };
+  }, [key]);
+  return [el, state.fits];
+}
+function MateRowName({ name }) {
+  const [el, fits] = useOneLineFits(name);
+  return (
+    <span className="t7s-title"><span className="t7s-name" ref={el} style={fits ? undefined : { fontSize: 13.5 }}>{name}</span></span>
+  );
+}
+function MatePageName({ name, color }) {
+  const [el, fits] = useOneLineFits(name);
+  return (
+    <div ref={el} style={fits
+      ? { fontSize: 30, fontWeight: 900, color, letterSpacing: "-0.02em", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }
+      : { fontSize: 24, fontWeight: 900, color, letterSpacing: "-0.02em", lineHeight: 1.15, textWrap: "balance", overflowWrap: "anywhere" }}>
+      {name}
+    </div>
+  );
+}
 
 // The faces (Records, Legends, Clubs, UCL, International) draw a line icon on this
 // screen, not their emoji; the league flags stay (2 Dec 2026). ballIqCard.js keeps
@@ -1061,7 +1102,7 @@ function FriendProfileScreenImpl({ friendId, onBack, onChallenge, onToast }) {
               <div style={{ width: 96, height: 96, flexShrink: 0, borderRadius: "50%", ...avatarFrame(pal.accent), overflow: "hidden" }}>{avatar}</div>
             }
             name={
-              <div style={{ fontSize: 30, fontWeight: 900, color: pal.text, letterSpacing: "-0.02em", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{username}</div>
+              <MatePageName name={username} color={pal.text} />
             }
             subline={
               <div style={{ fontSize: 12.5, fontWeight: 700, letterSpacing: 0.2, color: pal.text, opacity: 0.55, display: "flex", alignItems: "center", gap: 6 }}>
@@ -1412,7 +1453,7 @@ function MatesManage({ fr, userId, onChallenge, onOpenFriend, onShareProfile }) 
     <>
       <span className="sp-who" aria-hidden="true"><ProfilePic value={p.avatar} url={p.photo} name={p.username} /></span>
       <span className="t7s-body">
-        <span className="t7s-title"><span className="t7s-name">{p.username}</span></span>
+        <MateRowName name={p.username} />
         {sub ? <span className="t7s-sub">{rowLine(sub)}</span> : null}
       </span>
     </>
@@ -2683,7 +2724,8 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
                       {r.sub ? <span style={{ fontSize: 11.5, color: "var(--t3)", fontWeight: 700 }}>{r.sub}</span> : null}
                       <span style={{ fontSize: 15, fontWeight: 800, color: r.color }}>{r.value}</span>
                       {r.action && (
-                        <button type="button" onClick={r.action.onTap} aria-label={t("pf.playQuiz", { c: r.action.name })}
+                        <button type="button" className="hit44" onClick={r.action.onTap} aria-label={t("pf.playQuiz", { c: r.action.name })}
+                          // 51 by 29 to the eye, 44 tall to the thumb (.hit44; round 7, 3 Dec 2026).
                           // Lifted toward white: the PL's #3D195B is invisible on --s1 as-is.
                           // 15px clear of the value (9 + 6): Alex, 11 Nov 2026, "CLUBS · 70 sits a bit too close to Play".
                           style={{ marginLeft: 6, padding: "6px 12px", borderRadius: 999, fontSize: 12, fontWeight: 800, fontFamily: "inherit", cursor: "pointer", flexShrink: 0,

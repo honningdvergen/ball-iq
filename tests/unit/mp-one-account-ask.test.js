@@ -65,7 +65,7 @@ describe('the multiplayer game-over screen asks for an account once', () => {
     // The words are keys since i18n step 7 (mp.saveAddOne / mp.saveAddMany, mp.guestSave).
     const EN = readFileSync(fileURLToPath(new URL('../../src/i18n/en.js', import.meta.url)), 'utf8');
     expect(MP).toMatch(/\{opponents\.length === 1 \? tNow\('mp\.saveAddOne'/);
-    expect(EN).toContain("'mp.saveAddOne': 'Save your stats and add {name} as a friend',");
+    expect(EN).toContain("'mp.saveAddOne': 'Save your stats and add {name} as a mate',"); // "mate" since round 7 (3 Dec 2026)
     expect(MP).toContain("{tNow('mp.guestSave')}");
     expect(EN).toContain("'mp.guestSave': 'Playing as a guest — save your stats with a free account',");
   });

@@ -1132,6 +1132,12 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .toggle-knob{width:18px;height:18px;border-radius:50%;background:white;position:absolute;top:3px;transition:left 0.2s cubic-bezier(0.22,1,0.36,1);box-shadow:0 1px 3px rgba(0,0,0,0.3);}
 .toggle.on .toggle-knob{left:21px;}
 .toggle.off .toggle-knob{left:3px;}
+/* A switch that cannot be used (Daily reminders while notifications are blocked; SettingsScreen.jsx):
+   off, a line inside its track and a grey knob, so it still reads as a switch (round 7, 3 Dec 2026). */
+.toggle:disabled{cursor:default;box-shadow:inset 0 0 0 1.5px var(--t3);}
+.toggle:disabled .toggle-knob{background:var(--t3);box-shadow:none;}
+/* Daily reminders' line, which can run to two lines, keeps clear of its switch. */
+.settings-row.sr-remind{gap:16px;}
 .size-btns{display:flex;gap:5px;}
 .size-btn{padding:11px 14px;min-height:44px;border-radius:6px;font-size:12px;font-weight:600;border:1px solid var(--border);background:var(--s2);color:var(--t2);cursor:pointer;transition:all 0.13s;font-family:inherit;-webkit-appearance:none;appearance:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;}
 .size-btn.on{background:var(--accent-dim);border-color:var(--accent-b);color:var(--accent);}
@@ -1727,6 +1733,18 @@ button.friends-lb-row:hover{background:var(--s3);}
 /* One line per label, so every tile in the grid is the same height. */
 .stat-grid{grid-auto-rows:1fr;}
 .stat-tile .st-key{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:0.08em;}
+/* UNDER 360 WIDE ONLY (round 7, 3 Dec 2026). A bare 1fr column is never narrower than its widest
+   key, so at 320 the third tile ("BEST SCORE") ran to x 333, off the screen. Here the columns may
+   shrink (minmax(0,1fr)), the tiles' sides are 4 where they were 10 and the key is set a little
+   closer, so the English keys still stand on one line; a key that still has no room (Spanish,
+   large text) wraps to two and the 1fr rows keep every tile one height. At 360 and up the grid is
+   as it was: the first version of this fix narrowed the tiles at 393 with large text and wrapped
+   "BEST STREAK" there. */
+@media (max-width:359px){
+  .stat-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .stat-tile{padding-left:4px;padding-right:4px;}
+  .stat-tile .st-key{white-space:normal;text-wrap:balance;overflow-wrap:anywhere;text-overflow:clip;letter-spacing:0.02em;}
+}
 /* .st-key — layout-only; visual tokens from .ds-eyebrow. */
 .st-key{margin-top:4px;}
 /* DAILY 4-STAT ROW removed Sprint #16 Stage 6 — replaced by the
@@ -1812,6 +1830,12 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
 /* ── OFFLINE BANNER ── informational, sits above tab-bar, never blocks UI */
 .offline-banner{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(58px + max(env(safe-area-inset-bottom,34px),34px));width:100%;max-width:420px;padding:10px 16px;background:#F97316;color:#1A0F05;font-size:13px;font-weight:600;text-align:center;z-index:150;box-shadow:0 -4px 16px rgba(0,0,0,0.2);animation:fadeIn 0.18s ease;}
 .offline-banner.reconnected{background:var(--accent);color:#0a1a00;}
+/* The banner covered a row (batch 8, 3 Dec 2026: "Share my card" on Profile at 320). In a browser
+   tab there is no tab bar for it to sit on, yet it floated 92 above the screen's foot over the middle
+   of the page. There it now sits on the foot, as a bar. And while it shows, every page ends with
+   room for it, so the last row can always be scrolled clear of it. Nothing above moves. */
+body.biq-web .offline-banner{bottom:0;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px));}
+body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
 .xp-earned-badge{text-align:center;font-size:13px;font-weight:700;color:var(--accent);background:var(--accent-dim);border:1px solid var(--accent-b);border-radius:8px;padding:8px 14px;margin-bottom:8px;}
 
 /* ── IQ HISTORY ── */
@@ -3893,6 +3917,12 @@ html.biq-cb .fh-tile-yellow{background:#85C0F9;color:#04203A;-webkit-text-fill-c
   .modal-overlay > * { max-width: 480px !important; }
 }
 
+
+/* The Ball IQ card without the signed-in kit (a guest's card, a mate's card; components/BallIqCardFace.jsx
+   reads these). Under 360 wide its sides are 14 where they were 20, its two columns 10 apart where they
+   were 20, and each row's dot, label and rating 6 apart where they were 9: "NATIONS", "LEGENDS" and
+   "RECORDS" (67 to 70 at 13) had a 59 box and ended in "…"; now 76. The rows keep their 42. */
+@media (max-width:359px){:root{--bq-face-pad:14px;--bq-face-gap:10px;--bq-face-rg:6px;}}
 
 /* ── Friend profile: Ball IQ rating card ────────────────────────────────────
    The friend profile rendered a bare stat grid and no card at all, which is
