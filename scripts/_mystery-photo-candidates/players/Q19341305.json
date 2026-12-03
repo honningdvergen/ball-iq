@@ -1,0 +1,80 @@
+{
+ "id": "Q19341305",
+ "name": "Franco Cervi",
+ "era": "playing now",
+ "rank": 5174,
+ "category": "Franco Cervi",
+ "categoriesOnRecord": [
+  "Franco Cervi"
+ ],
+ "p18": [
+  "DimK-BenfikaL (cropped).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Franco Cervi"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "DimK-BenfikaL.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DimK-BenfikaL.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/DimK-BenfikaL.jpg/500px-DimK-BenfikaL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 353,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 635,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/DimK-BenfikaL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2016-10-20",
+   "object": "DimK-BenfikaL",
+   "desc": "Franco Cervi",
+   "cats": [
+    "2016-10-19 Dynamo Kyiv vs Benfica",
+    "Franco Cervi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Franco Cervi"
+    ]
+   ],
+   "photoKey": "dimkbenfikal",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Franco Cervi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "900 x 635: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:55:08.735Z"
+}

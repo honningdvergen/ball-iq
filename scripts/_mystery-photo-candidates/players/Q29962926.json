@@ -1,0 +1,98 @@
+{
+ "id": "Q29962926",
+ "name": "Boubacar Kamara",
+ "era": "playing now",
+ "rank": 4644,
+ "category": "Boubacar Kamara",
+ "categoriesOnRecord": [
+  "Boubacar Kamara"
+ ],
+ "p18": [
+  "Lens - Marseille (22-01-2022) 17.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Boubacar Kamara"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Lens - Marseille (03-02-2021) 11.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (03-02-2021) 8.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (22-01-2022) 17.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Boubacar Kamara - FC Salzburg gegen Olympique Marseille (28. September 2017) 29 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Boubacar_Kamara_-_FC_Salzburg_gegen_Olympique_Marseille_(28._September_2017)_29_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Boubacar_Kamara_-_FC_Salzburg_gegen_Olympique_Marseille_%2828._September_2017%29_29_%28cropped%29.jpg/500px-Boubacar_Kamara_-_FC_Salzburg_gegen_Olympique_Marseille_%2828._September_2017%29_29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1059,
+    "original": false
+   },
+   "original": {
+    "w": 612,
+    "h": 1296,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Boubacar_Kamara_-_FC_Salzburg_gegen_Olympique_Marseille_%2828._September_2017%29_29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-09-28 19:04:53",
+   "object": "Boubacar Kamara - FC Salzburg gegen Olympique Marseille (28. September 2017) 29 (cropped)",
+   "desc": "UEFA Euroleague group stage matchday 2",
+   "cats": [
+    "Boubacar Kamara",
+    "FC Salzburg gegen Olympique Marseille (28. September 2017)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Boubacar Kamara"
+    ]
+   ],
+   "photoKey": "boubacarkamarafcsalzburggegenolympiquemarseille28september201729",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Boubacar Kamara\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "612 x 1296: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:48:13.227Z"
+}

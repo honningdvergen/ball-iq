@@ -1,0 +1,426 @@
+{
+ "id": "Q14637461",
+ "name": "Enes Ünal",
+ "era": "playing now",
+ "rank": 5015,
+ "category": "Enes Ünal",
+ "categoriesOnRecord": [
+  "Enes Ünal"
+ ],
+ "p18": [
+  "Enes Ünal 2024.png"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's last name": 11,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 25
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Enes Ünal"
+   ],
+   "files": 48,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 48,
+ "someoneElse": [
+  [
+   "Enes Ünal and Andrew Madley 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Justin Kluivert, Enes Ünal and Adam Smith 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (115).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (135).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (40).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (41).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (42).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (48).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (63).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (64) (cropped).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (64).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (66).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (68).jpg",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "doubts": [
+  [
+   "AFC Bournemouth Players 27122025 (3).jpg",
+   "its text names another player",
+   "\"amine adli\""
+  ],
+  [
+   "AFC Bournemouth Players 27122025 (4).jpg",
+   "its text names another player",
+   "\"amine adli\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Enes Ünal 2024.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Enes_%C3%9Cnal_2024.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Enes_%C3%9Cnal_2024.png/500px-Enes_%C3%9Cnal_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 649,
+    "original": false
+   },
+   "original": {
+    "w": 831,
+    "h": 1079,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Enes_%C3%9Cnal_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2024-02-08",
+   "object": "Enes Ünal 2024",
+   "desc": "Enes Ünal in 2024",
+   "cats": [
+    "Enes Ünal"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Enes Ünal"
+    ]
+   ],
+   "photoKey": "enesunal2024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "831 x 1079: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Enes Ünal 09052026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enes_%C3%9Cnal_09052026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Enes_%C3%9Cnal_09052026_%282%29.jpg/500px-Enes_%C3%9Cnal_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 717,
+    "original": false
+   },
+   "original": {
+    "w": 2476,
+    "h": 3552,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Enes_%C3%9Cnal_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 14:28:46",
+   "object": "Enes Ünal 09052026 (2)",
+   "desc": "Enes Ünal warming up prior to the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Enes Ünal",
+    "Fulham v AFC Bournemouth, 9 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Enes Ünal"
+    ]
+   ],
+   "photoKey": "enesunal090520262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Enes Ünal\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2476 x 3552: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Enes Ünal 09052026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enes_%C3%9Cnal_09052026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Enes_%C3%9Cnal_09052026_%283%29.jpg/500px-Enes_%C3%9Cnal_09052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 697,
+    "original": false
+   },
+   "original": {
+    "w": 2488,
+    "h": 3468,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Enes_%C3%9Cnal_09052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 14:47:10",
+   "object": "Enes Ünal 09052026 (3)",
+   "desc": "Enes Ünal leaving the pitch prior to the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Enes Ünal",
+    "Fulham v AFC Bournemouth, 9 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Enes Ünal"
+    ]
+   ],
+   "photoKey": "enesunal090520263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Enes Ünal\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2488 x 3468: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Enes Ünal 29122024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enes_%C3%9Cnal_29122024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Enes_%C3%9Cnal_29122024.jpg/500px-Enes_%C3%9Cnal_29122024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 641,
+    "original": false
+   },
+   "original": {
+    "w": 1234,
+    "h": 1581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Enes_%C3%9Cnal_29122024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:37:52",
+   "object": "Enes Ünal 29122024",
+   "desc": "Enes Ünal arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Enes Ünal",
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Enes Ünal"
+    ]
+   ],
+   "photoKey": "enesunal29122024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Enes Ünal\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1234 x 1581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Enes Ünal 09052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enes_%C3%9Cnal_09052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Enes_%C3%9Cnal_09052026_%281%29.jpg/500px-Enes_%C3%9Cnal_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 438,
+    "original": false
+   },
+   "original": {
+    "w": 4434,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Enes_%C3%9Cnal_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 13:31:53",
+   "object": "Enes Ünal 09052026 (1)",
+   "desc": "Enes Ünal arriving at Craven Cottage prior to the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Enes Ünal",
+    "Fulham v AFC Bournemouth, 9 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Enes Ünal"
+    ]
+   ],
+   "photoKey": "enesunal090520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Enes Ünal\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4434 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Enes Ünal 27122025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enes_%C3%9Cnal_27122025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Enes_%C3%9Cnal_27122025_%281%29.jpg/500px-Enes_%C3%9Cnal_27122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 397,
+    "original": false
+   },
+   "original": {
+    "w": 4899,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Enes_%C3%9Cnal_27122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 15:55:11",
+   "object": "Enes Ünal 27122025 (1)",
+   "desc": "Enes Ünal warming up at half-time between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Brentford v AFC Bournemouth, 27 December 2025",
+    "Enes Ünal"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Enes Ünal"
+    ]
+   ],
+   "photoKey": "enesunal271220251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Enes Ünal\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "4899 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Enes Ünal 27122025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enes_%C3%9Cnal_27122025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Enes_%C3%9Cnal_27122025_%282%29.jpg/500px-Enes_%C3%9Cnal_27122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 430,
+    "original": false
+   },
+   "original": {
+    "w": 4518,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Enes_%C3%9Cnal_27122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 15:56:38",
+   "object": "Enes Ünal 27122025 (2)",
+   "desc": "Enes Ünal warming up at half-time between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Brentford v AFC Bournemouth, 27 December 2025",
+    "Enes Ünal"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Enes Ünal"
+    ]
+   ],
+   "photoKey": "enesunal271220252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Enes Ünal\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "4518 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T23:54:52.949Z"
+}

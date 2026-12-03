@@ -1,0 +1,297 @@
+{
+ "id": "Q47088780",
+ "name": "Jaka Bijol",
+ "era": "playing now",
+ "rank": 4649,
+ "category": "Jaka Bijol",
+ "categoriesOnRecord": [
+  "Jaka Bijol"
+ ],
+ "p18": [
+  "Jaka Bijol 2025.png"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jaka Bijol"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jaka Bijol 2025.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Jaka_Bijol_2025.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Jaka_Bijol_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 492,
+    "h": 617,
+    "original": true
+   },
+   "original": {
+    "w": 492,
+    "h": 617,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Jaka_Bijol_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Delo",
+   "date": "2025-12-15",
+   "object": "Jaka Bijol 2025",
+   "desc": "Jaka Bijol",
+   "cats": [
+    "Jaka Bijol",
+    "People of Slovenia in 2025"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jaka Bijol"
+    ]
+   ],
+   "photoKey": "jakabijol2025",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "492 x 617: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jaka Bijol 13092025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jaka_Bijol_13092025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Jaka_Bijol_13092025_%281%29.jpg/500px-Jaka_Bijol_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 818,
+    "original": false
+   },
+   "original": {
+    "w": 1258,
+    "h": 2057,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Jaka_Bijol_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:50:21",
+   "object": "Jaka Bijol 13092025 (1)",
+   "desc": "Jaka Bijol arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Jaka Bijol"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jaka Bijol"
+    ]
+   ],
+   "photoKey": "jakabijol130920251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jaka Bijol\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1258 x 2057: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Jaka Bijol 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jaka_Bijol_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Jaka_Bijol_2021.jpg/500px-Jaka_Bijol_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 940,
+    "original": false
+   },
+   "original": {
+    "w": 623,
+    "h": 1171,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Jaka_Bijol_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Артем Гусев",
+   "date": "2021-08-14",
+   "object": "Jaka Bijol 2021",
+   "desc": "Jaka Bijol with PFC CSKA Moscow before the game against FC Rostov.",
+   "cats": [
+    "Jaka Bijol"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jaka Bijol"
+    ]
+   ],
+   "photoKey": "jakabijol2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jaka Bijol\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "623 x 1171: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Cska-sm18 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cska-sm18_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Cska-sm18_%288%29.jpg/500px-Cska-sm18_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 638,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 785,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Cska-sm18_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-09-29 22:49:18",
+   "object": "Cska-sm18 (8)",
+   "desc": "Jaka Bijol",
+   "cats": [
+    "CSKA Moscow v Spartak Moscow, 23 September 2018",
+    "Jaka Bijol"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jaka Bijol"
+    ]
+   ],
+   "photoKey": "cskasm188",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jaka Bijol\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "615 x 785: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "CSKA-Ural2018 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSKA-Ural2018_(8).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/CSKA-Ural2018_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 435,
+    "h": 951,
+    "original": true
+   },
+   "original": {
+    "w": 435,
+    "h": 951,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/CSKA-Ural2018_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "2018-09-02 01:15:01",
+   "object": "CSKA-Ural2018 (8)",
+   "desc": "Jaka Bijol",
+   "cats": [
+    "Jaka Bijol"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jaka Bijol"
+    ]
+   ],
+   "photoKey": "cskaural20188",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jaka Bijol\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "435 x 951: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Jaka Bijol.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jaka_Bijol.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Jaka_Bijol.jpg/500px-Jaka_Bijol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 854,
+    "original": false
+   },
+   "original": {
+    "w": 576,
+    "h": 984,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Jaka_Bijol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2018-07-28 02:32:02",
+   "object": "Jaka Bijol",
+   "desc": "Первый трофей сезона — в руках ЦСКА. Как это было",
+   "cats": [
+    "Jaka Bijol"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jaka Bijol"
+    ]
+   ],
+   "photoKey": "jakabijol",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jaka Bijol\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "576 x 984: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T23:48:25.202Z"
+}

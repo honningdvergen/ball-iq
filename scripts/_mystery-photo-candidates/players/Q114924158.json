@@ -1,0 +1,39 @@
+{
+ "id": "Q114924158",
+ "name": "Pablo Barrios",
+ "era": "playing now",
+ "rank": 4690,
+ "category": "Pablo Barrios (footballer)",
+ "categoriesOnRecord": [
+  "Pablo Barrios (footballer)"
+ ],
+ "p18": [],
+ "removed": {
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pablo Barrios (footballer)"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "someoneElse": [
+  [
+   "Spanish pre-match preparations - Japan vs. Spain, 2024 Summer Olympic men's association football, 2024-08-02.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:49:31.051Z"
+}

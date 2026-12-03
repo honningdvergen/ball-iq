@@ -1,0 +1,340 @@
+{
+ "id": "Q27832634",
+ "name": "Ibrahim Sangaré",
+ "era": "playing now",
+ "rank": 5268,
+ "category": "Ibrahim Sangaré",
+ "categoriesOnRecord": [
+  "Ibrahim Sangaré"
+ ],
+ "p18": [
+  "Ibrahim Sangare Cote D'Ivoire v Ecuador 14 June 2026-21.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 5,
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 23
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ibrahim Sangaré"
+   ],
+   "files": 36,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 36,
+ "someoneElse": [
+  [
+   "Amad Diallo Cote D'Ivoire v Ecuador 14 June 2026-260.jpg",
+   "another player's whole name",
+   "amad diallo"
+  ],
+  [
+   "Ibrahim Sangare Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-245 (Ibrahim Sangare).jpg",
+   "another player's whole name",
+   "piero hincapie"
+  ],
+  [
+   "Ibrahim Sangare Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-245.jpg",
+   "another player's whole name",
+   "piero hincapie"
+  ],
+  [
+   "Joueur guinéen et ivoirien 05.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur ivoirien et guinéen 18.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Kevin Rodriguez Cote D'Ivoire v Ecuador 14 June 2026-242.jpg",
+   "another player's whole name",
+   "kevin rodriguez"
+  ],
+  [
+   "Odilon Kossounou Kevin Rodriguez Cote D'Ivoire v Ecuador 14 June 2026-254.jpg",
+   "another player's whole name",
+   "odilon kossounou"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ibrahim Sangare Cote D'Ivoire v Ecuador 14 June 2026-21.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibrahim_Sangare_Cote_D%27Ivoire_v_Ecuador_14_June_2026-21.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Ibrahim_Sangare_Cote_D%27Ivoire_v_Ecuador_14_June_2026-21.jpg/500px-Ibrahim_Sangare_Cote_D%27Ivoire_v_Ecuador_14_June_2026-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Ibrahim_Sangare_Cote_D%27Ivoire_v_Ecuador_14_June_2026-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 18:22:18",
+   "object": "Ibrahim Sangare Cote D'Ivoire v Ecuador 14 June 2026-21",
+   "desc": "Ibrahim Sangare during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Ibrahim Sangaré",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ibrahim Sangaré"
+    ]
+   ],
+   "photoKey": "ibrahimsangarecotedivoirevecuador14june202621",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ibrahim Sangaré 2018-09-25 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibrahim_Sangar%C3%A9_2018-09-25_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Ibrahim_Sangar%C3%A9_2018-09-25_%28cropped%29.jpg/500px-Ibrahim_Sangar%C3%A9_2018-09-25_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 487,
+    "original": false
+   },
+   "original": {
+    "w": 2048,
+    "h": 1996,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Ibrahim_Sangar%C3%A9_2018-09-25_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gaillac",
+   "date": "2018-09-25 19:44:07",
+   "object": "Ibrahim Sangaré 2018-09-25 (cropped)",
+   "desc": "Ibrahim Sangaré wearing the TFC shirt, warming up before the TFC-ASSE match played for the 7th day of 2018-2019 Ligue 1.",
+   "cats": [
+    "Ibrahim Sangaré",
+    "Toulouse FC - AS Saint-Étienne, 25 September 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ibrahim Sangaré"
+    ]
+   ],
+   "photoKey": "ibrahimsangare20180925",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ibrahim Sangaré\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2048 x 1996: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ibrahim Sangaré (2018-05-09).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibrahim_Sangar%C3%A9_(2018-05-09).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ibrahim_Sangar%C3%A9_%282018-05-09%29.jpg/500px-Ibrahim_Sangar%C3%A9_%282018-05-09%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2592,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Ibrahim_Sangar%C3%A9_%282018-05-09%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gaillac",
+   "date": "2018-05-09 11:17:17",
+   "object": "Ibrahim Sangaré (2018-05-09)",
+   "desc": "Ibrahim Sangaré after a training session, the 9th May of 2018, at the training center of the Toulouse Football Club.",
+   "cats": [
+    "Ibrahim Sangaré"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ibrahim Sangaré"
+    ]
+   ],
+   "photoKey": "ibrahimsangare20180509",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ibrahim Sangaré\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2592 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Ibrahim Sangaré 2018-09-25.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibrahim_Sangar%C3%A9_2018-09-25.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ibrahim_Sangar%C3%A9_2018-09-25.jpg/500px-Ibrahim_Sangar%C3%A9_2018-09-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Ibrahim_Sangar%C3%A9_2018-09-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gaillac",
+   "date": "2018-09-25 19:44:07",
+   "object": "Ibrahim Sangaré 2018-09-25",
+   "desc": "Ibrahim Sangaré wearing the TFC shirt, warming up before the TFC-ASSE match played for the 7th day of 2018-2019 Ligue 1.",
+   "cats": [
+    "Ibrahim Sangaré",
+    "Toulouse FC - AS Saint-Étienne, 25 September 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ibrahim Sangaré"
+    ]
+   ],
+   "photoKey": "ibrahimsangare20180925",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ibrahim Sangaré\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Ibrahim Sangare Cote D'Ivoire v Ecuador 14 June 2026-21 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibrahim_Sangare_Cote_D%27Ivoire_v_Ecuador_14_June_2026-21_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ibrahim_Sangare_Cote_D%27Ivoire_v_Ecuador_14_June_2026-21_%28cropped%29.jpg/500px-Ibrahim_Sangare_Cote_D%27Ivoire_v_Ecuador_14_June_2026-21_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1728,
+    "h": 2591,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Ibrahim_Sangare_Cote_D%27Ivoire_v_Ecuador_14_June_2026-21_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 18:22:18",
+   "object": "Ibrahim Sangare Cote D'Ivoire v Ecuador 14 June 2026-21 (cropped)",
+   "desc": "Ibrahim Sangare during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Ibrahim Sangaré",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ibrahim Sangaré"
+    ]
+   ],
+   "photoKey": "ibrahimsangarecotedivoirevecuador14june202621",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ibrahim Sangaré\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1728 x 2591: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Ibrahim Sangare Cote D'Ivoire v Ecuador 14 June 2026-222.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibrahim_Sangare_Cote_D%27Ivoire_v_Ecuador_14_June_2026-222.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ibrahim_Sangare_Cote_D%27Ivoire_v_Ecuador_14_June_2026-222.jpg/500px-Ibrahim_Sangare_Cote_D%27Ivoire_v_Ecuador_14_June_2026-222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Ibrahim_Sangare_Cote_D%27Ivoire_v_Ecuador_14_June_2026-222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 20:50:58",
+   "object": "Ibrahim Sangare Cote D'Ivoire v Ecuador 14 June 2026-222",
+   "desc": "Ibrahim Sangare during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Ibrahim Sangaré",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ibrahim Sangaré"
+    ]
+   ],
+   "photoKey": "ibrahimsangarecotedivoirevecuador14june2026222",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ibrahim Sangaré\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T23:55:18.870Z"
+}

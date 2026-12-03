@@ -1,0 +1,78 @@
+{
+ "id": "Q42213208",
+ "name": "Francis Uzoho",
+ "era": "everyone else",
+ "rank": 4935,
+ "category": "Francis Uzoho",
+ "categoriesOnRecord": [
+  "Francis Uzoho"
+ ],
+ "p18": [
+  "Francis Uzoho.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Francis Uzoho"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Francis Uzoho.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Francis_Uzoho.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Francis_Uzoho.jpg/500px-Francis_Uzoho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 619,
+    "h": 929,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Francis_Uzoho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-11-14 21:23:06",
+   "object": "Francis Uzoho",
+   "desc": "Аргентина без Месси опростоволосилась в Краснодаре",
+   "cats": [
+    "Francis Uzoho"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Francis Uzoho"
+    ]
+   ],
+   "photoKey": "francisuzoho",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "619 x 929: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:50:30.105Z"
+}

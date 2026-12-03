@@ -1,0 +1,46 @@
+{
+ "id": "Q21540971",
+ "name": "Rafa Mir",
+ "era": "playing now",
+ "rank": 5257,
+ "category": "Rafa Mir",
+ "categoriesOnRecord": [
+  "Rafa Mir"
+ ],
+ "p18": [
+  "2025-12-03 - Copa del Rey de fútbol, C.D. Quintanar del Rey contra el Elche C.F - 54962303553 (cropped) Rafa Mir.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rafa Mir"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "someoneElse": [
+  [
+   "2025-12-03 - Copa del Rey de fútbol, C.D. Quintanar del Rey contra el Elche C.F - 54962303553 (cropped) Rafa Mir.jpg",
+   "another player's last name",
+   "contra"
+  ],
+  [
+   "2025-12-03 - Copa del Rey de fútbol, C.D. Quintanar del Rey contra el Elche C.F - 54962303553.jpg",
+   "another player's last name",
+   "contra"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:55:13.787Z"
+}

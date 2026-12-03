@@ -1,0 +1,206 @@
+{
+ "id": "Q687140",
+ "name": "Leonardo Bittencourt",
+ "era": "playing now",
+ "rank": 5277,
+ "category": "Leonardo Bittencourt",
+ "categoriesOnRecord": [
+  "Leonardo Bittencourt"
+ ],
+ "p18": [
+  "LeonardoBittencourt (cropped).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Leonardo Bittencourt"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "LeonardoBittencourt (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LeonardoBittencourt_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/LeonardoBittencourt_%28cropped%29.jpg/500px-LeonardoBittencourt_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 692,
+    "original": false
+   },
+   "original": {
+    "w": 596,
+    "h": 825,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/LeonardoBittencourt_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-09-28 19:09:46",
+   "object": "LeonardoBittencourt (cropped)",
+   "desc": "Der Fussballprofi Leonardo Bittencourt im Trikot vom SV Werder Bremen beim Auswärtsspiel gegen Borussia Dortmund am 28.09.2019.",
+   "cats": [
+    "Leonardo Bittencourt"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Leonardo Bittencourt"
+    ]
+   ],
+   "photoKey": "leonardobittencourt",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "596 x 825: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Bittencourt, Leonardo H96 13-14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Bittencourt,_Leonardo_H96_13-14.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Bittencourt%2C_Leonardo_H96_13-14.JPG/500px-Bittencourt%2C_Leonardo_H96_13-14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 739,
+    "original": false
+   },
+   "original": {
+    "w": 2417,
+    "h": 3572,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Bittencourt%2C_Leonardo_H96_13-14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2013-08-04",
+   "object": "Bittencourt, Leonardo H96 13-14",
+   "desc": "Leonardo Bittencourt as Player of Hannover 96",
+   "cats": [
+    "Leonardo Bittencourt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leonardo Bittencourt"
+    ]
+   ],
+   "photoKey": "bittencourtleonardoh961314",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leonardo Bittencourt\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2417 x 3572: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "LeonardoBittencourt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LeonardoBittencourt.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/LeonardoBittencourt.jpg/500px-LeonardoBittencourt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 852,
+    "original": false
+   },
+   "original": {
+    "w": 1014,
+    "h": 1727,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/LeonardoBittencourt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-09-28 19:09:46",
+   "object": "LeonardoBittencourt",
+   "desc": "Der Fussballprofi Leonardo Bittencourt im Trikot vom SV Werder Bremen beim Auswärtsspiel gegen Borussia Dortmund am 28.09.2019.",
+   "cats": [
+    "Leonardo Bittencourt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leonardo Bittencourt"
+    ]
+   ],
+   "photoKey": "leonardobittencourt",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leonardo Bittencourt\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1014 x 1727: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "LeonardoBittencourt2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LeonardoBittencourt2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/LeonardoBittencourt2.jpg/500px-LeonardoBittencourt2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 856,
+    "original": false
+   },
+   "original": {
+    "w": 1437,
+    "h": 2460,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/LeonardoBittencourt2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2021-10-24 13:30:37",
+   "object": "LeonardoBittencourt2",
+   "desc": "Der Fussballprofi Leonardo Bittencourt im Trikot vom SV Werder Bremen beim Auswärtsspiel gegen den SV Sandhausen am 24.10.2021.",
+   "cats": [
+    "Leonardo Bittencourt",
+    "Men's association football players of Werder Bremen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leonardo Bittencourt"
+    ]
+   ],
+   "photoKey": "leonardobittencourt2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leonardo Bittencourt\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1437 x 2460: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T23:55:34.760Z"
+}

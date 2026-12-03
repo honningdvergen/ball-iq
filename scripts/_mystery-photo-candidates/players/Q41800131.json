@@ -1,0 +1,389 @@
+{
+ "id": "Q41800131",
+ "name": "Omar Alderete",
+ "era": "playing now",
+ "rank": 4933,
+ "category": "Omar Alderete",
+ "categoriesOnRecord": [
+  "Omar Alderete"
+ ],
+ "p18": [
+  "Omar Alderete France v Paraguay 4 July 2026-108.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Omar Alderete"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "doubts": [
+  [
+   "Omar Alderete 2021.jpg",
+   "description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Omar Alderete France v Paraguay 4 July 2026-108.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Omar_Alderete_France_v_Paraguay_4_July_2026-108.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Omar_Alderete_France_v_Paraguay_4_July_2026-108.jpg/500px-Omar_Alderete_France_v_Paraguay_4_July_2026-108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Omar_Alderete_France_v_Paraguay_4_July_2026-108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 17:20:20",
+   "object": "Omar Alderete France v Paraguay 4 July 2026-108",
+   "desc": "Omar Alderete during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "omaralderetefrancevparaguay4july2026108",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Omar Alderete 05092026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Omar_Alderete_05092026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Omar_Alderete_05092026_%281%29.jpg/500px-Omar_Alderete_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 642,
+    "original": false
+   },
+   "original": {
+    "w": 2507,
+    "h": 3218,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Omar_Alderete_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 17:54:54",
+   "object": "Omar Alderete 05092026 (1)",
+   "desc": "Omar Alderete after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Omar Alderete"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Omar Alderete"
+    ]
+   ],
+   "photoKey": "omaralderete050920261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Omar Alderete\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2507 x 3218: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Omar Alderete 05092026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Omar_Alderete_05092026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Omar_Alderete_05092026_%282%29.jpg/500px-Omar_Alderete_05092026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 792,
+    "original": false
+   },
+   "original": {
+    "w": 1766,
+    "h": 2797,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Omar_Alderete_05092026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 17:55:09",
+   "object": "Omar Alderete 05092026 (2)",
+   "desc": "Omar Alderete after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Omar Alderete"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Omar Alderete"
+    ]
+   ],
+   "photoKey": "omaralderete050920262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Omar Alderete\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1766 x 2797: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Omar Alderete 2019 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Omar_Alderete_2019_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Omar_Alderete_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 417,
+    "h": 590,
+    "original": true
+   },
+   "original": {
+    "w": 417,
+    "h": 590,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Omar_Alderete_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Пукалик",
+   "date": "2019-11-28",
+   "object": "Omar Alderete 2019 (cropped)",
+   "desc": "Omar Alderete with FC Basel in an Europa League game against FC Krasnodar.",
+   "cats": [
+    "Omar Alderete"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Omar Alderete"
+    ]
+   ],
+   "photoKey": "omaralderete2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Omar Alderete\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "417 x 590: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Omar Alderete 05092026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Omar_Alderete_05092026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Omar_Alderete_05092026_%283%29.jpg/500px-Omar_Alderete_05092026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 548,
+    "original": false
+   },
+   "original": {
+    "w": 2835,
+    "h": 3105,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Omar_Alderete_05092026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 17:55:10",
+   "object": "Omar Alderete 05092026 (3)",
+   "desc": "Omar Alderete after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Omar Alderete"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Omar Alderete"
+    ]
+   ],
+   "photoKey": "omaralderete050920263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Omar Alderete\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2835 x 3105: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Omar Alderete 05092026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Omar_Alderete_05092026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Omar_Alderete_05092026_%284%29.jpg/500px-Omar_Alderete_05092026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 557,
+    "original": false
+   },
+   "original": {
+    "w": 3014,
+    "h": 3357,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Omar_Alderete_05092026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 17:55:21",
+   "object": "Omar Alderete 05092026 (4)",
+   "desc": "Omar Alderete after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Omar Alderete"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Omar Alderete"
+    ]
+   ],
+   "photoKey": "omaralderete050920264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Omar Alderete\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3014 x 3357: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Omar Alderete 05092026 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Omar_Alderete_05092026_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Omar_Alderete_05092026_%285%29.jpg/500px-Omar_Alderete_05092026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 859,
+    "original": false
+   },
+   "original": {
+    "w": 2264,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Omar_Alderete_05092026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 17:55:22",
+   "object": "Omar Alderete 05092026 (5)",
+   "desc": "Omar Alderete after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Omar Alderete"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Omar Alderete"
+    ]
+   ],
+   "photoKey": "omaralderete050920265",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Omar Alderete\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2264 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Omar Alderete 05092026 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Omar_Alderete_05092026_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Omar_Alderete_05092026_%286%29.jpg/500px-Omar_Alderete_05092026_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 739,
+    "original": false
+   },
+   "original": {
+    "w": 2521,
+    "h": 3726,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Omar_Alderete_05092026_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 17:56:42",
+   "object": "Omar Alderete 05092026 (6)",
+   "desc": "Omar Alderete after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Omar Alderete"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Omar Alderete"
+    ]
+   ],
+   "photoKey": "omaralderete050920266",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Omar Alderete\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2521 x 3726: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-03T23:50:26.064Z"
+}

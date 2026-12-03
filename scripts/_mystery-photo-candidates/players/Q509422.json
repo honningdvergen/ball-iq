@@ -1,0 +1,182 @@
+{
+ "id": "Q509422",
+ "name": "Leon Balogun",
+ "era": "playing now",
+ "rank": 4964,
+ "category": "Leon Balogun",
+ "categoriesOnRecord": [
+  "Leon Balogun"
+ ],
+ "p18": [
+  "Leon Balogun 2010.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 10,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Leon Balogun"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Rangers Glasgow 2025 04 17 Athletic Club (Rıdvan Yılmaz).jpg",
+   "another player's whole name",
+   "ridvan yilmaz"
+  ]
+ ],
+ "doubts": [
+  [
+   "Rangers Glasgow 2025 04 17 Athletic Club.jpg",
+   "its text names another player",
+   "\"john souttar\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Leon Balogun 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leon_Balogun_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Leon_Balogun_2010.jpg/500px-Leon_Balogun_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Leon_Balogun_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Benjamin Radzun",
+   "date": "2010-07-09 12:17:32",
+   "object": "Leon Balogun 2010",
+   "desc": "German football player Leon Balogun during training of Werder Bremen.",
+   "cats": [
+    "Leon Balogun"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Leon Balogun"
+    ]
+   ],
+   "photoKey": "leonbalogun2010",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1200 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Leon-Balogun-2014-07.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leon-Balogun-2014-07.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Leon-Balogun-2014-07.jpg/500px-Leon-Balogun-2014-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Leon-Balogun-2014-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fuguito",
+   "date": "2014-05-18",
+   "object": "Leon-Balogun-2014-07",
+   "desc": "Leon Balogun, deutsch-nigerianischer Fußballspieler",
+   "cats": [
+    "Leon Balogun",
+    "Men's association football players of 1. FSV Mainz 05"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leon Balogun"
+    ]
+   ],
+   "photoKey": "leonbalogun201407",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leon Balogun\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1500 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Leon Balogun.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Leon_Balogun.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Leon_Balogun.JPG/500px-Leon_Balogun.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 559,
+    "original": false
+   },
+   "original": {
+    "w": 1146,
+    "h": 1281,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Leon_Balogun.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ina96",
+   "date": "2010-05-29",
+   "object": "Leon Balogun",
+   "desc": "Leon Balogun im Niedersachsenstadion",
+   "cats": [
+    "Leon Balogun"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leon Balogun"
+    ]
+   ],
+   "photoKey": "leonbalogun",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leon Balogun\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1146 x 1281: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:54:04.869Z"
+}

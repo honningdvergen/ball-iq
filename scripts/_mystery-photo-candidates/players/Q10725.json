@@ -1,0 +1,307 @@
+{
+ "id": "Q10725",
+ "name": "Troy Deeney",
+ "era": "stopped in 2015 or later",
+ "rank": 4996,
+ "category": "Troy Deeney",
+ "categoriesOnRecord": [
+  "Troy Deeney"
+ ],
+ "p18": [
+  "Troy Deeney 141028.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 7,
+  "file name: a joining word": 2,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Troy Deeney"
+   ],
+   "files": 28,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "someoneElse": [
+  [
+   "160430 Watford v Aston Villa-355 (26681544012).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "160430 Watford v Aston Villa-416 (26169824764).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "160430 Watford v Aston Villa-423 (26171572003).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "160430 Watford v Aston Villa-517 (26708139091).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "160430 Watford v Aston Villa-532 (26775352765).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "160430 Watford v Aston Villa-533 (26502533960).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "160430 Watford v Aston Villa-534 (26775343075).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Newcastle United vs Watford, 19 September 2015 (14).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Watford, 19 September 2015 (15).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Troy Deeney, Richarlison, Cesc Fàbregas.JPG",
+   "another player's whole name",
+   "cesc fabregas"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Troy Deeney 141028.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Troy_Deeney_141028.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Troy_Deeney_141028.jpg/500px-Troy_Deeney_141028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 611,
+    "original": false
+   },
+   "original": {
+    "w": 1469,
+    "h": 1795,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Troy_Deeney_141028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Franziska",
+   "date": "2014-10-28 12:23",
+   "object": "Troy Deeney 141028",
+   "desc": "Troy Deeney at Watford's open training on 28 October 2014.",
+   "cats": [
+    "Troy Deeney"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Troy Deeney"
+    ]
+   ],
+   "photoKey": "troydeeney141028",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1469 x 1795: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Troy Deeney 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Troy_Deeney_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Troy_Deeney_2019.jpg/500px-Troy_Deeney_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 769,
+    "original": false
+   },
+   "original": {
+    "w": 1377,
+    "h": 2117,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Troy_Deeney_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-05-05 13:12",
+   "object": "Troy Deeney 2019",
+   "desc": "5.5.19",
+   "cats": [
+    "FA Premier League season 2018-2019",
+    "Troy Deeney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Troy Deeney"
+    ]
+   ],
+   "photoKey": "troydeeney2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Troy Deeney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1377 x 2117: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Deeney Cowie.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Deeney_Cowie.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Deeney_Cowie.jpg/500px-Deeney_Cowie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 958,
+    "original": false
+   },
+   "original": {
+    "w": 608,
+    "h": 1165,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Deeney_Cowie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2012-04-09",
+   "object": "Deeney Cowie",
+   "desc": "Watford player Troy Deeney, standing in front of Cardiff (and ex-Watford) player Don Cowie, during a Football League Championship match on 9 April 2012.",
+   "cats": [
+    "Don Cowie",
+    "Troy Deeney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Troy Deeney"
+    ]
+   ],
+   "photoKey": "deeneycowie",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Troy Deeney\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "608 x 1165: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Watford v Birmingham (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Watford_v_Birmingham_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Watford_v_Birmingham_%282%29.jpg/500px-Watford_v_Birmingham_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 660,
+    "original": false
+   },
+   "original": {
+    "w": 1421,
+    "h": 1876,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Watford_v_Birmingham_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Franziska",
+   "date": "2015-04-18 13:48:16",
+   "object": "Watford v Birmingham (2)",
+   "desc": "Troy Deeney",
+   "cats": [
+    "Troy Deeney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Troy Deeney"
+    ]
+   ],
+   "photoKey": "watfordvbirmingham2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Troy Deeney\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1421 x 1876: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Troy Deeney.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Troy_Deeney.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Troy_Deeney.jpg/500px-Troy_Deeney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 543,
+    "original": false
+   },
+   "original": {
+    "w": 1652,
+    "h": 1795,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Troy_Deeney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Franziska",
+   "date": "2014-04-05 13:34:45",
+   "object": "Troy Deeney",
+   "desc": "Troy Deeney",
+   "cats": [
+    "Troy Deeney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Troy Deeney"
+    ]
+   ],
+   "photoKey": "troydeeney",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Troy Deeney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1652 x 1795: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T23:54:16.984Z"
+}

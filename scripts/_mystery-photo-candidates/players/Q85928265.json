@@ -1,0 +1,331 @@
+{
+ "id": "Q85928265",
+ "name": "Maxim De Cuyper",
+ "era": "playing now",
+ "rank": 4975,
+ "category": "Maxim De Cuyper",
+ "categoriesOnRecord": [
+  "Maxim De Cuyper"
+ ],
+ "p18": [
+  "Maxim De Cuyper USMNT v Belgium Mar 28 2026-79 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 4,
+  "file name: a joining word": 6,
+  "a scene, by its text": 3,
+  "description: another player's last name": 3,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Maxim De Cuyper"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 25,
+ "someoneElse": [
+  [
+   "Folarin Balogun Belgium v USA 6 July 2026-101.jpg",
+   "another player's whole name",
+   "folarin balogun"
+  ],
+  [
+   "James Milner and Maxim De Cuyper 24012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "James Milner and Maxim De Cuyper 24012026 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jeremy Doku Alex Freeman Belgium v USA 6 July 2026-218.jpg",
+   "another player's whole name",
+   "jeremy doku"
+  ],
+  [
+   "Jeremy Doku Maxim De Cuyper Belgium v USA 6 July 2026-216.jpg",
+   "another player's whole name",
+   "jeremy doku"
+  ],
+  [
+   "Maxim De Cuyper and Diego Coppola 24012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Maxim De Cuyper and Georginio Rutter 24012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Maxim De Cuyper and Georginio Rutter 24012026 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Maxim De Cuyper and James Milner 24012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tim Ream USMNT v Belgium Mar 28 2026-165.jpg",
+   "another player's whole name",
+   "tim ream"
+  ]
+ ],
+ "doubts": [
+  [
+   "Maxim De Cuyper USMNT v Belgium Mar 28 2026-79 (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Maxim De Cuyper USMNT v Belgium Mar 28 2026-79.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Maxim De Cuyper USMNT v Belgium Mar 28 2026-99.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Maxim De Cuyper 24012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxim_De_Cuyper_24012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Maxim_De_Cuyper_24012026_%281%29.jpg/500px-Maxim_De_Cuyper_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 621,
+    "original": false
+   },
+   "original": {
+    "w": 2553,
+    "h": 3173,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Maxim_De_Cuyper_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 13:33:29",
+   "object": "Maxim De Cuyper 24012026 (1)",
+   "desc": "Maxim De Cuyper arriving at Craven Cottage prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Maxim De Cuyper"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maxim De Cuyper"
+    ]
+   ],
+   "photoKey": "maximdecuyper240120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maxim De Cuyper\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2553 x 3173: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Maxim De Cuyper 24012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxim_De_Cuyper_24012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Maxim_De_Cuyper_24012026_%282%29.jpg/500px-Maxim_De_Cuyper_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 507,
+    "original": false
+   },
+   "original": {
+    "w": 2675,
+    "h": 2710,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Maxim_De_Cuyper_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 14:43:22",
+   "object": "Maxim De Cuyper 24012026 (2)",
+   "desc": "Maxim De Cuyper training prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Maxim De Cuyper"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maxim De Cuyper"
+    ]
+   ],
+   "photoKey": "maximdecuyper240120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maxim De Cuyper\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2675 x 2710: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Maxim De Cuyper Belgium v USA 6 July 2026-190.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxim_De_Cuyper_Belgium_v_USA_6_July_2026-190.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Maxim_De_Cuyper_Belgium_v_USA_6_July_2026-190.jpg/500px-Maxim_De_Cuyper_Belgium_v_USA_6_July_2026-190.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Maxim_De_Cuyper_Belgium_v_USA_6_July_2026-190.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-06 21:25:52",
+   "object": "Maxim De Cuyper Belgium v USA 6 July 2026-190",
+   "desc": "Maxim De Cuyper during Belgium v United States at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 94, United States v Belgium",
+    "Maxim De Cuyper",
+    "WikiPortraits at 2026 FIFA World Cup (Belgium v United States, 6 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maxim De Cuyper"
+    ]
+   ],
+   "photoKey": "maximdecuyperbelgiumvusa6july2026190",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maxim De Cuyper\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Maxim De Cuyper Belgium v USA 6 July 2026-125.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxim_De_Cuyper_Belgium_v_USA_6_July_2026-125.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Maxim_De_Cuyper_Belgium_v_USA_6_July_2026-125.jpg/500px-Maxim_De_Cuyper_Belgium_v_USA_6_July_2026-125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Maxim_De_Cuyper_Belgium_v_USA_6_July_2026-125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-06 20:39:04",
+   "object": "Maxim De Cuyper Belgium v USA 6 July 2026-125",
+   "desc": "Maxim De Cuyper during Belgium v United States at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 94, United States v Belgium",
+    "Maxim De Cuyper",
+    "WikiPortraits at 2026 FIFA World Cup (Belgium v United States, 6 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maxim De Cuyper"
+    ]
+   ],
+   "photoKey": "maximdecuyperbelgiumvusa6july2026125",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maxim De Cuyper\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Maxim De Cuyper Belgium v USA 6 July 2026-227.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxim_De_Cuyper_Belgium_v_USA_6_July_2026-227.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Maxim_De_Cuyper_Belgium_v_USA_6_July_2026-227.jpg/500px-Maxim_De_Cuyper_Belgium_v_USA_6_July_2026-227.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Maxim_De_Cuyper_Belgium_v_USA_6_July_2026-227.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-06 21:50:45",
+   "object": "Maxim De Cuyper Belgium v USA 6 July 2026-227",
+   "desc": "Maxim De Cuyper during Belgium v United States at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 94, United States v Belgium",
+    "Maxim De Cuyper",
+    "WikiPortraits at 2026 FIFA World Cup (Belgium v United States, 6 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maxim De Cuyper"
+    ]
+   ],
+   "photoKey": "maximdecuyperbelgiumvusa6july2026227",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maxim De Cuyper\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T23:54:12.753Z"
+}

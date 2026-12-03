@@ -1,0 +1,214 @@
+{
+ "id": "Q28147578",
+ "name": "Morgan Gibbs-White",
+ "era": "playing now",
+ "rank": 4642,
+ "category": "Morgan Gibbs-White",
+ "categoriesOnRecord": [
+  "Morgan Gibbs-White"
+ ],
+ "p18": [
+  "Morgan Gibbs-White - Nottingham Forest - 2025.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "file name: a joining word": 4,
+  "also in another person's category": 2,
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Morgan Gibbs-White"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "Bernd Leno 22122025 (1).jpg",
+   "another player's whole name",
+   "bernd leno"
+  ],
+  [
+   "Chris Wood, Nottingham Forest, 2025.jpg",
+   "another player's whole name",
+   "chris wood"
+  ],
+  [
+   "Emile Smith Rowe and Morgan Gibbs-White 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Morgan Gibbs-White and Igor Jesus 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Morgan Gibbs-White and Nikola Milenković 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Neco Williams and Morgan Gibbs-White 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "2025, Morgan Gibbs-White playing for Nottingham Forest.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Chris Wood (footballer, born 1991)\")"
+  ],
+  [
+   "Morgan Gibbs-White - Nottingham Forest - 2025.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Chris Wood (footballer, born 1991)\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Morgan Gibbs-White 22122025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morgan_Gibbs-White_22122025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Morgan_Gibbs-White_22122025_%281%29.jpg/500px-Morgan_Gibbs-White_22122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 809,
+    "original": false
+   },
+   "original": {
+    "w": 2136,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Morgan_Gibbs-White_22122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-22 19:35:14",
+   "object": "Morgan Gibbs-White 22122025 (1)",
+   "desc": "Morgan Gibbs-White warming up prior to the match between Fulham and Nottingham Forest",
+   "cats": [
+    "Fulham v Nottingham Forest, 22 December 2025",
+    "Morgan Gibbs-White"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Morgan Gibbs-White"
+    ]
+   ],
+   "photoKey": "morgangibbswhite221220251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Morgan Gibbs-White\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2136 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Morgan Gibbs-White 22122025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morgan_Gibbs-White_22122025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Morgan_Gibbs-White_22122025_%282%29.jpg/500px-Morgan_Gibbs-White_22122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Morgan_Gibbs-White_22122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-22 19:45:49",
+   "object": "Morgan Gibbs-White 22122025 (2)",
+   "desc": "Morgan Gibbs-White warming up prior to the match between Fulham and Nottingham Forest",
+   "cats": [
+    "Fulham v Nottingham Forest, 22 December 2025",
+    "Morgan Gibbs-White"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Morgan Gibbs-White"
+    ]
+   ],
+   "photoKey": "morgangibbswhite221220252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Morgan Gibbs-White\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Morgan Gibbs-White 22122025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morgan_Gibbs-White_22122025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Morgan_Gibbs-White_22122025_%283%29.jpg/500px-Morgan_Gibbs-White_22122025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Morgan_Gibbs-White_22122025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-22 19:45:49",
+   "object": "Morgan Gibbs-White 22122025 (3)",
+   "desc": "Morgan Gibbs-White warming up prior to the match between Fulham and Nottingham Forest",
+   "cats": [
+    "Fulham v Nottingham Forest, 22 December 2025",
+    "Morgan Gibbs-White"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Morgan Gibbs-White"
+    ]
+   ],
+   "photoKey": "morgangibbswhite221220253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Morgan Gibbs-White\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:48:05.220Z"
+}

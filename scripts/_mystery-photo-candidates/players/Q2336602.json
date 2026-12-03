@@ -1,0 +1,2323 @@
+{
+ "id": "Q2336602",
+ "name": "Stefan Ilsanker",
+ "era": "playing now",
+ "rank": 4957,
+ "category": "Stefan Ilsanker",
+ "categoriesOnRecord": [
+  "Stefan Ilsanker"
+ ],
+ "p18": [
+  "2022128173314 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0521 - AK8I7256 (Stefan Ilsanker cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 288,
+  "its text names another player": 7,
+  "under 400 px, or very wide": 257,
+  "his whole name is not in its name or description": 540,
+  "art, by its text or categories": 3,
+  "description: another player's last name": 1,
+  "a scene, by its text": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stefan Ilsanker"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Ilsanker",
+    "Stefan Ilsanker by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Ilsanker",
+    "Stefan Ilsanker by year",
+    "Stefan Ilsanker in 2009"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Ilsanker",
+    "Stefan Ilsanker by year",
+    "Stefan Ilsanker in 2010"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Ilsanker",
+    "Stefan Ilsanker by year",
+    "Stefan Ilsanker in 2011"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Ilsanker",
+    "Stefan Ilsanker by year",
+    "Stefan Ilsanker in 2012"
+   ],
+   "files": 17,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Ilsanker",
+    "Stefan Ilsanker by year",
+    "Stefan Ilsanker in 2013"
+   ],
+   "files": 165,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Ilsanker",
+    "Stefan Ilsanker by year",
+    "Stefan Ilsanker in 2014"
+   ],
+   "files": 555,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Ilsanker",
+    "Stefan Ilsanker by year",
+    "Stefan Ilsanker in 2015"
+   ],
+   "files": 264,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Ilsanker",
+    "Stefan Ilsanker by year",
+    "Stefan Ilsanker in 2016"
+   ],
+   "files": 23,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Ilsanker",
+    "Stefan Ilsanker by year",
+    "Stefan Ilsanker in 2018"
+   ],
+   "files": 14,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Ilsanker",
+    "Stefan Ilsanker by year",
+    "Stefan Ilsanker in 2020"
+   ],
+   "files": 11,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Ilsanker",
+    "Stefan Ilsanker by year",
+    "Stefan Ilsanker in 2022"
+   ],
+   "files": 56,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1114,
+ "someoneElse": [
+  [
+   "SV Mattersburg vs SC Wiener Neustadt 20110716 (24).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 05.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 06.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 11.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 13.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 14.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 17.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 18.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 21.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 22.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 24.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 30.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs FC Wacker Innsbruck 31.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 14.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 25.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 26.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 27.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 28.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 29.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga Red Bull Salzburg vs. Wacker Innsbruck 32.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs SK Sturm Graz (2.11.2013) 02.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC RB Salzburg vs SK Sturm Graz (2.11.2013) 03.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC RB Salzburg vs SK Sturm Graz (2.11.2013) 05.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC RB Salzburg vs SK Sturm Graz (2.11.2013) 06.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC RB Salzburg vs SK Sturm Graz (2.11.2013) 07.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC RB Salzburg vs SK Sturm Graz (2.11.2013) 08.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC RB Salzburg vs SK Sturm Graz (2.11.2013) 09.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC RB Salzburg vs SK Sturm Graz (2.11.2013) 12.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC RB Salzburg vs SK Sturm Graz (2.11.2013) 13.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC RB Salzburg vs SK Sturm Graz (2.11.2013) 14.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC RB Salzburg vs SK Sturm Graz (2.11.2013) 26.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC RB Salzburg vs SK Sturm Graz (2.11.2013) 27.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC RB Salzburg vs SK Sturm Graz (2.11.2013) 28.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs Wolfsberger AC 04.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs Wolfsberger AC 05.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs Wolfsberger AC 07.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs Wolfsberger AC 16.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs Wolfsberger AC 17.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs Wolfsberger AC 18.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FK Austria Wien vs. FC Red Bull Salzburg 20131006 (14).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FK Austria Wien vs. FC Red Bull Salzburg 20131006 (15).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FK Austria Wien vs. FC Red Bull Salzburg 20131006 (49).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FK Austria Wien vs. FC Red Bull Salzburg 20131006 (55).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FK Austria Wien vs. FC Red Bull Salzburg 20131006 (73).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Gruppe C FC Salzburg vs. Standard Lüttich 05.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Gruppe C FC Salzburg vs. Standard Lüttich 19.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Gruppe C FC Salzburg vs. Standard Lüttich 20.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Gruppe C FC Salzburg vs. Standard Lüttich 27.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Gruppe C FC Salzburg vs. Standard Lüttich 29.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Gruppe C FC Salzburg vs. Standard Lüttich 32.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Gruppe C FC Salzburg vs. Standard Lüttich 35.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (048).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (049).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (050).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (051).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (052).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (114).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (127).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (137).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (140).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (142).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (143).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "1. SC Sollenau vs. FC Red Bull Salzburg 2014-07-12 (144).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2014-05-30 Austria - Iceland football match, Austria team with Stefan Ilsanker 0985.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Austria vs. Russia 20141115 (038).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (039).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (040).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (041).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (160).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (166).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs SC Wiener Neustadt 09.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs SC Wiener Neustadt 17.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs SC Wiener Neustadt 19.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs SC Wiener Neustadt 42.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs SC Wiener Neustadt 43.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs SC Wiener Neustadt 44.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs SC Wiener Neustadt 48.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bundesliga FC Red Bull Salzburg vs SC Wiener Neustadt 49.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Championsleague Qualifikation Play off FC Salzburg vs. Malmö FF 03.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Championsleague Qualifikation Play off FC Salzburg vs. Malmö FF 12.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Championsleague Qualifikation Play off FC Salzburg vs. Malmö FF 25.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Championsleague Qualifikation Play off FC Salzburg vs. Malmö FF 28.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Championsleague Qualifikation Play off FC Salzburg vs. Malmö FF 30.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Championsleague Qualifikation Play off FC Salzburg vs. Malmö FF 31.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Championsleague Qualifikation Play off FC Salzburg vs. Malmö FF 35.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Championsleague Qualifikation Play off FC Salzburg vs. Malmö FF 39.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Rapid Wien (14.12.2014) 06.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Rapid Wien (14.12.2014) 08.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Rapid Wien (14.12.2014) 13.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Rapid Wien (14.12.2014) 17.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Rapid Wien (14.12.2014) 19.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Rapid Wien (14.12.2014) 23.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Rapid Wien (14.12.2014) 26.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Rapid Wien (14.12.2014) 31.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Red Bull Salzburg vs SC Wiener Neustadt (5. Oktober 2014) 01.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Red Bull Salzburg vs SC Wiener Neustadt (5. Oktober 2014) 09.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Red Bull Salzburg vs SC Wiener Neustadt (5. Oktober 2014) 10.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Red Bull Salzburg vs SC Wiener Neustadt (5. Oktober 2014) 11.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Red Bull Salzburg vs SC Wiener Neustadt (5. Oktober 2014) 15.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Red Bull Salzburg vs SC Wiener Neustadt (5. Oktober 2014) 17.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Red Bull Salzburg vs SC Wiener Neustadt (5. Oktober 2014) 18.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Red Bull Salzburg vs SC Wiener Neustadt (5. Oktober 2014) 20.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Red Bull Salzburg vs SC Wiener Neustadt (5. Oktober 2014) 21.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Red Bull Salzburg vs SC Wiener Neustadt (5. Oktober 2014) 22.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Red Bull Salzburg vs SC Wiener Neustadt (5. Oktober 2014) 24.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Red Bull Salzburg vs. Austria Wien 02.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. Austria Wien 09.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. SV Ried 03.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. SV Ried 09.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. SV Ried 15.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. SV Ried 22.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. SV Ried 24.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. SV Ried 31.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. SV Ried 38.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. SV Ried 39.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. SV Ried 40.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. SV Ried 41.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. SV Ried 43.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. SV Ried 44.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. SV Ried 45.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 04.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 06.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 33.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 35.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 36.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 37.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 38.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 39.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 40.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. VfB Admira Wacker Mödling 41.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SV Grödig vs FC Red Bull Salzburg 18.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Testspiel RB Salzburg vs. Bern München 08.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Testspiel RB Salzburg vs. Bern München 11.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Testspiel RB Salzburg vs. Bern München 14.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Testspiel RB Salzburg vs. Bern München 15.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Testspiel Red Bull Salzburg vs. Schachtar Donezk 01.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 26.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 27.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 33.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 34.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 38.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 41.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 42.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 43.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 47.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 04.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 05.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 06.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 09.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 10.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 12.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 36.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 40.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 41.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 42.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 43.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 46.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 09.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 11.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 18.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 19.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 23.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 39.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 40.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (001).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (002).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (003).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (004).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (005).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (006).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (008).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (009).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (010).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (011).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (012).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (040).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (055).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (056).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (057).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (088).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (089).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (090).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (091).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (092).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (093).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (094).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (095).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. LIE 2015-10-12 (185).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. MDA 2015-09-05 (035).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. MDA 2015-09-05 (046).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. MDA 2015-09-05 (047).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. MDA 2015-09-05 (048).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. MDA 2015-09-05 (049).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (025).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (026).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (027).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (028).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (029).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (030).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (031).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (032).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (112).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (174).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (275).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (277).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Sturm Graz (Bundesliga) 01.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Sturm Graz (Bundesliga) 16.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Sturm Graz (Bundesliga) 18.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Sturm Graz (Bundesliga) 25.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "SV Grödig vs. FC Red Bull Salzburg 01.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SV Grödig vs. FC Red Bull Salzburg 18.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (028).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (035).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (036).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (037).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (038).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (039).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (040).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (041).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (042).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (043).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (044).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (045).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (046).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (052).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (062).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (085).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (278).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (367).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (369).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Leipzig vs. FC Liefering (Testspiel 9. August 2016) 30.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2022128142249 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0046 - B70I6157.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128151442 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0445 - B70I6556.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128151442 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0447 - B70I6558.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128151443 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0449 - B70I6560.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128152846 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0606 - B70I6717.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128152850 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0613 - B70I6724.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153213 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0705 - B70I6816.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153213 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0707 - B70I6818.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153213 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0710 - B70I6821.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153214 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0711 - B70I6822.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153214 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0713 - B70I6824.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153525 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0766 - B70I6877.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153810 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0865 - B70I6976.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153817 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0878 - B70I6989.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153818 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0879 - B70I6990.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128154035 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0915 - B70I7026.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128154035 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0917 - B70I7028.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128154127 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0934 - B70I7045.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128154741 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0164 - AK8I6899.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128154741 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0165 - AK8I6900.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128154741 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0166 - AK8I6901.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128155553 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0174 - AK8I6909.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128155819 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1284 - B70I7395.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128155819 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1290 - B70I7401.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128155819 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1292 - B70I7403.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128155825 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1312 - B70I7423.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128155825 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1313 - B70I7424.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128160321 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1403 - B70I7514.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128160321 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1406 - B70I7517.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128163732 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1574 - B70I7685.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128164552 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1779 - B70I7890.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128164637 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1790 - B70I7901.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128165002 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0304 - AK8I7039.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128165002 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0307 - AK8I7042.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128165003 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0309 - AK8I7044.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128165003 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0312 - AK8I7047.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173052 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 2265 - B70I8376.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173106 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 2268 - B70I8379.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173110 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 2271 - B70I8382.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173158 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 2327 - B70I8438.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173203 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 2336 - B70I8447.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173314 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0521 - AK8I7256 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173314 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0521 - AK8I7256 (Stefan Ilsanker cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173314 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0521 - AK8I7256.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173323 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0534 - AK8I7269.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173326 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0539 - AK8I7274.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173328 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0548 - AK8I7283.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173406 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0556 - AK8I7291.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173429 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0585 - AK8I7320.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173438 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0601 - AK8I7336.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173439 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0607 - AK8I7342.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173544 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0051 - IMG 7947.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173545 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0053 - IMG 7949.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173545 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0055 - IMG 7951.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173546 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0056 - IMG 7952.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128173548 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0060 - IMG 7956.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Österreichische U-21-Fußballnationalmannschaft 20090909.jpg",
+   "its text names another player",
+   "\"david alaba\""
+  ],
+  [
+   "20141118 AUTBRA 5378.jpg",
+   "description: another player's last name",
+   "neymar"
+  ],
+  [
+   "20141118 AUTBRA 5791.jpg",
+   "its text names another player",
+   "\"luiz gustavo\""
+  ],
+  [
+   "20141118 AUTBRA 5795.jpg",
+   "its text names another player",
+   "\"luiz gustavo\""
+  ],
+  [
+   "20141118 AUTBRA 5796.jpg",
+   "its text names another player",
+   "\"luiz gustavo\""
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8020.jpg",
+   "its text names another player",
+   "\"amadou haidara\""
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8075.jpg",
+   "its text names another player",
+   "\"amadou haidara\""
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8093.jpg",
+   "its text names another player",
+   "\"munas dabbur\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20141118 2039 AUTBRA 5754.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_2039_AUTBRA_5754.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/20141118_2039_AUTBRA_5754.jpg/500px-20141118_2039_AUTBRA_5754.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 752,
+    "original": false
+   },
+   "original": {
+    "w": 1250,
+    "h": 1879,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/20141118_2039_AUTBRA_5754.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 2039 AUTBRA 5754",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Stefan Ilsanker",
+   "cats": [
+    "Austria vs. Brazil 20141118",
+    "Stefan Ilsanker in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Ilsanker",
+     "Stefan Ilsanker by year",
+     "Stefan Ilsanker in 2014"
+    ]
+   ],
+   "photoKey": "201411182039autbra5754",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Ilsanker > Stefan Ilsanker by year > Stefan Ilsanker in 2014\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1250 x 1879: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Stefan Ilsanker - Österreich U-21 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stefan_Ilsanker_-_%C3%96sterreich_U-21_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Stefan_Ilsanker_-_%C3%96sterreich_U-21_%281%29.jpg/500px-Stefan_Ilsanker_-_%C3%96sterreich_U-21_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Stefan_Ilsanker_-_%C3%96sterreich_U-21_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Steindy ( talk ) 00:36, 13 August 2009 (UTC)",
+   "date": "2009-08-10",
+   "object": "Stefan Ilsanker - Österreich U-21 (1)",
+   "desc": "de:Stefan Ilsanker ( de:FC Red Bull Salzburg ) - de:Österreichische U-21-Fußballnationalmannschaft (1)",
+   "cats": [
+    "Stefan Ilsanker in 2009"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Ilsanker",
+     "Stefan Ilsanker by year",
+     "Stefan Ilsanker in 2009"
+    ]
+   ],
+   "photoKey": "stefanilsankerosterreichu211",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Ilsanker > Stefan Ilsanker by year > Stefan Ilsanker in 2009\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15, agreeing with its subcategory's year",
+    "2000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "20141118 2035 AUTBRA 5720.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_2035_AUTBRA_5720.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/20141118_2035_AUTBRA_5720.jpg/500px-20141118_2035_AUTBRA_5720.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1564,
+    "h": 1041,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/20141118_2035_AUTBRA_5720.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 2035 AUTBRA 5720",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Veli Kavlak, Stefan Ilsanker",
+   "cats": [
+    "Austria vs. Brazil 20141118",
+    "Stefan Ilsanker in 2014",
+    "Veli Kavlak"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Ilsanker",
+     "Stefan Ilsanker by year",
+     "Stefan Ilsanker in 2014"
+    ]
+   ],
+   "photoKey": "201411182035autbra5720",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Ilsanker > Stefan Ilsanker by year > Stefan Ilsanker in 2014\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1564 x 1041: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "RBS FAK97.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:RBS_FAK97.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/RBS_FAK97.JPG/500px-RBS_FAK97.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 927,
+    "original": false
+   },
+   "original": {
+    "w": 941,
+    "h": 1744,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/RBS_FAK97.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Werner100359",
+   "date": "2013-07-27 19:22:24",
+   "object": "RBS FAK97",
+   "desc": "Stefan Ilsanker midfielder RB Salzburg",
+   "cats": [
+    "FC Red Bull Salzburg gegen Austria Wien (27. Juli 2013)",
+    "Stefan Ilsanker in 2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Ilsanker",
+     "Stefan Ilsanker by year",
+     "Stefan Ilsanker in 2013"
+    ]
+   ],
+   "photoKey": "rbsfak97",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Ilsanker > Stefan Ilsanker by year > Stefan Ilsanker in 2013\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "941 x 1744: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Stefan Ilsanker - Aufstiegsfeier RB Leipzig 2016.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Stefan_Ilsanker_-_Aufstiegsfeier_RB_Leipzig_2016.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Stefan_Ilsanker_-_Aufstiegsfeier_RB_Leipzig_2016.JPG/500px-Stefan_Ilsanker_-_Aufstiegsfeier_RB_Leipzig_2016.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1357,
+    "h": 2036,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Stefan_Ilsanker_-_Aufstiegsfeier_RB_Leipzig_2016.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Christian Bier",
+   "date": "2016-05-16 16:39:04",
+   "object": "Stefan Ilsanker - Aufstiegsfeier RB Leipzig 2016",
+   "desc": "Stefan Ilsanker bei der Aufstiegsfeier RB Leipzig 2016",
+   "cats": [
+    "RB Leipzig Bundesliga promotion ceremony 2016",
+    "Stefan Ilsanker in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Ilsanker",
+     "Stefan Ilsanker by year",
+     "Stefan Ilsanker in 2016"
+    ]
+   ],
+   "photoKey": "stefanilsankeraufstiegsfeierrbleipzig2016",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Ilsanker > Stefan Ilsanker by year > Stefan Ilsanker in 2016\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "1357 x 2036: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Alexander Walke Stefan Ilsanker.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Walke_Stefan_Ilsanker.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Alexander_Walke_Stefan_Ilsanker.JPG/500px-Alexander_Walke_Stefan_Ilsanker.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 343,
+    "original": false
+   },
+   "original": {
+    "w": 2503,
+    "h": 1716,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Alexander_Walke_Stefan_Ilsanker.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Werner100359",
+   "date": "2013-05-07 16:55:19",
+   "object": "Alexander Walke Stefan Ilsanker",
+   "desc": "goalkeeper midfielder FC Salzburg",
+   "cats": [
+    "Alexander Walke in 2013",
+    "Cuphalbfinale RB Salzburg vs FC Pasching",
+    "Stefan Ilsanker in 2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Ilsanker",
+     "Stefan Ilsanker by year",
+     "Stefan Ilsanker in 2013"
+    ]
+   ],
+   "photoKey": "alexanderwalkestefanilsanker",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Ilsanker > Stefan Ilsanker by year > Stefan Ilsanker in 2013\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "2503 x 1716: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Stefan Ilsanker - Österreich U-21 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stefan_Ilsanker_-_%C3%96sterreich_U-21_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Stefan_Ilsanker_-_%C3%96sterreich_U-21_%282%29.jpg/500px-Stefan_Ilsanker_-_%C3%96sterreich_U-21_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Stefan_Ilsanker_-_%C3%96sterreich_U-21_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Steindy ( talk ) 21:24, 4 September 2009 (UTC)",
+   "date": "2009-08-10",
+   "object": "Stefan Ilsanker - Österreich U-21 (2)",
+   "desc": "de:Stefan Ilsanker ( de:FC Red Bull Salzburg ) - de:Österreichische U-21-Fußballnationalmannschaft (2)",
+   "cats": [
+    "Stefan Ilsanker in 2009"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Ilsanker",
+     "Stefan Ilsanker by year",
+     "Stefan Ilsanker in 2009"
+    ]
+   ],
+   "photoKey": "stefanilsankerosterreichu212",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Ilsanker > Stefan Ilsanker by year > Stefan Ilsanker in 2009\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15, agreeing with its subcategory's year",
+    "3000 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "2014-05-30 Austria - Iceland football match, Stefan Ilsanker 0235.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-05-30_Austria_-_Iceland_football_match,_Stefan_Ilsanker_0235.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0235.jpg/500px-2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0235.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 548,
+    "original": false
+   },
+   "original": {
+    "w": 1952,
+    "h": 2138,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0235.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Please attribute as: \"Wikipedia / Tobias Klenze\" (user page link optional). Remember that you must also mention the license (and link to it). So for example, if",
+   "date": "2014-05-30 20:41:45",
+   "object": "2014-05-30 Austria - Iceland football match, Stefan Ilsanker 0235",
+   "desc": "Austria - Iceland football match in Innsbruck, Austria on 2014-05-30. Austria in red, Iceland in blue.",
+   "cats": [
+    "Austria - Iceland, 30 May 2014",
+    "Stefan Ilsanker in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Ilsanker",
+     "Stefan Ilsanker by year",
+     "Stefan Ilsanker in 2014"
+    ]
+   ],
+   "photoKey": "20140530austriaicelandfootballmatchstefanilsanker0235",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Ilsanker > Stefan Ilsanker by year > Stefan Ilsanker in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1952 x 2138: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "2014-05-30 Austria - Iceland football match, Stefan Ilsanker 0628.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-05-30_Austria_-_Iceland_football_match,_Stefan_Ilsanker_0628.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0628.jpg/500px-2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0628.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 470,
+    "original": false
+   },
+   "original": {
+    "w": 2527,
+    "h": 2376,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0628.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Please attribute as: \"Wikipedia / Tobias Klenze\" (user page link optional). Remember that you must also mention the license (and link to it). So for example, if",
+   "date": "2014-05-30 21:19:25",
+   "object": "2014-05-30 Austria - Iceland football match, Stefan Ilsanker 0628",
+   "desc": "Austria - Iceland football match in Innsbruck, Austria on 2014-05-30. Austria in red, Iceland in blue.",
+   "cats": [
+    "Austria - Iceland, 30 May 2014",
+    "Stefan Ilsanker in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Ilsanker",
+     "Stefan Ilsanker by year",
+     "Stefan Ilsanker in 2014"
+    ]
+   ],
+   "photoKey": "20140530austriaicelandfootballmatchstefanilsanker0628",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Ilsanker > Stefan Ilsanker by year > Stefan Ilsanker in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "2527 x 2376: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "2014-05-30 Austria - Iceland football match, Stefan Ilsanker 0985-crop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-05-30_Austria_-_Iceland_football_match,_Stefan_Ilsanker_0985-crop.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0985-crop.jpg/500px-2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0985-crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 721,
+    "original": false
+   },
+   "original": {
+    "w": 1754,
+    "h": 2529,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0985-crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Please attribute as: \"Wikipedia / Tobias Klenze\" (user page link optional). Remember that you must also mention the license (and link to it). So for example, if",
+   "date": "2014-05-30 22:07:24",
+   "object": "2014-05-30 Austria - Iceland football match, Stefan Ilsanker 0985-crop",
+   "desc": "Austria - Iceland football match in Innsbruck, Austria on 2014-05-30. Austria in red, Iceland in blue.",
+   "cats": [
+    "Austria - Iceland, 30 May 2014",
+    "Stefan Ilsanker in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Ilsanker",
+     "Stefan Ilsanker by year",
+     "Stefan Ilsanker in 2014"
+    ]
+   ],
+   "photoKey": "20140530austriaicelandfootballmatchstefanilsanker0985",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Ilsanker > Stefan Ilsanker by year > Stefan Ilsanker in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1754 x 2529: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "20141118 AUTBRA 5268.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5268.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/20141118_AUTBRA_5268.jpg/500px-20141118_AUTBRA_5268.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2036,
+    "h": 1355,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/20141118_AUTBRA_5268.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 AUTBRA 5268",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Stefan Ilsanker",
+   "cats": [
+    "Austria vs. Brazil 20141118",
+    "Stefan Ilsanker in 2014",
+    "Willian Borges da Silva"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Ilsanker",
+     "Stefan Ilsanker by year",
+     "Stefan Ilsanker in 2014"
+    ]
+   ],
+   "photoKey": "20141118autbra5268",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Ilsanker > Stefan Ilsanker by year > Stefan Ilsanker in 2014\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "2036 x 1355: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "2014-05-30 Austria - Iceland football match, Stefan Ilsanker 0206.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-05-30_Austria_-_Iceland_football_match,_Stefan_Ilsanker_0206.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0206.jpg/500px-2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0206.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 431,
+    "original": false
+   },
+   "original": {
+    "w": 4051,
+    "h": 3494,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0206.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Please attribute as: \"Wikipedia / Tobias Klenze\" (user page link optional). Remember that you must also mention the license (and link to it). So for example, if",
+   "date": "2014-05-30 20:38:12",
+   "object": "2014-05-30 Austria - Iceland football match, Stefan Ilsanker 0206",
+   "desc": "Austria - Iceland football match in Innsbruck, Austria on 2014-05-30. Austria in red, Iceland in blue.",
+   "cats": [
+    "Austria - Iceland, 30 May 2014",
+    "Stefan Ilsanker in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Ilsanker",
+     "Stefan Ilsanker by year",
+     "Stefan Ilsanker in 2014"
+    ]
+   ],
+   "photoKey": "20140530austriaicelandfootballmatchstefanilsanker0206",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Ilsanker > Stefan Ilsanker by year > Stefan Ilsanker in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "4051 x 3494: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "2014-05-30 Austria - Iceland football match, Stefan Ilsanker 0470.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-05-30_Austria_-_Iceland_football_match,_Stefan_Ilsanker_0470.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0470.jpg/500px-2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 357,
+    "original": false
+   },
+   "original": {
+    "w": 4162,
+    "h": 2971,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Please attribute as: \"Wikipedia / Tobias Klenze\" (user page link optional). Remember that you must also mention the license (and link to it). So for example, if",
+   "date": "2014-05-30 21:06:34",
+   "object": "2014-05-30 Austria - Iceland football match, Stefan Ilsanker 0470",
+   "desc": "Austria - Iceland football match in Innsbruck, Austria on 2014-05-30. Austria in red, Iceland in blue.",
+   "cats": [
+    "Austria - Iceland, 30 May 2014",
+    "Stefan Ilsanker in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Ilsanker",
+     "Stefan Ilsanker by year",
+     "Stefan Ilsanker in 2014"
+    ]
+   ],
+   "photoKey": "20140530austriaicelandfootballmatchstefanilsanker0470",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Ilsanker > Stefan Ilsanker by year > Stefan Ilsanker in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "4162 x 2971: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "2014-05-30 Austria - Iceland football match, Stefan Ilsanker 0572.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-05-30_Austria_-_Iceland_football_match,_Stefan_Ilsanker_0572.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0572.jpg/500px-2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0572.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 3833,
+    "h": 2557,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0572.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Please attribute as: \"Wikipedia / Tobias Klenze\" (user page link optional). Remember that you must also mention the license (and link to it). So for example, if",
+   "date": "2014-05-30 21:15:24",
+   "object": "2014-05-30 Austria - Iceland football match, Stefan Ilsanker 0572",
+   "desc": "Austria - Iceland football match in Innsbruck, Austria on 2014-05-30. Austria in red, Iceland in blue.",
+   "cats": [
+    "Austria - Iceland, 30 May 2014",
+    "Stefan Ilsanker in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Ilsanker",
+     "Stefan Ilsanker by year",
+     "Stefan Ilsanker in 2014"
+    ]
+   ],
+   "photoKey": "20140530austriaicelandfootballmatchstefanilsanker0572",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Ilsanker > Stefan Ilsanker by year > Stefan Ilsanker in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "3833 x 2557: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "2014-05-30 Austria - Iceland football match, Stefan Ilsanker 0734.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-05-30_Austria_-_Iceland_football_match,_Stefan_Ilsanker_0734.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0734.jpg/500px-2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0734.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 403,
+    "original": false
+   },
+   "original": {
+    "w": 3445,
+    "h": 2776,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/2014-05-30_Austria_-_Iceland_football_match%2C_Stefan_Ilsanker_0734.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Please attribute as: \"Wikipedia / Tobias Klenze\" (user page link optional). Remember that you must also mention the license (and link to it). So for example, if",
+   "date": "2014-05-30 21:41:57",
+   "object": "2014-05-30 Austria - Iceland football match, Stefan Ilsanker 0734",
+   "desc": "Austria - Iceland football match in Innsbruck, Austria on 2014-05-30. Austria in red, Iceland in blue.",
+   "cats": [
+    "Austria - Iceland, 30 May 2014",
+    "Stefan Ilsanker in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Ilsanker",
+     "Stefan Ilsanker by year",
+     "Stefan Ilsanker in 2014"
+    ]
+   ],
+   "photoKey": "20140530austriaicelandfootballmatchstefanilsanker0734",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Ilsanker > Stefan Ilsanker by year > Stefan Ilsanker in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "3445 x 2776: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 15,
+ "at": "2026-12-03T23:52:46.645Z"
+}

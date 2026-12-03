@@ -1,0 +1,161 @@
+{
+ "id": "Q50825738",
+ "name": "Rayan Aït-Nouri",
+ "era": "playing now",
+ "rank": 4938,
+ "category": "Rayan Aït-Nouri",
+ "categoriesOnRecord": [
+  "Rayan Aït-Nouri"
+ ],
+ "p18": [
+  "Rayan Aït-Nouri playing for Algeria in 2024 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 5,
+  "description: another player's last name": 1,
+  "art, by its text or categories": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rayan Aït-Nouri"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Chelsea and Wolves teams line up 20 January 2025.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Neves, Coady, Traore, Dendoncker, Ait Nouri, Semedo.jpg",
+   "another player's last name",
+   "neves"
+  ],
+  [
+   "Rayan Aït-Nouri (cropped) WWFC vs Brighton & Hove Albion 4.3.2022.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "WWFC vs Brighton & Hove Albion 4.3.2022.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Rayan Aït-Nouri.png",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rayan Aït-Nouri playing for Algeria in 2024 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rayan_A%C3%AFt-Nouri_playing_for_Algeria_in_2024_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Rayan_A%C3%AFt-Nouri_playing_for_Algeria_in_2024_%28cropped%29.jpg/500px-Rayan_A%C3%AFt-Nouri_playing_for_Algeria_in_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 621,
+    "original": false
+   },
+   "original": {
+    "w": 929,
+    "h": 1154,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Rayan_A%C3%AFt-Nouri_playing_for_Algeria_in_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Anneprudence",
+   "date": "2024-01-23 21:32:16",
+   "object": "Rayan Aït-Nouri playing for Algeria in 2024 (cropped)",
+   "desc": "Joueur de l’Algérie pendant la CAN 2024",
+   "cats": [
+    "Club Wikimedia Yamoussoukro in 2024",
+    "Rayan Aït-Nouri",
+    "WikiCan Yamoussoukro",
+    "Wikimedia Côte d'Ivoire in 2024"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Rayan Aït-Nouri"
+    ]
+   ],
+   "photoKey": "rayanaitnouriplayingforalgeriain2024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "929 x 1154: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Rayan Aït-Nouri playing for Algeria in 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rayan_A%C3%AFt-Nouri_playing_for_Algeria_in_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Rayan_A%C3%AFt-Nouri_playing_for_Algeria_in_2024.jpg/500px-Rayan_A%C3%AFt-Nouri_playing_for_Algeria_in_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 491,
+    "original": false
+   },
+   "original": {
+    "w": 3561,
+    "h": 3495,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Rayan_A%C3%AFt-Nouri_playing_for_Algeria_in_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Anneprudence",
+   "date": "2024-01-23 21:32:16",
+   "object": "Rayan Aït-Nouri playing for Algeria in 2024",
+   "desc": "Joueur de l’Algérie pendant la CAN 2024",
+   "cats": [
+    "Club Wikimedia Yamoussoukro in 2024",
+    "Rayan Aït-Nouri",
+    "WikiCan Yamoussoukro",
+    "Wikimedia Côte d'Ivoire in 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rayan Aït-Nouri"
+    ]
+   ],
+   "photoKey": "rayanaitnouriplayingforalgeriain2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rayan Aït-Nouri\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3561 x 3495: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:50:36.073Z"
+}

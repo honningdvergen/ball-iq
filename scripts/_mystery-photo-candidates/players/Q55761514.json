@@ -1,0 +1,115 @@
+{
+ "id": "Q55761514",
+ "name": "Morten Hjulmand",
+ "era": "playing now",
+ "rank": 4941,
+ "category": "Morten Hjulmand",
+ "categoriesOnRecord": [
+  "Morten Hjulmand"
+ ],
+ "p18": [
+  "MortenHjulmandSporting24.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "his whole name is not in its name or description": 5,
+  "under 400 px, or very wide": 3,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Morten Hjulmand"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "FC Admira Wacker Mödling vs. LASK Linz 2018-08-12 (018).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. LASK Linz 2018-08-12 (031).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. LASK Linz 2018-08-12 (046).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Morten Hjulmand, FC Admira Wacker Mödling vs. LASK Linz 2018-08-12.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Milan Lecce 2023 Hjulmand 1.jpg",
+   "its text names another player",
+   "\"giuseppe meazza\""
+  ],
+  [
+   "Milan Lecce 2023 Hjulmand 2.jpg",
+   "its text names another player",
+   "\"giuseppe meazza\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hjulmand.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Hjulmand.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Hjulmand.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 404,
+    "h": 509,
+    "original": true
+   },
+   "original": {
+    "w": 404,
+    "h": 509,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Hjulmand.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "RTP",
+   "date": "2024-04-01",
+   "object": "Hjulmand",
+   "desc": "Morten Hjulmand in 2024",
+   "cats": [
+    "Morten Hjulmand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Morten Hjulmand"
+    ]
+   ],
+   "photoKey": "hjulmand",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Morten Hjulmand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "404 x 509: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:50:40.082Z"
+}

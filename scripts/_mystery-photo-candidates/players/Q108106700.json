@@ -1,0 +1,89 @@
+{
+ "id": "Q108106700",
+ "name": "Mathys Tel",
+ "era": "playing now",
+ "rank": 5009,
+ "category": "Mathys Tel",
+ "categoriesOnRecord": [
+  "Mathys Tel"
+ ],
+ "p18": [
+  "Mathys Tel en 2026.png"
+ ],
+ "removed": {
+  "shown for another player": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 38,
+  "under 400 px, or very wide": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mathys Tel"
+   ],
+   "files": 46,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 46,
+ "doubts": [
+  [
+   "Mathys Tel en 2026.png",
+   "description: another player's last name",
+   "nani"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "FRA-SRB 2025 012 Mathys Tel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FRA-SRB_2025_012_Mathys_Tel.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/FRA-SRB_2025_012_Mathys_Tel.jpg/500px-FRA-SRB_2025_012_Mathys_Tel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 995,
+    "original": false
+   },
+   "original": {
+    "w": 975,
+    "h": 1941,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/FRA-SRB_2025_012_Mathys_Tel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "MFonzatti",
+   "date": "2025-09-08 22:50:17",
+   "object": "FRA-SRB 2025 012 Mathys Tel",
+   "desc": "Match amical espoirs France-Serbie, au stade du Moustoir, le 8 septembre 2025",
+   "cats": [
+    "2025-09-08 France U-21 vs Serbia U-21",
+    "Mathys Tel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathys Tel"
+    ]
+   ],
+   "photoKey": "frasrb2025012mathystel",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathys Tel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "975 x 1941: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:54:34.808Z"
+}

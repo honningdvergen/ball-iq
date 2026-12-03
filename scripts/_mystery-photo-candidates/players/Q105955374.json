@@ -1,0 +1,303 @@
+{
+ "id": "Q105955374",
+ "name": "Bilal El Khannouss",
+ "era": "playing now",
+ "rank": 4697,
+ "category": "Bilal El Khannouss",
+ "categoriesOnRecord": [
+  "Bilal El Khannouss"
+ ],
+ "p18": [
+  "Bilal El Khannouss France v Morocco 9 July 2026-006.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's whole name": 4,
+  "description: another player's last name": 4,
+  "also in another person's category": 3,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Bilal El Khannouss"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Bilal El Khannouss vs Niger (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bilal El Khannouss vs Niger.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chemsdine Talbi during Moroccan national anthem against Paraguay (cropped).jpg",
+   "another player's whole name",
+   "chemsdine talbi"
+  ],
+  [
+   "Danilo and Bilal El Khannouss at 2026 FIFA World Cup by YantsImages.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gabriel Magalhaes Ismael Saibari Brazil V Morocco 13 June 2026-100.jpg",
+   "another player's whole name",
+   "gabriel magalhaes"
+  ],
+  [
+   "Gessime Yassine against Paraguay 2.jpg",
+   "another player's whole name",
+   "gessime yassine"
+  ],
+  [
+   "Gessime Yassine against Paraguay.jpg",
+   "another player's whole name",
+   "gessime yassine"
+  ],
+  [
+   "Moroccan national team vs Paraguay.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Redouane Halhal, Samir El Mourabet and Anass Salah-Eddine vs Paraguay.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Bilal El Khannouss against Paraguay.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Bilal El Khannouss Brazil V Morocco 13 June 2026-91.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Lucas Paquetá in 2026\")"
+  ],
+  [
+   "Bilal El Khannouss celebrating against Paraguay (friendly).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Anass Salah-Eddine\")"
+  ],
+  [
+   "Bilal El Khannouss celebrating against Paraguay.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Anass Salah-Eddine\")"
+  ],
+  [
+   "Bilal El Khannouss during Moroccan national anthem against Paraguay (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "ElKhannouss (cropped).jpg",
+   "description: another player's last name",
+   "lens"
+  ],
+  [
+   "ElKhannouss.jpg",
+   "description: another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Bilal El Khannouss France v Morocco 9 July 2026-006.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bilal_El_Khannouss_France_v_Morocco_9_July_2026-006.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Bilal_El_Khannouss_France_v_Morocco_9_July_2026-006.jpg/500px-Bilal_El_Khannouss_France_v_Morocco_9_July_2026-006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Bilal_El_Khannouss_France_v_Morocco_9_July_2026-006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-09 15:19:52",
+   "object": "Bilal El Khannouss France v Morocco 9 July 2026-006",
+   "desc": "Bilal El Khannouss during France v Morocco at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 97, France v Morocco",
+    "Bilal El Khannouss",
+    "WikiPortraits at 2026 FIFA World Cup (France v Morocco, 9 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Bilal El Khannouss"
+    ]
+   ],
+   "photoKey": "bilalelkhannoussfrancevmorocco9july2026006",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Bilal El Khannouss Brazil V Morocco 13 June 2026-82.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bilal_El_Khannouss_Brazil_V_Morocco_13_June_2026-82.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Bilal_El_Khannouss_Brazil_V_Morocco_13_June_2026-82.jpg/500px-Bilal_El_Khannouss_Brazil_V_Morocco_13_June_2026-82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Bilal_El_Khannouss_Brazil_V_Morocco_13_June_2026-82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-13 18:10:32",
+   "object": "Bilal El Khannouss Brazil V Morocco 13 June 2026-82",
+   "desc": "Bilal El Khannouss during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 7, Brazil v Morocco",
+    "Bilal El Khannouss",
+    "WikiPortraits at 2026 FIFA World Cup (Brazil v Morocco, 13 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bilal El Khannouss"
+    ]
+   ],
+   "photoKey": "bilalelkhannoussbrazilvmorocco13june202682",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bilal El Khannouss\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Bilal El Khannouss France v Morocco 9 July 2026-029.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bilal_El_Khannouss_France_v_Morocco_9_July_2026-029.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bilal_El_Khannouss_France_v_Morocco_9_July_2026-029.jpg/500px-Bilal_El_Khannouss_France_v_Morocco_9_July_2026-029.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Bilal_El_Khannouss_France_v_Morocco_9_July_2026-029.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-09 15:32:14",
+   "object": "Bilal El Khannouss France v Morocco 9 July 2026-029",
+   "desc": "Bilal El Khannouss during France v Morocco at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 97, France v Morocco",
+    "Bilal El Khannouss",
+    "WikiPortraits at 2026 FIFA World Cup (France v Morocco, 9 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bilal El Khannouss"
+    ]
+   ],
+   "photoKey": "bilalelkhannoussfrancevmorocco9july2026029",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bilal El Khannouss\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Bilal El Khannouss France v Morocco 9 July 2026-109.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bilal_El_Khannouss_France_v_Morocco_9_July_2026-109.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Bilal_El_Khannouss_France_v_Morocco_9_July_2026-109.jpg/500px-Bilal_El_Khannouss_France_v_Morocco_9_July_2026-109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Bilal_El_Khannouss_France_v_Morocco_9_July_2026-109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-09 16:41:22",
+   "object": "Bilal El Khannouss France v Morocco 9 July 2026-109",
+   "desc": "Bilal El Khannouss during France v Morocco at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 97, France v Morocco",
+    "Bilal El Khannouss",
+    "WikiPortraits at 2026 FIFA World Cup (France v Morocco, 9 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bilal El Khannouss"
+    ]
+   ],
+   "photoKey": "bilalelkhannoussfrancevmorocco9july2026109",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bilal El Khannouss\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T23:49:40.042Z"
+}

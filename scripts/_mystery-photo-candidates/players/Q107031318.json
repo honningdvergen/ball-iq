@@ -1,0 +1,239 @@
+{
+ "id": "Q107031318",
+ "name": "Conor Bradley",
+ "era": "playing now",
+ "rank": 5007,
+ "category": "Conor Bradley",
+ "categoriesOnRecord": [
+  "Conor Bradley"
+ ],
+ "p18": [
+  "Conor Bradley in 2021.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: its name is about a club or a place, not him": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 4,
+  "a scene, by its text": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Conor Bradley"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Conor Bradley,Virgil van Dijk and Florian Wirtz 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Curtis Jones, Conor Bradley, Virgil van Dijk and Florian Wirtz 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Northern Ireland national football team in 2021.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Ryan Gravenberch, Dominik Szoboszlai and Conor Bradley 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Conor Bradley in 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Conor_Bradley_in_2021.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Conor_Bradley_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 490,
+    "h": 653,
+    "original": true
+   },
+   "original": {
+    "w": 490,
+    "h": 653,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Conor_Bradley_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Biser Todorov",
+   "date": "2021-10-12 21:46:07",
+   "object": "Conor Bradley in 2021",
+   "desc": "Northern Ireland national football team, before game with Bulgaria, Sofia,12-10-2021.",
+   "cats": [
+    "Association football in Northern Ireland in 2021",
+    "Conor Bradley",
+    "Group photographs of national association football teams in 2021"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Conor Bradley"
+    ]
+   ],
+   "photoKey": "conorbradleyin2021",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "490 x 653: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Conor Bradley 04012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Conor_Bradley_04012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Conor_Bradley_04012026_%281%29.jpg/500px-Conor_Bradley_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 674,
+    "original": false
+   },
+   "original": {
+    "w": 1923,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Conor_Bradley_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:40:50",
+   "object": "Conor Bradley 04012026 (1)",
+   "desc": "Conor Bradley arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Conor Bradley",
+    "Fulham v Liverpool, 4 January 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Conor Bradley"
+    ]
+   ],
+   "photoKey": "conorbradley040120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Conor Bradley\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1923 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Conor Bradley 06042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Conor_Bradley_06042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Conor_Bradley_06042025_%281%29.jpg/500px-Conor_Bradley_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 876,
+    "original": false
+   },
+   "original": {
+    "w": 1037,
+    "h": 1817,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Conor_Bradley_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:43:17",
+   "object": "Conor Bradley 06042025 (1)",
+   "desc": "Conor Bradley arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025",
+   "cats": [
+    "Conor Bradley",
+    "Fulham v Liverpool, 6 April 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Conor Bradley"
+    ]
+   ],
+   "photoKey": "conorbradley060420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Conor Bradley\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1037 x 1817: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Northern Ireland national football team in 2021 (Conor Bradley).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Northern_Ireland_national_football_team_in_2021_(Conor_Bradley).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Northern_Ireland_national_football_team_in_2021_%28Conor_Bradley%29.jpg/500px-Northern_Ireland_national_football_team_in_2021_%28Conor_Bradley%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 739,
+    "original": false
+   },
+   "original": {
+    "w": 637,
+    "h": 941,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Northern_Ireland_national_football_team_in_2021_%28Conor_Bradley%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Biser Todorov",
+   "date": "2021-10-12 21:46:07",
+   "object": "Northern Ireland national football team in 2021 (Conor Bradley)",
+   "desc": "Northern Ireland national football team, before game with Bulgaria, Sofia,12-10-2021.",
+   "cats": [
+    "Association football in Northern Ireland in 2021",
+    "Conor Bradley",
+    "Group photographs of national association football teams in 2021"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Conor Bradley"
+    ]
+   ],
+   "photoKey": "northernirelandnationalfootballteamin2021conorbradley",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Conor Bradley\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "637 x 941: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T23:54:28.780Z"
+}

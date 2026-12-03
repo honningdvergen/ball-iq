@@ -1,0 +1,509 @@
+{
+ "id": "Q17496370",
+ "name": "Lewis Cook",
+ "era": "playing now",
+ "rank": 4833,
+ "category": "Lewis Cook",
+ "categoriesOnRecord": [
+  "Lewis Cook"
+ ],
+ "p18": [
+  "Lewis Cook Leeds.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lewis Cook"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Igor Thiago and Lewis Cook 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Lewis Cook, Igor Thiago and Alex Scott 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (04).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (10).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (11).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (15).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lewis Cook Leeds.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lewis_Cook_Leeds.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Lewis_Cook_Leeds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 450,
+    "h": 560,
+    "original": true
+   },
+   "original": {
+    "w": 450,
+    "h": 560,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Lewis_Cook_Leeds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Thechampionshipguru",
+   "date": "2015-11-16 22:26:07",
+   "object": "Lewis Cook Leeds",
+   "desc": "Cook at Leeds United in 2015",
+   "cats": [
+    "Lewis Cook"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Lewis Cook"
+    ]
+   ],
+   "photoKey": "lewiscookleeds",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "450 x 560: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Lewis Cook 27122025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lewis_Cook_27122025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Lewis_Cook_27122025_%283%29.jpg/500px-Lewis_Cook_27122025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 852,
+    "original": false
+   },
+   "original": {
+    "w": 2673,
+    "h": 4556,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Lewis_Cook_27122025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 17:29:57",
+   "object": "Lewis Cook 27122025 (3)",
+   "desc": "Lewis Cook pictured after the match between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Brentford v AFC Bournemouth, 27 December 2025",
+    "Lewis Cook"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lewis Cook"
+    ]
+   ],
+   "photoKey": "lewiscook271220253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lewis Cook\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2673 x 4556: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Lewis Cook 27122025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lewis_Cook_27122025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Lewis_Cook_27122025_%284%29.jpg/500px-Lewis_Cook_27122025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 647,
+    "original": false
+   },
+   "original": {
+    "w": 3130,
+    "h": 4050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Lewis_Cook_27122025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 17:29:58",
+   "object": "Lewis Cook 27122025 (4)",
+   "desc": "Lewis Cook pictured after the match between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Brentford v AFC Bournemouth, 27 December 2025",
+    "Lewis Cook"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lewis Cook"
+    ]
+   ],
+   "photoKey": "lewiscook271220254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lewis Cook\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3130 x 4050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Lewis Cook 27122025 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lewis_Cook_27122025_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Lewis_Cook_27122025_%285%29.jpg/500px-Lewis_Cook_27122025_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 602,
+    "original": false
+   },
+   "original": {
+    "w": 3119,
+    "h": 3755,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Lewis_Cook_27122025_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 17:29:59",
+   "object": "Lewis Cook 27122025 (5)",
+   "desc": "Lewis Cook pictured after the match between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Brentford v AFC Bournemouth, 27 December 2025",
+    "Lewis Cook"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lewis Cook"
+    ]
+   ],
+   "photoKey": "lewiscook271220255",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lewis Cook\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3119 x 3755: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Lewis Cook 27122025 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lewis_Cook_27122025_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Lewis_Cook_27122025_%286%29.jpg/500px-Lewis_Cook_27122025_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 594,
+    "original": false
+   },
+   "original": {
+    "w": 3688,
+    "h": 4380,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Lewis_Cook_27122025_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 17:30:01",
+   "object": "Lewis Cook 27122025 (6)",
+   "desc": "Lewis Cook pictured after the match between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Brentford v AFC Bournemouth, 27 December 2025",
+    "Lewis Cook"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lewis Cook"
+    ]
+   ],
+   "photoKey": "lewiscook271220256",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lewis Cook\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3688 x 4380: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Lewis Cook 27122025 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lewis_Cook_27122025_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Lewis_Cook_27122025_%287%29.jpg/500px-Lewis_Cook_27122025_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 770,
+    "original": false
+   },
+   "original": {
+    "w": 2792,
+    "h": 4298,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Lewis_Cook_27122025_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 17:30:02",
+   "object": "Lewis Cook 27122025 (7)",
+   "desc": "Lewis Cook pictured after the match between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Brentford v AFC Bournemouth, 27 December 2025",
+    "Lewis Cook"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lewis Cook"
+    ]
+   ],
+   "photoKey": "lewiscook271220257",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lewis Cook\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2792 x 4298: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Lewis Cook 29122024 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lewis_Cook_29122024_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Lewis_Cook_29122024_%281%29.jpg/500px-Lewis_Cook_29122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Lewis_Cook_29122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:37:40",
+   "object": "Lewis Cook 29122024 (1)",
+   "desc": "Lewis Cook arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Lewis Cook",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lewis Cook"
+    ]
+   ],
+   "photoKey": "lewiscook291220241",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lewis Cook\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Lewis Cook 29122024 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lewis_Cook_29122024_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Lewis_Cook_29122024_%282%29.jpg/500px-Lewis_Cook_29122024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Lewis_Cook_29122024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:37:44",
+   "object": "Lewis Cook 29122024 (2)",
+   "desc": "Lewis Cook arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Lewis Cook",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lewis Cook"
+    ]
+   ],
+   "photoKey": "lewiscook291220242",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lewis Cook\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Lewis Cook 27122025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lewis_Cook_27122025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Lewis_Cook_27122025_%281%29.jpg/500px-Lewis_Cook_27122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Lewis_Cook_27122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 14:57:59",
+   "object": "Lewis Cook 27122025 (1)",
+   "desc": "Lewis Cook getting into positions prior to the match between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Brentford v AFC Bournemouth, 27 December 2025",
+    "Lewis Cook"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lewis Cook"
+    ]
+   ],
+   "photoKey": "lewiscook271220251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lewis Cook\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Lewis Cook 27122025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lewis_Cook_27122025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Lewis_Cook_27122025_%282%29.jpg/500px-Lewis_Cook_27122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Lewis_Cook_27122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 14:58:11",
+   "object": "Lewis Cook 27122025 (2)",
+   "desc": "Lewis Cook getting into positions prior to the match between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Brentford v AFC Bournemouth, 27 December 2025",
+    "Lewis Cook"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lewis Cook"
+    ]
+   ],
+   "photoKey": "lewiscook271220252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lewis Cook\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-03T23:49:56.068Z"
+}

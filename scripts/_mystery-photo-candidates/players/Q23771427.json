@@ -1,0 +1,97 @@
+{
+ "id": "Q23771427",
+ "name": "Dávid Hancko",
+ "era": "playing now",
+ "rank": 4906,
+ "category": "Dávid Hancko",
+ "categoriesOnRecord": [
+  "Dávid Hancko"
+ ],
+ "p18": [
+  "Dávid Hancko.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dávid Hancko"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Go Ahead Eagles - Feyenoord - 53679251639.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "MCI VS FER 2024 (3) (Antoni Milambo).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Dávid Hancko.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%A1vid_Hancko.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/D%C3%A1vid_Hancko.jpg/500px-D%C3%A1vid_Hancko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 650,
+    "original": false
+   },
+   "original": {
+    "w": 797,
+    "h": 1036,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/D%C3%A1vid_Hancko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2024-04-25 21:03:02",
+   "object": "Dávid Hancko",
+   "desc": "Deventer, donderdag 25 April 2024, seizoen 2023 / 2024 , competitiewedstrijd tussen Go Ahead Eagles en Feyenoord, einduitslag 1-3 (1-2)",
+   "cats": [
+    "26-year-old human males",
+    "Dávid Hancko",
+    "Go Ahead Eagles v Feyenoord, 25 April 2024",
+    "Men wearing blue association football jerseys",
+    "Men wearing blue shorts",
+    "Men with beards in the Netherlands",
+    "Young men with beards"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Dávid Hancko"
+    ]
+   ],
+   "photoKey": "davidhancko",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "797 x 1036: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:50:13.992Z"
+}

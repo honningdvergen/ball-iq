@@ -1,0 +1,34 @@
+{
+ "id": "Q58767078",
+ "name": "Mats Wieffer",
+ "era": "playing now",
+ "rank": 4945,
+ "category": "Mats Wieffer",
+ "categoriesOnRecord": [
+  "Mats Wieffer"
+ ],
+ "p18": [
+  "FC RB Salzburg gegen Feyenoord Rotterdam (Testspiel 2022-07-09) 39 (cropped).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mats Wieffer"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:50:44.029Z"
+}

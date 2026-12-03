@@ -1,0 +1,211 @@
+{
+ "id": "Q27518278",
+ "name": "Joey Veerman",
+ "era": "playing now",
+ "rank": 4913,
+ "category": "Joey Veerman",
+ "categoriesOnRecord": [
+  "Joey Veerman"
+ ],
+ "p18": [
+  "Joey Veerman sc Heerenveen.png"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joey Veerman"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Joey Veerman sc Heerenveen.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Joey_Veerman_sc_Heerenveen.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Joey_Veerman_sc_Heerenveen.png/500px-Joey_Veerman_sc_Heerenveen.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 530,
+    "original": false
+   },
+   "original": {
+    "w": 929,
+    "h": 984,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Joey_Veerman_sc_Heerenveen.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "VVV-Venlo",
+   "date": "2020-09-26",
+   "object": "Joey Veerman sc Heerenveen",
+   "desc": "Joey Veerman als speler van sc Heerenveen",
+   "cats": [
+    "Joey Veerman",
+    "SC Heerenveen v VVV-Venlo, 26 September 2020"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Joey Veerman"
+    ]
+   ],
+   "photoKey": "joeyveermanscheerenveen",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "929 x 984: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Joey Veerman (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joey_Veerman_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Joey_Veerman_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 469,
+    "h": 907,
+    "original": true
+   },
+   "original": {
+    "w": 469,
+    "h": 907,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Joey_Veerman_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "basvankan",
+   "date": "2017-11-20 07:08",
+   "object": "Joey Veerman (cropped)",
+   "desc": "Fotograaf: Frank Fotograaf Brussel / PéSide",
+   "cats": [
+    "ASV De Dijk v FC Volendam, 5 August 2017",
+    "Joey Veerman"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joey Veerman"
+    ]
+   ],
+   "photoKey": "joeyveerman",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joey Veerman\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "469 x 907: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Joey Veerman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joey_Veerman.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Joey_Veerman.jpg/500px-Joey_Veerman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 720,
+    "h": 720,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Joey_Veerman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Basnoordwijk",
+   "date": "Taken on 28 July 2017",
+   "object": "Joey Veerman",
+   "desc": "Joey Veerman at FC Volendam's open day for the 2017/18 season.",
+   "cats": [
+    "Joey Veerman"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joey Veerman"
+    ]
+   ],
+   "photoKey": "joeyveerman",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joey Veerman\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "720 x 720: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Joey Veerman en Jack Tuijp.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joey_Veerman_en_Jack_Tuijp.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Joey_Veerman_en_Jack_Tuijp.jpg/500px-Joey_Veerman_en_Jack_Tuijp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 337,
+    "original": false
+   },
+   "original": {
+    "w": 1399,
+    "h": 944,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Joey_Veerman_en_Jack_Tuijp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "basvankan",
+   "date": "2017-11-20 07:08",
+   "object": "Joey Veerman en Jack Tuijp",
+   "desc": "Fotograaf: Frank Fotograaf Brussel / PéSide",
+   "cats": [
+    "ASV De Dijk v FC Volendam, 5 August 2017",
+    "Jack Tuijp",
+    "Joey Veerman"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joey Veerman"
+    ]
+   ],
+   "photoKey": "joeyveermanenjacktuijp",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joey Veerman\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1399 x 944: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T23:50:22.015Z"
+}

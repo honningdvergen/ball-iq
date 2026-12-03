@@ -1,0 +1,206 @@
+{
+ "id": "Q45369082",
+ "name": "Chris Führich",
+ "era": "playing now",
+ "rank": 5305,
+ "category": "Chris Führich",
+ "categoriesOnRecord": [
+  "Chris Führich"
+ ],
+ "p18": [
+  "Chris fuehrich.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Chris Führich"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Chris fuehrich.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chris_fuehrich.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Chris_fuehrich.jpg/500px-Chris_fuehrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Chris_fuehrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Jeollo von VfB-exklusiv.de",
+   "date": "2022",
+   "object": "Chris fuehrich",
+   "desc": "Chris Führich",
+   "cats": [
+    "Chris Führich"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Chris Führich"
+    ]
+   ],
+   "photoKey": "chrisfuehrich",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "640 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Chris Führich 1. FC Köln (33947844388).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chris_F%C3%BChrich_1._FC_K%C3%B6ln_(33947844388).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Chris_F%C3%BChrich_1._FC_K%C3%B6ln_%2833947844388%29.jpg/500px-Chris_F%C3%BChrich_1._FC_K%C3%B6ln_%2833947844388%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4160,
+    "h": 6240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Chris_F%C3%BChrich_1._FC_K%C3%B6ln_%2833947844388%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dronepicr",
+   "date": "2018-07-29 14:54",
+   "object": "Chris Führich 1. FC Köln (33947844388)",
+   "desc": "Chris Führich 1. FC Köln",
+   "cats": [
+    "Chris Führich",
+    "Men's association football players of 1. FC Köln"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Chris Führich"
+    ]
+   ],
+   "photoKey": "chrisfuhrich1fckoln33947844388",
+   "photoNumber": "33947844388",
+   "passed": [
+    "in his own category \"Chris Führich\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4160 x 6240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Chris Führich 1. FC Köln (46908258135).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chris_F%C3%BChrich_1._FC_K%C3%B6ln_(46908258135).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Chris_F%C3%BChrich_1._FC_K%C3%B6ln_%2846908258135%29.jpg/500px-Chris_F%C3%BChrich_1._FC_K%C3%B6ln_%2846908258135%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4160,
+    "h": 6240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Chris_F%C3%BChrich_1._FC_K%C3%B6ln_%2846908258135%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dronepicr",
+   "date": "2018-07-29 14:54",
+   "object": "Chris Führich 1. FC Köln (46908258135)",
+   "desc": "Chris Führich.",
+   "cats": [
+    "Chris Führich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Chris Führich"
+    ]
+   ],
+   "photoKey": "chrisfuhrich1fckoln46908258135",
+   "photoNumber": "46908258135",
+   "passed": [
+    "in his own category \"Chris Führich\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4160 x 6240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Chris Führich 1. FC Köln (48569396262).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chris_F%C3%BChrich_1._FC_K%C3%B6ln_(48569396262).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Chris_F%C3%BChrich_1._FC_K%C3%B6ln_%2848569396262%29.jpg/500px-Chris_F%C3%BChrich_1._FC_K%C3%B6ln_%2848569396262%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4160,
+    "h": 6240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Chris_F%C3%BChrich_1._FC_K%C3%B6ln_%2848569396262%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dronepicr",
+   "date": "2018-07-29 14:54",
+   "object": "Chris Führich 1. FC Köln (48569396262)",
+   "desc": "1. FC Köln",
+   "cats": [
+    "Chris Führich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Chris Führich"
+    ]
+   ],
+   "photoKey": "chrisfuhrich1fckoln48569396262",
+   "photoNumber": "48569396262",
+   "passed": [
+    "in his own category \"Chris Führich\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4160 x 6240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T23:55:38.725Z"
+}

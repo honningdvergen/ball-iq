@@ -1,0 +1,110 @@
+{
+ "id": "Q2066714",
+ "name": "Pedro Obiang",
+ "era": "stopped in 2015 or later",
+ "rank": 4955,
+ "category": "Pedro Obiang",
+ "categoriesOnRecord": [
+  "Pedro Obiang"
+ ],
+ "p18": [
+  "HPIMObiang.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: another player's last name": 3,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pedro Obiang"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "AC Monza vs. UC Sampdoria, 20 September 2025 09.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Leicester City v West Ham United April 2016.jpeg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Obiang West Ham 2015.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "West Ham 1 Chelsea 0 (25069535898).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "West Ham v Astra 2016.jpg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pedro Obiang.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Pedro_Obiang.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Pedro_Obiang.JPG/500px-Pedro_Obiang.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 548,
+    "original": false
+   },
+   "original": {
+    "w": 1298,
+    "h": 1422,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Pedro_Obiang.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Samp1946 at Italian Wikipedia",
+   "date": "8 August 2013 (original upload date)",
+   "object": "Pedro Obiang",
+   "desc": "Obiang alla Sampdoria",
+   "cats": [
+    "Pedro Obiang"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pedro Obiang"
+    ]
+   ],
+   "photoKey": "pedroobiang",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pedro Obiang\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1298 x 1422: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:51:24.504Z"
+}

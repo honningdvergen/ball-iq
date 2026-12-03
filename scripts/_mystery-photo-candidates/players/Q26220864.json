@@ -1,0 +1,781 @@
+{
+ "id": "Q26220864",
+ "name": "Amadou Haidara",
+ "era": "everyone else",
+ "rank": 4625,
+ "category": "Amadou Haidara",
+ "categoriesOnRecord": [
+  "Amadou Haidara"
+ ],
+ "p18": [
+  "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (035).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 3,
+  "file name: another player's last name": 34,
+  "file name: a joining word": 60,
+  "his whole name is not in its name or description": 421,
+  "under 400 px, or very wide": 118,
+  "a scene, by its text": 1,
+  "its text names another player": 12,
+  "also in another person's category": 4,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Amadou Haidara"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Amadou Haidara",
+    "Amadou Haidara by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Amadou Haidara",
+    "Amadou Haidara by year",
+    "Amadou Haidara in 2016"
+   ],
+   "files": 64,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Amadou Haidara",
+    "Amadou Haidara by year",
+    "Amadou Haidara in 2017"
+   ],
+   "files": 264,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Amadou Haidara",
+    "Amadou Haidara by year",
+    "Amadou Haidara in 2018"
+   ],
+   "files": 305,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Amadou Haidara",
+    "Amadou Haidara by year",
+    "Amadou Haidara in 2019"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Amadou Haidara",
+    "Amadou Haidara by year",
+    "Amadou Haidara in 2020"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Amadou Haidara",
+    "Amadou Haidara by year",
+    "Amadou Haidara in 2021"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Amadou Haidara",
+    "Amadou Haidara by year",
+    "Amadou Haidara in 2022"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 656,
+ "someoneElse": [
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz 17.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz 18.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz 19.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen SV Horn (November 2016) 01.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (November 2016) 13.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (November 2016) 18.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (November 2016) 19.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (November 2016) 30.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering gegen SV Horn (November 2016) 42.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "FC Liefering vs. SV Horn (November 2016) 08.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SV Horn (November 2016) 13.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Leipzig vs. FC Liefering (Testspiel 9. August 2016) 01.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SV Austria Lustenau(12. Mai 2017) 03.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SV Austria Lustenau(12. Mai 2017) 06.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SV Austria Lustenau(12. Mai 2017) 17.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SV Austria Lustenau(12. Mai 2017) 18.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SV Austria Lustenau(12. Mai 2017) 20.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SV Austria Lustenau(12. Mai 2017) 23.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SV Austria Lustenau(12. Mai 2017) 29.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SV Austria Lustenau(12. Mai 2017) 32.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Liefering vs. SV Austria Lustenau(12. Mai 2017) 35.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SV Ried (29. April 2017) 04.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SV Ried (29. April 2017) 07.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 06.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 07.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 26.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 28.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 29.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 30.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 34.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 35.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 36.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 37.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 39.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 41.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 42.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain ( Youth League-21. Februar 2017) 43.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain (UEFA Youth League-21. Februar 2017) 01.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain (UEFA Youth League-21. Februar 2017) 03.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain (UEFA Youth League-21. Februar 2017) 23.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain (UEFA Youth League-21. Februar 2017) 29.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain (UEFA Youth League-21. Februar 2017) 33.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain (UEFA Youth League-21. Februar 2017) 35.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Paris St. Germain (UEFA Youth League-21. Februar 2017) 39.jpg",
+   "another player's last name",
+   "germain"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 09.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 19.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 22.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 24.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 40.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 41.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg versus Vitória Guimarães (UEFA Euroleague 23. November 2017) 18.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg vs. FC Viitorul Constanța (24. August 2017) 05.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Meet and Kick (26. Oktober 2017) 08.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Meet und Kick (26. Oktober 2017) 01.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Meet und Kick (26. Oktober 2017) 24.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Meet und Kick (26. Oktober 2017) 25.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 41.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 42.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 48.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 49.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (034).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (035).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (036).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (037).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (038).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (18. März 2018) 05.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (18. März 2018) 30.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (18. März 2018) 31.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (18. März 2018) 49.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (18. März 2018) 50.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Sturm Graz (6. Mai 2018) 02.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Sturm Graz (6. Mai 2018) 03.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Sturm Graz (6. Mai 2018) 05.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Sturm Graz (6. Mai 2018) 06.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SV Mattersburg (20. Mai 2018) 08.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs. LASK 39.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. LASK 42.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 16.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 17.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 23.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 27.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 29.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 34.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 36.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 37.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 38.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 01.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 04.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 05.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 06.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 09.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 19.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs. Celtic FC (4. Oktober 2918 Gruppe B, 17. Spieltag).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. S.S. Lazio Rom Euroleague-Viertelfinale (12. April 2018) 02.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. S.S. Lazio Rom Euroleague-Viertelfinale (12. April 2018) 13.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. S.S. Lazio Rom Euroleague-Viertelfinale (12. April 2018) 14.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8020.jpg",
+   "its text names another player",
+   "\"stefan ilsanker\""
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8071.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Ibrahima Konaté\")"
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8075.jpg",
+   "its text names another player",
+   "\"stefan ilsanker\""
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8095.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Dayot Upamecano in 2018\")"
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8096.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Dayot Upamecano in 2018\")"
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8097.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Dayot Upamecano in 2018\")"
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8099.jpg",
+   "its text names another player",
+   "\"yussuf poulsen\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0213.jpg",
+   "its text names another player",
+   "\"leo dubois\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0214.jpg",
+   "its text names another player",
+   "\"leo dubois\""
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1144 by Stepro.jpg",
+   "description: another player's last name",
+   "danny"
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1663 by Stepro.jpg",
+   "its text names another player",
+   "\"donyell malen\""
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1664 by Stepro.jpg",
+   "its text names another player",
+   "\"donyell malen\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2208 by Stepro.jpg",
+   "its text names another player",
+   "\"fabio carvalho\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2209 by Stepro.jpg",
+   "its text names another player",
+   "\"fabio carvalho\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool IMG 5939 by Stepro.jpg",
+   "its text names another player",
+   "\"curtis jones\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool IMG 5940 by Stepro.jpg",
+   "its text names another player",
+   "\"curtis jones\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool IMG 5945 by Stepro.jpg",
+   "its text names another player",
+   "\"curtis jones\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20180920_Fussball,_UEFA_Europa_League,_RB_Leipzig_-_FC_Salzburg_by_Stepro_StP_8009.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/20180920_Fussball%2C_UEFA_Europa_League%2C_RB_Leipzig_-_FC_Salzburg_by_Stepro_StP_8009.jpg/500px-20180920_Fussball%2C_UEFA_Europa_League%2C_RB_Leipzig_-_FC_Salzburg_by_Stepro_StP_8009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/20180920_Fussball%2C_UEFA_Europa_League%2C_RB_Leipzig_-_FC_Salzburg_by_Stepro_StP_8009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2018-09-20",
+   "object": "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8009",
+   "desc": "Jubel, celebration bei Amadou Haidara (Salzburg, 4) über sein Tor zum 0:2; Tor, goal, Torerfolg, Aktion",
+   "cats": [
+    "2018 UEFA Europa League Match RB Leipzig - FC Salzburg",
+    "Amadou Haidara in 2018",
+    "Number 4 on association football kits"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Amadou Haidara",
+     "Amadou Haidara by year",
+     "Amadou Haidara in 2018"
+    ]
+   ],
+   "photoKey": "20180920fussballuefaeuropaleaguerbleipzigfcsalzburgbysteprostp8009",
+   "photoNumber": null,
+   "passed": [
+    "in \"Amadou Haidara > Amadou Haidara by year > Amadou Haidara in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2119 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2119_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2119_by_Stepro.jpg/500px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2119_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2119_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-21",
+   "object": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2119 by Stepro",
+   "desc": "Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool: Amadou Haidara (RB Leiipzig, 8)",
+   "cats": [
+    "2022-07-21 RB Leipzig - FC Liverpool",
+    "Amadou Haidara in 2022"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Amadou Haidara",
+     "Amadou Haidara by year",
+     "Amadou Haidara in 2022"
+    ]
+   ],
+   "photoKey": "20220721fussballmannerfreundschaftsspielrbleipzigfcliverpool1dx2119bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in \"Amadou Haidara > Amadou Haidara by year > Amadou Haidara in 2022\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "3872 x 2581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:47:54.134Z"
+}

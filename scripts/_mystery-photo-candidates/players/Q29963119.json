@@ -1,0 +1,749 @@
+{
+ "id": "Q29963119",
+ "name": "Alex Král",
+ "era": "playing now",
+ "rank": 4974,
+ "category": "Alex Král",
+ "categoriesOnRecord": [
+  "Alex Král"
+ ],
+ "p18": [
+  "SPA-ZEN 09.19 (2).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 8,
+  "file name: its name is about a club or a place, not him": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alex Král"
+   ],
+   "files": 30,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "Alex Král & Boris Kopitović, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (2).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Alex Král & Boris Kopitović, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Alex Král & Craig Cathcart, CZE-NIR 2019-10-14.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Craig Cathcart & Alex Král, CZE-NIR 2019-10-14.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Gavin Whyte & Alex Král, CZE-NIR 2019-10-14.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (21).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paddy McNair & Alex Král, CZE-NIR 2019-10-14 (1).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Paddy McNair & Alex Král, CZE-NIR 2019-10-14 (2).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Paddy McNair & Alex Král, CZE-NIR 2019-10-14 (3).jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Alex Král, CZE-NIR 2019-10-14 (1).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Steven Davis\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "SPA-ZEN 09.19 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SPA-ZEN_09.19_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/SPA-ZEN_09.19_%282%29.jpg/500px-SPA-ZEN_09.19_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 520,
+    "original": false
+   },
+   "original": {
+    "w": 1104,
+    "h": 1149,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/SPA-ZEN_09.19_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2019-09-01",
+   "object": "SPA-ZEN 09.19 (2)",
+   "desc": "Alex Kral with FC Spartak Moscow in a game against FC Zenit Saint-Petersburg",
+   "cats": [
+    "Alex Král"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Alex Král"
+    ]
+   ],
+   "photoKey": "spazen09192",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1104 x 1149: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Alex Král 20180901 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Kr%C3%A1l_20180901_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Alex_Kr%C3%A1l_20180901_%28cropped%29.jpg/500px-Alex_Kr%C3%A1l_20180901_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 619,
+    "original": false
+   },
+   "original": {
+    "w": 611,
+    "h": 757,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Alex_Kr%C3%A1l_20180901_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "El Loko",
+   "date": "2018-09",
+   "object": "Alex Král 20180901 (cropped)",
+   "desc": "Alex Král vs FK Mladá Boleslav",
+   "cats": [
+    "Alex Král"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Král"
+    ]
+   ],
+   "photoKey": "alexkral20180901",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Král\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "611 x 757: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Alex Král 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Kr%C3%A1l_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Alex_Kr%C3%A1l_2019.jpg/500px-Alex_Kr%C3%A1l_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 482,
+    "original": false
+   },
+   "original": {
+    "w": 1211,
+    "h": 1168,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Alex_Kr%C3%A1l_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2019-09-29",
+   "object": "Alex Král 2019",
+   "desc": "«Спартак» потерпел четвертое поражение подряд в РПЛ, уступив «Оренбургу» (фото)",
+   "cats": [
+    "Alex Král"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Král"
+    ]
+   ],
+   "photoKey": "alexkral2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Král\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1211 x 1168: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Alex Král in 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Kr%C3%A1l_in_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Alex_Kr%C3%A1l_in_2019.jpg/500px-Alex_Kr%C3%A1l_in_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 774,
+    "original": false
+   },
+   "original": {
+    "w": 646,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Alex_Kr%C3%A1l_in_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2019-09-14",
+   "object": "Alex Král in 2019",
+   "desc": "«Урал» увез из Москвы победу над «Спартаком» (фото)",
+   "cats": [
+    "Alex Král"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Král"
+    ]
+   ],
+   "photoKey": "alexkralin2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Král\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "646 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Alex Král, CZE-NIR 2019-10-14 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Kr%C3%A1l,_CZE-NIR_2019-10-14_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Alex_Kr%C3%A1l%2C_CZE-NIR_2019-10-14_%282%29.jpg/500px-Alex_Kr%C3%A1l%2C_CZE-NIR_2019-10-14_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2372,
+    "h": 2372,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Alex_Kr%C3%A1l%2C_CZE-NIR_2019-10-14_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 20:23",
+   "object": "Alex Král, CZE-NIR 2019-10-14 (2)",
+   "desc": "Alex Král in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Alex Král",
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Král"
+    ]
+   ],
+   "photoKey": "alexkralczenir201910142",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Král\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2372 x 2372: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Alex Král, CZE-NIR 2019-10-14 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Kr%C3%A1l,_CZE-NIR_2019-10-14_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Alex_Kr%C3%A1l%2C_CZE-NIR_2019-10-14_%283%29.jpg/500px-Alex_Kr%C3%A1l%2C_CZE-NIR_2019-10-14_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1513,
+    "h": 2269,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Alex_Kr%C3%A1l%2C_CZE-NIR_2019-10-14_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 20:53",
+   "object": "Alex Král, CZE-NIR 2019-10-14 (3)",
+   "desc": "Alex Král in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Alex Král",
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Sport images supported by Wikimedia Österreich",
+    "Topless male association football players"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Král"
+    ]
+   ],
+   "photoKey": "alexkralczenir201910143",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Král\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1513 x 2269: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Alex Král 20180901.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Kr%C3%A1l_20180901.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alex_Kr%C3%A1l_20180901.jpg/500px-Alex_Kr%C3%A1l_20180901.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alex_Kr%C3%A1l_20180901.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "El Loko",
+   "date": "2018-09",
+   "object": "Alex Král 20180901",
+   "desc": "Alex Král vs FK Mladá Boleslav",
+   "cats": [
+    "Alex Král"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Král"
+    ]
+   ],
+   "photoKey": "alexkral20180901",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Král\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "SPA - PAH (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SPA_-_PAH_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/SPA_-_PAH_%284%29.jpg/500px-SPA_-_PAH_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 601,
+    "original": false
+   },
+   "original": {
+    "w": 982,
+    "h": 1180,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/SPA_-_PAH_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2020-02-22",
+   "object": "SPA - PAH (4)",
+   "desc": "Alex Kral with FC Spartak Moscow in a friendly game against FC Pakhtakor",
+   "cats": [
+    "Alex Král"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Král"
+    ]
+   ],
+   "photoKey": "spapah4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Král\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "982 x 1180: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "SPA-ZEN 09.19 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SPA-ZEN_09.19_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/SPA-ZEN_09.19_%281%29.jpg/500px-SPA-ZEN_09.19_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 711,
+    "original": false
+   },
+   "original": {
+    "w": 816,
+    "h": 1161,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/SPA-ZEN_09.19_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2019-09-01",
+   "object": "SPA-ZEN 09.19 (1)",
+   "desc": "Alex Kral with FC Spartak Moscow in a game against FC Zenit Saint-Petersburg",
+   "cats": [
+    "Alex Král"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Král"
+    ]
+   ],
+   "photoKey": "spazen09191",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Král\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "816 x 1161: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Alex Král CZE-KUW 2021-11-11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Kr%C3%A1l_CZE-KUW_2021-11-11.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Alex_Kr%C3%A1l_CZE-KUW_2021-11-11.jpg/500px-Alex_Kr%C3%A1l_CZE-KUW_2021-11-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4237,
+    "h": 2825,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Alex_Kr%C3%A1l_CZE-KUW_2021-11-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2021-11-11 20:23",
+   "object": "Alex Král CZE-KUW 2021-11-11",
+   "desc": "Alex Král during the friendly match Czech Republic vs Kuwait at Andrův stadion in Olomouc (Olomouc District, Olomouc Region, Czech Republic).",
+   "cats": [
+    "Alex Král",
+    "Czech Republic vs Kuwait (friendly match, 2021-11-11)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Král"
+    ]
+   ],
+   "photoKey": "alexkralczekuw20211111",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Král\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4237 x 2825: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Alex Král, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Kr%C3%A1l,_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Alex_Kr%C3%A1l%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%28cropped%29.jpg/500px-Alex_Kr%C3%A1l%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 471,
+    "original": false
+   },
+   "original": {
+    "w": 1941,
+    "h": 1827,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Alex_Kr%C3%A1l%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-06-10 20:53",
+   "object": "Alex Král, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (cropped)",
+   "desc": "Alex Král at EURO 2020 Qualifying Round Czech Republic-Montenegro (10/6/2019, Ander Stadium, Olomouc)",
+   "cats": [
+    "Alex Král",
+    "Czech Republic v Montenegro (10 June 2019)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Král"
+    ]
+   ],
+   "photoKey": "alexkralczechrpmontenegroeuro2020qr10062019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Král\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1941 x 1827: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Alex Král, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Kr%C3%A1l,_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Alex_Kr%C3%A1l%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%282%29.jpg/500px-Alex_Kr%C3%A1l%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1957,
+    "h": 2936,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Alex_Kr%C3%A1l%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-06-10 21:26",
+   "object": "Alex Král, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (2)",
+   "desc": "Alex Král at EURO 2020 Qualifying Round Czech Republic-Montenegro (10/6/2019, Ander Stadium, Olomouc)",
+   "cats": [
+    "Alex Král",
+    "Czech Republic v Montenegro (10 June 2019)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Král"
+    ]
+   ],
+   "photoKey": "alexkralczechrpmontenegroeuro2020qr100620192",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Král\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1957 x 2936: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Alex Král, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Kr%C3%A1l,_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Alex_Kr%C3%A1l%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%283%29.jpg/500px-Alex_Kr%C3%A1l%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1927,
+    "h": 2890,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Alex_Kr%C3%A1l%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-06-10 21:37",
+   "object": "Alex Král, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (3)",
+   "desc": "Alex Král at EURO 2020 Qualifying Round Czech Republic-Montenegro (10/6/2019, Ander Stadium, Olomouc)",
+   "cats": [
+    "Alex Král",
+    "Czech Republic v Montenegro (10 June 2019)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Král"
+    ]
+   ],
+   "photoKey": "alexkralczechrpmontenegroeuro2020qr100620193",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Král\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1927 x 2890: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Jan Sýkora, Alex Král CZE-KUW 2021-11-11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jan_S%C3%BDkora,_Alex_Kr%C3%A1l_CZE-KUW_2021-11-11.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Jan_S%C3%BDkora%2C_Alex_Kr%C3%A1l_CZE-KUW_2021-11-11.jpg/500px-Jan_S%C3%BDkora%2C_Alex_Kr%C3%A1l_CZE-KUW_2021-11-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4726,
+    "h": 3151,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jan_S%C3%BDkora%2C_Alex_Kr%C3%A1l_CZE-KUW_2021-11-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2021-11-11 20:24",
+   "object": "Jan Sýkora, Alex Král CZE-KUW 2021-11-11",
+   "desc": "Jan Sýkora and Alex Král during the friendly match Czech Republic vs Kuwait at Andrův stadion in Olomouc (Olomouc District, Olomouc Region, Czech Republic).",
+   "cats": [
+    "Alex Král",
+    "Czech Republic vs Kuwait (friendly match, 2021-11-11)",
+    "Jan Sýkora (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Král"
+    ]
+   ],
+   "photoKey": "jansykoraalexkralczekuw20211111",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Král\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4726 x 3151: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Alex Král, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Kr%C3%A1l,_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Alex_Kr%C3%A1l%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg/500px-Alex_Kr%C3%A1l%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2815,
+    "h": 1877,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Alex_Kr%C3%A1l%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-06-10 20:53",
+   "object": "Alex Král, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019",
+   "desc": "Alex Král at EURO 2020 Qualifying Round Czech Republic-Montenegro (10/6/2019, Ander Stadium, Olomouc)",
+   "cats": [
+    "Alex Král",
+    "Czech Republic v Montenegro (10 June 2019)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Král"
+    ]
+   ],
+   "photoKey": "alexkralczechrpmontenegroeuro2020qr10062019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Král\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2815 x 1877: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 15,
+ "at": "2026-12-03T23:54:08.842Z"
+}

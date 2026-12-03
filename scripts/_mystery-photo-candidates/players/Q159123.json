@@ -1,0 +1,119 @@
+{
+ "id": "Q159123",
+ "name": "Nils Petersen",
+ "era": "playing now",
+ "rank": 4792,
+ "category": "Nils Petersen",
+ "categoriesOnRecord": [
+  "Nils Petersen"
+ ],
+ "p18": [
+  "Nils Petersen 2017.jpg",
+  "Nils Petersen 2017 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "a scene, by its name": 1,
+  "a scene, by its text": 2,
+  "its text names another player": 1,
+  "description: another player's last name": 3,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nils Petersen"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Nils Petersen 850 0686.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Team Germany 850 0740.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Nils Petersen Germany Austria June 2018.jpg",
+   "its text names another player",
+   "\"manuel neuer\""
+  ],
+  [
+   "Nils Petersen Rio2016 Penalty Final.jpg",
+   "description: another player's last name",
+   "fernando"
+  ],
+  [
+   "Nils Petersen.JPG",
+   "description: another player's last name",
+   "bremer"
+  ],
+  [
+   "Zeigermann Petersen.jpg",
+   "description: another player's last name",
+   "christian"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nils Petersen (2019).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nils_Petersen_(2019).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Nils_Petersen_%282019%29.jpg/500px-Nils_Petersen_%282019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 659,
+    "original": false
+   },
+   "original": {
+    "w": 726,
+    "h": 957,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Nils_Petersen_%282019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "James Steakley",
+   "date": "2019-01-04 15:35:23",
+   "object": "Nils Petersen (2019)",
+   "desc": "Nils Petersen nach dem SC Freiburg-Training am 4. Januar 2019",
+   "cats": [
+    "Nils Petersen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nils Petersen"
+    ]
+   ],
+   "photoKey": "nilspetersen2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nils Petersen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "726 x 957: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:49:52.128Z"
+}

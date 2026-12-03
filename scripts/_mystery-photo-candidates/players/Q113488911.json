@@ -1,0 +1,142 @@
+{
+ "id": "Q113488911",
+ "name": "Adam Wharton",
+ "era": "playing now",
+ "rank": 5021,
+ "category": "Adam Wharton",
+ "categoriesOnRecord": [
+  "Adam Wharton"
+ ],
+ "p18": [
+  "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 B06 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "also in another person's category": 1,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Adam Wharton"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "1 kai havertz 2026.jpg",
+   "another player's whole name",
+   "kai havertz"
+  ]
+ ],
+ "doubts": [
+  [
+   "2 adam wharton 2026.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Kai Havertz\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "1 adam wharton 2026 (Adam Wharton).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_adam_wharton_2026_(Adam_Wharton).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/1_adam_wharton_2026_%28Adam_Wharton%29.jpg/500px-1_adam_wharton_2026_%28Adam_Wharton%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 723,
+    "original": false
+   },
+   "original": {
+    "w": 2298,
+    "h": 3322,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/1_adam_wharton_2026_%28Adam_Wharton%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2026-05-24 17:22:39",
+   "object": "1 adam wharton 2026 (Adam Wharton)",
+   "desc": "adam wharton 2026",
+   "cats": [
+    "Adam Wharton",
+    "Crystal Palace v Arsenal, 24 May 2026",
+    "Gigapixel retouched pictures"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adam Wharton"
+    ]
+   ],
+   "photoKey": "1adamwharton2026adamwharton",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adam Wharton\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2298 x 3322: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "1 adam wharton 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_adam_wharton_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/1_adam_wharton_2026.jpg/500px-1_adam_wharton_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 694,
+    "original": false
+   },
+   "original": {
+    "w": 5312,
+    "h": 7372,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/1_adam_wharton_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2026-05-24 17:22:39",
+   "object": "1 adam wharton 2026",
+   "desc": "adam wharton 2026",
+   "cats": [
+    "Adam Wharton",
+    "Crystal Palace v Arsenal, 24 May 2026",
+    "Gigapixel retouched pictures"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adam Wharton"
+    ]
+   ],
+   "photoKey": "1adamwharton2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adam Wharton\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5312 x 7372: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:55:00.756Z"
+}

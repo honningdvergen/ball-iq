@@ -1,0 +1,181 @@
+{
+ "id": "Q18128628",
+ "name": "Matt Targett",
+ "era": "playing now",
+ "rank": 4834,
+ "category": "Matt Targett (footballer)",
+ "categoriesOnRecord": [
+  "Matt Targett (footballer)"
+ ],
+ "p18": [
+  "Matt Targett v Augsburg 2017.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 10,
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Matt Targett (footballer)"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "-2019-10-05 Carrow Road, Norwich city V Aston Villa, (score 1-5).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (12).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (13).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (15).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (22).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (26).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (27).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (40) (cropped).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (40).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (43).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "The Sessegnon brothers, Fulham (28810736397).jpg",
+   "another player's last name",
+   "sessegnon"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Matt Targett v Augsburg 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matt_Targett_v_Augsburg_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Matt_Targett_v_Augsburg_2017.jpg/500px-Matt_Targett_v_Augsburg_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 770,
+    "original": false
+   },
+   "original": {
+    "w": 732,
+    "h": 1127,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Matt_Targett_v_Augsburg_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-02 19:09",
+   "object": "Matt Targett v Augsburg 2017",
+   "desc": "Pre-season friendly Wednesday 2 August 2017 Image by Steve Hogg",
+   "cats": [
+    "Matt Targett (footballer)",
+    "Southampton vs FC Augsburg, 2 August 2017"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Matt Targett (footballer)"
+    ]
+   ],
+   "photoKey": "matttargettvaugsburg2017",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "732 x 1127: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Matt Targett 20140923.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matt_Targett_20140923.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Matt_Targett_20140923.jpg/500px-Matt_Targett_20140923.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 653,
+    "original": false
+   },
+   "original": {
+    "w": 1433,
+    "h": 1872,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Matt_Targett_20140923.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford and Largs, United Kingdom",
+   "date": "2014-09-23 20:34",
+   "object": "Matt Targett 20140923",
+   "desc": "Matt Targett playing for Southampton FC in 2014.",
+   "cats": [
+    "Matt Targett (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matt Targett (footballer)"
+    ]
+   ],
+   "photoKey": "matttargett20140923",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matt Targett (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1433 x 1872: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:50:00.030Z"
+}

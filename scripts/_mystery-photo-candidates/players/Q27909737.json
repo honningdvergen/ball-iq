@@ -1,0 +1,405 @@
+{
+ "id": "Q27909737",
+ "name": "David Brooks",
+ "era": "everyone else",
+ "rank": 5269,
+ "category": "David Brooks (footballer)",
+ "categoriesOnRecord": [
+  "David Brooks (footballer)"
+ ],
+ "p18": [
+  "David Brooks in 2024.png"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 11,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "David Brooks (footballer)"
+   ],
+   "files": 22,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 22,
+ "someoneElse": [
+  [
+   "Bournemouth v West Ham 2023 line up.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "David Brooks and Ben Gannon-Doak 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "David Brooks and Tyler Adams 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Justin Kluivert and David Brooks 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mathias Jensen and David Brooks 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mathias Jensen, Keane Lewis-Potter and David Brooks 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (03).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (04).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (10).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (11).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (13).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (14).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "David Brooks in 2024.png",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Brooks_in_2024.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/David_Brooks_in_2024.png/500px-David_Brooks_in_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 600,
+    "original": false
+   },
+   "original": {
+    "w": 892,
+    "h": 1071,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/David_Brooks_in_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2024-01-22",
+   "object": "David Brooks in 2024",
+   "desc": "Footballer David Brooks in 2024",
+   "cats": [
+    "David Brooks (footballer)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "David Brooks (footballer)"
+    ]
+   ],
+   "photoKey": "davidbrooksin2024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "892 x 1071: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "David Brooks 09052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Brooks_09052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/David_Brooks_09052026_%281%29.jpg/500px-David_Brooks_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 587,
+    "original": false
+   },
+   "original": {
+    "w": 3157,
+    "h": 3705,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/David_Brooks_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 13:31:41",
+   "object": "David Brooks 09052026 (1)",
+   "desc": "David Brooks arriving at Craven Cottage prior to the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "David Brooks (footballer)",
+    "Fulham v AFC Bournemouth, 9 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "David Brooks (footballer)"
+    ]
+   ],
+   "photoKey": "davidbrooks090520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"David Brooks (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3157 x 3705: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "David Brooks 09052026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Brooks_09052026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/David_Brooks_09052026_%282%29.jpg/500px-David_Brooks_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 622,
+    "original": false
+   },
+   "original": {
+    "w": 3106,
+    "h": 3866,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/David_Brooks_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 14:31:49",
+   "object": "David Brooks 09052026 (2)",
+   "desc": "David Brooks warming up prior to the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "David Brooks (footballer)",
+    "Fulham v AFC Bournemouth, 9 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "David Brooks (footballer)"
+    ]
+   ],
+   "photoKey": "davidbrooks090520262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"David Brooks (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3106 x 3866: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "David Brooks 09052026 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Brooks_09052026_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/David_Brooks_09052026_%285%29.jpg/500px-David_Brooks_09052026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 653,
+    "original": false
+   },
+   "original": {
+    "w": 2453,
+    "h": 3206,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/David_Brooks_09052026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 14:47:15",
+   "object": "David Brooks 09052026 (5)",
+   "desc": "David Brooks leaving the pitch prior to the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "David Brooks (footballer)",
+    "Fulham v AFC Bournemouth, 9 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "David Brooks (footballer)"
+    ]
+   ],
+   "photoKey": "davidbrooks090520265",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"David Brooks (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2453 x 3206: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "David Brooks 2018.png",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Brooks_2018.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/David_Brooks_2018.png/500px-David_Brooks_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 614,
+    "original": false
+   },
+   "original": {
+    "w": 879,
+    "h": 1079,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/David_Brooks_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2018-07-01",
+   "object": "David Brooks 2018",
+   "desc": "David Brooks in 2018",
+   "cats": [
+    "David Brooks (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "David Brooks (footballer)"
+    ]
+   ],
+   "photoKey": "davidbrooks2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"David Brooks (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "879 x 1079: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "David Brooks 27122025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Brooks_27122025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/David_Brooks_27122025_%281%29.jpg/500px-David_Brooks_27122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 353,
+    "original": false
+   },
+   "original": {
+    "w": 4896,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/David_Brooks_27122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 16:07:51",
+   "object": "David Brooks 27122025 (1)",
+   "desc": "David Brooks in a match between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Brentford v AFC Bournemouth, 27 December 2025",
+    "David Brooks (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "David Brooks (footballer)"
+    ]
+   ],
+   "photoKey": "davidbrooks271220251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"David Brooks (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "4896 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "David Brooks 27122025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Brooks_27122025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/David_Brooks_27122025_%282%29.jpg/500px-David_Brooks_27122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/David_Brooks_27122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 16:38:53",
+   "object": "David Brooks 27122025 (2)",
+   "desc": "David Brooks in a match between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Brentford v AFC Bournemouth, 27 December 2025",
+    "David Brooks (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "David Brooks (footballer)"
+    ]
+   ],
+   "photoKey": "davidbrooks271220252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"David Brooks (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T23:55:22.780Z"
+}

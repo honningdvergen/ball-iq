@@ -1,0 +1,173 @@
+{
+ "id": "Q22910803",
+ "name": "Kōki Machida",
+ "era": "playing now",
+ "rank": 4638,
+ "category": "Kōki Machida",
+ "categoriesOnRecord": [
+  "Kōki Machida"
+ ],
+ "p18": [
+  "Koki Machida USG 2024.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kōki Machida"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Go Ahead Eagles - Royale Union Saint-Gillloise - 53852531601.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Koki Machida USG 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Koki_Machida_USG_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Koki_Machida_USG_2024.jpg/500px-Koki_Machida_USG_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 630,
+    "original": false
+   },
+   "original": {
+    "w": 732,
+    "h": 922,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Koki_Machida_USG_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sidney.Cortez",
+   "date": "2024-05-26",
+   "object": "Koki Machida USG 2024",
+   "desc": "Japanese football player Kōki Machida at Union SG in 2024",
+   "cats": [
+    "Kōki Machida"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kōki Machida"
+    ]
+   ],
+   "photoKey": "kokimachidausg2024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "732 x 922: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Koki Machida 2024 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Koki_Machida_2024_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Koki_Machida_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 500,
+    "h": 775,
+    "original": true
+   },
+   "original": {
+    "w": 500,
+    "h": 775,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Koki_Machida_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "RuinDig/Yuki Uchida",
+   "date": "2024-01-01 13:59:25",
+   "object": "Koki Machida 2024 (cropped)",
+   "desc": "2024年1月1日、東京都新宿区の国立競技場で行われた、サッカー男子日本代表対タイ代表の国際親善試合、国歌斉唱時の日本代表",
+   "cats": [
+    "Japan vs. Thailand, International Friendly Match 2024.1.1",
+    "Kōki Machida"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kōki Machida"
+    ]
+   ],
+   "photoKey": "kokimachida2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kōki Machida\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "500 x 775: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Koki Machida USG 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Koki_Machida_USG_2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Koki_Machida_USG_2023.jpg/500px-Koki_Machida_USG_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 811,
+    "original": false
+   },
+   "original": {
+    "w": 1286,
+    "h": 2086,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Koki_Machida_USG_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sidney.Cortez",
+   "date": "2023-06-04",
+   "object": "Koki Machida USG 2023",
+   "desc": "Japanese football player Koki Machida",
+   "cats": [
+    "Kōki Machida"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kōki Machida"
+    ]
+   ],
+   "photoKey": "kokimachidausg2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kōki Machida\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1286 x 2086: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:47:57.138Z"
+}
