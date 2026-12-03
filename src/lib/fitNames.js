@@ -20,6 +20,19 @@ const textWidth = (el) => {
  *  No slack: a name 0.4px too wide still drew its "…" at large text. */
 export const overflows = (el) => textWidth(el) > el.getBoundingClientRect().width + 0.02;
 
+/** The widest word of a one-line name (a word ends at a space or after a hyphen), measured as drawn. */
+const widestWord = (el) => {
+  const n = el.firstChild;
+  if (!n || n.nodeType !== 3) return 0;
+  const r = document.createRange();
+  let max = 0;
+  for (const m of n.data.matchAll(/[^\s-]+-?|-/g)) {
+    r.setStart(n, m.index); r.setEnd(n, m.index + m[0].length);
+    max = Math.max(max, r.getBoundingClientRect().width);
+  }
+  return max;
+};
+
 /**
  * The chips' names (top10Turns.css .tt-sc-t b): the chip's own size on one
  * line; else every chip's name takes the 13.5 step (data-fit="s"), so two
@@ -54,19 +67,6 @@ export function fitChipNames(row, { narrow = false } = {}) {
   }
   for (const b of names) if (overflows(b)) b.dataset.fit = "w";
 }
-
-/** The widest word of a one-line name (a word ends at a space or after a hyphen), measured as drawn. */
-const widestWord = (el) => {
-  const n = el.firstChild;
-  if (!n || n.nodeType !== 3) return 0;
-  const r = document.createRange();
-  let max = 0;
-  for (const m of n.data.matchAll(/[^\s-]+-?|-/g)) {
-    r.setStart(n, m.index); r.setEnd(n, m.index + m[0].length);
-    max = Math.max(max, r.getBoundingClientRect().width);
-  }
-  return max;
-};
 
 /**
  * Top 10 in turns' ten rows (top10Turns.css .tt-r). Every name is measured up
