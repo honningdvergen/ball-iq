@@ -1726,7 +1726,10 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
       role: 'button',
       tabIndex: 0,
       onKeyDown: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openCard(p); } },
-      'aria-label': tNow('oh.viewProfile', { name: p.name || tNow('mp.playerLc') }),
+      // The name comes from what the row shows (axe label-content-name-mismatch:
+      // "View Kristoffer's profile" hid the score and place the eye reads), and
+      // what a tap does is said as the description (3 Dec 2026).
+      'aria-description': tNow('nc.viewProfileBare'),
       style: { cursor: 'pointer' },
     } : {};
   };
