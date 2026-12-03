@@ -1572,7 +1572,9 @@ html.is-android .tab-bar{ bottom:56px; }
 .journey-row{display:flex;align-items:center;gap:12px;padding:7px 8px;border-radius:10px;position:relative;z-index:1;transition:background 0.15s;}
 .journey-row + .journey-row{margin-top:2px;}
 .journey-dot{width:34px;height:34px;border-radius:50%;background:var(--s2);border:2px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;transition:background 0.2s,border-color 0.2s;}
-.journey-row.current{background:var(--gold-l);border:1px solid var(--gold-b);padding:7px 9px;}
+/* The current rung's edge is drawn inside it (round 8): a border made it 2 taller than the rows round
+   it (50 to 48) and put its dot 2 right of the line the other dots sit on. */
+.journey-row.current{background:var(--gold-l);box-shadow:inset 0 0 0 1px var(--gold-b);}
 .journey-row.current .journey-dot{background:var(--gold);border-color:var(--gold);color:var(--gold-ink);box-shadow:0 0 0 4px rgba(255,193,7,0.18);}
 .journey-row.current .journey-name{color:var(--gold);}
 .journey-row.done{opacity:0.6;}
