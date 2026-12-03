@@ -60,6 +60,10 @@ import { tierName, compName } from "../i18n/names.js";
  *   ball-iq-audit/2026-11-24/finish/profile-signed-in-8.png). A friend's card
  *   and a not-signed-in player's keep the sizes below, and the saved picture
  *   (lib/shareCardRender.js) mirrors THOSE, not these.
+ *   The card without `kit` reads three variables of its own, with today's values as
+ *   their fallbacks (--bq-face-pad, --bq-face-gap, --bq-face-rg). app.css brings them
+ *   in under 360 wide only, where "RECORDS" (69.8) had a 59 box and was cut; the saved
+ *   picture is drawn at its own fixed size and keeps the fallbacks.
  *   Its GROUND is the drawing's too, not the card's old one: dark, with one
  *   soft light from the top left in the tier's colour and a fine line of that
  *   colour inside the edge. No bright band from corner to corner, no corner
@@ -95,7 +99,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
     <div style={{
       position: "relative", overflow: "hidden",
       background: k(pal.bg, kitGround), border: k(`1.5px solid ${tint(pal.accent, 0.33)}`, 0),
-      borderRadius: k(22, 24), padding: k("22px 20px 18px", "var(--bq-pad, 20px)"),
+      borderRadius: k(22, 24), padding: k("22px var(--bq-face-pad, 20px) 18px", "var(--bq-pad, 20px)"),
       boxShadow: k("0 10px 30px rgba(0,0,0,0.42)", `inset 0 0 0 1.5px ${tint(pal.accent, 0.38)}`),
       ...style,
     }}>
@@ -208,7 +212,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
           colour says which competition this is; it belongs in both states.
           Played is signalled by the number being there, and the best of the six
           carrying the tier accent. */}
-      <div style={{ position: "relative", marginTop: k(18, 20), display: "grid", gridTemplateColumns: "1fr 1fr", columnGap: k(20, "var(--bq-gap, 24px)") }}>
+      <div style={{ position: "relative", marginTop: k(18, 20), display: "grid", gridTemplateColumns: "1fr 1fr", columnGap: k("var(--bq-face-gap, 20px)", "var(--bq-gap, 24px)") }}>
         {card.ratings.map((r, i) => {
           const has = r.answered >= MIN_RATED_ANSWERS;
           // Provisional (3–9 answers): the number shows, muted, never accented —
@@ -238,7 +242,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
               onClick={pickable ? onPickLeague : undefined}
               aria-label={pickable ? t("cf.change", { c: compName(r) }) : undefined}
               style={{
-              display: "flex", alignItems: "center", gap: k(9, long ? "var(--bq-rg-long, var(--bq-rg, 9px))" : "var(--bq-rg, 9px)"),
+              display: "flex", alignItems: "center", gap: k("var(--bq-face-rg, 9px)", long ? "var(--bq-rg-long, var(--bq-rg, 9px))" : "var(--bq-rg, 9px)"),
               /* Fixed height for the reason the old chips had one: nothing in
                  the row may decide its own line box. iOS gives some emoji
                  different metrics from others, which made two of six rows

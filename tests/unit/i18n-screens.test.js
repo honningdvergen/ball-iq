@@ -46,6 +46,15 @@
 // "Nice, you’re a natural", and "It&#x27;s Cristiano Ronaldo — the all-time record holder. You&#x27;ll pick
 // these up fast!" becomes "It’s Cristiano Ronaldo, the all-time record holder. You’ll pick these up fast!"
 // (no dash, curly apostrophes). Script: ball-iq-audit/2026-12-03/onboarding2-build/how/golden.py, rule copy_no_dash.
+// INTENDED CHANGE, 3 Dec 2026 (round 7, the card's labels at 320): the Ball IQ card without the kit
+// (a mate's card, the invite-link player's card) reads three variables with today's values as their
+// fallbacks. Eight entries were replaced, and only those: "profile: anonymous invite player, rated"
+// and the seven "friend: ..." entries. The golden was proven to re-serialise byte for byte, and each
+// of the 96 old entries, rewritten by one rule, equals its new render byte for byte (88 unchanged).
+// The rule: padding:22px 20px 18px is padding:22px var(--bq-face-pad, 20px) 18px; the ratings grid's
+// column-gap:20px is column-gap:var(--bq-face-gap, 20px); each rating row's gap:9px (before
+// height:42px) is gap:var(--bq-face-rg, 9px). The same 20, 20 and 9 unless app.css brings them in
+// under 360 wide.
 // INTENDED CHANGE, 3 Dec 2026: the Footle review screen (PuzzleReviewScreen) is deleted. No tap had
 // reached it since Home's Footle card left on 6 Sept 2026; Alex: "delete it, we already have a result
 // screen". Its five entries ("review: footle ...") are removed and no other entry changed.
