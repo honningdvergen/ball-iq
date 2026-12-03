@@ -33,5 +33,30 @@
    "page": "https://commons.wikimedia.org/wiki/File:Maldini2008.JPG",
    "verdict": "good enough"
   }
+ ],
+ "later": [
+  {
+   "said": "baresi is not top level, akinfeev one is top level",
+   "by": "Alex",
+   "on": "2026-12-03",
+   "page": "https://claude.ai/artifact/Hz7SwTEv7gF3gh9q2KA1Pp (version 3)",
+   "players": [
+    {
+     "id": "Q189984",
+     "name": "Franco Baresi",
+     "file": "Franco Baresi 2012.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Franco_Baresi_2012.jpg",
+     "verdict": "not top level"
+    },
+    {
+     "id": "Q203002",
+     "name": "Igor Akinfeev",
+     "file": "Igor Akinfeev.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Igor_Akinfeev.jpg",
+     "verdict": "top level"
+    }
+   ],
+   "rule_taken": "Retired players: the photo must be from his playing days (last season + 2 years). Face floor 150 px in the original for everyone; sharpness 800 for current and recently retired, 500 for older retirees."
+  }
  ]
 }

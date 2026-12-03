@@ -923,12 +923,24 @@ const THIRD_VERSION = 2; // 2: 2020 on for current players 25 or older
 // (Laporte turned 20°, Maldini sharpness 547 and a 345 px face, Ginter 2019,
 // Akinfeev 2009). Was 18°, 10°, 1000, 600 px and a recent photo. For a player
 // playing now an older photo still counts, marked with its year for him to judge.
-const TOP = { yaw: 22, pitch: 12, sharp: 500, faceOrigPx: 340, recentFrom: 2022 };
+const TOP = { yaw: 22, pitch: 12, sharp: 500, faceOrigPx: 150, recentFrom: 2022 };
 // Alex, later the same day: "slightly lower resolution standards for players who
 // retired a while ago as cameras were not as good back then, but current players
 // and recently retired players should have excellent photos". Playing now or
 // stopped in 2015 or later (ERAS[0], ERAS[1]): sharpness 1000 and a 600 px face.
-const TOP_RECENT = { sharp: 1000, faceOrigPx: 600 };
+// Alex's verdicts that evening: "baresi is not top level, akinfeev one is top
+// level". Akinfeev's photo (2009, in CSKA kit, face 155 px in a 565 px original,
+// sharpness 823) is top level for a current player, so the floor is sharpness
+// 800 and a 150 px face for everyone, 500 sharpness for an older retiree.
+// Baresi's (2012, in a suit at a microphone, 15 years after he stopped) is not:
+// a retired player's photo must be from his playing days (PLAYING_SLACK below).
+const TOP_RECENT = { sharp: 800, faceOrigPx: 150 };
+const PLAYING_SLACK = 2;
+const inPlayingDays = (c, man) => {
+  if (isNow(man)) return true;
+  const y = yearOf(c.date), years = careerYears(byId.get(man.id), careers);
+  return !!(y && years && y <= years.to + PLAYING_SLACK);
+};
 // A legend with no career on file can land in ERAS[1] (Maldini, retired 2009;
 // van der Sar, 2011): anyone born before 1971 takes the older cameras' bar.
 const topBar = (man) => (man.era === ERAS[0] || (man.era === ERAS[1] && (byId.get(man.id)?.born || 0) >= 1971) ? { ...TOP, ...TOP_RECENT } : TOP);
@@ -938,7 +950,7 @@ const isTop = (c, man) => {
   if (!c.cloud?.ok || (c.cloud.flags || []).length || !x || x.faces !== 1) return false;
   const b = topBar(man);
   if (!(Math.abs(x.yaw) <= b.yaw && Math.abs(x.pitch ?? 0) <= b.pitch && x.sharp >= b.sharp && facePxOrig(c) >= b.faceOrigPx)) return false;
-  return true;
+  return inPlayingDays(c, man);
 };
 const topOld = (c, man) => isNow(man) && !((yearOf(c.date) || 0) >= recentFrom(man));
 const hasTop = (man) => [...man.candidates, ...(man.secondLook?.list || []), ...(man.thirdLook?.list || [])].some((c) => isTop(c, man));
