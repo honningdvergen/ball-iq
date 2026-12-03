@@ -49,9 +49,13 @@ export function Mini7Strip({ history, today }) {
         else if (c.isPreJoin) cls += " m7-pre";
         else cls += " m7-miss";
         if (c.isToday) cls += " m7-today";
+        // A missed day carries a cross as well as the red (round 6, 3 Dec 2026):
+        // the 4% red tint alone was close to invisible. Today unplayed is pending,
+        // not missed, so it has no cross.
+        const missed = !c.isCompleted && !c.isPreJoin && !c.isToday;
         return (
           <div key={i} className="m7-col" role="listitem">
-            <div className={cls} />
+            <div className={cls}>{missed && <X className="m7-x" size={14} strokeWidth={3} aria-hidden="true" />}</div>
             <div className="m7-label">{c.d.toLocaleDateString(fmtLocale(), { weekday: "short" })}</div>
             <span className="sr-only">{t(c.isCompleted ? "rw.dayPlayed" : c.isPreJoin ? "hi.pre" : c.isToday ? "hi.pending" : "hi.missedDay")}</span>
           </div>
