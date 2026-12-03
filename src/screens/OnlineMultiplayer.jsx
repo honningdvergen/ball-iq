@@ -2252,21 +2252,15 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
               a daily habit on its own; the daily games can. Offered only when
               the parent says a daily is still open, so it never points at
               something already done. */}
-          {/* When no game happened this is the ONLY thing worth offering, so it
-              becomes the solid primary rather than an outline also-ran — the
-              screen's whole job is turning a dead room into a first play. */}
-          {onPlayDaily && (gamePlayed ? (
+          {/* A quiet pill when nobody played too (round 8, 3 Dec 2026). It was
+              the solid green there, a second green under I'm ready (or under
+              Start a new room when I am alone), so the room offered two play
+              buttons at once. The play-again button is the one green thing. */}
+          {onPlayDaily && (
             <button type="button" className="mp-quiet" onClick={onPlayDaily}>
               <CalendarDays size={17} strokeWidth={2.2} aria-hidden="true" />{tNow('mp.playD7')}
             </button>
-          ) : (
-            <button
-              onClick={onPlayDaily}
-              style={{ width: '100%', marginBottom: 10, padding: 14, borderRadius: 14, background: 'var(--accent)', border: 'none', color: 'var(--grn-ink)', fontFamily: 'inherit', fontSize: 15, fontWeight: 800, cursor: 'pointer' }}
-            >
-              {tNow('mp.playD7')}
-            </button>
-          ))}
+          )}
           <button
             onClick={onExit}
             style={{ width: '100%', padding: '10px 12px', minHeight: 40, background: 'none', border: 'none', color: 'var(--t3)', fontFamily: 'inherit', fontSize: 13.5, fontWeight: 600, cursor: 'pointer' }}
