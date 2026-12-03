@@ -522,6 +522,10 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // <div class="st-val" style="color:var(--accent)"> becomes <div class="st-val" style="color:var(--t1)">
 // (three per entry: Correct, Accuracy and Best IQ). The Hot Streak value stays gold. The old golden
 // rewritten by this rule equals the new render byte for byte. (The journey's gold is app.css only.)
+// INTENDED CHANGE, 3 Dec 2026 (round 8: the not-signed-in kit's Needs work row is named by its
+// own words, WCAG 2.5.3). One entry, "profile: anonymous invite player, rated", and only it. The rule,
+// exact: the one ' aria-label="Play a Legends &amp; History quiz"' on that row's button is removed.
+// The old golden rewritten by this rule equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

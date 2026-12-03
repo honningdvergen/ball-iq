@@ -2470,6 +2470,8 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
           const held = badgeCount(earned, PHONE_BADGE_IDS);
           const weak = v ? v.weakest : null;
           const weakInk = weak ? inkOn(weak.color) : null;
+          // The Needs work row is named by its own words ("Needs work, Legends · 74, Play"), with no
+          // aria-label: "Play a Legends & History quiz" did not hold the words on the row (WCAG 2.5.3).
           const rest = (
             <>
               {guestAccount()}
@@ -2479,8 +2481,7 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
                   sub={nr.top ? t("sp.topRank") : t("pf.toGo", { n: num(nr.toGo) })} onTap={() => openSub("ladder")} />
                 {weak && (
                   <KitRow Icon={Shield} ink={weakInk} rgb={rgbOf(weakInk)} title={t("pf.needsWork")} sub={<span className="t7s-p">{`${faceWord(weak.abbr)} · ${weak.rating}`}</span>}
-                    onTap={onPlayLeague ? () => onPlayLeague(weak.cat) : undefined} pill={onPlayLeague ? t("common.play") : undefined}
-                    ariaLabel={onPlayLeague ? t("pf.playQuiz", { c: compName(weak) }) : undefined} />
+                    onTap={onPlayLeague ? () => onPlayLeague(weak.cat) : undefined} pill={onPlayLeague ? t("common.play") : undefined} />
                 )}
               </section>
               <section className="gp-list sp-gap">
