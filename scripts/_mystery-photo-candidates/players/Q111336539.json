@@ -1,0 +1,342 @@
+{
+ "id": "Q111336539",
+ "name": "Nico Paz",
+ "era": "playing now",
+ "rank": 2525,
+ "category": "Nico Paz",
+ "categoriesOnRecord": [
+  "Nico Paz"
+ ],
+ "p18": [
+  "Nico Paz Argentina v Spain 19 July 2026-057.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nico Paz"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nico Paz Argentina v Spain 19 July 2026-057.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg/500px-Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 14:58:02",
+   "object": "Nico Paz Argentina v Spain 19 July 2026-057",
+   "desc": "Nico Paz during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Nico Paz",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nico Paz"
+    ]
+   ],
+   "photoKey": "nicopazargentinavspain19july2026057",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Nico Paz Argentina v Egypt 7 July 2026-031 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nico_Paz_Argentina_v_Egypt_7_July_2026-031_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Nico_Paz_Argentina_v_Egypt_7_July_2026-031_%28cropped%29.jpg/500px-Nico_Paz_Argentina_v_Egypt_7_July_2026-031_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 687,
+    "original": false
+   },
+   "original": {
+    "w": 2015,
+    "h": 2768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Nico_Paz_Argentina_v_Egypt_7_July_2026-031_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 11:24:05",
+   "object": "Nico Paz Argentina v Egypt 7 July 2026-031 (cropped)",
+   "desc": "Nico Paz during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Nico Paz",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nico Paz"
+    ]
+   ],
+   "photoKey": "nicopazargentinavegypt7july2026031",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nico Paz\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2015 x 2768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Nico Paz Argentina v Spain 19 July 2026-028 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nico_Paz_Argentina_v_Spain_19_July_2026-028_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Nico_Paz_Argentina_v_Spain_19_July_2026-028_%28cropped%29.jpg/500px-Nico_Paz_Argentina_v_Spain_19_July_2026-028_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 809,
+    "original": false
+   },
+   "original": {
+    "w": 2339,
+    "h": 3786,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Nico_Paz_Argentina_v_Spain_19_July_2026-028_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 14:34:15",
+   "object": "Nico Paz Argentina v Spain 19 July 2026-028 (cropped)",
+   "desc": "Nico Paz during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Nico Paz",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nico Paz"
+    ]
+   ],
+   "photoKey": "nicopazargentinavspain19july2026028",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nico Paz\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2339 x 3786: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Nicolás Paz (Nico) - 18-11-2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Paz_(Nico)_-_18-11-2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Nicol%C3%A1s_Paz_%28Nico%29_-_18-11-2026.jpg/500px-Nicol%C3%A1s_Paz_%28Nico%29_-_18-11-2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3072,
+    "h": 4096,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Nicol%C3%A1s_Paz_%28Nico%29_-_18-11-2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "HGranger18",
+   "date": "2026-11-18 12:25:58",
+   "object": "Nicolás Paz (Nico) - 18-11-2026",
+   "desc": "Nico Paz, jugador de la Selección Nacional Argentina, fotografiado en el Aeropuerto Internacional de Ezeiza.",
+   "cats": [
+    "Nico Paz"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nico Paz"
+    ]
+   ],
+   "photoKey": "nicolaspaznico18112026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nico Paz\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3072 x 4096: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Nico Paz Argentina v Egypt 7 July 2026-031.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nico_Paz_Argentina_v_Egypt_7_July_2026-031.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Nico_Paz_Argentina_v_Egypt_7_July_2026-031.jpg/500px-Nico_Paz_Argentina_v_Egypt_7_July_2026-031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Nico_Paz_Argentina_v_Egypt_7_July_2026-031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 11:24:05",
+   "object": "Nico Paz Argentina v Egypt 7 July 2026-031",
+   "desc": "Nico Paz during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Nico Paz",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nico Paz"
+    ]
+   ],
+   "photoKey": "nicopazargentinavegypt7july2026031",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nico Paz\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Nico Paz Argentina v Spain 19 July 2026-026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nico_Paz_Argentina_v_Spain_19_July_2026-026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Nico_Paz_Argentina_v_Spain_19_July_2026-026.jpg/500px-Nico_Paz_Argentina_v_Spain_19_July_2026-026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Nico_Paz_Argentina_v_Spain_19_July_2026-026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 14:33:12",
+   "object": "Nico Paz Argentina v Spain 19 July 2026-026",
+   "desc": "Nico Paz during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Nico Paz",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nico Paz"
+    ]
+   ],
+   "photoKey": "nicopazargentinavspain19july2026026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nico Paz\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Nico Paz Argentina v Spain 19 July 2026-028.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nico_Paz_Argentina_v_Spain_19_July_2026-028.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Nico_Paz_Argentina_v_Spain_19_July_2026-028.jpg/500px-Nico_Paz_Argentina_v_Spain_19_July_2026-028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Nico_Paz_Argentina_v_Spain_19_July_2026-028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 14:34:15",
+   "object": "Nico Paz Argentina v Spain 19 July 2026-028",
+   "desc": "Nico Paz during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Nico Paz",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nico Paz"
+    ]
+   ],
+   "photoKey": "nicopazargentinavspain19july2026028",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nico Paz\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T18:21:43.998Z"
+}

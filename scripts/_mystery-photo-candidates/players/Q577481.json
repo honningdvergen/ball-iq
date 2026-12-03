@@ -1,0 +1,114 @@
+{
+ "id": "Q577481",
+ "name": "Duván Zapata",
+ "era": "playing now",
+ "rank": 2625,
+ "category": "Duván Zapata",
+ "categoriesOnRecord": [
+  "Duván Zapata"
+ ],
+ "p18": [
+  "Barça - Napoli - 20140806 - 14 - Duvan Zapata.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Duván Zapata"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Barça - Napoli - 20140806 - 05 (cropped).jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça - Napoli - 20140806 - 05.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça - Napoli - 20140806 - 14 - Duvan Zapata.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça - Napoli - 20140806 - 14.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Duvan Zapata Napoli.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Naples vs Barcelone - Genève - aout 2014 - Andrés Iniesta.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Calcio di inizio Lecce Atalanta - Duván Zapata (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Calcio_di_inizio_Lecce_Atalanta_-_Duv%C3%A1n_Zapata_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Calcio_di_inizio_Lecce_Atalanta_-_Duv%C3%A1n_Zapata_%28cropped%29.jpg/500px-Calcio_di_inizio_Lecce_Atalanta_-_Duv%C3%A1n_Zapata_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 853,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Calcio_di_inizio_Lecce_Atalanta_-_Duv%C3%A1n_Zapata_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Original: Domenico Cucinella / Derivative work: Danyele",
+   "date": "Taken on 1 March 2020",
+   "object": "Calcio di inizio Lecce Atalanta - Duván Zapata (cropped)",
+   "desc": "Calcio di inizio della partita Lecce-Atalanta, disputata a Lecce il 1º marzo 2020: Duván Zapata.",
+   "cats": [
+    "2019-2020 Serie A Lecce vs Atalanta",
+    "Duván Zapata",
+    "Number 91 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Duván Zapata"
+    ]
+   ],
+   "photoKey": "calciodiiniziolecceatalantaduvanzapata",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Duván Zapata\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "600 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:22:17.984Z"
+}

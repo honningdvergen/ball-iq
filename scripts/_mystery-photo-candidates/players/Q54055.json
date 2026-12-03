@@ -1,0 +1,186 @@
+{
+ "id": "Q54055",
+ "name": "Cristian Tello",
+ "era": "stopped in 2015 or later",
+ "rank": 2533,
+ "category": "Cristian Tello",
+ "categoriesOnRecord": [
+  "Cristian Tello"
+ ],
+ "p18": [
+  "2012 2013 - 37 Cristian Tello.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 7,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Cristian Tello"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "Cristian Tello and Mohamed Abarhoun.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "FC Barcelona v Deportivo Alavés.jpg",
+   "description: another player's last name",
+   "reyes"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2012 2013 - 37 Cristian Tello.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_37_Cristian_Tello.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2012_2013_-_37_Cristian_Tello.jpg/500px-2012_2013_-_37_Cristian_Tello.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 4320,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/2012_2013_-_37_Cristian_Tello.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Castroquini Foto realizada por Javier Segura (@castroquini en Twitter)",
+   "date": "2012-11-28 22:02:57",
+   "object": "2012 2013 - 37 Cristian Tello",
+   "desc": "Cristian Tello con la camiseta del FC Barcelona, en un partido de dieciseisavos de Copa del Rey contra el Alavés, en el Camp Nou.",
+   "cats": [
+    "Cristian Tello",
+    "FC Barcelona in 2012",
+    "FC Barcelona v Deportivo Alavés, 28 November 2012"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Cristian Tello"
+    ]
+   ],
+   "photoKey": "2012201337cristiantello",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3240 x 4320: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Cristian Tello 2013 Catalonia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cristian_Tello_2013_Catalonia.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Cristian_Tello_2013_Catalonia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 485,
+    "h": 1116,
+    "original": true
+   },
+   "original": {
+    "w": 485,
+    "h": 1116,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Cristian_Tello_2013_Catalonia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Xavier Rondón Medina",
+   "date": "2013-12-30 20:20:58",
+   "object": "Cristian Tello 2013 Catalonia",
+   "desc": "Spanish football player Cristian Tello during friendly match Catalonia vs. Cape Verde",
+   "cats": [
+    "Catalonia - Cape Verde, 30 Dec 2013",
+    "Cristian Tello"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cristian Tello"
+    ]
+   ],
+   "photoKey": "cristiantello2013catalonia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cristian Tello\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "485 x 1116: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Cristian Tello at the 2012 Olympics.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Cristian_Tello_at_the_2012_Olympics.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Cristian_Tello_at_the_2012_Olympics.png/500px-Cristian_Tello_at_the_2012_Olympics.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 396,
+    "original": false
+   },
+   "original": {
+    "w": 3042,
+    "h": 2408,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Cristian_Tello_at_the_2012_Olympics.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "3oheme",
+   "date": "2012-08-01",
+   "object": "Cristian Tello at the 2012 Olympics",
+   "desc": "Spanish and Barcelona FC forward Cristian Tello playing in a Spain v. Morocco game at the 2012 Summer Olympics in Great Britain. (Cropped from origional)",
+   "cats": [
+    "Cristian Tello",
+    "Spain national association football team",
+    "Spain vs. Morocco 2012 Summer Olympics men's association football, 2012-08-01"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cristian Tello"
+    ]
+   ],
+   "photoKey": "cristiantelloatthe2012olympics",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cristian Tello\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3042 x 2408: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:22:00.123Z"
+}

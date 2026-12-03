@@ -1,0 +1,295 @@
+{
+ "id": "Q28239",
+ "name": "Gonzalo Castro",
+ "era": "playing now",
+ "rank": 2530,
+ "category": "Gonzalo Castro",
+ "categoriesOnRecord": [
+  "Gonzalo Castro"
+ ],
+ "p18": [
+  "Gonzalo-castro-bvb-borussia-dortmund.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gonzalo Castro"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gonzalo-castro-bvb-borussia-dortmund.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gonzalo-castro-bvb-borussia-dortmund.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Gonzalo-castro-bvb-borussia-dortmund.jpg/500px-Gonzalo-castro-bvb-borussia-dortmund.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 1407,
+    "h": 2124,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Gonzalo-castro-bvb-borussia-dortmund.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Basicallyidosum",
+   "date": "2015-11-04",
+   "object": "Gonzalo-castro-bvb-borussia-dortmund",
+   "desc": "Gonzalo Castro playing with Dortmund",
+   "cats": [
+    "Gonzalo Castro"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gonzalo Castro"
+    ]
+   ],
+   "photoKey": "gonzalocastrobvbborussiadortmund",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1407 x 2124: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Gonzalo-Castro cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gonzalo-Castro_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Gonzalo-Castro_cropped.jpg/500px-Gonzalo-Castro_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 609,
+    "original": false
+   },
+   "original": {
+    "w": 1161,
+    "h": 1413,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Gonzalo-Castro_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "https://commons.wikimedia.org/wiki/User:Fuguito",
+   "date": "2014-08-10 13:09:33",
+   "object": "Gonzalo-Castro cropped",
+   "desc": "Gonzalo Castro",
+   "cats": [
+    "Gonzalo Castro"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gonzalo Castro"
+    ]
+   ],
+   "photoKey": "gonzalocastro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gonzalo Castro\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1161 x 1413: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Gonzalo-Castro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gonzalo-Castro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Gonzalo-Castro.jpg/500px-Gonzalo-Castro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1350,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Gonzalo-Castro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fuguito",
+   "date": "2014-08-10 13:09:33",
+   "object": "Gonzalo-Castro",
+   "desc": "Gonzalo Castro, deutscher Fußballspieler",
+   "cats": [
+    "Gonzalo Castro"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gonzalo Castro"
+    ]
+   ],
+   "photoKey": "gonzalocastro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gonzalo Castro\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1350 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Gonzalo castro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gonzalo_castro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Gonzalo_castro.jpg/500px-Gonzalo_castro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Gonzalo_castro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jeollo von VfB-exklusiv.de",
+   "date": "2018-07-07",
+   "object": "Gonzalo castro",
+   "desc": "Gonzalo Castro beim offiziellen Trainingsauftakt. Aufgenommen von www.VfB-exklusiv.de",
+   "cats": [
+    "Gonzalo Castro"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gonzalo Castro"
+    ]
+   ],
+   "photoKey": "gonzalocastro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gonzalo Castro\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "640 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Gonzalo Castro Randon 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gonzalo_Castro_Randon_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Gonzalo_Castro_Randon_2011.jpg/500px-Gonzalo_Castro_Randon_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1083,
+    "original": false
+   },
+   "original": {
+    "w": 1203,
+    "h": 2606,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Gonzalo_Castro_Randon_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Amy.Leonie",
+   "date": "2011-06-23",
+   "object": "Gonzalo Castro Randon 2011",
+   "desc": "Gonzalo Castro, 2011",
+   "cats": [
+    "Gonzalo Castro"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gonzalo Castro"
+    ]
+   ],
+   "photoKey": "gonzalocastrorandon2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gonzalo Castro\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1203 x 2606: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Gonzalo Castro 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gonzalo_Castro_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Gonzalo_Castro_2012.jpg/500px-Gonzalo_Castro_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Gonzalo_Castro_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Johann Schwarz",
+   "date": "2012-10-25",
+   "object": "Gonzalo Castro 2012",
+   "desc": "Gonzalo Castro playing for Bayer Leverkusen",
+   "cats": [
+    "Gonzalo Castro",
+    "SK Rapid - Bayer Leverkusen, 25 October 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gonzalo Castro"
+    ]
+   ],
+   "photoKey": "gonzalocastro2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gonzalo Castro\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "800 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T18:21:56.078Z"
+}

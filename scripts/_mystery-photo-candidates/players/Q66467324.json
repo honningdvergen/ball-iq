@@ -1,0 +1,49 @@
+{
+ "id": "Q66467324",
+ "name": "Rasmus Højlund",
+ "era": "playing now",
+ "rank": 2537,
+ "category": "Rasmus Højlund",
+ "categoriesOnRecord": [
+  "Rasmus Højlund"
+ ],
+ "p18": [
+  "Rasmus Højlund with a fan.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "a scene, by its name": 1,
+  "under 400 px, or very wide": 1,
+  "also in another person's category": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rasmus Højlund"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "doubts": [
+  [
+   "Rasmus Højlund comemorando com seus companheiros.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Christian Eriksen in 2023\")"
+  ],
+  [
+   "Rasmus Højlund emocionado.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Christian Eriksen in 2023\")"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:22:03.988Z"
+}

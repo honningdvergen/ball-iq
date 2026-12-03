@@ -1,0 +1,370 @@
+{
+ "id": "Q1392235",
+ "name": "Anthony Lopes",
+ "era": "playing now",
+ "rank": 2635,
+ "category": "Anthony Lopes",
+ "categoriesOnRecord": [
+  "Anthony Lopes"
+ ],
+ "p18": [
+  "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0103.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 6,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Anthony Lopes"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "2013-08-24 - Olympique Lyonnais vs Stade de Reims - 2.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2013-08-24 - Olympique Lyonnais vs Stade de Reims - 6.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Anthony Lopes recebe o Alvará da concessão da Ordem do Mérito das mãos de Marcelo Rebelo de Sousa.png",
+   "another player's last name",
+   "sousa"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 30.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0103.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20191002_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0103.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0103.jpg/500px-20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3353,
+    "h": 2235,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-10-02",
+   "object": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0103",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais; Anthony Lopes (Olympique Lyonnais, 1, Torwart, goalkeeper) hält einen direkten Eckball",
+   "cats": [
+    "2019/20 CL Match RB Leipzig - Olympique Lyonnais",
+    "Anthony Lopes"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Anthony Lopes"
+    ]
+   ],
+   "photoKey": "20191002fussballmanneruefachampionsleaguerbleipzigolympiquelyonnaisbysteprostp0103",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3353 x 2235: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Anthony Lopes 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anthony_Lopes_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Anthony_Lopes_2018.jpg/500px-Anthony_Lopes_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 745,
+    "original": false
+   },
+   "original": {
+    "w": 1170,
+    "h": 1744,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Anthony_Lopes_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SonoGrazy",
+   "date": "2018-06-30",
+   "object": "Anthony Lopes 2018",
+   "desc": "Anthony Lopes con la maglia della nazionale portoghese durante la coppa del Mondo del 2018 .",
+   "cats": [
+    "Anthony Lopes",
+    "People with Adidas Telstar Mechta",
+    "Portugal at the 2018 FIFA World Cup"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Anthony Lopes"
+    ]
+   ],
+   "photoKey": "anthonylopes2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Anthony Lopes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1170 x 1744: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Антони Лопеш 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%B8_%D0%9B%D0%BE%D0%BF%D0%B5%D1%88_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%B8_%D0%9B%D0%BE%D0%BF%D0%B5%D1%88_2018.jpg/500px-%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%B8_%D0%9B%D0%BE%D0%BF%D0%B5%D1%88_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 709,
+    "original": false
+   },
+   "original": {
+    "w": 1757,
+    "h": 2490,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%B8_%D0%9B%D0%BE%D0%BF%D0%B5%D1%88_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Alexander Veprev",
+   "date": "2018-06-30",
+   "object": "Антони Лопеш 2018",
+   "desc": "Антони Лопеш на ЧМ 2018. Сочи, Фишт. Уругвай - Португалия. 1/8 (Разминка перед матчем). Анто́ни Ло́пеш (порт. Anthony Lopes; 1 октября 1990, Живоре, Рона-Альпы, Франция) — португальский футболист, вратарь клуба «Олимпик Лион» и сборной Португалии. Чемпион Европы 2016 года, двукратный серебряный призёр чемпионата Франции.",
+   "cats": [
+    "Anthony Lopes",
+    "People with Adidas Telstar Mechta",
+    "Portugal at the 2018 FIFA World Cup"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Anthony Lopes"
+    ]
+   ],
+   "photoKey": "2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Anthony Lopes\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1757 x 2490: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Anthony Lopes (goalkeeper, 2012).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Anthony_Lopes_(goalkeeper,_2012).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Anthony_Lopes_%28goalkeeper%2C_2012%29.JPG/500px-Anthony_Lopes_%28goalkeeper%2C_2012%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 607,
+    "original": false
+   },
+   "original": {
+    "w": 1604,
+    "h": 1947,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Anthony_Lopes_%28goalkeeper%2C_2012%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Benoît Prieur",
+   "date": "2012-12-05 22:37:41",
+   "object": "Anthony Lopes (goalkeeper, 2012)",
+   "desc": "Anthony Lopes en Ligue Europa avec l'OL : match OL - Hapoël Ironi Kiryat Shmona (UEFA Europa League, 2012), à Gerland.",
+   "cats": [
+    "Anthony Lopes",
+    "OL - Hapoël Ironi Kiryat Shmona (UEFA Europa League, 2012)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Anthony Lopes"
+    ]
+   ],
+   "photoKey": "anthonylopesgoalkeeper2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Anthony Lopes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1604 x 1947: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "OL-Zenit (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:OL-Zenit_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/OL-Zenit_%287%29.jpg/500px-OL-Zenit_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 825,
+    "original": false
+   },
+   "original": {
+    "w": 630,
+    "h": 1040,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/OL-Zenit_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-11-05 00:33:08",
+   "object": "OL-Zenit (7)",
+   "desc": "Anthony Lopes",
+   "cats": [
+    "Anthony Lopes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Anthony Lopes"
+    ]
+   ],
+   "photoKey": "olzenit7",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Anthony Lopes\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "630 x 1040: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0104.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20191002_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0104.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0104.jpg/500px-20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3353,
+    "h": 2235,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-10-02",
+   "object": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0104",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais; Anthony Lopes (Olympique Lyonnais, 1, Torwart, goalkeeper) hält einen direkten Eckball",
+   "cats": [
+    "2019/20 CL Match RB Leipzig - Olympique Lyonnais",
+    "Anthony Lopes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Anthony Lopes"
+    ]
+   ],
+   "photoKey": "20191002fussballmanneruefachampionsleaguerbleipzigolympiquelyonnaisbysteprostp0104",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Anthony Lopes\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3353 x 2235: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Anthony Lopes en Ligue Europa avec l'OL.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Anthony_Lopes_en_Ligue_Europa_avec_l%27OL.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Anthony_Lopes_en_Ligue_Europa_avec_l%27OL.JPG/500px-Anthony_Lopes_en_Ligue_Europa_avec_l%27OL.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4320,
+    "h": 3240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Anthony_Lopes_en_Ligue_Europa_avec_l%27OL.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Benoît Prieur",
+   "date": "2012-12-05 22:37:41",
+   "object": "Anthony Lopes en Ligue Europa avec l'OL",
+   "desc": "Anthony Lopes en Ligue Europa avec l'OL : match OL - Hapoël Ironi Kiryat Shmona (UEFA Europa League, 2012), à Gerland.",
+   "cats": [
+    "Anthony Lopes",
+    "OL - Hapoël Ironi Kiryat Shmona (UEFA Europa League, 2012)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Anthony Lopes"
+    ]
+   ],
+   "photoKey": "anthonylopesenligueeuropaaveclol",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Anthony Lopes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "4320 x 3240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T18:22:22.097Z"
+}
