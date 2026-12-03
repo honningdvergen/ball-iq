@@ -583,7 +583,6 @@ export default registerEnglish({
   'dd.dayDoneShort': '{n} of {total} done',
   'dd.distShort': 'All scores',
   'dd.wa': 'Send on WhatsApp',
-  'dd.stump': 'Stump a mate',
   'dd.stitch': 'Stitch up a mate',
   'dd.nextUp': 'Next up',
   'dd.winBack': 'Win the day back · ',
@@ -666,7 +665,6 @@ export default registerEnglish({
   'rs.playAgain': 'Play again',
   'rs.shareScore': 'Share score',
   'rs.share': 'Share',
-  'rs.stumpQ': 'Stump a mate with a question',
   'rs.runOver': 'Run over',
   'rs.roundDone': 'Round complete',
   'rs.inARow': 'in a row',
@@ -1109,20 +1107,7 @@ export default registerEnglish({
   'share.trailStreak': '🔥 {n}-day Trail streak',
   'share.top10Streak': '🔥 {n}-day Top 10 streak',
   'share.challenge': '{what} No. {edition}: {score}. Can you beat it?',
-  'share.stumpMissed': 'This one got me 🙈 bet you can\'t get it either ⚽ {link}',
-  'share.stumpGot': 'I got this one — bet you can\'t 😏 ⚽ {link}',
-  'share.stumpPassGot': 'Got it ✅ your turn 😏 ⚽ {link}',
-  'share.stumpPassMissed': 'It got me too 🙈 can YOU get it? ⚽ {link}',
   'share.app': '⚽ Ball IQ — the football quiz for real fans. https://balliq.app/get',
-  // Stump a mate, the recipient's screen (screens/StumpScreen.jsx, lib/stump.js).
-  'sm.title': '🥜 Stump a mate',
-  'sm.bet': 'A mate bets you can\'t get this{c}:',
-  'sm.got': '⚽ You got it!',
-  'sm.stumped': 'Stumped! 🥜',
-  'sm.pass': '🥜 Pass it on',
-  'sm.full': 'Play the full quiz',
-  'sm.explore': 'Explore Ball IQ',
-  'sm.copied': 'Link copied 📋',
 
   // ── i18n step 6: the last English surfaces (tests/unit/i18n-last-english.keys.js) ──
   // The banners above the quiz in the wide window (QuizEngine.jsx); the Club Quiz one is cat.ClubQuiz.
@@ -2168,7 +2153,6 @@ export default registerEnglish({
   'tt.friendProfile': 'Friend profile',
   'tt.blocked': 'Blocked users',
   'tt.clubQuiz': 'Club quiz',
-  'tt.stump': 'Stump a mate',
   'tt.online': 'Online multiplayer',
   'tt.lobby': 'Lobby',
   'tt.local': 'Pass and play',
@@ -2598,4 +2582,7 @@ export default registerEnglish({
   'su.goneSub': 'The footballer in this stitch-up has left Ball IQ\'s list, so it can\'t be played. Ask your mate for another, or make one of your own.',
   // The quiz's verdict panel, a typed answer missed (2 Dec 2026, screens/QuizEngine.jsx).
   'quiz.theAnswer': 'The answer: {answer}',
+  // True or false on the phone's tiles, in sentence case (3 Dec 2026; quiz.true and quiz.false stay for the review).
+  'quiz.trueWord': 'True',
+  'quiz.falseWord': 'False',
 });

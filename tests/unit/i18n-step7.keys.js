@@ -757,7 +757,6 @@ export const STEP7_EN = {
   'tt.friendProfile': 'Friend profile',
   'tt.blocked': 'Blocked users',
   'tt.clubQuiz': 'Club quiz',
-  'tt.stump': 'Stump a mate',
   'tt.online': 'Online multiplayer',
   'tt.lobby': 'Lobby',
   'tt.local': 'Pass and play',
@@ -1246,4 +1245,6 @@ export const STEP7_EN = {
   'su.gone': 'This player is no longer in the game',
   'su.goneSub': 'The footballer in this stitch-up has left Ball IQ\'s list, so it can\'t be played. Ask your mate for another, or make one of your own.',
   'quiz.theAnswer': 'The answer: {answer}',
+  'quiz.trueWord': 'True',
+  'quiz.falseWord': 'False',
 };

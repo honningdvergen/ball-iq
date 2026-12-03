@@ -68,7 +68,6 @@ import { useWebPush } from './hooks/useWebPush.js';
 import { useJoinGate } from './hooks/useJoinGate.js';
 import { useLocalNotifications } from './hooks/useLocalNotifications.js';
 import { dailyTierCopy, scoreTagline } from './lib/resultsCopy.js';
-import { stumpLink, shareStumpText, shareSenderName } from './lib/stump.js';
 import {
   WORDLE_PLAYERS, WORDLE_ANCHOR_DAY, WORDLE_ANCHOR_IDX, WORDLE_STRIDE,
   getWordleDayIndex, getWordleAnswerForDayIndex, getWordleAnswer,
@@ -157,7 +156,6 @@ const QuizScreen = withSuspense(lazyNamed(() => import('./screens/QuizScreen.jsx
 const loadQuizEngine = () => import('./screens/QuizEngine.jsx');
 const QuizEngine = withSuspense(lazyNamed(loadQuizEngine, 'QuizEngine'), "Loading quiz");
 const PrivacyScreen = withSuspense(lazyNamed(() => import('./screens/PrivacyScreen.jsx'), 'PrivacyScreen'));
-const StumpScreen = withSuspense(lazyNamed(() => import('./screens/StumpScreen.jsx'), 'StumpScreen'));
 const LocalSetup = withSuspense(lazyNamed(() => import('./screens/LocalPlay.jsx'), 'LocalSetup'));
 const LocalGameScreen = withSuspense(lazyNamed(() => import('./screens/LocalPlay.jsx'), 'LocalGameScreen'));
 const LocalResults = withSuspense(lazyNamed(() => import('./screens/LocalPlay.jsx'), 'LocalResults'));
@@ -1085,7 +1083,7 @@ function readLeagueUiInline() {
 // screen after one tap on Home). A page opened ON something (a game, a quiz,
 // a challenge, a room) is not a return to the sheet, so the step is dropped.
 function openedOnSomething() {
-  try { return /[?&](game|club|quiz|stump|join|c|tab)=/.test(window.location.search || ""); } catch { return false; }
+  try { return /[?&](game|club|quiz|join|c|tab)=/.test(window.location.search || ""); } catch { return false; }
 }
 function writeLeagueUiInline(v) {
   try { if (v) localStorage.setItem(LEAGUE_UI_KEY, JSON.stringify({ ...v, at: Date.now() })); else localStorage.removeItem(LEAGUE_UI_KEY); } catch {}
@@ -3206,7 +3204,7 @@ function AppInner() {
   }, [screen]);
   // Deep-link recipients play BEFORE onboarding (opportunity-scan #6). A boot
   // that arrives via a share/SEO deep link (footle alias or ?game=footle,
-  // ?stump=, ?club=/?quiz= slugs, /c/ Daily-7 challenge, /join/ invite) defers
+  // ?club=/?quiz= slugs, /c/ Daily-7 challenge, /join/ invite) defers
   // the OnboardingScreen gate for this session — the OG cards promise "no
   // sign-up", so the shared moment must render first. Slugs are validated
   // against the module maps so a dead link doesn't suppress onboarding for
@@ -3244,7 +3242,6 @@ function AppInner() {
       if (["footle", "trail", "top10", "top10lists", "draft", "daily", "classic", "survival", "hotstreak", "legends", "chaos", "stadiums", "clubquiz", "leaguequiz", "online", ...(MYSTERY_ENABLED ? ["mystery"] : [])].includes(sp.get("game"))) return true;
       if (/^q_[a-z0-9]+$/.test((sp.get("eq") || "").trim().toLowerCase())) return true; // email answer link — the verdict must not land behind onboarding
       if (normalizeJoinCode(sp.get("join"))) return true; // legacy query-form invite
-      if (/^q_[a-z0-9]+$/.test((sp.get("stump") || "").trim().toLowerCase())) return true;
       // Synchronous, so it cannot wait for the lazy CLUB_SLUG_TO_PACK. The club
       // index Home already carries has the identical slug set, and
       // club-routes-registered.test.js holds the two equal.
@@ -3258,7 +3255,7 @@ function AppInner() {
   // The deferral lifts on the first RETURN to Home — i.e. once the staged
   // destination has actually rendered (screen left "home") and the user
   // navigates back. Lifting on any screen==="home" render would fire during
-  // the async staging window (stump/club launches load the question bank
+  // the async staging window (club launches load the question bank
   // before setScreen), re-blocking the moment the deep link paid for.
   useEffect(() => {
     if (!deferOnboarding) return;
@@ -3612,7 +3609,7 @@ function AppInner() {
     stadiums: "tt.stadiums", review: "tt.review", "daily-review": "tt.dailyReview",
     "friend-profile": "tt.friendProfile",
     "blocked-users": "tt.blocked", "club-quiz": "tt.clubQuiz",
-    "quiz-topics": "tt.quiz", stump: "tt.stump",
+    "quiz-topics": "tt.quiz",
     "online-stage1": "tt.online", "online-stage1-lobby": "tt.lobby",
     "local-setup": "tt.local",
   };
@@ -5314,8 +5311,6 @@ function AppInner() {
   // so refresh/share doesn't relaunch. If the visitor still has onboarding
   // ahead of them, the quiz screen is already staged underneath and appears
   // the moment onboarding completes.
-  // Stump-a-mate: the bank row a /q?id=… link resolved to (screen "stump").
-  const [stumpRow, setStumpRow] = useState(null);
   const seoLaunchRef = useRef(false);
   useEffect(() => {
     if (seoLaunchRef.current) return;
@@ -5437,7 +5432,7 @@ function AppInner() {
       const clubSlug = (sp.get("club") || "").toLowerCase();
       const quizSlug = (sp.get("quiz") || "").toLowerCase();
       const gameSlug = (sp.get("game") || "").toLowerCase(); // ?game=footle — /football-wordle/ CTA + directory listings
-      const stumpId = (sp.get("stump") || "").trim().toLowerCase(); // ?stump=q_… — Stump-a-mate link (api/q.js)
+      const stumpId = (sp.get("stump") || "").trim(); // ?stump=: Stump a mate is retired (24 Nov 2026). An old link is stripped and lands on Home, with no message.
       // ?tab=profile|online|daily|home — the website header's "Sign in" and
       // the doors into account and live rooms. Bare /play redirects to the
       // front door in a browser (main.jsx, 2026-09-05), so every way into the
@@ -5473,16 +5468,6 @@ function AppInner() {
       // landing page, any shared result), and they must fall through to Home
       // rather than open a game whose search bar cannot find Ronaldo.
       if (gameSlug === "mystery") { if (MYSTERY_ENABLED) { setScreen("mystery"); return; } }
-      if (stumpId && /^q_[a-z0-9]+$/.test(stumpId)) {
-        // Async on purpose: the bank is lazy-loaded. The stump screen is
-        // guest-friendly — recipients answer with zero login (same staging-
-        // under-onboarding behavior as the club/league deep-links).
-        loadQuestions().then(({ QB }) => {
-          const row = QB.find((r) => r && r.id === stumpId && r.type === "mcq" && Array.isArray(r.o));
-          if (row) { setStumpRow(row); setScreen("stump"); }
-        }).catch(() => { showToast(tl("ts.loadFail")); });
-        return;
-      }
       // The slug map is lazy, so a ?club= link waits for it (already in flight
       // since module load); everything else routes synchronously as before.
       const routeDeepLink = (slugToPack) => {
@@ -7490,7 +7475,6 @@ function AppInner() {
       // screen), unlike goHome which would also reset the tab to home.
       if (screen === "daily-review") { setScreen("home"); return; }
       if (screen === "friend-profile") { closeFriendProfile(); return; }
-      if (screen === "stump") { setStumpRow(null); goHome(); return; }
       if (screen === "club-quiz") { leaveClubList(); return; }
       if (screen === "top10lib") { leaveTop10Lib(); return; }
       if (screen === "online-stage1") { clearPendingJoin(); setOnlineAutoCreate(false); setPendingInviteFriendId(null); goHome(); setTab("online"); return; }
@@ -7723,7 +7707,7 @@ function AppInner() {
                 phone: "an old bug up top left"). `stitch` joined on 30 Nov 2026,
                 the same mistake a third time (Alex, on a picture of it). A test
                 now holds every screen to this list: wordmark-screens.test.js. */}
-            {!["settings", "home", "league", "online-stage1", "online-stage1-lobby", "club-quiz", "results", "local-setup", "local-results", "wordle", "trail", "top10", "top10lib", "draft", "mystery", "stadiums", "quiz-topics", "stump", "daily-review", "review", "blocked-users", "friend-profile", "ballpark", "stitch"].includes(screen) && (
+            {!["settings", "home", "league", "online-stage1", "online-stage1-lobby", "club-quiz", "results", "local-setup", "local-results", "wordle", "trail", "top10", "top10lib", "draft", "mystery", "stadiums", "quiz-topics", "daily-review", "review", "blocked-users", "friend-profile", "ballpark", "stitch"].includes(screen) && (
               <button
                 className="logo"
                 onClick={handleHomeClick}
@@ -8571,17 +8555,6 @@ function AppInner() {
         {screen === "stadiums" && (
           <TabErrorBoundary name="stadiums" onExit={goHome}><React.Suspense fallback={<ScreenLoading label="Loading Stadiums" />}><StadiumGame onExit={() => { if (stadiumsFromQuiz.current) { stadiumsFromQuiz.current = false; setScreen("quiz-topics"); } else goHome(); }} shareCard={shareCard} /></React.Suspense></TabErrorBoundary>
         )}
-        {screen === "stump" && stumpRow && (
-          <TabErrorBoundary name="stump" onExit={goHome}>
-          <StumpScreen
-            row={stumpRow}
-            catName={stumpRow.cat ? catLabel(t, stumpRow.cat) : ""}
-            onPlayFull={() => { const c = stumpRow?.cat; setStumpRow(null); setScreen("home"); if (c) launchLeagueQuiz(c); }}
-            onHome={() => { setStumpRow(null); goHome(); }}
-          />
-          </TabErrorBoundary>
-        )}
-
         {/* ── HOT STREAK ── */}
         {screen === "quiz" && mode === "hotstreak" && (
           <TabErrorBoundary name="hotstreak" onExit={goHome}>

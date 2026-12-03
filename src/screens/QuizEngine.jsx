@@ -1527,12 +1527,18 @@ const CTA_INSET = (() => {
             const isChosen = selected === (val ? 1 : 0);
             const st = !isAnswered ? "" : isCorrect ? " is-ok" : isChosen ? " is-no" : " is-dim";
             return (
-              <button key={`${idx}-${val}`} className={`qq-o${st}`} disabled={isAnswered}
-                onClick={() => { haptic("select"); handleMCQ(val ? 1 : 0); }}
+              // Sentence case and an empty well, no A or B (3 Dec 2026, Alex: "alright go ahead"); an
+              // answered tile advances on a tap, as a multiple-choice one does.
+              <button key={`${idx}-${val}`} className={`qq-o is-tf${st}`} aria-disabled={isAnswered || undefined}
+                onClick={() => {
+                  if (!isAnswered) { haptic("select"); handleMCQ(val ? 1 : 0); return; }
+                  if (showNext) doAdvance(showNext.ns, showNext.nb, showNext.correct);
+                }}
                 onPointerDown={e => { if (!isAnswered) e.currentTarget.style.transform = "scale(0.97)"; }}
-                onPointerUp={e => { e.currentTarget.style.transform = ""; }}>
-                <span className="qq-w">{isAnswered && isCorrect ? <Check size={18} strokeWidth={3} aria-hidden="true" /> : isAnswered && isChosen ? <X size={16} strokeWidth={3} aria-hidden="true" /> : LETTERS[k]}</span>
-                <span className="qq-ot">{t(val ? "quiz.true" : "quiz.false")}</span>
+                onPointerUp={e => { e.currentTarget.style.transform = ""; }}
+                onPointerLeave={e => { e.currentTarget.style.transform = ""; }}>
+                <span className="qq-w">{isAnswered && isCorrect ? <Check size={18} strokeWidth={3} aria-hidden="true" /> : isAnswered && isChosen ? <X size={16} strokeWidth={3} aria-hidden="true" /> : null}</span>
+                <span className="qq-ot">{t(val ? "quiz.trueWord" : "quiz.falseWord")}</span>
               </button>
             );
           })}

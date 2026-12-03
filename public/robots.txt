@@ -1,8 +1,8 @@
 User-agent: *
 Allow: /
 
-# /api/og renders the OG card images. It MUST stay crawlable: /p, /q and /c all
-# point og:image at it (api/p.js, api/q.js, api/c.js), and Twitterbot,
+# /api/og renders the OG card images. It MUST stay crawlable: /p and /c both
+# point og:image at it (api/p.js, api/c.js), and Twitterbot,
 # facebookexternalhit and Slackbot all obey robots.txt — a Disallow here makes
 # every share on every surface unfurl with no image, silently. This Allow is
 # listed before the Disallow for first-match crawlers; Google uses longest-match,
@@ -10,7 +10,8 @@ Allow: /
 Allow: /api/og
 Disallow: /api/
 
-# NOTE: /p, /q and /c are deliberately NOT disallowed here. They are share pages
+# NOTE: /p and /c are deliberately NOT disallowed here. (/q, the retired Stump a
+# mate link, is now a plain 307 to the home page.) They are share pages
 # we don't want in the search index, but blocking them in robots.txt also blocks
 # the card crawlers that need to READ their og: tags. The keep-out-of-index
 # intent now lives as <meta name="googlebot" content="noindex"> inside each

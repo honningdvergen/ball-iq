@@ -484,7 +484,6 @@ export default {
   'dd.dayDoneShort': '{n} de {total} hechos',
   'dd.distShort': 'Todos los resultados',
   'dd.wa': 'Enviar por WhatsApp',
-  'dd.stump': 'Pon a prueba a un colega',
   'dd.stitch': 'Prepárale uno a un colega',
   'dd.nextUp': 'Ahora toca',
   'dd.winBack': 'Recupera el día · ',
@@ -561,7 +560,6 @@ export default {
   'rs.playAgain': 'Jugar otra vez',
   'rs.shareScore': 'Compartir',
   'rs.share': 'Compartir',
-  'rs.stumpQ': 'Pon a prueba a un colega con una pregunta',
   'rs.runOver': 'Se acabó',
   'rs.roundDone': 'Ronda completada',
   'rs.inARow': 'seguidas',
@@ -1009,19 +1007,7 @@ export default {
   'trail.gotHere': 'Acertado aquí',
   'trail.notNeeded': 'No hizo falta',
   'rs.againSub': 'Otras {n} preguntas',
-  'share.stumpMissed': 'Esta me pilló 🙈 A que tú tampoco la aciertas ⚽ {link}',
-  'share.stumpGot': 'Esta la acerté. A que tú no 😏 ⚽ {link}',
-  'share.stumpPassGot': '¡Acertada ✅! Te toca 😏 ⚽ {link}',
-  'share.stumpPassMissed': 'A mí también me pilló 🙈 ¿La aciertas tú? ⚽ {link}',
   'share.app': '⚽ Ball IQ: el quiz de fútbol para los que saben. https://balliq.app/get',
-  'sm.title': '🥜 Pon a prueba a un colega',
-  'sm.bet': 'Un colega apuesta a que no la aciertas{c}:',
-  'sm.got': '⚽ ¡La has acertado!',
-  'sm.stumped': '¡Te ha pillado! 🥜',
-  'sm.pass': '🥜 Pásala',
-  'sm.full': 'Juega el quiz completo',
-  'sm.explore': 'Descubre Ball IQ',
-  'sm.copied': 'Enlace copiado 📋',
 
   // ── i18n step 6 ──
   'qb.legends': '📜 Leyendas e historia',
@@ -2128,7 +2114,6 @@ export default {
   'tt.friendProfile': 'Perfil de un amigo',
   'tt.blocked': 'Usuarios bloqueados',
   'tt.clubQuiz': 'Quiz de clubes',
-  'tt.stump': 'Pon a prueba a un colega',
   'tt.online': 'Multijugador online',
   'tt.lobby': 'Sala',
   'tt.local': 'Multijugador local',
@@ -2466,4 +2451,7 @@ export default {
   'rc.answer': 'La respuesta',
   // El panel del veredicto del quiz, una respuesta escrita fallada (2 Dec 2026). Not yet read by a native reviewer.
   'quiz.theAnswer': 'La respuesta: {answer}',
+  // Verdadero o falso en las fichas del móvil (3 Dec 2026). Not yet read by a native reviewer.
+  'quiz.trueWord': 'Verdadero',
+  'quiz.falseWord': 'Falso',
 };

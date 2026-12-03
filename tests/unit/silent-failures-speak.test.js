@@ -43,8 +43,8 @@ describe('a stalled multiplayer game keeps being rescued', () => {
 });
 
 describe('one broken screen or overlay does not take the app down', () => {
-  it('the three game screens that had no boundary have one, with a way out', () => {
-    for (const name of ['stump', 'hotstreak', 'truefalse']) expect(app).toContain(`<TabErrorBoundary name="${name}" onExit={goHome}>`);
+  it('the game screens that had no boundary have one, with a way out', () => {
+    for (const name of ['hotstreak', 'truefalse']) expect(app).toContain(`<TabErrorBoundary name="${name}" onExit={goHome}>`);
   });
   it('the overlays close instead of crashing the app', () => {
     for (const name of ['report-sheet', 'help', 'known-issues', 'reset-password', 'notification-centre']) expect(app).toContain(`<OverlayBoundary name="${name}"`);

@@ -266,14 +266,13 @@ export default {
   'time.hm': '{h}h {m}m',
   'time.m': '{m}m',
   'time.soon': 'soon',
-  // The share builders in lib/ (trail, top10, mysteryPlayer, wordle, stump).
+  // The share builders in lib/ (trail, top10, mysteryPlayer, wordle).
   'share.footleHard': 'Hard',
   'share.trailGot_one': 'Got it on {count} club',
   'share.trailGot_other': 'Got it on {count} clubs',
   'share.trailMissed': 'Didn\'t get it — X/{max}',
   'share.trailStreak': '🔥 {n}-day Trail streak',
   'share.top10Streak': '🔥 {n}-day Top 10 streak',
-  'sm.copied': 'Link copied 📋',
   // i18n step 6: App.jsx's how-to sheets, toasts and shareCard line,
   // and hooks/useShare.js's share texts.
   'rv.100': 'Ballon d\'Or form',
@@ -615,7 +614,6 @@ export default {
   'tt.review': 'Question review',
   'tt.settings': 'Settings',
   'tt.stadiums': 'Stadiums',
-  'tt.stump': 'Stump a mate',
   'tt.top10': 'Top 10',
   'tt.trail': 'Transfer Trail',
   'tt.wordle': 'Footle',

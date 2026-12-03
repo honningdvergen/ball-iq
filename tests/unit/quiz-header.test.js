@@ -274,3 +274,14 @@ describe('the question steps down on a small screen (3 Dec 2026)', () => {
     expect(qe).toContain('<h2 ref={qRef} className="qq-q">');
   });
 });
+
+describe('true or false on the phone (3 Dec 2026)', () => {
+  const qe = read('screens/QuizEngine.jsx'), css = read('screens/quizQuestion.css');
+  it('sentence case, an empty ringed well, and an answered tile advances on a tap', () => {
+    expect(qe).toContain('<span className="qq-ot">{t(val ? "quiz.trueWord" : "quiz.falseWord")}</span>');
+    expect(qe).toMatch(/className=\{`qq-o is-tf\$\{st\}`\} aria-disabled=\{isAnswered \|\| undefined\}/);
+    expect(qe).toMatch(/if \(!isAnswered\) \{ haptic\("select"\); handleMCQ\(val \? 1 : 0\); return; \}\s*if \(showNext\) doAdvance/);
+    expect(css).toMatch(/\.quiz-wrap\.qq \.qq-o\.is-tf\{font:700 16px\/1\.3 var\(--font\);\}/);
+    expect(css).toMatch(/\.qq-o\.is-tf:not\(\.is-ok\):not\(\.is-no\) \.qq-w\{background:transparent;box-shadow:inset 0 0 0 1\.5px var\(--bd2\);\}/);
+  });
+});
