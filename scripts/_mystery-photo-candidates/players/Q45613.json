@@ -1,0 +1,245 @@
+{
+ "id": "Q45613",
+ "name": "Paul Scholes",
+ "era": "everyone else",
+ "rank": 166,
+ "category": "Paul Scholes",
+ "categoriesOnRecord": [
+  "Paul Scholes"
+ ],
+ "p18": [
+  "P Scholes.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "file name: a joining word": 6,
+  "file name: its name is about a club or a place, not him": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "his whole name is not in its name or description": 3,
+  "also in another person's category": 3,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Paul Scholes"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "1999 FA Cup Final Solano free kick (cropped).jpg",
+   "another player's last name",
+   "solano"
+  ],
+  [
+   "1999 FA Cup Final Solano free kick.jpg",
+   "another player's last name",
+   "solano"
+  ],
+  [
+   "20100131 Arsenal vs Manchester United.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Colback Scholes.jpg",
+   "another player's last name",
+   "colback"
+  ],
+  [
+   "Manchester U - West Brom - Oct 2010 - free kick.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paul Scholes vs Man City.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "SAFC vs MUFC 3.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "SAFC vs MUFC 4.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "SAFC vs MUFC.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "University of Salford Fashion students design work presented in a catwalk show at Hotel Football, attended by Gary & Phil Neville, Ryan Giggs, Nicky Butt, Paul Scholes (Class of 92) during the Salford City FC 75th Anniversary Dinner.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "1999 FA Cup Final Scholes goal celeb (cropped).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"David Beckham in 1999\")"
+  ],
+  [
+   "1999 FA Cup Final Scholes goal celeb.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Alan Shearer\")"
+  ],
+  [
+   "ManUtdCosmosAugust52011.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Nicky Butt\")"
+  ],
+  [
+   "ScholesyCO92.jpg",
+   "its text names another player",
+   "\"phil neville\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Paul Scholes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Scholes.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Paul_Scholes.jpg/500px-Paul_Scholes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 639,
+    "original": false
+   },
+   "original": {
+    "w": 2028,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Paul_Scholes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Austin Osuide",
+   "date": "2006-12-09",
+   "object": "Paul Scholes",
+   "desc": "Paul Scholes playing for Manchester United F.C.",
+   "cats": [
+    "Manchester United v Manchester City, 9 December 2006",
+    "Paul Scholes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paul Scholes"
+    ]
+   ],
+   "photoKey": "paulscholes",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paul Scholes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "2028 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Paul Scholes 2008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Scholes_2008.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Paul_Scholes_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 419,
+    "h": 681,
+    "original": true
+   },
+   "original": {
+    "w": 419,
+    "h": 681,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Paul_Scholes_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2008",
+   "object": "Paul Scholes 2008",
+   "desc": "The English footballer Paul Scholes.",
+   "cats": [
+    "Paul Scholes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paul Scholes"
+    ]
+   ],
+   "photoKey": "paulscholes2008",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paul Scholes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "419 x 681: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Paul Scholes 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Scholes_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Paul_Scholes_2017.jpg/500px-Paul_Scholes_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1881,
+    "h": 2822,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Paul_Scholes_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Biser Todorov",
+   "date": "2017-06-14 19:40:06",
+   "object": "Paul Scholes 2017",
+   "desc": "Paul Scholes (born 16 November 1974) is an English retired footballer who played his entire professional career for Manchester United. He is currently co-owner of Salford City and a television pundit for BT Sport. He is the most decorated English footballer of all time, and one of the most successful footballers in history, having won a total of 25 trophies, featuring 11 Premier League titles and two Champions League titles",
+   "cats": [
+    "Paul Scholes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paul Scholes"
+    ]
+   ],
+   "photoKey": "paulscholes2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paul Scholes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1881 x 2822: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:36:52.639Z"
+}

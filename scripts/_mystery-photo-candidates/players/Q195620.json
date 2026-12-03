@@ -1,0 +1,168 @@
+{
+ "id": "Q195620",
+ "name": "Yuya Osako",
+ "era": "playing now",
+ "rank": 271,
+ "category": "Yuya Osako",
+ "categoriesOnRecord": [
+  "Yuya Osako"
+ ],
+ "p18": [
+  "Yuya Osako 20140804.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "his whole name is not in its name or description": 15,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yuya Osako"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yuya Osako.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuya_Osako.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Yuya_Osako.jpg/500px-Yuya_Osako.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 656,
+    "original": false
+   },
+   "original": {
+    "w": 716,
+    "h": 940,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Yuya_Osako.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-29 15:11:10",
+   "object": "Yuya Osako",
+   "desc": "Япония проиграла Польше, но вышла в плей-офф",
+   "cats": [
+    "2018 FIFA World Cup Match 47, Japan v Poland",
+    "Yuya Osako"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yuya Osako"
+    ]
+   ],
+   "photoKey": "yuyaosako",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yuya Osako\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "716 x 940: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "YuyaOsako.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:YuyaOsako.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/YuyaOsako.jpg/500px-YuyaOsako.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 987,
+    "original": false
+   },
+   "original": {
+    "w": 1171,
+    "h": 2311,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/YuyaOsako.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-05-11 16:09:10",
+   "object": "YuyaOsako",
+   "desc": "Der Fussballprofi Yūya Ōsako im Trikot vom SV Werder Bremen beim Auswärtsspiel gegen die TSG 1899 Hoffenheim am 11.05.2019.",
+   "cats": [
+    "Yuya Osako"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yuya Osako"
+    ]
+   ],
+   "photoKey": "yuyaosako",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yuya Osako\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1171 x 2311: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Yuya Osako 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuya_Osako_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Yuya_Osako_2018.jpg/500px-Yuya_Osako_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 935,
+    "original": false
+   },
+   "original": {
+    "w": 552,
+    "h": 1032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Yuya_Osako_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-07-02 03:27:53",
+   "object": "Yuya Osako 2018",
+   "desc": "Потрясающий камбэк сборной Бельгии в матче с Японией",
+   "cats": [
+    "2018 FIFA World Cup Match 54, Belgium v Japan",
+    "Yuya Osako"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yuya Osako"
+    ]
+   ],
+   "photoKey": "yuyaosako2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yuya Osako\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "552 x 1032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:37:08.755Z"
+}

@@ -1,0 +1,333 @@
+{
+ "id": "Q483027",
+ "name": "Paolo Maldini",
+ "era": "stopped in 2015 or later",
+ "rank": 103,
+ "category": "Paolo Maldini",
+ "categoriesOnRecord": [
+  "Paolo Maldini"
+ ],
+ "p18": [
+  "Paolo Maldini press conference in Tehran (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: a joining word": 2,
+  "not a picture": 1,
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 14,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Paolo Maldini"
+   ],
+   "files": 34,
+   "skipped": [
+    [
+     "Paolo Maldini shirts",
+     "shirts or signatures (\"shirts\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 34,
+ "someoneElse": [
+  [
+   "Mehdi Mahdavikia 13920907194529305.jpg",
+   "another player's whole name",
+   "mehdi mahdavikia"
+  ],
+  [
+   "Mehdi Mahdavikia 1392090719454199.jpg",
+   "another player's whole name",
+   "mehdi mahdavikia"
+  ],
+  [
+   "Roberto Mancini e Paolo Maldini Barletta, 1998.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Sede Milan con Maldini.jpg",
+   "a joining word",
+   "con"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "PaoloMaldini 2008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PaoloMaldini_2008.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/PaoloMaldini_2008.jpg/500px-PaoloMaldini_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 456,
+    "original": false
+   },
+   "original": {
+    "w": 899,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/PaoloMaldini_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Рыбакова Елена",
+   "date": "1.08.2008",
+   "object": "PaoloMaldini 2008",
+   "desc": "Paolo Maldini",
+   "cats": [
+    "Paolo Maldini",
+    "People with Adidas clothing",
+    "White male clothing"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paolo Maldini"
+    ]
+   ],
+   "photoKey": "paolomaldini2008",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paolo Maldini\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "899 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Maldini2008.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Maldini2008.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Maldini2008.JPG/500px-Maldini2008.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 619,
+    "original": false
+   },
+   "original": {
+    "w": 696,
+    "h": 861,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Maldini2008.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 1.0",
+   "author": "Yelena Rybakova",
+   "date": "1 August 2008",
+   "object": "Maldini2008",
+   "desc": "Paolo Maldini at press conference of the 2008 Russian Railways Cup",
+   "cats": [
+    "Paolo Maldini",
+    "People with Adidas clothing",
+    "White male clothing"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paolo Maldini"
+    ]
+   ],
+   "photoKey": "maldini2008",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paolo Maldini\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "696 x 861: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Paolo Maldini 2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paolo_Maldini_2009.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Paolo_Maldini_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 454,
+    "h": 566,
+    "original": true
+   },
+   "original": {
+    "w": 454,
+    "h": 566,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Paolo_Maldini_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2009",
+   "object": "Paolo Maldini 2009",
+   "desc": "The Italian footballer Paolo Maldini.",
+   "cats": [
+    "Paolo Maldini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paolo Maldini"
+    ]
+   ],
+   "photoKey": "paolomaldini2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paolo Maldini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "454 x 566: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Paolo Maldini.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paolo_Maldini.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Paolo_Maldini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 440,
+    "h": 453,
+    "original": true
+   },
+   "original": {
+    "w": 440,
+    "h": 453,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Paolo_Maldini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Trista B",
+   "date": "2005-07-27 20:03",
+   "object": "Paolo Maldini",
+   "desc": "Paolo Maldini",
+   "cats": [
+    "Paolo Maldini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paolo Maldini"
+    ]
+   ],
+   "photoKey": "paolomaldini",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paolo Maldini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2005, after he was 15",
+    "440 x 453: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Football against poverty 2014 - Paolo Maldini.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Football_against_poverty_2014_-_Paolo_Maldini.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Football_against_poverty_2014_-_Paolo_Maldini.jpg/500px-Football_against_poverty_2014_-_Paolo_Maldini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1487,
+    "h": 2230,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Football_against_poverty_2014_-_Paolo_Maldini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ludovic Péron",
+   "date": "2014-03-04 21:29:32",
+   "object": "Football against poverty 2014 - Paolo Maldini",
+   "desc": "Football against poverty 2014 - Paolo Maldini",
+   "cats": [
+    "Football against poverty 2014",
+    "Paolo Maldini",
+    "People with Adidas association football jerseys",
+    "Sportspeople from Italy in 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paolo Maldini"
+    ]
+   ],
+   "photoKey": "footballagainstpoverty2014paolomaldini",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paolo Maldini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1487 x 2230: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Paolo Maldini AC Milan Technical director 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paolo_Maldini_AC_Milan_Technical_director_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Paolo_Maldini_AC_Milan_Technical_director_2018.jpg/500px-Paolo_Maldini_AC_Milan_Technical_director_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 514,
+    "original": false
+   },
+   "original": {
+    "w": 906,
+    "h": 932,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Paolo_Maldini_AC_Milan_Technical_director_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "GOAL TV",
+   "date": "2018-07-13",
+   "object": "Paolo Maldini AC Milan Technical director 2018",
+   "desc": "Frame from the GOAL TV Interview with AC Milan Technical director Paolo Maldini in July 2018",
+   "cats": [
+    "Paolo Maldini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paolo Maldini"
+    ]
+   ],
+   "photoKey": "paolomaldiniacmilantechnicaldirector2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paolo Maldini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "906 x 932: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T17:36:48.718Z"
+}

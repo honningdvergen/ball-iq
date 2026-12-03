@@ -1,0 +1,706 @@
+{
+ "id": "Q203002",
+ "name": "Igor Akinfeev",
+ "era": "playing now",
+ "rank": 252,
+ "category": "Igor Akinfeev",
+ "categoriesOnRecord": [
+  "Igor Akinfeev"
+ ],
+ "p18": [
+  "Igor Akinfeev Russia.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "file name: a joining word": 14,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "not a picture": 1,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 14,
+  "its text names another player": 3,
+  "his whole name is not in its name or description": 8,
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Igor Akinfeev"
+   ],
+   "files": 58,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 58,
+ "someoneElse": [
+  [
+   "2017 RUS v BEL exhibition - Aleksandr Yerokhin, Igor Akinfeev, Aleksandr Bukharov.jpg",
+   "another player's whole name",
+   "aleksandr yerokhin"
+  ],
+  [
+   "2018 Russia vs. Brazil - Photo 24.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (057).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (123).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (124).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (125).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (126).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (127).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (128).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (129).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (130).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (131).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (132).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (179).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "EM-Qualifikationsspiel Österreich-Russland 2014-11-15 050 Igor Akinfeev Marc Janko.jpg",
+   "another player's whole name",
+   "marc janko"
+  ],
+  [
+   "Igor Akinfeev with children June 2025.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "EM-Qualifikationsspiel Österreich-Russland 2014-11-15 020 Igor Akinfeev.jpg",
+   "its text names another player",
+   "\"ernst happel\""
+  ],
+  [
+   "EM-Qualifikationsspiel Österreich-Russland 2014-11-15 068 Igor Akinfeev.jpg",
+   "its text names another player",
+   "\"ernst happel\""
+  ],
+  [
+   "ESP-RUS (3).jpg",
+   "its text names another player",
+   "\"sergio ramos\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Igor Akinfeev 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Igor_Akinfeev_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Igor_Akinfeev_2018.jpg/500px-Igor_Akinfeev_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 810,
+    "original": false
+   },
+   "original": {
+    "w": 701,
+    "h": 1135,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Igor_Akinfeev_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-04-02 17:45:18",
+   "object": "Igor Akinfeev 2018",
+   "desc": "Эксперт Гудьонсен и разочарование Калачева - лучшие кадры матча «Ростов» - ЦСКА",
+   "cats": [
+    "Igor Akinfeev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Akinfeev"
+    ]
+   ],
+   "photoKey": "igorakinfeev2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Akinfeev\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "701 x 1135: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Igor Akinfeev 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Igor_Akinfeev_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Igor_Akinfeev_2020.jpg/500px-Igor_Akinfeev_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Igor_Akinfeev_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Артем Гусев",
+   "date": "2020-12-17 02:20:01",
+   "object": "Igor Akinfeev 2020",
+   "desc": "Приз Байрамяна и сосредоточенный Акинфеев. ЦСКА победил «Ростов» на выезде благодаря хет-трику Чалова",
+   "cats": [
+    "Igor Akinfeev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Akinfeev"
+    ]
+   ],
+   "photoKey": "igorakinfeev2020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Akinfeev\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "700 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Akinfeev Perm.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Akinfeev_Perm.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Akinfeev_Perm.JPG/500px-Akinfeev_Perm.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 774,
+    "original": false
+   },
+   "original": {
+    "w": 658,
+    "h": 1018,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Akinfeev_Perm.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "5 April 2009",
+   "object": "Akinfeev Perm",
+   "desc": "Igor Akinfeev in action for PFC CSKA Moscow",
+   "cats": [
+    "Association football jerseys of Reebok",
+    "Igor Akinfeev",
+    "Sportspeople from Russia in 2009"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Akinfeev"
+    ]
+   ],
+   "photoKey": "akinfeevperm",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Akinfeev\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "658 x 1018: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Akinfeev Euro 2008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Akinfeev_Euro_2008.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Akinfeev_Euro_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 471,
+    "h": 651,
+    "original": true
+   },
+   "original": {
+    "w": 471,
+    "h": 651,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Akinfeev_Euro_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Акутагава",
+   "date": "2008-06-11",
+   "object": "Akinfeev Euro 2008",
+   "desc": "Igor Akinfeev at Euro 2008",
+   "cats": [
+    "2008 UEFA European Championship",
+    "Igor Akinfeev",
+    "Sportspeople from Russia in 2008"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Akinfeev"
+    ]
+   ],
+   "photoKey": "akinfeeveuro2008",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Akinfeev\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "471 x 651: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Akinfeev2009.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Akinfeev2009.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Akinfeev2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 407,
+    "h": 481,
+    "original": true
+   },
+   "original": {
+    "w": 407,
+    "h": 481,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Akinfeev2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "5 April 2009",
+   "object": "Akinfeev2009",
+   "desc": "Igor Akinfeev in action for PFC CSKA Moscow",
+   "cats": [
+    "Igor Akinfeev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Akinfeev"
+    ]
+   ],
+   "photoKey": "akinfeev2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Akinfeev\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "407 x 481: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Rus-Por2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rus-Por2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Rus-Por2012.jpg/500px-Rus-Por2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 708,
+    "original": false
+   },
+   "original": {
+    "w": 508,
+    "h": 719,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Rus-Por2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2014-11-02 10:02:57",
+   "object": "Rus-Por2012",
+   "desc": "Igor Akinfeev",
+   "cats": [
+    "Igor Akinfeev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Akinfeev"
+    ]
+   ],
+   "photoKey": "ruspor2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Akinfeev\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "508 x 719: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Dinamo-cska (13).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-cska_(13).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Dinamo-cska_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 456,
+    "h": 755,
+    "original": true
+   },
+   "original": {
+    "w": 456,
+    "h": 755,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Dinamo-cska_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2014-11-15 16:55:29",
+   "object": "Dinamo-cska (13)",
+   "desc": "Igor Akinfeev",
+   "cats": [
+    "Igor Akinfeev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Akinfeev"
+    ]
+   ],
+   "photoKey": "dinamocska13",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Akinfeev\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "456 x 755: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Dinamo-cska (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-cska_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Dinamo-cska_%283%29.jpg/500px-Dinamo-cska_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 499,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Dinamo-cska_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2014-11-15 16:52:33",
+   "object": "Dinamo-cska (3)",
+   "desc": "Igor Akinfeev",
+   "cats": [
+    "Igor Akinfeev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Akinfeev"
+    ]
+   ],
+   "photoKey": "dinamocska3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Akinfeev\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "534 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Din-CSka2015 (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Din-CSka2015_(9).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Din-CSka2015_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 400,
+    "h": 572,
+    "original": true
+   },
+   "original": {
+    "w": 400,
+    "h": 572,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Din-CSka2015_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2015-10-08 22:14:43",
+   "object": "Din-CSka2015 (9)",
+   "desc": "Igor Akinfeev",
+   "cats": [
+    "Igor Akinfeev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Akinfeev"
+    ]
+   ],
+   "photoKey": "dincska20159",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Akinfeev\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "400 x 572: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Igor Akinfeev October 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Igor_Akinfeev_October_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Igor_Akinfeev_October_2015.jpg/500px-Igor_Akinfeev_October_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 418,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 446,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Igor_Akinfeev_October_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2015-10-08 22:14:55",
+   "object": "Igor Akinfeev October 2015",
+   "desc": "Igor Akinfeev",
+   "cats": [
+    "Igor Akinfeev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Akinfeev"
+    ]
+   ],
+   "photoKey": "igorakinfeevoctober2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Akinfeev\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "534 x 446: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Igor Akinfeev Russian Super Cup 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Igor_Akinfeev_Russian_Super_Cup_2013.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Igor_Akinfeev_Russian_Super_Cup_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 437,
+    "h": 532,
+    "original": true
+   },
+   "original": {
+    "w": 437,
+    "h": 532,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Igor_Akinfeev_Russian_Super_Cup_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Карбинов Анатолий",
+   "date": "2013-08-27 18:27:20",
+   "object": "Igor Akinfeev Russian Super Cup 2013",
+   "desc": "Igor Akinfeev (CSKA Moscow) during 2013 Russian Super Cup",
+   "cats": [
+    "Igor Akinfeev",
+    "Russian Super Cup 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Akinfeev"
+    ]
+   ],
+   "photoKey": "igorakinfeevrussiansupercup2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Akinfeev\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "437 x 532: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Igor Akinfeev.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Igor_Akinfeev.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Igor_Akinfeev.jpg/500px-Igor_Akinfeev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 471,
+    "original": false
+   },
+   "original": {
+    "w": 565,
+    "h": 532,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Igor_Akinfeev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Новикова Юлия",
+   "date": "2009-07-26",
+   "object": "Igor Akinfeev",
+   "desc": "Igor Akinfeev",
+   "cats": [
+    "Igor Akinfeev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Akinfeev"
+    ]
+   ],
+   "photoKey": "igorakinfeev",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Akinfeev\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "565 x 532: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Igor Akinfeev 6622.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Igor_Akinfeev_6622.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Igor_Akinfeev_6622.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 467,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 467,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Igor_Akinfeev_6622.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2011-05-11",
+   "object": "Igor Akinfeev 6622",
+   "desc": "Igor Akinfeev",
+   "cats": [
+    "Igor Akinfeev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Akinfeev"
+    ]
+   ],
+   "photoKey": "igorakinfeev6622",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Akinfeev\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "467 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 13,
+ "at": "2026-12-03T17:37:04.943Z"
+}
