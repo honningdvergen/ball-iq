@@ -1,0 +1,384 @@
+{
+ "id": "Q24451748",
+ "name": "Reinildo Mandava",
+ "era": "playing now",
+ "rank": 4357,
+ "category": "Reinildo Mandava",
+ "categoriesOnRecord": [
+  "Reinildo Mandava"
+ ],
+ "p18": [
+  "Reinildo Mandava (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's last name": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Reinildo Mandava"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "someoneElse": [
+  [
+   "Brentford and Sunderland Players waiting 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brentford and Sunderland Players waiting 05092026 (3).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Igor Thiago, Reinildo Mandava and Robin Roefs 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (34).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Reinildo Mandava and Jannik Schuster 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Reinildo Mandava, Vitaly Janelt and Robin Roefs 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Reinildo Mandava 2022.jpeg",
+   "description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Reinildo Mandava (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Reinildo_Mandava_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Reinildo_Mandava_%28cropped%29.jpg/500px-Reinildo_Mandava_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 740,
+    "original": false
+   },
+   "original": {
+    "w": 1158,
+    "h": 1714,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Reinildo_Mandava_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-09-30 17:43:40",
+   "object": "Reinildo Mandava (cropped)",
+   "desc": "cropped from FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021) 87.jpg",
+   "cats": [
+    "Reinildo Mandava"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Reinildo Mandava"
+    ]
+   ],
+   "photoKey": "reinildomandava",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1158 x 1714: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Reinildo Mandava 05092026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Reinildo_Mandava_05092026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Reinildo_Mandava_05092026_%282%29.jpg/500px-Reinildo_Mandava_05092026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 516,
+    "original": false
+   },
+   "original": {
+    "w": 1694,
+    "h": 1748,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Reinildo_Mandava_05092026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 17:55:25",
+   "object": "Reinildo Mandava 05092026 (2)",
+   "desc": "Reinildo Mandava after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Reinildo Mandava"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Reinildo Mandava"
+    ]
+   ],
+   "photoKey": "reinildomandava050920262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Reinildo Mandava\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1694 x 1748: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Reinildo Mandava.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Reinildo_Mandava.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Reinildo_Mandava.jpg/500px-Reinildo_Mandava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 687,
+    "original": false
+   },
+   "original": {
+    "w": 683,
+    "h": 939,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Reinildo_Mandava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Timmy96",
+   "date": "2026-09-05 16:32:32",
+   "object": "Reinildo Mandava",
+   "desc": "Brentford and Sunderland players looks on during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Reinildo Mandava"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Reinildo Mandava"
+    ]
+   ],
+   "photoKey": "reinildomandava",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Reinildo Mandava\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "683 x 939: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Reinildo Mandava 05092026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Reinildo_Mandava_05092026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Reinildo_Mandava_05092026_%281%29.jpg/500px-Reinildo_Mandava_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Reinildo_Mandava_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 16:58:59",
+   "object": "Reinildo Mandava 05092026 (1)",
+   "desc": "Reinildo Mandava during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Reinildo Mandava"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Reinildo Mandava"
+    ]
+   ],
+   "photoKey": "reinildomandava050920261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Reinildo Mandava\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Reinildo Mandava 05092026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Reinildo_Mandava_05092026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Reinildo_Mandava_05092026_%283%29.jpg/500px-Reinildo_Mandava_05092026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Reinildo_Mandava_05092026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 17:55:29",
+   "object": "Reinildo Mandava 05092026 (3)",
+   "desc": "Reinildo Mandava after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Reinildo Mandava"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Reinildo Mandava"
+    ]
+   ],
+   "photoKey": "reinildomandava050920263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Reinildo Mandava\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Reinildo Mandava 05092026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Reinildo_Mandava_05092026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Reinildo_Mandava_05092026_%284%29.jpg/500px-Reinildo_Mandava_05092026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Reinildo_Mandava_05092026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 17:55:34",
+   "object": "Reinildo Mandava 05092026 (4)",
+   "desc": "Reinildo Mandava after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Reinildo Mandava"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Reinildo Mandava"
+    ]
+   ],
+   "photoKey": "reinildomandava050920264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Reinildo Mandava\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Reinildo Mandava 05092026 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Reinildo_Mandava_05092026_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Reinildo_Mandava_05092026_%285%29.jpg/500px-Reinildo_Mandava_05092026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Reinildo_Mandava_05092026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 17:56:14",
+   "object": "Reinildo Mandava 05092026 (5)",
+   "desc": "Reinildo Mandava after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Reinildo Mandava"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Reinildo Mandava"
+    ]
+   ],
+   "photoKey": "reinildomandava050920265",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Reinildo Mandava\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T23:46:00.646Z"
+}

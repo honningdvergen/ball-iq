@@ -1,0 +1,106 @@
+{
+ "id": "Q319890",
+ "name": "Pablo Piatti",
+ "era": "playing now",
+ "rank": 4396,
+ "category": "Pablo Piatti",
+ "categoriesOnRecord": [
+  "Pablo Piatti"
+ ],
+ "p18": [
+  "Pablo Piatti 2015.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "description: another player's last name": 3,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pablo Piatti"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "LA Galaxy vs Toronto FC 20200215-P2150091 (49542439693).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Pablo Piatti 2015 (cropped).jpg",
+   "description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Pablo Piatti 2015.jpg",
+   "description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Pablo Piatti VCF.JPG",
+   "description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pablo Piatti 2020.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Pablo_Piatti_2020.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Pablo_Piatti_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 454,
+    "h": 650,
+    "original": true
+   },
+   "original": {
+    "w": 454,
+    "h": 650,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Pablo_Piatti_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Guy de Borg",
+   "date": "2020-02-15",
+   "object": "Pablo Piatti 2020",
+   "desc": "Pablo Piatti",
+   "cats": [
+    "LA Galaxy vs Toronto FC, 25 February 2020",
+    "Pablo Piatti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pablo Piatti"
+    ]
+   ],
+   "photoKey": "pablopiatti2020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pablo Piatti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "454 x 650: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:46:14.626Z"
+}

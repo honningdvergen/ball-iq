@@ -1,0 +1,68 @@
+{
+ "id": "Q57704058",
+ "name": "Benoît Badiashile",
+ "era": "playing now",
+ "rank": 4329,
+ "category": "Benoît Badiashile",
+ "categoriesOnRecord": [
+  "Benoît Badiashile"
+ ],
+ "p18": [
+  "Benoît Badiashile FIFA Club World Cup final extraction 2.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Benoît Badiashile"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "F20250713AH-3815 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "F20250713AH-3842 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1173 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1176 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1186 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1236 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:45:04.618Z"
+}

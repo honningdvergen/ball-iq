@@ -1,0 +1,180 @@
+{
+ "id": "Q10856523",
+ "name": "Antonio Sanabria",
+ "era": "playing now",
+ "rank": 4286,
+ "category": "Toni Sanabria",
+ "categoriesOnRecord": [
+  "Toni Sanabria"
+ ],
+ "p18": [
+  "Antonio Sanabria France v Paraguay 4 July 2026-021.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "description: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Toni Sanabria"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Toni Sanabria.jpg",
+   "another player's last name",
+   "toni"
+  ]
+ ],
+ "doubts": [
+  [
+   "Antonio Sanabria, 2023 (cropped).jpg",
+   "description: another player's last name",
+   "lens"
+  ],
+  [
+   "Antonio Sanabria, 2023.jpg",
+   "description: another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Antonio Sanabria France v Paraguay 4 July 2026-021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Sanabria_France_v_Paraguay_4_July_2026-021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Antonio_Sanabria_France_v_Paraguay_4_July_2026-021.jpg/500px-Antonio_Sanabria_France_v_Paraguay_4_July_2026-021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Antonio_Sanabria_France_v_Paraguay_4_July_2026-021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 16:15:55",
+   "object": "Antonio Sanabria France v Paraguay 4 July 2026-021",
+   "desc": "Antonio Sanabria during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "antoniosanabriafrancevparaguay4july2026021",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Antonio Sanabria, 2025 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Sanabria,_2025_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Antonio_Sanabria%2C_2025_%28cropped%29.jpg/500px-Antonio_Sanabria%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 664,
+    "original": false
+   },
+   "original": {
+    "w": 769,
+    "h": 1021,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Antonio_Sanabria%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Antonio0403",
+   "date": "2025-05-11 16:29:22",
+   "object": "Antonio Sanabria, 2025 (cropped)",
+   "desc": "Tonny Sanabria",
+   "cats": [
+    "Toni Sanabria"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Toni Sanabria"
+    ]
+   ],
+   "photoKey": "antoniosanabria2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Toni Sanabria\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "769 x 1021: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Antonio Sanabria, 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Sanabria,_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Antonio_Sanabria%2C_2025.jpg/500px-Antonio_Sanabria%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Antonio_Sanabria%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Antonio0403",
+   "date": "2025-05-11 16:29:22",
+   "object": "Antonio Sanabria, 2025",
+   "desc": "Tonny Sanabria",
+   "cats": [
+    "Toni Sanabria"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Toni Sanabria"
+    ]
+   ],
+   "photoKey": "antoniosanabria2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Toni Sanabria\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3000 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:44:04.611Z"
+}

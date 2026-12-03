@@ -1,0 +1,50 @@
+{
+ "id": "Q56249797",
+ "name": "András Schäfer",
+ "era": "playing now",
+ "rank": 4326,
+ "category": "András Schäfer",
+ "categoriesOnRecord": [
+  "András Schäfer"
+ ],
+ "p18": [
+  "Schäfer 2022.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 3,
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "András Schäfer"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Adam Szalai leads Hungary to victory in Germany (September 2022).jpg",
+   "another player's whole name",
+   "adam szalai"
+  ],
+  [
+   "Kökçü and Schäfer in the international match (March 2024).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:44:56.551Z"
+}

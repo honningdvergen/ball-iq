@@ -1,0 +1,279 @@
+{
+ "id": "Q26719541",
+ "name": "Ferdi Kadıoğlu",
+ "era": "playing now",
+ "rank": 4289,
+ "category": "Ferdi Kadıoğlu",
+ "categoriesOnRecord": [
+  "Ferdi Kadıoğlu"
+ ],
+ "p18": [
+  "Ferdi Kadıoğlu 2024.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 2,
+  "under 400 px, or very wide": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ferdi Kadıoğlu"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Ferdi Kadioglu - beIN-Sports-Reklam (2021).png",
+   "another player's last name",
+   "bein"
+  ],
+  [
+   "Miguel Crespo celebrates his goal with teammates (13th Matchday of the 2021-22 Süper Lig).png",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Miha Zajc derbide gol sevincisi (2021-22 Süper Lig) - Resim1.png",
+   "another player's whole name",
+   "miha zajc"
+  ],
+  [
+   "Miha Zajc derbide gol sevincisi (2021-22 Süper Lig) - Resim3.png",
+   "another player's whole name",
+   "miha zajc"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ferdi Kadıoğlu 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferdi_Kad%C4%B1o%C4%9Flu_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Ferdi_Kad%C4%B1o%C4%9Flu_2024.jpg/500px-Ferdi_Kad%C4%B1o%C4%9Flu_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 510,
+    "original": false
+   },
+   "original": {
+    "w": 1298,
+    "h": 1324,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Ferdi_Kad%C4%B1o%C4%9Flu_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "This photo is available from Serkan Yakın and https://www.sekoloji.com/detay/ . This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unp",
+   "date": "2024-02-15 20:35:48",
+   "object": "Ferdi Kadıoğlu 2024",
+   "desc": "Türk futbolcu Ferdi Kadıoğlu",
+   "cats": [
+    "Ferdi Kadıoğlu"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ferdi Kadıoğlu"
+    ]
+   ],
+   "photoKey": "ferdikadioglu2024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1298 x 1324: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ferdi Kadıoğlu 24012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferdi_Kad%C4%B1o%C4%9Flu_24012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ferdi_Kad%C4%B1o%C4%9Flu_24012026_%281%29.jpg/500px-Ferdi_Kad%C4%B1o%C4%9Flu_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 468,
+    "original": false
+   },
+   "original": {
+    "w": 2892,
+    "h": 2705,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Ferdi_Kad%C4%B1o%C4%9Flu_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 13:33:23",
+   "object": "Ferdi Kadıoğlu 24012026 (1)",
+   "desc": "Ferdi Kadıoğlu arriving at Craven Cottage prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Ferdi Kadıoğlu",
+    "Fulham vs Brighton & Hove Albion, 24 January 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ferdi Kadıoğlu"
+    ]
+   ],
+   "photoKey": "ferdikadioglu240120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ferdi Kadıoğlu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2892 x 2705: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ferdi Kadioglu (2021-22 Süper Lig) - Resim2 (cropped).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferdi_Kadioglu_(2021-22_S%C3%BCper_Lig)_-_Resim2_(cropped).png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Ferdi_Kadioglu_%282021-22_S%C3%BCper_Lig%29_-_Resim2_%28cropped%29.png/500px-Ferdi_Kadioglu_%282021-22_S%C3%BCper_Lig%29_-_Resim2_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 718,
+    "h": 1010,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Ferdi_Kadioglu_%282021-22_S%C3%BCper_Lig%29_-_Resim2_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "beIN SPORTS Türkiye",
+   "date": "2021-12-15",
+   "object": "Ferdi Kadioglu (2021-22 Süper Lig) - Resim2 (cropped)",
+   "desc": "Ferdi Erenay Kadıoğlu — 2021-22 Süper Lig Sezonu: „Spor Toto Süper Lig'de 2021 yılının son derbisi! #FBvBJK“ beIN-Sports-Reklamı, Aralik 2021.",
+   "cats": [
+    "2021–22 Fenerbahçe SK season",
+    "Ferdi Kadıoğlu",
+    "Warm-up shirts in association football"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ferdi Kadıoğlu"
+    ]
+   ],
+   "photoKey": "ferdikadioglu202122superligresim2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ferdi Kadıoğlu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "718 x 1010: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Ferdi Kadioglu (2021-22 Süper Lig) - Resim1 (cropped).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferdi_Kadioglu_(2021-22_S%C3%BCper_Lig)_-_Resim1_(cropped).png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ferdi_Kadioglu_%282021-22_S%C3%BCper_Lig%29_-_Resim1_%28cropped%29.png/500px-Ferdi_Kadioglu_%282021-22_S%C3%BCper_Lig%29_-_Resim1_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 724,
+    "original": false
+   },
+   "original": {
+    "w": 538,
+    "h": 779,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Ferdi_Kadioglu_%282021-22_S%C3%BCper_Lig%29_-_Resim1_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "beIN SPORTS Türkiye",
+   "date": "2021-12-15",
+   "object": "Ferdi Kadioglu (2021-22 Süper Lig) - Resim1 (cropped)",
+   "desc": "Ferdi Erenay Kadıoğlu — 2021-22 Süper Lig Sezonu: „Spor Toto Süper Lig'de 2021 yılının son derbisi! #FBvBJK“ beIN-Sports-Reklamı, Aralik 2021.",
+   "cats": [
+    "2021–22 Fenerbahçe SK season",
+    "Ferdi Kadıoğlu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ferdi Kadıoğlu"
+    ]
+   ],
+   "photoKey": "ferdikadioglu202122superligresim1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ferdi Kadıoğlu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "538 x 779: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Ferdi kadioglu-1512753634.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferdi_kadioglu-1512753634.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ferdi_kadioglu-1512753634.jpeg/500px-Ferdi_kadioglu-1512753634.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2048,
+    "h": 1536,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Ferdi_kadioglu-1512753634.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Joram Janssen",
+   "date": null,
+   "object": "Ferdi kadioglu-1512753634",
+   "desc": "Ferdi Kadioglu (in het midden)",
+   "cats": [
+    "Ferdi Kadıoğlu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ferdi Kadıoğlu"
+    ]
+   ],
+   "photoKey": "ferdikadioglu1512753634",
+   "photoNumber": "1512753634",
+   "passed": [
+    "in his own category \"Ferdi Kadıoğlu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "2048 x 1536: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T23:44:08.626Z"
+}

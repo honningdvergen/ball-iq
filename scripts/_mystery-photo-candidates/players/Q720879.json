@@ -1,0 +1,295 @@
+{
+ "id": "Q720879",
+ "name": "Ibrahima Traoré",
+ "era": "playing now",
+ "rank": 4548,
+ "category": "Ibrahima Traoré",
+ "categoriesOnRecord": [
+  "Ibrahima Traoré"
+ ],
+ "p18": [
+  "Traore2borussia (cropped).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ibrahima Traoré"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Traore2borussia (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Traore2borussia_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Traore2borussia_%28cropped%29.jpg/500px-Traore2borussia_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 688,
+    "original": false
+   },
+   "original": {
+    "w": 1709,
+    "h": 2351,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Traore2borussia_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Heynckesjupp",
+   "date": "2015-05-09 15:01:44",
+   "object": "Traore2borussia (cropped)",
+   "desc": "Ibrahima Traore",
+   "cats": [
+    "Ibrahima Traoré"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ibrahima Traoré"
+    ]
+   ],
+   "photoKey": "traore2borussia",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1709 x 2351: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Traore1 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Traore1_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Traore1_%28cropped%29.jpg/500px-Traore1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 580,
+    "original": false
+   },
+   "original": {
+    "w": 2044,
+    "h": 2371,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Traore1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Heynckesjupp",
+   "date": "2015-05-09 15:01:40",
+   "object": "Traore1 (cropped)",
+   "desc": "Ibrahima Traore",
+   "cats": [
+    "Ibrahima Traoré"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ibrahima Traoré"
+    ]
+   ],
+   "photoKey": "traore1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ibrahima Traoré\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2044 x 2371: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Traore1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Traore1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Traore1.jpg/500px-Traore1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 354,
+    "original": false
+   },
+   "original": {
+    "w": 3936,
+    "h": 2786,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Traore1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Heynckesjupp",
+   "date": "2015-05-09 15:01:40",
+   "object": "Traore1",
+   "desc": "Ibrahima Traore",
+   "cats": [
+    "Ibrahima Traoré"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ibrahima Traoré"
+    ]
+   ],
+   "photoKey": "traore1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ibrahima Traoré\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3936 x 2786: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Traore2borussia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Traore2borussia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Traore2borussia.jpg/500px-Traore2borussia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 354,
+    "original": false
+   },
+   "original": {
+    "w": 3936,
+    "h": 2787,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Traore2borussia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Heynckesjupp",
+   "date": "2015-05-09 15:01:44",
+   "object": "Traore2borussia",
+   "desc": "Ibrahima Traore",
+   "cats": [
+    "Ibrahima Traoré"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ibrahima Traoré"
+    ]
+   ],
+   "photoKey": "traore2borussia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ibrahima Traoré\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3936 x 2787: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Ibrahima traore.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibrahima_traore.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ibrahima_traore.jpg/500px-Ibrahima_traore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 811,
+    "original": false
+   },
+   "original": {
+    "w": 801,
+    "h": 1299,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Ibrahima_traore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "jeollo von http://www.vfb-exklusiv.de",
+   "date": null,
+   "object": "Ibrahima traore",
+   "desc": "Neuzugang 2011 beim VfB Stuttgart: Ibrahima Traore. Aufgenommen von http://www.vfb-exklusiv.de",
+   "cats": [
+    "Ibrahima Traoré",
+    "Players of VfB Stuttgart 2011/2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ibrahima Traoré"
+    ]
+   ],
+   "photoKey": "ibrahimatraore",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ibrahima Traoré\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "801 x 1299: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Ibrahima traore1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibrahima_traore1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Ibrahima_traore1.jpg/500px-Ibrahima_traore1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 661,
+    "original": false
+   },
+   "original": {
+    "w": 756,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Ibrahima_traore1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "jeollo von http://www.vfb-exklusiv.de",
+   "date": null,
+   "object": "Ibrahima traore1",
+   "desc": "Ibrahima Traore. Aufgenommen von http://www.vfb-exklusiv.de",
+   "cats": [
+    "Ibrahima Traoré",
+    "Players of VfB Stuttgart 2011/2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ibrahima Traoré"
+    ]
+   ],
+   "photoKey": "ibrahimatraore1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ibrahima Traoré\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "756 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T23:46:38.685Z"
+}

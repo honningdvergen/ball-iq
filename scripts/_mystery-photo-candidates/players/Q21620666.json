@@ -1,0 +1,192 @@
+{
+ "id": "Q21620666",
+ "name": "Tosin Adarabioyo",
+ "era": "playing now",
+ "rank": 4308,
+ "category": "Tosin Adarabioyo",
+ "categoriesOnRecord": [
+  "Tosin Adarabioyo"
+ ],
+ "p18": [
+  "Tosin Adarabioyo FIFA Club World Cup extraction.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 17,
+  "file name: its name is about a club or a place, not him": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tosin Adarabioyo"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Tosin Adarabioyo",
+    "Tosin Adarabioyo by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Tosin Adarabioyo",
+    "Tosin Adarabioyo by year",
+    "Tosin Adarabioyo in 2017"
+   ],
+   "files": 15,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Tosin Adarabioyo",
+    "Tosin Adarabioyo by year",
+    "Tosin Adarabioyo in 2023"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Tosin Adarabioyo",
+    "Tosin Adarabioyo by year",
+    "Tosin Adarabioyo in 2024"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Tosin Adarabioyo",
+    "Tosin Adarabioyo by year",
+    "Tosin Adarabioyo in 2025"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 38,
+ "someoneElse": [
+  [
+   "Fulham v West Ham 0423.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Fulham vs Burnley on 23 December 2023 (1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham vs Burnley on 23 December 2023 (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham vs Burnley on 23 December 2023 (3).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Basey, Leno and Tosin 02032024.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Lallana, Tosin, Hooper, Lukic 02032024.jpg",
+   "another player's last name",
+   "lallana"
+  ],
+  [
+   "West Ham United v Fulham April 2024.jpeg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "AH100487 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "AH100502 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea and Wolves teams line up 20 January 2025.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea FC with Donald Trump at the 2025 FIFA Club World Cup final.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "F20250713AH-3815 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "F20250713AH-3842 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1173 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1176 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1184 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1186 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1199 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1204 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1236 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Tosin Adarabioyo 02032024.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:44:34.645Z"
+}

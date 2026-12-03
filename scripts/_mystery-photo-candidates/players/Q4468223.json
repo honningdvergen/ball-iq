@@ -1,0 +1,123 @@
+{
+ "id": "Q4468223",
+ "name": "Wu Lei",
+ "era": "playing now",
+ "rank": 4244,
+ "category": "Wu Lei",
+ "categoriesOnRecord": [
+  "Wu Lei"
+ ],
+ "p18": [
+  "Wu Lei 20191101 (cropped).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Wu Lei"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Wu Lei 20191101 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wu_Lei_20191101_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Wu_Lei_20191101_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 415,
+    "h": 553,
+    "original": true
+   },
+   "original": {
+    "w": 415,
+    "h": 553,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Wu_Lei_20191101_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "El Loko Foto",
+   "date": "2019-01",
+   "object": "Wu Lei 20191101 (cropped)",
+   "desc": "Wu Lei (footballer) at the Asian Cup 2019",
+   "cats": [
+    "Philippines vs China, 11 January 2019",
+    "Wu Lei"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Wu Lei"
+    ]
+   ],
+   "photoKey": "wulei20191101",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "415 x 553: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Wu Lei 20191101.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wu_Lei_20191101.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Wu_Lei_20191101.jpg/500px-Wu_Lei_20191101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Wu_Lei_20191101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "El Loko Foto",
+   "date": "2019-01",
+   "object": "Wu Lei 20191101",
+   "desc": "Wu Lei (footballer) at the Asian Cup 2019",
+   "cats": [
+    "Philippines vs China, 11 January 2019",
+    "Wu Lei"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wu Lei"
+    ]
+   ],
+   "photoKey": "wulei20191101",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wu Lei\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:43:46.556Z"
+}

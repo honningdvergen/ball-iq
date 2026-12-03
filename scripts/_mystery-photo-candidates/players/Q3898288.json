@@ -1,0 +1,277 @@
+{
+ "id": "Q3898288",
+ "name": "Pavel Kadeřábek",
+ "era": "playing now",
+ "rank": 4570,
+ "category": "Pavel Kadeřábek",
+ "categoriesOnRecord": [
+  "Pavel Kadeřábek"
+ ],
+ "p18": [
+  "14-06-03-Česko-Rakousko-Olomouc-nr02-1.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pavel Kadeřábek"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Pavel Kadeřábek & Vladimir Jovović, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (2).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Pavel Kadeřábek & Vladimir Jovović, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (3).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Pavel Kadeřábek & Vladimir Jovović, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Weber, Kadeřábek (Europa League).jpg",
+   "another player's last name",
+   "weber"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "14-06-03-Česko-Rakousko-Olomouc-nr02-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:14-06-03-%C4%8Cesko-Rakousko-Olomouc-nr02-1.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/14-06-03-%C4%8Cesko-Rakousko-Olomouc-nr02-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 476,
+    "h": 664,
+    "original": true
+   },
+   "original": {
+    "w": 476,
+    "h": 664,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/14-06-03-%C4%8Cesko-Rakousko-Olomouc-nr02-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ralf Roletschek",
+   "date": "2014-06-03 19:27:38",
+   "object": "14-06-03-Česko-Rakousko-Olomouc-nr02-1",
+   "desc": "Mezinárodní fotbalový zápas Česko - Rakousko v Olomouce, Pavel Kadeřábek",
+   "cats": [
+    "Czech Republic - Austria, 2014-06-03",
+    "Pavel Kadeřábek",
+    "User:Ralf Roletschek/Foto vložka v Olomouci/porträts"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Pavel Kadeřábek"
+    ]
+   ],
+   "photoKey": "140603ceskorakouskoolomoucnr021",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "476 x 664: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "PavelKaderabek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PavelKaderabek.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/PavelKaderabek.jpg/500px-PavelKaderabek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 852,
+    "original": false
+   },
+   "original": {
+    "w": 1489,
+    "h": 2536,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/PavelKaderabek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-05-11 15:08:38",
+   "object": "PavelKaderabek",
+   "desc": "Der Fussballprofi Pavel Kadeřábek im Trikot der TSG 1899 Hoffenheim beim Heimspiel gegen den SV Werder Bremen am 11.05.2019.",
+   "cats": [
+    "Pavel Kadeřábek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pavel Kadeřábek"
+    ]
+   ],
+   "photoKey": "pavelkaderabek",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pavel Kadeřábek\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1489 x 2536: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Fotbalista Pavel Kadeřábek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fotbalista_Pavel_Kade%C5%99%C3%A1bek.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Fotbalista_Pavel_Kade%C5%99%C3%A1bek.jpg/500px-Fotbalista_Pavel_Kade%C5%99%C3%A1bek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 635,
+    "original": false
+   },
+   "original": {
+    "w": 663,
+    "h": 842,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Fotbalista_Pavel_Kade%C5%99%C3%A1bek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ralf Roletschek",
+   "date": "2014-06-03 19:30:02",
+   "object": "Fotbalista Pavel Kadeřábek",
+   "desc": "Mezinárodní fotbalový zápas Česko - Rakousko v Olomouce",
+   "cats": [
+    "Pavel Kadeřábek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pavel Kadeřábek"
+    ]
+   ],
+   "photoKey": "fotbalistapavelkaderabek",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pavel Kadeřábek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "663 x 842: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Pavel Kadeřábek, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pavel_Kade%C5%99%C3%A1bek,_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pavel_Kade%C5%99%C3%A1bek%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%282%29.jpg/500px-Pavel_Kade%C5%99%C3%A1bek%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1814,
+    "h": 1814,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Pavel_Kade%C5%99%C3%A1bek%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-06-10 20:58",
+   "object": "Pavel Kadeřábek, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (2)",
+   "desc": "Pavel Kadeřábek at EURO 2020 Qualifying Round Czech Republic-Montenegro (10/6/2019, Ander Stadium, Olomouc)",
+   "cats": [
+    "Czech Republic v Montenegro (10 June 2019)",
+    "Pavel Kadeřábek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pavel Kadeřábek"
+    ]
+   ],
+   "photoKey": "pavelkaderabekczechrpmontenegroeuro2020qr100620192",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pavel Kadeřábek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1814 x 1814: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Pavel Kadeřábek, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pavel_Kade%C5%99%C3%A1bek,_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Pavel_Kade%C5%99%C3%A1bek%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg/500px-Pavel_Kade%C5%99%C3%A1bek%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1623,
+    "h": 2164,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Pavel_Kade%C5%99%C3%A1bek%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-06-10 19:55",
+   "object": "Pavel Kadeřábek, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019",
+   "desc": "Pavel Kadeřábek at EURO 2020 Qualifying Round Czech Republic-Montenegro (10/6/2019, Ander Stadium, Olomouc)",
+   "cats": [
+    "Czech Republic v Montenegro (10 June 2019)",
+    "Pavel Kadeřábek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pavel Kadeřábek"
+    ]
+   ],
+   "photoKey": "pavelkaderabekczechrpmontenegroeuro2020qr10062019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pavel Kadeřábek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1623 x 2164: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T23:46:42.595Z"
+}

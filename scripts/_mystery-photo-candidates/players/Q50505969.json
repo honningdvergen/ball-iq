@@ -1,0 +1,188 @@
+{
+ "id": "Q50505969",
+ "name": "Liam Millar",
+ "era": "everyone else",
+ "rank": 4358,
+ "category": "Liam Millar",
+ "categoriesOnRecord": [
+  "Liam Millar"
+ ],
+ "p18": [
+  "Liam Millar Canada v Qatar 18 June 2026-008.jpg"
+ ],
+ "removed": {
+  "its text names another player": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Liam Millar"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "doubts": [
+  [
+   "Liam Millar.jpeg",
+   "its text names another player",
+   "\"tahith chong\""
+  ],
+  [
+   "MUFC v LFC U18s - 056.jpg",
+   "its text names another player",
+   "\"tahith chong\""
+  ],
+  [
+   "MUFC v LFC U18s - 096.jpg",
+   "its text names another player",
+   "\"tahith chong\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Liam Millar Canada v Qatar 18 June 2026-008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Liam_Millar_Canada_v_Qatar_18_June_2026-008.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Liam_Millar_Canada_v_Qatar_18_June_2026-008.jpg/500px-Liam_Millar_Canada_v_Qatar_18_June_2026-008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Liam_Millar_Canada_v_Qatar_18_June_2026-008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-18 17:19:36",
+   "object": "Liam Millar Canada v Qatar 18 June 2026-008",
+   "desc": "Liam Millar during Canada v Qatar on 18 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 27, Canada v Qatar",
+    "Liam Millar",
+    "WikiPortraits at 2026 FIFA World Cup (Canada v Qatar, 18 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Liam Millar"
+    ]
+   ],
+   "photoKey": "liammillarcanadavqatar18june2026008",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Liam Millar, MUFC v LFC U18s (38940630511).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Liam_Millar,_MUFC_v_LFC_U18s_(38940630511).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Liam_Millar%2C_MUFC_v_LFC_U18s_%2838940630511%29.jpg/500px-Liam_Millar%2C_MUFC_v_LFC_U18s_%2838940630511%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 760,
+    "original": false
+   },
+   "original": {
+    "w": 1122,
+    "h": 1706,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Liam_Millar%2C_MUFC_v_LFC_U18s_%2838940630511%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kane Brooker",
+   "date": "2017-12-09 17:23:01",
+   "object": "Liam Millar, MUFC v LFC U18s (38940630511)",
+   "desc": "Liam Millar (right) of Liverpool takes on Luca Ercolani (left) of Manchester United during the U18 Premier League match at The Cliff, Salford, England on Saturday 9 December 2017.",
+   "cats": [
+    "Aidan Barlow",
+    "Liam Millar",
+    "Luca Ercolani"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Liam Millar"
+    ]
+   ],
+   "photoKey": "liammillarmufcvlfcu18s38940630511",
+   "photoNumber": "38940630511",
+   "passed": [
+    "in his own category \"Liam Millar\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1122 x 1706: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "MUFC v LFC U18s - 006.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MUFC_v_LFC_U18s_-_006.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/MUFC_v_LFC_U18s_-_006.jpg/500px-MUFC_v_LFC_U18s_-_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/MUFC_v_LFC_U18s_-_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kane Brooker",
+   "date": "2017-12-09 17:23:01",
+   "object": "MUFC v LFC U18s - 006",
+   "desc": "Liam Millar (right) of Liverpool takes on Luca Ercolani (left) of Manchester United during the U18 Premier League match at The Cliff, Salford, England on Saturday 9 December 2017.",
+   "cats": [
+    "Aidan Barlow",
+    "Elijah Dixon-Bonner",
+    "Liam Millar",
+    "Luca Ercolani"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Liam Millar"
+    ]
+   ],
+   "photoKey": "mufcvlfcu18s006",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Liam Millar\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3000 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:46:04.576Z"
+}

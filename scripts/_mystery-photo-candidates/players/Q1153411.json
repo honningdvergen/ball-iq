@@ -1,0 +1,49 @@
+{
+ "id": "Q1153411",
+ "name": "Mateo Musacchio",
+ "era": "playing now",
+ "rank": 4611,
+ "category": "Mateo Musacchio",
+ "categoriesOnRecord": [
+  "Mateo Musacchio"
+ ],
+ "p18": [
+  "Musacchio Vila-real.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "art, by its text or categories": 1,
+  "his whole name is not in its name or description": 11,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mateo Musacchio"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "Benzema Villarreal.jpg",
+   "another player's last name",
+   "benzema"
+  ],
+  [
+   "Musacchio Vila-real.jpg",
+   "another player's last name",
+   "vila"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:47:02.688Z"
+}

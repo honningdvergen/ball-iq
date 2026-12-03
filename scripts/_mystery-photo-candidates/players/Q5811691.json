@@ -1,0 +1,62 @@
+{
+ "id": "Q5811691",
+ "name": "Mark Flekken",
+ "era": "playing now",
+ "rank": 4248,
+ "category": "Mark Flekken",
+ "categoriesOnRecord": [
+  "Mark Flekken"
+ ],
+ "p18": [
+  "Flekken, Mark Greuther Fürth 15-16 WP (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mark Flekken"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (06).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (07).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (09).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (16).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (21).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:43:50.542Z"
+}

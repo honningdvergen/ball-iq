@@ -1,0 +1,90 @@
+{
+ "id": "Q313786",
+ "name": "Fran Mérida",
+ "era": "playing now",
+ "rank": 4416,
+ "category": "Fran Mérida",
+ "categoriesOnRecord": [
+  "Fran Mérida"
+ ],
+ "p18": [
+  "Fran Mérida august 2020 (cropped).jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fran Mérida"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "doubts": [
+  [
+   "Fran Mérida august 2020 (cropped).jpg",
+   "description: another player's last name",
+   "carlos"
+  ],
+  [
+   "Fran Mérida august 2020.jpg",
+   "description: another player's last name",
+   "carlos"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Fran Mérida.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fran_M%C3%A9rida.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Fran_M%C3%A9rida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 407,
+    "h": 889,
+    "original": true
+   },
+   "original": {
+    "w": 407,
+    "h": 889,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Fran_M%C3%A9rida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Wonker",
+   "date": "2009-08-22",
+   "object": "Fran Mérida",
+   "desc": "Fran Mérida is a Spanish footballer.",
+   "cats": [
+    "Fran Mérida"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fran Mérida"
+    ]
+   ],
+   "photoKey": "franmerida",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fran Mérida\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "407 x 889: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:46:18.560Z"
+}

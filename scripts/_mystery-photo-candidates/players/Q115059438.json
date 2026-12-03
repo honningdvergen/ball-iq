@@ -1,0 +1,137 @@
+{
+ "id": "Q115059438",
+ "name": "Jorrel Hato",
+ "era": "playing now",
+ "rank": 4354,
+ "category": "Jorrel Hato",
+ "categoriesOnRecord": [
+  "Jorrel Hato"
+ ],
+ "p18": [
+  "Jorrel Hato (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jorrel Hato"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Qarabağ vs Ajax (24.10.2024) (4) (Jorrel Hato).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Qarabağ vs Ajax (24.10.2024) (4).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jorrel Hato.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jorrel_Hato.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Jorrel_Hato.jpg/500px-Jorrel_Hato.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 947,
+    "original": false
+   },
+   "original": {
+    "w": 1196,
+    "h": 2266,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Jorrel_Hato.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2024-01-14 14:40:42",
+   "object": "Jorrel Hato",
+   "desc": "Deventer, zondag 14 januari 2024, seizoen 2023 / 2024 , competitiewedstrijd tussen Go Ahead Eagles en Ajax, einduitslag 2-3 (1-2)",
+   "cats": [
+    "Go Ahead Eagles v Ajax, 14 January 2024",
+    "Jorrel Hato"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jorrel Hato"
+    ]
+   ],
+   "photoKey": "jorrelhato",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jorrel Hato\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1196 x 2266: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jorrel Hato Chelsea AC Milan warm up.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jorrel_Hato_Chelsea_AC_Milan_warm_up.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Jorrel_Hato_Chelsea_AC_Milan_warm_up.jpg/500px-Jorrel_Hato_Chelsea_AC_Milan_warm_up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 626,
+    "original": false
+   },
+   "original": {
+    "w": 866,
+    "h": 1085,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Jorrel_Hato_Chelsea_AC_Milan_warm_up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Oscar0123",
+   "date": "2025-08-10",
+   "object": "Jorrel Hato Chelsea AC Milan warm up",
+   "desc": "Dario Essugo warming up during Chelsea's friendly against AC Milan",
+   "cats": [
+    "Jorrel Hato"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jorrel Hato"
+    ]
+   ],
+   "photoKey": "jorrelhatochelseaacmilanwarmup",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jorrel Hato\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "866 x 1085: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:45:56.606Z"
+}

@@ -1,0 +1,122 @@
+{
+ "id": "Q4118260",
+ "name": "Yuri Berchiche",
+ "era": "playing now",
+ "rank": 4572,
+ "category": "Yuri Berchiche",
+ "categoriesOnRecord": [
+  "Yuri Berchiche"
+ ],
+ "p18": [
+  "Krasnodar-Real Sosiedad (10).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 25
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yuri Berchiche"
+   ],
+   "files": 28,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yuri Berchiche (PSG) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuri_Berchiche_(PSG)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Yuri_Berchiche_%28PSG%29_%28cropped%29.jpg/500px-Yuri_Berchiche_%28PSG%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 686,
+    "original": false
+   },
+   "original": {
+    "w": 604,
+    "h": 829,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Yuri_Berchiche_%28PSG%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2018-02-03 17:39:58",
+   "object": "Yuri Berchiche (PSG) (cropped)",
+   "desc": "Yuri Berchiche (PSG)",
+   "cats": [
+    "Yuri Berchiche"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yuri Berchiche"
+    ]
+   ],
+   "photoKey": "yuriberchichepsg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yuri Berchiche\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "604 x 829: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Yuri Berchiche (PSG).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuri_Berchiche_(PSG).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Yuri_Berchiche_%28PSG%29.jpg/500px-Yuri_Berchiche_%28PSG%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 686,
+    "original": false
+   },
+   "original": {
+    "w": 727,
+    "h": 998,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Yuri_Berchiche_%28PSG%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2018-02-03 17:39:58",
+   "object": "Yuri Berchiche (PSG)",
+   "desc": "Yuri Berchiche (PSG)",
+   "cats": [
+    "Yuri Berchiche"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yuri Berchiche"
+    ]
+   ],
+   "photoKey": "yuriberchichepsg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yuri Berchiche\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "727 x 998: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:46:46.750Z"
+}

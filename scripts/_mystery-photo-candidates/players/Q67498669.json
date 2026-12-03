@@ -1,0 +1,49 @@
+{
+ "id": "Q67498669",
+ "name": "Zion Suzuki",
+ "era": "playing now",
+ "rank": 4338,
+ "category": "Zion Suzuki",
+ "categoriesOnRecord": [
+  "Zion Suzuki"
+ ],
+ "p18": [
+  "ZION SUZUKI - JPN vs THA - Friendly Match - 2024.01.01.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Zion Suzuki"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Football items signed by famous players, at Soccer Shop Kamo in Harajuku (19343).jpg",
+   "another player's last name",
+   "kamo"
+  ],
+  [
+   "ZION SUZUKI - JPN vs THA - Friendly Match - 2024.01.01.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:45:22.595Z"
+}

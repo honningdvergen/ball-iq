@@ -1,0 +1,139 @@
+{
+ "id": "Q862539",
+ "name": "Tomáš Kalas",
+ "era": "playing now",
+ "rank": 4279,
+ "category": "Tomáš Kalas",
+ "categoriesOnRecord": [
+  "Tomáš Kalas"
+ ],
+ "p18": [
+  "Tomáš Kalas 20180601 AUSCZE 3910 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tomáš Kalas"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Tomáš Kalas",
+    "Tomáš Kalas in 2018"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "The Sessegnon brothers, Fulham (28810736397).jpg",
+   "another player's last name",
+   "sessegnon"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tomáš Kalas 20180601 AUSCZE 3910 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom%C3%A1%C5%A1_Kalas_20180601_AUSCZE_3910_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Tom%C3%A1%C5%A1_Kalas_20180601_AUSCZE_3910_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 413,
+    "h": 471,
+    "original": true
+   },
+   "original": {
+    "w": 413,
+    "h": 471,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Tom%C3%A1%C5%A1_Kalas_20180601_AUSCZE_3910_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2018-06-01 13:00:14",
+   "object": "Tomáš Kalas 20180601 AUSCZE 3910 (cropped)",
+   "desc": "1/6/18St. Poelten, Austria, sports, football, International friendly - Australia vs Czech Republic. Image shows the team of Czech Republic.",
+   "cats": [
+    "FIFA Friendly Match Czech Republic vs. Australia 2018-06-01",
+    "Tomáš Kalas in 2018"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tomáš Kalas",
+     "Tomáš Kalas in 2018"
+    ]
+   ],
+   "photoKey": "tomaskalas20180601auscze3910",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "413 x 471: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Tomáš Kalas'14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom%C3%A1%C5%A1_Kalas%2714.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Tom%C3%A1%C5%A1_Kalas%2714.JPG/500px-Tom%C3%A1%C5%A1_Kalas%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 786,
+    "original": false
+   },
+   "original": {
+    "w": 877,
+    "h": 1379,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Tom%C3%A1%C5%A1_Kalas%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-02-26 21:18:08",
+   "object": "Tomáš Kalas'14",
+   "desc": "Tomáš Kalas",
+   "cats": [
+    "Tomáš Kalas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tomáš Kalas"
+    ]
+   ],
+   "photoKey": "tomaskalas14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tomáš Kalas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "877 x 1379: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:44:00.601Z"
+}

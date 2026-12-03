@@ -1,0 +1,289 @@
+{
+ "id": "Q104784108",
+ "name": "Chadi Riad",
+ "era": "playing now",
+ "rank": 4359,
+ "category": "Chadi Riad",
+ "categoriesOnRecord": [
+  "Chadi Riad"
+ ],
+ "p18": [
+  "Chadi Riad France v Morocco 9 July 2026-079.jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 2,
+  "also in another person's category": 3,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Chadi Riad"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "doubts": [
+  [
+   "Chadi Riad against Paraguay (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Chadi Riad against Paraguay.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Chadi Riad Brazil V Morocco 13 June 2026-184.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Chemsdine Talbi\")"
+  ],
+  [
+   "Chadi Riad Morocco v Norway 7 June 2026-127.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Brahim Díaz\")"
+  ],
+  [
+   "Chadi Riad Morocco v Norway 7 June 2026-138.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Ismael Saibari\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Chadi Riad France v Morocco 9 July 2026-079.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chadi_Riad_France_v_Morocco_9_July_2026-079.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Chadi_Riad_France_v_Morocco_9_July_2026-079.jpg/500px-Chadi_Riad_France_v_Morocco_9_July_2026-079.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Chadi_Riad_France_v_Morocco_9_July_2026-079.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-09 15:56:48",
+   "object": "Chadi Riad France v Morocco 9 July 2026-079",
+   "desc": "Chadi Riad during France v Morocco at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 97, France v Morocco",
+    "Chadi Riad",
+    "WikiPortraits at 2026 FIFA World Cup (France v Morocco, 9 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Chadi Riad"
+    ]
+   ],
+   "photoKey": "chadiriadfrancevmorocco9july2026079",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Chadi Riad Brazil V Morocco 13 June 2026-161.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chadi_Riad_Brazil_V_Morocco_13_June_2026-161.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Chadi_Riad_Brazil_V_Morocco_13_June_2026-161.jpg/500px-Chadi_Riad_Brazil_V_Morocco_13_June_2026-161.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Chadi_Riad_Brazil_V_Morocco_13_June_2026-161.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-13 19:16:17",
+   "object": "Chadi Riad Brazil V Morocco 13 June 2026-161",
+   "desc": "Chadi Riad during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 7, Brazil v Morocco",
+    "Chadi Riad",
+    "WikiPortraits at 2026 FIFA World Cup (Brazil v Morocco, 13 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Chadi Riad"
+    ]
+   ],
+   "photoKey": "chadiriadbrazilvmorocco13june2026161",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Chadi Riad\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Chadi Riad Brazil V Morocco 13 June 2026-162.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chadi_Riad_Brazil_V_Morocco_13_June_2026-162.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Chadi_Riad_Brazil_V_Morocco_13_June_2026-162.jpg/500px-Chadi_Riad_Brazil_V_Morocco_13_June_2026-162.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Chadi_Riad_Brazil_V_Morocco_13_June_2026-162.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-13 19:16:18",
+   "object": "Chadi Riad Brazil V Morocco 13 June 2026-162",
+   "desc": "Chadi Riad during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 7, Brazil v Morocco",
+    "Chadi Riad",
+    "WikiPortraits at 2026 FIFA World Cup (Brazil v Morocco, 13 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Chadi Riad"
+    ]
+   ],
+   "photoKey": "chadiriadbrazilvmorocco13june2026162",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Chadi Riad\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Chadi Riad Youth League (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chadi_Riad_Youth_League_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Chadi_Riad_Youth_League_%28cropped%29.jpg/500px-Chadi_Riad_Youth_League_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 391,
+    "original": false
+   },
+   "original": {
+    "w": 838,
+    "h": 656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Chadi_Riad_Youth_League_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Yuliia Perekopaiko",
+   "date": "2021-11-02",
+   "object": "Chadi Riad Youth League (cropped)",
+   "desc": "Матч «Динамо» - «Барселона» 4-1. Юношеская лига УЕФА.",
+   "cats": [
+    "2021-11-02 Dynamo Kyiv U-19 vs Barcelona U-19",
+    "Anton Tsarenko",
+    "Chadi Riad"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Chadi Riad"
+    ]
+   ],
+   "photoKey": "chadiriadyouthleague",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Chadi Riad\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "838 x 656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Chadi Riad France v Morocco 9 July 2026-045.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chadi_Riad_France_v_Morocco_9_July_2026-045.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Chadi_Riad_France_v_Morocco_9_July_2026-045.jpg/500px-Chadi_Riad_France_v_Morocco_9_July_2026-045.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Chadi_Riad_France_v_Morocco_9_July_2026-045.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-09 15:34:29",
+   "object": "Chadi Riad France v Morocco 9 July 2026-045",
+   "desc": "Chadi Riad during France v Morocco at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 97, France v Morocco",
+    "Chadi Riad",
+    "WikiPortraits at 2026 FIFA World Cup (France v Morocco, 9 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Chadi Riad"
+    ]
+   ],
+   "photoKey": "chadiriadfrancevmorocco9july2026045",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Chadi Riad\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T23:46:08.615Z"
+}

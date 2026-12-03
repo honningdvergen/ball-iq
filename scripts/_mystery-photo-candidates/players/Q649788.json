@@ -1,0 +1,64 @@
+{
+ "id": "Q649788",
+ "name": "Juanmi Jiménez",
+ "era": "playing now",
+ "rank": 4536,
+ "category": "Juanmi",
+ "categoriesOnRecord": [
+  "Juanmi"
+ ],
+ "p18": [
+  "Real Sociedad - Red Bull Salzburgo 121 (38496627030) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 3,
+  "his whole name is not in its name or description": 28,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Juanmi"
+   ],
+   "files": 35,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 35,
+ "someoneElse": [
+  [
+   "Carvalho (5496356049).jpg",
+   "another player's last name",
+   "carvalho"
+  ],
+  [
+   "Di Maria en el embrollo (5496344169).jpg",
+   "another player's last name",
+   "maria"
+  ],
+  [
+   "Juanmi and Tiago Ilori.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Juanmi vs Wendel FC Zenit vs Real Betis, 17 February 2022, UEFA Europa League 01.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (01).JPG",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:46:34.812Z"
+}

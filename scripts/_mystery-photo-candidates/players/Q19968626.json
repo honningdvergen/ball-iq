@@ -1,0 +1,178 @@
+{
+ "id": "Q19968626",
+ "name": "Aleix García",
+ "era": "playing now",
+ "rank": 4298,
+ "category": "Aleix García Serrano",
+ "categoriesOnRecord": [
+  "Aleix García Serrano"
+ ],
+ "p18": [
+  "Aleix Garcia Serrano SBS Cup 2015 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 7,
+  "his whole name is not in its name or description": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Aleix García Serrano"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Aleix Garcia Serrano SBS Cup 2015 (cropped).jpg",
+   "another player's last name",
+   "serrano"
+  ],
+  [
+   "Aleix Garcia Serrano SBS Cup 2015.jpg",
+   "another player's last name",
+   "serrano"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (06).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (07).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (08).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (09).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (15).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (18).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (19).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Spain U18 - 2015 SBS Cup.jpg",
+   "its text names another player",
+   "\"mikel oyarzabal\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2026-07-21 Aleix García.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Aleix_Garc%C3%ADa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/2026-07-21_Aleix_Garc%C3%ADa.jpg/500px-2026-07-21_Aleix_Garc%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 950,
+    "original": false
+   },
+   "original": {
+    "w": 1078,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/2026-07-21_Aleix_Garc%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Fuguito",
+   "date": "2026-07-21 12:21:20",
+   "object": "2026-07-21 Aleix García",
+   "desc": "Aleix García, spanischer Fußballspieler (2026)",
+   "cats": [
+    "Aleix García Serrano"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleix García Serrano"
+    ]
+   ],
+   "photoKey": "20260721aleixgarcia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleix García Serrano\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1078 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "2026-07-21 2 Aleix García.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_2_Aleix_Garc%C3%ADa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2026-07-21_2_Aleix_Garc%C3%ADa.jpg/500px-2026-07-21_2_Aleix_Garc%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2048,
+    "h": 1536,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/2026-07-21_2_Aleix_Garc%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Fuguito",
+   "date": "2026-07-21 13:22:20",
+   "object": "2026-07-21 2 Aleix García",
+   "desc": "Aleix García, spanischer Fußballspieler (2026)",
+   "cats": [
+    "Aleix García Serrano"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleix García Serrano"
+    ]
+   ],
+   "photoKey": "202607212aleixgarcia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleix García Serrano\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2048 x 1536: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:44:16.679Z"
+}

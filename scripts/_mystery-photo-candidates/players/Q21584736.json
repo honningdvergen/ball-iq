@@ -1,0 +1,116 @@
+{
+ "id": "Q21584736",
+ "name": "Sadiq Umar",
+ "era": "playing now",
+ "rank": 4306,
+ "category": "Umar Sadiq",
+ "categoriesOnRecord": [
+  "Umar Sadiq"
+ ],
+ "p18": [
+  "Sadiq Umar.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 17
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Umar Sadiq"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 25,
+ "someoneElse": [
+  [
+   "Colômbia e Nigéria na Arena Corinthians em São Paulo 1036766-10082016-dsc 0001.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Colômbia e Nigéria na Arena Corinthians em São Paulo 1036780-10082016-dsc 2287.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Colômbia e Nigéria na Arena Corinthians em São Paulo 1036789-10082016-dsc 2506.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "UEFA Youth League FC Salzburg vs. AS Roma 21.JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Sadiq Umar.jpg",
+   "description: another player's last name",
+   "paulo"
+  ],
+  [
+   "Umar Sadiq Rio 2016.jpg",
+   "description: another player's last name",
+   "paulo"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "SD Negreira - Real Sociedad, Copa do Rei 2025-26 06 - Umar Sadiq.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SD_Negreira_-_Real_Sociedad,_Copa_do_Rei_2025-26_06_-_Umar_Sadiq.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/SD_Negreira_-_Real_Sociedad%2C_Copa_do_Rei_2025-26_06_-_Umar_Sadiq.jpg/500px-SD_Negreira_-_Real_Sociedad%2C_Copa_do_Rei_2025-26_06_-_Umar_Sadiq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 513,
+    "original": false
+   },
+   "original": {
+    "w": 2160,
+    "h": 2214,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/SD_Negreira_-_Real_Sociedad%2C_Copa_do_Rei_2025-26_06_-_Umar_Sadiq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2025-10-28 21:27:38",
+   "object": "SD Negreira - Real Sociedad, Copa do Rei 2025-26 06 - Umar Sadiq",
+   "desc": "SD Negreira - Real Sociedad, Copa do Rei 2025-26",
+   "cats": [
+    "SD Negreira - Real Sociedad, 2025-10-28",
+    "Umar Sadiq"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Umar Sadiq"
+    ]
+   ],
+   "photoKey": "sdnegreirarealsociedadcopadorei20252606umarsadiq",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Umar Sadiq\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2160 x 2214: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:44:20.724Z"
+}

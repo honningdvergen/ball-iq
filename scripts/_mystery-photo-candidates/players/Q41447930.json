@@ -1,0 +1,115 @@
+{
+ "id": "Q41447930",
+ "name": "Stefan Posch",
+ "era": "everyone else",
+ "rank": 4318,
+ "category": "Stefan Posch",
+ "categoriesOnRecord": [
+  "Stefan Posch"
+ ],
+ "p18": [
+  "Austria national under-21 football team - Teamcamp June 2017 (110).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 9,
+  "file name: a joining word": 5,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stefan Posch"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (001).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (002).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (003).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (004).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (005).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (006).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (109).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (110).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (115).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Friendly match Austria U-21 vs. Hungary U-21 2017-06-12 (012).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Friendly match Austria U-21 vs. Hungary U-21 2017-06-12 (032).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Friendly match Austria U-21 vs. Hungary U-21 2017-06-12 (087).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Friendly match Austria U-21 vs. Hungary U-21 2017-06-12 (088).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Friendly match Austria U-21 vs. Hungary U-21 2017-06-12 (130).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "20170608 U21 AUT-GIB Ritzing DSC 4711.jpg",
+   "its text names another player",
+   "\"marco friedl\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:44:44.560Z"
+}

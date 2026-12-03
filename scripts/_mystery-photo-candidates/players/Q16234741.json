@@ -1,0 +1,77 @@
+{
+ "id": "Q16234741",
+ "name": "Lee Jae-sung",
+ "era": "playing now",
+ "rank": 4596,
+ "category": "Lee Jae-sung",
+ "categoriesOnRecord": [
+  "Lee Jae-sung"
+ ],
+ "p18": [
+  "이재성 (축구 선수).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "a scene, by its name": 1,
+  "not a picture": 4,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 1,
+  "licence or author": 1,
+  "his whole name is not in its name or description": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lee Jae-sung"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "someoneElse": [
+  [
+   "Asian Nations Cup - Jordan and South Korea (74) (cropped) 2.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Asian Nations Cup - Jordan and South Korea (74).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "South Korea vs Germany 2018 World Cup 25.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "South Korea vs Germany 2018 World Cup 27.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "South Korea vs Germany 2018 World Cup 30.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "South Korea vs Germany 2018 World Cup 32.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "South Korea vs Germany 2018 World Cup 43.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:46:54.685Z"
+}

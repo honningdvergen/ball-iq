@@ -1,0 +1,95 @@
+{
+ "id": "Q48554",
+ "name": "Aron Jóhannsson",
+ "era": "playing now",
+ "rank": 4347,
+ "category": "Aron Jóhannsson",
+ "categoriesOnRecord": [
+  "Aron Jóhannsson"
+ ],
+ "p18": [
+  "Austria vs. USA 2013-11-19 (092).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 9,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Aron Jóhannsson"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Aron Johannsson at Walter Reed 150903-D-FW736-009.JPG",
+   "another player's last name",
+   "walter"
+  ],
+  [
+   "Austria vs. USA 2013-11-19 (003).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. USA 2013-11-19 (091).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. USA 2013-11-19 (092).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. USA 2013-11-19 (093).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. USA 2013-11-19 (094).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. USA 2013-11-19 (095).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. USA 2013-11-19 (096).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Johannsson Austria vs. USA 2013-11-19 (003) (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "USMNT players lineup vs Cuba 2015 Gold Cup Baltimore.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "USMNT training 2014 Brazil (15096447907).jpg",
+   "its text names another player",
+   "\"kyle beckerman\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:45:30.595Z"
+}
