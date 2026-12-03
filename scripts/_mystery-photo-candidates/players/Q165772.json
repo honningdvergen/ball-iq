@@ -978,7 +978,7 @@
   "at": "2026-12-03T18:42:45.411Z"
  },
  "faceLook": {
-  "version": 1,
+  "version": 2,
   "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
   "references": 2,
   "listed": 178,
@@ -989,15 +989,16 @@
    "file name: another player's last name": 18,
    "file name: its name is about a club or a place, not him": 26,
    "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
-   "playing now: not dated 2022 or later": 78,
-   "also in another person's category": 28,
-   "passes everything: belongs in the main list, left for \"candidates\"": 5,
-   "under 400 px, or very wide": 1
+   "playing now: not dated 2020 or later": 26,
+   "passes every rule by its name and date (the main list removes it only for a reason checked later, or has it already)": 2,
+   "also in another person's category": 71,
+   "description: another player's last name": 9,
+   "under 400 px, or very wide": 4
   },
   "measured": 0,
   "kept": 0,
   "list": [],
   "single": false,
-  "at": "2026-12-03T18:31:34.419Z"
+  "at": "2026-12-03T18:43:52.892Z"
  }
 }

@@ -345,7 +345,7 @@
   "at": "2026-12-03T18:42:45.413Z"
  },
  "faceLook": {
-  "version": 1,
+  "version": 2,
   "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
   "references": 1,
   "listed": 108,
@@ -355,15 +355,15 @@
    "file name: another player's last name": 1,
    "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
    "file name: its name is about a club or a place, not him": 6,
-   "playing now: not dated 2022 or later": 71,
-   "also in another person's category": 22,
-   "under 400 px, or very wide": 1,
-   "face: more than one face": 1
+   "playing now: not dated 2020 or later": 32,
+   "also in another person's category": 52,
+   "description: another player's last name": 8,
+   "under 400 px, or very wide": 3
   },
-  "measured": 1,
+  "measured": 0,
   "kept": 0,
   "list": [],
   "single": true,
-  "at": "2026-12-03T18:32:20.003Z"
+  "at": "2026-12-03T18:44:36.842Z"
  }
 }

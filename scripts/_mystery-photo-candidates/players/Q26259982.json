@@ -165,7 +165,7 @@
   "at": "2026-12-03T18:42:45.414Z"
  },
  "faceLook": {
-  "version": 1,
+  "version": 2,
   "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
   "references": 1,
   "listed": 15,
@@ -175,12 +175,12 @@
    "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
    "art, by its name": 1,
    "a scene, by its text": 1,
-   "playing now: not dated 2022 or later": 7
+   "playing now: not dated 2020 or later": 7
   },
   "measured": 0,
   "kept": 0,
   "list": [],
   "single": true,
-  "at": "2026-12-03T18:32:23.496Z"
+  "at": "2026-12-03T18:44:40.707Z"
  }
 }
