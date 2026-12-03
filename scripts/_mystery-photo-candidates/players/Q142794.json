@@ -1457,6 +1457,11 @@
    "Bra-Cos (7).jpg",
    "its text names another player",
    "\"cristian gamboa\""
+  ],
+  [
+   "Neymar Presentation.jpg",
+   "a relative",
+   "his name carried on (Jr, Filho …)"
   ]
  ],
  "candidates": [
@@ -5689,5 +5694,23 @@
   },
   "added": 0,
   "at": "2026-12-03T10:25:27.684Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"neymar\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 135,
+   "shown for another player": 2,
+   "file name: a joining word": 10,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 47,
+   "under 400 px, or very wide": 4,
+   "a relative": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:55:19.140Z"
  }
 }
