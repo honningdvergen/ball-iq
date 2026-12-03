@@ -44,6 +44,7 @@ import {
   TURNS_STRIKES, turnsBank, pickTurnsList, newTurnsGame, playTurn, isOut, rowsBy, turnsResult, swapStart,
 } from "../lib/top10Turns.js";
 import { PlayerDisc, playerVars } from "./passPlayParts.jsx";
+import { fitTenRows, useWidthFit } from "../lib/fitNames.js";
 import "./passPlay.css";
 import "./top10Turns.css";
 
@@ -182,6 +183,9 @@ function TurnsBoard({ list, data, players, start, onExit, onAnother, onSwap }) {
   const { inputRef, kbInset } = useKeyboardAwareInput();
   const entryRef = useRef(null);
   const dropMax = useDropdownMaxHeight(entryRef, { kbInset });
+  // The ten rows are one height whatever the names (lib/fitNames.js, 3 Dec 2026, round 7).
+  const tenRef = useRef(null);
+  useWidthFit(tenRef, (el) => fitTenRows(el, list.slots), [list, ended]);
 
   // ── The name search: the daily's own ──────────────────────────────────────
   const { pool, ensure: ensurePool } = usePlayerPool({ extras: true });
@@ -459,7 +463,7 @@ function TurnsBoard({ list, data, players, start, onExit, onAnother, onSwap }) {
   );
 
   const rows = (reveal) => (
-    <section className="pp-card tt-list" aria-label={t("top10.theTen")}>
+    <section ref={tenRef} className="pp-card tt-list" aria-label={t("top10.theTen")}>
       {list.slots.map((s, i) => {
         const finder = game.found[i] != null ? byId(game.found[i]) : null;
         const l = land && land.kind === "hit" && land.slot === i;
