@@ -101,7 +101,9 @@ export function StitchBuilder({ onBack, onMade, back = null, defaultName = "", n
             autoCapitalize="words" autoCorrect="off" autoComplete="off" spellCheck={false} enterKeyHint="search" />
         </div>
         {q.trim().length >= 2 ? (
-          <div className="st-list" role="list" aria-label={t("su.players")}>
+          // A list only when there is someone in it: "nobody found" alone in
+          // role="list" was axe's critical aria-required-children (round 10).
+          <div className="st-list" role={results.length ? "list" : undefined} aria-label={results.length ? t("su.players") : undefined}>
             {results.length ? results.map((p) => (
               <button key={p.id} type="button" role="listitem" className="st-pick" onClick={() => pick(p)}>
                 <span className="st-pick-name">{p.name}</span>
