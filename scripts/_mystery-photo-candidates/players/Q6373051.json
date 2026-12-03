@@ -1,0 +1,256 @@
+{
+ "id": "Q6373051",
+ "name": "Karol Linetty",
+ "era": "playing now",
+ "rank": 2329,
+ "category": "Karol Linetty",
+ "categoriesOnRecord": [
+  "Karol Linetty"
+ ],
+ "p18": [
+  "Karol Linetty 2014.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Karol Linetty"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Karol Linetty 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Karol_Linetty_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Karol_Linetty_2014.jpg/500px-Karol_Linetty_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 525,
+    "original": false
+   },
+   "original": {
+    "w": 1017,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Karol_Linetty_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Roger Gor",
+   "date": "2014-04-25 17:17",
+   "object": "Karol Linetty 2014",
+   "desc": "Karol Linetty na rozgrzewce przed meczem Lecha Poznań.",
+   "cats": [
+    "Karol Linetty"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Karol Linetty"
+    ]
+   ],
+   "photoKey": "karollinetty2014",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1017 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Karol Linetty 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Karol_Linetty_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Karol_Linetty_2013.jpg/500px-Karol_Linetty_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 458,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1465,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Karol_Linetty_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Roger Gor",
+   "date": "2013-07-16 14:42",
+   "object": "Karol Linetty 2013",
+   "desc": "Karol Linetty na prezentacji Lecha Poznań",
+   "cats": [
+    "Karol Linetty"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Karol Linetty"
+    ]
+   ],
+   "photoKey": "karollinetty2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Karol Linetty\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1600 x 1465: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Superpuchar Polski 2015 Karol Linetty.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Superpuchar_Polski_2015_Karol_Linetty.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Superpuchar_Polski_2015_Karol_Linetty.JPG/500px-Superpuchar_Polski_2015_Karol_Linetty.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 582,
+    "original": false
+   },
+   "original": {
+    "w": 1300,
+    "h": 1512,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Superpuchar_Polski_2015_Karol_Linetty.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Roger Gor",
+   "date": "2015-07-10 19:25:33",
+   "object": "Superpuchar Polski 2015 Karol Linetty",
+   "desc": "Mecz o Superpuchar Polski w piłce nożnej: Lech Poznań - Legia Warszawa (3:1), INEA Stadion , Poznań",
+   "cats": [
+    "Karol Linetty",
+    "Tomasz Brzyski"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Karol Linetty"
+    ]
+   ],
+   "photoKey": "superpucharpolski2015karollinetty",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Karol Linetty\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1300 x 1512: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Lech Poznań - Videoton FC, Karol Linetty.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lech_Pozna%C5%84_-_Videoton_FC,_Karol_Linetty.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Lech_Pozna%C5%84_-_Videoton_FC%2C_Karol_Linetty.JPG/500px-Lech_Pozna%C5%84_-_Videoton_FC%2C_Karol_Linetty.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 348,
+    "original": false
+   },
+   "original": {
+    "w": 1897,
+    "h": 1320,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Lech_Pozna%C5%84_-_Videoton_FC%2C_Karol_Linetty.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Roger Gor",
+   "date": "2015-08-20",
+   "object": "Lech Poznań - Videoton FC, Karol Linetty",
+   "desc": "Karol Linetty w meczu Lech Poznań - Videoton FC, Inea Stadion, Poznań",
+   "cats": [
+    "Karol Linetty",
+    "Matches of Lech Poznań",
+    "Videoton FC Fehérvár"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Karol Linetty"
+    ]
+   ],
+   "photoKey": "lechpoznanvideotonfckarollinetty",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Karol Linetty\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1897 x 1320: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Karol Linetty.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Karol_Linetty.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Karol_Linetty.jpg/500px-Karol_Linetty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 534,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Karol_Linetty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Roger Gor",
+   "date": "2012-11-18 17:07",
+   "object": "Karol Linetty",
+   "desc": "18.11.2012 307.jpg",
+   "cats": [
+    "Dominik Furman",
+    "Karol Linetty"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Karol Linetty"
+    ]
+   ],
+   "photoKey": "karollinetty",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Karol Linetty\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "800 x 534: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T18:17:52.022Z"
+}
