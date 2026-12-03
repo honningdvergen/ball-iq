@@ -290,7 +290,7 @@ export const STEP4_EN = {
   'st.shareAria': "Share Ball IQ",
   'st.feedbackAria': "Send feedback",
   'st.feedback': "Feedback",
-  'st.built': "Built solo in Norway 🇳🇴",
+  'st.built': "Built solo in Norway",
   'st.data': "Data",
   'st.clear': 'Clear my stats',
   'st.clearSub': "Reset games played, best score and streak",
