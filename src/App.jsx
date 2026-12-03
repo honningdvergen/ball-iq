@@ -1306,7 +1306,7 @@ function HotStreakEngine({ questions, onComplete, onBack, onHowToPlay, rulesOpen
   }, [idx]);
 
   return (
-    <div ref={wrapRef} className={`quiz-wrap hs${step > 0 ? " is-long" : ""}${step > 1 ? " is-stick" : ""}`} onClick={onHoldTap}>
+    <div ref={wrapRef} className={`quiz-wrap hot${step > 0 ? " is-long" : ""}${step > 1 ? " is-stick" : ""}`} onClick={onHoldTap}>
       {/* SR countdown at thresholds only — same pattern as QuizEngine.
           Hot Streak runs a 60s clock, so add a 30s waypoint. */}
       <div className="sr-only" role="timer" aria-live="assertive" aria-atomic="true">
@@ -1320,7 +1320,7 @@ function HotStreakEngine({ questions, onComplete, onBack, onHowToPlay, rulesOpen
           <span className="q-ctr" style={{color: timeLeft <= 10 ? 'var(--red)' : 'var(--t2)', fontWeight: timeLeft <= 10 ? 800 : 500}}>{timeLeft}s</span>
           {onHowToPlay && <button className="icon-btn" onClick={onHowToPlay} aria-label={t("game.howTo")} title={t("game.howTo")}>?</button>}
         </div>
-        <div className="hs-row">
+        <div className="hs-meta">
           {/* The mode's own icon (the Flame Home shows for Hot Streak), not the
               two emoji that stood here: "looks really bad and not in our design"
               (Alex, 23 Nov 2026). */}

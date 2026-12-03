@@ -55,7 +55,7 @@ describe.each(['HotStreakEngine', 'TrueFalseEngine'])('%s reveal can be skipped'
     // during the hold, and advancing on those would eat the tap meant to leave.
     expect(/e\.target\.closest\("button"\)/.test(SRC),
       'a tap on a real control must not be swallowed as a skip').toBe(true);
-    // Hot Streak's wrap carries its own classes since 3 Dec 2026 ("quiz-wrap hs" and the fit rule's).
+    // Hot Streak's wrap carries its own classes since 3 Dec 2026 ("quiz-wrap hot" and the fit rule's).
     expect(/className=(?:"quiz-wrap"|\{`quiz-wrap[^`]*`\}) onClick=\{onHoldTap\}/.test(SRC),
       'the handler has to actually be wired to the wrap').toBe(true);
   });
