@@ -110,7 +110,9 @@
 .lg-pg .lg-hd.is-won{color:var(--gold);-webkit-text-fill-color:var(--gold);}
 .lg-pg .lg-hd-s,.lg-pg .lg-hd[data-short] .lg-hd-l{display:none;}
 .lg-pg .lg-hd[data-short] .lg-hd-s{display:inline;}
-.lg-pg .lg-nw{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom;}
+/* A word of a name is never cut (3 Dec 2026: "Fernández…" at large text). It wraps with the sentence and,
+   only when one word is wider than the card, breaks inside itself (.lg-hd's overflow-wrap). */
+.lg-pg .lg-nw{overflow-wrap:anywhere;}
 .lg-pg .lg-small{margin:8px 0 0;width:100%;font-size:13.5px;line-height:17px;font-weight:500;color:rgba(255,255,255,0.74);-webkit-text-fill-color:rgba(255,255,255,0.74);text-wrap:balance;}
 .lg-pg .lg-f{white-space:nowrap;}
 .lg-pg .lg-f:only-child,.lg-pg .lg-small[data-two] .lg-f{white-space:normal;}
