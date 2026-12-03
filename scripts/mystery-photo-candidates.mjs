@@ -934,8 +934,12 @@ const TOP = { yaw: 22, pitch: 12, sharp: 500, faceOrigPx: 150, recentFrom: 2022 
 // a retired player's photo must be from his playing days (PLAYING_SLACK below).
 const TOP_RECENT = { sharp: 800, faceOrigPx: 150 };
 const PLAYING_SLACK = 2;
+// Alex, the same evening: "manager photos are fine for managers". People known
+// chiefly as managers (OUT/managers.json, kept by hand) may be shown from their
+// managing years.
+const MANAGERS = existsSync(join(OUT, 'managers.json')) ? JSON.parse(readFileSync(join(OUT, 'managers.json'), 'utf8')).managers || {} : {};
 const inPlayingDays = (c, man) => {
-  if (isNow(man)) return true;
+  if (isNow(man) || MANAGERS[man.id]) return true;
   const y = yearOf(c.date), years = careerYears(byId.get(man.id), careers);
   return !!(y && years && y <= years.to + PLAYING_SLACK);
 };
@@ -1161,7 +1165,7 @@ h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:22px;margin:28px 0
 .tag{display:inline-block;font-size:10px;padding:0 5px;border:1px solid var(--brick);color:var(--brick);border-radius:8px;margin-left:5px;vertical-align:middle;font-weight:400}</style></head><body>
 <h1>${esc(process.env.SHEET_TITLE || "The cloud's best frame per player")}</h1>${process.env.SHEET_NOTE ? `<p>${esc(process.env.SHEET_NOTE)}</p>` : ''}
 <p>Good means: one clean, frontal face on the cloud's measures, sharpness at least ${SHARP_GOOD}, and for a player playing now, sharpness at least ${SHARP_GOOD_NOW} and a photo from ${RECENT_FROM} or later (${SENIOR_FROM} or later for a player ${SENIOR_AGE} or older). Each circle is cut as the app will cut it (the whole head ${Math.round(100 * HEAD_SHARE)}% of the circle, its middle ${Math.round(100 * HEAD_MID)}% of the way down), from a copy big enough to show it sharp; "circle N px" is how many pixels of the photo it holds. Measured with MediaPipe, not Apple Vision: the Mac measures again, and Alex reviews every one. Nothing here is approved. Tap a face for its Commons page.</p>
-<h2>Top level (${tops.length})</h2><p>One clean face, turned at most ${TOP.yaw}° and tilted at most ${TOP.pitch}°, the face at least ${TOP.faceOrigPx} px wide in the original photo, and sharpness at least ${TOP_RECENT.sharp} for a player playing now or retired since 2015, ${TOP.sharp} for one who retired before (older cameras). A retired player's photo must be from his playing days (up to ${PLAYING_SLACK} years after his last season). Alex's bar, set by his verdicts on 3 Dec 2026 (Akinfeev in, Baresi out). For a player playing now, a photo from before ${TOP.recentFrom} (${SENIOR_FROM} for a player ${SENIOR_AGE} or older) still counts, marked with its year in red: does he still look like this? A red border means it comes from a second or third look, which the Mac import does not read.</p><div class="g">${tops.map((x) => card(x, topOld(x.c, x.man) ? `from ${yearOf(x.c.date) || 'no date'}: does he still look like this?` : '')).join('')}</div>
+<h2>Top level (${tops.length})</h2><p>One clean face, turned at most ${TOP.yaw}° and tilted at most ${TOP.pitch}°, the face at least ${TOP.faceOrigPx} px wide in the original photo, and sharpness at least ${TOP_RECENT.sharp} for a player playing now or retired since 2015, ${TOP.sharp} for one who retired before (older cameras). A retired player's photo must be from his playing days (up to ${PLAYING_SLACK} years after his last season), except for the ${Object.keys(MANAGERS).length} people known chiefly as managers, who may be shown as managers. Alex's bar, set by his verdicts on 3 Dec 2026 (Akinfeev in, Baresi out). For a player playing now, a photo from before ${TOP.recentFrom} (${SENIOR_FROM} for a player ${SENIOR_AGE} or older) still counts, marked with its year in red: does he still look like this? A red border means it comes from a second or third look, which the Mac import does not read.</p><div class="g">${tops.map((x) => card(x, topOld(x.c, x.man) ? `from ${yearOf(x.c.date) || 'no date'}: does he still look like this?` : '')).join('')}</div>
 <h2>Good, but below the top level (${good.length})</h2><p>These pass the earlier bar; the red line says where each falls short of the top level.</p><div class="g">${good.map((x) => card(x, x.why)).join('')}</div>
 <h2>Best we have, but not good enough (${short.length})</h2><p>Each player's best frame, and why it falls short. These need a better photo.</p><div class="g">${short.map((x) => card(x, x.why)).join('')}</div>
 <h2>No frame passes at all (${none.length})</h2><p>${none.map((x) => esc(x.name)).join(' · ')}</p></body></html>`;
