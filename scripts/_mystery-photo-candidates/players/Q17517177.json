@@ -1,0 +1,254 @@
+{
+ "id": "Q17517177",
+ "name": "James Maddison",
+ "era": "playing now",
+ "rank": 2334,
+ "category": "James Maddison",
+ "categoriesOnRecord": [
+  "James Maddison"
+ ],
+ "p18": [
+  "James Maddison pre-match training (cropped).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "James Maddison"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "James Maddison pre-match training (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Maddison_pre-match_training_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/James_Maddison_pre-match_training_%28cropped%29.jpg/500px-James_Maddison_pre-match_training_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 754,
+    "original": false
+   },
+   "original": {
+    "w": 839,
+    "h": 1266,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/James_Maddison_pre-match_training_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "KrispyKrumpets",
+   "date": "2024-03-02",
+   "object": "James Maddison pre-match training (cropped)",
+   "desc": "James Maddison warming up before Premier League game vs Crystal Palace.",
+   "cats": [
+    "James Maddison"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "James Maddison"
+    ]
+   ],
+   "photoKey": "jamesmaddisonprematchtraining",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "839 x 1266: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "James Maddison.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Maddison.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/James_Maddison.jpg/500px-James_Maddison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1360,
+    "h": 2039,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/James_Maddison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-18 17:09",
+   "object": "James Maddison",
+   "desc": "James Maddison of Leicester City",
+   "cats": [
+    "Chelsea v Leicester City, 18 August 2019",
+    "James Maddison",
+    "Photographs by Chelsea Debs in August 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "James Maddison"
+    ]
+   ],
+   "photoKey": "jamesmaddison",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"James Maddison\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1360 x 2039: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "James Maddison 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Maddison_2021.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/James_Maddison_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 402,
+    "h": 501,
+    "original": true
+   },
+   "original": {
+    "w": 402,
+    "h": 501,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/James_Maddison_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2021-10-20",
+   "object": "James Maddison 2021",
+   "desc": "Болельщики просили футболку Варди, Джикия опекал Ихеаначо, Дака оформил рекордный покер. «Спартак» в огненном матче уступил «Лестеру» в Лиге Европы",
+   "cats": [
+    "James Maddison",
+    "Spartak Moscow vs. Leicester City, 20 October 2021"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "James Maddison"
+    ]
+   ],
+   "photoKey": "jamesmaddison2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"James Maddison\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "402 x 501: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "James Maddison pre-match training.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Maddison_pre-match_training.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/James_Maddison_pre-match_training.jpg/500px-James_Maddison_pre-match_training.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 955,
+    "original": false
+   },
+   "original": {
+    "w": 1290,
+    "h": 2463,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/James_Maddison_pre-match_training.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "KrispyKrumpets",
+   "date": "2024-03-02",
+   "object": "James Maddison pre-match training",
+   "desc": "James Maddison warming up before Premier League game vs Crystal Palace.",
+   "cats": [
+    "James Maddison"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "James Maddison"
+    ]
+   ],
+   "photoKey": "jamesmaddisonprematchtraining",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"James Maddison\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1290 x 2463: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Rangers v Tottenham Hotspur (James Maddison).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rangers_v_Tottenham_Hotspur_(James_Maddison).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Rangers_v_Tottenham_Hotspur_%28James_Maddison%29.jpg/500px-Rangers_v_Tottenham_Hotspur_%28James_Maddison%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 868,
+    "original": false
+   },
+   "original": {
+    "w": 1369,
+    "h": 2376,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Rangers_v_Tottenham_Hotspur_%28James_Maddison%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Jim Easton",
+   "date": "2024-12-12 21:08:49",
+   "object": "Rangers v Tottenham Hotspur (James Maddison)",
+   "desc": "Rangers v Tottenham Hotspur",
+   "cats": [
+    "James Maddison",
+    "Rangers vs Tottenham Hotspur, 12 December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "James Maddison"
+    ]
+   ],
+   "photoKey": "rangersvtottenhamhotspurjamesmaddison",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"James Maddison\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1369 x 2376: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T18:17:55.964Z"
+}
