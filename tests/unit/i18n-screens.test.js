@@ -345,7 +345,13 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // align-items:center;gap: becomes <button type="button" class="bq-pick" aria-label="X" style="display:
 // flex;align-items:center;gap: where X ends in "change your league" (or "cambiar tu liga"). The old
 // golden rewritten by it equals the new render byte for byte.
-const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
+// INTENDED CHANGE, 3 Dec 2026 (HQ: the onboarding feedback loses its em dashes, as Spanish already
+// had). Two entries were replaced, and only those: "onboarding: answered right" and "onboarding:
+// answered wrong". The golden was proven to re-serialise first, and the rule, exact: "Nice — you’re a
+// natural" becomes "Nice. You’re a natural", and "Ronaldo — the all-time record holder." becomes
+// "Ronaldo, the all-time record holder.". The old golden rewritten by it equals the new render byte
+// for byte. index.html's shell carries the same words (preboot-shell-matches-onboarding.test.js).
+const GOLDEN =JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
 function firstDiff(was, now) {
@@ -467,7 +473,7 @@ describe('English that only appears after a tap or is built from parts', () => {
     expect(t('pf.newReq', { name: 'Sam' })).toBe('📩 New friend request from Sam');
     expect(t('pf.reqSent', { name: 'Sam' })).toBe('Friend request sent to Sam ✉️');
     expect(t('st.signOutBody', { app: 'Ball IQ' })).toBe('Sign out of your Ball IQ account on this device? Your progress stays synced — sign back in any time to pick up where you left off.');
-    expect(t('ob.wrong', { a: ONBOARD_SAMPLE.o[ONBOARD_SAMPLE.a] })).toBe("It's Cristiano Ronaldo — the all-time record holder. You'll pick these up fast!");
+    expect(t('ob.wrong', { a: ONBOARD_SAMPLE.o[ONBOARD_SAMPLE.a] })).toBe("It's Cristiano Ronaldo, the all-time record holder. You'll pick these up fast!");
     expect(t('rw.solvedIn', { count: 1 })).toBe('Solved in 1 guess');
     expect(t('rw.solvedIn', { count: 4 })).toBe('Solved in 4 guesses');
     expect([1, 2, 3, 4, 5, 6].map((n) => t(`rw.t${n}`))).toEqual(['Incredible', 'Excellent', 'Great', 'Good', 'Phew', 'Just made it']);

@@ -191,7 +191,8 @@ describe('the pre-boot onboarding shell (index.html)', () => {
   it('English stays as it was', () => {
     // 2 Dec 2026: the shell's title now matches the screen it hands over to (ob.title).
     expect(HTML).toContain('>Quick one. Give it a go.</div>');
-    expect(HTML).toContain('var CORRECT="Nice — you’re a natural";');
+    // 3 Dec 2026: the feedback lines lose their em dashes, with ob.right / ob.wrong.
+    expect(HTML).toContain('var CORRECT="Nice. You’re a natural";');
     expect(HTML).toContain('start.textContent=ES?ES.play:"Let\'s play";');
   });
 });

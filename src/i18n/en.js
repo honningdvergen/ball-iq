@@ -877,8 +877,8 @@ export default registerEnglish({
   // names are the same in both languages.
   'ob.title': 'Quick one. Give it a go.',
   'ob.q': 'Who has scored the most goals in men\'s international football?',
-  'ob.right': 'Nice — you’re a natural',
-  'ob.wrong': 'It\'s {a} — the all-time record holder. You\'ll pick these up fast!',
+  'ob.right': 'Nice. You’re a natural',
+  'ob.wrong': 'It\'s {a}, the all-time record holder. You\'ll pick these up fast!',
   'ob.later': 'Look around first',
   'ob.skip': 'Skip',
   'ob.start': 'Start playing',
