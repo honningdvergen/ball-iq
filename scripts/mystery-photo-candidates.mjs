@@ -1198,6 +1198,7 @@ async function faceLookOf(id, refs, embed) {
   if (files.some((f) => !(title(f) in S.meta))) { console.log(`  ! ${id}: some file records could not be read, left for the next run`); current = null; return; }
   const years = careerYears(player, careers);
   const cofiled = new Map(); // file -> the other players it is also filed under
+  const descNames = new Map(); // file -> another player its description names (co-filed files only)
   const metas = [];
   for (const f of files) {
     const m = S.meta[title(f)];
@@ -1230,8 +1231,11 @@ async function faceLookOf(id, refs, embed) {
       if (rest || !others.length) { bump(rest ? rest.step : doubt.step); continue; }
     } else if (first.step !== WHOLE) { bump(first.step); continue; }
     else if (doubt) { bump(doubt.step); continue; }
+    // A match photo filed under other players names them in its description too;
+    // for those files the two-way face match decides, and the names are shown.
     const x = otherInDescription(`${m.object || ''}. ${m.desc || ''}`, player, people, known);
-    if (x) { bump(`description: ${x.how}`); continue; }
+    if (x && !others.length) { bump(`description: ${x.how}`); continue; }
+    if (x) descNames.set(m.file, x.word);
     if (metas.some((x2) => photoKey(x2.file) === photoKey(m.file))) { bump('the same photograph twice'); continue; }
     if (others.length) cofiled.set(m.file, others);
     metas.push({ ...m, paths, direct, isP18: false, how: 'face match' });
@@ -1282,7 +1286,7 @@ async function faceLookOf(id, refs, embed) {
     const close = his.filter((x) => x <= FACE_SAME).length;
     if (close < Math.min(2, mine.length) || close === 0) { bump(`face match: not his face (nearest of his references ${his[0].toFixed(2)})`); continue; }
     if (!(other.d - his[0] >= FACE_MARGIN)) { bump(`face match: too close to ${byId.get(other.id)?.name || other.id} (${other.d.toFixed(2)} against his ${his[0].toFixed(2)})`); continue; }
-    c.faceMatch = { his: his.slice(0, 3).map((x) => Number(x.toFixed(3))), close, of: mine.length, nearestOther: { id: other.id, name: byId.get(other.id)?.name || null, d: Number(other.d.toFixed(3)) }, ...(theirs.length ? { alsoFiledUnder: theirs.map((t) => ({ id: t.id, name: t.name, d: Number(t.d.toFixed(3)) })) } : {}) };
+    c.faceMatch = { his: his.slice(0, 3).map((x) => Number(x.toFixed(3))), close, of: mine.length, nearestOther: { id: other.id, name: byId.get(other.id)?.name || null, d: Number(other.d.toFixed(3)) }, ...(theirs.length ? { alsoFiledUnder: theirs.map((t) => ({ id: t.id, name: t.name, d: Number(t.d.toFixed(3)) })) } : {}), ...(descNames.has(c.file) ? { descriptionNames: descNames.get(c.file) } : {}) };
     c.passed[0] = theirs.length ? `in his own category tree, but ALSO filed under ${theirs.map((t) => t.name).join(', ')}; its one face is his, not theirs (${theirs.map((t) => `${t.name} ${t.d.toFixed(2)}`).join(', ')} against his ${his[0].toFixed(2)}):` : `in his own category tree; his whole name is NOT in its file name or description, but its face is his: within ${FACE_SAME} of ${close} of his ${mine.length} reference photos, nearest other player ${c.faceMatch.nearestOther.name} at ${c.faceMatch.nearestOther.d}`;
     out.list.push(c);
   }
