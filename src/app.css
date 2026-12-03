@@ -1153,7 +1153,9 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .settings-section{margin-bottom:20px;}
 /* .settings-section-title — layout-only; visual tokens from .ds-eyebrow. */
 .settings-section-title{margin-bottom:8px;}
-.settings-card{background:var(--s1);border:none;border-radius:var(--r);overflow:hidden;box-shadow:0 2px 16px rgba(0,0,0,0.35);}
+/* Flat, 20px corners, no shadow: the house card, as Home's lists and Multiplayer's list are
+   on the phone (round 8, 3 Dec 2026). The wide and installed-app rules below say the same. */
+.settings-card{background:var(--s1);border:none;border-radius:20px;overflow:hidden;box-shadow:none;}
 .settings-row{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid var(--border);cursor:pointer;transition:background 0.13s;color:var(--text);font-family:inherit;}
 .settings-row:last-child{border-bottom:none;}
 .settings-row:hover{background:var(--s2);}
@@ -3118,9 +3120,11 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
      their back button. The title promotion (F-S4 below) is intentionally global. */
   .settings-screen .back-btn { display: none; }
   .settings-screen .page-hdr { padding: 30px 0 12px; }
-  /* Flat, bordered cards (handoff #07): 1px border + 16px radius, no drop
-     shadow. Rows get a touch more breathing room at desktop reading distance. */
-  .settings-card { border: 1px solid var(--border); border-radius: 16px; box-shadow: none; }
+  /* Flat, bordered cards (handoff #07): 1px border, no drop shadow, and the
+     phone's 20px corners (round 8; it was 16px). The border stays: Home's cards
+     at this width carry the same 1px --border. Rows get a touch more breathing
+     room at desktop reading distance. */
+  .settings-card { border: 1px solid var(--border); border-radius: 20px; box-shadow: none; }
   .settings-row { padding: 15px 18px; }
 
   /* F-S2: settings rows bumped to desktop reading distance. */
@@ -3703,7 +3707,7 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
   .settings-section { max-width: none !important; }
   .settings-screen .page-hdr { padding: 18px 0 22px !important; }
   .settings-screen .back-btn { display: flex !important; }
-  .settings-card { border: none !important; border-radius: var(--r) !important; box-shadow: 0 2px 16px rgba(0,0,0,0.35) !important; }
+  .settings-card { border: none !important; border-radius: 20px !important; box-shadow: none !important; }
   .settings-row { padding: 14px 16px !important; }
   .sr-label { font-size: 14px !important; }
   .sr-desc { font-size: 12px !important; }
