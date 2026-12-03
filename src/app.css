@@ -1728,7 +1728,7 @@ button.friends-lb-row:hover{background:var(--s3);}
    stands where the notice pill stands (24 above the safe area, or 10 above the tab bar with
    .over-tabs, below) and wears its look without an icon: --s2 fill, --bd2 border, 600 13.5/18,
    max-content, centred. While the offline pill is up it stands on top of it, as a failed load does. */
-.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:999;width:max-content;max-width:calc(100% - 32px);min-height:44px;box-sizing:border-box;padding:13px 16px;border-radius:22px;background:var(--s2);border:1px solid var(--bd2);box-shadow:0 10px 30px rgba(0,0,0,0.5);font:600 13.5px/18px var(--font);color:var(--tx2);white-space:normal;text-align:center;text-wrap:pretty;animation:fadeIn 0.18s ease;}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:999;display:flex;align-items:center;justify-content:center;width:max-content;max-width:calc(100% - 32px);min-height:44px;box-sizing:border-box;padding:10px 16px;border-radius:22px;background:var(--s2);border:1px solid var(--bd2);box-shadow:0 10px 30px rgba(0,0,0,0.5);font:600 13.5px/18px var(--font);color:var(--tx2);white-space:normal;text-align:center;text-wrap:pretty;animation:fadeIn 0.18s ease;}
 /* Sprint #27 Y3 F1: at desktop, recenter the toast against the .app column
    instead of the full viewport. Sidebar (220px) + .app left margin (40px)
    + half of .app max-width (440px) = 700px from viewport left. The base
@@ -2420,7 +2420,7 @@ html.is-android .notice-pill.over-tabs,html.is-android .toast.over-tabs{bottom:1
   html.is-android .notice-pill.over-tabs,html.is-android .toast.over-tabs{bottom:122px;}
 }
 /* With the offline pill up, a failed load's pill (and any toast) stands on top of it rather than over it. */
-html.biq-offline .toast,html.biq-offline .notice-pill.is-fail{transform:translateX(-50%) translateY(calc(-1 * (var(--biq-notice-h, 44px) + 10px)));}
+html.biq-offline .toast,html.biq-offline body.biq-web .toast,html.biq-offline .notice-pill.is-fail{transform:translateX(-50%) translateY(calc(-1 * (var(--biq-notice-h, 44px) + 10px)));}
 /* ...and the page gets the pill's room at its foot, so the last row can scroll clear of it. */
 html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-notice-h, 44px) + 10px);}
 /* THE BRAND LINE at the top of Help and FAQ, Known issues and Privacy (round 4, 2 Dec 2026): the app's
