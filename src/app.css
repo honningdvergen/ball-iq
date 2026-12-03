@@ -1173,6 +1173,12 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .toggle-knob{width:18px;height:18px;border-radius:50%;background:white;position:absolute;top:3px;transition:left 0.2s cubic-bezier(0.22,1,0.36,1);box-shadow:0 1px 3px rgba(0,0,0,0.3);}
 .toggle.on .toggle-knob{left:21px;}
 .toggle.off .toggle-knob{left:3px;}
+/* A switch that cannot be used (Daily reminders while notifications are blocked; SettingsScreen.jsx):
+   off, a line inside its track and a grey knob, so it still reads as a switch (round 7, 3 Dec 2026). */
+.toggle:disabled{cursor:default;box-shadow:inset 0 0 0 1.5px var(--t3);}
+.toggle:disabled .toggle-knob{background:var(--t3);box-shadow:none;}
+/* Daily reminders' line, which can run to two lines, keeps clear of its switch. */
+.settings-row.sr-remind{gap:16px;}
 .size-btns{display:flex;gap:5px;}
 .size-btn{padding:11px 14px;min-height:44px;border-radius:6px;font-size:12px;font-weight:600;border:1px solid var(--border);background:var(--s2);color:var(--t2);cursor:pointer;transition:all 0.13s;font-family:inherit;-webkit-appearance:none;appearance:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;}
 .size-btn.on{background:var(--accent-dim);border-color:var(--accent-b);color:var(--accent);}

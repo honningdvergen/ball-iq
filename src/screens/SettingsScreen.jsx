@@ -20,15 +20,19 @@ import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { rich } from "../i18n/rich.jsx";
 import BackArrow from "../components/BackArrow.jsx";
 
+// A switch that cannot be used (Daily reminders while the phone or the browser
+// blocks notifications) is drawn off, with a lined track and a grey knob
+// (app.css, .toggle:disabled). Until round 7 (3 Dec 2026) it was the live
+// switch at 0.4, whose track all but vanished: the knob read as a stray dot.
 export function SettingsToggle({ val, onChange, label, disabled }) {
+  const on = !!val && !disabled;
   return (
     <button
-      className={`toggle ${val ? "on" : "off"}`}
+      className={`toggle ${on ? "on" : "off"}`}
       role="switch"
-      aria-checked={val}
+      aria-checked={on}
       aria-label={label}
       disabled={disabled}
-      style={disabled ? { opacity: 0.4, cursor: "default" } : undefined}
       onClick={() => { if (!disabled) onChange(!val); }}
     >
       <div className="toggle-knob" />
@@ -335,7 +339,7 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
         <div className="settings-section">
           <div className="ds-eyebrow settings-section-title">{t("nav.notifications")}</div>
           <div className="settings-card">
-            <div className="settings-row">
+            <div className="settings-row sr-remind">
               <div className="sr-left">
                 <div className="sr-label">{t("st.remind")}</div>
                 <div className="sr-desc">

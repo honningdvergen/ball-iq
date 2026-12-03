@@ -46,6 +46,15 @@
 // "Nice, you’re a natural", and "It&#x27;s Cristiano Ronaldo — the all-time record holder. You&#x27;ll pick
 // these up fast!" becomes "It’s Cristiano Ronaldo, the all-time record holder. You’ll pick these up fast!"
 // (no dash, curly apostrophes). Script: ball-iq-audit/2026-12-03/onboarding2-build/how/golden.py, rule copy_no_dash.
+// INTENDED CHANGE, 3 Dec 2026 (round 7, the blocked Daily reminders switch): a switch that cannot
+// be used is drawn off with a lined track and a grey knob, not the live switch at 0.4; the row keeps
+// its line clear of the switch; the blocked lines lose their dash. Four entries were replaced, and
+// only those: the four "settings: ..." entries with a Daily reminders row. The golden was proven to
+// re-serialise byte for byte, and each of the 96 old entries, rewritten by one rule, equals its new
+// render byte for byte (92 unchanged). The rule: the row's class settings-row is settings-row
+// sr-remind; "Blocked — open" is "Blocked. Open" and "Blocked — allow" is "Blocked. Allow"; the
+// disabled switch loses style="opacity:0.4;cursor:default" and gains aria-checked="false" (it had
+// none, as its value was undefined).
 // INTENDED CHANGE, 3 Dec 2026 (round 7, the card's labels at 320): the Ball IQ card without the kit
 // (a mate's card, the invite-link player's card) reads three variables with today's values as their
 // fallbacks. Eight entries were replaced, and only those: "profile: anonymous invite player, rated"
