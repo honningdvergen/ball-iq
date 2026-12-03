@@ -38,9 +38,9 @@ const widestWord = (el) => {
  * line; else every chip's name takes the 13.5 step (data-fit="s"), so two
  * names side by side are never two sizes, and the chip keeps today's look.
  * With `narrow` (Top 10 in turns' two chips), a name that still does not fit
- * gives both chips the narrow layout (data-narrow on the row): the name takes
- * the chip's top line to its right edge, at its own size, and the count drops
- * beside the strike marks; then the 13.5 step again. A name that still does
+ * gives both chips the narrow layout (data-narrow on the row): the disc goes,
+ * so the name has the room up to the count, at its own size; then the 13.5
+ * step again. A name that still does
  * not fit runs to two lines (data-fit="w"); if one of its words alone is wider
  * than the chip, every name takes 11 and wraps between words (data-fit="x").
  */
