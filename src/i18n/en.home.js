@@ -626,4 +626,6 @@ export default {
   'ap.snagSubTab': 'The rest of the app is fine. Try\u00a0again, or pick another tab.',
   // The offline pill when a sign-in tap cannot open offline (3 Dec 2026; en.js has the why).
   'ap.offlineSignIn': 'You’re offline. Signing\u00a0in needs a connection.',
+  // The notice pill after the self-heal's reload (3 Dec 2026; en.js has the why).
+  'ap.healNote': 'That screen didn’t load. Try it again.',
 };

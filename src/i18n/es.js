@@ -2459,4 +2459,6 @@ export default {
   'mp.midGame': 'A mitad de partida',
   'mp.beforeLeft_one': '{n} punto antes de que se fuera',
   'mp.beforeLeft_other': '{n} puntos antes de que se fuera',
+  // La píldora tras la recarga que repara la app (3 Dec 2026). Not yet read by a native reviewer.
+  'ap.healNote': 'Esa pantalla no se cargó. Inténtalo de nuevo.',
 };

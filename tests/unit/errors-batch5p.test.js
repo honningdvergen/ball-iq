@@ -43,8 +43,18 @@ describe('errors that used to be silent or a dead end', () => {
     expect(s).toContain('if (gameSlug || clubSlug || quizSlug) sessionStorage.setItem("biq_deeplink", JSON.stringify({ u: window.location.pathname + window.location.search + window.location.hash, t: Date.now() }));');
     const m = read('main.jsx');
     const heal = m.slice(m.indexOf('const heal = '), m.indexOf("window.addEventListener('vite:preloadError'"));
-    expect(heal).toMatch(/sessionStorage\.getItem\('biq_deeplink'\)[\s\S]{0,200}sessionStorage\.removeItem\('biq_deeplink'\)[\s\S]{0,300}window\.history\.replaceState\(window\.history\.state, '', d\.u\)[\s\S]{0,200}window\.location\.reload\(\)/);
+    expect(heal).toMatch(/sessionStorage\.getItem\('biq_deeplink'\)[\s\S]{0,200}sessionStorage\.removeItem\('biq_deeplink'\)[\s\S]{0,300}window\.history\.replaceState\(window\.history\.state, '', d\.u\)[\s\S]{0,800}window\.location\.reload\(\)/);
+    // (3 Dec 2026, round 9: {0,800}, was {0,200}: the heal note for a tapped screen now sits
+    // between the two. The order pinned is the same.)
     // only after the guard: a guarded (second) failure never rewrites the address
     expect(heal.indexOf("sessionStorage.getItem('biq_deeplink')")).toBeGreaterThan(heal.indexOf('if (!guarded) return'));
+  });
+  // 3 Dec 2026, round 9: after the heal's reload, a screen the player opened lands on Home in silence.
+  it('the heal marks a reload a tap led to, and Home says why in the notice pill', () => {
+    const m = read('main.jsx');
+    expect(m).toContain("if (!relinked && window.__biqAppUp && Date.now() - (window.__biqTapAt || 0) < 10 * 1000) sessionStorage.setItem('biq_heal_note', String(Date.now()))");
+    expect(m).toContain("window.addEventListener('pointerdown', tapped, true)");
+    const s = read('App.jsx');
+    expect(s).toContain('if (at && Date.now() - at < 60 * 1000) showToast(tl("ap.healNote"), 4200, "fail");');
   });
 });
