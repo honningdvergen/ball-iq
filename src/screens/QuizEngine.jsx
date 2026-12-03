@@ -581,6 +581,9 @@ const CTA_INSET = (() => {
   // typed answer has no tile).
   useEffect(() => {
     if (!gotIt || wide) { setFly(null); return; }
+    // Measured once the panel is up: its effect (above) may scroll the page to clear the last tile,
+    // and a "+1" placed before that scroll floated over the panel's edge at 320 (3 Dec 2026).
+    if (!panelUp) return;
     try {
       if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
       const wrap = wrapRef.current;
@@ -594,7 +597,7 @@ const CTA_INSET = (() => {
       if (g.bottom < 0 || g.top > window.innerHeight) { setFly({ stay: true, style: { left: r.right - 64, top: midY - 14 } }); return; }
       setFly({ stay: false, style: { left: r.right - 64, top: midY - 14, "--dx": `${g.left + g.width / 2 - (r.right - 44)}px`, "--dy": `${g.top - midY}px` } });
     } catch { /* no window */ }
-  }, [gotIt, idx, wide]);
+  }, [gotIt, idx, wide, panelUp]);
 
   // A NEW QUESTION STARTS AT THE TOP. The scroll above moves the page to show
   // the explanation, and nothing moved it back: the next question is shorter,

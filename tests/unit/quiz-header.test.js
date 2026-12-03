@@ -285,3 +285,11 @@ describe('true or false on the phone (3 Dec 2026)', () => {
     expect(css).toMatch(/\.qq-o\.is-tf:not\(\.is-ok\):not\(\.is-no\) \.qq-w\{background:transparent;box-shadow:inset 0 0 0 1\.5px var\(--bd2\);\}/);
   });
 });
+
+describe('the "+1" is placed after the reveal scroll (3 Dec 2026)', () => {
+  it('waits for the panel, whose effect may scroll the page, before measuring the tile and the step', () => {
+    const qe = read('screens/QuizEngine.jsx');
+    expect(qe).toMatch(/if \(!gotIt \|\| wide\) \{ setFly\(null\); return; \}[\s\S]{0,300}if \(!panelUp\) return;/);
+    expect(qe).toContain('}, [gotIt, idx, wide, panelUp]);');
+  });
+});
