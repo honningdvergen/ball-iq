@@ -10,6 +10,10 @@
 /* Names are never cut (2 Dec 2026, design batch 3): "Borussia Mönchengladbach" and
    "Champions League" ended in "…" at 320. The name wraps; the site name keeps its place. */
 .rc-eye span:first-child{min-width:0;overflow-wrap:anywhere;text-wrap:balance;}
+/* A club's or league's name on a line of its own, wrapping at spaces only (3 Dec 2026). */
+.rc-name{display:flex;align-items:center;margin-top:6px;font-size:13px;line-height:1.25;font-weight:700;color:rgba(255,255,255,0.92);-webkit-text-fill-color:rgba(255,255,255,0.92);}
+.rc-name span{flex:1;min-width:0;overflow-wrap:normal;word-break:normal;}
+.rc-name .rc-badge{flex:none;}
 .rc-site{flex:none;font-weight:800;color:rgba(255,255,255,0.92);-webkit-text-fill-color:rgba(255,255,255,0.92);}
 .rc-hero{display:flex;align-items:center;gap:16px;margin-top:20px;min-height:72px;}
 .rc-num{flex:none;display:flex;align-items:baseline;font-variant-numeric:tabular-nums;}
@@ -50,7 +54,7 @@
    square whatever the radius, and the app still runs on iOS 15. The negative
    margin gives back the 5px the ring adds, so the dot keeps its place. */
 .rc-k.is-star i{box-sizing:content-box;margin:-5px;padding:2.5px;border:2.5px solid #FFD34D;background-clip:content-box;}
-.rc-k em{font-style:normal;font-size:11.5px;line-height:1;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums;color:rgba(255,255,255,0.5);-webkit-text-fill-color:rgba(255,255,255,0.5);}
+.rc-k em{font-style:normal;font-size:12px;line-height:1;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums;color:rgba(255,255,255,0.5);-webkit-text-fill-color:rgba(255,255,255,0.5);}
 .rc-k.is-in em{color:rgba(255,255,255,0.9);-webkit-text-fill-color:rgba(255,255,255,0.9);}
 .rc-k.is-star em{font-weight:800;color:#FFD34D;-webkit-text-fill-color:#FFD34D;}
 .rc-note{margin:16px 0 0;font-size:14px;line-height:1.35;font-weight:600;color:rgba(255,255,255,0.84);-webkit-text-fill-color:rgba(255,255,255,0.84);}
@@ -68,7 +72,7 @@
    the dots were 34 wide and 7 to 12px apart. At 24 the dots are 20px or more
    apart on every phone and the rings, 5px out, cannot touch.) */
 /* The smallest phones: the discs and the score step down so nothing wraps. */
-@media (max-width: 359px){.rc{padding:18px 16px 20px;}.rc-num b{font-size:60px;}.rc-num > span{font-size:23px;}.rc-v{font-size:18px;}.rc-hero{gap:12px;}.rc-k{width:26px;}.rc-k i{width:22px;height:22px;}.rc-k em{font-size:10.5px;}}
+@media (max-width: 359px){.rc{padding:18px 16px 20px;}.rc-num b{font-size:60px;}.rc-num > span{font-size:23px;}.rc-v{font-size:18px;}.rc-hero{gap:12px;}.rc-k{width:26px;}.rc-k i{width:22px;height:22px;}}
 @media (prefers-reduced-motion: reduce){.rc,.rc-say{animation:none;}}
 /* ROUND TWO OF THE FINISH (24 Nov 2026, Footle and the Daily 7). The screen's
    header names the game, so the card has no top line (.is-bare) and starts at
