@@ -94,14 +94,14 @@ export default {
   'home.done.titleFour': 'Los cuatro, listos',
   'home.done.title': 'Los {n}, listos',
   'home.done.next': 'Más en {time}',
-  'home.mp.sub': 'En vivo contra tus amigos',
+  'home.mp.sub': 'En vivo contra tus colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'home.mp.invite': 'Invitar',
-  'home.mp.inviteAria': 'Crear una sala e invitar a amigos',
+  'home.mp.inviteAria': 'Crear una sala e invitar a colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   // Not yet read by a native reviewer (27 Nov 2026).
   'home.mp.title': 'Jugar en línea',
   'home.pass.title': 'Multijugador local',
   'home.pass.sub': 'Un móvil · de 2 a 6 jugadores',
-  'home.league.title': 'Liga de amigos',
+  'home.league.title': 'Liga de colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   // 1 Dec 2026. Not yet read by a native reviewer.
   'home.league.sub': 'Puntúa de lunes a domingo',
   'home.league.start': 'Crear',
@@ -120,7 +120,7 @@ export default {
   'home.rail.bestScore': 'Mejor resultado',
   'home.rail.strongest': 'Punto fuerte',
   'home.rail.formEmpty': 'Juega una partida para ver tu forma.',
-  'home.mates': 'Con tus amigos',
+  'home.mates': 'Con tus colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'home.finder.label': 'Busca tu club',
   'home.quiz.title': 'Quiz',
   'home.quiz.sub': 'Club o liga · diez preguntas', // 30 Nov 2026: not yet read by a native reviewer
@@ -140,7 +140,7 @@ export default {
   'home.mode.hotstreakDesc': '60 segundos',
   'home.comingSoon': 'Próximamente: {list}',
   'home.appBanner.title': 'Lleva {app} a todas partes',
-  'home.appBanner.sub': 'Tu racha, tu media y tus amigos van con tu cuenta: en el móvil o en cualquier navegador.',
+  'home.appBanner.sub': 'Tu racha, tu media y tus colegas van con tu cuenta: en el móvil o en cualquier navegador.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   // Apple's and Google's own Spanish badge wording.
   'store.appStore.aria': 'Descárgalo en el App Store',
   'store.appStore.eyebrow': 'Descárgalo en el',
@@ -477,7 +477,7 @@ export default {
   'dd.sendMateNote': 'Recibe el mismo reto e intenta ganarte.',
   'dd.shareOnly': 'Solo compartir mi resultado',
   'dd.league': '¿Hacemos una liga?',
-  'dd.leagueStart': 'Crea una liga con tus amigos',
+  'dd.leagueStart': 'Crea una liga con tus colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'dd.leagueShort': 'Crea una liga',
   'dd.dayDoneShort': '{n} de {total} hechos',
   'dd.distShort': 'Todos los resultados',
@@ -679,7 +679,7 @@ export default {
   'st.signedIn': 'Sesión iniciada',
   'st.loading': '{e} · cargando el perfil…',
   'st.guest': 'Juegas como invitado',
-  'st.guestSub': 'Regístrate para jugar online con amigos y guardar tu progreso en todos tus dispositivos',
+  'st.guestSub': 'Regístrate para jugar online con colegas y guardar tu progreso en todos tus dispositivos', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'st.signIn': 'Inicia sesión / Crea una cuenta',
   'st.gameplay': 'Juego',
   'st.timer': 'Temporizador',
@@ -721,7 +721,7 @@ export default {
   'st.clearSeen': 'Borrar historial de preguntas',
   'st.clearSeenSub': 'Las preguntas vistas hace poco pueden volver a salir ya',
   'st.blocked': 'Usuarios bloqueados',
-  'st.blockedSub': 'Gestiona a quién has bloqueado en la búsqueda de amigos',
+  'st.blockedSub': 'Gestiona a quién has bloqueado en la búsqueda de colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'st.delete': 'Eliminar cuenta',
   'st.deleteSub': 'Borra para siempre tu perfil y tus datos',
   'st.deleteGuest': 'Inicia sesión para gestionar tu cuenta',
@@ -740,7 +740,7 @@ export default {
   'st.signOutQ': '¿Cerrar sesión?',
   'st.signOutBody': '¿Cerrar sesión de tu cuenta de {app} en este dispositivo? Tu progreso sigue sincronizado: vuelve a entrar cuando quieras y sigue donde lo dejaste.',
   'st.deleteTitle': 'Eliminar cuenta',
-  'st.deleteBody': 'Se borrarán para siempre tu perfil, tus resultados, tus amigos y todo tu historial. No se puede deshacer.',
+  'st.deleteBody': 'Se borrarán para siempre tu perfil, tus resultados, tus colegas y todo tu historial. No se puede deshacer.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'st.deleting': 'Eliminando…',
   'st.deleteForever': 'Eliminar para siempre',
   'ic.install': 'Instalar',
@@ -848,7 +848,7 @@ export default {
   'pf.cancelFail': 'No se pudo cancelar: inténtalo de nuevo',
   'pf.you': 'Tú',
   'pf.YOU': 'TÚ',
-  'pf.find': 'Busca a un amigo por su nombre…',
+  'pf.find': 'Busca a un colega por su nombre…', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'pf.searching': 'Buscando…',
   'pf.none': 'No hay jugadores con ese nombre: prueba con otro',
   'pf.noneTip': 'Escribe su nombre exactamente igual, con los espacios',
@@ -860,16 +860,16 @@ export default {
   'pf.pending': 'Pendientes',
   'pf.pendingDots': 'Pendiente…',
   'pf.cancelReq': 'Cancelar la solicitud de amistad',
-  'pf.friends': 'Tus amigos',
-  'pf.loadingFriends': 'Cargando amigos',
-  'pf.loadFail': 'No se pudieron cargar tus amigos: revisa tu conexión.',
+  'pf.friends': 'Tus colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
+  'pf.loadingFriends': 'Cargando colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
+  'pf.loadFail': 'No se pudieron cargar tus colegas: revisa tu conexión.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'pf.retry': 'Reintentar',
-  'pf.noFriends': 'Aún no tienes amigos',
+  'pf.noFriends': 'Aún no tienes colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'pf.noFriendsSub': 'Búscalos arriba o comparte tu perfil para invitarlos.',
-  'pf.invite': 'Invitar a un amigo',
+  'pf.invite': 'Invitar a un colega', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'pf.view': 'Ver el perfil de {name}',
   'pf.challenge': 'Retar',
-  'pf.lb': 'Clasificación de amigos',
+  'pf.lb': 'Clasificación de colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'pf.loadingProfile': 'Cargando el perfil…',
   'pf.loadProfileFail': 'No se pudo cargar este perfil.',
   'pf.more': 'Más opciones para {name}',
@@ -1029,7 +1029,7 @@ export default {
   'toast.emailWrong': '✗ Era {a}. Te esperan las siete de hoy',
   'sn.aria': 'Pon tu nombre en el reto',
   'sn.title': '¿De parte de quién?',
-  'sn.body': 'Tus amigos verán {b} con tu nombre.',
+  'sn.body': 'Tus colegas verán {b} con tu nombre.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'sn.quote': '«supera mi {n}/7»',
   'sn.placeholder': 'Nombre',
   'sn.nameAria': 'Tu nombre',
@@ -1099,7 +1099,7 @@ export default {
   'share.mpDlg': 'Compartir invitación',
   'share.mpCodeCopied': 'Código copiado',
   'share.mpCopyFail': 'No se pudo copiar: mantén pulsado para copiarlo',
-  'share.mpInviteCopied': 'Invitación copiada: pégasela a un amigo',
+  'share.mpInviteCopied': 'Invitación copiada: pégasela a un colega', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'share.mpShareFail': 'No se pudo compartir: copia el código',
   'share.mpAgainst': ' contra {name}',
   'share.mpDraw': '🤝 Empate total{opp} en {app}: lo decidimos en la revancha. ¡Únete!',
@@ -1217,7 +1217,7 @@ export default {
   't10t.more_one': 'y {count} más',
   't10t.more_other': 'y {count} más',
   't10t.pick': 'Elige un nombre de la lista',
-  'rs.passSub': 'Juega contra un amigo en este móvil',
+  'rs.passSub': 'Juega contra un colega en este móvil', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   't10t.another': 'Jugar otra lista',
   't10t.swap': 'Misma lista, empieza otro',
   't10t.loading': 'Cargando las listas…',
@@ -1488,18 +1488,18 @@ export default {
   'oh.pitch': '¿Quién sabe más, tú o tus colegas?',
   // Una coma, no un punto medio: en español la línea ocupa dos renglones en casi todos los móviles.
   'oh.pitchSub': 'Diez preguntas en directo, hasta 8 jugadores',
-  'oh.challenge': 'Reta a tus amigos',
+  'oh.challenge': 'Reta a tus colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'oh.create': 'Crear sala',
   'oh.codeHead': '¿Tienes un código?',
   'oh.codePh': 'Escríbelo aquí',
   'oh.codeAria': 'Código de sala',
   'oh.join': 'Entrar',
-  'oh.codeHint': 'Los códigos tienen 6 caracteres: pídeselo a tu amigo.',
+  'oh.codeHint': 'Los códigos tienen 6 caracteres: pídeselo a tu colega.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'oh.recent': 'Rivales recientes',
   'oh.won': 'Ganada {line}',
   'oh.lost': 'Perdida {line}',
   'oh.rematch': 'Revancha',
-  'oh.challengeFriend': 'Reta a un amigo',
+  'oh.challengeFriend': 'Reta a un colega', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'oh.viewProfile': 'Ver el perfil de {name}',
   'oh.challengeBtn': 'Retar',
   'oh.localAria': 'Multijugador local en un móvil',
@@ -1542,7 +1542,7 @@ export default {
   'mp.createFail': 'No se ha podido crear la sala. Revisa tu conexión y vuelve a intentarlo.',
   'mp.enterCode': 'Escribe el código de sala de 6 caracteres',
   'mp.full': 'Esta sala está llena',
-  'mp.noRoom': 'No hay ninguna sala con ese código: compruébalo con tu amigo',
+  'mp.noRoom': 'No hay ninguna sala con ese código: compruébalo con tu colega', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'mp.notAccepting': 'Esta sala no admite jugadores ahora mismo',
   'mp.joinFail': 'No has podido entrar en la sala. Revisa tu conexión y vuelve a intentarlo.',
   'mp.joiningAria': 'Entrando en la sala',
@@ -1577,7 +1577,7 @@ export default {
   'mp.you': '(tú)',
   'mp.hostAria': 'Anfitrión',
   'mp.host': 'Anfitrión',
-  'mp.openSeat': 'Hueco libre: invita a un amigo',
+  'mp.openSeat': 'Hueco libre: invita a un colega', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'mp.nameAria': 'Tu nombre en la partida',
   'mp.playingAs': 'Juegas como {name}: toca para cambiarlo',
   'mp.modeSurvival': 'A muerte: un fallo y estás fuera',
@@ -1602,17 +1602,17 @@ export default {
   'mp.notFound': 'La sala no existe o ya no está activa',
   'mp.playD7': 'Juega al Daily 7 de hoy →',
   'mp.requestFail': 'No se ha podido enviar la solicitud. Vuelve a intentarlo',
-  'mp.saveAddOne': 'Guarda tus estadísticas y añade a {name} como amigo',
-  'mp.saveAddMany': 'Guarda tus estadísticas y añade a estos jugadores como amigos',
+  'mp.saveAddOne': 'Guarda tus estadísticas y añade a {name} como colega', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
+  'mp.saveAddMany': 'Guarda tus estadísticas y añade a estos jugadores como colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'mp.them': 'tu rival',
   'mp.rivals': 'Tus rivales',
   'mp.gg': 'Buen partido: sigue jugando contra ellos',
   'mp.played': 'Habéis jugado {n} veces',
   'mp.playerLc': 'jugador',
   'mp.sentTo': 'Solicitud de amistad enviada a {name}',
-  'mp.addAria': 'Añadir a {name} como amigo',
+  'mp.addAria': 'Añadir a {name} como colega', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'mp.reqSent': 'Solicitud enviada',
-  'mp.addFriend': 'Añadir amigo',
+  'mp.addFriend': 'Añadir colega', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'mp.updateFail': 'No se ha podido actualizar. Revisa tu conexión.',
   'mp.loadFailDot': 'No se han podido cargar las preguntas. Revisa tu conexión.',
   'mp.nextFail': 'No se ha podido empezar la siguiente ronda. Vuelve a intentarlo.',
@@ -1708,13 +1708,13 @@ export default {
   'au.err.rate': 'Demasiados intentos ahora mismo. Espera un minuto y vuelve a probar.', // Reworded 3 Dec 2026, not yet read by a native reviewer.
   'au.err.noUser': 'No encontramos ninguna cuenta con ese correo. ¿Te registras?',
   'au.p.online': 'Regístrate para jugar online',
-  'au.p.online.s': 'Crea una cuenta gratis para retar a tus amigos en 1 contra 1 en directo, y conserva tus estadísticas y tu racha.',
-  'au.p.invite': 'Regístrate para invitar a un amigo',
+  'au.p.online.s': 'Crea una cuenta gratis para retar a tus colegas en 1 contra 1 en directo, y conserva tus estadísticas y tu racha.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
+  'au.p.invite': 'Regístrate para invitar a un colega', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'au.p.invite.s': 'Crea una cuenta gratis para abrir una sala y mandarle el enlace a tu colega. Es un momento.',
-  'au.p.friends': 'Regístrate para añadir amigos',
-  'au.p.friends.s': 'Crea una cuenta gratis para añadir amigos, comparar puntuaciones y retarlos.',
-  'au.p.leaderboard': 'Regístrate para competir con tus amigos',
-  'au.p.leaderboard.s': 'Crea una cuenta gratis para añadir amigos, ver quién va primero en tu clasificación y conservar tu progreso en cualquier dispositivo.',
+  'au.p.friends': 'Regístrate para añadir colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
+  'au.p.friends.s': 'Crea una cuenta gratis para añadir colegas, comparar puntuaciones y retarlos.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
+  'au.p.leaderboard': 'Regístrate para competir con tus colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
+  'au.p.leaderboard.s': 'Crea una cuenta gratis para añadir colegas, ver quién va primero en tu clasificación y conservar tu progreso en cualquier dispositivo.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'au.save': 'Guarda tu progreso',
   'au.p.save.s': 'Crea una cuenta gratis para que tus XP, estadísticas y racha te sigan a cualquier dispositivo, y para avisarte cuando salgan los retos de mañana.',
   'au.p.upgrade.s': 'Añade un correo y una contraseña para conservar tus estadísticas, XP y partidas: todo lo que jugaste como invitado se viene contigo, y te avisaremos cuando salgan los retos de mañana.',
@@ -1735,7 +1735,7 @@ export default {
   'au.ourEnd': 'Algo ha fallado por nuestra parte: vuelve a probar.',
   'au.socialFail': 'No se ha podido iniciar sesión con {label}: vuelve a probar o usa tu correo.',
   'au.hero': '¿Cuánto Ball IQ tienes?',
-  'au.heroSub': 'Guarda tu racha, lidera la clasificación de tus amigos y reta a quien quieras en 1 contra 1 online.',
+  'au.heroSub': 'Guarda tu racha, lidera la clasificación de tus colegas y reta a quien quieras en 1 contra 1 online.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'au.expired': 'Hola de nuevo: inicia sesión para seguir con tu racha. Tus XP y estadísticas están a salvo.',
   'au.login': 'Iniciar sesión',
   'au.apple': 'Continuar con Apple',
@@ -1990,16 +1990,16 @@ export default {
   'nc.empty': 'No tienes nada pendiente',
   'nc.emptySub': 'Aquí aparecen las solicitudes de amistad y las invitaciones.',
   'nc.invited': '{name} te ha invitado a jugar',
-  'nc.aFriend': 'Un amigo',
+  'nc.aFriend': 'Un colega', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'nc.join': 'Entrar',
   'nc.dismiss': 'Descartar',
   'nc.viewProfile': 'Ver el perfil de {name}',
   'nc.viewProfileBare': 'Ver el perfil',
-  'nc.wants': '{name} quiere ser tu amigo',
+  'nc.wants': '{name} quiere ser tu colega', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'nc.someone': 'Alguien',
   'nc.accept': 'Aceptar',
   'nc.decline': 'Rechazar',
-  'nc.added': '✓ Amigo añadido',
+  'nc.added': '✓ Colega añadido', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'nc.declined': 'Solicitud rechazada',
   'nc.updateFail': 'No se ha podido actualizar: vuelve a probar',
   'nc.expired': 'La sala de esta invitación ya ha caducado',
@@ -2007,19 +2007,19 @@ export default {
   'faq.close': 'Cerrar la ayuda',
   'faq.sub': 'Respuestas rápidas a las dudas más habituales.',
   'faq.stuck': '¿Sigues atascado? Escríbenos a {mail}.',
-  'faq.online.q': '¿Cómo juego online con mis amigos?',
-  'faq.online.a': 'Toca «Multijugador» en la pantalla de inicio y elige Multijugador online. El anfitrión toca «Crear sala» y recibe un código de sala de 6 caracteres (por ejemplo, ABC123). Comparte el código con hasta siete amigos: tocan «Entrar con código», lo escriben y aparecen en tu sala. En cuanto haya entrado al menos un amigo, el anfitrión toca «Empezar partida» y todos jugáis las mismas preguntas en directo. ¿Prefieres una partida rápida en local? «Multijugador local» sigue sirviendo para pasaros el móvil.',
+  'faq.online.q': '¿Cómo juego online con mis colegas?', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
+  'faq.online.a': 'Toca «Multijugador» en la pantalla de inicio y elige Multijugador online. El anfitrión toca «Crear sala» y recibe un código de sala de 6 caracteres (por ejemplo, ABC123). Comparte el código con hasta siete colegas: tocan «Entrar con código», lo escriben y aparecen en tu sala. En cuanto haya entrado al menos un colega, el anfitrión toca «Empezar partida» y todos jugáis las mismas preguntas en directo. ¿Prefieres una partida rápida en local? «Multijugador local» sigue sirviendo para pasaros el móvil.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'faq.invite.q': '¿Cómo comparto una invitación al multijugador?',
-  'faq.invite.a': 'Lo más fácil: lee en voz alta el código de 6 caracteres de tu sala y tu amigo lo escribe en «Entrar con código». También puedes compartir un enlace de invitación: balliq.app/join/ABC123 (con el código de tu sala). Quien toque el enlace irá directo a entrar en la sala en cuanto haya iniciado sesión.',
-  'faq.late.q': '¿Y si mi amigo llega tarde o pierde la conexión?',
-  'faq.late.a': 'Tus amigos pueden entrar en la sala en cualquier momento antes de que el anfitrión empiece. Si alguien pierde la conexión durante una partida, sus respuestas se quedan en la sala y la partida sigue para los demás. Al reconectar, vuelve a la pregunta actual con su puntuación intacta.',
+  'faq.invite.a': 'Lo más fácil: lee en voz alta el código de 6 caracteres de tu sala y tu colega lo escribe en «Entrar con código». También puedes compartir un enlace de invitación: balliq.app/join/ABC123 (con el código de tu sala). Quien toque el enlace irá directo a entrar en la sala en cuanto haya iniciado sesión.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
+  'faq.late.q': '¿Y si mi colega llega tarde o pierde la conexión?', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
+  'faq.late.a': 'Tus colegas pueden entrar en la sala en cualquier momento antes de que el anfitrión empiece. Si alguien pierde la conexión durante una partida, sus respuestas se quedan en la sala y la partida sigue para los demás. Al reconectar, vuelve a la pregunta actual con su puntuación intacta.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'faq.footle.q': '¿Qué es Footle?',
   'faq.footle.a': 'Footle es nuestro juego diario de palabras de fútbol: adivina el nombre por el que se conoce a un futbolista en 6 intentos. Normalmente es un apellido y a veces una leyenda de un solo nombre, como Pelé o Xavi. Todos tenemos el mismo jugador cada día, y cambia a medianoche.',
   'faq.delete.q': '¿Cómo elimino mi cuenta?',
-  'faq.delete.a': 'Ve a Ajustes → Cuenta → Eliminar cuenta. Así se borran para siempre todos tus datos, incluidos tu perfil, tus puntuaciones, tus amigos y tu historial de partidas.',
+  'faq.delete.a': 'Ve a Ajustes → Cuenta → Eliminar cuenta. Así se borran para siempre todos tus datos, incluidos tu perfil, tus puntuaciones, tus colegas y tu historial de partidas.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'faq.offline.q': '¿Ball IQ funciona sin conexión?',
   'faq.offline.a': 'La mayoría de los modos funcionan sin conexión: tus puntuaciones se guardan en el móvil y se sincronizan cuando vuelves a tener conexión.',
-  'faq.search.q': '¿Por qué no encuentro a mi amigo al buscarlo?',
+  'faq.search.q': '¿Por qué no encuentro a mi colega al buscarlo?', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'faq.search.a': 'Asegúrate de que se ha registrado y tiene nombre de usuario. La búsqueda no distingue mayúsculas, pero el nombre de usuario tiene que coincidir exactamente.',
   'faq.report.q': '¿Cómo informo de un problema?',
   'faq.report.a': 'Escríbenos a hello@balliq.app: leemos todos los mensajes.',
@@ -2052,7 +2052,7 @@ export default {
   'ts.streak100': 'Racha de 100 días: eres una leyenda',
   'ts.repaired': 'Racha reparada: {n} días y subiendo',
   'ts.chExpired': 'El reto de {name} ha caducado: juega el Daily 7 de hoy y devuélveselo.',
-  'ts.yourFriend': 'Tu amigo',
+  'ts.yourFriend': 'Tu colega', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'ts.reportFail': 'No se ha podido enviar el aviso: lo revisaremos',
   'ts.reportThanks': 'Gracias: revisaremos esta pregunta',
   'ts.storage': 'Almacenamiento lleno: borra los datos del navegador para seguir guardando tu progreso',
@@ -2107,7 +2107,7 @@ export default {
   'tt.stadiums': 'Estadios',
   'tt.review': 'Repaso de preguntas',
   'tt.dailyReview': 'Repaso del día',
-  'tt.friendProfile': 'Perfil de un amigo',
+  'tt.friendProfile': 'Perfil de un colega', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'tt.blocked': 'Usuarios bloqueados',
   'tt.clubQuiz': 'Quiz de clubes',
   'tt.online': 'Multijugador online',
@@ -2133,7 +2133,7 @@ export default {
   'lr.stay': 'Quedarme',
   'ch.aria': 'Reto del Daily 7',
   'ch.scored': '{name} ha sacado {n}/7',
-  'ch.friendScored': 'Un amigo ha sacado {n}/7',
+  'ch.friendScored': 'Un colega ha sacado {n}/7', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'ch.sameDay': 'Mismo día, las mismas siete preguntas. Supera esa puntuación y asunto zanjado.',
   'ch.yesterday': 'Eso era el Daily 7 de ayer: juega el de hoy y zanjadlo.',
   'ch.play': 'Jugar al Daily 7',
@@ -2141,7 +2141,7 @@ export default {
   'ch.beat': '¡Has ganado a {name}!',
   'ch.level': 'Empate con {name}',
   'ch.takes': 'Esta se la lleva {name}',
-  'ch.yourFriendLc': 'tu amigo',
+  'ch.yourFriendLc': 'tu colega', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'ch.yesterdayScore': ' (puntuación de ayer)',
   'ch.sendBack': 'Devuélveselo 🔁',
   'ch.league': '¿Lo convertimos en una liga?',
@@ -2154,15 +2154,15 @@ export default {
   'lu.keep': 'Sigue jugando para llegar al siguiente nivel',
   'lu.go': '¡Vamos!',
   'fp.who': '¿Quién se apunta?',
-  'fp.onlineSub': 'En directo, con hasta 7 amigos',
+  'fp.onlineSub': 'En directo, con hasta 7 colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'fp.localSub': 'Pasaos el móvil, en la misma sala',
   'jg.title': 'Entra en la partida',
-  'jg.body': 'El código de tu amigo, {code}, está listo. Te llevamos directo a la sala.',
+  'jg.body': 'El código de tu colega, {code}, está listo. Te llevamos directo a la sala.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'jg.app': '¿Tienes la app? Ábrelo allí',
   'jg.guest': 'Jugar como invitado',
   'jg.signIn': 'Regístrate o inicia sesión',
   'pn.title': 'Ponle cara a tu nombre',
-  'pn.sub': 'Tus amigos la verán junto a tu puntuación.',
+  'pn.sub': 'Tus colegas la verán junto a tu puntuación.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'pn.add': 'Añadir',
   'pn.later': 'Luego',
   'nt.iosOff': 'Activa las notificaciones de Ball IQ en los Ajustes de iOS para recibir recordatorios',
@@ -2177,7 +2177,7 @@ export default {
   'us.saveFail': 'No se ha podido guardar: revisa tu conexión y vuelve a probar.',
   'us.aria': 'Elige tu nombre de usuario',
   'us.title': 'Elige tu nombre de usuario',
-  'us.body': 'Así te verán en las clasificaciones y tus amigos. Puedes cambiarlo más tarde en tu perfil.',
+  'us.body': 'Así te verán en las clasificaciones y tus colegas. Puedes cambiarlo más tarde en tu perfil.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'us.ph': 'Tu nombre de usuario',
   'eb.title': 'Algo ha fallado',
   'eb.body': 'Hasta los mejores equipos tienen un mal día. Toca abajo para reiniciar.',

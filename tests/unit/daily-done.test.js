@@ -114,7 +114,7 @@ describe('DailyDone — one panel, four surfaces', () => {
     // The words are keys since i18n step 7 (oh.pitch, oh.codePh, oh.challenge).
     expect(EN['oh.pitch']).toBe('Who knows more, you or your mates?');
     expect([EN['oh.codeHead'], EN['oh.codePh']]).toEqual(['Got a code?', 'Type it here']);
-    expect(EN['oh.challenge']).toBe('Challenge your friends');
+    expect(EN['oh.challenge']).toBe('Challenge your mates'); // "mates" everywhere since round 7 (3 Dec 2026)
     expect(HUB).toContain('t("oh.pitch")');
     expect(HUB.indexOf('t("oh.challenge")')).toBeLessThan(HUB.indexOf('{needsAccount && joinBlock}'));
     expect(HUB.indexOf('t("oh.local")')).toBeLessThan(HUB.indexOf('{needsAccount && joinBlock}'));
