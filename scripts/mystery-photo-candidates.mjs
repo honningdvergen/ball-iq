@@ -929,7 +929,9 @@ const TOP = { yaw: 22, pitch: 12, sharp: 500, faceOrigPx: 340, recentFrom: 2022 
 // and recently retired players should have excellent photos". Playing now or
 // stopped in 2015 or later (ERAS[0], ERAS[1]): sharpness 1000 and a 600 px face.
 const TOP_RECENT = { sharp: 1000, faceOrigPx: 600 };
-const topBar = (man) => (man.era === ERAS[0] || man.era === ERAS[1] ? { ...TOP, ...TOP_RECENT } : TOP);
+// A legend with no career on file can land in ERAS[1] (Maldini, retired 2009;
+// van der Sar, 2011): anyone born before 1971 takes the older cameras' bar.
+const topBar = (man) => (man.era === ERAS[0] || (man.era === ERAS[1] && (byId.get(man.id)?.born || 0) >= 1971) ? { ...TOP, ...TOP_RECENT } : TOP);
 const facePxOrig = (c) => (c.cloud?.measures?.facePx || 0) * (c.original?.w || 0) / (c.thumb?.w || THUMB_W);
 const isTop = (c, man) => {
   const x = c.cloud?.measures;
