@@ -150,8 +150,9 @@ describe('the pre-boot shell is the screen it imitates', () => {
     // tick + accent ink + a pop). The shell is plain JS in index.html and
     // cannot mount a lucide icon, so it carries the same WORDS — the handover
     // to React must not visibly change the sentence.
-    expect(correct[1]).toBe('Nice — you’re a natural');
-    expect(wrong[1]).toBe(`It's ${sample.o[sample.a]} — the all-time record holder. You'll pick these up fast!`);
+    // 3 Dec 2026: no dash in the copy, and one apostrophe (curly) throughout.
+    expect(correct[1]).toBe('Nice, you’re a natural');
+    expect(wrong[1]).toBe(`It’s ${sample.o[sample.a]}, the all-time record holder. You’ll pick these up fast!`);
     // The component's copy is the ob.right / ob.wrong keys in src/i18n/en.js
     // since i18n step 4; the shell must keep their English.
     expect(APP).toMatch(/\{t\("ob\.right"\)\}/);

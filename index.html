@@ -752,7 +752,7 @@
           skip:"Saltar",
           start:"Empezar a jugar",
           play:"¡A jugar!",
-          right:"Bien: se te da de maravilla",
+          right:"Bien, se te da de maravilla",
           wrong:"Es Cristiano Ronaldo, el máximo goleador de la historia. ¡Las irás pillando!"
         };
       }catch(e){}
@@ -787,8 +787,8 @@
          sync" comment with nothing enforcing it; tests/unit/preboot-shell-
          matches-onboarding.test.js now enforces it. */
       var ANSWER=1;               /* ONBOARD_SAMPLE.a — Cristiano Ronaldo */
-      var CORRECT="Nice — you’re a natural";
-      var WRONG="It's Cristiano Ronaldo — the all-time record holder. You'll pick these up fast!";
+      var CORRECT="Nice, you’re a natural";
+      var WRONG="It’s Cristiano Ronaldo, the all-time record holder. You’ll pick these up fast!";
       el.addEventListener('click',function(ev){
         var t=ev.target;
         while(t&&t!==el&&t.tagName!=='BUTTON')t=t.parentNode;

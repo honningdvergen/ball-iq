@@ -16,6 +16,14 @@
 //     row for a player's first days: "dd: footle won in 3, everything on,
 //     loading" and the two Daily 7 results. DailyDone.jsx says why. The only
 //     difference in each is that button.)
+// INTENDED CHANGE, 3 Dec 2026 (the first screen's verdict loses its dash; Alex approved the round 2 first
+// screen at 14:17 Oslo). Two entries were replaced, and only those: "onboarding: answered right" and
+// "onboarding: answered wrong". The golden was proven to re-serialise byte for byte first, the new render
+// was dumped with a temporary copy of this test, every other entry was byte-identical, and each of the two,
+// rewritten by one rule, equals its new render byte for byte. The rule: "Nice — you’re a natural" becomes
+// "Nice, you’re a natural", and "It&#x27;s Cristiano Ronaldo — the all-time record holder. You&#x27;ll pick
+// these up fast!" becomes "It’s Cristiano Ronaldo, the all-time record holder. You’ll pick these up fast!"
+// (no dash, curly apostrophes). Script: ball-iq-audit/2026-12-03/onboarding2-build/how/golden.py, rule copy_no_dash.
 // INTENDED CHANGE, 3 Dec 2026: the Footle review screen (PuzzleReviewScreen) is deleted. No tap had
 // reached it since Home's Footle card left on 6 Sept 2026; Alex: "delete it, we already have a result
 // screen". Its five entries ("review: footle ...") are removed and no other entry changed.
@@ -552,7 +560,7 @@ describe('English that only appears after a tap or is built from parts', () => {
     expect(t('pf.newReq', { name: 'Sam' })).toBe('📩 New friend request from Sam');
     expect(t('pf.reqSent', { name: 'Sam' })).toBe('Friend request sent to Sam ✉️');
     expect(t('st.signOutBody', { app: 'Ball IQ' })).toBe('Sign out of your Ball IQ account on this device? Your progress stays synced — sign back in any time to pick up where you left off.');
-    expect(t('ob.wrong', { a: ONBOARD_SAMPLE.o[ONBOARD_SAMPLE.a] })).toBe("It's Cristiano Ronaldo — the all-time record holder. You'll pick these up fast!");
+    expect(t('ob.wrong', { a: ONBOARD_SAMPLE.o[ONBOARD_SAMPLE.a] })).toBe("It’s Cristiano Ronaldo, the all-time record holder. You’ll pick these up fast!");
     expect(t('dd.shieldsAria', { count: 1 })).toBe('1 streak shield banked: each covers one missed day');
     expect(t('dd.shieldsAria', { count: 2 })).toBe('2 streak shields banked: each covers one missed day');
     expect(t('dd.today', { g: 'Top 10' }) + ' / ' + t('dd.contToday', { g: 'Footle' })).toBe("Today's Top 10 / Continue today's Footle");

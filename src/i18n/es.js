@@ -754,7 +754,8 @@ export default {
   'ic.add': 'Añadir',
   'ob.title': 'Una rápida. Atrévete.',
   'ob.q': '¿Quién ha marcado más goles con su selección en el fútbol masculino?',
-  'ob.right': 'Bien: se te da de maravilla',
+  // 3 Dec 2026: a comma, not a colon, as the English ("Nice, you’re a natural"). Not yet read by a native reviewer.
+  'ob.right': 'Bien, se te da de maravilla',
   'ob.wrong': 'Es {a}, el máximo goleador de la historia. ¡Las irás pillando!',
   'ob.later': 'Primero echo un vistazo',
   'ob.skip': 'Saltar',
