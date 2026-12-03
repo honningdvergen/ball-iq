@@ -495,6 +495,19 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // card, since the house style rules out system emoji). Nine settings entries, and only they. The
 // rule, exact: "Built solo in Norway " followed by the Norway flag emoji becomes "Built solo in
 // Norway". The old golden rewritten by it equals the new render byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (round 8: the Profile of a player who is not signed in moves onto
+// the signed-in Profile's kit; Alex said yes to the drawing). Two entries, and only them:
+// "profile: guest, 4 answered, example dismissed" and "profile: anonymous invite player, rated".
+// The rule, exact: everything before <div class="profile-mobile-identity"> and from
+// <div class="profile-col-right"> on is unchanged. Inside that phone column, a player who has
+// played gets <div class="sp gp-kit">: the rated card is BallIqCardFace with kit (the 92px rating,
+// the kit's ground, the signed-in subline "rank · identity", and "Share my card" inside it as
+// class="sp-share"); part way, the gp-card counting down is unchanged and sits just before it.
+// Then the account block as it was (today's daily row, gp-cta, gp-alt), then "Next up" with the
+// rank row (XP to go) and, when rated, the "Needs work" row, then one "Badges, N of 11" row.
+// Gone from that column: the separate Share card and Weekly Summary buttons, the scouting report
+// and the "Ball IQ: N, Top N%" line. The old golden rewritten by this rule equals the new render
+// byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

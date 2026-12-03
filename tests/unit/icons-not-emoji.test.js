@@ -164,7 +164,8 @@ describe('icons are icons, not emoji', () => {
     expect(home, 'the Home settings button needs its gear').toMatch(/<Settings size=\{18\}/);
     // The name CTA left Home on 2026-09-06 (header anchor); Profile owns it.
     const profile = readFileSync(`${SRC}/screens/ProfileScreen.jsx`, 'utf8');
-    expect(profile, 'the name CTA needs its pencil').toMatch(/<Pencil size=\{13\}/);
+    // (13 on the old not-signed-in card; that card moved onto the kit's 15 on 3 Dec 2026.)
+    expect(profile, 'the name CTA needs its pencil').toMatch(/<Pencil size=\{\d+\}/);
   });
 
   it('the reminder ask is a labelled control, not an anonymous sheet', () => {

@@ -55,12 +55,15 @@ describe('what a signed-in player sees on a phone', () => {
     // For gold those are the drawing's own #4E3D10, #2C2209 and #15120B to within four steps of blue.
     const over = (a) => [255, 193, 7].map((c, i) => Math.round([8, 8, 14][i] + (c - [8, 8, 14][i]) * a));
     expect([over(0.284), over(0.144), over(0.053)]).toEqual([[78, 61, 12], [44, 35, 13], [21, 18, 14]]);
-    // A friend's card and a not-signed-in player's keep the old ground, sweep and all.
-    for (const k of ['friend: loaded', 'profile: anonymous invite player, rated']) {
+    // A friend's card keeps the old ground, sweep and all. A not-signed-in player's card is on the
+    // kit since 3 Dec 2026 (round 8), so it wears this ground too.
+    for (const k of ['friend: loaded']) {
       expect(GOLDEN[k], k).toContain('linear-gradient(118deg');
       expect(GOLDEN[k], k).toContain('box-shadow:0 10px 30px rgba(0,0,0,0.42)');
       expect(GOLDEN[k], k).not.toContain('120% 80% at 28% 12%');
     }
+    expect(GOLDEN['profile: anonymous invite player, rated']).toContain('120% 80% at 28% 12%');
+    expect(GOLDEN['profile: anonymous invite player, rated']).not.toContain('linear-gradient(118deg');
   });
   it('mates on rating, the player among them in their place, then the empty seat', () => {
     const mates = rated.slice(rated.indexOf('sp-mates'), rated.indexOf('>Next up<'));
@@ -176,8 +179,10 @@ describe('the screens behind its rows', () => {
   });
   it('back closes the open screen first: the hook every sheet uses, so App.jsx\'s back handler finds it', () => {
     expect(PROFILE).toContain('useModalA11y({ isOpen: subOpen, onClose: closeSub, ref: subRef, focusContainer: true });');
-    expect(PROFILE).toContain('const subOpen = !!sub && !guestView && isActiveTab;');
-    expect(PROFILE).toContain('useEffect(() => { if ((!isActiveTab || guestView) && sub) setSub(null); }, [isActiveTab, guestView, sub]);');
+    // 3 Dec 2026 (round 8): a not-signed-in player has the ladder and the badge wall behind their
+    // own Next up and Badges rows; the mates screen stays an account's alone.
+    expect(PROFILE).toContain('const subOpen = !!sub && (!guestView || sub !== "mates") && isActiveTab;');
+    expect(PROFILE).toContain('useEffect(() => { if ((!isActiveTab || (guestView && sub === "mates")) && sub) setSub(null); }, [isActiveTab, guestView, sub]);');
     expect(read('src/App.jsx')).toMatch(/if \(closeTopModal\(\)\) return;/);
     // The strip over the tab steps aside only while one is open, and the class leaves with it.
     expect(PROFILE).toContain('root.classList.add("pf-sub");');
@@ -200,13 +205,14 @@ describe('the wide window and the not-signed-in Profile kept their own', () => {
     for (const k of ['profile: guest, 4 answered, example dismissed', 'profile: anonymous invite player, rated']) expect(GOLDEN[k], k).not.toContain('pd-wide-only');
   });
   it('the kit sizes on the card are asked for by this screen alone', () => {
-    expect(PROFILE).toContain('kit={!guestView}');
+    // 3 Dec 2026 (round 8): the Profile asks for them for every player, signed in or not (the
+    // not-signed-in Profile moved onto the kit). A friend's card keeps 86 for the rating, as before.
+    expect(PROFILE).toMatch(/\n\s*kit\n\s*footer=\{kitShare\}\n/);
+    expect(PROFILE).not.toContain('kit={!guestView}');
     expect(FACE).toContain('kit = false, footer }');
-    // A friend's card and a not-signed-in player's: 86 for the rating, 21 for the six, as before.
-    for (const k of ['friend: loaded', 'profile: anonymous invite player, rated']) {
-      expect(GOLDEN[k], k).toContain('font-size:86px');
-      expect(GOLDEN[k], k).not.toContain('font-size:92px');
-    }
+    expect(GOLDEN['friend: loaded']).toContain('font-size:86px');
+    expect(GOLDEN['friend: loaded']).not.toContain('font-size:92px');
+    expect(GOLDEN['profile: anonymous invite player, rated']).toContain('font-size:92px');
   });
   it('the stylesheet starts every rule at the signed-in phone column', () => {
     const body = CSS.replace(/\/\*[\s\S]*?\*\//g, '').replace(/@media[^{]*\{/g, '').replace(/\}\s*\}/g, '}');

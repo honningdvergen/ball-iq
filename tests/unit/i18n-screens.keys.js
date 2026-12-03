@@ -358,24 +358,21 @@ export const STEP4_EN = {
   'pf.sampleCta': "Play today’s 7 to start mine",
   'pf.avatarOf': "{name}'s avatar",
   'pf.avatar': "Profile avatar",
-  'pf.iqLine': "{app}: {iq} — Top {p}%",
   // 25 Nov 2026: six keys left with the framed "Saved on this phone only" row they named, when the
   // Profile of a player who is not signed in was rebuilt (ProfileScreen.jsx; the new words are the
   // gp.* keys, pinned in i18n-step7.keys.js): pf.saveAria, pf.signInFree, pf.saveThis, pf.phoneOnly,
   // pf.guestSub1 and pf.guestSub0. The two below stay: Settings prints them.
+  // 3 Dec 2026 (round 8): seven more left when that guest page moved onto the signed-in Profile's
+  // kit and lost its scouting report, its separate Share card and Weekly Summary buttons and its
+  // non-kit card lines: pf.iqLine, pf.shareCard, pf.saveImage (already printed by nothing),
+  // pf.weekly, pf.playMore, pf.tf and pf.scout.
   'pf.saveAcct': "Save my account",
   'pf.anonSub': "Add an email and password so your stats, games and XP can't be lost.",
-  'pf.shareCard': "Share card",
-  'pf.saveImage': "Save image",
-  'pf.weekly': "Weekly Summary",
   'pf.specialist': "{c} Specialist",
   'pf.allRounder': "Versatile All-Rounder",
   'pf.rising': "Rising Talent",
   'pf.needsWork': "Needs work",
-  'pf.playMore': "Play more to build your card",
   'pf.bestRun': "Best run",
-  'pf.tf': "True/False",
-  'pf.scout': "Scouting Report",
   'pf.scoutD': "Scouting report",
   'pf.playQuiz': "Play a {c} quiz",
   'pf.shareProfile': "Share profile card",

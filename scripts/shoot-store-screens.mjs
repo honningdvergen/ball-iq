@@ -968,11 +968,12 @@ try {
     HTMLAnchorElement.prototype.click = function () {};
     // Since 23 Oct 2026 the card's one button is "Share card", which sends the
     // same PNG; with no share sheet in the browser it falls to the download
-    // path, which is where the blob is caught above.
+    // path, which is where the blob is caught above. Since 3 Dec 2026 it is
+    // "Share my card" inside the card (.sp-share) for a guest too.
     try { Object.defineProperty(navigator, 'canShare', { value: undefined, configurable: true }); } catch {}
     try { Object.defineProperty(navigator, 'share', { value: undefined, configurable: true }); } catch {}
-    const btn = document.querySelector('.card-action-primary')
-      || [...document.querySelectorAll('button')].find((b) => /Share card|Save image/i.test(b.textContent || ''));
+    const btn = document.querySelector('.sp-share, .card-action-primary')
+      || [...document.querySelectorAll('button')].find((b) => /Share my card|Share card|Save image/i.test(b.textContent || ''));
     if (!btn) { reject(new Error('"Share card" button not found on the profile card')); return; }
     btn.click();
     setTimeout(() => reject(new Error('the card blob never arrived')), 20000);

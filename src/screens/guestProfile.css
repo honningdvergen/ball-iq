@@ -82,10 +82,21 @@
 /* The words are 13px; the thumb gets 44 (the padding is taken back as margin, so the line does not grow). */
 .profile-screen .gp-alt button{margin:-14px -6px;padding:14px 6px;border:0;background:none;color:var(--t1);-webkit-text-fill-color:var(--t1);font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
 
-/* A not-signed-in player who has played keeps Share under the account. There it is the quiet
-   button: the account's green is the one loud thing, and two solid greens a thumb apart was the
-   "all screams at me" this kit exists to end. Same button, same handler. */
-.profile-screen .gp-quiet .card-action-primary{background:var(--s1);color:var(--t1);-webkit-text-fill-color:var(--t1);box-shadow:none;}
+/* ── A not-signed-in player who has played (3 Dec 2026, round 8): the signed-in column's kit
+   (.sp, signedProfile.css) with the account where MATES is. The card (or, part way to a rating,
+   the card still counting down, which stands above the column with its own 14 under it), then
+   today's daily 14 under it, the green button 14 under that, its line, and NEXT UP 20 under the
+   line as every section is. Share lives inside the card, so nothing stands under the account. */
+.profile-screen .gp-kit > div:not(.home-section-title) + .gp-list,.profile-screen .gp-kit > * + .gp-cta{margin-top:14px;}
+.profile-screen .gp-kit .gp-alt{margin-bottom:0;}
+/* The shirt face on the kit card stands where the signed-in face does: 4 down from the top. */
+.profile-screen .gp-kit .gp-face{margin-top:4px;}
+/* The ladder in full and the badge grid that stood under the account are on a wide window only,
+   as they are for a signed-in player (app.css, .pd-wide-only): on a phone the Next up and Badges
+   rows open them. This column carries no .pd-wide-only for a guest, so it is hidden here exactly
+   where the phone column shows: under 1024 wide, and in an installed app at any width. */
+@media (max-width: 1023.98px){.profile-screen .profile-col-below:not(.pd-wide-only){display:none;}}
+@media (display-mode: standalone) and (min-width: 1024px){.profile-screen .profile-col-below:not(.pd-wide-only){display:none !important;}}
 
 /* The smallest phones (under 360 wide): the card's side padding 18 where it was 22, the two
    columns 18 apart, the row's card as Home's is there. */
