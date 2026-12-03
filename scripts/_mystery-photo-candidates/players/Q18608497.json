@@ -1,0 +1,416 @@
+{
+ "id": "Q18608497",
+ "name": "Iñaki Williams",
+ "era": "playing now",
+ "rank": 2017,
+ "category": "Iñaki Williams",
+ "categoriesOnRecord": [
+  "Iñaki Williams"
+ ],
+ "p18": [
+  "Inaki Williams England v Ghana 23 June 2026-154.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: another player's whole name": 3,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Iñaki Williams"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "ATHLETIC-OSASUNA SEMIFINAL. MAIDER GOIKOETXEA (111).jpg",
+   "another player's last name",
+   "goikoetxea"
+  ],
+  [
+   "Inaki Williams 19, Jude Bellingham 10 England v Ghana at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "jude bellingham"
+  ],
+  [
+   "Jonas Adjetey England v Ghana 23 June 2026-158.jpg",
+   "another player's last name",
+   "jonas"
+  ],
+  [
+   "Jordan Pickford 1 England v Ghana at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "jordan pickford"
+  ],
+  [
+   "Jude Bellingham 10 England v Ghana at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "jude bellingham"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Inaki Williams England v Ghana 23 June 2026-154.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inaki_Williams_England_v_Ghana_23_June_2026-154.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Inaki_Williams_England_v_Ghana_23_June_2026-154.jpg/500px-Inaki_Williams_England_v_Ghana_23_June_2026-154.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Inaki_Williams_England_v_Ghana_23_June_2026-154.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 16:16:44",
+   "object": "Inaki Williams England v Ghana 23 June 2026-154",
+   "desc": "Inaki Williams during England v Ghana on 23 June 2026 at the 2026 FIFA World CupWikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Iñaki Williams",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Iñaki Williams"
+    ]
+   ],
+   "photoKey": "inakiwilliamsenglandvghana23june2026154",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Iñaki Williams.png",
+   "page": "https://commons.wikimedia.org/wiki/File:I%C3%B1aki_Williams.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/I%C3%B1aki_Williams.png/500px-I%C3%B1aki_Williams.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 719,
+    "original": false
+   },
+   "original": {
+    "w": 1707,
+    "h": 2453,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/I%C3%B1aki_Williams.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Maider Goikoetxea Hidalgo",
+   "date": "2023-04-23",
+   "object": "Iñaki Williams",
+   "desc": "Iñaki Williams playing for Athletic against Osasuna in the Copa del Rey semifinal, at the San Mamés on April 4 2023",
+   "cats": [
+    "Iñaki Williams"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iñaki Williams"
+    ]
+   ],
+   "photoKey": "inakiwilliams",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iñaki Williams\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1707 x 2453: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Williams (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Williams_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Williams_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 416,
+    "h": 666,
+    "original": true
+   },
+   "original": {
+    "w": 416,
+    "h": 666,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Williams_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2018-02-22 22:29:44",
+   "object": "Williams (cropped)",
+   "desc": "Iñaki Williams",
+   "cats": [
+    "Iñaki Williams",
+    "Spartak Moscow VS. Athletic 15 February 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iñaki Williams"
+    ]
+   ],
+   "photoKey": "williams",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iñaki Williams\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "416 x 666: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Inaki Williams England v Ghana 23 June 2026-108.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inaki_Williams_England_v_Ghana_23_June_2026-108.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Inaki_Williams_England_v_Ghana_23_June_2026-108.jpg/500px-Inaki_Williams_England_v_Ghana_23_June_2026-108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Inaki_Williams_England_v_Ghana_23_June_2026-108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 15:56:21",
+   "object": "Inaki Williams England v Ghana 23 June 2026-108",
+   "desc": "Inaki Williams during England v Ghana on 23 June 2026 at the 2026 FIFA World CupWikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Iñaki Williams",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iñaki Williams"
+    ]
+   ],
+   "photoKey": "inakiwilliamsenglandvghana23june2026108",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iñaki Williams\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Inaki Williams England v Ghana 23 June 2026-153.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inaki_Williams_England_v_Ghana_23_June_2026-153.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Inaki_Williams_England_v_Ghana_23_June_2026-153.jpg/500px-Inaki_Williams_England_v_Ghana_23_June_2026-153.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Inaki_Williams_England_v_Ghana_23_June_2026-153.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 16:16:38",
+   "object": "Inaki Williams England v Ghana 23 June 2026-153",
+   "desc": "Inaki Williams during England v Ghana on 23 June 2026 at the 2026 FIFA World CupWikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Iñaki Williams",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iñaki Williams"
+    ]
+   ],
+   "photoKey": "inakiwilliamsenglandvghana23june2026153",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iñaki Williams\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "SM-AB 2018 (12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SM-AB_2018_(12).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/SM-AB_2018_%2812%29.jpg/500px-SM-AB_2018_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 437,
+    "original": false
+   },
+   "original": {
+    "w": 1098,
+    "h": 959,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/SM-AB_2018_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2018-02-22 22:29:44",
+   "object": "SM-AB 2018 (12)",
+   "desc": "Iñaki Williams",
+   "cats": [
+    "Iñaki Williams",
+    "Spartak Moscow VS. Athletic 15 February 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iñaki Williams"
+    ]
+   ],
+   "photoKey": "smab201812",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iñaki Williams\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1098 x 959: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "3 de diciembre 2015 Bienvenida al Atlethic de Bilbao 11 (23388774212) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:3_de_diciembre_2015_Bienvenida_al_Atlethic_de_Bilbao_11_(23388774212)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/3_de_diciembre_2015_Bienvenida_al_Atlethic_de_Bilbao_11_%2823388774212%29_%28cropped%29.jpg/500px-3_de_diciembre_2015_Bienvenida_al_Atlethic_de_Bilbao_11_%2823388774212%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 499,
+    "original": false
+   },
+   "original": {
+    "w": 959,
+    "h": 958,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/3_de_diciembre_2015_Bienvenida_al_Atlethic_de_Bilbao_11_%2823388774212%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "InfoGibraltar",
+   "date": "2015-12-03 11:58",
+   "object": "3 de diciembre 2015 Bienvenida al Atlethic de Bilbao 11 (23388774212) (cropped)",
+   "desc": "Iñaki Williams.",
+   "cats": [
+    "Iñaki Williams"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iñaki Williams"
+    ]
+   ],
+   "photoKey": "3dediciembre2015bienvenidaalatlethicdebilbao1123388774212",
+   "photoNumber": "23388774212",
+   "passed": [
+    "in his own category \"Iñaki Williams\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "959 x 958: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "3 de diciembre 2015 Bienvenida al Atlethic de Bilbao 11 (23388774212).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:3_de_diciembre_2015_Bienvenida_al_Atlethic_de_Bilbao_11_(23388774212).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/3_de_diciembre_2015_Bienvenida_al_Atlethic_de_Bilbao_11_%2823388774212%29.jpg/500px-3_de_diciembre_2015_Bienvenida_al_Atlethic_de_Bilbao_11_%2823388774212%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 733,
+    "original": false
+   },
+   "original": {
+    "w": 1772,
+    "h": 2598,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/3_de_diciembre_2015_Bienvenida_al_Atlethic_de_Bilbao_11_%2823388774212%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "InfoGibraltar",
+   "date": "2015-12-03 11:58",
+   "object": "3 de diciembre 2015 Bienvenida al Atlethic de Bilbao 11 (23388774212)",
+   "desc": "Iñaki Williams.",
+   "cats": [
+    "Iñaki Williams"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iñaki Williams"
+    ]
+   ],
+   "photoKey": "3dediciembre2015bienvenidaalatlethicdebilbao1123388774212",
+   "photoNumber": "23388774212",
+   "passed": [
+    "in his own category \"Iñaki Williams\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1772 x 2598: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-03T18:14:14.036Z"
+}

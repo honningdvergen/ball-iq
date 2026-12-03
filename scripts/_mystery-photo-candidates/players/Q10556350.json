@@ -1,0 +1,101 @@
+{
+ "id": "Q10556350",
+ "name": "Mariano Díaz",
+ "era": "playing now",
+ "rank": 2012,
+ "category": "Mariano Díaz",
+ "categoriesOnRecord": [
+  "Mariano Díaz"
+ ],
+ "p18": [
+  "CSKA-RM18 (21) Mariano Díaz Mejía 2018-10-03.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "not a picture": 1,
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mariano Díaz"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "CSKA-RM18 (21) Mariano Díaz Mejía 2018-10-03.jpg",
+   "another player's last name",
+   "mejia"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-26-L.Millán (52109789735).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-50-L.Millán (52109789010).jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mariano Díaz, Real Madrid, 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mariano_D%C3%ADaz,_Real_Madrid,_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Mariano_D%C3%ADaz%2C_Real_Madrid%2C_2022.jpg/500px-Mariano_D%C3%ADaz%2C_Real_Madrid%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 669,
+    "original": false
+   },
+   "original": {
+    "w": 2547,
+    "h": 3408,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Mariano_D%C3%ADaz%2C_Real_Madrid%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Fotografías Archimadrid.es",
+   "date": "2022-05-29 17:35",
+   "object": "Mariano Díaz, Real Madrid, 2022",
+   "desc": "Real Madrid offers the Champions League and the League trophies to the Virgin of Almudena.",
+   "cats": [
+    "Celebrations of Real Madrid C.F.",
+    "Mariano Díaz",
+    "May 2022 in Madrid",
+    "UEFA Champions League Final 2022"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mariano Díaz"
+    ]
+   ],
+   "photoKey": "marianodiazrealmadrid2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mariano Díaz\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2547 x 3408: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:14:05.862Z"
+}
