@@ -3255,5 +3255,29 @@
   },
   "added": 0,
   "at": "2026-12-03T10:28:19.868Z"
+ },
+ "thirdLook": {
+  "version": 1,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 18,
+   "pitch": 10,
+   "sharp": 1000,
+   "faceOrigPx": 600,
+   "recentFrom": 2022
+  },
+  "looked": 21,
+  "removed": {
+   "his whole name is not in its file name": 8,
+   "the same photograph twice": 1,
+   "dated outside his playing years ±1": 1,
+   "face: profile: not facing the camera": 5,
+   "face: no face": 5,
+   "face: soft or blurred face": 1
+  },
+  "measured": 11,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T12:22:10.237Z"
  }
 }
