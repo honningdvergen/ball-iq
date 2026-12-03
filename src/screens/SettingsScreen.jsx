@@ -202,7 +202,9 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
               <div className="settings-row" style={{cursor:"default"}}>
                 <div className="sr-left">
                   <div className="sr-label">{t("st.signedInAs")}</div>
-                  <div className="sr-desc">{profile.username}</div>
+                  {/* Not the stand-in's made-up "Player" (useAuth's loadProfile, while
+                      the row loads or after it fails): the email below says who. */}
+                  {!(profile._placeholder && profile.username === "Player") && <div className="sr-desc">{profile.username}</div>}
                   {/* 1.1: show the account email so users recognise which
                       account they're on. Apple's Hide-My-Email gives a cryptic
                       @privaterelay.appleid.com address — show a friendly label
