@@ -23,9 +23,11 @@
 //
 // Nothing here touches src/data or anything the app ships; Alex reviews every photo.
 //   MP_PYTHON=… DATA_REF=… node scripts/mystery-photo-openverse-measure.mjs [--check]
+// The face tool and the crop are the ones next to this script (so the crop branch's
+// copy, run from the main checkout, uses its head-top tool and headCrop).
 import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, readdirSync } from 'fs';
 import { execFileSync } from 'child_process';
-import { resolve } from 'path';
+import { fileURLToPath } from 'url';
 import sharp from 'sharp';
 import { normaliseName } from '../src/lib/mysteryPlayer.js';
 import * as photoCrop from '../src/lib/photoCrop.js';
@@ -122,7 +124,7 @@ const py = process.env.MP_PYTHON; if (!py) { console.error('set MP_PYTHON to the
 const paths = players.flatMap((p) => p.keep.map((r) => r.path500)).filter((x) => existsSync(x));
 const rows = new Map();
 for (let i = 0; i < paths.length; i += 40) {
-  let out = ''; try { out = execFileSync(py, [resolve('scripts/facebox/portrait_mp.py'), ...paths.slice(i, i + 40)], { encoding: 'utf8', maxBuffer: 64 << 20, stdio: ['ignore', 'pipe', 'ignore'] }); } catch (e) { console.error('face tool failed', e.message); }
+  let out = ''; try { out = execFileSync(py, [fileURLToPath(new URL('./facebox/portrait_mp.py', import.meta.url)), ...paths.slice(i, i + 40)], { encoding: 'utf8', maxBuffer: 64 << 20, stdio: ['ignore', 'pipe', 'ignore'] }); } catch (e) { console.error('face tool failed', e.message); }
   for (const l of out.split('\n').filter(Boolean)) { try { const r = JSON.parse(l); rows.set(r.file, r); } catch { /* skip */ } }
 }
 for (const p of players) for (const r of p.keep) {
