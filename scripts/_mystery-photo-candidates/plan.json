@@ -8697,7 +8697,7 @@
    ]
   }
  },
- "generated": "2026-12-03T17:34:40.817Z",
+ "generated": "2026-12-03T17:36:32.806Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -8705,14 +8705,6 @@
  "rule": "a pool player whose photo is not both approved and in mysteryPhotoLean.json, who plays now in the Premier League, La Liga, Bundesliga, Serie A or Ligue 1 (2026–27 clubs), or whose fame is 55 or more",
  "order": "by fame (rank over the whole pool), most famous first",
  "targets": [
-  {
-   "id": "Q7085",
-   "name": "Niels Bohr",
-   "era": "everyone else",
-   "rank": 3,
-   "league": null,
-   "fame": 186
-  },
   {
    "id": "Q12897",
    "name": "Pelé",
@@ -8760,14 +8752,6 @@
    "rank": 11,
    "league": null,
    "fame": 126
-  },
-  {
-   "id": "Q57641",
-   "name": "Viktor Orbán",
-   "era": "everyone else",
-   "rank": 14,
-   "league": null,
-   "fame": 117
   },
   {
    "id": "Q4457",
@@ -9002,14 +8986,6 @@
    "fame": 88
   },
   {
-   "id": "Q122003",
-   "name": "Julio Iglesias",
-   "era": "everyone else",
-   "rank": 74,
-   "league": null,
-   "fame": 87
-  },
-  {
    "id": "Q10524",
    "name": "Ryan Giggs",
    "era": "everyone else",
@@ -9242,14 +9218,6 @@
    "fame": 75
   },
   {
-   "id": "Q57775",
-   "name": "Boyko Borissov",
-   "era": "everyone else",
-   "rank": 155,
-   "league": null,
-   "fame": 74
-  },
-  {
    "id": "Q18237361",
    "name": "Alisson Becker",
    "era": "playing now",
@@ -9374,14 +9342,6 @@
    "name": "Diogo Jota",
    "era": "stopped in 2015 or later",
    "rank": 186,
-   "league": null,
-   "fame": 71
-  },
-  {
-   "id": "Q152274",
-   "name": "Edvard Beneš",
-   "era": "everyone else",
-   "rank": 188,
    "league": null,
    "fame": 71
   },
@@ -9966,14 +9926,6 @@
    "name": "Just Fontaine",
    "era": "everyone else",
    "rank": 386,
-   "league": null,
-   "fame": 61
-  },
-  {
-   "id": "Q202693",
-   "name": "Jo Nesbø",
-   "era": "everyone else",
-   "rank": 387,
    "league": null,
    "fame": 61
   },

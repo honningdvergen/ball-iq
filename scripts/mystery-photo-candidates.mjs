@@ -147,9 +147,12 @@ const leagueNow = (id) => {
   for (const [c, from, to] of careers.p?.[id] || []) if (to == null && from >= 2016 && clubLeague.has(careers.c[c])) return clubLeague.get(careers.c[c]);
   return null;
 };
+// In the pool but famous for something else (their Wikidata description, read
+// 3 Dec 2026): nobody guesses them, and their Commons categories are huge.
+const NOT_FOOTBALL = new Set(['Q7085', 'Q57641', 'Q122003', 'Q57775', 'Q152274', 'Q202693']); // Bohr, Orbán, Iglesias, Borissov, Beneš, Nesbø
 if (!['answers', 'bank'].includes(SCOPE)) { console.error(`SCOPE must be answers or bank, not ${SCOPE}`); process.exit(1); }
 const targets = SCOPE === 'bank'
-  ? pool.map((p) => p.id).filter((id) => !live(id) && (leagueNow(id) || (byId.get(id).fame || 0) >= FAME_MIN)).sort((a, b) => rank.get(a) - rank.get(b))
+  ? pool.map((p) => p.id).filter((id) => !live(id) && !NOT_FOOTBALL.has(id) && (leagueNow(id) || (byId.get(id).fame || 0) >= FAME_MIN)).sort((a, b) => rank.get(a) - rank.get(b))
   : answers.filter((id) => byId.has(id) && !live(id)).sort((a, b) => era(a) - era(b) || rank.get(a) - rank.get(b));
 
 // ── Files never to offer ────────────────────────────────────────────────────
