@@ -187,4 +187,19 @@ The Multiplayer copy pass (`d82d3c4`) took out 🔑 ⚡ and the two em dashes fr
 
 ## Round 5: batch 7's bugs and invisible fixes (2 Dec 2026)
 
-Batch 7 (`f66e467`, notes in `batch-7-*.md`) found bugs and invisible problems on Leagues, Stump, Top 10 in turns and the reviews. Round 5 fixes the ones that need no ruling and change nothing at 100%. See the list below once it lands.
+Batch 7 (`f66e467`, notes in `batch-7-*.md`) found bugs and invisible problems on Leagues, Stump, Top 10 in turns and the reviews. Round 5 fixes the ones that need no ruling. Each commit passes the unit tests and `eslint src` on its own.
+
+- `2cef2d1` Leagues: the join sheet opens at rest, so the keyboard no longer covers the first screen a stranger sees (as the create sheet since 17 Nov).
+- `0e3aeae` Leagues: the table's two empty column headers say "Position" and "Player" to screen readers.
+- `7b85b58` Stump: the bet line names the category in words, "(International)", not "(WorldCup)", in Spanish too.
+- `ec908f0` Stump: the verdict is announced to screen readers.
+- `b2ad0e2` Top 10 in turns: a failed load offers "Try again". This adds a link on the failed screen only.
+- `618d56b` Reviews: a right answer is announced as right.
+- `56c81bd` Reviews: the 7-day strip is a labelled list, and each day says played, missed or pending to screen readers.
+
+Nothing else moves on screen. One fix was dropped: restoring the Top 10 in turns input's focus ring would show on every tap, so it is a look change.
+
+**Left for a ruling or a later round (batch 7):**
+- The Footle review screen is dead code: Home is handed the handler that opens it and never calls it. Wire it up or delete it.
+- Stump: an unknown question id lands on Home with no message.
+- Look changes: names cut on Leagues (headline, header, Home's league row) and Top 10 in turns (rows, Spanish chips), the rules sheet's dead chevron pill, Stump's emoji and old header, the reviews' faint missed day and 10 to 11px labels, the "wasn't recorded" state with no next step, Top 10 in turns' 34 hard-coded colours, small Save pill and links on Leagues.
