@@ -234,6 +234,12 @@ export const states = [
     await p.locator('.lg-solo').first().scrollIntoViewIfNeeded();
     await p.waitForTimeout(300);
   } },
+  // A member's league row on Home (round 6, 3 Dec 2026): the long name beside the week's dots.
+  { ...base, state: 'home-league-row', supabase: data(WEEK), run: async (p, c) => {
+    await home(p, c.origin);
+    await p.locator('.lg-home').first().scrollIntoViewIfNeeded();
+    await p.waitForTimeout(300);
+  } },
   { ...base, state: 'home-wait', settle: 200,
     seeds: { ...memberSeeds, biq_league_home: JSON.stringify([homeRow(WEEK)]) }, supabase: data(WEEK), run: async (p, c) => {
       // The card's own chunk held back: Home keeps its place with the empty box.

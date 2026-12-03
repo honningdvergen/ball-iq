@@ -3985,6 +3985,28 @@ html.biq-cb .fh-tile-yellow{background:#85C0F9;color:#04203A;-webkit-text-fill-c
   .home-mates .lg-dots{gap:3px;}
   .home-mates .lg-dots i{width:6px;height:6px;}
 }
+/* A LEAGUE'S NAME ON HOME IS NEVER CUT (3 Dec 2026, round 6). It is the players' own name, up to 32
+   characters, and ended in "..." beside the week's dots ("The Thursday Five-a-..." at 393); the
+   race line gave way to "=2nd" alone. On phones the row is a grid: the name and the grey line take
+   the whole width to the arrow, each wraps where it must, and the week's dots sit on a line of their
+   own under them (.lg-home-body is display:contents, so its two lines are the grid's own rows). The
+   row grows past the card's 68 only when it has to. The league of one lets its two lines wrap
+   beside the Invite pill the same way. Every other row on Home keeps its one line. */
+.home-screen .lg-home-name,.home-screen .lg-home-line{height:auto;overflow:visible;}
+.home-screen .lg-home-name .t7s-name{flex:0 1 auto;white-space:normal;overflow:visible;overflow-wrap:anywhere;text-overflow:clip;}
+.home-screen .lg-home-line{display:block;white-space:normal;}
+.home-screen .lg-home-line .t7s-p{display:inline;white-space:normal;overflow:visible;text-overflow:clip;}
+@media (max-width: 1023px){
+  .home-mates > .lg-home{display:grid;grid-template-columns:46px minmax(0,1fr) auto;grid-template-areas:"ic name chev" "ic line chev" "ic dots chev";column-gap:12px;row-gap:1px;align-items:center;align-content:center;}
+  .home-mates > .lg-home .lg-home-ic{grid-area:ic;align-self:center;}
+  .home-mates > .lg-home .lg-home-body{display:contents;}
+  .home-mates > .lg-home .lg-home-name{grid-area:name;}
+  .home-mates > .lg-home .lg-home-line{grid-area:line;}
+  .home-mates > .lg-home .lg-dots{grid-area:dots;margin-top:4px;}
+  .home-mates > .lg-home .lg-home-chev{grid-area:chev;}
+}
+/* The smallest phones' row gap (gap:10px, below) is for the columns only: the rows keep 1. */
+@media (max-width: 359px){.home-mates > .lg-home.lg-home{column-gap:10px;row-gap:1px;}}
 /* THREE ROWS, ONE CARD (27 Nov 2026). Pass and play is the card's last row, under Play online.
    Alex, on the mock where the middle row kept the rounded bottom it had as the last row: "look a
    the corneers here though, they are not right". A row with a row above it and a row below it is
