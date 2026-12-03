@@ -79,7 +79,7 @@ import { headCrop } from '../src/lib/photoCrop.js';
 import { SHIRT, YAW_MAX, SHARP_MIN } from './lib/mystery-photo-rules.mjs';
 
 const [OUT, PHASE, ...ARGS] = process.argv.slice(2);
-if (!OUT || !['plan', 'candidates', 'summary', 'faces', 'sheet', 'wider', 'photographers'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-candidates.mjs <outdir> plan | candidates [all|now|recent|older|ids…] [--check] [--fetch-thumbs] | summary | faces [ids…] | sheet | wider [ids…] [--check] | photographers [ids…] [--check]'); process.exit(1); }
+if (!OUT || !['plan', 'candidates', 'summary', 'faces', 'sheet', 'wider', 'photographers', 'second', 'secondsheet'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-candidates.mjs <outdir> plan | candidates [all|now|recent|older|ids…] [--check] [--fetch-thumbs] | summary | faces [ids…] | sheet | wider [ids…] [--check] | photographers [ids…] [--check] | second [ids…] [--check] | secondsheet'); process.exit(1); }
 const WORK = process.env.WORK || join(OUT, 'work');
 const DATA_REF = process.env.DATA_REF || null;
 const CHECK = ARGS.includes('--check');
@@ -154,7 +154,7 @@ function stop(code, why) {
   saveCache(); saveStats();
   process.exit(code);
 }
-if (!['summary', 'sheet'].includes(PHASE) && !CHECK) {
+if (!['summary', 'sheet', 'secondsheet'].includes(PHASE) && !CHECK) {
   const other = existsSync(PID) ? Number(readFileSync(PID, 'utf8')) : 0;
   let alive = false; if (other) try { process.kill(other, 0); alive = other !== process.pid; } catch { /* gone */ }
   if (alive) { console.error(`process ${other} is already using ${WORK}: not starting`); process.exit(9); }
@@ -175,7 +175,7 @@ function saveStats() {
 const S = { meta: {}, m: {} };
 // "faces": the cloud stand-in for the Mac's portrait tool, behind a small wrapper.
 let PORTRAIT = '/nonexistent/portrait-is-mac-only';
-if (PHASE === 'faces') {
+if (['faces', 'second'].includes(PHASE)) {
   const py = process.env.MP_PYTHON;
   if (!py || !existsSync(py)) { console.error('faces: set MP_PYTHON to a python with mediapipe 0.10.21 (e.g. uv venv -p 3.12; uv pip install mediapipe==0.10.21 opencv-python-headless)'); process.exit(1); }
   PORTRAIT = resolve(WORK, 'portrait-mp.sh');
@@ -690,6 +690,169 @@ if (PHASE === 'photographers') {
   console.log(`${stamp()} photographers: ${list.length} players looked for, ${withNew} with new candidates, ${added} added`);
 }
 
+// ── phase: second ───────────────────────────────────────────────────────────
+// A second look the owner asked for (3 Dec 2026): files directly in the player's
+// own Commons category that pass every rule but one, his whole name in the
+// file's name or description. They are NOT candidates: they go to a separate
+// list, man.secondLook, which pass 3's import does not read, and onto their own
+// page for the owner to judge by eye. Stricter than the main list:
+//   · in his own category or its year folders ("<category> in 2017"), where its
+//     date must agree with the folder's year; never in any other subcategory
+//   · every other identity rule passes, with his name taken from the category
+//   · a date, if it has one, inside his playing years ±1
+//   · exactly one face in the picture, and a clean frame on the cloud's measures
+//   · sharp: at least SECOND_SHARP, and SECOND_SHARP_NOW for players playing now
+const SECOND_VERSION = 1;
+const SECOND_SHARP = 300, SECOND_SHARP_NOW = 600; // pass 3's own floor is SHARP_MIN (150)
+const WHOLE = 'his whole name is not in its name or description';
+const needsSecond = (id) => { if (!isDone(id)) return false; const d = read(manifestPath(id)); return !d.secondLook && d.faces && !d.faces.pass && (d.removed?.[WHOLE] || 0) > 0; };
+async function secondOf(id) {
+  const man = read(manifestPath(id)); const player = byId.get(id); const category = man.category;
+  const names = wholeNames(player, category);
+  const cache = existsSync(cachePath(id)) ? read(cachePath(id)) : {};
+  current = { id, cache };
+  S.meta = cache.meta || {}; cache.meta = S.meta;
+  const out = { version: SECOND_VERSION, rule: 'own category only, his name from the category; one face, clean, sharp', listed: 0, removed: {}, measured: 0, kept: 0, list: [] };
+  const bump = (k, n = 1) => { if (n) out.removed[k] = (out.removed[k] || 0) + n; };
+  // 1. His own category and its year folders ("<his category> in 2017", under
+  // "… by year" or not); pass 3's own walk, nothing deeper or named otherwise.
+  if (!cache.walk) {
+    const w = await walk(player, category, names);
+    if (w.broken) { console.log(`  ! ${id}: could not finish reading "${w.broken}", left for the next run`); saveCache(); current = null; return; }
+    cache.walk = w; saveCache();
+  }
+  const esc = category.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const yearFolder = new RegExp(`^${esc} in (\\d{4})$`);
+  const own = (paths) => paths.filter((p) => p.length === 1 || (yearFolder.test(p[p.length - 1]) && p.slice(1, -1).every((q) => q === `${category} by year`)));
+  cache.own = Object.keys(cache.walk.files).filter((f) => own(cache.walk.files[f]).length);
+  out.listed = cache.own.length;
+  // 2. The file-name rules, and nothing already in his lists.
+  const seen = new Set([...man.candidates.map((c) => c.file), ...(man.someoneElse || []).map((x) => x[0]), ...(man.doubts || []).map((x) => x[0])]);
+  const keys = new Set(man.candidates.map((c) => photoKey(c.file)));
+  const no = rejectedFiles(id), theirs = othersFiles(id);
+  const files = [];
+  for (const f of cache.own) {
+    if (seen.has(f) || keys.has(photoKey(f))) bump('already in his lists');
+    else if (!isPicture(f)) bump('not a picture');
+    else if (sameAsAny(f, no)) bump('the owner rejected this photograph (an earlier pick of his, not approved)');
+    else if (sameAsAny(f, theirs)) bump('shown for another player');
+    else if (ART.test(f)) bump('art, by its name');
+    else if (SCENE.test(f)) bump('a scene, by its name');
+    else { const x = nameDoubt(f, player); if (x) bump(`file name: ${x.how}`); else files.push(f); }
+  }
+  for (let i = 0; i < files.length; i += 8) await metaFor(files.slice(i, i + 8));
+  saveCache();
+  if (files.some((f) => !(title(f) in S.meta))) { console.log(`  ! ${id}: some file records could not be read, left for the next run`); current = null; return; }
+  // 3. Every record rule, and every identity rule but the one.
+  const years = careerYears(player, careers);
+  const metas = [];
+  for (const f of files) {
+    const m = S.meta[title(f)];
+    if (!m) { bump('no record on Commons'); continue; }
+    if (sameAsAny(m.file, no) || sameAsAny(m.file, theirs)) { bump('rejected, or shown for another player'); continue; }
+    const y = yearOf(m.date);
+    if (!/jpe?g|png|tiff?/i.test(m.mime || '') || !FREE.test(m.licence) || NOTFREE.test(m.licence) || !m.author || /unknown/i.test(m.author)) { bump('licence or author'); continue; }
+    if (ART.test(`${m.file} ${m.desc} ${m.object} ${m.author} ${(m.cats || []).join(' ')}`)) { bump('art, by its text or categories'); continue; }
+    if (SCENE.test(`${m.file} ${m.desc} ${m.object}`)) { bump('a scene, by its text'); continue; }
+    if (y && !(y >= player.born + 15)) { bump('dated before he was 15'); continue; }
+    if (y && years && (y < years.from - 1 || y > years.to + 1)) { bump('dated outside his playing years ±1'); continue; }
+    if (!(m.w >= 400 && m.h >= 400 && m.w / m.h <= 1.6)) { bump('under 400 px, or very wide'); continue; }
+    const paths = own(cache.walk.files[f] || []); const direct = paths.some((p) => p.length === 1);
+    // A year folder: pass 3's rule for a subcategory, a date that agrees with its year, still holds.
+    const ctx = { player, category, names, index, byId, careers, paths, direct, isP18: false };
+    const first = identityDoubt(m, ctx);
+    if (!first) { bump('passes everything: belongs in the main list, left for "candidates"'); continue; }
+    if (first.step !== WHOLE) { bump(first.step); continue; }
+    // His name from his own category: every later identity rule still runs.
+    const d = identityDoubt({ ...m, object: `${names[0]} | ${m.object || ''}` }, ctx);
+    if (d) { bump(d.step); continue; }
+    const x = otherInDescription(`${m.object || ''}. ${m.desc || ''}`, player, people, known);
+    if (x) { bump(`description: ${x.how}`); continue; }
+    if (metas.some((x2) => photoKey(x2.file) === photoKey(m.file))) { bump('the same photograph twice'); continue; }
+    metas.push({ ...m, paths, direct, isP18: false, how: 'second look' });
+  }
+  // 4. Faces, as "faces" measures them; only one clean, sharp face stays.
+  const list = measureOrder(metas, player).map((m, i) => candidate(m, i, player, names)).filter(isStandardThumb);
+  bump('no standard-width thumbnail', metas.length - list.length);
+  S.m = cache.m || {}; cache.m = S.m;
+  // judge() also asks that the file name him; here his name comes from his own category, as above.
+  for (const c of list) { const m = metaOf(c); S.meta[c.file] = { ...m, object: `${names[0]} | ${m.object || ''}` }; }
+  const todo = list.filter((c) => !(c.file in S.m)).map((c) => c.file);
+  for (let i = 0; i < todo.length; i += 10) { await pass.measureBatch(todo.slice(i, i + 10)); saveCache(); }
+  const floor = man.era === ERAS[0] ? SECOND_SHARP_NOW : SECOND_SHARP;
+  for (const c of list) {
+    const f = S.m[c.file];
+    if (!f) { bump('thumbnail not fetched'); continue; }
+    const v = pass.judge(c.file, player, 'category');
+    const flags = v.ok ? Object.entries(v.flags).filter(([, b]) => b).map(([k]) => k) : [];
+    if (v.ok && (f.pitch ?? 0) > 15) flags.push('lookingDown');
+    out.measured++;
+    if (!v.ok) { bump(`face: ${v.strike}`); continue; }
+    if (f.faces !== 1) { bump('more than one face in the picture'); continue; }
+    if (flags.length) { bump(`face: ${flags.join(', ')}`); continue; }
+    if (!(v.measures.sharp >= floor)) { bump(`not sharp enough (under ${floor})`); continue; }
+    c.cloud = { ok: true, clean: true, flags: [], measures: { ...v.measures, pitch: f.pitch != null ? Math.round(f.pitch) : null, faces: f.faces, facePx: f.facePx ?? null },
+      face: v.face, crop: { x: v.crop.x, y: v.crop.y, s: v.crop.s, side: v.crop.side, serves: v.crop.serves }, score: Math.round(cloudScore(f, v, player)) };
+    c.passed[0] = `${c.paths.some((p) => p.length === 1) ? `directly in his own category "${category}"` : `in his own year folder "${c.paths[0][c.paths[0].length - 1]}", its date agreeing`}; his whole name is NOT in its file name or description (a second look, for the owner's eye)`;
+    out.list.push(c);
+  }
+  out.list.sort((a, b) => b.cloud.score - a.cloud.score);
+  out.list.forEach((c, i) => { c.cloud.rank = i + 1; });
+  out.kept = out.list.length; out.at = new Date().toISOString(); out.sharpFloor = floor;
+  man.secondLook = out;
+  write(manifestPath(id), man, 1);
+  rmSync(cachePath(id), { force: true });
+  current = null;
+  console.log(`${stamp()} ${man.era}, ${String(man.rank).padStart(4)} ${id} ${man.name}: ${out.listed} in his category, ${metas.length} pass the rules, ${out.measured} measured, ${out.kept} kept · ${net.stats.s429} 429s so far`);
+}
+if (PHASE === 'second') {
+  const ids = ARGS.filter((a) => !a.startsWith('--'));
+  const list = (ids.length ? targets.filter((i) => ids.includes(i)) : targets).filter(needsSecond);
+  if (CHECK) { console.log(`${list.length} players for a second look: ${list.map((i) => byId.get(i).name).join(', ')}; nothing was sent`); process.exit(0); }
+  console.log(`${stamp()} ${list.length} players for a second look; one request at a time`);
+  for (const id of list) await secondOf(id);
+  saveStats();
+  writeSummary();
+}
+
+// ── phase: secondsheet ──────────────────────────────────────────────────────
+if (PHASE === 'secondsheet') {
+  const { default: sharp } = await import('sharp');
+  const esc = (x) => String(x ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const rows = []; const none = [];
+  for (const id of targets.filter(isDone)) {
+    const man = read(manifestPath(id)); if (!man.secondLook) continue;
+    const shown = [];
+    for (const c of man.secondLook.list.slice(0, 4)) {
+      const path = `${WORK}/thumbs/${id}/${thumbName(c.file)}`; if (!existsSync(path)) continue;
+      const md = await sharp(path).metadata(); const k = c.cloud.crop; const side = Math.round(k.s * md.width);
+      const left = Math.round(k.x * md.width), top = Math.round(k.y * md.height);
+      const buf = await sharp(path).rotate().extract({ left, top, width: Math.min(side, md.width - left), height: Math.min(side, md.height - top) }).resize(220, 220).jpeg({ quality: 82 }).toBuffer();
+      shown.push({ c, src: `data:image/jpeg;base64,${buf.toString('base64')}` });
+    }
+    if (shown.length) rows.push({ man, shown }); else none.push(man);
+  }
+  const eraOrder = (m) => ERAS.indexOf(m.era) * 1000 + (m.rank || 0);
+  rows.sort((a, b) => eraOrder(a.man) - eraOrder(b.man));
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mystery photo second look</title>
+<style>:root{--bg:#e7e4df;--ink:#121110;--panel:#fff;--mute:#5b5650;--line:#d3cec7;--brick:#c8371e}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171513;--ink:#eeeae4;--panel:#221f1c;--mute:#a9a39b;--line:#3a3531}}
+:root[data-theme=dark]{--bg:#171513;--ink:#eeeae4;--panel:#221f1c;--mute:#a9a39b;--line:#3a3531}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif;padding:24px max(4vw,16px)}
+h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:18px;margin:0 0 2px}p{max-width:75ch;color:var(--mute);margin:0 0 16px}
+.p{background:var(--panel);border:1px solid var(--line);padding:12px;margin:0 0 12px}.p small{color:var(--mute)}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin-top:10px}
+.g figure{margin:0}.g img{width:100%;aspect-ratio:1;border-radius:50%;display:block}.g figcaption{font-size:12px;color:var(--mute);margin-top:4px;overflow-wrap:anywhere}
+.g a{color:inherit}.tag{display:inline-block;font-size:11px;padding:1px 6px;border:1px solid var(--brick);color:var(--brick);border-radius:9px;margin-left:6px;vertical-align:middle}</style></head><body>
+<h1>Second look: pictures in his own category, not named in the file</h1>
+<p>${rows.length} players with at least one picture kept, ${none.length} with none. Each picture is filed in the player's own Commons category or its year folders (where its date must agree with the year) and passes every rule except one: the file's name or description does not spell out his whole name. Kept only with exactly one face, no flags, and sharpness at least ${SECOND_SHARP} (${SECOND_SHARP_NOW} for players playing now). Round crop as pass 3 cuts it; measured with MediaPipe, not Apple Vision. None of these is a candidate yet: nothing here is approved, and the Mac's import does not read this list.</p>
+${rows.map(({ man, shown }) => `<div class="p"><h2>${esc(man.name)}${man.era === ERAS[0] ? '<span class="tag">playing now</span>' : ''}</h2><small>${esc(man.era)} · rank ${man.rank} · ${man.secondLook.kept} kept of ${man.secondLook.measured} measured</small>
+<div class="g">${shown.map(({ c, src }) => `<figure><a href="${esc(c.page)}" target="_blank" rel="noopener"><img alt="${esc(man.name)}" src="${src}"></a><figcaption>sharp ${c.cloud.measures.sharp} · turn ${c.cloud.measures.yaw}° · tilt ${c.cloud.measures.pitch}°<br>${esc(c.file)}</figcaption></figure>`).join('')}</div></div>`).join('\n')}
+<h1 style="font-size:22px;margin-top:24px">Nothing kept (${none.length})</h1><p>${none.map((m) => esc(m.name)).join(' · ')}</p></body></html>`;
+  writeFileSync(`${WORK}/second-look.html`, html);
+  console.log(`${WORK}/second-look.html: ${rows.length} players with a picture, ${none.length} without`);
+}
+
 // ── phase: sheet ────────────────────────────────────────────────────────────
 if (PHASE === 'sheet') {
   const { default: sharp } = await import('sharp');
@@ -741,6 +904,7 @@ function writeSummary() {
       withPassingFrame: done.filter((d) => d.faces?.pass > 0).length,
       noPassingFrame: done.filter((d) => d.faces && !d.faces.pass).map((d) => ({ id: d.id, name: d.name, candidates: d.candidates.length })),
     } : undefined,
+    secondLook: done.some((d) => d.secondLook) ? { note: 'a separate list the Mac import does not read; for the owner to judge by eye', looked: done.filter((d) => d.secondLook).length, withKept: done.filter((d) => d.secondLook?.kept).length, kept: done.reduce((a, d) => a + (d.secondLook?.kept || 0), 0) } : undefined,
     photographers: done.some((d) => d.photographers) ? { looked: done.filter((d) => d.photographers).length, withNew: done.filter((d) => d.photographers?.added).length, added: done.reduce((a, d) => a + (d.photographers?.added || 0), 0), uploaders: done.find((d) => d.photographers)?.photographers.uploaders } : undefined,
     wider: done.some((d) => d.wider) ? { searched: done.filter((d) => d.wider).length, withNew: done.filter((d) => d.wider?.added).length, added: done.reduce((a, d) => a + (d.wider?.added || 0), 0) } : undefined,
     players: done.map((d) => ({ id: d.id, name: d.name, era: d.era, rank: d.rank, category: d.category, listed: d.listed, candidates: d.candidates.length, measuredOnMac: d.measuredOnMac, capped: d.capped || undefined, cloudPass: d.faces?.pass, cloudClean: d.faces?.clean })),
