@@ -442,5 +442,23 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-03T10:28:30.709Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 85,
+  "removed": {
+   "already in his lists": 28,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "under 400 px, or very wide": 4,
+   "also in another person's category": 42,
+   "its text names another player": 2,
+   "description: another player's last name": 7
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:56:44.939Z",
+  "sharpFloor": 300
  }
 }
