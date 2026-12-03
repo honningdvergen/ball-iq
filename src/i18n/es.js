@@ -1802,8 +1802,8 @@ export default {
   'sg.inputAria': 'Escribe el nombre de un estadio',
   'sg.hideClubs': 'Ocultar los clubes',
   'sg.showClubs': 'Mostrar los clubes',
-  'sg.confirmAria': 'Confirmar que empiezas {league} de nuevo',
-  'sg.startAria': 'Empezar {league} de nuevo',
+  'sg.confirmAria': 'Toca otra vez para borrar {league} y empezar de nuevo', // Not yet read by a native reviewer (round 10: the spoken name starts with the printed words, WCAG 2.5.3, 3 Dec 2026)
+  'sg.startAria': 'Empezar de nuevo: {league}', // Not yet read by a native reviewer (round 10: the spoken name starts with the printed words, WCAG 2.5.3, 3 Dec 2026)
   'sg.tapAgain': 'Toca otra vez para borrar',
   'sg.startOver': 'Empezar de nuevo',
   'sg.noHintsYet': 'Aún sin pistas',
@@ -1816,7 +1816,7 @@ export default {
   'sg.again': 'Otra vez',
   'sg.toName': '{n} estadios por nombrar',
   'sg.typeAny': 'Escribe cualquier estadio de {league}: irán apareciendo aquí según los aciertes. ¿Atascado? Muestra los clubes.',
-  'sg.hintAria': 'Revelar una letra del estadio de {club}',
+  'sg.hintAria': 'Pista: una letra del estadio de {club}', // Not yet read by a native reviewer (round 10: the spoken name starts with the printed words, WCAG 2.5.3, 3 Dec 2026)
   'sg.hint': 'Pista',
   'sg.answers': 'Enséñame las respuestas',
   'sg.missSr': 'No es ninguno de estos estadios. Prueba otra vez.',
