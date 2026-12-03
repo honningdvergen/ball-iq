@@ -30,7 +30,8 @@ const ES = (await import('../../src/i18n/es.js')).default;
 // block), the scouting report and the journey and badge grid under the card are gone from their
 // phone, so the lines and zones below that named those blocks now name guestAccount and guestKit,
 // and the stylesheet may hide the column under the card for them (the one selector that is not a
-// gp- class: .profile-col-below without pd-wide-only is drawn for guestView alone).
+// gp- class: .profile-col-below without pd-wide-only is drawn for guestView alone). Later the same
+// day P7 was put on the kit and that column went for every player, with its selector.
 describe('only the not-signed-in state changed', () => {
   it('one test decides it; the strip above the tab is tiled over every Profile', () => {
     expect(PROFILE).toContain('const guestView = !user || isGuest || isAnonUser;');
@@ -49,8 +50,8 @@ describe('only the not-signed-in state changed', () => {
       'avatar={guestView ? guestFace(84, pal.accent) : kitFace}',
       'if ((stats?.gamesPlayed || 0) > 0) return guestKit(gpCard, null);',
       'const subOpen = !!sub && (!guestView || sub !== "mates") && isActiveTab;',
-      '{(!guestView || xp > 0) && (() => {',
-      '{(!guestView || earned.size > 0) && (',
+      // (3 Dec 2026, round 8: the block under the column, with its journey and badge grid for a
+      // player who had something in them, went when P7 was put on this kit.)
       'if (guestView) return guestKit(cardEl, v);',
     ]) expect(PROFILE, line).toContain(line);
     // And nothing new is drawn outside those: each gp- class in the markup sits in a guest branch,
@@ -82,29 +83,33 @@ describe('only the not-signed-in state changed', () => {
     const body = CSS.replace(/\/\*[\s\S]*?\*\//g, '').replace(/@media[^{]*\{/g, '').replace(/\}\s*\}/g, '}');
     const selectors = [...body.matchAll(/([^{}]+)\{[^{}]*\}/g)].flatMap((m) => m[1].split(',')).map((s) => s.trim()).filter(Boolean);
     expect(selectors.length).toBeGreaterThan(40);
-    for (const s of selectors) expect(/^\.profile-screen \.gp-|^\.hdr\.hdr-guest\b|^\.profile-screen \.profile-col-below:not\(\.pd-wide-only\)$/.test(s), s).toBe(true);
-    expect(PROFILE).toContain('<div className={guestView ? "profile-col-below" : "profile-col-below pd-wide-only"}>');
+    for (const s of selectors) expect(/^\.profile-screen \.gp-|^\.hdr\.hdr-guest\b/.test(s), s).toBe(true);
+    // Since 3 Dec 2026 (round 8, P7 on this kit) no page draws a block under the column.
+    expect(PROFILE).not.toContain('profile-col-below');
     expect(CSS, 'filled, not outlined').not.toMatch(/border:1(\.5)?px solid var\(--border/);
     expect(CSS, 'no glow').not.toMatch(/box-shadow:(?!inset |none)/);
   });
 
-  it('a signed-in player\'s golden entries carry none of it outside the phone column: the wide window is as it was', () => {
+  it('a signed-in player\'s golden entries carry none of it outside the phone column', () => {
+    // Since 3 Dec 2026 (round 8) a wide window draws the phone column too and nothing after it, so
+    // the column runs to the end of the render; before it there is only the page's own heading.
     const signedIn = Object.keys(GOLDEN).filter((k) => k.startsWith('profile: ') && !/^profile: (guest|anonymous)/.test(k));
     expect(signedIn.length).toBe(14);
     for (const k of signedIn) {
       const g = GOLDEN[k];
-      const a = g.indexOf('<div class="profile-mobile-identity">'), b = g.indexOf('<div class="profile-col-right">');
-      expect(a > 0 && b > a, k).toBe(true);
-      expect(/class="gp-|gp-quiet|hdr-guest|class="sp[ "-]/.test(g.slice(0, a) + g.slice(b)), k).toBe(false);
-      expect(g.slice(a, b), k).not.toContain('gp-quiet');
+      const a = g.indexOf('<div class="profile-mobile-identity">');
+      expect(a > 0, k).toBe(true);
+      expect(/class="gp-|gp-quiet|hdr-guest|class="sp[ "-]/.test(g.slice(0, a)), k).toBe(false);
+      expect(g.slice(a), k).not.toContain('gp-quiet');
     }
   });
 });
 
 describe('what a first-timer sees', () => {
   const first = GOLDEN['profile: guest, first visit (the example card)'];
-  // The phone column: what a phone shows (a wide screen hides it and keeps its own cards).
-  const phone = first.slice(first.indexOf('<div class="profile-mobile-identity">'), first.indexOf('<div class="profile-col-right">'));
+  // The phone column: what a phone shows, to the end of the render (since 3 Dec 2026, round 8, there is
+  // no lower column after it).
+  const phone = first.slice(first.indexOf('<div class="profile-mobile-identity">'));
   it('the card in gold, not yet unlocked, with one small padlock and one line', () => {
     expect(phone).toContain('<section class="gp-card">');
     expect(phone).toContain('<b>10 answers to unlock your card</b>');

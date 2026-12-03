@@ -16,6 +16,24 @@
 //     row for a player's first days: "dd: footle won in 3, everything on,
 //     loading" and the two Daily 7 results. DailyDone.jsx says why. The only
 //     difference in each is that button.)
+// INTENDED CHANGE, 3 Dec 2026 (round 8, P7: from 1024 up the Profile is the phone's page in two
+// columns; Alex: "yeah better but we can still do even better again i think"). Seventeen entries were
+// replaced, and only those: every "profile: ..." entry. The golden was proven to re-serialise byte for
+// byte first, the new render was dumped with a temporary copy of this test (79 of 96 entries
+// byte-identical), and each of the seventeen, rewritten by one rule, equals its new render byte for byte.
+// The rule: three blocks the wide window drew for itself are cut whole, each a div with its own closing
+// tag: <div class="pd-left"> (the rating card and league grid, 17 entries), <div class="profile-col-right">
+// (the scouting report and Share, 17) and, for a signed-in player, <div class="profile-col-below
+// pd-wide-only"> (the full journey, the friends block and leaderboard, the second badge grid, 14).
+// Nothing a phone shows moved. Script: r8c-golden.py in the round 8 scratchpad.
+// INTENDED CHANGE, 3 Dec 2026 (round 8, P7 put on R8-A's guest kit): a not-signed-in player's page has
+// no block under the column any more (it was hidden on a phone, and from 1024 up the kit splits in two
+// columns of its own). Three entries were replaced, and only those: "profile: guest, first visit (the
+// example card)", "profile: guest, 4 answered, example dismissed" and "profile: anonymous invite
+// player, rated". The golden was proven to re-serialise byte for byte first, the new render was dumped
+// with a temporary copy of this test (93 of 96 entries byte-identical), and each of the three, rewritten
+// by one rule, equals its new render byte for byte. The rule: <div class="profile-col-below"> is cut
+// whole, with its own closing tag. Script: r8ac-golden2.py in the round 8 scratchpad.
 // INTENDED CHANGE, 3 Dec 2026 (the results card: marks with a shape and a new best told on the card,
 // design batch 3; Alex, 11:41 Oslo: "Yes, build them"). Five entries were replaced, and only those: the
 // four "results: ..." entries that draw the card's marks or its best line, and "results: daily 7 on 5,
@@ -744,7 +762,14 @@ describe('Spanish (biq_lang=es)', () => {
   });
   it('Profile, a friend, blocked users', () => {
     const p = unq(now['profile: signed in, rated, friends and requests']);
-    for (const s of ['>Perfil<', '>Tu Ball IQ<', ' Nivel europeo · 1640 XP<', '>MEDIA<', '>ORO<', '>Medias por liga<', '>Selecciones<', '>Informe del ojeador<', '>A mejorar<', ' Tu camino<', '>AQUÍ<', '>Faltan 1360 XP<', '>20.000 XP<', '>Solicitudes recibidas<', '>Puntos 900<', '>Clasificación de colegas<', '>TÚ<', '>Insignias: 4/12 conseguidas<', '>Velocista<', '>12 en Crono<', '>✓ Conseguida<']) expect(p, s).toContain(s);
+    // 3 Dec 2026 (round 8): the wide window's own blocks left the page (its rating card with "Tu Ball
+    // IQ" and "Medias por liga", the scouting report, the full journey, the mates block with its
+    // leaderboard, the badge grid), so this render prints only the phone's column. The words of
+    // those blocks that a phone shows are on the screens behind its rows, and are checked there.
+    for (const s of ['>Perfil<', '>ORO<', '>A mejorar<', '>Faltan 1360 XP<']) expect(p, s).toContain(s);
+    expect(unq(now['profile: signed in, the ladder at the top rank'])).toContain('>20.000 XP<');
+    for (const s of ['>Solicitudes recibidas<', '>Puntos 900<']) expect(unq(now['profile: signed in, the mates screen with requests and a search']), s).toContain(s);
+    expect(unq(now['profile: signed in, the badge wall open on a badge'])).toContain('>Velocista<');
     // 25 Nov 2026: the signed-in phone column. The scouting report's heading and its quoted verdict
     // left it (the wide window keeps its own "Informe del ojeador"); the verdict is the card's second
     // line, and the Mates card, Next up and the Badges row are under it.
@@ -809,7 +834,8 @@ describe('no copy left behind in the source', () => {
   it('each screen component subscribes to the language (useT/useLang), so a switch re-renders it', () => {
     for (const f of FILES) expect(read(f), f).toMatch(/useT\(\)|useLang\(\)/);
     const p = read('screens/ProfileScreen.jsx');
-    for (const fn of ['function CropModal(', 'function FriendsSection(', 'function FriendProfileScreenImpl(', 'function BlockedUsersScreenImpl(', 'function ProfileScreenImpl(']) {
+    // (FriendsSection left this list on 3 Dec 2026, round 8: nothing drew it any more, and it went.)
+    for (const fn of ['function CropModal(', 'function FriendProfileScreenImpl(', 'function BlockedUsersScreenImpl(', 'function ProfileScreenImpl(']) {
       expect(p.slice(p.indexOf(fn), p.indexOf(fn) + 1200), fn).toMatch(/const t = useT\(\);/);
     }
     const app = read('App.jsx');

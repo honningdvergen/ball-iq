@@ -94,12 +94,9 @@
 .profile-screen .gp-kit .gp-alt{margin-bottom:0;}
 /* The shirt face on the kit card stands where the signed-in face does: 4 down from the top. */
 .profile-screen .gp-kit .gp-face{margin-top:4px;}
-/* The ladder in full and the badge grid that stood under the account are on a wide window only,
-   as they are for a signed-in player (app.css, .pd-wide-only): on a phone the Next up and Badges
-   rows open them. This column carries no .pd-wide-only for a guest, so it is hidden here exactly
-   where the phone column shows: under 1024 wide, and in an installed app at any width. */
-@media (max-width: 1023.98px){.profile-screen .profile-col-below:not(.pd-wide-only){display:none;}}
-@media (display-mode: standalone) and (min-width: 1024px){.profile-screen .profile-col-below:not(.pd-wide-only){display:none !important;}}
+/* The wide window (ProfileScreen.jsx, guestKit, `wide`): the account heads the right column, so its
+   green button keeps its 14 there. */
+.profile-screen .gp-kit .sp-col-main > * + .gp-cta{margin-top:14px;}
 
 /* The smallest phones (under 360 wide): the card's side padding 18 where it was 22, the two
    columns 18 apart, the row's card as Home's is there. */

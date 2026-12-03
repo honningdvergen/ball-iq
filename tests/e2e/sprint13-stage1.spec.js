@@ -102,16 +102,11 @@ test('K1 — Profile tab shows a guest their locked card and the way to an accou
   await profileTab.first().click();
   await page.waitForTimeout(400);
 
-  // On a phone or tablet: the card that is not unlocked yet, and the one green button. A wide
-  // browser window keeps its own two-column Profile (not redrawn yet), which invites a first game.
-  // Looked at on the built app in WebKit at 393, 768 and 1280 wide on 25 Nov 2026.
-  const wide = (page.viewportSize()?.width || 0) >= 1024;
-  if (wide) {
-    await expect(page.getByText(/Play a game to get your/i).first()).toBeVisible({ timeout: 5000 });
-  } else {
-    await expect(page.getByText(/to unlock your card/i).first()).toBeVisible({ timeout: 5000 });
-    await expect(page.getByRole('button', { name: /Create free account/i }).first()).toBeVisible({ timeout: 5000 });
-  }
+  // The card that is not unlocked yet, and the one green button, at every width: since 3 Dec 2026
+  // (round 8) a wide browser window shows the phone's Profile in two columns, not its own.
+  // Looked at on the built app in WebKit at 393, 1024 and 1280 wide on 3 Dec 2026.
+  await expect(page.getByText(/to unlock your card/i).first()).toBeVisible({ timeout: 5000 });
+  await expect(page.getByRole('button', { name: /Create free account/i }).first()).toBeVisible({ timeout: 5000 });
   await expect(page.getByText(/Your Journey/i)).toHaveCount(0);
 
   await page.screenshot({ path: 'test-results/sprint13-stage1-profile.png', fullPage: true });
