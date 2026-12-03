@@ -643,7 +643,7 @@ describe('The question screen can be read (Alex\'s recording, 12 Oct 2026)', () 
     // not a colour: handed back untouched, never thrown on
     expect(inkOn(undefined)).toBe(undefined); expect(inkOn('red')).toBe('red');
     const card = readFileSync(new URL('../../src/lib/ballIqCard.js', import.meta.url), 'utf8');
-    expect(card).toMatch(/return \{ color: inkOn\(c\),/);
+    expect(card).toMatch(/return \{ color: inkOn\(c, over\(c, 0\.10\)\),/);
   });
   it('the right-or-wrong banner is for the ear when an answer row already shows it', () => {
     const quiz = readFileSync(new URL('../../src/screens/QuizEngine.jsx', import.meta.url), 'utf8');

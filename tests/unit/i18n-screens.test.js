@@ -16,6 +16,11 @@
 //     row for a player's first days: "dd: footle won in 3, everything on,
 //     loading" and the two Daily 7 results. DailyDone.jsx says why. The only
 //     difference in each is that button.)
+// INTENDED CHANGE, 3 Dec 2026 (the Needs work Play pill reaches 4.5 to 1 on its own tinted fill; cloud
+// review: Records' teal read 3.9). Eleven "profile: ..." entries were replaced, and only those: each
+// drew the Needs work row, whose inline --mode and --mode-rgb are now inkOn(colour, card, 4.5, 0.16)
+// where they were inkOn(colour). The rule: each old pair is swapped for the new one (one per entry), a
+// map computed from the area colours. The golden re-serialises byte for byte (indent 2, plain UTF-8).
 // INTENDED CHANGE, 3 Dec 2026 (round 8, P7: from 1024 up the Profile is the phone's page in two
 // columns; Alex: "yeah better but we can still do even better again i think"). Seventeen entries were
 // replaced, and only those: every "profile: ..." entry. The golden was proven to re-serialise byte for
