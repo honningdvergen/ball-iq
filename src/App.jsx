@@ -2384,7 +2384,7 @@ const KnownIssuesScreen = React.memo(function KnownIssuesScreen({ onClose }) {
     }}>
       <div style={{
         position: "sticky", top: 0,
-        background: "rgba(15,17,23,0.95)",
+        background: "rgba(11,12,16,0.95)",
         backdropFilter: "blur(12px)",
         WebkitBackdropFilter: "blur(12px)",
         borderBottom: "1px solid var(--border2)",
