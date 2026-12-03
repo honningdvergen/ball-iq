@@ -549,6 +549,10 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // own words, WCAG 2.5.3). One entry, "profile: anonymous invite player, rated", and only it. The rule,
 // exact: the one ' aria-label="Play a Legends &amp; History quiz"' on that row's button is removed.
 // The old golden rewritten by this rule equals the new render byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (round 9: the Delete account label drops a fallback colour that
+// could never show, since --red is always defined). The rule, exact: style="color:var(--red,
+// #FF5A5A)" becomes style="color:var(--red)". Eight Settings entries. Nothing shows. The old
+// golden rewritten by it equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
