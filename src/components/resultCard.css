@@ -138,7 +138,8 @@
 .rc-ten li.is-miss{background:rgba(0,0,0,0.26);}
 .rc-ten li.is-miss i{background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.6);-webkit-text-fill-color:rgba(255,255,255,0.6);}
 .rc-ten li.is-miss b{color:rgba(255,255,255,0.55);-webkit-text-fill-color:rgba(255,255,255,0.55);}
-.rc-ten li.is-miss em{color:rgba(255,255,255,0.4);-webkit-text-fill-color:rgba(255,255,255,0.4);}
+/* A missed row's number at the missed name's 55% (it was 40%, 3.7:1). */
+.rc-ten li.is-miss em{color:rgba(255,255,255,0.55);-webkit-text-fill-color:rgba(255,255,255,0.55);}
 .rc-tried{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;}
 .rc-tried span{padding:4px 9px;border-radius:8px;background:rgba(0,0,0,0.26);font-size:12.5px;line-height:1.2;font-weight:600;color:rgba(255,255,255,0.6);-webkit-text-fill-color:rgba(255,255,255,0.6);}
 .rc-tried s{text-decoration-thickness:1px;}
