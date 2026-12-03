@@ -10,6 +10,29 @@ import { CLUB_ABBR, CLUB_LEAGUES, CLUB_LEAGUE_SECTIONS, CLUB_ORDER, CLUB_PACKS }
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { useT } from "../i18n/index.js";
 import BackArrow from "../components/BackArrow.jsx";
+import { FitName } from "../components/FitName.jsx";
+import { ChevronRight } from "lucide-react";
+import "./clubQuiz.css";
+
+// One club: its badge, its name, the way in (round 7, 3 Dec 2026). The row
+// keeps its club's colour wash and was 74 tall with a gap of 8 (Alex: the
+// Quiz screen's rows "take up less vertical space"). It is now 52 with a gap of
+// 6, every row the same height: a name too long for one line steps down to the
+// small size and may take two (FitName), so it never makes its row taller.
+function ClubRow({ clubKey, pack, onPick }) {
+  const lightClub = clubReadableText(pack.color) === "#0B0C10";
+  const a1 = lightClub ? 0.20 : 0.32, a2 = lightClub ? 0.05 : 0.06;
+  return (
+    <button type="button" className="cq-row" onClick={() => { haptic("select"); onPick(clubKey); }}
+      style={{ background: `linear-gradient(90deg, ${clubHexToRgba(pack.color, a1)} 0%, ${clubHexToRgba(pack.color, a2)} 100%)` }}>
+      <span className="cq-badge" aria-hidden="true" style={{ background: pack.color, color: clubReadableText(pack.color), boxShadow: swatchEdge(pack.color) || undefined }}>
+        {CLUB_ABBR[clubKey] || clubInitials(pack.name)}
+      </span>
+      <FitName className="cq-name" small={13.5}>{pack.name}</FitName>
+      <ChevronRight className="cq-go" size={18} strokeWidth={2.2} aria-hidden="true" />
+    </button>
+  );
+}
 
 // The words are t() since i18n step 7 (the cq.* keys). A section's heading is
 // cq.sec.<key> (CLUB_LEAGUE_SECTIONS: countries); club names stay as they are.
@@ -101,23 +124,8 @@ export function ClubQuizScreen({ onStart, onBack }) {
                     {t("cq.none", { q: clubQuery })}
                   </div>
                 ) : (
-                  <div className="mode-list">
-                    {matches.map(({ key, pack }) => {
-                      const lightClub = clubReadableText(pack.color) === "#0B0C10";
-                      const a1 = lightClub ? 0.20 : 0.32, a2 = lightClub ? 0.05 : 0.06;
-                      return (
-                        <button key={key} type="button" className="mode-item" onClick={() => { haptic("select"); onStart(key); }}
-                          style={{ background: `linear-gradient(90deg, ${clubHexToRgba(pack.color, a1)} 0%, ${clubHexToRgba(pack.color, a2)} 100%)`, borderColor: clubHexToRgba(pack.color, lightClub ? 0.5 : 0.4) }}>
-                          <div className="mi-icon" style={{ background: pack.color, borderRadius: 11, width: 44, height: 44, display: "flex", alignItems: "center", justifyContent: "center", padding: 0, flexShrink: 0, boxShadow: [swatchEdge(pack.color), `0 2px 8px ${clubHexToRgba(pack.color, 0.45)}`].filter(Boolean).join(", ") }}>
-                            <span style={{ fontWeight: 900, fontSize: 13, letterSpacing: 0.3, color: clubReadableText(pack.color) }}>{CLUB_ABBR[key] || clubInitials(pack.name)}</span>
-                          </div>
-                          <div className="mi-body">
-                            <div className="mi-name">{pack.name}</div>
-                          </div>
-                          <div className="mi-arrow">→</div>
-                        </button>
-                      );
-                    })}
+                  <div className="cq-list">
+                    {matches.map(({ key, pack }) => <ClubRow key={key} clubKey={key} pack={pack} onPick={onStart} />)}
                   </div>
                 )}
               </div>
@@ -145,23 +153,8 @@ export function ClubQuizScreen({ onStart, onBack }) {
               <span>{t(`cq.sec.${section.key}`)}</span>
               <span style={{ letterSpacing: 0, textTransform: "none", fontWeight: 600, color: "var(--t3)" }}>{clubs.length}</span>
             </div>
-            <div className="mode-list">
-              {shown.map(([key, pack]) => {
-                const lightClub = clubReadableText(pack.color) === "#0B0C10";
-                const a1 = lightClub ? 0.20 : 0.32, a2 = lightClub ? 0.05 : 0.06;
-                return (
-                  <button key={key} type="button" className="mode-item" onClick={() => { haptic("select"); onStart(key); }}
-                    style={{ background: `linear-gradient(90deg, ${clubHexToRgba(pack.color, a1)} 0%, ${clubHexToRgba(pack.color, a2)} 100%)`, borderColor: clubHexToRgba(pack.color, lightClub ? 0.5 : 0.4) }}>
-                    <div className="mi-icon" style={{ background: pack.color, borderRadius: 11, width: 44, height: 44, display: "flex", alignItems: "center", justifyContent: "center", padding: 0, flexShrink: 0, boxShadow: [swatchEdge(pack.color), `0 2px 8px ${clubHexToRgba(pack.color, 0.45)}`].filter(Boolean).join(", ") }}>
-                      <span style={{ fontWeight: 900, fontSize: 13, letterSpacing: 0.3, color: clubReadableText(pack.color) }}>{CLUB_ABBR[key] || clubInitials(pack.name)}</span>
-                    </div>
-                    <div className="mi-body">
-                      <div className="mi-name">{pack.name}</div>
-                    </div>
-                    <div className="mi-arrow">→</div>
-                  </button>
-                );
-              })}
+            <div className="cq-list">
+              {shown.map(([key, pack]) => <ClubRow key={key} clubKey={key} pack={pack} onPick={onStart} />)}
             </div>
             {(hidden > 0 || isOpen) && (
               // .hit44: Show all / Show fewer drew 35 tall, the ✕ above 30 by 30;
@@ -170,7 +163,7 @@ export function ClubQuizScreen({ onStart, onBack }) {
                 type="button"
                 className="hit44"
                 onClick={() => { haptic("select"); toggleLeague(section.key); }}
-                style={{ marginTop: 7, width: "100%", background: "transparent", border: "1px solid var(--border)", borderRadius: 11, padding: "9px 12px", color: "var(--t2)", fontSize: 12.5, fontWeight: 700, fontFamily: "inherit", cursor: "pointer" }}
+                style={{ marginTop: 6, width: "100%", background: "transparent", border: "1px solid var(--border)", borderRadius: 11, padding: "9px 12px", color: "var(--t2)", fontSize: 12.5, fontWeight: 700, fontFamily: "inherit", cursor: "pointer" }}
                 aria-expanded={isOpen}
               >
                 {isOpen ? t("cq.fewer") : t("cq.all", { n: clubs.length })}

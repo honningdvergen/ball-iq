@@ -2317,6 +2317,9 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
 .mark-well.is-grn{background:rgba(88,204,2,0.12);border-color:rgba(88,204,2,0.28);color:var(--grn-soft);}
 .mark-well.is-red{background:rgba(255,71,71,0.10);border-color:rgba(255,71,71,0.28);color:var(--wrong);}
 .mark-well.is-gold{background:rgba(255,193,7,0.12);border-color:rgba(255,193,7,0.28);color:var(--gold);}
+/* The large well (round 7, 3 Dec 2026): 64 with a 30 icon, where the mark opens a whole screen
+   and replaces an emoji of about 46 to 48 (multiplayer's entry and finish). */
+.mark-well.is-lg{width:64px;height:64px;}
 /* THE BRAND LINE at the top of Help and FAQ, Known issues and Privacy (round 4, 2 Dec 2026): the app's
    own mark (icon-192.png, as Settings' About card and the sign-in screen use it), not a ⚽ emoji, beside
    the name in the accent green. The words and their size are as before. */
@@ -4251,3 +4254,17 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
    signed-in card, 42 on the others. 44 to the thumb (round 3, 2 Dec 2026), unchanged to the eye. */
 .bq-pick{position:relative;}
 .bq-pick::after{content:"";position:absolute;left:0;right:0;top:50%;min-height:44px;height:100%;transform:translateY(-50%);}
+
+/* ── A NAME THAT FITS ITS ROW (components/FitName.jsx, round 7, 3 Dec 2026). One line at the
+   row's size; too long for that, smaller sizes (set inline), the last on up to two lines.
+   Never "...".
+   ⚠️ transition-property:none is load-bearing. Under Reduce Motion the rule at the top of this
+   file gives every element a 0.01ms transition of every property, so the size FitName sets to
+   measure is still the old one when it reads the width, and it chose wrong. */
+.fit-name{display:block;min-width:0;overflow:hidden;transition-property:none;}
+/* The play-again board (OnlineMultiplayer.jsx), drawn as the friend row above it. Every row is
+   one height: its text box is two lines of 11 at 1.2 (lh, so it grows with Larger Text), which
+   holds a name that FitName stepped down to two lines. At normal size the row is 50. */
+.mp-again-row{display:flex;align-items:center;gap:10px;box-sizing:border-box;padding:10px 12px;border-radius:11px;
+  font-size:11px;line-height:1.2;min-height:50px;min-height:max(50px, calc(2lh + 22px));}
+.mp-again-name{flex:1;font-size:14.5px;line-height:1.25;font-weight:700;color:var(--text);}

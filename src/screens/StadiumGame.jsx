@@ -6,10 +6,17 @@ import { Confetti } from "../components/Confetti.jsx";
 import { haptic, playSound } from "../lib/feedback.js";
 import { CLUB_ABBR, CLUB_PACKS } from "../data/clubPacks.js";
 import { clubColour, clubAbbr, packColourMap, tint, lift, onColour, crestPaint } from "../lib/clubColour.js";
-import { Lightbulb } from "lucide-react";
+import { Check, Lightbulb } from "lucide-react";
+import { FitName } from "../components/FitName.jsx";
+import "./stadiums.css";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { t, useT } from "../i18n/index.js";
 import BackArrow from "../components/BackArrow.jsx";
+
+// A name too long for its column tries this size on one line before it takes two
+// lines of 11 (FitName): "Hill Dickinson Stadium" reads at 12, not 11.
+const ONE_LINE_STEP = [12];
+
 // The words are t() since i18n step 7 (the sg.* keys); league, club and
 // stadium names stay as they are.
 
@@ -468,42 +475,50 @@ function StadiumBoard({ league, onExit, shareCard }) {
           // colour must not compete with it, so identity lives on the chip and
           // the tint only dresses rows still to be named.
           const byPlayer = !state.gaveUp || namedSet.has(c.club);
-          const bg = isSolved
-            ? (!byPlayer && !flash ? "var(--s2)" : "rgba(88,204,2,0.10)")
-            : (col ? `linear-gradient(90deg, ${tint(lift(col), 0.22)} 0%, ${tint(lift(col), 0.04)} 100%)` : "var(--s2)");
-          const bd = isSolved && byPlayer
-            ? "rgba(88,204,2,0.35)"
-            : (col ? tint(lift(col), 0.38) : "var(--border)");
+          // ⚠️ AT THE FINISH THE ROWS GO NEUTRAL (round 7, 3 Dec 2026). The card above
+          // ("Clean sweep") and all twenty rows were the same green, so the title and the
+          // list read as one thing (Alex: "there has to be some design difference between
+          // the title and the list no?"). The card keeps the green; a finished row is the
+          // card surface with its club badge, and the green is only the tick on the grounds
+          // the player named. After giving up, the revealed ones carry no tick. While
+          // playing nothing changes: a solved row is green, the mode's own feedback.
+          const settled = done && !flash;
+          const bg = settled
+            ? "var(--s1)"
+            : isSolved
+              ? (!byPlayer && !flash ? "var(--s2)" : "rgba(88,204,2,0.10)")
+              : (col ? `linear-gradient(90deg, ${tint(lift(col), 0.22)} 0%, ${tint(lift(col), 0.04)} 100%)` : "var(--s2)");
+          const bd = settled
+            ? "var(--border)"
+            : isSolved && byPlayer
+              ? "rgba(88,204,2,0.35)"
+              : (col ? tint(lift(col), 0.38) : "var(--border)");
           return (
-            <div key={c.club} style={{
-              display: "flex", alignItems: "center", gap: 10, padding: "10px 12px",
-              borderRadius: 11, minHeight: 44,
+            <div key={c.club} className="sg-row" style={{
               background: bg,
               border: `1px solid ${bd}`,
-              transition: "background .25s, border-color .25s",
             }}>
               {named && (
-                <span aria-hidden="true" style={{
-                  width: 28, height: 28, flexShrink: 0, borderRadius: 8,
-                  display: "flex", alignItems: "center", justifyContent: "center",
-                  fontSize: 10.5, fontWeight: 800, letterSpacing: "0.02em",
+                <span aria-hidden="true" className="sg-badge" style={{
                   background: col ? crestPaint(col).bg : "var(--s3, var(--s2))", color: col ? crestPaint(col).ink : "var(--t3, var(--t2))",
                   border: col ? "none" : "1px solid var(--border)",
                 }}>{clubAbbr(c.club, CLUB_ABBR)}</span>
               )}
-              {/* Names wrap to a second line, never end in "..." (round 3, 2 Dec 2026:
-                  "Eintracht Frankfurt", "Tottenham Hotspur Stadium" and "Coventry
-                  Building Society Arena" were cut at 393 and 320). The club column
-                  is at least as wide as its longest word, so "Bournemouth" never
-                  splits inside the word at 320; the ground column gives way. A hint
-                  mask ("Cov····· ········ …") is not a name: it stays on one line. */}
-              <div style={{ flex: "0 0 34%", minWidth: "min-content", fontSize: 13.5, lineHeight: 1.25, fontWeight: 700, color: "var(--t2)" }}>
-                {named ? c.club : "•••"}
+              {/* Every row is one height (round 7, 3 Dec 2026: Brentford's ground took
+                  three lines at 320 and two at 393, "taking up too much vertical space").
+                  A name is one line at its size; one too long for that tries 12 on one
+                  line, then 11 on up to two, which the row is drawn tall enough to hold
+                  (FitName, stadiums.css). Never "...". A hint mask ("Cov····· ········ …")
+                  is not a name: it stays on one line. */}
+              <div className="sg-club">
+                {named ? <FitName steps={ONE_LINE_STEP}>{c.club}</FitName> : "•••"}
               </div>
-              <div style={{ flex: 1, minWidth: 0, fontSize: 14, lineHeight: 1.25, fontWeight: 800, color: isSolved ? "var(--text)" : "var(--t2)", letterSpacing: isSolved ? 0 : "1px",
-                ...(isSolved ? { overflowWrap: "break-word" } : { overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }) }}>
-                {isSolved ? c.stadium : (letters > 0 ? mask(c.stadium, letters) : "")}
+              <div className={`sg-ground${isSolved ? " is-solved" : ""}`}>
+                {isSolved ? <FitName steps={ONE_LINE_STEP}>{c.stadium}</FitName> : (letters > 0 ? mask(c.stadium, letters) : "")}
               </div>
+              {settled && byPlayer && (
+                <span className="sg-tick" aria-hidden="true"><Check size={11} strokeWidth={3.5} /></span>
+              )}
               {!isSolved && showClubs && (
                 /* ⚠️ THE LABEL SAYS "Hint", NOT "A…". It read "A…" — meaning
                    "reveal a letter" — and the aria-label spelled that out, so
@@ -516,7 +531,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
                    counter below the input reads "No hints yet" / "3 hints" and
                    is fed by this exact button. */
                 <button className="hit44" onClick={() => revealLetter(c.club)} aria-label={t("sg.hintAria", { club: c.club })}
-                  style={{ flexShrink: 0, padding: "6px 10px", borderRadius: 9, background: "transparent", border: "1px solid var(--border)", color: "var(--t2)", fontFamily: "inherit", fontSize: 12, fontWeight: 700, cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 5 }}>
+                  style={{ flexShrink: 0, height: 28, boxSizing: "border-box", padding: "0 10px", borderRadius: 9, background: "transparent", border: "1px solid var(--border)", color: "var(--t2)", fontFamily: "inherit", fontSize: 12, fontWeight: 700, cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 5 }}>
                   <Lightbulb size={11} strokeWidth={2.5} aria-hidden="true" />
                   {t("sg.hint")}
                 </button>
