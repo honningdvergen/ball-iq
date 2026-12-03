@@ -1,0 +1,1325 @@
+{
+ "Premier League": [
+  {
+   "qid": "Q9617",
+   "article": "Arsenal F.C.",
+   "labels": [
+    "Arsenal F.C.",
+    "AFC",
+    "Arsenal Football Club",
+    "The Arsenal",
+    "The Ars",
+    "The Arsenal F.C.",
+    "The Arsenal FC",
+    "A.F.C.",
+    "Arsenal London"
+   ]
+  },
+  {
+   "qid": "Q9616",
+   "article": "Chelsea F.C.",
+   "labels": [
+    "Chelsea F.C.",
+    "Chelsea Football Club",
+    "Chelsea FC",
+    "Chelsea",
+    "The Blues",
+    "The Pensioners",
+    "CFC"
+   ]
+  },
+  {
+   "qid": "Q18708",
+   "article": "Fulham F.C.",
+   "labels": [
+    "Fulham F.C.",
+    "Fulham Football Club",
+    "Fulham FC",
+    "Fulham",
+    "The Cottagers",
+    "FFC"
+   ]
+  },
+  {
+   "qid": "Q1130849",
+   "article": "Liverpool F.C.",
+   "labels": [
+    "Liverpool F.C.",
+    "Liverpool",
+    "LiverpoolFC",
+    "LiverpoolF.C.",
+    "L.F.C."
+   ]
+  },
+  {
+   "qid": "Q18656",
+   "article": "Manchester United F.C.",
+   "labels": [
+    "Manchester United F.C.",
+    "Man United",
+    "MUFC",
+    "Manchester United Football Club",
+    "Manchester United FC",
+    "Manchester United",
+    "Man Utd",
+    "Red Devils",
+    "Man U"
+   ]
+  },
+  {
+   "qid": "Q18711",
+   "article": "Aston Villa F.C.",
+   "labels": [
+    "Aston Villa F.C.",
+    "Aston Villa Football Club",
+    "Aston Villa FC",
+    "Aston Villa",
+    "Villa",
+    "The Villans",
+    "The Villa",
+    "AVFC"
+   ]
+  },
+  {
+   "qid": "Q18716",
+   "article": "Newcastle United F.C.",
+   "labels": [
+    "Newcastle United F.C.",
+    "Newcastle United Football Club",
+    "Newcastle United FC",
+    "Newcastle United",
+    "Newcastle",
+    "The Magpies",
+    "NUFC"
+   ]
+  },
+  {
+   "qid": "Q18741",
+   "article": "Tottenham Hotspur F.C.",
+   "labels": [
+    "Tottenham Hotspur F.C.",
+    "Tottenham Hotspur Football Club",
+    "THFC",
+    "Spurs",
+    "The Lilywhites",
+    "Tottenham Hotspur FC",
+    "Tottenham Hotspur",
+    "Tottenham",
+    "Hotspur"
+   ]
+  },
+  {
+   "qid": "Q19453",
+   "article": "Brighton & Hove Albion F.C.",
+   "labels": [
+    "Brighton & Hove Albion F.C.",
+    "Brighton and Hove Albion F.C.",
+    "Brighton & Hove Albion Football Club",
+    "Brighton & Hove Albion",
+    "Brighton and Hove Albion",
+    "Brighton and Hove Albion Football Club",
+    "Brighton & Hove",
+    "Brighton and Hove Albion FC",
+    "Brighton & Hove Albion FC",
+    "Brighton",
+    "Brighton and Hove",
+    "The Seagulls",
+    "Albion",
+    "BHAFC",
+    "Brighton F.C.",
+    "Brighton FC",
+    "BHA"
+   ]
+  },
+  {
+   "qid": "Q5794",
+   "article": "Everton F.C.",
+   "labels": [
+    "Everton F.C.",
+    "Everton",
+    "Everton Football Club",
+    "The Blues",
+    "Everton FC",
+    "The Toffees",
+    "EFC"
+   ]
+  },
+  {
+   "qid": "Q19490",
+   "article": "Nottingham Forest F.C.",
+   "labels": [
+    "Nottingham Forest F.C.",
+    "Nottingham Forest Football Club",
+    "Nottingham Forest FC",
+    "Forest",
+    "The Reds",
+    "Tricky Trees",
+    "Nottingham Forest",
+    "NFFC",
+    "Nottm Forest"
+   ]
+  },
+  {
+   "qid": "Q50602",
+   "article": "Manchester City F.C.",
+   "labels": [
+    "Manchester City F.C.",
+    "Manchester City FC",
+    "Manchester City",
+    "Man City",
+    "Manchester City F.C. Soccer",
+    "Manchester City Football Club",
+    "Citizens",
+    "Sky Blues",
+    "MCFC",
+    "City",
+    "The Sky Blues",
+    "The Blues",
+    "The Citizens"
+   ]
+  },
+  {
+   "qid": "Q18739",
+   "article": "Sunderland A.F.C.",
+   "labels": [
+    "Sunderland A.F.C.",
+    "Sunderland Association Football Club",
+    "Sunderland AFC",
+    "Sunderland",
+    "The Black Cats",
+    "SAFC"
+   ]
+  },
+  {
+   "qid": "Q9653",
+   "article": "Ipswich Town F.C.",
+   "labels": [
+    "Ipswich Town F.C.",
+    "Ipswich Town Football Club",
+    "Ipswich Town FC",
+    "Ipswich Town",
+    "Ipswich",
+    "The Blues",
+    "The Tractor Boys",
+    "Town",
+    "ITFC"
+   ]
+  },
+  {
+   "qid": "Q19467",
+   "article": "Crystal Palace F.C.",
+   "labels": [
+    "Crystal Palace F.C.",
+    "Crystal Palace Football Club",
+    "Crystal Palace FC",
+    "Crystal Palace",
+    "Palace",
+    "The Eagles",
+    "The Glaziers",
+    "CPFC"
+   ]
+  },
+  {
+   "qid": "Q19580",
+   "article": "Coventry City F.C.",
+   "labels": [
+    "Coventry City F.C.",
+    "Coventry City Football Club",
+    "Coventry City FC",
+    "Coventry City",
+    "Coventry",
+    "City",
+    "CCFC",
+    "Sky Blues"
+   ]
+  },
+  {
+   "qid": "Q19568",
+   "article": "AFC Bournemouth",
+   "labels": [
+    "AFC Bournemouth",
+    "Bournemouth",
+    "Bournemouth and Boscombe Athletic F.C.",
+    "Boscombe F.C.",
+    "Boscombe Football Club",
+    "Boscombe FC",
+    "Boscombe",
+    "Bournemouth and Boscombe Athletic Football Club",
+    "Bournemouth and Boscombe Athletic FC",
+    "Bournemouth and Boscombe Athletic",
+    "The Cherries",
+    "A.F.C. Bournemouth",
+    "AFCB"
+   ]
+  },
+  {
+   "qid": "Q19571",
+   "article": "Brentford F.C.",
+   "labels": [
+    "Brentford F.C.",
+    "Brentford Football Club",
+    "Brentford FC",
+    "Brentford",
+    "The Bees",
+    "BFC"
+   ]
+  },
+  {
+   "qid": "Q19477",
+   "article": "Hull City A.F.C.",
+   "labels": [
+    "Hull City A.F.C.",
+    "Hull City Association Football Club",
+    "Hull City AFC",
+    "Hull City",
+    "Hull",
+    "The Tigers",
+    "City",
+    "HCAFC"
+   ]
+  },
+  {
+   "qid": "Q1128631",
+   "article": "Leeds United F.C.",
+   "labels": [
+    "Leeds United F.C.",
+    "Leeds United Football Club",
+    "Leeds United FC",
+    "Leeds United",
+    "Leeds United Association Football Club",
+    "Leeds United A.F.C.",
+    "Leeds United AFC",
+    "Leeds",
+    "United",
+    "The Peacocks",
+    "LUFC",
+    "L.U.F.C.",
+    "Leeds Utd",
+    "LeedsUnited"
+   ]
+  }
+ ],
+ "Bundesliga": [
+  {
+   "qid": "Q15755",
+   "article": "FC Augsburg",
+   "labels": [
+    "FC Augsburg",
+    "Fußball-Club Augsburg 1907 e. V",
+    "FC Augsburg Football Team",
+    "Fußball-Club Augsburg",
+    "FC Augsburg Soccer Team",
+    "Augsburg",
+    "Die Fuggerstädter"
+   ]
+  },
+  {
+   "qid": "Q141971",
+   "article": "1. FC Union Berlin",
+   "labels": [
+    "1. FC Union Berlin",
+    "1. Fußballclub Union Berlin",
+    "Berlin FC",
+    "FC Union Berlin",
+    "FC Berlin",
+    "Union Berlin",
+    "Die Eisernen",
+    "The Iron Ones"
+   ]
+  },
+  {
+   "qid": "Q51976",
+   "article": "SV Werder Bremen",
+   "labels": [
+    "SV Werder Bremen",
+    "Werder Bremen",
+    "Werder",
+    "Die Werderaner",
+    "Die Grün-Weißen",
+    "The Green-Whites"
+   ]
+  },
+  {
+   "qid": "Q41420",
+   "article": "Borussia Dortmund",
+   "labels": [
+    "Borussia Dortmund",
+    "BVB",
+    "Dortmund",
+    "Ballspielverein Borussia 09 e.V. Dortmund",
+    "Die Borussen",
+    "Die Schwarzgelben",
+    "The Black and Yellows"
+   ]
+  },
+  {
+   "qid": "Q692691",
+   "article": "SV Elversberg",
+   "labels": [
+    "SV Elversberg",
+    "SV 07 Elversberg",
+    "Elversberg"
+   ]
+  },
+  {
+   "qid": "Q38245",
+   "article": "Eintracht Frankfurt",
+   "labels": [
+    "Eintracht Frankfurt",
+    "Eintracht Frankfurt e. V.",
+    "Frankfurt",
+    "Eintracht",
+    "Die Adler",
+    "The Eagles"
+   ]
+  },
+  {
+   "qid": "Q106394",
+   "article": "SC Freiburg",
+   "labels": [
+    "SC Freiburg",
+    "Sport Club Freiburg",
+    "Sport-Club Freiburg e.V.",
+    "S.C. Freiburg",
+    "Die Breisgau-Brasilianer",
+    "The Breisgau Brazilians"
+   ]
+  },
+  {
+   "qid": "Q51974",
+   "article": "Hamburger SV",
+   "labels": [
+    "Hamburger SV",
+    "HSV",
+    "Hamburger Sport-Verein",
+    "Hamburger",
+    "Hamburg SV",
+    "Hamburg Sport Club",
+    "Hamburg",
+    "H.S.V.",
+    "Hamburger S.V.",
+    "HamburgerSV"
+   ]
+  },
+  {
+   "qid": "Q22707",
+   "article": "TSG 1899 Hoffenheim",
+   "labels": [
+    "TSG 1899 Hoffenheim",
+    "TSG Hoffenheim",
+    "1899 Hoffenheim II",
+    "1899 Hoffenheim",
+    "TSG Hoffenheim II",
+    "Turn- und Sportgemeinschaft 1899 Hoffenheim e.V.",
+    "Hoffenheim",
+    "Die Kraichgauer"
+   ]
+  },
+  {
+   "qid": "Q104770",
+   "article": "1. FC Köln",
+   "labels": [
+    "1. FC Köln",
+    "1. FC Cologne",
+    "1. Fußball-Club Köln 01/07 e. V.",
+    "FC Köln",
+    "F.C. Köln",
+    "FC Koln",
+    "F.C. Koln",
+    "FCKoln"
+   ]
+  },
+  {
+   "qid": "Q702455",
+   "article": "RB Leipzig",
+   "labels": [
+    "RB Leipzig",
+    "RasenBallsport Leipzig e.V.",
+    "Die Roten Bullen",
+    "The Red Bulls"
+   ]
+  },
+  {
+   "qid": "Q104761",
+   "article": "Bayer 04 Leverkusen",
+   "labels": [
+    "Bayer 04 Leverkusen",
+    "Bayer 04 Leverkusen Fußball GmbH",
+    "Bayer Leverkusen",
+    "Bayer",
+    "Leverkusen",
+    "Die Werkself",
+    "Bayer 04 Leverkusen Fußball GmbH Soccer",
+    "Bayer 04 Football",
+    "The Company XI"
+   ]
+  },
+  {
+   "qid": "Q105254",
+   "article": "1. FSV Mainz 05",
+   "labels": [
+    "1. FSV Mainz 05",
+    "1. Fußball- und Sportverein Mainz 05 e. V.",
+    "Mainz 05",
+    "Mainz",
+    "Die Nullfünfer",
+    "The Zero-Fivers",
+    "FSV Mainz"
+   ]
+  },
+  {
+   "qid": "Q101959",
+   "article": "Borussia Mönchengladbach",
+   "labels": [
+    "Borussia Mönchengladbach"
+   ]
+  },
+  {
+   "qid": "Q15789",
+   "article": "FC Bayern Munich",
+   "labels": [
+    "FC Bayern Munich",
+    "Bayern Munich",
+    "Bayern Muenchen",
+    "Bayern Munchen",
+    "FC Bayern Muenchen",
+    "FC Bayern Munchen",
+    "Bayern",
+    "Bayern München",
+    "FC Bayern München",
+    "FCBM",
+    "Munich",
+    "FCBM 1900",
+    "FCB Munich",
+    "Bayern of Munich",
+    "F.C. Bayern Munich",
+    "Die Bayernf",
+    "FC Hollywood",
+    "FC Bavaria Munich",
+    "Bavaria Munich"
+   ]
+  },
+  {
+   "qid": "Q160532",
+   "article": "SC Paderborn 07",
+   "labels": [
+    "SC Paderborn 07",
+    "Sport-Club Paderborn 07 e.V.",
+    "SCP 07",
+    "Paderborn 07",
+    "Die Ostwestfalen"
+   ]
+  },
+  {
+   "qid": "Q32494",
+   "article": "FC Schalke 04",
+   "labels": [
+    "Schalke 04",
+    "FC Gelsenkirchen-Schalke 04",
+    "S04",
+    "FC Schalke 04",
+    "F.C. Schalke 04",
+    "Schalke04",
+    "Schalke 0"
+   ]
+  },
+  {
+   "qid": "Q4512",
+   "article": "VfB Stuttgart",
+   "labels": [
+    "VfB Stuttgart",
+    "Verein für Bewegungsspiele Stuttgart 1893 e. V.",
+    "Die Schwaben",
+    "The Swabians"
+   ]
+  }
+ ],
+ "La Liga": [
+  {
+   "qid": "Q223620",
+   "article": "Deportivo Alavés",
+   "labels": [
+    "Deportivo Alavés",
+    "Alavés",
+    "Alaves",
+    "Deportivo Alaves",
+    "Deportivo Alaves Soccer",
+    "Alaves Football",
+    "Alaves Soccer"
+   ]
+  },
+  {
+   "qid": "Q8687",
+   "article": "Athletic Bilbao",
+   "labels": [
+    "Athletic Club",
+    "Athletic",
+    "Athletic Bilbao",
+    "Athletic Club de Bilbao"
+   ]
+  },
+  {
+   "qid": "Q8701",
+   "article": "Atlético Madrid",
+   "labels": [
+    "Atlético Madrid",
+    "Club Atlético de Madrid, SAD",
+    "Club Atlético de Madrid",
+    "Atletico",
+    "El Atleti",
+    "ATM Football Club",
+    "Atletico of Madrid",
+    "Atleti de Madrid",
+    "ATM",
+    "Atl. de Madrid",
+    "The Atletico",
+    "Atlético",
+    "AtléticoDeMadrid",
+    "Atletico de Madrid"
+   ]
+  },
+  {
+   "qid": "Q7156",
+   "article": "FC Barcelona",
+   "labels": [
+    "FC Barcelona",
+    "Fútbol Club Barcelona",
+    "Barcelona FC",
+    "F.C. Barcelona",
+    "Barcelona Football Club",
+    "Football Club of Barcelona",
+    "FC Barcelona Football",
+    "FCBarcelona",
+    "F.C.B.",
+    "F.C.Barcelona",
+    "Football Club Barcelona"
+   ]
+  },
+  {
+   "qid": "Q8749",
+   "article": "RC Celta de Vigo",
+   "labels": [
+    "RC Celta de Vigo",
+    "Real Club Celta S.A.D.",
+    "RC Celta",
+    "Real Club Celta",
+    "R.C. Celta de Vigo",
+    "RCCV",
+    "Celta Vigo",
+    "Celta"
+   ]
+  },
+  {
+   "qid": "Q8760",
+   "article": "Deportivo de A Coruña",
+   "labels": [
+    "Deportivo de A Coruña",
+    "Real Club Deportivo de La Coruña",
+    "Dépor",
+    "Deportivo",
+    "Real Club Deportivo de La Coruña S.A.D.",
+    "Club Deportivo de la Sala Calvet, Turcos",
+    "Depor",
+    "R.C. Deportivo de La Coruña",
+    "Real Club Deportivo de A Coruña"
+   ]
+  },
+  {
+   "qid": "Q10512",
+   "article": "Elche CF",
+   "labels": [
+    "Elche CF",
+    "Elche Club de Fútbol, S.A.D."
+   ]
+  },
+  {
+   "qid": "Q8780",
+   "article": "RCD Espanyol",
+   "labels": [
+    "RCD Espanyol de Barcelona",
+    "RCDE",
+    "RCD Espanyol",
+    "Reial Club Deportiu Espanyol de Barcelona",
+    "Espanyol",
+    "R.C.D. Espanyol de Barcelona",
+    "R.C.D. Espanyol of Barcelona",
+    "R.C.D. Espanyol",
+    "RCD Espanyol of Barcelona",
+    "Espanyol of Barcelona",
+    "Espanyol Barcelona"
+   ]
+  },
+  {
+   "qid": "Q8806",
+   "article": "Getafe CF",
+   "labels": [
+    "Getafe CF",
+    "Getafe Club de Fútbol",
+    "Getafe Club de Futbol",
+    "Getafe Club de Fútbol Team",
+    "Getafe",
+    "Getafe Football Club",
+    "Getafe Club of Football",
+    "Getafe C.F."
+   ]
+  },
+  {
+   "qid": "Q8823",
+   "article": "Levante UD",
+   "labels": [
+    "Levante UD",
+    "Levante Unión Deportiva",
+    "Levante Union Deportiva",
+    "Levante UD Football",
+    "Levante",
+    "Levante U.D.",
+    "Levante Football Club",
+    "Levante FC",
+    "Levante Sports Union"
+   ]
+  },
+  {
+   "qid": "Q8857",
+   "article": "Málaga CF",
+   "labels": [
+    "Málaga CF",
+    "Málaga Club of Football",
+    "Málaga C.F.",
+    "MálagaCF",
+    "MCF",
+    "Malaga CF",
+    "Malaga Football Club",
+    "Malaga C.F.",
+    "M.C.F."
+   ]
+  },
+  {
+   "qid": "Q10286",
+   "article": "CA Osasuna",
+   "labels": [
+    "Club Atlético Osasuna",
+    "CA Osasuna"
+   ]
+  },
+  {
+   "qid": "Q12236",
+   "article": "Racing de Santander",
+   "labels": [
+    "Racing de Santander",
+    "Real Racing Club de Santander, S.A.D.",
+    "Real Racing Club de Santander",
+    "Racing Santander",
+    "Racing Club de Santander",
+    "Real Racing Club",
+    "Real Santander SD"
+   ]
+  },
+  {
+   "qid": "Q10300",
+   "article": "Rayo Vallecano",
+   "labels": [
+    "Rayo Vallecano",
+    "Rayo Vallecano de Madrid",
+    "Rayo Football",
+    "Rayo Vellecano Football",
+    "Rayo Vellecano Soccer Club",
+    "Rayo",
+    "Vallecano"
+   ]
+  },
+  {
+   "qid": "Q8723",
+   "article": "Real Betis",
+   "labels": [
+    "Real Betis Balompié",
+    "balompédicos",
+    "Real Betis football",
+    "Real Betis Soccer",
+    "Real Betis",
+    "Beticos, verdiblancos",
+    "Real Betis Balompié S.A.D.",
+    "Betis"
+   ]
+  },
+  {
+   "qid": "Q8682",
+   "article": "Real Madrid CF",
+   "labels": [
+    "Real Madrid Club de Fútbol",
+    "Real Madrid",
+    "Real Madrid Football Club",
+    "Real Madrid C.F.",
+    "RMCF",
+    "Real FC",
+    "Royal Madrid Football Club",
+    "Real Madrid Club of Football",
+    "Real Football Club",
+    "Royal Madrid",
+    "Madrid Football Club",
+    "Madrid FC"
+   ]
+  },
+  {
+   "qid": "Q10315",
+   "article": "Real Sociedad",
+   "labels": [
+    "Real Sociedad",
+    "Real Sociedad de Fútbol, S.A.D.",
+    "Real Sociedad de Fútbol",
+    "Donostia Football Club",
+    "San Sebastián Foot-Ball Club",
+    "Real Sociedad de Futbol",
+    "San Sebastian Foot-Ball Club"
+   ]
+  },
+  {
+   "qid": "Q10329",
+   "article": "Sevilla FC",
+   "labels": [
+    "Sevilla FC",
+    "Sevilla",
+    "Sevilla Fútbol Club",
+    "Sevilla F.C.",
+    "Sevilla Football Club",
+    "SevillaFC",
+    "Sevilla Futbol Club",
+    "SevillaF.C.",
+    "SFC",
+    "S.F.C."
+   ]
+  },
+  {
+   "qid": "Q10333",
+   "article": "Valencia CF",
+   "labels": [
+    "Valencia CF",
+    "Valencia Club de Fútbol",
+    "Valencia",
+    "Valencia Club de Futbol",
+    "Valencia Club de Fútbol team",
+    "Valencia C.F.",
+    "Valencia Football Club",
+    "Valencia Club of Football",
+    "ValenciaCF",
+    "ValenciaC.F.",
+    "VCF",
+    "V.C.F."
+   ]
+  },
+  {
+   "qid": "Q12297",
+   "article": "Villarreal CF",
+   "labels": [
+    "Villarreal CF",
+    "Villarreal Club de Fútbol, S.A.D.",
+    "Villarreal Club de Futbol",
+    "Villarreal Club Football",
+    "Villarreal 1923",
+    "Villarreal Club de Fútbol 1923",
+    "Villarreal Club of Football",
+    "Villarreal CF 1923",
+    "Villarreal C.F.",
+    "Villarreal",
+    "VCF"
+   ]
+  }
+ ],
+ "Serie A": [
+  {
+   "qid": "Q1886",
+   "article": "Atalanta BC",
+   "labels": [
+    "Atalanta BC",
+    "Atalanta Bergamasca Calcio",
+    "Atalanta Bergamo",
+    "Atalanta",
+    "Atalanta B.C.",
+    "AtalantaBC",
+    "AtalantaB.C."
+   ]
+  },
+  {
+   "qid": "Q1893",
+   "article": "Bologna FC 1909",
+   "labels": [
+    "Bologna F.C. 1909",
+    "Bologna Football Club 1909",
+    "Bologna Football Club",
+    "BFC1909",
+    "Bologna FC 1909",
+    "BolognaFC1909",
+    "Bologna"
+   ]
+  },
+  {
+   "qid": "Q1900",
+   "article": "Cagliari Calcio",
+   "labels": [
+    "Cagliari Calcio",
+    "Cagliari"
+   ]
+  },
+  {
+   "qid": "Q1120838",
+   "article": "Como 1907",
+   "labels": [
+    "Como 1907",
+    "Calcio Como",
+    "F.C. Como",
+    "Como Calcio",
+    "Como"
+   ]
+  },
+  {
+   "qid": "Q2052",
+   "article": "ACF Fiorentina",
+   "labels": [
+    "ACF Fiorentina",
+    "Fiorentina",
+    "Associazione Calcio Fiorentina",
+    "A.C. Fiorentina",
+    "AC Fiorentina",
+    "A.C.F.Fiorentina",
+    "Florentia Viola"
+   ]
+  },
+  {
+   "qid": "Q845043",
+   "article": "Frosinone Calcio",
+   "labels": [
+    "Frosinone Calcio",
+    "Frosinone Football Club",
+    "Frosinone FC",
+    "Frosinone 1928"
+   ]
+  },
+  {
+   "qid": "Q2074",
+   "article": "Genoa CFC",
+   "labels": [
+    "Genoa CFC",
+    "Genoa",
+    "Genoa Cricket and Football Club s.p.a",
+    "Genoa C.F.C."
+   ]
+  },
+  {
+   "qid": "Q631",
+   "article": "Inter Milan",
+   "labels": [
+    "Inter Milan",
+    "Internazionale Milano",
+    "The Inter",
+    "Internazionale",
+    "FC Internazionale Milano",
+    "Football Club Inter Milan",
+    "I M",
+    "FCIM",
+    "F.C. Inter Milan",
+    "Inter Milano",
+    "F.C. Inter",
+    "Football Club Inter",
+    "Inter of Milan",
+    "Football Club Internazionale Milano",
+    "FCInter",
+    "IM",
+    "FC Inter",
+    "Inter soccer club",
+    "F.C.I.M.",
+    "Inter",
+    "Inter Club",
+    "Inter FC",
+    "Inter Football Club"
+   ]
+  },
+  {
+   "qid": "Q1422",
+   "article": "Juventus FC",
+   "labels": [
+    "Juventus FC",
+    "Juventus Turin",
+    "Juventus of Turin",
+    "Juventus F.C.",
+    "JuventusFC",
+    "J.F.C.",
+    "JuventusF.C.",
+    "JuventusFootballClub"
+   ]
+  },
+  {
+   "qid": "Q2609",
+   "article": "SS Lazio",
+   "labels": [
+    "SS Lazio",
+    "Società Sportiva Lazio",
+    "Societa Sportiva Lazio",
+    "SSLazio",
+    "Lazio Sports Society",
+    "Sport Society Lazio",
+    "Sports Society Lazio",
+    "Lazio Sport Society",
+    "SSL",
+    "S.S.L.",
+    "S.S. Lazio",
+    "Lazio Calcio",
+    "S.S.Lazio"
+   ]
+  },
+  {
+   "qid": "Q13391",
+   "article": "US Lecce",
+   "labels": [
+    "US Lecce",
+    "Unione Sportiva Lecce",
+    "USLecce",
+    "U.S.Lecce",
+    "U.S.L.",
+    "Lecce Sports Union",
+    "Lecce",
+    "U.S. Lecce"
+   ]
+  },
+  {
+   "qid": "Q1543",
+   "article": "AC Milan",
+   "labels": [
+    "AC Milan",
+    "Associazione Calcio Milan",
+    "Association Football Milan",
+    "ACMilan",
+    "Milan",
+    "A.C. Milan",
+    "A.C.M.",
+    "ACM",
+    "A.C.Milan"
+   ]
+  },
+  {
+   "qid": "Q289482",
+   "article": "AC Monza",
+   "labels": [
+    "AC Monza",
+    "A.C. Monza Brianza",
+    "A.C. Monza",
+    "A C Monza Brianza 1912",
+    "A. C. Monza Brianza 1912",
+    "AC Monza Brianza 1912",
+    "Associazione Calcio Monza Brianza 1912",
+    "Monza Calcio",
+    "A.C. Monza Brianza 1912",
+    "S.S. Monza 1912 Srl",
+    "Società Sportiva Monza 1912",
+    "Monza",
+    "S.S. Monza",
+    "Società Sportiva Monza 1912 Srl",
+    "Associazione Calcio Monza",
+    "A.C.M.",
+    "ACM",
+    "ACMonza",
+    "Biancorossi"
+   ]
+  },
+  {
+   "qid": "Q2641",
+   "article": "SSC Napoli",
+   "labels": [
+    "SSC Napoli",
+    "Società Sportiva Calcio Napoli",
+    "Societa Sportiva Calcio Napoli",
+    "Napoli",
+    "SSCN",
+    "SSC Naples",
+    "S.S.C. Napoli",
+    "S.S.C.N."
+   ]
+  },
+  {
+   "qid": "Q2693",
+   "article": "Parma Calcio 1913",
+   "labels": [
+    "Parma Calcio 1913",
+    "Parma FC",
+    "Parma F.C.",
+    "Parma Associazione Calcio",
+    "Parma Foot Ball Club",
+    "Parma",
+    "Parma Football Club",
+    "Parma A.C.",
+    "AC Parma",
+    "Parma Associazione Sportiva",
+    "Crociati"
+   ]
+  },
+  {
+   "qid": "Q2739",
+   "article": "AS Roma",
+   "labels": [
+    "AS Roma",
+    "Associazione Sportiva Roma",
+    "ASR",
+    "ASRoma",
+    "A.S.R",
+    "La Roma",
+    "A.S.Roma",
+    "ASR 1927",
+    "A.S.R 1927",
+    "The Wolfs",
+    "Rome Sport Association",
+    "A.S. Rome",
+    "A.S.Rome",
+    "A.S. Roma"
+   ]
+  },
+  {
+   "qid": "Q8603",
+   "article": "US Sassuolo Calcio",
+   "labels": [
+    "US Sassuolo Calcio",
+    "Sassuolo Calcio",
+    "Sassuolo",
+    "Unione Sportiva Sassuolo Calcio",
+    "U.S. Sassuolo Calcio"
+   ]
+  },
+  {
+   "qid": "Q2768",
+   "article": "Torino FC",
+   "labels": [
+    "Torino FC",
+    "Turin FC",
+    "Turin F.C.",
+    "Torino",
+    "Torino F.C.",
+    "Turin Football Club",
+    "TorinoF.C.",
+    "TorinoFC",
+    "Torino Football Club"
+   ]
+  },
+  {
+   "qid": "Q2798",
+   "article": "Udinese Calcio",
+   "labels": [
+    "Udinese Calcio",
+    "Udinese Football",
+    "Udinese Football Club",
+    "Udinese FC",
+    "First Bianconeri of Italy"
+   ]
+  },
+  {
+   "qid": "Q501245",
+   "article": "Venezia FC",
+   "labels": [
+    "Venezia F.C.",
+    "Venezia Football Club",
+    "Venezia FC",
+    "Venice Football Club",
+    "Venice FC",
+    "VFC",
+    "VeneziaMestre FC",
+    "VeneziaMestre",
+    "Arancioneroverdi"
+   ]
+  }
+ ],
+ "Ligue 1": [
+  {
+   "qid": "Q845137",
+   "article": "Angers SCO",
+   "labels": [
+    "Angers SCO",
+    "Angers Sporting Club de l'Ouest",
+    "SCO",
+    "SCO of Angers",
+    "Angers"
+   ]
+  },
+  {
+   "qid": "Q182876",
+   "article": "AJ Auxerre",
+   "labels": [
+    "AJ Auxerre",
+    "Association de la Jeunesse auxerroise",
+    "Auxerre",
+    "Association de la Jeunesse Auxerroise",
+    "AJA",
+    "Les Icaunais"
+   ]
+  },
+  {
+   "qid": "Q218372",
+   "article": "Stade Brestois 29",
+   "labels": [
+    "Stade Brestois 29"
+   ]
+  },
+  {
+   "qid": "Q328658",
+   "article": "Le Havre AC",
+   "labels": [
+    "Le Havre AC",
+    "Le Havre Athletic Club",
+    "Le Havre",
+    "HAC",
+    "Les Ciel et Marine"
+   ]
+  },
+  {
+   "qid": "Q210864",
+   "article": "Le Mans FC",
+   "labels": [
+    "Le Mans F.C.",
+    "Le Mans FC",
+    "Le MUC",
+    "Le Mans Football Club",
+    "Le Mans U.C. 72"
+   ]
+  },
+  {
+   "qid": "Q191843",
+   "article": "RC Lens",
+   "labels": [
+    "R.C. Lens",
+    "RC Lens",
+    "Racing Club de Lens",
+    "Lens"
+   ]
+  },
+  {
+   "qid": "Q19516",
+   "article": "Lille OSC",
+   "labels": [
+    "Lille OSC",
+    "Lille Olympique Sporting Club",
+    "Lille",
+    "LOSC"
+   ]
+  },
+  {
+   "qid": "Q48911",
+   "article": "FC Lorient",
+   "labels": [
+    "F.C. Lorient",
+    "FC Lorient",
+    "Football Club Lorient-Bretagne Sud"
+   ]
+  },
+  {
+   "qid": "Q704",
+   "article": "Olympique Lyonnais",
+   "labels": [
+    "Olympique Lyonnais",
+    "Lyon",
+    "OL",
+    "O. Lyon",
+    "O. Lyonnais",
+    "O.L."
+   ]
+  },
+  {
+   "qid": "Q132885",
+   "article": "Olympique de Marseille",
+   "labels": [
+    "Olympique de Marseille",
+    "Olympique Marseille",
+    "OM",
+    "Marseille",
+    "Olympic of Marseille",
+    "Olympic Marseille",
+    "O Marseille"
+   ]
+  },
+  {
+   "qid": "Q180305",
+   "article": "AS Monaco FC",
+   "labels": [
+    "AS Monaco FC",
+    "AS Monaco",
+    "Monaco",
+    "ASMFC",
+    "AS Monaco F.C.",
+    "Association Sportive de Monaco Football Club",
+    "A.S. Monaco F.C.",
+    "AS Monaco Football Club",
+    "ASMonaco",
+    "A.S.M.F.C.",
+    "A.S. Monaco"
+   ]
+  },
+  {
+   "qid": "Q185163",
+   "article": "OGC Nice",
+   "labels": [
+    "OGC Nice",
+    "Olympique Gymnaste Club Nice Côte d'Azur"
+   ]
+  },
+  {
+   "qid": "Q1051013",
+   "article": "Paris FC",
+   "labels": [
+    "Paris FC",
+    "Paris F.C.",
+    "Paris Football Club",
+    "PFC"
+   ]
+  },
+  {
+   "qid": "Q483020",
+   "article": "Paris Saint-Germain FC",
+   "labels": [
+    "Paris Saint-Germain FC",
+    "PSGFC",
+    "Paris"
+   ]
+  },
+  {
+   "qid": "Q19509",
+   "article": "Stade Rennais FC",
+   "labels": [
+    "Stade Rennais F.C.",
+    "Stade Rennais Football Club",
+    "Stade Rennais FC",
+    "Stade Rennais",
+    "Rennes",
+    "Rennais",
+    "SRFC"
+   ]
+  },
+  {
+   "qid": "Q126334",
+   "article": "RC Strasbourg Alsace",
+   "labels": [
+    "RC Strasbourg Alsace",
+    "Racing Club de Strasbourg",
+    "RCSA",
+    "Racing Club de Strasbourg Alsace",
+    "Racing Strasbourg",
+    "Racing",
+    "Strasbourg"
+   ]
+  },
+  {
+   "qid": "Q19518",
+   "article": "Toulouse FC",
+   "labels": [
+    "Toulouse FC",
+    "Toulouse Football Club",
+    "Toulouse F.C.",
+    "Toulouse",
+    "TFC"
+   ]
+  },
+  {
+   "qid": "Q501693",
+   "article": "ES Troyes AC",
+   "labels": [
+    "ES Troyes AC",
+    "Troyes AC",
+    "ES Troyes",
+    "ESTAC"
+   ]
+  }
+ ]
+}

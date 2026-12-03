@@ -131,7 +131,29 @@ const era = (id) => eraOf(byId.get(id), careers);
 
 // ── Who needs a photo: an answer that is not approved AND in the lean list ──
 const live = (id) => !!(reviewed[id] && lean[id]);
-const targets = answers.filter((id) => byId.has(id) && !live(id)).sort((a, b) => era(a) - era(b) || rank.get(a) - rank.get(b));
+// SCOPE=bank (3 Dec 2026, Alex: "all current premier league players … la liga
+// … bundesliga … all legends of stature … get the big names in first"): every
+// pool player with no live photo who plays now at a 2026–27 club of the big
+// five leagues (an open career spell begun 2016 or later, at a club in
+// <outdir>/leagues-2026-27.json, read from each league's season article), or
+// whose fame is at least FAME_MIN (default 55), any era. Most famous first.
+// Without SCOPE the targets are the answers, in pass 3's order, as before.
+const SCOPE = process.env.SCOPE || 'answers';
+const FAME_MIN = Number(process.env.FAME_MIN || 55);
+const LEAGUES = existsSync(`${OUT}/leagues-2026-27.json`) ? read(`${OUT}/leagues-2026-27.json`) : {};
+const clubLeague = new Map(Object.entries(LEAGUES).flatMap(([lg, cs]) => cs.flatMap((c) => [c.article, ...c.labels].map((n) => [n, lg]))));
+/** The big-five league he plays in now, by his career's open spells; null if none. */
+const leagueNow = (id) => {
+  for (const [c, from, to] of careers.p?.[id] || []) if (to == null && from >= 2016 && clubLeague.has(careers.c[c])) return clubLeague.get(careers.c[c]);
+  return null;
+};
+// In the pool but famous for something else (their Wikidata description, read
+// 3 Dec 2026): nobody guesses them, and their Commons categories are huge.
+const NOT_FOOTBALL = new Set(['Q7085', 'Q57641', 'Q122003', 'Q57775', 'Q152274', 'Q202693']); // Bohr, Orbán, Iglesias, Borissov, Beneš, Nesbø
+if (!['answers', 'bank'].includes(SCOPE)) { console.error(`SCOPE must be answers or bank, not ${SCOPE}`); process.exit(1); }
+const targets = SCOPE === 'bank'
+  ? pool.map((p) => p.id).filter((id) => !live(id) && !NOT_FOOTBALL.has(id) && (leagueNow(id) || (byId.get(id).fame || 0) >= FAME_MIN)).sort((a, b) => rank.get(a) - rank.get(b))
+  : answers.filter((id) => byId.has(id) && !live(id)).sort((a, b) => era(a) - era(b) || rank.get(a) - rank.get(b));
 
 // ── Files never to offer ────────────────────────────────────────────────────
 const picksOf = (id) => [picks[id]?.current?.file, picks[id]?.proposed?.file].filter(Boolean);
@@ -233,13 +255,17 @@ if (PHASE === 'plan') {
   }
   Object.assign(plan, {
     generated: new Date().toISOString(), data: { ref: DATA_REF || 'working tree', commit: dataCommit },
-    rule: 'a Mystery answer whose photo is not both approved (mysteryPhotoReviewed.json) and in mysteryPhotoLean.json',
-    order: 'playing now, then stopped in 2015 or later, then the rest; by fame (rank over the whole pool) in each',
-    targets: targets.map((id) => ({ id, name: byId.get(id).name, era: ERAS[era(id)], rank: rank.get(id) })),
+    scope: SCOPE,
+    rule: SCOPE === 'bank'
+      ? `a pool player whose photo is not both approved and in mysteryPhotoLean.json, who plays now in the Premier League, La Liga, Bundesliga, Serie A or Ligue 1 (2026–27 clubs), or whose fame is ${FAME_MIN} or more`
+      : 'a Mystery answer whose photo is not both approved (mysteryPhotoReviewed.json) and in mysteryPhotoLean.json',
+    order: SCOPE === 'bank' ? 'by fame (rank over the whole pool), most famous first' : 'playing now, then stopped in 2015 or later, then the rest; by fame (rank over the whole pool) in each',
+    targets: targets.map((id) => ({ id, name: byId.get(id).name, era: ERAS[era(id)], rank: rank.get(id), ...(SCOPE === 'bank' ? { league: leagueNow(id), fame: byId.get(id).fame } : {}) })),
   });
   write(PLAN, plan, 1);
   saveStats();
   console.log(ERAS.map((e, k) => `${e}: ${targets.filter((i) => era(i) === k).length}`).join(' · '));
+  if (SCOPE === 'bank') console.log(`bank: ${targets.length} players; playing now in the big five: ${targets.filter(leagueNow).length} (${Object.keys(LEAGUES).map((lg) => `${lg} ${targets.filter((i) => leagueNow(i) === lg).length}`).join(', ')}); others with fame ≥ ${FAME_MIN}: ${targets.filter((i) => !leagueNow(i)).length}; with a manifest already: ${targets.filter((i) => existsSync(`${OUT}/players/${i}.json`)).length}`);
   console.log(`targets ${targets.length} (answers ${answers.length}, live ${answers.filter(live).length}); no category on the Wikidata record: ${targets.filter((i) => !plan.records[i]?.cats.length).length}; more than one: ${targets.filter((i) => plan.records[i]?.cats.length > 1).length}; no image: ${targets.filter((i) => !plan.records[i]?.p18.length).length}`);
 }
 

@@ -1,0 +1,742 @@
+{
+ "id": "Q10524",
+ "name": "Ryan Giggs",
+ "era": "everyone else",
+ "rank": 76,
+ "category": "Ryan Giggs",
+ "categoriesOnRecord": [
+  "Ryan Giggs"
+ ],
+ "p18": [
+  "Ryan Giggs in 2008.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 7,
+  "a scene, by its name": 3,
+  "file name: a joining word": 22,
+  "file name: another player's whole name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "not a picture": 1,
+  "under 400 px, or very wide": 11,
+  "his whole name is not in its name or description": 7,
+  "description: another player's last name": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ryan Giggs"
+   ],
+   "files": 67,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 67,
+ "someoneElse": [
+  [
+   "1999 FA Cup Final Scholes goal celeb (cropped).jpg",
+   "another player's last name",
+   "scholes"
+  ],
+  [
+   "1999 FA Cup Final Scholes goal celeb.jpg",
+   "another player's last name",
+   "scholes"
+  ],
+  [
+   "1999 FA Cup Final Solano free kick (cropped).jpg",
+   "another player's last name",
+   "solano"
+  ],
+  [
+   "1999 FA Cup Final Solano free kick.jpg",
+   "another player's last name",
+   "solano"
+  ],
+  [
+   "2009-3-14 ManUtd vs LFC Red Card Vidic.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Giggs, Bruce, Robinson 15022025 (1).jpg",
+   "another player's last name",
+   "bruce"
+  ],
+  [
+   "Giggs, Bruce, Robinson 15022025 (2).jpg",
+   "another player's last name",
+   "bruce"
+  ],
+  [
+   "Giggs, Rooney e Berbatov atacando contra o Sunderland em 2010 no Boxing Day.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Karl Robinson and Ryan Giggs 15022025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Karl Robinson and Ryan Giggs 15022025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Karl Robinson and Ryan Giggs 15022025 (3).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Man U vs Chelsea ref.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Man U vs Spurs 2006, Jenas taking a corner kick.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Nani goal celebration.jpg",
+   "another player's last name",
+   "nani"
+  ],
+  [
+   "Ryan giggs + federico macheda July 2009.jpg",
+   "another player's whole name",
+   "federico macheda"
+  ],
+  [
+   "Ryan Giggs 2010 MLS All-Stars vs MUFC.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ryan Giggs dribbles ball vs West Ham August 2010.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ryan Giggs free kick vs Everton.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ryan Giggs vs Everton 2009.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ryan Giggs vs Everton-5 cropped.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ryan Giggs vs Everton-5.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ryan Giggs vs Man City 2008.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ryan Giggs vs MLS All Stars 2010.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ryan Giggs with Macheda.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "SAFC vs MUFC 11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "SAFC vs MUFC 3.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "SAFC vs MUFC 4.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "SAFC vs MUFC 7.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "SAFC vs MUFC.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "University of Salford Fashion students design work presented in a catwalk show at Hotel Football, attended by Gary & Phil Neville, Ryan Giggs, Nicky Butt, Paul Scholes (Class of 92) during the Salford City FC 75th Anniversary Dinner.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Kouassi Giggs Okoronkwo 15022025.jpg",
+   "description: another player's last name",
+   "francis"
+  ],
+  [
+   "RyanGiggsCO92.jpg",
+   "its text names another player",
+   "\"phil neville\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ryan Giggs 1314.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Giggs_1314.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ryan_Giggs_1314.jpg/500px-Ryan_Giggs_1314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 796,
+    "original": false
+   },
+   "original": {
+    "w": 2161,
+    "h": 3441,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Ryan_Giggs_1314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2013-11-24 17:32",
+   "object": "Ryan Giggs 1314",
+   "desc": "Ryan Giggs playing for Manchester United in November 2013.",
+   "cats": [
+    "Cardiff City v Manchester United, 24 November 2013",
+    "Ryan Giggs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Giggs"
+    ]
+   ],
+   "photoKey": "ryangiggs1314",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Giggs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2161 x 3441: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ryan Giggs United.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Giggs_United.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Ryan_Giggs_United.jpg/500px-Ryan_Giggs_United.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 614,
+    "original": false
+   },
+   "original": {
+    "w": 1602,
+    "h": 1967,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Ryan_Giggs_United.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood",
+   "date": "2009-04-29 21:07:31",
+   "object": "Ryan Giggs United",
+   "desc": "Ryan Giggs",
+   "cats": [
+    "Manchester United v Arsenal, 29 April 2009",
+    "Ryan Giggs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Giggs"
+    ]
+   ],
+   "photoKey": "ryangiggsunited",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Giggs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1602 x 1967: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ryan Giggs 15022025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Giggs_15022025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ryan_Giggs_15022025_%281%29.jpg/500px-Ryan_Giggs_15022025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 902,
+    "original": false
+   },
+   "original": {
+    "w": 1076,
+    "h": 1941,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ryan_Giggs_15022025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-02-15 14:25:44",
+   "object": "Ryan Giggs 15022025 (1)",
+   "desc": "Ryan Giggs walking to the locker room at full time.",
+   "cats": [
+    "AFC Wimbledon v Salford City, 15 February 2025",
+    "Ryan Giggs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Giggs"
+    ]
+   ],
+   "photoKey": "ryangiggs150220251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Giggs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1076 x 1941: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Giggs ryan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giggs_ryan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Giggs_ryan.jpg/500px-Giggs_ryan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Giggs_ryan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ray Booysen from London, UK",
+   "date": "2006-04-29 12:47",
+   "object": "Giggs ryan",
+   "desc": "Giggs",
+   "cats": [
+    "Chelsea v Manchester United, 29 April 2006",
+    "Ryan Giggs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Giggs"
+    ]
+   ],
+   "photoKey": "giggsryan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Giggs\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Cskamu 17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cskamu_17.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Cskamu_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 400,
+    "h": 400,
+    "original": true
+   },
+   "original": {
+    "w": 400,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Cskamu_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2015-10-23 20:56:12",
+   "object": "Cskamu 17",
+   "desc": "Ryan Giggs",
+   "cats": [
+    "CSKA Moscow v Manchester United, 21 October 2015",
+    "Ryan Giggs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Giggs"
+    ]
+   ],
+   "photoKey": "cskamu17",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Giggs\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "400 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Ryan Giggs GB Team 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Giggs_GB_Team_2012.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ryan_Giggs_GB_Team_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 443,
+    "h": 818,
+    "original": true
+   },
+   "original": {
+    "w": 443,
+    "h": 818,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ryan_Giggs_GB_Team_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2012-08-04",
+   "object": "Ryan Giggs GB Team 2012",
+   "desc": "Ryan Giggs moments before entering in the GB Team game against South Korea, in 2012 London Olympics quarterfinals, in his native Wales",
+   "cats": [
+    "Association football matches at Millennium Stadium",
+    "Ryan Giggs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Giggs"
+    ]
+   ],
+   "photoKey": "ryangiggsgbteam2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Giggs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "443 x 818: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Ryan Giggs-Autogramm.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Giggs-Autogramm.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Ryan_Giggs-Autogramm.jpg/500px-Ryan_Giggs-Autogramm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 357,
+    "original": false
+   },
+   "original": {
+    "w": 1077,
+    "h": 769,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Ryan_Giggs-Autogramm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Ryan Giggs",
+   "date": "Unknown date",
+   "object": "Ryan Giggs-Autogramm",
+   "desc": "Autogramm von Ryan Giggs",
+   "cats": [
+    "Ryan Giggs",
+    "Signatures of sportspeople"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Giggs"
+    ]
+   ],
+   "photoKey": "ryangiggsautogramm",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Giggs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "1077 x 769: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Ryan Giggs (Manchester United Museum) - Flickr - edwin.11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Giggs_(Manchester_United_Museum)_-_Flickr_-_edwin.11.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ryan_Giggs_%28Manchester_United_Museum%29_-_Flickr_-_edwin.11.jpg/500px-Ryan_Giggs_%28Manchester_United_Museum%29_-_Flickr_-_edwin.11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ryan_Giggs_%28Manchester_United_Museum%29_-_Flickr_-_edwin.11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "edwin.11",
+   "date": "Taken on 8 May 2004, 18:35",
+   "object": "Ryan Giggs (Manchester United Museum) - Flickr - edwin.11",
+   "desc": "Ryan Giggs (Manchester United Museum)",
+   "cats": [
+    "Ryan Giggs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Giggs"
+    ]
+   ],
+   "photoKey": "ryangiggsmanchesterunitedmuseumflickredwin11",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Giggs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2004, after he was 15",
+    "1600 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Shirt Worn by Ryan Giggs (Manchester United Museum) (262769296).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shirt_Worn_by_Ryan_Giggs_(Manchester_United_Museum)_(262769296).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Shirt_Worn_by_Ryan_Giggs_%28Manchester_United_Museum%29_%28262769296%29.jpg/500px-Shirt_Worn_by_Ryan_Giggs_%28Manchester_United_Museum%29_%28262769296%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Shirt_Worn_by_Ryan_Giggs_%28Manchester_United_Museum%29_%28262769296%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "edwin.11",
+   "date": "2004-05-08 18:47",
+   "object": "Shirt Worn by Ryan Giggs (Manchester United Museum) (262769296)",
+   "desc": "Shirt Worn by Ryan Giggs (Manchester United Museum)",
+   "cats": [
+    "Manchester United FC",
+    "Manchester United FC kits",
+    "Manchester United FC museum",
+    "Old Trafford in 2004",
+    "Ryan Giggs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Giggs"
+    ]
+   ],
+   "photoKey": "shirtwornbyryangiggsmanchesterunitedmuseum262769296",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Giggs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2004, after he was 15",
+    "1600 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Shirt Worn by Ryan Giggs (Manchester United Museum) (262772785).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shirt_Worn_by_Ryan_Giggs_(Manchester_United_Museum)_(262772785).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Shirt_Worn_by_Ryan_Giggs_%28Manchester_United_Museum%29_%28262772785%29.jpg/500px-Shirt_Worn_by_Ryan_Giggs_%28Manchester_United_Museum%29_%28262772785%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Shirt_Worn_by_Ryan_Giggs_%28Manchester_United_Museum%29_%28262772785%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "edwin.11",
+   "date": "2004-05-08 18:47",
+   "object": "Shirt Worn by Ryan Giggs (Manchester United Museum) (262772785)",
+   "desc": "Shirt Worn by Ryan Giggs (Manchester United Museum)",
+   "cats": [
+    "Manchester United FC kits",
+    "Old Trafford in 2004",
+    "Ryan Giggs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Giggs"
+    ]
+   ],
+   "photoKey": "shirtwornbyryangiggsmanchesterunitedmuseum262772785",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Giggs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2004, after he was 15",
+    "1600 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "The Racecourse Ground - geograph.org.uk - 60742.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Racecourse_Ground_-_geograph.org.uk_-_60742.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/The_Racecourse_Ground_-_geograph.org.uk_-_60742.jpg/500px-The_Racecourse_Ground_-_geograph.org.uk_-_60742.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 480,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/The_Racecourse_Ground_-_geograph.org.uk_-_60742.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Gary Pritchard",
+   "date": "2004-05-30",
+   "object": "The Racecourse Ground - geograph.org.uk - 60742",
+   "desc": "The Racecourse Ground. Ryan Giggs prepares to cross the ball as Wales take on Canada at Wrexham's Racecourse Ground",
+   "cats": [
+    "Association football matches in Wales in 2004",
+    "Canada national association football team",
+    "History of Wales national association football team",
+    "Racecourse Ground",
+    "Ryan Giggs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Giggs"
+    ]
+   ],
+   "photoKey": "theracecoursegroundgeographorguk60742",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Giggs\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2004, after he was 15",
+    "640 x 480: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Ryan Giggs 15022025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Giggs_15022025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ryan_Giggs_15022025_%282%29.jpg/500px-Ryan_Giggs_15022025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1392,
+    "original": false
+   },
+   "original": {
+    "w": 744,
+    "h": 2072,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Ryan_Giggs_15022025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-02-15 14:25:44",
+   "object": "Ryan Giggs 15022025 (2)",
+   "desc": "Ryan Giggs walking to the locker room at full time.",
+   "cats": [
+    "AFC Wimbledon v Salford City, 15 February 2025",
+    "Ryan Giggs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Giggs"
+    ]
+   ],
+   "photoKey": "ryangiggs150220252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Giggs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "744 x 2072: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-03T17:36:44.809Z"
+}
