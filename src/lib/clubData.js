@@ -23,6 +23,7 @@
 import { useEffect, useSyncExternalStore } from 'react';
 import { setClubRoutes } from './ballIqCard.js';
 import { buildClubRoutes } from './clubFaceRoute.js';
+import { retryImport } from './retryImport.js';
 
 let loaded = null;
 let inFlight = null;
@@ -33,7 +34,8 @@ const listeners = new Set();
 export function loadClubData() {
   if (loaded) return Promise.resolve(loaded);
   if (inFlight) return inFlight;
-  inFlight = import('../data/clubPacks.js').then((mod) => {
+  // retryImport: a retry after a failure is a real request (lib/retryImport.js).
+  inFlight = retryImport(() => import('../data/clubPacks.js'), import.meta.url).then((mod) => {
     setClubRoutes(buildClubRoutes(mod.CLUB_PACK_TO_QB, mod.CLUB_LEAGUES));
     loaded = mod;
     inFlight = null;

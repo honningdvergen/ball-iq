@@ -43,6 +43,7 @@
 // question. Do not sort it: the Daily 7 shuffles by array position.
 import { loadClubData } from './lib/clubData.js';
 import { loadSpanishQuestionsCapped, indexEnglishBank, registerBankLoader } from './i18n/questionText.js';
+import { retryImport } from './lib/retryImport.js';
 
 let idxCache = null;
 let idxInFlight = null;
@@ -101,7 +102,11 @@ export function loadQuestions() {
   // nothing. It never rejects: a failed fetch is English questions, not an
   // error. And it never holds the bank longer than ES_BANK_WAIT_MS (step 6):
   // a slow connection opens the quiz in English, see questionText.js.
-  inFlight = Promise.all([import('./questions.js'), import('./questionConflicts.js'), loadClubData(), loadSpanishQuestionsCapped()]).then(([mod, conflicts]) => {
+  //
+  // ⚠️ retryImport, not a bare import(): a file that failed once is asked for
+  // again at a new address, or WebKit fails the next tap with no request
+  // (lib/retryImport.js).
+  inFlight = Promise.all([retryImport(() => import('./questions.js'), import.meta.url), retryImport(() => import('./questionConflicts.js'), import.meta.url), loadClubData(), loadSpanishQuestionsCapped()]).then(([mod, conflicts]) => {
     const QB = mod.QB;
     const TF_STATEMENTS = mod.TF_STATEMENTS;
     const conflictsWith = conflicts.conflictsWith;

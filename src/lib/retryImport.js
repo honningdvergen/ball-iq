@@ -1,0 +1,44 @@
+// retryImport.js — a dynamic import that one failure does not poison.
+//
+// ⚠️ A FAILED import() IS REMEMBERED BY THE BROWSER, NOT ONLY BY US (3 Dec 2026).
+// WebKit keeps a module file that failed to load as failed for the life of
+// the page: import() of the same address rejects at once, with no request,
+// even after the file is reachable again (seen 2 Dec 2026, a club tap with
+// the server answering 404 and then 200). It happens when the failure came
+// through a modulepreload link, which Vite's preloading adds before every
+// lazy import (checked 3 Dec 2026). The loaders already drop their own
+// failed promise; that alone sent the second tap to the same dead entry.
+//
+// So after a failure, the next call asks for the same file at a new address,
+// <file>.js?r=1, then ?r=2: a real request each time. The first call is the
+// plain import with Vite's preloading. Once a new address has worked, every
+// later call uses that address (the page already holds that module, so no
+// request): going back to the plain address would hit the dead entry again.
+// App.jsx imports the legacy club file on every club tap, so this matters.
+//
+// The address comes from `load` itself: the built text of () => import('./x.js')
+// carries the hashed file name Vite wrote into it. `base` is the caller's
+// import.meta.url, which that name is relative to. If the text names no file
+// (a test transform, an unexpected build shape), every call is the plain
+// import, exactly as before.
+const state = new Map(); // url -> { n: failures so far, good: an address that worked }
+const SPEC = /import\(\s*(["'`])([^"'`]+)\1\s*\)/;
+const importUrl = (url) => import(/* @vite-ignore */ url);
+
+export function retryImport(load, base, importer = importUrl) {
+  let url = null;
+  try {
+    const m = SPEC.exec(String(load));
+    if (m) url = new URL(m[2], base).href;
+  } catch { url = null; }
+  const s = (url && state.get(url)) || { n: 0, good: null };
+  const addr = s.good || (s.n ? `${url}${url.includes('?') ? '&' : '?'}r=${s.n}` : null);
+  const attempt = addr ? importer(addr) : load();
+  return attempt.then((mod) => {
+    if (url) { if (addr) state.set(url, { n: s.n, good: addr }); else state.delete(url); }
+    return mod;
+  }, (err) => {
+    if (url) state.set(url, { n: s.n + 1, good: null });
+    throw err;
+  });
+}
