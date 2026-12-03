@@ -12,7 +12,7 @@ import ReportButton from "../components/ReportButton.jsx";
 import { QUIZ_LEAGUE_FLAGS, QUIZ_TOPIC_ICONS, LEGENDS_ICON, topicAnswersQuestion } from "../lib/quizTopicMarks.js";
 import { questionCardStyle } from "../lib/questionAccent.js";
 import "./quizQuestion.css";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { catLabel, chipLabel, clubHexToRgba, clubReadableText, LETTERS, TIMINGS, checkTyped, getACSuggestions, norm } from "../App.jsx";
 import { haptic, playSound } from "../lib/feedback.js";
 import { qTagStyle, qCardStyle } from "../lib/ballIqCard.js";
@@ -537,6 +537,13 @@ export function QuizEngine({ questions, mode, diff, timerEnabled, timerSecondsOv
   // More of the explanation below the panel's fold: a 24px fade says so, gone at its end.
   const [hintMore, setHintMore] = useState(false);
   const [fly, setFly] = useState(null);
+  // THE QUESTION STEPS DOWN ON A SMALL SCREEN (3 Dec 2026, Alex: "yes add the step down"). On a
+  // phone under 700 tall the verdict panel takes about 182 (under 600) or 202 of the bottom, and
+  // the reveal scrolls the page so the last answer clears it; with a long question and Larger Text
+  // that pushed the question's first lines off the top. Before the answer, while the question
+  // card plus every answer is taller than the room above the panel, the question goes 20, 18, 17:
+  // never smaller than the answers (17). Decided once per question, so nothing moves at the reveal.
+  const qRef = useRef(null);
   useEffect(() => {
     const el = whyRef.current;
     if (!answered || !el) return undefined;
@@ -623,6 +630,24 @@ const CTA_INSET = (() => {
     window.addEventListener("resize", measure);
     return () => { ro?.disconnect(); window.removeEventListener("resize", measure); };
   }, [panelUp, idx]);
+  useLayoutEffect(() => {
+    const h = qRef.current, wrap = wrapRef.current;
+    if (!h) return;
+    h.style.removeProperty("font-size");
+    if (!wrap || wide) return;
+    try {
+      const vh = window.innerHeight;
+      if (vh >= 700) return;
+      const room = vh - (vh < 600 ? 182 : 202) - 12;
+      const card = h.closest(".qq-card") || h;
+      const fits = () => {
+        const tiles = wrap.querySelectorAll(".qq-os .qq-o");
+        if (!tiles.length) return true;
+        return tiles[tiles.length - 1].getBoundingClientRect().bottom - card.getBoundingClientRect().top <= room;
+      };
+      for (const px of [18, 17]) { if (fits()) break; h.style.fontSize = `${px}px`; }
+    } catch { /* no window */ }
+  }, [idx, wide]);
   // The "+1" of a right answer: from the right end of your tile to your step (Survival has no
   // steps: to its run's count in the header). Measured once, after the reveal has painted.
   // Never for a player who asked for less motion, and never when either end is missing (a
@@ -1488,7 +1513,7 @@ const CTA_INSET = (() => {
           <span className="q-ctr qq-n">{t("quiz.q", { n: idx + 1 })}</span>
         </div>}
         {/* noBreakScores: display only (keeps "6-1" on one line); q.q itself is untouched. */}
-        <h2 className="qq-q">{noBreakScores(qv.q)}</h2>
+        <h2 ref={qRef} className="qq-q">{noBreakScores(qv.q)}</h2>
       </section>
 
       {isTF ? (

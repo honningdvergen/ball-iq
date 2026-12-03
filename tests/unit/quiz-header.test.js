@@ -264,3 +264,13 @@ describe('the answer reveal after its design review', () => {
     expect(qe).toMatch(/const wait = c\.at \+ 100 - Date\.now\(\);/);
   });
 });
+
+describe('the question steps down on a small screen (3 Dec 2026)', () => {
+  const qe = read('screens/QuizEngine.jsx');
+  it('under 700 tall the question goes 20, 18, 17 until it and every answer fit above the panel, decided before the answer', () => {
+    expect(qe).toMatch(/if \(vh >= 700\) return;/);
+    expect(qe).toMatch(/const room = vh - \(vh < 600 \? 182 : 202\) - 12;/);
+    expect(qe).toMatch(/for \(const px of \[18, 17\]\) \{ if \(fits\(\)\) break; h\.style\.fontSize = `\$\{px\}px`; \}/);
+    expect(qe).toContain('<h2 ref={qRef} className="qq-q">');
+  });
+});
