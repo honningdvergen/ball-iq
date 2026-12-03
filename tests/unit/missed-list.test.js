@@ -91,7 +91,10 @@ describe('the hierarchy inside a card', () => {
     expect(rule(css, '.wm-a')).toContain('font-weight:700;color:var(--green-ink);');
     expect(rule(css, '.wm-u')).toContain('font-weight:500;color:var(--t2);');
     expect(rule(css, '.wm-u svg')).toBe('.wm-u svg{color:#FF3232;}');
-    expect(rule(read('src/components/resultCard.css'), '.rc-k i')).toContain('background:#FF3232;');
+    // INTENDED CHANGE, 3 Dec 2026 (design batch 3, the results card's marks with a shape; Alex: "Yes, build them"):
+    // a miss on the card is an empty dot in a 2.5px ring of the drawn #FF5A5F, no longer a #FF3232 disc. The
+    // list's cross keeps #FF3232 (the brief keeps the list as it is), so the two reds now differ slightly.
+    expect(rule(read('src/components/resultCard.css'), '.rc-k i')).toContain('box-shadow:inset 0 0 0 2.5px #FF5A5F;');
     // no other red, and no yellow, anywhere in the card
     expect((css.slice(css.indexOf('.wm-list{'), css.indexOf('}', css.indexOf('.wm-why{'))).match(/#[0-9A-Fa-f]{3,8}/g) || [])).toEqual(['#FF3232']);
   });
