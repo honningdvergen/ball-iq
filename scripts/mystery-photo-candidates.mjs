@@ -936,8 +936,12 @@ const TOP = { yaw: 22, pitch: 12, sharp: 500, faceOrigPx: 150, recentFrom: 2022 
 // a retired player's photo must be from his playing days (PLAYING_SLACK below).
 const TOP_RECENT = { sharp: 800, faceOrigPx: 150 };
 const PLAYING_SLACK = 2;
+// Alex, the same evening: "manager photos are fine for managers". People known
+// chiefly as managers (OUT/managers.json, kept by hand) may be shown from their
+// managing years.
+const MANAGERS = existsSync(join(OUT, 'managers.json')) ? JSON.parse(readFileSync(join(OUT, 'managers.json'), 'utf8')).managers || {} : {};
 const inPlayingDays = (c, man) => {
-  if (isNow(man)) return true;
+  if (isNow(man) || MANAGERS[man.id]) return true;
   const y = yearOf(c.date), years = careerYears(byId.get(man.id), careers);
   return !!(y && years && y <= years.to + PLAYING_SLACK);
 };
