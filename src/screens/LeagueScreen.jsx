@@ -11,6 +11,7 @@ import {
 import { leagueWeeks } from "../lib/leagueWeeks.js";
 import { leagueCard, playLabel, playText, headerLine, LEAGUE_MAX, LEAGUE_GAME } from "../lib/leagueCard.js";
 import GameHeader from "../components/GameHeader.jsx";
+import { NB_HYPHEN } from "../lib/noBreakScore.js";
 import { isProfaneUsername } from "../lib/profanity.js";
 import { useModalA11y } from "../useModalA11y.js";
 import { useKeyboardAwareInput, visibleBottom, keyboardCover } from "../lib/useKeyboardAwareInput.js";
@@ -588,7 +589,8 @@ function LeaguePitchPage({ meta, rows, card, play, onPlay, days, last, alone, on
 
   return (
     <div className="lg-screen lg-pg" ref={root}>
-      <GameHeader wrapName title={<h1 className="lg-h1">{meta.name}</h1>} onBack={onBack} slot={slot}>
+      {/* The name's hyphens never end a line, so "Five-a-Side" stays whole (drawn only; 3 Dec 2026, round 7). */}
+      <GameHeader wrapName title={<h1 className="lg-h1">{meta.name.replace(/-/g, NB_HYPHEN)}</h1>} onBack={onBack} slot={slot}>
         <p ref={weekLine} className="lg-hl lg-week" tabIndex={-1}><span className="lg-hl-l">{line.long}</span><span className="lg-hl-s">{line.short}</span></p>
       </GameHeader>
 
