@@ -37,8 +37,8 @@ html.pf-sub .hdr:not(.sp-top){display:none !important;} /* !important: an instal
    short is worse than a line that wraps. Words, so no tabular figures (Inter's tabular hyphen
    opens a gap in "All-Rounder"). */
 .profile-screen .sp .gp-sub{margin-top:0;font-size:13.5px;line-height:1.25;font-weight:500;font-variant-numeric:normal;color:rgba(255,255,255,0.62);-webkit-text-fill-color:rgba(255,255,255,0.62);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere;text-wrap:balance;}
-/* Share, inside the card: the quiet button. 48 high, a wash of white, no outline. */
-.profile-screen .sp-share{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;height:48px;margin:0;padding:0 16px;border:0;border-radius:999px;background:rgba(255,255,255,0.12);color:#fff;-webkit-text-fill-color:#fff;font-family:inherit;font-size:16px;line-height:1;font-weight:800;letter-spacing:-0.01em;white-space:nowrap;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
+/* Share, inside the card: the quiet button. 44 high (48 until 3 Dec 2026), a wash of white, no outline. */
+.profile-screen .sp-share{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;height:44px;margin:0;padding:0 16px;border:0;border-radius:999px;background:rgba(255,255,255,0.12);color:#fff;-webkit-text-fill-color:#fff;font-family:inherit;font-size:16px;line-height:1;font-weight:800;letter-spacing:-0.01em;white-space:nowrap;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
 .profile-screen .sp-share:active{background:rgba(255,255,255,0.18);}
 .profile-screen .sp-share svg{flex:none;}
 /* The one-time note about a rescale (three weeks after one, then never): in the kit while it shows. */

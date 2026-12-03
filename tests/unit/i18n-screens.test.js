@@ -504,6 +504,15 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // Gone from that column: the separate Share card and Weekly Summary buttons, the scouting report
 // and the "Ball IQ: N, Top N%" line. The old golden rewritten by this rule equals the new render
 // byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (round 8: the kit card a little shorter; Alex: "are the cards
+// taking slightly too much vertical space or no?"). Every entry that draws the Profile's kit card,
+// and only those: the twelve "profile: ..." entries with BallIqCardFace kit (a friend's card and
+// the screens behind the rows do not move). The rule, exact, on each: the name block's
+// "position:relative;margin-top:16px" becomes 12px; the six's "position:relative;margin-top:20px;
+// display:grid;" becomes 16px; each of the six rows' "height:40px;box-sizing:border-box;min-width:0;
+// border-top:1px solid" becomes 36px (six per card); the footer's "position:relative;
+// margin-top:20px" before class="sp-share" becomes 16px. Nothing else. The old golden rewritten
+// by this rule equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
