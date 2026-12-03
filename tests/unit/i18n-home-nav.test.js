@@ -85,6 +85,12 @@
 // they hold now. "all four done" is a day with no Mystery puzzle (S.mysteryLive), so its strip is
 // the one line it was: the rule only takes the side row away. Two entries are new: all five done,
 // and four of five done. (The league line's new words are in no entry: no state here draws it.)
+// INTENDED CHANGE, 3 Dec 2026 (round 7: "mates", never "friends", in English). Thirteen Home entries
+// moved and nine did not; the moved words are the app banner's line, "Your streak, rating and
+// friends follow your account", now "... rating and mates follow ...". The golden was proven to re-serialise first; each of the
+// 22 old entries was rewritten by one rule (every English line that said friend or friends, HTML
+// escaped, is the same line saying mate or mates) and this test holds them all to the new render
+// byte for byte. i18n-games.golden.json has no such line and did not move.
 import { describe, it, expect, beforeAll, afterAll, beforeEach } from 'vitest';
 import { vi } from 'vitest';
 import { readFileSync } from 'node:fs';
@@ -225,7 +231,7 @@ const STEP2_EN = {
   'home.done.next': "New in {time}",
   'home.mp.sub': "Live against your mates",
   'home.mp.invite': "Invite",
-  'home.mp.inviteAria': "Create a room and invite friends",
+  'home.mp.inviteAria': "Create a room and invite mates",
   'home.league.title': "Mates’ league",
   'home.league.sub': "Scored Monday to Sunday",
   'home.league.start': "Start",
@@ -262,7 +268,7 @@ const STEP2_EN = {
   'home.mode.hotstreakDesc': "60 seconds",
   'home.comingSoon': "Coming soon: {list}",
   'home.appBanner.title': "Take {app} everywhere",
-  'home.appBanner.sub': "Your streak, rating and friends follow your account — on your phone or in any browser.",
+  'home.appBanner.sub': "Your streak, rating and mates follow your account — on your phone or in any browser.",
   'store.appStore.aria': "Download on the App Store",
   'store.appStore.eyebrow': "Download on the",
   'store.play.aria': "Get it on Google Play",
