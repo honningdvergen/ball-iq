@@ -1822,7 +1822,7 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
   const guestFace = (size, accent) => (
     <button type="button" className="gp-face" onClick={openAvatarPicker} aria-label={t("pf.editPhoto")} style={{ width: size, height: size, "--gp-ring": tint(accent, 0.5), "--gp-ink": accent, ...(authLoading ? { opacity: 0.4 } : null) }}>
       {uploading ? (
-        <span className="avatar-spinner" aria-label={t("pf.uploading")} />
+        <span className="avatar-spinner" role="img" aria-label={t("pf.uploading")} />
       ) : showPhoto ? (
         <img crossOrigin="anonymous" src={avatarUrl} alt={currentName ? t("pf.avatarOf", { name: currentName }) : t("pf.avatar")} onError={(e) => { e.currentTarget.style.display = "none"; }} />
       ) : (
@@ -2379,7 +2379,7 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
         const kitFace = (
           <button type="button" className="sp-face" onClick={openAvatarPicker} aria-label={t("pf.editPhoto")} style={{ ...avatarFrame(pal.accent), ...(authLoading ? { opacity: 0.4, animation: "profileSkeletonPulse 1.4s ease-in-out infinite" } : null) }}>
             {uploading ? (
-              <span className="avatar-spinner" aria-label={t("pf.uploading")} />
+              <span className="avatar-spinner" role="img" aria-label={t("pf.uploading")} />
             ) : showPhoto ? (
               <img crossOrigin="anonymous" src={avatarUrl} alt={currentName ? t("pf.avatarOf", { name: currentName }) : t("pf.avatar")} onError={(e) => { e.currentTarget.style.display = "none"; }} />
             ) : (

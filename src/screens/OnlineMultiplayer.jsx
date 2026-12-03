@@ -193,7 +193,7 @@ function OnlineEntry({ onBack, onLobbyEnter, defaultName, defaultAvatar, autoJoi
     return (
       <div className="screen">
         <div style={{ minHeight: "70vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 14 }}>
-          <span className="avatar-spinner" aria-label={autoJoinCode ? tNow("mp.joiningAria") : tNow("mp.creatingAria")} />
+          <span className="avatar-spinner" role="img" aria-label={autoJoinCode ? tNow("mp.joiningAria") : tNow("mp.creatingAria")} />
           <div style={{ fontSize: 15, fontWeight: 700, color: "var(--t1)" }}>{autoJoinCode ? tNow("mp.joiningRoom") : tNow("mp.settingUp")}</div>
         </div>
       </div>
