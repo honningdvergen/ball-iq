@@ -44,7 +44,7 @@ import {
   TURNS_STRIKES, turnsBank, pickTurnsList, newTurnsGame, playTurn, isOut, rowsBy, turnsResult, swapStart,
 } from "../lib/top10Turns.js";
 import { PlayerDisc, playerVars } from "./passPlayParts.jsx";
-import { fitTenRows, useWidthFit } from "../lib/fitNames.js";
+import { fitChipNames, fitTenRows, useWidthFit } from "../lib/fitNames.js";
 import "./passPlay.css";
 import "./top10Turns.css";
 
@@ -186,6 +186,8 @@ function TurnsBoard({ list, data, players, start, onExit, onAnother, onSwap }) {
   // The ten rows are one height whatever the names (lib/fitNames.js, 3 Dec 2026, round 7).
   const tenRef = useRef(null);
   useWidthFit(tenRef, (el) => fitTenRows(el, list.slots), [list, ended]);
+  // A player's name in a chip is never cut: two chips go narrow, then the name steps down (lib/fitNames.js).
+  useWidthFit(chipsRef, (el) => fitChipNames(el, { narrow: players.length <= 2 }), [players, ended]);
 
   // ── The name search: the daily's own ──────────────────────────────────────
   const { pool, ensure: ensurePool } = usePlayerPool({ extras: true });

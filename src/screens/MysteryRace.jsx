@@ -41,6 +41,7 @@ import {
 import ANSWER_IDS from "../data/mysteryAnswers.json";
 import DAILY_SCHEDULE from "../data/mysterySchedule.json";
 import { PlayerDisc, playerVars } from "./passPlayParts.jsx";
+import { fitChipNames, useWidthFit } from "../lib/fitNames.js";
 import { GuessRow, Face, FlagImg, CreditsSheet } from "./mysteryParts.jsx";
 import "./passPlay.css";
 import "./mystery.css";
@@ -191,6 +192,9 @@ function RaceBoard({ secretId, players, pool, careers, rules, year, onExit, onAn
   const pinRef = useRef(null);
   const chipsRef = useRef(null);
   const listRef = useRef(null);
+  // A player's name in a chip is never cut: it steps down, then wraps (lib/fitNames.js, 3 Dec 2026, round 7).
+  // The race's chips keep their own layout: no narrow form here.
+  useWidthFit(chipsRef, (el) => fitChipNames(el), [players, game.over]);
 
   // ── The board ─────────────────────────────────────────────────────────────
   const guessed = useMemo(() => new Set(game.guesses.map((x) => x.id)), [game.guesses]);
