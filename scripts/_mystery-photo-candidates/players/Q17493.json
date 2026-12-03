@@ -1756,5 +1756,22 @@
   },
   "added": 0,
   "at": "2026-12-03T10:28:34.373Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"thiago alcantara\" filetype:bitmap filew:>499"
+  ],
+  "found": 93,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 64,
+   "outside his category: his whole name not in its file name or title": 19,
+   "a scene, by its text": 5,
+   "licence or author": 1,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T11:02:43.385Z"
  }
 }

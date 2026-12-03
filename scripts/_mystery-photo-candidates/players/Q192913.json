@@ -736,5 +736,23 @@
   },
   "added": 0,
   "at": "2026-12-03T10:29:21.603Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"martin skrtel\" filetype:bitmap filew:>499"
+  ],
+  "found": 58,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 33,
+   "file name: a joining word": 3,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 18,
+   "under 400 px, or very wide": 1,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T11:03:25.393Z"
  }
 }

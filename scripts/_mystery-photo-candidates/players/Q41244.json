@@ -2042,5 +2042,22 @@
   },
   "added": 0,
   "at": "2026-12-03T10:29:33.525Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"andriy shevchenko\" filetype:bitmap filew:>499"
+  ],
+  "found": 195,
+  "removed": {
+   "file name: a joining word": 1,
+   "already in his list, or already set aside there": 17,
+   "shown for another player": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "outside his category: his whole name not in its file name or title": 161,
+   "under 400 px, or very wide": 14
+  },
+  "added": 0,
+  "at": "2026-12-03T11:04:13.734Z"
  }
 }

@@ -1471,5 +1471,23 @@
   },
   "added": 0,
   "at": "2026-12-03T10:28:48.992Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jack wilshere\" filetype:bitmap filew:>499"
+  ],
+  "found": 85,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 57,
+   "a scene, by its name": 1,
+   "file name: another player's whole name": 3,
+   "outside his category: his whole name not in its file name or title": 18,
+   "under 400 px, or very wide": 3,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T11:02:51.589Z"
  }
 }

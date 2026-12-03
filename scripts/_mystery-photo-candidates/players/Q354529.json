@@ -333,5 +333,20 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-03T10:29:54.739Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"massimiliano allegri\" filetype:bitmap filew:>499"
+  ],
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 21,
+   "file name: a joining word": 4,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T11:04:17.353Z"
  }
 }
