@@ -79,7 +79,7 @@ import { headCrop } from '../src/lib/photoCrop.js';
 import { SHIRT, YAW_MAX, SHARP_MIN } from './lib/mystery-photo-rules.mjs';
 
 const [OUT, PHASE, ...ARGS] = process.argv.slice(2);
-if (!OUT || !['plan', 'candidates', 'summary', 'faces', 'sheet', 'wider'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-candidates.mjs <outdir> plan | candidates [all|now|recent|older|ids…] [--check] [--fetch-thumbs] | summary | faces [ids…] | sheet | wider [ids…] [--check]'); process.exit(1); }
+if (!OUT || !['plan', 'candidates', 'summary', 'faces', 'sheet', 'wider', 'photographers'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-candidates.mjs <outdir> plan | candidates [all|now|recent|older|ids…] [--check] [--fetch-thumbs] | summary | faces [ids…] | sheet | wider [ids…] [--check] | photographers [ids…] [--check]'); process.exit(1); }
 const WORK = process.env.WORK || join(OUT, 'work');
 const DATA_REF = process.env.DATA_REF || null;
 const CHECK = ARGS.includes('--check');
@@ -345,7 +345,7 @@ async function candidatesOf(id) {
   const missing = files.filter((f) => !(title(f) in S.meta));
   for (let i = 0; i < missing.length; i += 8) await metaFor(missing.slice(i, i + 8));
   saveCache();
-  if (files.some((f) => !(title(f) in S.meta))) { console.log(`  ! ${id}: some file records could not be read, left for the next run`); current = null; return; }
+  if (files.some((f) => !(title(f) in S.meta))) { console.log(`  ! ${id}: some file records could not be read, left for the next run`); current = null; return false; }
   const metas = [];
   for (const f of files) {
     const m = S.meta[title(f)];
@@ -400,9 +400,9 @@ function candidate(m, i, player, names) {
     // The original's address is recorded, never fetched: the Mac's choose step asks Commons for a thumbnail of it.
     original: { w: m.w, h: m.h, mime: m.mime, url: m.url },
     licence: m.licence, author: m.author, date: m.date || null, object: m.object || '', desc: m.desc || '', cats: m.cats,
-    how, paths: m.paths, photoKey: photoKey(m.file), photoNumber: photoNumber(m.file),
+    how, paths: m.paths, photoKey: photoKey(m.file), photoNumber: photoNumber(m.file), ...(m.query && { query: m.query }), ...(m.uploader && { uploader: m.uploader }),
     passed: [
-      how === 'commons search' ? `found by a search of all of Commons for "${m.query}", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text` : how === 'P18' ? 'his own Wikidata image (P18)' : how === 'category' ? `in his own category "${m.paths.find((p) => p.length === 1)?.[0]}"` : `in "${m.paths[0].join(' > ')}", a subcategory whose title names him`,
+      how === 'photographer' ? `found among the uploads of Commons user "${m.uploader}", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text` : how === 'commons search' ? `found by a search of all of Commons for "${m.query}", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text` : how === 'P18' ? 'his own Wikidata image (P18)' : how === 'category' ? `in his own category "${m.paths.find((p) => p.length === 1)?.[0]}"` : `in "${m.paths[0].join(' > ')}", a subcategory whose title names him`,
       `his whole name in its ${where}`,
       'free licence and a named author',
       'no art or scene word in its name, text or categories',
@@ -519,11 +519,7 @@ async function widerOf(id) {
   const cache = existsSync(cachePath(id)) ? read(cachePath(id)) : {};
   current = { id, cache };
   S.meta = cache.meta || {}; cache.meta = S.meta;
-  const years = careerYears(player, careers);
-  const seen = new Set([...man.candidates.map((c) => c.file), ...(man.someoneElse || []).map((x) => x[0]), ...(man.doubts || []).map((x) => x[0])]);
-  const own = new Set(man.candidates.map((c) => photoKey(c.file)));
   const w = { version: WIDER_VERSION, queries: [], found: 0, removed: {}, added: 0 };
-  const bump = (k, n = 1) => { if (n) w.removed[k] = (w.removed[k] || 0) + n; };
   // 1. The search: his whole name as a phrase, pictures only, at least 500 px wide; two pages of 100.
   const hits = new Map();
   if (!cache.hits) {
@@ -545,6 +541,23 @@ async function widerOf(id) {
     cache.hits = [...hits]; cache.queries = w.queries; saveCache();
   } else { for (const [f, n] of cache.hits) hits.set(f, n); w.queries = cache.queries; }
   w.found = hits.size;
+  if (!(await addFrom(id, man, player, names, hits, w, 'commons search', 'query'))) return;
+  man.wider = w;
+  finishAdd(id, man, w);
+  console.log(`${stamp()} ${man.era}, ${String(man.rank).padStart(4)} ${id} ${man.name}: ${w.found} found, ${w.added} new candidates · ${net.stats.s429} 429s so far`);
+}
+
+/**
+ * Steps 2 and 3 for files found outside his own category (the wider search and
+ * the photographers' uploads): the file-name rules, the record, pass 3's rules
+ * and the three for a file outside his category. hits: Map(file -> what found it).
+ * Returns false when some records could not be read (left for the next run).
+ */
+async function addFrom(id, man, player, names, hits, w, how, foundKey) {
+  const years = careerYears(player, careers);
+  const seen = new Set([...man.candidates.map((c) => c.file), ...(man.someoneElse || []).map((x) => x[0]), ...(man.doubts || []).map((x) => x[0])]);
+  const own = new Set(man.candidates.map((c) => photoKey(c.file)));
+  const bump = (k, n = 1) => { if (n) w.removed[k] = (w.removed[k] || 0) + n; };
   // 2. The file name, as "candidates" does, and nothing he already has.
   const no = rejectedFiles(id), theirs = othersFiles(id);
   const files = [];
@@ -559,7 +572,7 @@ async function widerOf(id) {
   }
   for (let i = 0; i < files.length; i += 8) await metaFor(files.slice(i, i + 8));
   saveCache();
-  if (files.some((f) => !(title(f) in S.meta))) { console.log(`  ! ${id}: some file records could not be read, left for the next run`); current = null; return; }
+  if (files.some((f) => !(title(f) in S.meta))) { console.log(`  ! ${id}: some file records could not be read, left for the next run`); current = null; return false; }
   // 3. Its record, with pass 3's rules and the three for a file outside his category.
   const metas = [];
   for (const f of files) {
@@ -580,18 +593,19 @@ async function widerOf(id) {
     const x = otherInDescription(`${m.object || ''}. ${m.desc || ''}`, player, people, known);
     if (x) { bump(`description: ${x.how}`); (man.doubts ||= []).push([m.file, `description: ${x.how}`, x.word]); continue; }
     if (metas.some((x2) => photoKey(x2.file) === photoKey(m.file))) { bump('the same photograph twice'); continue; }
-    metas.push({ ...m, paths: [], direct: false, isP18: false, how: 'commons search', query: hits.get(f) });
+    metas.push({ ...m, paths: [], direct: false, isP18: false, how, [foundKey]: hits.get(f) });
   }
   const start = man.candidates.length;
   for (const [i, m] of measureOrder(metas, player).entries()) man.candidates.push(candidate(m, start + i, player, names));
   w.added = metas.length; w.at = new Date().toISOString();
-  man.wider = w;
+  return true;
+}
+function finishAdd(id, man, w) {
   // The faces are measured again, his own frames from the kept thumbnails.
   if (w.added) delete man.faces;
   write(manifestPath(id), man, 1);
   rmSync(cachePath(id), { force: true });
   current = null;
-  console.log(`${stamp()} ${man.era}, ${String(man.rank).padStart(4)} ${id} ${man.name}: ${w.found} found, ${w.added} new candidates · ${net.stats.s429} 429s so far`);
 }
 if (PHASE === 'wider') {
   const ids = ARGS.filter((a) => !a.startsWith('--'));
@@ -601,6 +615,79 @@ if (PHASE === 'wider') {
   for (const id of list) await widerOf(id);
   saveStats();
   writeSummary();
+}
+
+// ── phase: photographers ────────────────────────────────────────────────────
+// The owner's best frames so far (Dembélé, Leão, Jordi Alba, 3 Dec 2026) are all
+// one photographer's match series. So: who uploaded the clean frames the cloud
+// found; every upload of those whose clean frames cover two players or more;
+// each file whose name carries a target's whole name goes through exactly the
+// rules of the wider search (addFrom). Only names and records are read here;
+// "faces" then measures the new candidates.
+const PHOTOG_VERSION = 1;
+const PHOTOG_MIN_PLAYERS = 2;
+const PHOTOG_MAX_PAGES = 60; // 500 files a page: the latest 30,000 uploads per uploader
+// Bots move other people's files in bulk (Flickr transfers, crops): not a photographer's series.
+const BOT = /bot\b|bot \(|flickrevie/i;
+const UPLOADERS = `${WORK}/uploaders.json`;
+const uploadsPath = (u) => `${WORK}/uploads-${u.replace(/[^\w.-]+/g, '_')}.json`;
+async function uploadersOfCleanFrames() {
+  if (existsSync(UPLOADERS)) return read(UPLOADERS);
+  const byFile = new Map();
+  for (const id of targets.filter(isDone)) for (const c of read(manifestPath(id)).candidates) if (c.cloud?.clean) byFile.set(c.file, [...(byFile.get(c.file) || []), id]);
+  const files = [...byFile.keys()], who = {};
+  for (let i = 0; i < files.length; i += 20) {
+    const batch = files.slice(i, i + 20);
+    const j = await get(`${API}?action=query&format=json&prop=imageinfo&iiprop=user&iilimit=1&titles=${encodeURIComponent(batch.map((f) => 'File:' + f).join('|'))}`, `uploaders ${i}`);
+    if (!j) { console.log(`  ! the uploaders of batch ${i} could not be read; run again`); process.exit(8); }
+    for (const pg of Object.values(j.query?.pages || {})) { const u = pg.imageinfo?.[0]?.user; const f = title((pg.title || '').replace(/^File:/, '')); if (u && byFile.has(f)) for (const id of byFile.get(f)) (who[u] ||= new Set()).add(id); }
+  }
+  const out = Object.entries(who).map(([user, s]) => ({ user, players: s.size })).sort((a, b) => b.players - a.players);
+  write(UPLOADERS, { at: new Date().toISOString(), cleanFrames: files.length, uploaders: out }, 1);
+  return read(UPLOADERS);
+}
+async function uploadsOf(user) {
+  const p = uploadsPath(user);
+  const had = existsSync(p) ? read(p) : { user, files: [], next: null, done: false, pages: 0 };
+  while (!had.done && had.pages < PHOTOG_MAX_PAGES) {
+    const j = await get(`${API}?action=query&format=json&list=allimages&aiuser=${encodeURIComponent(user)}&aisort=timestamp&aidir=descending&ailimit=500&aiprop=timestamp${had.next ? `&aicontinue=${encodeURIComponent(had.next)}` : ''}`, `uploads ${user} ${had.pages}`);
+    if (!j) { console.log(`  ! the uploads of ${user} stopped at page ${had.pages}; run again`); write(p, had, 0); return null; }
+    for (const a of j.query?.allimages || []) had.files.push(title(a.title.replace(/^File:/, '')));
+    had.pages++; had.next = j.continue?.aicontinue || null; had.done = !had.next;
+    write(p, had, 0);
+  }
+  if (!had.done) console.log(`  ${user}: stopped at ${PHOTOG_MAX_PAGES} pages (${had.files.length} files)`);
+  return had.files;
+}
+if (PHASE === 'photographers') {
+  const ids = ARGS.filter((a) => !a.startsWith('--'));
+  const list = (ids.length ? targets.filter((i) => ids.includes(i)) : targets).filter((id) => isDone(id) && !read(manifestPath(id)).photographers);
+  if (CHECK && !existsSync(UPLOADERS)) { console.log(`${list.length} players to look for; the uploaders of the clean frames are not read yet (that is the first step); nothing was sent`); process.exit(0); }
+  const up = await uploadersOfCleanFrames();
+  const users = [...new Set([...up.uploaders.filter((u) => u.players >= PHOTOG_MIN_PLAYERS && !BOT.test(u.user)).map((u) => u.user), ...(process.env.PHOTOGRAPHERS || '').split(',').map((x) => x.trim()).filter(Boolean)])];
+  console.log(`${stamp()} ${up.cleanFrames} clean frames from ${up.uploaders.length} uploaders; reading the uploads of ${users.length} with clean frames for ${PHOTOG_MIN_PLAYERS}+ players: ${users.join(', ')}`);
+  if (CHECK) { console.log(`${list.length} players to look for; nothing else sent`); process.exit(0); }
+  const uploads = new Map();
+  for (const u of users) { const f = await uploadsOf(u); if (!f) process.exit(8); uploads.set(u, f); console.log(`${stamp()} ${u}: ${f.length} uploads · ${net.stats.s429} 429s so far`); }
+  let added = 0, withNew = 0;
+  for (const id of list) {
+    const man = read(manifestPath(id)); const player = byId.get(id);
+    const names = wholeNames(player, man.category);
+    const cache = existsSync(cachePath(id)) ? read(cachePath(id)) : {};
+    current = { id, cache }; S.meta = cache.meta || {}; cache.meta = S.meta;
+    const hits = new Map();
+    for (const [u, files] of uploads) for (const f of files) if (!hits.has(f) && namesWhole(f.replace(/\.[a-z]+$/i, ''), names)) hits.set(f, u);
+    const w = { version: PHOTOG_VERSION, uploaders: users, found: hits.size, removed: {}, added: 0 };
+    if (hits.size && !(await addFrom(id, man, player, names, hits, w, 'photographer', 'uploader'))) continue;
+    w.at ||= new Date().toISOString();
+    man.photographers = w;
+    finishAdd(id, man, w);
+    added += w.added; if (w.added) withNew++;
+    if (hits.size) console.log(`${stamp()} ${man.era}, ${String(man.rank).padStart(4)} ${id} ${man.name}: ${w.found} named in the uploads, ${w.added} new candidates · ${net.stats.s429} 429s so far`);
+  }
+  saveStats();
+  writeSummary();
+  console.log(`${stamp()} photographers: ${list.length} players looked for, ${withNew} with new candidates, ${added} added`);
 }
 
 // ── phase: sheet ────────────────────────────────────────────────────────────
@@ -654,6 +741,7 @@ function writeSummary() {
       withPassingFrame: done.filter((d) => d.faces?.pass > 0).length,
       noPassingFrame: done.filter((d) => d.faces && !d.faces.pass).map((d) => ({ id: d.id, name: d.name, candidates: d.candidates.length })),
     } : undefined,
+    photographers: done.some((d) => d.photographers) ? { looked: done.filter((d) => d.photographers).length, withNew: done.filter((d) => d.photographers?.added).length, added: done.reduce((a, d) => a + (d.photographers?.added || 0), 0), uploaders: done.find((d) => d.photographers)?.photographers.uploaders } : undefined,
     wider: done.some((d) => d.wider) ? { searched: done.filter((d) => d.wider).length, withNew: done.filter((d) => d.wider?.added).length, added: done.reduce((a, d) => a + (d.wider?.added || 0), 0) } : undefined,
     players: done.map((d) => ({ id: d.id, name: d.name, era: d.era, rank: d.rank, category: d.category, listed: d.listed, candidates: d.candidates.length, measuredOnMac: d.measuredOnMac, capped: d.capped || undefined, cloudPass: d.faces?.pass, cloudClean: d.faces?.clean })),
   };
