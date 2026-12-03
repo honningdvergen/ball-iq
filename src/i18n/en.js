@@ -1995,8 +1995,8 @@ export default registerEnglish({
   'ld.mystery': 'Loading Mystery Player',
   'ld.stadiums': 'Loading Stadiums',
   'ld.questions': 'Getting your questions',
-  'ld.saved': ' Your score is saved.',
-  'ld.slow': 'This is taking longer than it should. It may need a connection.',
+  'ld.saved': 'Your score is saved.',
+  'ld.slow': 'This is taking longer than usual. It may need a better connection.',
   // App.jsx: error screens, password reset, offline, join errors, splash.
   'ap.snagScreen': 'This screen hit a snag',
   'ap.snagTab': 'This tab hit a snag',

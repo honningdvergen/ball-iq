@@ -611,8 +611,10 @@ export const STEP7_EN = {
   'ld.mystery': 'Loading Mystery Player',
   'ld.stadiums': 'Loading Stadiums',
   'ld.questions': 'Getting your questions',
-  'ld.saved': ' Your score is saved.',
-  'ld.slow': 'This is taking longer than it should. It may need a connection.',
+  // 3 Dec 2026 (design batch 5p): its own line now, so no leading space.
+  'ld.saved': 'Your score is saved.',
+  // 3 Dec 2026 (design batch 5p): the words Alex approved.
+  'ld.slow': 'This is taking longer than usual. It may need a better connection.',
   'ap.snagScreen': 'This screen hit a snag',
   'ap.snagTab': 'This tab hit a snag',
   'ap.pwMismatch': 'Passwords don\'t match',

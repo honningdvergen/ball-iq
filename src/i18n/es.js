@@ -1963,8 +1963,9 @@ export default {
   'ld.mystery': 'Cargando Mystery Player',
   'ld.stadiums': 'Cargando los estadios',
   'ld.questions': 'Preparando tus preguntas',
-  'ld.saved': ' Tu puntuación está guardada.',
-  'ld.slow': 'Esto está tardando más de la cuenta. Puede que necesite conexión.',
+  'ld.saved': 'Tu puntuación está guardada.',
+  // 3 Dec 2026 (design batch 5p). Not yet read by a native reviewer.
+  'ld.slow': 'Esto está tardando más de lo normal. Puede que necesite mejor conexión.',
   'ap.snagScreen': 'Esta pantalla ha tenido un problema',
   'ap.snagTab': 'Esta pestaña ha tenido un problema',
   'ap.pwMismatch': 'Las contraseñas no coinciden',

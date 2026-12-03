@@ -29,7 +29,10 @@ describe('ScreenLoading', () => {
 
   it('says the score is saved only where that is true: the results screen', () => {
     expect(fn).toMatch(/\/results\/i\.test\(label\) \? t\("ld\.saved"\) : ""/);
-    expect(EN).toContain("'ld.saved': ' Your score is saved.',");
+    // INTENDED CHANGE, 3 Dec 2026 (design batch 5p): the saved line is its own line in
+    // white, so the key lost its leading space.
+    expect(EN).toContain("'ld.saved': 'Your score is saved.',");
+    expect(fn).toMatch(/<span className="state-note">\{savedNote\}<\/span>/);
     // ...which holds because a finished quiz is stored before results are asked for.
     const done = APP.indexOf('setDailyDone(true);');
     const show = APP.indexOf('setScreen("results");', done);

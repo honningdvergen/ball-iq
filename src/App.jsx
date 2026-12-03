@@ -2573,7 +2573,7 @@ function fitStateArea(el) {
   } catch { /* the 60dvh floor in app.css stands */ }
 }
 
-function ScreenLoading({ label = "Loading" }) {
+function ScreenLoading({ label = "Loading", inTab = false, onExit }) {
   const t = useT();
   // ⚠️ A SPINNER WITH NO WAY OUT (Alex, 9 Oct 2026: he finished Daily 7 on a
   // flight and the app sat on "Loading results…" for good). When a screen's
@@ -2591,35 +2591,32 @@ function ScreenLoading({ label = "Loading" }) {
   // handleComplete stores a finished quiz before it asks for the results
   // screen, so for that screen this can be said, and Home will show the score.
   const savedNote = /results/i.test(label) ? t("ld.saved") : "";
+  // The kit's loader (design batch 5p, 3 Dec 2026): centred on the screen, the
+  // same place for every loader, the starting-quiz overlay's included; in a tab
+  // (`inTab`), centred in the tab. The saved line is its own line, in white.
+  // `onExit`: what "Back to Home" does where Home alone would leave this up
+  // (the sign-in overlay, which sits beside the app, not inside it).
   return (
-    <div className="screen" style={{
-      minHeight:"60dvh", display:"flex", flexDirection:"column",
-      alignItems:"center", justifyContent:"center", gap:14,
-    }}>
-      <div style={{
-        width:38, height:38, borderRadius:"50%",
-        border:"3px solid var(--line, var(--border2))", borderTopColor:"var(--accent)",
-        animation:"biqSpin 0.9s linear infinite",
-      }} />
-      <div style={{fontSize:13.5, fontWeight:700, color:"var(--t2)", letterSpacing:"-0.2px"}}>
-        {LOADING_KEY[label] ? t(LOADING_KEY[label]) : label}…
-      </div>
-      {slow && (
-        <div role="status" style={{display:"flex", flexDirection:"column", alignItems:"center", gap:14, padding:"6px 28px 0", textAlign:"center"}}>
-          <div style={{fontSize:13.5, lineHeight:1.55, color:"var(--t2)", maxWidth:290}}>
-            {t("ld.slow")}{savedNote}
-          </div>
-          <button
-            type="button"
-            onClick={() => { try { window.dispatchEvent(new Event("biq:go-home")); } catch { /* no window */ } }}
-            style={{
-              minHeight:44, padding:"11px 24px", background:"var(--accent)", border:"none", borderRadius:999,
-              color:"var(--grn-ink)", fontFamily:"inherit", fontSize:14.5, fontWeight:800, cursor:"pointer",
-            }}>
-            {t("quiz.backHome")}
-          </button>
+    <div className={`state-area${inTab ? "" : " is-screen"}`} ref={inTab ? fitStateArea : undefined}>
+      <div className="state-col">
+        <div className="state-spin" aria-hidden="true" />
+        <div className="state-label">
+          {LOADING_KEY[label] ? t(LOADING_KEY[label]) : label}…
         </div>
-      )}
+        {slow && (
+          <div role="status" className="state-slow">
+            <p className="state-body">
+              {t("ld.slow")}{savedNote ? <>{" "}<span className="state-note">{savedNote}</span></> : null}
+            </p>
+            <button
+              type="button"
+              className="state-pill"
+              onClick={() => { if (onExit) { onExit(); return; } try { window.dispatchEvent(new Event("biq:go-home")); } catch { /* no window */ } }}>
+              {t("quiz.backHome")}
+            </button>
+          </div>
+        )}
+      </div>
     </div>
   );
 }
@@ -8222,7 +8219,7 @@ function AppInner() {
         {!inGame && screen === "home" && (
           <div className="tab-pane" style={tab === "profile" ? undefined : HIDDEN_STYLE}>
             <TabErrorBoundary name="profile">
-            <React.Suspense fallback={<ScreenLoading label="Loading profile" />}>
+            <React.Suspense fallback={<ScreenLoading label="Loading profile" inTab />}>
               <ProfileScreen profile={profile} setProfile={setProfile} stats={stats} xp={xp} loginStreak={loginStreak} bestLoginStreak={bestLoginStreak} level={levelInfo.level} earnedBadges={earnedBadges} onShareProfile={shareProfile} onSaveCard={saveCardImage} onToast={showToast} onChallenge={challengeFriend} onOpenFriend={openFriendProfile} onPlayLeague={playCardFace}
             onPlayDaily={playDaily} onSetCardLeague={setCardLeague} nameEditNonce={nameEditNonce} isActiveTab={tab === "profile"}
             // Today's dailies still open, each with its own way in: the finish
