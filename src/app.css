@@ -2907,9 +2907,6 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
   .rd-btn-primary:hover { filter: brightness(1.06); }
   .rd-btn-ghost { flex: 0 0 auto; padding: 14px 20px; background: transparent; border: 1px solid var(--border2); color: #E8EAF0; }
   .rd-btn-ghost:hover { background: var(--s2); }
-  /* Scouting Report: match the profile's 560-left desktop pattern (Sprint #34
-     F-S1) so the thin stat rows don't stretch wide. */
-  .scouting-report { max-width: 560px; }
   /* Sprint #27 Y3 F4: previously 3-col at desktop. Audit showed cards
      were mobile-sized floating in an 880px container — visually small
      and lonely. Compressing to 2-col gives each card ~430px width,

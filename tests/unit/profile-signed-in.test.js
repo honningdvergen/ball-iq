@@ -209,7 +209,7 @@ describe('the wide window is the phone\'s page, and the not-signed-in Profile ke
     // every player: a not-signed-in player's went when P7 was put on R8-A's guest kit, and
     // FriendsSection, which only that column drew, with it.
     expect(PROFILE).not.toMatch(/className="pd-left"|className="profile-col-right"|pd-wide-only|profile-col-below|function FriendsSection\(/);
-    expect(APPCSS).not.toMatch(/\.pd-left|\.profile-col-right|pd-wide-only|\.pd-rating|\.pd-scout|\.pd-share|profile-col-below/);
+    expect(APPCSS).not.toMatch(/\.pd-left|\.profile-col-right|pd-wide-only|\.pd-rating|\.pd-scout|\.pd-share|profile-col-below|\.scouting-report/);
     for (const k of Object.keys(GOLDEN).filter((n) => n.startsWith('profile: '))) {
       expect(GOLDEN[k], k).not.toMatch(/class="pd-left"|class="profile-col-right"|pd-wide-only|friends-lb|profile-col-below/);
     }
