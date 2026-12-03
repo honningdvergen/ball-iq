@@ -558,6 +558,10 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // style="cursor:default;opacity:0.5" becomes style="cursor:default", and its label gains
 // style="color:var(--t3)". One guest Settings entry. The old golden rewritten by it equals the
 // new render byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (round 10: the guest card's six "not rated yet" marks carried an
+// aria-label on a bare <i>, which is not allowed there, axe aria-prohibited-attr, so it was never
+// read). The rule, exact: '<i aria-label="' becomes '<i role="img" aria-label="'. Two guest Profile
+// entries, six marks each. The old golden rewritten by it equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

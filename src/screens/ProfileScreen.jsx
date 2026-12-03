@@ -2354,7 +2354,7 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
                   <div key={r.abbr} className="gp-area">
                     <u aria-hidden="true" style={{ background: lift(r.color) }} />
                     <b>{r.abbr}</b>
-                    <i aria-label={t("cf.unrated", { c: compName(r) })} />
+                    <i role="img" aria-label={t("cf.unrated", { c: compName(r) })} />
                   </div>
                 ))}
               </div>
