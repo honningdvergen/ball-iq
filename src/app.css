@@ -1153,7 +1153,9 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .settings-section{margin-bottom:20px;}
 /* .settings-section-title — layout-only; visual tokens from .ds-eyebrow. */
 .settings-section-title{margin-bottom:8px;}
-.settings-card{background:var(--s1);border:none;border-radius:var(--r);overflow:hidden;box-shadow:0 2px 16px rgba(0,0,0,0.35);}
+/* Flat, 20px corners, no shadow: the house card, as Home's lists and Multiplayer's list are
+   on the phone (round 8, 3 Dec 2026). The wide and installed-app rules below say the same. */
+.settings-card{background:var(--s1);border:none;border-radius:20px;overflow:hidden;box-shadow:none;}
 .settings-row{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid var(--border);cursor:pointer;transition:background 0.13s;color:var(--text);font-family:inherit;}
 .settings-row:last-child{border-bottom:none;}
 .settings-row:hover{background:var(--s2);}
@@ -1165,18 +1167,20 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .sr-right{display:flex;align-items:center;gap:8px;}
 .sr-value{font-size:12px;color:var(--t2);}
 .sr-arrow{font-size:12px;color:var(--t3);}
-.toggle{width:42px;height:24px;border-radius:12px;border:none;cursor:pointer;transition:background 0.2s;position:relative;flex-shrink:0;}
+.toggle{width:42px;height:24px;border-radius:12px;border:none;cursor:pointer;transition:background 0.2s,box-shadow 0.2s;position:relative;flex-shrink:0;}
 .toggle.on{background:var(--accent);}
-.toggle.off{background:var(--s3);}
+/* Off is an outline: no fill, a 2px --t3 line inside the track and a smaller --t3 knob on
+   the left. The old --s3 fill was 1.21:1 on the card, so the off shape could not be seen;
+   --t3 on --s1 is 5.57:1 (round 8, 3 Dec 2026). */
+.toggle.off{background:transparent;box-shadow:inset 0 0 0 2px var(--t3);}
 /* 44 by 44 to the thumb, 42 by 24 to the eye (30 Nov 2026). */
 .toggle::after{content:"";position:absolute;top:-10px;right:-1px;bottom:-10px;left:-1px;}
-.toggle-knob{width:18px;height:18px;border-radius:50%;background:white;position:absolute;top:3px;transition:left 0.2s cubic-bezier(0.22,1,0.36,1);box-shadow:0 1px 3px rgba(0,0,0,0.3);}
+.toggle-knob{width:18px;height:18px;border-radius:50%;background:white;position:absolute;top:3px;transition:left 0.2s cubic-bezier(0.22,1,0.36,1),top 0.2s cubic-bezier(0.22,1,0.36,1),width 0.2s cubic-bezier(0.22,1,0.36,1),height 0.2s cubic-bezier(0.22,1,0.36,1),background 0.2s;box-shadow:0 1px 3px rgba(0,0,0,0.3);}
 .toggle.on .toggle-knob{left:21px;}
-.toggle.off .toggle-knob{left:3px;}
-/* A switch that cannot be used (Daily reminders while notifications are blocked; SettingsScreen.jsx):
-   off, a line inside its track and a grey knob, so it still reads as a switch (round 7, 3 Dec 2026). */
-.toggle:disabled{cursor:default;box-shadow:inset 0 0 0 1.5px var(--t3);}
-.toggle:disabled .toggle-knob{background:var(--t3);box-shadow:none;}
+.toggle.off .toggle-knob{left:5px;top:5px;width:14px;height:14px;background:var(--t3);box-shadow:none;}
+/* A switch that cannot be used (Daily reminders while notifications are blocked; SettingsScreen.jsx)
+   is always drawn off, so it wears the off outline above and its row's line says why. */
+.toggle:disabled{cursor:default;}
 /* Daily reminders' line, which can run to two lines, keeps clear of its switch. */
 .settings-row.sr-remind{gap:16px;}
 .size-btns{display:flex;gap:5px;}
@@ -3177,9 +3181,11 @@ html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-
      their back button. The title promotion (F-S4 below) is intentionally global. */
   .settings-screen .back-btn { display: none; }
   .settings-screen .page-hdr { padding: 30px 0 12px; }
-  /* Flat, bordered cards (handoff #07): 1px border + 16px radius, no drop
-     shadow. Rows get a touch more breathing room at desktop reading distance. */
-  .settings-card { border: 1px solid var(--border); border-radius: 16px; box-shadow: none; }
+  /* Flat, bordered cards (handoff #07): 1px border, no drop shadow, and the
+     phone's 20px corners (round 8; it was 16px). The border stays: Home's cards
+     at this width carry the same 1px --border. Rows get a touch more breathing
+     room at desktop reading distance. */
+  .settings-card { border: 1px solid var(--border); border-radius: 20px; box-shadow: none; }
   .settings-row { padding: 15px 18px; }
 
   /* F-S2: settings rows bumped to desktop reading distance. */
@@ -3762,7 +3768,7 @@ html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-
   .settings-section { max-width: none !important; }
   .settings-screen .page-hdr { padding: 18px 0 22px !important; }
   .settings-screen .back-btn { display: flex !important; }
-  .settings-card { border: none !important; border-radius: var(--r) !important; box-shadow: 0 2px 16px rgba(0,0,0,0.35) !important; }
+  .settings-card { border: none !important; border-radius: 20px !important; box-shadow: none !important; }
   .settings-row { padding: 14px 16px !important; }
   .sr-label { font-size: 14px !important; }
   .sr-desc { font-size: 12px !important; }

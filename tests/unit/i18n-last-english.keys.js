@@ -108,7 +108,7 @@ export const STEP6_EN = {
   // lp.classicDesc ('10 questions') and lp.sprintDesc ('5 questions') are gone;
   // the mode lines are lp.each ("6 questions each"), pinned in i18n-step7.keys.js.
   'lp.player': 'Player {n}',
-  'lp.title': 'Local Multiplayer',
+  'lp.title': 'Pass and play',
   'lp.players': 'Players',
   'lp.topic': 'Topic',
   'lp.mode': 'Mode',

@@ -4,6 +4,8 @@ import { APP_NAME } from "../lib/scoring.js";
 import { privacyH2, privacyP, privacyLi } from "./privacyStyles.js";
 import { isNativeShell } from "../lib/inAppBrowser.js";
 import BackArrow from "../components/BackArrow.jsx";
+import { useT } from "../i18n/index.js";
+import "../i18n/en.js"; // the full English table: not on Home's eager path
 
 // ─── PRIVACY POLICY SCREEN ────────────────────────────────────────────────────
 // Full-screen in-app overlay. Content is hardcoded (no network fetch, no
@@ -28,6 +30,9 @@ function changeConsent() {
 
 export const PrivacyScreen = React.memo(function PrivacyScreen({ onClose }) {
   const native = isNativeShell();
+  // The header is the Settings row's own words (st.privacy), so the row and
+  // the page it opens say the same thing. The policy below stays English.
+  const t = useT();
   return (
     <div style={{
       position: "fixed",
@@ -68,7 +73,7 @@ export const PrivacyScreen = React.memo(function PrivacyScreen({ onClose }) {
             outline: "none",
           }}
         ><BackArrow /></button>
-        <div style={{fontSize: 17, fontWeight: 800, letterSpacing: "-0.3px"}}>Privacy Policy</div>
+        <div style={{fontSize: 17, fontWeight: 800, letterSpacing: "-0.3px"}}>{t("st.privacy")}</div>
       </div>
       <div style={{maxWidth: 680, margin: "0 auto", padding: "28px 20px 80px", lineHeight: 1.7}}>
         <div className="brand-line"><img src="/icon-192.png" alt="" width="28" height="28" />{APP_NAME}</div>
@@ -91,7 +96,7 @@ export const PrivacyScreen = React.memo(function PrivacyScreen({ onClose }) {
 
         <h2 style={privacyH2}>1. Two ways to play</h2>
         <p style={privacyP}><strong>Guest mode</strong> — open {APP_NAME} without signing in. Your scores, streaks, settings and game history are stored only in your device's local storage. The only things sent to our servers are your result when you finish a daily puzzle, so the “how everyone did” panel works, and, in the number-guessing game on the website, the number you guess and which question it was for, so you can see how you did against other players: from the app a result carries no identifier at all, and on the website both carry the random visitor identifier described in §4. If you clear your browser data or uninstall the app, your progress is gone. If you join a game or a league from an invite link without signing in, we create a temporary guest account with a username so the game works; it is deleted automatically after 30 days without use. If a friend sends you a puzzle and you finish it, your result is sent back so they can see how you did; on the website you can add a first name to it if you choose. It is stored against a random code from that link, not against you, and deleted after seven days.</p>
-        <p style={privacyP}><strong>Signed-in mode</strong> — sign in with email, Apple or Google to back up your progress, play online multiplayer and join leagues. We store the minimum needed to deliver those features (detail in §2 below). You can delete your account at any time from Settings → Account → Delete Account. That deletes your account, profile, scores, game history, friends, league memberships, notification settings and email history, and removes your link to anything that stays in our database: your past daily puzzle results remain only as anonymous counts, and any question you reported stays as an anonymous report about that question.</p>
+        <p style={privacyP}><strong>Signed-in mode</strong> — sign in with email, Apple or Google to back up your progress, play online multiplayer and join leagues. We store the minimum needed to deliver those features (detail in §2 below). You can delete your account at any time in Settings: tap Delete account at the bottom. That deletes your account, profile, scores, game history, friends, league memberships, notification settings and email history, and removes your link to anything that stays in our database: your past daily puzzle results remain only as anonymous counts, and any question you reported stays as an anonymous report about that question.</p>
 
         <h2 style={privacyH2}>2. What we store when you sign in</h2>
         <p style={privacyP}>When you have an account, the following lives on our servers (hosted by Supabase, see §5):</p>

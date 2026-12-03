@@ -713,7 +713,7 @@ export default {
   'st.shareAria': 'Compartir Ball IQ',
   'st.feedbackAria': 'Enviar comentarios',
   'st.feedback': 'Opinión',
-  'st.built': 'Hecho por una sola persona en Noruega 🇳🇴',
+  'st.built': 'Hecho por una sola persona en Noruega',
   'st.data': 'Datos',
   'st.clear': 'Borrar mis estadísticas',
   'st.clearSub': 'Reinicia partidas, mejor resultado y racha',
@@ -2006,19 +2006,19 @@ export default {
   'faq.sub': 'Respuestas rápidas a las dudas más habituales.',
   'faq.stuck': '¿Sigues atascado? Escríbenos a {mail}.',
   'faq.online.q': '¿Cómo juego online con mis colegas?', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
-  'faq.online.a': 'Toca «Multijugador» en la pantalla de inicio y elige Multijugador online. El anfitrión toca «Crear sala» y recibe un código de sala de 6 caracteres (por ejemplo, ABC123). Comparte el código con hasta siete colegas: tocan «Entrar con código», lo escriben y aparecen en tu sala. En cuanto haya entrado al menos un colega, el anfitrión toca «Empezar partida» y todos jugáis las mismas preguntas en directo. ¿Prefieres una partida rápida en local? «Multijugador local» sigue sirviendo para pasaros el móvil.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
+  'faq.online.a': 'Abre la pestaña Multijugador y toca «Crear sala». Recibes un código de sala de 6 caracteres, por ejemplo ABC123. Envíalo a hasta siete colegas. Ellos abren la pestaña Multijugador, lo escriben en «¿Tienes un código?» y tocan «Entrar». Cuando haya al menos un colega en tu sala, toca «Empezar partida». Todos recibís las mismas preguntas, en directo. Para jugar en un solo móvil, elige «Multijugador local» en «Más formas de jugar».', // Not yet read by a native reviewer (round 8: the FAQ names today's screens, 3 Dec 2026)
   'faq.invite.q': '¿Cómo comparto una invitación al multijugador?',
-  'faq.invite.a': 'Lo más fácil: lee en voz alta el código de 6 caracteres de tu sala y tu colega lo escribe en «Entrar con código». También puedes compartir un enlace de invitación: balliq.app/join/ABC123 (con el código de tu sala). Quien toque el enlace irá directo a entrar en la sala en cuanto haya iniciado sesión.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
-  'faq.late.q': '¿Y si mi colega llega tarde o pierde la conexión?', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
-  'faq.late.a': 'Tus colegas pueden entrar en la sala en cualquier momento antes de que el anfitrión empiece. Si alguien pierde la conexión durante una partida, sus respuestas se quedan en la sala y la partida sigue para los demás. Al reconectar, vuelve a la pregunta actual con su puntuación intacta.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
+  'faq.invite.a': 'Lee en voz alta el código de 6 caracteres de tu sala. Tu colega lo escribe en «¿Tienes un código?», en la pestaña Multijugador. También puedes enviar un enlace de invitación: balliq.app/join/ABC123, con el código de tu sala. Quien toque el enlace irá directo a entrar en cuanto haya iniciado sesión.', // Not yet read by a native reviewer (round 8: the FAQ names today's screens, 3 Dec 2026)
+  'faq.late.q': '¿Y si un colega llega tarde o pierde la conexión?', // Not yet read by a native reviewer (round 8: the FAQ names today's screens, 3 Dec 2026)
+  'faq.late.a': 'Tus colegas pueden entrar en la sala en cualquier momento antes de que el anfitrión empiece. Si alguien pierde la conexión, sus respuestas se quedan en la sala y la partida sigue para los demás. Al reconectar, vuelve a la pregunta actual con su puntuación.', // Not yet read by a native reviewer (round 8: the FAQ names today's screens, 3 Dec 2026)
   'faq.footle.q': '¿Qué es Footle?',
   'faq.footle.a': 'Footle es nuestro juego diario de palabras de fútbol: adivina el nombre por el que se conoce a un futbolista en 6 intentos. Normalmente es un apellido y a veces una leyenda de un solo nombre, como Pelé o Xavi. Todos tenemos el mismo jugador cada día, y cambia a medianoche.',
   'faq.delete.q': '¿Cómo elimino mi cuenta?',
-  'faq.delete.a': 'Ve a Ajustes → Cuenta → Eliminar cuenta. Así se borran para siempre todos tus datos, incluidos tu perfil, tus puntuaciones, tus colegas y tu historial de partidas.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
+  'faq.delete.a': 'Inicia sesión, abre Ajustes y baja hasta el final. Toca «Eliminar cuenta». Así se borran para siempre tu perfil, tus puntuaciones, tus colegas y tu historial de partidas.', // Not yet read by a native reviewer (round 8: the FAQ names today's screens, 3 Dec 2026)
   'faq.offline.q': '¿Ball IQ funciona sin conexión?',
   'faq.offline.a': 'La mayoría de los modos funcionan sin conexión: tus puntuaciones se guardan en el móvil y se sincronizan cuando vuelves a tener conexión.',
-  'faq.search.q': '¿Por qué no encuentro a mi colega al buscarlo?', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
-  'faq.search.a': 'Asegúrate de que se ha registrado y tiene nombre de usuario. La búsqueda no distingue mayúsculas, pero el nombre de usuario tiene que coincidir exactamente.',
+  'faq.search.q': '¿Por qué no encuentro a mi colega?', // Not yet read by a native reviewer (round 8: the FAQ names today's screens, 3 Dec 2026)
+  'faq.search.a': 'Abre Perfil y toca «Añadir colega». Escribe parte de su nombre de usuario. Las mayúsculas dan igual. Antes tiene que tener una cuenta con nombre de usuario.', // Not yet read by a native reviewer (round 8: the FAQ names today's screens, 3 Dec 2026)
   'faq.report.q': '¿Cómo informo de un problema?',
   'faq.report.a': 'Escríbenos a hello@balliq.app: leemos todos los mensajes.',
   'ki.title': 'Problemas conocidos',
