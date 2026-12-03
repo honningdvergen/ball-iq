@@ -6726,10 +6726,10 @@ function AppInner() {
     setHotstreakBest(0);
     setLoginStreak(0);
     setXp(0);
-    // Never null: see the note on the profile state.
-    setProfileState(emptyProfile());
     // A milestone held for Home belonged to the deleted account.
     try { localStorage.removeItem(HELD_KEY); } catch { /* nothing held */ }
+    // Never null: see the note on the profile state.
+    setProfileState(emptyProfile());
     showToast(tl("ts.deleted"));
   }, [showToast]);
 
