@@ -1091,8 +1091,11 @@ if (PHASE === 'sheet') {
     const buf = await sharp(src).rotate().extract({ left, top, width: Math.min(side, bm.width - left), height: Math.min(side, bm.height - top) }).resize(px, px).jpeg({ quality: 86 }).toBuffer();
     return { src: `data:image/jpeg;base64,${buf.toString('base64')}`, whole: !!whole?.ok, px: Math.min(side, bm.width - left) };
   };
+  // SHEET_IDS (space or comma separated): only these players, e.g. one club's
+  // squad; SHEET_OUT: the page's file name in WORK; SHEET_TITLE: its heading.
+  const only = (process.env.SHEET_IDS || '').split(/[\s,]+/).filter(Boolean);
   const picks = [], none = [];
-  for (const id of targets.filter(facesDone)) {
+  for (const id of targets.filter(facesDone).filter((i) => !only.length || only.includes(i))) {
     const man = read(manifestPath(id));
     // His own list, then the second and third looks (separate lists the Mac
     // import does not read): the best frame of all three, marked where it came from.
@@ -1124,14 +1127,15 @@ h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:22px;margin:28px 0
 .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.c{background:var(--panel);border:1px solid var(--line);padding:8px}.c img{width:100%;aspect-ratio:1;border-radius:50%;display:block}
 .c.look{border-color:var(--brick)}.c b{display:block;font-size:14px;margin-top:6px}.c span{font-size:12px;color:var(--mute)}.f{color:var(--brick)}a{color:inherit}
 .tag{display:inline-block;font-size:10px;padding:0 5px;border:1px solid var(--brick);color:var(--brick);border-radius:8px;margin-left:5px;vertical-align:middle;font-weight:400}</style></head><body>
-<h1>The cloud's best frame per player</h1>
+<h1>${esc(process.env.SHEET_TITLE || "The cloud's best frame per player")}</h1>${process.env.SHEET_NOTE ? `<p>${esc(process.env.SHEET_NOTE)}</p>` : ''}
 <p>Good means: one clean, frontal face on the cloud's measures, sharpness at least ${SHARP_GOOD}, and for a player playing now, sharpness at least ${SHARP_GOOD_NOW} and a photo from ${RECENT_FROM} or later. Each circle is cut as the app will cut it (the whole head ${Math.round(100 * HEAD_SHARE)}% of the circle, its middle ${Math.round(100 * HEAD_MID)}% of the way down), from a copy big enough to show it sharp; "circle N px" is how many pixels of the photo it holds. Measured with MediaPipe, not Apple Vision: the Mac measures again, and Alex reviews every one. Nothing here is approved. Tap a face for its Commons page.</p>
 <h2>Top level (${tops.length})</h2><p>At the level of the Dembélé, Leão and Ferran Torres frames: one clean face, turned at most ${TOP.yaw}° and tilted at most ${TOP.pitch}°, sharpness at least ${TOP.sharp}, the face at least ${TOP.faceOrigPx} px wide in the original photo, and for a player playing now a photo from ${TOP.recentFrom} or later. A red border means it comes from a second or third look, which the Mac import does not read.</p><div class="g">${tops.map((x) => card(x)).join('')}</div>
 <h2>Good, but below the top level (${good.length})</h2><p>These pass the earlier bar; the red line says where each falls short of the top level.</p><div class="g">${good.map((x) => card(x, x.why)).join('')}</div>
 <h2>Best we have, but not good enough (${short.length})</h2><p>Each player's best frame, and why it falls short. These need a better photo.</p><div class="g">${short.map((x) => card(x, x.why)).join('')}</div>
 <h2>No frame passes at all (${none.length})</h2><p>${none.map((x) => esc(x.name)).join(' · ')}</p></body></html>`;
-  writeFileSync(`${WORK}/cloud-picks.html`, html);
-  console.log(`${WORK}/cloud-picks.html: ${tops.length} at the top level, ${good.length} good, ${short.length} short of the bar, ${none.length} with nothing`);
+  const sheetOut = `${WORK}/${process.env.SHEET_OUT || 'cloud-picks.html'}`;
+  writeFileSync(sheetOut, html);
+  console.log(`${sheetOut}: ${tops.length} at the top level, ${good.length} good, ${short.length} short of the bar, ${none.length} with nothing`);
 }
 
 // ── phase: summary ──────────────────────────────────────────────────────────
