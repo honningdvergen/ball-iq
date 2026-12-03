@@ -39,20 +39,19 @@
    fitChipNames): a name that fits keeps today's chip. If one does not, every
    chip's name takes the 13.5 step and the chip keeps its look. When one of
    Top 10 in turns' two chips still cannot fit its name, both go narrow
-   (data-narrow): the name takes the chip's top line to its right edge, the
-   strike marks and the count share the line under it, the disc stays at the
-   left; then the 13.5 step again, and only then does a name wrap (at 11 if
-   one word alone is wider than the chip, so no word is split). The race's
-   chips and three to six chips keep their layout and only step down. */
+   (data-narrow, option B, Alex 3 Dec): the disc goes, the name and the
+   strike marks sit on the left and the count on the right, so the chip is
+   lower and both chips are one height; the player's colour stays in the
+   count and the ring. Then the 13.5 step again, and only then does a name
+   wrap (at 11 if one word alone is wider than the chip, so no word is
+   split). The race's chips and three to six chips keep their layout and
+   only step down. */
 .tt-sc-t b[data-fit] { font-size: 13.5px; }
 .tt-sc-t b[data-fit="w"], .tt-sc-t b[data-fit="x"] { white-space: normal; text-overflow: clip; overflow-wrap: anywhere; text-wrap: balance; line-height: 1.15; }
 .tt-sc-t b[data-fit="x"] { font-size: 11px; }
-.tt-scs[data-narrow] .tt-sc { row-gap: 6px; }
-.tt-scs[data-narrow] .tt-sc-t { display: contents; }
-.tt-scs[data-narrow] .tt-sc > .pp-disc { grid-column: 1; grid-row: 1 / 3; }
-.tt-scs[data-narrow] .tt-sc-t b { grid-column: 2 / 4; grid-row: 1; }
-.tt-scs[data-narrow] .tt-stk { grid-column: 2; grid-row: 2; }
-.tt-scs[data-narrow]:not(.is-many) .tt-sc-n { grid-column: 3; grid-row: 2; font-size: 20px; }
+.tt-scs[data-narrow]:not(.is-many) .tt-sc { grid-template-columns: minmax(0, 1fr) auto; }
+.tt-scs[data-narrow]:not(.is-many) .tt-sc > .pp-disc { display: none; }
+.tt-scs[data-narrow]:not(.is-many) .tt-sc-n { font-size: 22px; }
 /* Three marks under the name: a solid red disc with a white cross for a strike
    used, an empty ring for one left. */
 .tt-stk { display: flex; gap: 5px; }
