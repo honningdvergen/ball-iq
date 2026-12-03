@@ -1,0 +1,131 @@
+{
+ "id": "Q15081905",
+ "name": "Thomas Lemar",
+ "era": "playing now",
+ "rank": 1308,
+ "category": "Thomas Lemar",
+ "categoriesOnRecord": [
+  "Thomas Lemar"
+ ],
+ "p18": [
+  "Thomas Lemar.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Thomas Lemar"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "France champion of the Football World Cup Russia 2018 (Mabppé, Griezmann, Nabil Fekir, Olivier Giroud)).jpg",
+   "another player's whole name",
+   "nabil fekir"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Thomas Lemar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Lemar.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Thomas_Lemar.jpg/500px-Thomas_Lemar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 513,
+    "h": 770,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Thomas_Lemar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-03-27 20:13:10",
+   "object": "Thomas Lemar",
+   "desc": "Сборная России проиграла французам",
+   "cats": [
+    "Russia vs. France, 27 March 2018",
+    "Thomas Lemar"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Thomas Lemar"
+    ]
+   ],
+   "photoKey": "thomaslemar",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "513 x 770: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "CSKA-Monaco (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSKA-Monaco_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/CSKA-Monaco_%282%29.jpg/500px-CSKA-Monaco_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 788,
+    "original": false
+   },
+   "original": {
+    "w": 622,
+    "h": 980,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/CSKA-Monaco_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-10-19 19:33:20",
+   "object": "CSKA-Monaco (2)",
+   "desc": "Thomas Lemar",
+   "cats": [
+    "Thomas Lemar"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thomas Lemar"
+    ]
+   ],
+   "photoKey": "cskamonaco2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thomas Lemar\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "622 x 980: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T17:49:07.090Z"
+}

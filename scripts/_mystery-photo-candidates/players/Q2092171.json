@@ -1,0 +1,523 @@
+{
+ "id": "Q2092171",
+ "name": "Denís Suárez",
+ "era": "playing now",
+ "rank": 1251,
+ "category": "Denis Suárez",
+ "categoriesOnRecord": [
+  "Denis Suárez"
+ ],
+ "p18": [
+  "Denis Suárez.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Denis Suárez"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Denis Suárez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Denis_Su%C3%A1rez.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Denis_Su%C3%A1rez.jpg/500px-Denis_Su%C3%A1rez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 2108,
+    "h": 3168,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Denis_Su%C3%A1rez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 19:32",
+   "object": "Denis Suárez",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Denis Suárez",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Denis Suárez"
+    ]
+   ],
+   "photoKey": "denissuarez",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2108 x 3168: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Denis Suárez (3) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Denis_Su%C3%A1rez_(3)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Denis_Su%C3%A1rez_%283%29_%28cropped%29.jpg/500px-Denis_Su%C3%A1rez_%283%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 2251,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Denis_Su%C3%A1rez_%283%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 19:34:02",
+   "object": "Denis Suárez (3) (cropped)",
+   "desc": "Denis Suárez during U-19 Portugal vs Spain on July 2012.",
+   "cats": [
+    "Denis Suárez",
+    "Men of Spain in 2012",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Denis Suárez"
+    ]
+   ],
+   "photoKey": "denissuarez3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Denis Suárez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1500 x 2251: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Denis Suárez (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Denis_Su%C3%A1rez_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Denis_Su%C3%A1rez_%28cropped%29.jpg/500px-Denis_Su%C3%A1rez_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 641,
+    "original": false
+   },
+   "original": {
+    "w": 2108,
+    "h": 2704,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Denis_Su%C3%A1rez_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 19:32",
+   "object": "Denis Suárez (cropped)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Denis Suárez",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Denis Suárez"
+    ]
+   ],
+   "photoKey": "denissuarez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Denis Suárez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2108 x 2704: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Denis Suárez (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Denis_Su%C3%A1rez_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Denis_Su%C3%A1rez_%281%29.jpg/500px-Denis_Su%C3%A1rez_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3008,
+    "h": 4512,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Denis_Su%C3%A1rez_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 19:33",
+   "object": "Denis Suárez (1)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Denis Suárez",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Denis Suárez"
+    ]
+   ],
+   "photoKey": "denissuarez1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Denis Suárez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3008 x 4512: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Denis Suárez (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Denis_Su%C3%A1rez_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Denis_Su%C3%A1rez_%282%29.jpg/500px-Denis_Su%C3%A1rez_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2616,
+    "h": 3922,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Denis_Su%C3%A1rez_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 19:33",
+   "object": "Denis Suárez (2)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Denis Suárez",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Denis Suárez"
+    ]
+   ],
+   "photoKey": "denissuarez2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Denis Suárez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2616 x 3922: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Sevillia-Zenit (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sevillia-Zenit_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Sevillia-Zenit_%283%29.jpg/500px-Sevillia-Zenit_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 713,
+    "original": false
+   },
+   "original": {
+    "w": 622,
+    "h": 887,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Sevillia-Zenit_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-04-16 23:16:08",
+   "object": "Sevillia-Zenit (3)",
+   "desc": "16.04.2015. Испания, Севилья, стадион «Эстадио Рамон Санчес Писхуан». Лига Европы УЕФА 2014/2015, 1/4 финала, «Севилья» — «Зенит». На снимке Denis Suárez.",
+   "cats": [
+    "Denis Suárez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Denis Suárez"
+    ]
+   ],
+   "photoKey": "sevilliazenit3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Denis Suárez\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "622 x 887: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Denis Suárez (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Denis_Su%C3%A1rez_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Denis_Su%C3%A1rez_%283%29.jpg/500px-Denis_Su%C3%A1rez_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 1803,
+    "h": 2252,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Denis_Su%C3%A1rez_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 19:34",
+   "object": "Denis Suárez (3)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Denis Suárez",
+    "Men of Spain in 2012",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Denis Suárez"
+    ]
+   ],
+   "photoKey": "denissuarez3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Denis Suárez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1803 x 2252: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Denis Suárez (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Denis_Su%C3%A1rez_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Denis_Su%C3%A1rez_%284%29.jpg/500px-Denis_Su%C3%A1rez_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 2519,
+    "h": 3783,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Denis_Su%C3%A1rez_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:49",
+   "object": "Denis Suárez (4)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Denis Suárez",
+    "Portugal U-19 - Spain U-19, 6 July 2012",
+    "Premovedortugal photographs taken on 2012-11-13"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Denis Suárez"
+    ]
+   ],
+   "photoKey": "denissuarez4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Denis Suárez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2519 x 3783: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Denis Suárez (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Denis_Su%C3%A1rez_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Denis_Su%C3%A1rez_%285%29.jpg/500px-Denis_Su%C3%A1rez_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 1552,
+    "h": 2331,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Denis_Su%C3%A1rez_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 21:37",
+   "object": "Denis Suárez (5)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Denis Suárez",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Denis Suárez"
+    ]
+   ],
+   "photoKey": "denissuarez5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Denis Suárez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1552 x 2331: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Denis Suárez (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Denis_Su%C3%A1rez_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Denis_Su%C3%A1rez_%286%29.jpg/500px-Denis_Su%C3%A1rez_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1954,
+    "h": 2932,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Denis_Su%C3%A1rez_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 21:42",
+   "object": "Denis Suárez (6)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Association football players in 2012",
+    "Denis Suárez",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Denis Suárez"
+    ]
+   ],
+   "photoKey": "denissuarez6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Denis Suárez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1954 x 2932: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Denis Suárez (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Denis_Su%C3%A1rez_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Denis_Su%C3%A1rez_%287%29.jpg/500px-Denis_Su%C3%A1rez_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 1572,
+    "h": 2360,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Denis_Su%C3%A1rez_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 21:44",
+   "object": "Denis Suárez (7)",
+   "desc": "",
+   "cats": [
+    "Denis Suárez",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Denis Suárez"
+    ]
+   ],
+   "photoKey": "denissuarez7",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Denis Suárez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1572 x 2360: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 11,
+ "at": "2026-12-03T17:48:25.131Z"
+}

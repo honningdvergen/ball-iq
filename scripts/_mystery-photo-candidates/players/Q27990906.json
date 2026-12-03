@@ -1,0 +1,93 @@
+{
+ "id": "Q27990906",
+ "name": "Daizen Maeda",
+ "era": "playing now",
+ "rank": 1159,
+ "category": "Daizen Maeda",
+ "categoriesOnRecord": [
+  "Daizen Maeda"
+ ],
+ "p18": [
+  "Celtic-20240722-018 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daizen Maeda"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (4).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (6).jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Daizen Maeda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daizen_Maeda.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Daizen_Maeda.jpg/500px-Daizen_Maeda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1440,
+    "h": 1920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Daizen_Maeda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Keiteay",
+   "date": "2025-09-09 20:44:52",
+   "object": "Daizen Maeda",
+   "desc": "Daizen Maeda during the USA-Japan friendly in Columbus, Ohio (September 9, 2025)",
+   "cats": [
+    "Daizen Maeda",
+    "United States men's national team vs. Japan (September 9, 2025)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daizen Maeda"
+    ]
+   ],
+   "photoKey": "daizenmaeda",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daizen Maeda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1440 x 1920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:47:49.113Z"
+}

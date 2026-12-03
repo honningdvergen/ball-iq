@@ -1,0 +1,447 @@
+{
+ "id": "Q3876530",
+ "name": "Nicolás Tagliafico",
+ "era": "playing now",
+ "rank": 1469,
+ "category": "Nicolás Tagliafico",
+ "categoriesOnRecord": [
+  "Nicolás Tagliafico"
+ ],
+ "p18": [
+  "Nicolas Tagliafico Argentina v Spain 19 July 2026-165.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 5,
+  "file name: a joining word": 13,
+  "not a picture": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 7,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nicolás Tagliafico"
+   ],
+   "files": 38,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 38,
+ "someoneElse": [
+  [
+   "Alexis Mac Allister Lionel Messi Cristian Romero Argentina v Egypt 7 July 2026-106.jpg",
+   "another player's whole name",
+   "alexis mac allister"
+  ],
+  [
+   "Arg vs mex argentina despues del partido.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 10.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 16.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 17.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 27.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea 4 Ajax 4 (49022677533) (cropped, Kurt Zouma and Nicolás Tagliafico).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FIFAAH-304815 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nicolas Tagliafico Lamine Yamal Argentina v Spain 19 July 2026-095.jpg",
+   "another player's whole name",
+   "lamine yamal"
+  ],
+  [
+   "Nicolas Tagliafico Lamine Yamal Argentina v Spain 19 July 2026-150.jpg",
+   "another player's whole name",
+   "lamine yamal"
+  ],
+  [
+   "Nicolas Tagliafico Lamine Yamal Argentina v Spain 19 July 2026-216.jpg",
+   "another player's whole name",
+   "lamine yamal"
+  ],
+  [
+   "Nicolas Tagliafico Mohamed Salah Argentina v Egypt 7 July 2026-240.jpg",
+   "another player's whole name",
+   "mohamed salah"
+  ],
+  [
+   "P20260719DT-0633 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-1598 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-1689 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-1712 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tagliafico with Lyon in 2022.png",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "Argentina 1-1 Ecuador - Copa América 2024 - Seleccionado argentino.jpg",
+   "its text names another player",
+   "\"lionel messi\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nicolas Tagliafico Argentina v Spain 19 July 2026-165.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Tagliafico_Argentina_v_Spain_19_July_2026-165.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Nicolas_Tagliafico_Argentina_v_Spain_19_July_2026-165.jpg/500px-Nicolas_Tagliafico_Argentina_v_Spain_19_July_2026-165.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Nicolas_Tagliafico_Argentina_v_Spain_19_July_2026-165.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 16:38:52",
+   "object": "Nicolas Tagliafico Argentina v Spain 19 July 2026-165",
+   "desc": "Nicolas Tagliafico during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Nicolás Tagliafico",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nicolás Tagliafico"
+    ]
+   ],
+   "photoKey": "nicolastagliaficoargentinavspain19july2026165",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Nicolas Tagliafico Argentina v Egypt 7 July 2026-126 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Tagliafico_Argentina_v_Egypt_7_July_2026-126_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Nicolas_Tagliafico_Argentina_v_Egypt_7_July_2026-126_%28cropped%29.jpg/500px-Nicolas_Tagliafico_Argentina_v_Egypt_7_July_2026-126_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 772,
+    "original": false
+   },
+   "original": {
+    "w": 802,
+    "h": 1238,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Nicolas_Tagliafico_Argentina_v_Egypt_7_July_2026-126_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 12:07:51",
+   "object": "Nicolas Tagliafico Argentina v Egypt 7 July 2026-126 (cropped)",
+   "desc": "Nicolas Tagliafico during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Nicolás Tagliafico",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolás Tagliafico"
+    ]
+   ],
+   "photoKey": "nicolastagliaficoargentinavegypt7july2026126",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolás Tagliafico\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "802 x 1238: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Nicolas Tagliafico Argentina v Egypt 7 July 2026-180.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Tagliafico_Argentina_v_Egypt_7_July_2026-180.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Nicolas_Tagliafico_Argentina_v_Egypt_7_July_2026-180.jpg/500px-Nicolas_Tagliafico_Argentina_v_Egypt_7_July_2026-180.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Nicolas_Tagliafico_Argentina_v_Egypt_7_July_2026-180.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 12:34:46",
+   "object": "Nicolas Tagliafico Argentina v Egypt 7 July 2026-180",
+   "desc": "Nicolas Tagliafico during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Nicolás Tagliafico",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolás Tagliafico"
+    ]
+   ],
+   "photoKey": "nicolastagliaficoargentinavegypt7july2026180",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolás Tagliafico\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Nicolas Tagliafico Argentina v Egypt 7 July 2026-126.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Tagliafico_Argentina_v_Egypt_7_July_2026-126.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Nicolas_Tagliafico_Argentina_v_Egypt_7_July_2026-126.jpg/500px-Nicolas_Tagliafico_Argentina_v_Egypt_7_July_2026-126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Nicolas_Tagliafico_Argentina_v_Egypt_7_July_2026-126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 12:07:51",
+   "object": "Nicolas Tagliafico Argentina v Egypt 7 July 2026-126",
+   "desc": "Nicolas Tagliafico during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Nicolás Tagliafico",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolás Tagliafico"
+    ]
+   ],
+   "photoKey": "nicolastagliaficoargentinavegypt7july2026126",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolás Tagliafico\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Nicolas Tagliafico Argentina v Spain 19 July 2026-125.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Tagliafico_Argentina_v_Spain_19_July_2026-125.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Nicolas_Tagliafico_Argentina_v_Spain_19_July_2026-125.jpg/500px-Nicolas_Tagliafico_Argentina_v_Spain_19_July_2026-125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Nicolas_Tagliafico_Argentina_v_Spain_19_July_2026-125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 16:22:25",
+   "object": "Nicolas Tagliafico Argentina v Spain 19 July 2026-125",
+   "desc": "Nicolas Tagliafico during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Nicolás Tagliafico",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolás Tagliafico"
+    ]
+   ],
+   "photoKey": "nicolastagliaficoargentinavspain19july2026125",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolás Tagliafico\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Nicolas Tagliafico Argentina v Egypt 7 July 2026-181.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Tagliafico_Argentina_v_Egypt_7_July_2026-181.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Nicolas_Tagliafico_Argentina_v_Egypt_7_July_2026-181.jpg/500px-Nicolas_Tagliafico_Argentina_v_Egypt_7_July_2026-181.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Nicolas_Tagliafico_Argentina_v_Egypt_7_July_2026-181.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 12:34:47",
+   "object": "Nicolas Tagliafico Argentina v Egypt 7 July 2026-181",
+   "desc": "Nicolas Tagliafico during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Nicolás Tagliafico",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolás Tagliafico"
+    ]
+   ],
+   "photoKey": "nicolastagliaficoargentinavegypt7july2026181",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolás Tagliafico\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Nicolas Tagliafico Argentina v Spain 19 July 2026-148.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Tagliafico_Argentina_v_Spain_19_July_2026-148.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Nicolas_Tagliafico_Argentina_v_Spain_19_July_2026-148.jpg/500px-Nicolas_Tagliafico_Argentina_v_Spain_19_July_2026-148.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nicolas_Tagliafico_Argentina_v_Spain_19_July_2026-148.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 16:34:03",
+   "object": "Nicolas Tagliafico Argentina v Spain 19 July 2026-148",
+   "desc": "Nicolas Tagliafico during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Nicolás Tagliafico",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolás Tagliafico"
+    ]
+   ],
+   "photoKey": "nicolastagliaficoargentinavspain19july2026148",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolás Tagliafico\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T17:49:43.155Z"
+}

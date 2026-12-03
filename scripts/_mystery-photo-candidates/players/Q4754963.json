@@ -1,0 +1,87 @@
+{
+ "id": "Q4754963",
+ "name": "Andrea Belotti",
+ "era": "playing now",
+ "rank": 1291,
+ "category": "Andrea Belotti",
+ "categoriesOnRecord": [
+  "Andrea Belotti"
+ ],
+ "p18": [
+  "Andrea Belotti 2021.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "file name: a joining word": 5,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Andrea Belotti"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Gallo Belotti 2.jpg",
+   "another player's last name",
+   "gallo"
+  ],
+  [
+   "Gallo Belotti.jpg",
+   "another player's last name",
+   "gallo"
+  ],
+  [
+   "Romagnoli Milan-Torino 2021-22.jpg",
+   "another player's last name",
+   "romagnoli"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 01.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 02.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 25.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 26.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 34.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Italy national football team - 2021 (Andrea Belotti) (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:48:29.042Z"
+}

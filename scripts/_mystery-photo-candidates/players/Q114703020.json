@@ -1,0 +1,125 @@
+{
+ "id": "Q114703020",
+ "name": "Kobbie Mainoo",
+ "era": "playing now",
+ "rank": 1318,
+ "category": "Kobbie Mainoo",
+ "categoriesOnRecord": [
+  "Kobbie Mainoo"
+ ],
+ "p18": [
+  "Kobbie Mainoo England v Panama 27 June 26-052.jpg"
+ ],
+ "removed": {
+  "shown for another player": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kobbie Mainoo"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kobbie Mainoo England v Panama 27 June 26-052.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kobbie_Mainoo_England_v_Panama_27_June_26-052.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Kobbie_Mainoo_England_v_Panama_27_June_26-052.jpg/500px-Kobbie_Mainoo_England_v_Panama_27_June_26-052.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Kobbie_Mainoo_England_v_Panama_27_June_26-052.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 16:56:09",
+   "object": "Kobbie Mainoo England v Panama 27 June 26-052",
+   "desc": "Kobbie Mainoo during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Kobbie Mainoo",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kobbie Mainoo"
+    ]
+   ],
+   "photoKey": "kobbiemainooenglandvpanama27june26052",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kobbie Mainoo England v Ghana 23 June 2026-042.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kobbie_Mainoo_England_v_Ghana_23_June_2026-042.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Kobbie_Mainoo_England_v_Ghana_23_June_2026-042.jpg/500px-Kobbie_Mainoo_England_v_Ghana_23_June_2026-042.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Kobbie_Mainoo_England_v_Ghana_23_June_2026-042.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 15:27:25",
+   "object": "Kobbie Mainoo England v Ghana 23 June 2026-042",
+   "desc": "Kobbie Mainoo during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Kobbie Mainoo",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kobbie Mainoo"
+    ]
+   ],
+   "photoKey": "kobbiemainooenglandvghana23june2026042",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kobbie Mainoo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T17:49:39.052Z"
+}

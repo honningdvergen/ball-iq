@@ -1,0 +1,212 @@
+{
+ "id": "Q56254739",
+ "name": "Hidemasa Morita",
+ "era": "playing now",
+ "rank": 1307,
+ "category": "Hidemasa Morita",
+ "categoriesOnRecord": [
+  "Hidemasa Morita"
+ ],
+ "p18": [
+  "守田英正 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 8,
+  "shown for another player": 2,
+  "a scene, by its text": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hidemasa Morita"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Hidemasa Morita and Jens Hjertø-Dahl 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Hidemasa Morita and Oli McBurnie 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Hidemasa Morita and Robinio Vaz 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Hidemasa Morita, Oli McBurnie and Timothy Castagne 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joe Gelhardt, Joachim Andersen, Ryan Sessegnon, Hidemasa Morita, Kenny Tete and Ryan Giles 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Manuel Ángel, Jens Hjertø-Dahl, Hidemasa Morita and Tim Iroegbunam 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Manuel Ángel, Jens Hjertø-Dahl, Tim Iroegbunam and Hidemasa Morita 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergej Jakirović and Mohamed Belloumi 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hidemasa Morita 17102026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hidemasa_Morita_17102026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Hidemasa_Morita_17102026_%281%29.jpg/500px-Hidemasa_Morita_17102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 597,
+    "original": false
+   },
+   "original": {
+    "w": 3239,
+    "h": 3866,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Hidemasa_Morita_17102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 14:38:17",
+   "object": "Hidemasa Morita 17102026 (1)",
+   "desc": "Hidemasa Morita warming up prior to the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Hidemasa Morita"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hidemasa Morita"
+    ]
+   ],
+   "photoKey": "hidemasamorita171020261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hidemasa Morita\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3239 x 3866: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Hidemasa Morita 17102026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hidemasa_Morita_17102026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Hidemasa_Morita_17102026_%282%29.jpg/500px-Hidemasa_Morita_17102026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 776,
+    "original": false
+   },
+   "original": {
+    "w": 2113,
+    "h": 3278,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Hidemasa_Morita_17102026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 14:47:17",
+   "object": "Hidemasa Morita 17102026 (2)",
+   "desc": "Hidemasa Morita warming up prior to the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Hidemasa Morita"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hidemasa Morita"
+    ]
+   ],
+   "photoKey": "hidemasamorita171020262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hidemasa Morita\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2113 x 3278: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Hidemasa Morita 17102026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hidemasa_Morita_17102026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Hidemasa_Morita_17102026_%283%29.jpg/500px-Hidemasa_Morita_17102026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 611,
+    "original": false
+   },
+   "original": {
+    "w": 2745,
+    "h": 3357,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Hidemasa_Morita_17102026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 14:47:22",
+   "object": "Hidemasa Morita 17102026 (3)",
+   "desc": "Hidemasa Morita warming up prior to the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Hidemasa Morita"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hidemasa Morita"
+    ]
+   ],
+   "photoKey": "hidemasamorita171020263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hidemasa Morita\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2745 x 3357: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:49:03.078Z"
+}

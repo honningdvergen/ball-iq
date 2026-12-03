@@ -1,0 +1,386 @@
+{
+ "id": "Q13784739",
+ "name": "Alexander Sørloth",
+ "era": "playing now",
+ "rank": 1295,
+ "category": "Alexander Sørloth",
+ "categoriesOnRecord": [
+  "Alexander Sørloth"
+ ],
+ "p18": [
+  "Alexander Sorloth France v Norway 26 June 26-048.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 3,
+  "file name: a joining word": 3,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 43
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alexander Sørloth"
+   ],
+   "files": 58,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 58,
+ "someoneElse": [
+  [
+   "Alexander Sorloth Erling Haaland Morocco v Norway 7 June 2026-123.jpg",
+   "another player's whole name",
+   "erling haaland"
+  ],
+  [
+   "Kristoffer Ajer Alexander Sorloth Morocco v Norway 7 June 2026-132.jpg",
+   "another player's whole name",
+   "kristoffer ajer"
+  ],
+  [
+   "Kylian Mbappe France v Norway 26 June 26-040.jpg",
+   "another player's whole name",
+   "kylian mbappe"
+  ],
+  [
+   "Norway Italy - June 2025 E 09.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Norway Italy - June 2025 E 10.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Norway Italy - June 2025 E 11.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "doubts": [
+  [
+   "Alexander Sorloth Morocco v Norway 7 June 2026-141.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Ørjan Nyland\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alexander Sorloth France v Norway 26 June 26-048.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Sorloth_France_v_Norway_26_June_26-048.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Alexander_Sorloth_France_v_Norway_26_June_26-048.jpg/500px-Alexander_Sorloth_France_v_Norway_26_June_26-048.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Alexander_Sorloth_France_v_Norway_26_June_26-048.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-26 14:56:58",
+   "object": "Alexander Sorloth France v Norway 26 June 26-048",
+   "desc": "Alexander Sorloth during France v Norway on 26 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 61, Norway v France",
+    "Alexander Sørloth",
+    "WikiPortraits at 2026 FIFA World Cup (France v Norway, 26 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Alexander Sørloth"
+    ]
+   ],
+   "photoKey": "alexandersorlothfrancevnorway26june26048",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Alexander Sørloth (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_S%C3%B8rloth_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Alexander_S%C3%B8rloth_%28cropped%29.JPG/500px-Alexander_S%C3%B8rloth_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1071,
+    "h": 1606,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Alexander_S%C3%B8rloth_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Jarle Vines",
+   "date": "2013-08-25 18:00:20",
+   "object": "Alexander Sørloth (cropped)",
+   "desc": "Alexander Sørloth på Sandnes stadion 25. august 2013",
+   "cats": [
+    "Alexander Sørloth"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexander Sørloth"
+    ]
+   ],
+   "photoKey": "alexandersorloth",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexander Sørloth\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1071 x 1606: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Alexander Sørloth.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_S%C3%B8rloth.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Alexander_S%C3%B8rloth.JPG/500px-Alexander_S%C3%B8rloth.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 522,
+    "original": false
+   },
+   "original": {
+    "w": 1881,
+    "h": 1965,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Alexander_S%C3%B8rloth.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Jarle Vines",
+   "date": "2013-08-25 18:00:20",
+   "object": "Alexander Sørloth",
+   "desc": "Alexander Sørloth på Sandnes stadion 25. august 2013",
+   "cats": [
+    "Alexander Sørloth"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexander Sørloth"
+    ]
+   ],
+   "photoKey": "alexandersorloth",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexander Sørloth\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1881 x 1965: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Alexander Sorloth France v Norway 26 June 26-020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Sorloth_France_v_Norway_26_June_26-020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Alexander_Sorloth_France_v_Norway_26_June_26-020.jpg/500px-Alexander_Sorloth_France_v_Norway_26_June_26-020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Alexander_Sorloth_France_v_Norway_26_June_26-020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-26 14:31:29",
+   "object": "Alexander Sorloth France v Norway 26 June 26-020",
+   "desc": "Alexander Sorloth during France v Norway on 26 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 61, Norway v France",
+    "Alexander Sørloth",
+    "WikiPortraits at 2026 FIFA World Cup (France v Norway, 26 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexander Sørloth"
+    ]
+   ],
+   "photoKey": "alexandersorlothfrancevnorway26june26020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexander Sørloth\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Alexander Sorloth Morocco v Norway 7 June 2026-58 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Sorloth_Morocco_v_Norway_7_June_2026-58_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Alexander_Sorloth_Morocco_v_Norway_7_June_2026-58_%28cropped%29.jpg/500px-Alexander_Sorloth_Morocco_v_Norway_7_June_2026-58_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 673,
+    "original": false
+   },
+   "original": {
+    "w": 2581,
+    "h": 3475,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Alexander_Sorloth_Morocco_v_Norway_7_June_2026-58_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 15:00:21",
+   "object": "Alexander Sorloth Morocco v Norway 7 June 2026-58 (cropped)",
+   "desc": "Alexander Sorloth during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Alexander Sørloth",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexander Sørloth"
+    ]
+   ],
+   "photoKey": "alexandersorlothmoroccovnorway7june202658",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexander Sørloth\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2581 x 3475: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Alexander Sorloth Morocco v Norway 7 June 2026-58.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Sorloth_Morocco_v_Norway_7_June_2026-58.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Alexander_Sorloth_Morocco_v_Norway_7_June_2026-58.jpg/500px-Alexander_Sorloth_Morocco_v_Norway_7_June_2026-58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Alexander_Sorloth_Morocco_v_Norway_7_June_2026-58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 15:00:21",
+   "object": "Alexander Sorloth Morocco v Norway 7 June 2026-58",
+   "desc": "Alexander Sorloth during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Alexander Sørloth",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexander Sørloth"
+    ]
+   ],
+   "photoKey": "alexandersorlothmoroccovnorway7june202658",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexander Sørloth\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Alexander Sorloth Morocco v Norway 7 June 2026-6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Sorloth_Morocco_v_Norway_7_June_2026-6.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Alexander_Sorloth_Morocco_v_Norway_7_June_2026-6.jpg/500px-Alexander_Sorloth_Morocco_v_Norway_7_June_2026-6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Alexander_Sorloth_Morocco_v_Norway_7_June_2026-6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 14:26:28",
+   "object": "Alexander Sorloth Morocco v Norway 7 June 2026-6",
+   "desc": "Alexander Sorloth during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Alexander Sørloth",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexander Sørloth"
+    ]
+   ],
+   "photoKey": "alexandersorlothmoroccovnorway7june20266",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexander Sørloth\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T17:48:39.182Z"
+}

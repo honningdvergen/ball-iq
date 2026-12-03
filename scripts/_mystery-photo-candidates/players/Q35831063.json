@@ -1,0 +1,395 @@
+{
+ "id": "Q35831063",
+ "name": "Matheus Cunha",
+ "era": "playing now",
+ "rank": 1314,
+ "category": "Matheus Cunha",
+ "categoriesOnRecord": [
+  "Matheus Cunha"
+ ],
+ "p18": [
+  "Matheus Cunha Brazil V Morocco 13 June 2026-178 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "file name: another player's last name": 1,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 12
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Matheus Cunha"
+   ],
+   "files": 30,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "Brasil vs Egito.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea and Wolves teams line up 20 January 2025.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Matheus Cunha (cropped) Wolves vs West Ham United Full Time.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Matheus Cunha - Brasil vs Egito (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Wolves vs West Ham United Full Time.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "WWFC and Bournemouth AFC players lining up.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "WWFC training before a West Ham match.jpg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "doubts": [
+  [
+   "Matheus Cunha Brazil V Morocco 13 June 2026-192.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Issa Diop\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Matheus Cunha Brazil V Morocco 13 June 2026-178 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matheus_Cunha_Brazil_V_Morocco_13_June_2026-178_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Matheus_Cunha_Brazil_V_Morocco_13_June_2026-178_%28cropped%29.jpg/500px-Matheus_Cunha_Brazil_V_Morocco_13_June_2026-178_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 641,
+    "original": false
+   },
+   "original": {
+    "w": 1502,
+    "h": 1926,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Matheus_Cunha_Brazil_V_Morocco_13_June_2026-178_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-13 19:30:36",
+   "object": "Matheus Cunha Brazil V Morocco 13 June 2026-178 (cropped)",
+   "desc": "Matheus Cunha during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 7, Brazil v Morocco",
+    "Matheus Cunha",
+    "WikiPortraits at 2026 FIFA World Cup (Brazil v Morocco, 13 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Matheus Cunha"
+    ]
+   ],
+   "photoKey": "matheuscunhabrazilvmorocco13june2026178",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1502 x 1926: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Matheus Cunha Brazil V Morocco 13 June 2026-177.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matheus_Cunha_Brazil_V_Morocco_13_June_2026-177.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Matheus_Cunha_Brazil_V_Morocco_13_June_2026-177.jpg/500px-Matheus_Cunha_Brazil_V_Morocco_13_June_2026-177.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Matheus_Cunha_Brazil_V_Morocco_13_June_2026-177.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-13 19:30:35",
+   "object": "Matheus Cunha Brazil V Morocco 13 June 2026-177",
+   "desc": "Matheus Cunha during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 7, Brazil v Morocco",
+    "Matheus Cunha",
+    "WikiPortraits at 2026 FIFA World Cup (Brazil v Morocco, 13 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matheus Cunha"
+    ]
+   ],
+   "photoKey": "matheuscunhabrazilvmorocco13june2026177",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matheus Cunha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Matheus Cunha Brazil V Morocco 13 June 2026-178.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matheus_Cunha_Brazil_V_Morocco_13_June_2026-178.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Matheus_Cunha_Brazil_V_Morocco_13_June_2026-178.jpg/500px-Matheus_Cunha_Brazil_V_Morocco_13_June_2026-178.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Matheus_Cunha_Brazil_V_Morocco_13_June_2026-178.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-13 19:30:36",
+   "object": "Matheus Cunha Brazil V Morocco 13 June 2026-178",
+   "desc": "Matheus Cunha during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 7, Brazil v Morocco",
+    "Matheus Cunha",
+    "WikiPortraits at 2026 FIFA World Cup (Brazil v Morocco, 13 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matheus Cunha"
+    ]
+   ],
+   "photoKey": "matheuscunhabrazilvmorocco13june2026178",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matheus Cunha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Matheus Cunha em 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matheus_Cunha_em_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Matheus_Cunha_em_2021.jpg/500px-Matheus_Cunha_em_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 805,
+    "original": false
+   },
+   "original": {
+    "w": 778,
+    "h": 1252,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Matheus_Cunha_em_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Rodolfo Vilela",
+   "date": "2021-07-31",
+   "object": "Matheus Cunha em 2021",
+   "desc": "Matheus Cunha nas Olimpíadas de 2020",
+   "cats": [
+    "Brazil at the 2020 Summer Olympics",
+    "Matheus Cunha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matheus Cunha"
+    ]
+   ],
+   "photoKey": "matheuscunhaem2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matheus Cunha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "778 x 1252: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Matheus Cunha (cropped) 20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 7968.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matheus_Cunha_(cropped)_20180920_Fussball,_UEFA_Europa_League,_RB_Leipzig_-_FC_Salzburg_by_Stepro_StP_7968.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Matheus_Cunha_%28cropped%29_20180920_Fussball%2C_UEFA_Europa_League%2C_RB_Leipzig_-_FC_Salzburg_by_Stepro_StP_7968.jpg/500px-Matheus_Cunha_%28cropped%29_20180920_Fussball%2C_UEFA_Europa_League%2C_RB_Leipzig_-_FC_Salzburg_by_Stepro_StP_7968.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1257,
+    "original": false
+   },
+   "original": {
+    "w": 603,
+    "h": 1516,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Matheus_Cunha_%28cropped%29_20180920_Fussball%2C_UEFA_Europa_League%2C_RB_Leipzig_-_FC_Salzburg_by_Stepro_StP_7968.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "crop by Ugogames",
+   "date": "2018-09-20",
+   "object": "Matheus Cunha (cropped) 20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 7968",
+   "desc": "Mannschaftsfoto, Aufstellung, team photo RB Leipzig",
+   "cats": [
+    "2018 UEFA Europa League Match RB Leipzig - FC Salzburg",
+    "Matheus Cunha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matheus Cunha"
+    ]
+   ],
+   "photoKey": "matheuscunha20180920fussballuefaeuropaleaguerbleipzigfcsalzburgbysteprostp7968",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matheus Cunha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "603 x 1516: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Matheus Cunha (cropped) 20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 7968 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matheus_Cunha_(cropped)_20180920_Fussball,_UEFA_Europa_League,_RB_Leipzig_-_FC_Salzburg_by_Stepro_StP_7968_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Matheus_Cunha_%28cropped%29_20180920_Fussball%2C_UEFA_Europa_League%2C_RB_Leipzig_-_FC_Salzburg_by_Stepro_StP_7968_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 467,
+    "h": 623,
+    "original": true
+   },
+   "original": {
+    "w": 467,
+    "h": 623,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Matheus_Cunha_%28cropped%29_20180920_Fussball%2C_UEFA_Europa_League%2C_RB_Leipzig_-_FC_Salzburg_by_Stepro_StP_7968_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "crop by Ugogames",
+   "date": "2018-09-20",
+   "object": "Matheus Cunha (cropped) 20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 7968 (cropped)",
+   "desc": "Mannschaftsfoto, Aufstellung, team photo RB Leipzig",
+   "cats": [
+    "2018 UEFA Europa League Match RB Leipzig - FC Salzburg",
+    "Matheus Cunha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matheus Cunha"
+    ]
+   ],
+   "photoKey": "matheuscunha20180920fussballuefaeuropaleaguerbleipzigfcsalzburgbysteprostp7968",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matheus Cunha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "467 x 623: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Matheus Cunha Brazil V Morocco 13 June 2026-183.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matheus_Cunha_Brazil_V_Morocco_13_June_2026-183.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Matheus_Cunha_Brazil_V_Morocco_13_June_2026-183.jpg/500px-Matheus_Cunha_Brazil_V_Morocco_13_June_2026-183.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Matheus_Cunha_Brazil_V_Morocco_13_June_2026-183.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-13 19:31:45",
+   "object": "Matheus Cunha Brazil V Morocco 13 June 2026-183",
+   "desc": "Matheus Cunha during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 7, Brazil v Morocco",
+    "Matheus Cunha",
+    "WikiPortraits at 2026 FIFA World Cup (Brazil v Morocco, 13 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matheus Cunha"
+    ]
+   ],
+   "photoKey": "matheuscunhabrazilvmorocco13june2026183",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matheus Cunha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T17:49:29.154Z"
+}

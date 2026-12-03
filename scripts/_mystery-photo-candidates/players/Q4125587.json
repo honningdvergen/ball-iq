@@ -1,0 +1,794 @@
+{
+ "id": "Q4125587",
+ "name": "Victor Lindelöf",
+ "era": "playing now",
+ "rank": 1144,
+ "category": "Victor Lindelöf",
+ "categoriesOnRecord": [
+  "Victor Lindelöf"
+ ],
+ "p18": [
+  "Sweden-Slovenia Nations League 2022-09-27 6 (Victor Lindelof, cropped).jpg",
+  "Victor Lindelof France v Sweden 6.30.26-236.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "file name: a joining word": 70,
+  "file name: its name is about a club or a place, not him": 8,
+  "his whole name is not in its name or description": 98,
+  "under 400 px, or very wide": 7,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Victor Lindelöf"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Victor Lindelöf",
+    "Victor Lindelöf by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Victor Lindelöf",
+    "Victor Lindelöf by year",
+    "Victor Lindelöf in 2014"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Victor Lindelöf",
+    "Victor Lindelöf by year",
+    "Victor Lindelöf in 2016"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Victor Lindelöf",
+    "Victor Lindelöf by year",
+    "Victor Lindelöf in 2017"
+   ],
+   "files": 19,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Victor Lindelöf",
+    "Victor Lindelöf by year",
+    "Victor Lindelöf in 2019"
+   ],
+   "files": 74,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Victor Lindelöf",
+    "Victor Lindelöf by year",
+    "Victor Lindelöf in 2021"
+   ],
+   "files": 69,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Victor Lindelöf",
+    "Victor Lindelöf by year",
+    "Victor Lindelöf in 2022"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 194,
+ "someoneElse": [
+  [
+   "Emirates Cup - Benfica v Valencia (14675505889).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Emirates Cup - Benfica v Valencia (14859061981).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Emirates Cup - Benfica v Valencia (14861797492).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Emirates Cup - Benfica v Valencia (14862108745).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 102.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 103.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 104.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 105.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 106.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 107.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 109.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 110.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 118.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 119.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 126.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 127.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 13.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 130.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 138.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 14.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 140.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 141.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 147.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 149.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 15.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 16.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 17.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 170.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 172.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 18.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 181.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 190.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 20.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 21.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 22.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 24.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 26.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 28.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 29.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 30.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 31.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 32.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 33.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 34.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 35.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 53.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 64.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 65.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 7.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 72.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 73.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 74.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 75.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 77.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 88.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 90.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 91.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 92.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 98.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Emil Forsberg 4.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Emil Forsberg.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Mikel Oyarzabal and Victor Nilsson Lindelöf.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Piere Bengtsson 4.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Pierre Bengtsson 5.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Victor Nilsson Lindelöf 11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Victor Nilsson Lindelöf 14.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Victor Nilsson Lindelöf 2 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Victor Nilsson Lindelöf 2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Victor Nilsson Lindelöf 3.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Victor Nilsson Lindelöf 5.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Victor Nilsson Lindelöf 8.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Victor Nilsson Lindelöf and Albin Ekdal.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015142.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (01).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (03).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (15).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (08).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (11).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (16).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (18).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (26).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "CSKA-MU 2017 (10).jpg",
+   "its text names another player",
+   "\"chris smalling\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Victor Lindelof France v Sweden 6.30.26-236.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Victor_Lindelof_France_v_Sweden_6.30.26-236.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Victor_Lindelof_France_v_Sweden_6.30.26-236.jpg/500px-Victor_Lindelof_France_v_Sweden_6.30.26-236.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Victor_Lindelof_France_v_Sweden_6.30.26-236.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-30 18:39:07",
+   "object": "Victor Lindelof France v Sweden 6.30.26-236",
+   "desc": "Victor Lindelof during France v Sweden at the 2026 FIFA World Cup",
+   "cats": [
+    "Number 3 on association football kits",
+    "Victor Lindelöf in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (France v Sweden, 30 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "victorlindeloffrancevsweden63026236",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 6 (Victor Lindelof, cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_6_(Victor_Lindelof,_cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sweden-Slovenia_Nations_League_2022-09-27_6_%28Victor_Lindelof%2C_cropped%29.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_6_%28Victor_Lindelof%2C_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 655,
+    "original": false
+   },
+   "original": {
+    "w": 1242,
+    "h": 1628,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Sweden-Slovenia_Nations_League_2022-09-27_6_%28Victor_Lindelof%2C_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 21:20:49",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 6 (Victor Lindelof, cropped)",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "OneLove",
+    "Sweden-Slovenia Nations League 2022-09-27",
+    "Victor Lindelöf in 2022"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Victor Lindelöf",
+     "Victor Lindelöf by year",
+     "Victor Lindelöf in 2022"
+    ]
+   ],
+   "photoKey": "swedenslovenianationsleague202209276victorlindelof",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1242 x 1628: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "CSKA-MU 2017 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSKA-MU_2017_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/CSKA-MU_2017_%286%29.jpg/500px-CSKA-MU_2017_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 642,
+    "original": false
+   },
+   "original": {
+    "w": 696,
+    "h": 893,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/CSKA-MU_2017_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-09-28 11:37:25",
+   "object": "CSKA-MU 2017 (6)",
+   "desc": "Victor Lindelöf",
+   "cats": [
+    "CSKA Moscow v Manchester United, 27 September 2017",
+    "Victor Lindelöf in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Victor Lindelöf",
+     "Victor Lindelöf by year",
+     "Victor Lindelöf in 2017"
+    ]
+   ],
+   "photoKey": "cskamu20176",
+   "photoNumber": null,
+   "passed": [
+    "in \"Victor Lindelöf > Victor Lindelöf by year > Victor Lindelöf in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "696 x 893: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Benf-Zen 2016 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Benf-Zen_2016_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Benf-Zen_2016_%285%29.jpg/500px-Benf-Zen_2016_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 679,
+    "original": false
+   },
+   "original": {
+    "w": 541,
+    "h": 735,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Benf-Zen_2016_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2016-02-16 22:50:20",
+   "object": "Benf-Zen 2016 (5)",
+   "desc": "Victor Lindelöf",
+   "cats": [
+    "Victor Lindelöf in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Victor Lindelöf",
+     "Victor Lindelöf by year",
+     "Victor Lindelöf in 2016"
+    ]
+   ],
+   "photoKey": "benfzen20165",
+   "photoNumber": null,
+   "passed": [
+    "in \"Victor Lindelöf > Victor Lindelöf by year > Victor Lindelöf in 2016\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "541 x 735: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 45 (Victor Lindelöf).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_45_(Victor_Lindel%C3%B6f).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sweden-Slovenia_Nations_League_2022-09-27_45_%28Victor_Lindel%C3%B6f%29.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_45_%28Victor_Lindel%C3%B6f%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 979,
+    "original": false
+   },
+   "original": {
+    "w": 1151,
+    "h": 2253,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Sweden-Slovenia_Nations_League_2022-09-27_45_%28Victor_Lindel%C3%B6f%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 21:20:49",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 45 (Victor Lindelöf)",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "Sweden-Slovenia Nations League 2022-09-27",
+    "Victor Lindelöf in 2022"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Victor Lindelöf",
+     "Victor Lindelöf by year",
+     "Victor Lindelöf in 2022"
+    ]
+   ],
+   "photoKey": "swedenslovenianationsleague2022092745victorlindelof",
+   "photoNumber": null,
+   "passed": [
+    "in \"Victor Lindelöf > Victor Lindelöf by year > Victor Lindelöf in 2022\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "1151 x 2253: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 6 (Victor Lindelöf).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_6_(Victor_Lindel%C3%B6f).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sweden-Slovenia_Nations_League_2022-09-27_6_%28Victor_Lindel%C3%B6f%29.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_6_%28Victor_Lindel%C3%B6f%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 826,
+    "original": false
+   },
+   "original": {
+    "w": 2762,
+    "h": 4564,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Sweden-Slovenia_Nations_League_2022-09-27_6_%28Victor_Lindel%C3%B6f%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 21:20:49",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 6 (Victor Lindelöf)",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "OneLove",
+    "Sweden-Slovenia Nations League 2022-09-27",
+    "Victor Lindelöf in 2022"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Victor Lindelöf",
+     "Victor Lindelöf by year",
+     "Victor Lindelöf in 2022"
+    ]
+   ],
+   "photoKey": "swedenslovenianationsleague202209276victorlindelof",
+   "photoNumber": null,
+   "passed": [
+    "in \"Victor Lindelöf > Victor Lindelöf by year > Victor Lindelöf in 2022\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "2762 x 4564: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T17:46:45.544Z"
+}
