@@ -13,4 +13,9 @@ describe('errors that used to be silent or a dead end', () => {
     const s = read('screens/LeagueScreen.jsx');
     expect(s).toMatch(/if \(!\(await ensureSession\?\.\(\)\)\) \{ setBusy\(false\); saveLeagueUi\(\{ kind: "join", token, name: n \}\); setErr\(errorText\("offline"\)\);/);
   });
+  it('Top 10\'s skeleton says it is slow after 8 s and offers Try again', () => {
+    const s = read('screens/Top10.jsx');
+    expect(s).toMatch(/const tm = setTimeout\(\(\) => setSlow\(true\), 8000\);/);
+    expect(s).toMatch(/\{slow && \([\s\S]{0,200}\{t\("ld\.slow"\)\}[\s\S]{0,200}onClick=\{retry\}/);
+  });
 });

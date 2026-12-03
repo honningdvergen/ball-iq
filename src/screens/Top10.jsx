@@ -185,6 +185,14 @@ export default function Top10({ date = new Date(), listId, onBack, onReport, onM
   // hasOwn: `?list=constructor` must be "no such list", not Object's own constructor
   const wanted = data ? (listId || getTop10Id(date, data.log)) : null;
   const list = wanted && Object.prototype.hasOwnProperty.call(data.lists, wanted) ? data.lists[wanted] : null;
+  // The skeleton never said it was slow (3 Dec 2026, design errors pass): after 8 s, the same line
+  // as the app's other loading screens, and a way to try again.
+  const [slow, setSlow] = useState(false);
+  useEffect(() => {
+    if (data || failed) { setSlow(false); return undefined; }
+    const tm = setTimeout(() => setSlow(true), 8000);
+    return () => clearTimeout(tm);
+  }, [data, failed]);
 
   if (!data && !failed) {
     return (
@@ -195,6 +203,12 @@ export default function Top10({ date = new Date(), listId, onBack, onReport, onM
             <div key={i} className="t10-cell is-open is-skeleton"><span className="t10-rank">{i + 1}</span></div>
           ))}
         </div>
+        {slow && (
+          <div role="status" style={{ textAlign: "center", padding: "16px 24px 0" }}>
+            <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.55, color: "var(--t2)" }}>{t("ld.slow")}</p>
+            <button type="button" className="t10-ghost t10lib-retry" style={{ marginTop: 12 }} onClick={retry}>{t("pf.retry")}</button>
+          </div>
+        )}
       </div>
     );
   }
