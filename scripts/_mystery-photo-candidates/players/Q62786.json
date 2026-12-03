@@ -2144,5 +2144,29 @@
   },
   "added": 0,
   "at": "2026-12-03T10:26:06.183Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hulk\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "art, by its name": 11,
+   "file name: another player's last name": 17,
+   "file name: a joining word": 18,
+   "not a picture": 2,
+   "a scene, by its name": 3,
+   "already in his list, or already set aside there": 4,
+   "art, by its text or categories": 30,
+   "outside his category: no football word in its categories or text": 21,
+   "outside his category: his whole name not in its file name or title": 41,
+   "under 400 px, or very wide": 39,
+   "licence or author": 6,
+   "outside his category: no date, or a date outside his playing years": 4,
+   "a scene, by its text": 4
+  },
+  "added": 0,
+  "at": "2026-12-03T10:58:53.866Z"
  }
 }

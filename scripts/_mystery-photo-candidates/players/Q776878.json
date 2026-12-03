@@ -1512,5 +1512,20 @@
   },
   "added": 0,
   "at": "2026-12-03T10:26:06.589Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"takumi minamino\" filetype:bitmap filew:>499"
+  ],
+  "found": 197,
+  "removed": {
+   "already in his list, or already set aside there": 44,
+   "outside his category: his whole name not in its file name or title": 111,
+   "under 400 px, or very wide": 39,
+   "a scene, by its text": 3
+  },
+  "added": 0,
+  "at": "2026-12-03T10:59:57.559Z"
  }
 }

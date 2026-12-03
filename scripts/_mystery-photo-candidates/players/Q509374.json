@@ -633,5 +633,20 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-03T10:26:50.269Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"juan cuadrado\" filetype:bitmap filew:>499"
+  ],
+  "found": 68,
+  "removed": {
+   "already in his list, or already set aside there": 29,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 37
+  },
+  "added": 0,
+  "at": "2026-12-03T11:00:35.400Z"
  }
 }

@@ -710,5 +710,25 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-03T10:26:04.963Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"christian eriksen\" filetype:bitmap filew:>499"
+  ],
+  "found": 100,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 19,
+   "art, by its name": 22,
+   "file name: another player's last name": 2,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 20,
+   "licence or author": 1,
+   "art, by its text or categories": 30,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-03T10:58:11.421Z"
  }
 }

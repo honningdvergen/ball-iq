@@ -275,20 +275,48 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 4,
+   "file": "Rodrygo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rodrygo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Rodrygo.jpg/500px-Rodrygo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Rodrygo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Ligidilit",
+   "date": "2026",
+   "object": "Rodrygo",
+   "desc": "Rodrygo en match pour le Brésil",
+   "cats": [],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "rodrygo",
+   "photoNumber": null,
+   "query": "rodrygo",
+   "passed": [
+    "found by a search of all of Commons for \"rodrygo\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1080 x 1920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-02T20:13:28.653Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:35:19.904Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 1,
-  "clean": 1,
-  "best": "POST-CARD-MONTAGEM-RODRYGO.png",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "photographers": {
   "version": 1,
   "uploaders": [
@@ -318,5 +346,24 @@
   },
   "added": 0,
   "at": "2026-12-03T10:26:33.535Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"rodrygo\" filetype:bitmap filew:>499",
+   "\"rodrygo goes\" filetype:bitmap filew:>499"
+  ],
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "file name: a joining word": 2,
+   "file name: another player's last name": 1,
+   "art, by its text or categories": 1,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 1,
+  "at": "2026-12-03T11:00:23.356Z"
  }
 }

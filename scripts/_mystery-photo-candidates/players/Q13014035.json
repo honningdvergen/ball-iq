@@ -1289,5 +1289,20 @@
   },
   "added": 0,
   "at": "2026-12-03T10:26:06.387Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jordan pickford\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 43,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "file name: a joining word": 98,
+   "outside his category: his whole name not in its file name or title": 57
+  },
+  "added": 0,
+  "at": "2026-12-03T10:59:13.406Z"
  }
 }

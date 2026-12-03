@@ -1138,5 +1138,23 @@
   },
   "added": 0,
   "at": "2026-12-03T10:26:53.669Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ross barkley\" filetype:bitmap filew:>499"
+  ],
+  "found": 88,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 26,
+   "file name: a joining word": 1,
+   "file name: another player's whole name": 1,
+   "under 400 px, or very wide": 15,
+   "outside his category: his whole name not in its file name or title": 43,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T11:01:03.427Z"
  }
 }
