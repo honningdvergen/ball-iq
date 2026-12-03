@@ -1,0 +1,34 @@
+{
+ "id": "Q3247961",
+ "name": "Tsukasa Shiotani",
+ "era": "playing now",
+ "rank": 533,
+ "category": "Tsukasa Shiotani",
+ "categoriesOnRecord": [
+  "Tsukasa Shiotani"
+ ],
+ "p18": [
+  "Shiotaniplayingforalain.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tsukasa Shiotani"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:39:12.687Z"
+}

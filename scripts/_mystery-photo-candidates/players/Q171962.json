@@ -1,0 +1,80 @@
+{
+ "id": "Q171962",
+ "name": "Yochanan Vollach",
+ "era": "everyone else",
+ "rank": 555,
+ "category": "Yochanan Vollach",
+ "categoriesOnRecord": [
+  "Yochanan Vollach"
+ ],
+ "p18": [
+  "Yochanan Vollach 1970.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yochanan Vollach"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yochanan Vollach 1970.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yochanan_Vollach_1970.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Yochanan_Vollach_1970.jpg/500px-Yochanan_Vollach_1970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2048,
+    "h": 3072,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Yochanan_Vollach_1970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Moshe Milner",
+   "date": "1970-01-28",
+   "object": "Yochanan Vollach 1970",
+   "desc": "Israeli National Soccer Player Yochanan Vollach.",
+   "cats": [
+    "People of Israel in 1970",
+    "Photographs by Moshe Milner",
+    "Yochanan Vollach"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yochanan Vollach"
+    ]
+   ],
+   "photoKey": "yochananvollach1970",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1970, after he was 15",
+    "2048 x 3072: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:39:16.635Z"
+}

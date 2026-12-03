@@ -1,0 +1,235 @@
+{
+ "id": "Q331957",
+ "name": "Yasuyuki Konno",
+ "era": "stopped in 2015 or later",
+ "rank": 428,
+ "category": "Yasuyuki Konno",
+ "categoriesOnRecord": [
+  "Yasuyuki Konno"
+ ],
+ "p18": [
+  "Yasuyuki Konno - 2.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 3,
+  "his whole name is not in its name or description": 3,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yasuyuki Konno"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "FC Tokyo vs Kawasaki - corner.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Naohiro Ishikawa - Yuto Nagatomo.jpg",
+   "another player's whole name",
+   "naohiro ishikawa"
+  ],
+  [
+   "Yasuyuki-Konno-Japan-Wayne-Rooney-England-2011 (cropped).jpg",
+   "another player's whole name",
+   "wayne rooney"
+  ],
+  [
+   "Yasuyuki-Konno-Japan-Wayne-Rooney-England-2011.jpg",
+   "another player's whole name",
+   "wayne rooney"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yasuyuki Konno - 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasuyuki_Konno_-_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Yasuyuki_Konno_-_2.jpg/500px-Yasuyuki_Konno_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 785,
+    "original": false
+   },
+   "original": {
+    "w": 1012,
+    "h": 1588,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Yasuyuki_Konno_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-03-28 15:28",
+   "object": "Yasuyuki Konno - 2",
+   "desc": "Yasuyuki Konno cropped from DSC_1558",
+   "cats": [
+    "2010 in J.League",
+    "Yasuyuki Konno"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yasuyuki Konno"
+    ]
+   ],
+   "photoKey": "yasuyukikonno2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1012 x 1588: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Yasuyuki Konno - mixed.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasuyuki_Konno_-_mixed.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Yasuyuki_Konno_-_mixed.jpg/500px-Yasuyuki_Konno_-_mixed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1143,
+    "original": false
+   },
+   "original": {
+    "w": 654,
+    "h": 1495,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Yasuyuki_Konno_-_mixed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-04-04 15:31",
+   "object": "Yasuyuki Konno - mixed",
+   "desc": "Yasuyuki Konno - mixed, Kawasaki Frontale vs FC Tokyo",
+   "cats": [
+    "Kawasaki Frontale v FC Tokyo, 4 April 2010",
+    "Yasuyuki Konno"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yasuyuki Konno"
+    ]
+   ],
+   "photoKey": "yasuyukikonnomixed",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yasuyuki Konno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "654 x 1495: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Yasuyuki Konno.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasuyuki_Konno.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Yasuyuki_Konno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 454,
+    "h": 1088,
+    "original": true
+   },
+   "original": {
+    "w": 454,
+    "h": 1088,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Yasuyuki_Konno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-04-04 16:43",
+   "object": "Yasuyuki Konno",
+   "desc": "Yasuyuki Konno cropped from, Kawasaki Frontale vs FC Tokyo",
+   "cats": [
+    "Kawasaki Frontale v FC Tokyo, 4 April 2010",
+    "Yasuyuki Konno"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yasuyuki Konno"
+    ]
+   ],
+   "photoKey": "yasuyukikonno",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yasuyuki Konno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "454 x 1088: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Yasuyuki-Konno-Japan-2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasuyuki-Konno-Japan-2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Yasuyuki-Konno-Japan-2011.jpg/500px-Yasuyuki-Konno-Japan-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1278,
+    "original": false
+   },
+   "original": {
+    "w": 517,
+    "h": 1321,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Yasuyuki-Konno-Japan-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "BikeMike",
+   "date": null,
+   "object": "Yasuyuki-Konno-Japan-2011",
+   "desc": "Yasuyuki Konno, friendly between Japan and England in Graz (Austria) on 30 May 2010",
+   "cats": [
+    "Yasuyuki Konno"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yasuyuki Konno"
+    ]
+   ],
+   "photoKey": "yasuyukikonnojapan2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yasuyuki Konno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "517 x 1321: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T17:38:00.655Z"
+}

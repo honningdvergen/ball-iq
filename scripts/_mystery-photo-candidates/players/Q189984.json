@@ -1,0 +1,145 @@
+{
+ "id": "Q189984",
+ "name": "Franco Baresi",
+ "era": "everyone else",
+ "rank": 383,
+ "category": "Franco Baresi",
+ "categoriesOnRecord": [
+  "Franco Baresi"
+ ],
+ "p18": [
+  "Franco baresi panini card 1979.jpg"
+ ],
+ "removed": {
+  "art, by its name": 2,
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 2,
+  "his whole name is not in its name or description": 13,
+  "under 400 px, or very wide": 2,
+  "art, by its text or categories": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Franco Baresi"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Jerseys of Franco Baresi & Paolo Maldini.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Mehdi Mahdavikia 13920907194532176.jpg",
+   "another player's whole name",
+   "mehdi mahdavikia"
+  ],
+  [
+   "Mehdi Mahdavikia 13920907194536731.jpg",
+   "another player's whole name",
+   "mehdi mahdavikia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Franco Baresi.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Franco_Baresi.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Franco_Baresi.JPG/500px-Franco_Baresi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 596,
+    "original": false
+   },
+   "original": {
+    "w": 993,
+    "h": 1184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Franco_Baresi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mbx",
+   "date": "2012-10-17",
+   "object": "Franco Baresi",
+   "desc": "Franco Baresi in Monaco",
+   "cats": [
+    "Franco Baresi",
+    "Sportspeople from Italy in 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Franco Baresi"
+    ]
+   ],
+   "photoKey": "francobaresi",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Franco Baresi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "993 x 1184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Franco Baresi 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Franco_Baresi_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Franco_Baresi_2012.jpg/500px-Franco_Baresi_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 691,
+    "original": false
+   },
+   "original": {
+    "w": 699,
+    "h": 966,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Franco_Baresi_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Kurt Schorrer",
+   "date": "2012-11-09",
+   "object": "Franco Baresi 2012",
+   "desc": "Davos, 09.11.2012. Sport, 10. Internationale Sportnacht Davos 2012. Moderatorin Christa Rigozzi interviewt den Fussballer Franco Baresi.",
+   "cats": [
+    "Franco Baresi",
+    "Sportspeople from Italy in 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Franco Baresi"
+    ]
+   ],
+   "photoKey": "francobaresi2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Franco Baresi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "699 x 966: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T17:37:52.721Z"
+}

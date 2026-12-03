@@ -1,0 +1,89 @@
+{
+ "id": "Q331991",
+ "name": "Takeshi Okada",
+ "era": "everyone else",
+ "rank": 463,
+ "category": "Takeshi Okada",
+ "categoriesOnRecord": [
+  "Takeshi Okada"
+ ],
+ "p18": [
+  "Takeshi Okada 20100525.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Takeshi Okada"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Toshiaki Endo and Takeshi Okada 20150811.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Flickr - tpower1978 - World Cup Qualifiers (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_tpower1978_-_World_Cup_Qualifiers_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Flickr_-_tpower1978_-_World_Cup_Qualifiers_%281%29.jpg/500px-Flickr_-_tpower1978_-_World_Cup_Qualifiers_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Flickr_-_tpower1978_-_World_Cup_Qualifiers_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tsutomu Takasu",
+   "date": "2009-06-07 01:24",
+   "object": "Flickr - tpower1978 - World Cup Qualifiers (1)",
+   "desc": "JUNE 6, 2009 - Football : Japan players celebrate qualifying for the 2010 FIFA World Cup in South Africa with head coach Takeshi Okada after winning the 2010 FIFA World Cup Asian Qualifiers Final round Group 1 match between Uzbekistan 0-1 Japan at Pakhtakor Stadium in Tashkent, Uzbekistan. (Photo by Tsutomu Takasu)",
+   "cats": [
+    "Japan national association football team",
+    "Takeshi Okada"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Takeshi Okada"
+    ]
+   ],
+   "photoKey": "flickrtpower1978worldcupqualifiers1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Takeshi Okada\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:38:28.660Z"
+}

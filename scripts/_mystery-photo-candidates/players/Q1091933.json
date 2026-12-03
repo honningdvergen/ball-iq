@@ -1,0 +1,35 @@
+{
+ "id": "Q1091933",
+ "name": "Hotaru Yamaguchi",
+ "era": "playing now",
+ "rank": 582,
+ "category": "Hotaru Yamaguchi",
+ "categoriesOnRecord": [
+  "Hotaru Yamaguchi"
+ ],
+ "p18": [
+  "Hotaru Yamaguchi.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hotaru Yamaguchi"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:39:32.636Z"
+}

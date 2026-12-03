@@ -1,0 +1,220 @@
+{
+ "id": "Q380692",
+ "name": "Ryoichi Maeda",
+ "era": "stopped in 2015 or later",
+ "rank": 568,
+ "category": "Ryoichi Maeda",
+ "categoriesOnRecord": [
+  "Ryoichi Maeda"
+ ],
+ "p18": [
+  "Ryoichi Maeda - big.jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ryoichi Maeda"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "doubts": [
+  [
+   "Ryoichi Maeda - big.jpg",
+   "description: another player's last name",
+   "yamazaki"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ryoichi Maeda (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryoichi_Maeda_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ryoichi_Maeda_%28cropped%29.jpg/500px-Ryoichi_Maeda_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 597,
+    "original": false
+   },
+   "original": {
+    "w": 619,
+    "h": 739,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ryoichi_Maeda_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-11-03 14:12",
+   "object": "Ryoichi Maeda (cropped)",
+   "desc": "Ryoichi Maeda, cropped from DSC_7680",
+   "cats": [
+    "Júbilo Iwata vs Sanfrecce Hiroshima 3 November 2010 - J League Cup Final",
+    "Ryoichi Maeda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryoichi Maeda"
+    ]
+   ],
+   "photoKey": "ryoichimaeda",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryoichi Maeda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "619 x 739: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ryoichi Maeda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryoichi_Maeda.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Ryoichi_Maeda.jpg/500px-Ryoichi_Maeda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1277,
+    "original": false
+   },
+   "original": {
+    "w": 654,
+    "h": 1670,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Ryoichi_Maeda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-11-03 14:12",
+   "object": "Ryoichi Maeda",
+   "desc": "Ryoichi Maeda, cropped from DSC_7680",
+   "cats": [
+    "Júbilo Iwata vs Sanfrecce Hiroshima 3 November 2010 - J League Cup Final",
+    "Ryoichi Maeda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryoichi Maeda"
+    ]
+   ],
+   "photoKey": "ryoichimaeda",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryoichi Maeda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "654 x 1670: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ryoichi Maeda - 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryoichi_Maeda_-_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ryoichi_Maeda_-_3.jpg/500px-Ryoichi_Maeda_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1045,
+    "original": false
+   },
+   "original": {
+    "w": 701,
+    "h": 1465,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Ryoichi_Maeda_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-11-03 14:26",
+   "object": "Ryoichi Maeda - 3",
+   "desc": "DSC_7694",
+   "cats": [
+    "Júbilo Iwata vs Sanfrecce Hiroshima 3 November 2010 - J League Cup Final",
+    "Ryoichi Maeda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryoichi Maeda"
+    ]
+   ],
+   "photoKey": "ryoichimaeda3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryoichi Maeda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "701 x 1465: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Maeda Ryoichi FCT.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maeda_Ryoichi_FCT.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Maeda_Ryoichi_FCT.jpg/500px-Maeda_Ryoichi_FCT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 989,
+    "original": false
+   },
+   "original": {
+    "w": 569,
+    "h": 1126,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Maeda_Ryoichi_FCT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Whispered11",
+   "date": "2016-04-16 17:08:16",
+   "object": "Maeda Ryoichi FCT",
+   "desc": "Ryoichi Maeda after the Tamagawa Clasico - the match between FC Tokyo and Kawasaki Frontale - played at Ajinomoto Stadium 16th April 2016.",
+   "cats": [
+    "FC Tokyo vs Kawasaki Frontale, 16 April 2016",
+    "Ryoichi Maeda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryoichi Maeda"
+    ]
+   ],
+   "photoKey": "maedaryoichifct",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryoichi Maeda\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "569 x 1126: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T17:39:24.664Z"
+}

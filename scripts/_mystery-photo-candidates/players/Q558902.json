@@ -1,0 +1,162 @@
+{
+ "id": "Q558902",
+ "name": "Kensuke Nagai",
+ "era": "playing now",
+ "rank": 523,
+ "category": "Kensuke Nagai",
+ "categoriesOnRecord": [
+  "Kensuke Nagai"
+ ],
+ "p18": [
+  "Kensuke Nagai.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kensuke Nagai"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kensuke Nagai.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kensuke_Nagai.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Kensuke_Nagai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 492,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 492,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Kensuke_Nagai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Alexchen4836",
+   "date": "2010-11-09",
+   "object": "Kensuke Nagai",
+   "desc": "Kensuke Nagai played in the 2010 Asian Games.",
+   "cats": [
+    "Kensuke Nagai"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kensuke Nagai"
+    ]
+   ],
+   "photoKey": "kensukenagai",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "492 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kensuke Nagai 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kensuke_Nagai_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Kensuke_Nagai_2015.jpg/500px-Kensuke_Nagai_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 693,
+    "original": false
+   },
+   "original": {
+    "w": 560,
+    "h": 776,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Kensuke_Nagai_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.1 jp",
+   "author": "hiro",
+   "date": "2015-07-26",
+   "object": "Kensuke Nagai 2015",
+   "desc": "en:Kensuke Nagai from en:Nagoya Grampus",
+   "cats": [
+    "Kensuke Nagai"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kensuke Nagai"
+    ]
+   ],
+   "photoKey": "kensukenagai2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kensuke Nagai\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "560 x 776: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Kensuke Nagai 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kensuke_Nagai_2012.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Kensuke_Nagai_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 414,
+    "h": 1005,
+    "original": true
+   },
+   "original": {
+    "w": 414,
+    "h": 1005,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Kensuke_Nagai_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Steve Fair",
+   "date": "2012-08-07",
+   "object": "Kensuke Nagai 2012",
+   "desc": "en:Kensuke Nagai from en:Japan national under-23 football team",
+   "cats": [
+    "Kensuke Nagai"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kensuke Nagai"
+    ]
+   ],
+   "photoKey": "kensukenagai2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kensuke Nagai\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "414 x 1005: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:39:00.640Z"
+}

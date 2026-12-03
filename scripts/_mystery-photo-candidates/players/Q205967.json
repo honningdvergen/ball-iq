@@ -1,0 +1,40 @@
+{
+ "id": "Q205967",
+ "name": "Kazuya Yamamura",
+ "era": "playing now",
+ "rank": 602,
+ "category": "Kazuya Yamamura",
+ "categoriesOnRecord": [
+  "Kazuya Yamamura"
+ ],
+ "p18": [],
+ "removed": {
+  "his whole name is not in its name or description": 143
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kazuya Yamamura"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Kazuya Yamamura",
+    "Kazuya Yamamura in 2023"
+   ],
+   "files": 143,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 143,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:39:52.134Z"
+}

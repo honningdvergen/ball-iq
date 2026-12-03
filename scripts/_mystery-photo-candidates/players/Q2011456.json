@@ -1,0 +1,137 @@
+{
+ "id": "Q2011456",
+ "name": "Gaku Shibasaki",
+ "era": "playing now",
+ "rank": 370,
+ "category": "Gaku Shibasaki",
+ "categoriesOnRecord": [
+  "Gaku Shibasaki"
+ ],
+ "p18": [
+  "Gaku Shibasaki.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gaku Shibasaki"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Tomoaki Makino AFC Asian Cup 2019.jpg",
+   "another player's whole name",
+   "tomoaki makino"
+  ],
+  [
+   "Vietnam vs. Japan AFC Asian Cup 2019 3.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gaku Shibasaki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gaku_Shibasaki.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Gaku_Shibasaki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 420,
+    "h": 856,
+    "original": true
+   },
+   "original": {
+    "w": 420,
+    "h": 856,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Gaku_Shibasaki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-29 14:52:45",
+   "object": "Gaku Shibasaki",
+   "desc": "Япония проиграла Польше, но вышла в плей-офф",
+   "cats": [
+    "2018 FIFA World Cup Match 47, Japan v Poland",
+    "Gaku Shibasaki"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gaku Shibasaki"
+    ]
+   ],
+   "photoKey": "gakushibasaki",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "420 x 856: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Gaku Shibasaki 20180612.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gaku_Shibasaki_20180612.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Gaku_Shibasaki_20180612.jpg/500px-Gaku_Shibasaki_20180612.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Gaku_Shibasaki_20180612.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "El Loko",
+   "date": "2018-06",
+   "object": "Gaku Shibasaki 20180612",
+   "desc": "Gaku Shibasaki at Japan vs Paraguay (June 2018)",
+   "cats": [
+    "Gaku Shibasaki"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gaku Shibasaki"
+    ]
+   ],
+   "photoKey": "gakushibasaki20180612",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gaku Shibasaki\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T17:37:49.179Z"
+}

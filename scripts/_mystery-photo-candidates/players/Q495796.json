@@ -1,0 +1,58 @@
+{
+ "id": "Q495796",
+ "name": "Hiroaki Morishima",
+ "era": "everyone else",
+ "rank": 637,
+ "category": "Hiroaki Morishima",
+ "categoriesOnRecord": [
+  "Hiroaki Morishima"
+ ],
+ "p18": [
+  "Hiroaki Morishima 1 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hiroaki Morishima"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Yoshikazu Nonomura 1.jpg",
+   "another player's whole name",
+   "yoshikazu nonomura"
+  ],
+  [
+   "Yoshikazu Nonomura and Hiroaki Morishima 1.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Yoshikazu Nonomura and Hiroaki Morishima 2.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Yoshikazu Nonomura and Hiroaki Morishima signed ball.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:40:03.144Z"
+}

@@ -1,0 +1,173 @@
+{
+ "id": "Q348857",
+ "name": "Gary Neville",
+ "era": "everyone else",
+ "rank": 278,
+ "category": "Gary Neville",
+ "categoriesOnRecord": [
+  "Gary Neville"
+ ],
+ "p18": [
+  "Gary Neville 2014 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: a joining word": 5,
+  "description: another player's last name": 1,
+  "a scene, by its text": 2,
+  "his whole name is not in its name or description": 5,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gary Neville"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "1999 FA Cup Final Scholes goal celeb (cropped).jpg",
+   "another player's last name",
+   "scholes"
+  ],
+  [
+   "1999 FA Cup Final Scholes goal celeb.jpg",
+   "another player's last name",
+   "scholes"
+  ],
+  [
+   "Man U vs Spurs 2006 - Jermain Defoe and Michael Carrick.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Man U vs Spurs 2006, Jenas taking a corner kick.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Neville with keith.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Steven Gerrard and Gary Neville.png",
+   "a joining word",
+   "and"
+  ],
+  [
+   "University of Salford Fashion students design work presented in a catwalk show at Hotel Football, attended by Gary & Phil Neville, Ryan Giggs, Nicky Butt, Paul Scholes (Class of 92) during the Salford City FC 75th Anniversary Dinner.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Gary Neville 2012.jpg",
+   "description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gary Neville.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gary_Neville.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Gary_Neville.jpg/500px-Gary_Neville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 782,
+    "original": false
+   },
+   "original": {
+    "w": 1393,
+    "h": 2180,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Gary_Neville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Austin Osuide",
+   "date": "2006-12-09",
+   "object": "Gary Neville",
+   "desc": "Gary Neville playing for Manchester United F.C.",
+   "cats": [
+    "Gary Neville",
+    "Manchester United v Manchester City, 9 December 2006"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gary Neville"
+    ]
+   ],
+   "photoKey": "garyneville",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gary Neville\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1393 x 2180: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Gary Neville crop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gary_Neville_crop.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Gary_Neville_crop.jpg/500px-Gary_Neville_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 591,
+    "original": false
+   },
+   "original": {
+    "w": 629,
+    "h": 743,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Gary_Neville_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Austin Osuide",
+   "date": "2006-12-09",
+   "object": "Gary Neville crop",
+   "desc": "Gary Neville playing for Manchester United F.C.",
+   "cats": [
+    "Gary Neville",
+    "Manchester United v Manchester City, 9 December 2006"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gary Neville"
+    ]
+   ],
+   "photoKey": "garyneville",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gary Neville\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "629 x 743: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T17:37:12.643Z"
+}
