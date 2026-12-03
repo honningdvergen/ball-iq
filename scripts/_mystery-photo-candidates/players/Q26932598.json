@@ -2985,5 +2985,42 @@
   },
   "added": 0,
   "at": "2026-12-03T10:26:04.131Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"achraf hakimi\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 179,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "outside his category: his whole name not in its file name or title": 19,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:57:37.098Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 453,
+  "removed": {
+   "already in his lists": 418,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "shown for another player": 1,
+   "also in another person's category": 21,
+   "under 400 px, or very wide": 6,
+   "the same photograph twice": 1,
+   "description: another player's last name": 1,
+   "face: more than one face": 1,
+   "face: no face": 2,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 4,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:20:00.631Z",
+  "sharpFloor": 600
  }
 }

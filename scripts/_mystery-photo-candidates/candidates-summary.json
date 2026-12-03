@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T10:37:41.099Z",
+ "generated": "2026-12-03T11:04:28.063Z",
  "data": {
   "ref": "origin/main",
   "commit": "069a35ffd74e750503fa313c7711853cbeb0655e"
@@ -12,7 +12,7 @@
  "done": 265,
  "notDone": [],
  "candidates": {
-  "total": 2562,
+  "total": 2564,
   "min": 0,
   "median": 6,
   "max": 126
@@ -223,8 +223,8 @@
   }
  ],
  "requests": {
-  "lines": 5796,
-  "ok": 5732,
+  "lines": 6590,
+  "ok": 6526,
   "s429": 1,
   "s503": 0,
   "noAnswer": 0
@@ -852,7 +852,7 @@
  },
  "secondLook": {
   "note": "a separate list the Mac import does not read; for the owner to judge by eye",
-  "looked": 1,
+  "looked": 83,
   "withKept": 0,
   "kept": 0
  },
@@ -883,9 +883,9 @@
   ]
  },
  "wider": {
-  "searched": 186,
-  "withNew": 13,
-  "added": 52
+  "searched": 217,
+  "withNew": 15,
+  "added": 54
  },
  "players": [
   {
@@ -1483,9 +1483,9 @@
    "rank": 447,
    "category": "Rodrygo Goes",
    "listed": 20,
-   "candidates": 3,
+   "candidates": 4,
    "measuredOnMac": 3,
-   "cloudPass": 1,
+   "cloudPass": 2,
    "cloudClean": 1
   },
   {
@@ -1867,9 +1867,9 @@
    "rank": 723,
    "category": "Florian Wirtz",
    "listed": 57,
-   "candidates": 12,
+   "candidates": 13,
    "measuredOnMac": 12,
-   "cloudPass": 6,
+   "cloudPass": 7,
    "cloudClean": 1
   },
   {

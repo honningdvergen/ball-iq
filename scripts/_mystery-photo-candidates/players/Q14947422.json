@@ -907,5 +907,46 @@
   },
   "added": 0,
   "at": "2026-12-03T10:26:51.680Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hector bellerin\" filetype:bitmap filew:>499"
+  ],
+  "found": 53,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 18,
+   "a scene, by its name": 1,
+   "file name: another player's whole name": 2,
+   "file name: another player's last name": 1,
+   "a scene, by its text": 3,
+   "outside his category: his whole name not in its file name or title": 21,
+   "under 400 px, or very wide": 6
+  },
+  "added": 0,
+  "at": "2026-12-03T11:00:45.403Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 49,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his lists": 18,
+   "a scene, by its name": 1,
+   "its text names another player": 3,
+   "under 400 px, or very wide": 7,
+   "also in another person's category": 11,
+   "a scene, by its text": 3,
+   "face: low face confidence": 1,
+   "face: profile: not facing the camera": 1,
+   "face: no face": 3
+  },
+  "measured": 5,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:45:44.871Z",
+  "sharpFloor": 600
  }
 }

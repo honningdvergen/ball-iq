@@ -79,7 +79,7 @@ import { headCrop, HEAD_SHARE, HEAD_MID } from '../src/lib/photoCrop.js';
 import { SHIRT, YAW_MAX, SHARP_MIN } from './lib/mystery-photo-rules.mjs';
 
 const [OUT, PHASE, ...ARGS] = process.argv.slice(2);
-if (!OUT || !['plan', 'candidates', 'summary', 'faces', 'sheet', 'wider', 'photographers', 'second', 'secondsheet'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-candidates.mjs <outdir> plan | candidates [all|now|recent|older|ids…] [--check] [--fetch-thumbs] | summary | faces [ids…] | sheet | wider [ids…] [--check] | photographers [ids…] [--check] | second [ids…] [--check] | secondsheet'); process.exit(1); }
+if (!OUT || !['plan', 'candidates', 'summary', 'faces', 'sheet', 'wider', 'photographers', 'second', 'secondsheet', 'third'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-candidates.mjs <outdir> plan | candidates [all|now|recent|older|ids…] [--check] [--fetch-thumbs] | summary | faces [ids…] | sheet | wider [ids…] [--check] | photographers [ids…] [--check] | second [ids…] [--check] | secondsheet | third [ids…] [--check]'); process.exit(1); }
 const WORK = process.env.WORK || join(OUT, 'work');
 const DATA_REF = process.env.DATA_REF || null;
 const CHECK = ARGS.includes('--check');
@@ -175,7 +175,7 @@ function saveStats() {
 const S = { meta: {}, m: {} };
 // "faces": the cloud stand-in for the Mac's portrait tool, behind a small wrapper.
 let PORTRAIT = '/nonexistent/portrait-is-mac-only';
-if (['faces', 'second'].includes(PHASE) || (PHASE === 'sheet' && process.env.MP_PYTHON)) {
+if (['faces', 'second', 'third'].includes(PHASE) || (PHASE === 'sheet' && process.env.MP_PYTHON)) {
   const py = process.env.MP_PYTHON;
   if (!py || !existsSync(py)) { console.error('faces: set MP_PYTHON to a python with mediapipe 0.10.21 (e.g. uv venv -p 3.12; uv pip install mediapipe==0.10.21 opencv-python-headless)'); process.exit(1); }
   PORTRAIT = resolve(WORK, 'portrait-mp.sh');
@@ -833,6 +833,121 @@ if (PHASE === 'second') {
   writeSummary();
 }
 
+// ── phase: third ────────────────────────────────────────────────────────────
+// The owner's bar (3 Dec 2026): every player at the level of the Dembélé, Leão
+// and Ferran Torres frames (Bryan Berlin's 2026 match photos). TOP says what
+// that level is, on the cloud's measures. A third look, for players without such
+// a frame: files pass 3 set aside on a name check (man.doubts) that often
+// misfires on match photos: a word in the description that is also some
+// player's last name ("arena", "march", "trafford"), the file also being filed
+// under a teammate, or its text naming another player. Only files whose own
+// NAME carries his whole name are looked at, and only one clean face at the top
+// level is kept. Pass 3's rules are not changed: like the second look, this is
+// a separate list (man.thirdLook) that pass 3's import does not read, for the
+// owner to check by eye that it is him.
+const THIRD_VERSION = 1;
+const TOP = { yaw: 18, pitch: 10, sharp: 1000, faceOrigPx: 600, recentFrom: 2022 };
+const facePxOrig = (c) => (c.cloud?.measures?.facePx || 0) * (c.original?.w || 0) / (c.thumb?.w || THUMB_W);
+const isTop = (c, man) => {
+  const x = c.cloud?.measures;
+  if (!c.cloud?.ok || (c.cloud.flags || []).length || !x || x.faces !== 1) return false;
+  if (!(Math.abs(x.yaw) <= TOP.yaw && Math.abs(x.pitch ?? 0) <= TOP.pitch && x.sharp >= TOP.sharp && facePxOrig(c) >= TOP.faceOrigPx)) return false;
+  return !isNow(man) || (yearOf(c.date) || 0) >= TOP.recentFrom;
+};
+const topShort = (c, man) => {
+  const x = c.cloud.measures, out = [];
+  if (Math.abs(x.yaw) > TOP.yaw) out.push(`turned ${x.yaw}°`);
+  if (Math.abs(x.pitch ?? 0) > TOP.pitch) out.push(`tilted ${x.pitch}°`);
+  if (x.sharp < TOP.sharp) out.push(`sharpness ${x.sharp}`);
+  if (facePxOrig(c) < TOP.faceOrigPx) out.push(`face ${Math.round(facePxOrig(c))} px in the original`);
+  if (x.faces !== 1) out.push('more than one face');
+  if (isNow(man) && !((yearOf(c.date) || 0) >= TOP.recentFrom)) out.push(`from ${yearOf(c.date) || 'no date'}`);
+  return out.length ? `short of the top level: ${out.join(', ')}` : 'short of the top level';
+};
+const hasTop = (man) => [...man.candidates, ...(man.secondLook?.list || []), ...(man.thirdLook?.list || [])].some((c) => isTop(c, man));
+const THIRD_REASONS = [/^description: another player's last name$/, /^also in another person's category$/, /^its text names another player$/];
+const needsThird = (id) => { if (!isDone(id)) return false; const d = read(manifestPath(id)); return !d.thirdLook && d.faces && !hasTop(d) && (d.doubts || []).some(([, r]) => THIRD_REASONS.some((x) => x.test(r))); };
+async function thirdOf(id) {
+  const man = read(manifestPath(id)); const player = byId.get(id); const category = man.category;
+  const names = wholeNames(player, category);
+  const cache = existsSync(cachePath(id)) ? read(cachePath(id)) : {};
+  current = { id, cache };
+  S.meta = cache.meta || {}; cache.meta = S.meta;
+  const out = { version: THIRD_VERSION, rule: 'set aside by a name check; his whole name in the file name; one clean face at the top level', top: TOP, looked: 0, removed: {}, measured: 0, kept: 0, list: [] };
+  const bump = (k, n = 1) => { if (n) out.removed[k] = (out.removed[k] || 0) + n; };
+  const seen = new Set(man.candidates.map((c) => c.file)); const keys = new Set(man.candidates.map((c) => photoKey(c.file)));
+  const no = rejectedFiles(id), theirs = othersFiles(id);
+  const why = new Map();
+  for (const [f, r, d] of man.doubts || []) {
+    if (!THIRD_REASONS.some((x) => x.test(r))) continue;
+    out.looked++;
+    if (seen.has(f) || keys.has(photoKey(f))) bump('already in his lists');
+    else if (!namesWhole(f.replace(/\.[a-z]+$/i, '').replace(/[_()-]/g, ' '), names)) bump('his whole name is not in its file name');
+    else if (sameAsAny(f, no)) bump('the owner rejected this photograph (an earlier pick of his, not approved)');
+    else if (sameAsAny(f, theirs)) bump('shown for another player');
+    else why.set(f, `${r}${d ? ` (${d})` : ''}`);
+  }
+  const files = [...why.keys()];
+  for (let i = 0; i < files.length; i += 8) await metaFor(files.slice(i, i + 8));
+  saveCache();
+  if (files.some((f) => !(title(f) in S.meta))) { console.log(`  ! ${id}: some file records could not be read, left for the next run`); current = null; return; }
+  const years = careerYears(player, careers);
+  const metas = [];
+  for (const f of files) {
+    const m = S.meta[title(f)];
+    if (!m) { bump('no record on Commons'); continue; }
+    const y = yearOf(m.date);
+    if (y && years && (y < years.from - 1 || y > years.to + 1)) { bump('dated outside his playing years ±1'); continue; }
+    if (isNow(man) && !(y >= TOP.recentFrom)) { bump(`playing now, and not dated ${TOP.recentFrom} or later`); continue; }
+    if (metas.some((x2) => photoKey(x2.file) === photoKey(m.file))) { bump('the same photograph twice'); continue; }
+    metas.push({ ...m, paths: [['set aside by a name check']], direct: false, isP18: false, how: 'third look' });
+  }
+  const list = measureOrder(metas, player).map((m, i) => candidate(m, i, player, names)).filter(isStandardThumb);
+  bump('no standard-width thumbnail', metas.length - list.length);
+  S.m = cache.m || {}; cache.m = S.m;
+  for (const c of list) S.meta[c.file] = metaOf(c);
+  const todo = list.filter((c) => !(c.file in S.m)).map((c) => c.file);
+  for (let i = 0; i < todo.length; i += 10) { await pass.measureBatch(todo.slice(i, i + 10)); saveCache(); }
+  for (const c of list) {
+    const f = S.m[c.file];
+    if (!f) { bump('thumbnail not fetched'); continue; }
+    const v = pass.judge(c.file, player, 'category');
+    const flags = v.ok ? Object.entries(v.flags).filter(([, b]) => b).map(([k]) => k) : [];
+    if (v.ok && (f.pitch ?? 0) > 15) flags.push('lookingDown');
+    out.measured++;
+    if (!v.ok) { bump(`face: ${v.strike}`); continue; }
+    if (f.faces !== 1) { bump('more than one face in the picture'); continue; }
+    if (flags.length) { bump(`face: ${flags.join(', ')}`); continue; }
+    c.cloud = { ok: true, clean: true, flags: [], measures: { ...v.measures, pitch: f.pitch != null ? Math.round(f.pitch) : null, faces: f.faces, facePx: f.facePx ?? null },
+      face: v.face, crop: { x: v.crop.x, y: v.crop.y, s: v.crop.s, side: v.crop.side, serves: v.crop.serves }, score: Math.round(cloudScore(f, v, player)) };
+    if (!isTop(c, man)) { bump('below the top level (turn, tilt, sharpness or face size)'); continue; }
+    c.passed[0] = `set aside by pass 3's name check: ${why.get(c.file)}; his whole name IS in its file name (a third look, for the owner's eye: check it is him)`;
+    c.setAside = why.get(c.file);
+    out.list.push(c);
+  }
+  out.list.sort((a, b) => b.cloud.score - a.cloud.score);
+  out.list.forEach((c, i) => { c.cloud.rank = i + 1; });
+  out.kept = out.list.length; out.at = new Date().toISOString();
+  man.thirdLook = out;
+  write(manifestPath(id), man, 1);
+  rmSync(cachePath(id), { force: true });
+  current = null;
+  console.log(`${stamp()} ${man.era}, ${String(man.rank).padStart(4)} ${id} ${man.name}: ${out.looked} set aside, ${files.length} with his whole name in the file name, ${out.measured} measured, ${out.kept} at the top level · ${net.stats.s429} 429s so far`);
+}
+if (PHASE === 'third') {
+  const ids = ARGS.filter((a) => !a.startsWith('--'));
+  const all = (ids.length ? targets.filter((i) => ids.includes(i)) : targets).filter(isDone).map((i) => read(manifestPath(i)));
+  console.log(`${stamp()} at the top level now: ${all.filter(hasTop).length} of ${all.length} players`);
+  const list = (ids.length ? targets.filter((i) => ids.includes(i)) : targets).filter(needsThird);
+  if (CHECK) { console.log(`${list.length} players for a third look: ${list.map((i) => byId.get(i).name).join(', ')}; nothing was sent`); process.exit(0); }
+  console.log(`${stamp()} ${list.length} players for a third look; one request at a time`);
+  for (const id of list) await thirdOf(id);
+  saveStats();
+  writeSummary();
+  const after = targets.filter(isDone).map((i) => read(manifestPath(i)));
+  console.log(`${stamp()} at the top level after the third look: ${after.filter(hasTop).length} of ${after.length} players`);
+}
+
 // ── phase: secondsheet ──────────────────────────────────────────────────────
 if (PHASE === 'secondsheet') {
   const { default: sharp } = await import('sharp');
@@ -913,22 +1028,27 @@ if (PHASE === 'sheet') {
   const picks = [], none = [];
   for (const id of targets.filter(facesDone)) {
     const man = read(manifestPath(id));
-    const ranked = man.candidates.filter((c) => c.cloud?.ok).sort((a, b) => a.cloud.rank - b.cloud.rank);
-    const g = ranked.filter((c) => isGood(c, man)).sort((a, b) => (yearOf(b.date) || 0) * (isNow(man) ? 1 : 0) - (yearOf(a.date) || 0) * (isNow(man) ? 1 : 0) || b.cloud.score - a.cloud.score)[0];
-    const pick = g || ranked[0];
-    if (pick && existsSync(thumbPath(id, pick))) picks.push({ id, man, c: pick, good: !!g }); else none.push(man);
+    // His own list, then the second and third looks (separate lists the Mac
+    // import does not read): the best frame of all three, marked where it came from.
+    const from = (list, how) => (list || []).filter((c) => c.cloud?.ok && existsSync(thumbPath(id, c))).map((c) => ({ c, how }));
+    const pool = [...from(man.candidates, ''), ...from(man.secondLook?.list, 'second look'), ...from(man.thirdLook?.list, 'third look: a name check set this aside; check it is him')];
+    const best = (a, b) => (isNow(man) ? (yearOf(b.c.date) || 0) - (yearOf(a.c.date) || 0) : 0) || b.c.cloud.score - a.c.cloud.score;
+    const t = pool.filter((x) => isTop(x.c, man)).sort((a, b) => facePxOrig(b.c) * b.c.cloud.measures.sharp - facePxOrig(a.c) * a.c.cloud.measures.sharp)[0];
+    const g = t || pool.filter((x) => isGood(x.c, man)).sort(best)[0];
+    const pick = g || pool.filter((x) => !x.how).sort((a, b) => a.c.cloud.rank - b.c.cloud.rank)[0];
+    if (pick) picks.push({ id, man, c: pick.c, how: pick.how, top: !!t, good: !!g }); else none.push(man);
   }
   measureHeads(picks.map((x) => thumbPath(x.id, x.c)));
-  const good = [], short = [];
+  const tops = [], good = [], short = [];
   for (const x of picks) {
     const cut = await crop(x.id, x.c, 320);
     if (!cut) { none.push(x.man); continue; }
-    if (x.good) good.push({ ...x, ...cut }); else short.push({ ...x, ...cut, why: shortOf(x.c, x.man) || 'no thumbnail' });
+    if (x.top) tops.push({ ...x, ...cut }); else if (x.good) good.push({ ...x, ...cut, why: topShort(x.c, x.man) }); else short.push({ ...x, ...cut, why: shortOf(x.c, x.man) || 'no thumbnail' });
   }
   const order = (x, y) => ERAS.indexOf(x.man.era) - ERAS.indexOf(y.man.era) || x.man.rank - y.man.rank;
-  good.sort(order); short.sort(order);
+  tops.sort(order); good.sort(order); short.sort(order);
   const m = (c) => c.cloud.measures;
-  const card = (x, warn) => `<div class="c"><a href="${esc(x.c.page)}" target="_blank" rel="noopener"><img alt="${esc(x.man.name)}" src="${x.src}"></a><b>${esc(x.man.name)}${isNow(x.man) ? '<span class="tag">now</span>' : ''}</b><span>${yearOf(x.c.date) || 'undated'} · circle ${x.px} px${x.whole ? '' : ' (face crop)'} · turn ${m(x.c).yaw}° · tilt ${m(x.c).pitch}° · sharp ${m(x.c).sharp}${warn ? `<br><i class="f">${esc(warn)}</i>` : ''}</span></div>`;
+  const card = (x, warn) => `<div class="c${x.how ? ' look' : ''}"><a href="${esc(x.c.page)}" target="_blank" rel="noopener"><img alt="${esc(x.man.name)}" src="${x.src}"></a><b>${esc(x.man.name)}${isNow(x.man) ? '<span class="tag">now</span>' : ''}</b><span>${yearOf(x.c.date) || 'undated'} · circle ${x.px} px${x.whole ? '' : ' (face crop)'} · turn ${m(x.c).yaw}° · tilt ${m(x.c).pitch}° · sharp ${m(x.c).sharp} · face ${Math.round(facePxOrig(x.c))} px in the original${x.how ? `<br><i class="f">${esc(x.how)}</i>` : ''}${warn ? `<br><i class="f">${esc(warn)}</i>` : ''}</span></div>`;
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mystery photo cloud picks</title>
 <style>:root{--bg:#e7e4df;--ink:#121110;--panel:#fff;--mute:#5b5650;--line:#d3cec7;--brick:#c8371e}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171513;--ink:#eeeae4;--panel:#221f1c;--mute:#a9a39b;--line:#3a3531}}
@@ -936,15 +1056,16 @@ if (PHASE === 'sheet') {
 *{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif;padding:24px max(4vw,16px)}
 h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:22px;margin:28px 0 6px}p{max-width:75ch;color:var(--mute);margin:0 0 16px}
 .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.c{background:var(--panel);border:1px solid var(--line);padding:8px}.c img{width:100%;aspect-ratio:1;border-radius:50%;display:block}
-.c b{display:block;font-size:14px;margin-top:6px}.c span{font-size:12px;color:var(--mute)}.f{color:var(--brick)}a{color:inherit}
+.c.look{border-color:var(--brick)}.c b{display:block;font-size:14px;margin-top:6px}.c span{font-size:12px;color:var(--mute)}.f{color:var(--brick)}a{color:inherit}
 .tag{display:inline-block;font-size:10px;padding:0 5px;border:1px solid var(--brick);color:var(--brick);border-radius:8px;margin-left:5px;vertical-align:middle;font-weight:400}</style></head><body>
 <h1>The cloud's best frame per player</h1>
 <p>Good means: one clean, frontal face on the cloud's measures, sharpness at least ${SHARP_GOOD}, and for a player playing now, sharpness at least ${SHARP_GOOD_NOW} and a photo from ${RECENT_FROM} or later. Each circle is cut as the app will cut it (the whole head ${Math.round(100 * HEAD_SHARE)}% of the circle, its middle ${Math.round(100 * HEAD_MID)}% of the way down), from a copy big enough to show it sharp; "circle N px" is how many pixels of the photo it holds. Measured with MediaPipe, not Apple Vision: the Mac measures again, and Alex reviews every one. Nothing here is approved. Tap a face for its Commons page.</p>
-<h2>Good (${good.length})</h2><div class="g">${good.map((x) => card(x)).join('')}</div>
+<h2>Top level (${tops.length})</h2><p>At the level of the Dembélé, Leão and Ferran Torres frames: one clean face, turned at most ${TOP.yaw}° and tilted at most ${TOP.pitch}°, sharpness at least ${TOP.sharp}, the face at least ${TOP.faceOrigPx} px wide in the original photo, and for a player playing now a photo from ${TOP.recentFrom} or later. A red border means it comes from a second or third look, which the Mac import does not read.</p><div class="g">${tops.map((x) => card(x)).join('')}</div>
+<h2>Good, but below the top level (${good.length})</h2><p>These pass the earlier bar; the red line says where each falls short of the top level.</p><div class="g">${good.map((x) => card(x, x.why)).join('')}</div>
 <h2>Best we have, but not good enough (${short.length})</h2><p>Each player's best frame, and why it falls short. These need a better photo.</p><div class="g">${short.map((x) => card(x, x.why)).join('')}</div>
 <h2>No frame passes at all (${none.length})</h2><p>${none.map((x) => esc(x.name)).join(' · ')}</p></body></html>`;
   writeFileSync(`${WORK}/cloud-picks.html`, html);
-  console.log(`${WORK}/cloud-picks.html: ${good.length} good, ${short.length} short of the bar, ${none.length} with nothing`);
+  console.log(`${WORK}/cloud-picks.html: ${tops.length} at the top level, ${good.length} good, ${short.length} short of the bar, ${none.length} with nothing`);
 }
 
 // ── phase: summary ──────────────────────────────────────────────────────────

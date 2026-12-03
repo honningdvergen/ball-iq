@@ -999,5 +999,27 @@
   },
   "added": 0,
   "at": "2026-12-03T10:27:52.131Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 65,
+  "removed": {
+   "already in his lists": 45,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "not a picture": 1,
+   "a scene, by its name": 2,
+   "also in another person's category": 11,
+   "dated outside his playing years ±1": 1,
+   "its text names another player": 1,
+   "under 400 px, or very wide": 1,
+   "no standard-width thumbnail": 1,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:52:57.051Z",
+  "sharpFloor": 300
  }
 }

@@ -792,5 +792,21 @@
   },
   "added": 0,
   "at": "2026-12-03T10:29:19.730Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 37,
+  "removed": {
+   "already in his lists": 26,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "also in another person's category": 7,
+   "under 400 px, or very wide": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:51:56.044Z",
+  "sharpFloor": 300
  }
 }

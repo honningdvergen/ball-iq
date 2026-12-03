@@ -1289,5 +1289,123 @@
   },
   "added": 0,
   "at": "2026-12-03T10:26:06.387Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jordan pickford\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 43,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "file name: a joining word": 98,
+   "outside his category: his whole name not in its file name or title": 57
+  },
+  "added": 0,
+  "at": "2026-12-03T10:59:13.406Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 111,
+  "removed": {
+   "already in his lists": 46,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 50,
+   "its text names another player": 6,
+   "face: no face": 2,
+   "face: more than one face": 1,
+   "face: profile: not facing the camera": 1,
+   "face: soft or blurred face": 2
+  },
+  "measured": 7,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Team England England v Ghana at 2026 Fifa World Cup by YantsImages 03 (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Team_England_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Team_England_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03_%28cropped%29.jpg/500px-Team_England_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 970,
+     "original": false
+    },
+    "original": {
+     "w": 621,
+     "h": 1205,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Team_England_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "YantsImages",
+    "date": "2026-06-24 15:57:14",
+    "object": "Team England England v Ghana at 2026 Fifa World Cup by YantsImages 03 (cropped)",
+    "desc": "FOXBOROUGH, UNITED STATES - June 23: Squad of England ahead of the FIFA World Cup 2026 Group L match between England and Ghana on June 23, 2026 Boston Stadium , Foxborough, Massachusetts",
+    "cats": [
+     "2026 FIFA World Cup Match 45, England v Ghana",
+     "Jordan Pickford",
+     "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Jordan Pickford"
+     ]
+    ],
+    "photoKey": "teamenglandenglandvghanaat2026fifaworldcupbyyantsimages03",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Jordan Pickford\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2026, after he was 15",
+     "621 x 1205: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -15,
+      "roll": -2,
+      "eyes": 2,
+      "noseOffset": 0.149,
+      "sharp": 1121,
+      "quality": null,
+      "lum": 88,
+      "faceShare": 0.461,
+      "pitch": 2,
+      "faces": 1,
+      "facePx": 230
+     },
+     "face": {
+      "x": 0.27929532527923584,
+      "y": 0.14611509442329407,
+      "w": 0.46080589294433594,
+      "h": 0.23755642771720886,
+      "conf": 0.8733998537063599
+     },
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "s": 1,
+      "side": 621,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 62,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-03T11:23:26.707Z",
+  "sharpFloor": 600
  }
 }

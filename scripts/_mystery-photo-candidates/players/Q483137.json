@@ -1604,5 +1604,30 @@
   },
   "added": 0,
   "at": "2026-12-03T10:27:55.850Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 130,
+  "removed": {
+   "not a picture": 1,
+   "already in his lists": 54,
+   "a scene, by its name": 2,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "art, by its text or categories": 1,
+   "also in another person's category": 27,
+   "under 400 px, or very wide": 30,
+   "the same photograph twice": 1,
+   "face: no face": 3,
+   "face: profile: not facing the camera": 5,
+   "face: more than one face": 2,
+   "face: low face confidence": 1,
+   "face: soft or blurred face": 2
+  },
+  "measured": 13,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:47:34.335Z",
+  "sharpFloor": 300
  }
 }

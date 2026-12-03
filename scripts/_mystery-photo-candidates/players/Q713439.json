@@ -1714,5 +1714,203 @@
   },
   "added": 0,
   "at": "2026-12-03T10:26:45.194Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 131,
+  "removed": {
+   "already in his lists": 56,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "under 400 px, or very wide": 11,
+   "also in another person's category": 7,
+   "no standard-width thumbnail": 7,
+   "face: profile: not facing the camera": 19,
+   "face: crop: tight": 1,
+   "not sharp enough (under 600)": 1,
+   "face: offCentre": 1,
+   "face: no face": 6,
+   "face: more than one face": 5,
+   "face: crop: no room above the hair": 1,
+   "face: wide": 2,
+   "face: dark, offCentre": 2,
+   "face: dark, lookingDown": 1,
+   "face: low face confidence": 2,
+   "face: lookingDown": 1,
+   "face: dark, wide": 1,
+   "face: wide, lookingDown": 1,
+   "face: smallFace, offCentre": 1,
+   "face: soft or blurred face": 1
+  },
+  "measured": 48,
+  "kept": 2,
+  "list": [
+   {
+    "order": 55,
+    "file": "Artem Dzuba.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Artem_Dzuba.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Artem_Dzuba.jpg/500px-Artem_Dzuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 392,
+     "original": false
+    },
+    "original": {
+     "w": 545,
+     "h": 427,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Artem_Dzuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 3.0",
+    "author": "Новикова Юлия",
+    "date": "2010",
+    "object": "Artem Dzuba",
+    "desc": "Artem Dzuba",
+    "cats": [
+     "Artem Dzyuba in 2010"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Artem Dzyuba",
+      "Artem Dzyuba by year",
+      "Artem Dzyuba in 2010"
+     ]
+    ],
+    "photoKey": "artemdzuba",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Artem Dzyuba in 2010\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2010, after he was 15",
+     "545 x 427: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 3,
+      "roll": -7,
+      "eyes": 2,
+      "noseOffset": 0.023,
+      "sharp": 675,
+      "quality": null,
+      "lum": 102,
+      "faceShare": 0.494,
+      "pitch": 8,
+      "faces": 1,
+      "facePx": 194
+     },
+     "face": {
+      "x": 0.28552308678627014,
+      "y": 0.2146633267402649,
+      "w": 0.3872755467891693,
+      "h": 0.493993878364563,
+      "conf": 0.8427506685256958
+     },
+     "crop": {
+      "x": 0.0778,
+      "y": 0,
+      "s": 0.7835,
+      "side": 427,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 61,
+     "rank": 1
+    }
+   },
+   {
+    "order": 50,
+    "file": "SupercupZenLocomotiv (2).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SupercupZenLocomotiv_(2).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/SupercupZenLocomotiv_%282%29.jpg/500px-SupercupZenLocomotiv_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 521,
+     "original": false
+    },
+    "original": {
+     "w": 737,
+     "h": 768,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/SupercupZenLocomotiv_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 3.0",
+    "author": "Вячеслав Евдокимов",
+    "date": "2015-07-12 19:08:51",
+    "object": "SupercupZenLocomotiv (2)",
+    "desc": "Artem Dzuba",
+    "cats": [
+     "Artem Dzyuba in 2015"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Artem Dzyuba",
+      "Artem Dzyuba by year",
+      "Artem Dzyuba in 2015"
+     ]
+    ],
+    "photoKey": "supercupzenlocomotiv2",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Artem Dzyuba in 2015\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2015, after he was 15",
+     "737 x 768: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -15,
+      "roll": -5,
+      "eyes": 2,
+      "noseOffset": 0.105,
+      "sharp": 1366,
+      "quality": null,
+      "lum": 95,
+      "faceShare": 0.42,
+      "pitch": 10,
+      "faces": 1,
+      "facePx": 108
+     },
+     "face": {
+      "x": 0.3513185977935791,
+      "y": 0.15089374780654907,
+      "w": 0.21596646308898926,
+      "h": 0.20721763372421265,
+      "conf": 0.9040873646736145
+     },
+     "crop": {
+      "x": 0.2299,
+      "y": 0,
+      "s": 0.5142,
+      "side": 379,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 55,
+     "rank": 2
+    }
+   }
+  ],
+  "at": "2026-12-03T11:43:00.879Z",
+  "sharpFloor": 600
  }
 }

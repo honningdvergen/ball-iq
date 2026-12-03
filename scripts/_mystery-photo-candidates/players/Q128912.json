@@ -503,5 +503,26 @@
   },
   "added": 0,
   "at": "2026-12-03T10:26:33.767Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 81,
+  "removed": {
+   "already in his lists": 23,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "under 400 px, or very wide": 5,
+   "its text names another player": 5,
+   "description: another player's last name": 6,
+   "also in another person's category": 38,
+   "face: profile: not facing the camera": 1,
+   "face: more than one face": 1,
+   "face: soft or blurred face": 1
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:39:56.781Z",
+  "sharpFloor": 600
  }
 }

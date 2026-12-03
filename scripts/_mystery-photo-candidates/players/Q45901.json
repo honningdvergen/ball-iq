@@ -1412,5 +1412,28 @@
   },
   "added": 0,
   "at": "2026-12-03T10:29:31.313Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 99,
+  "removed": {
+   "not a picture": 2,
+   "already in his lists": 74,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "licence or author": 2,
+   "under 400 px, or very wide": 4,
+   "also in another person's category": 4,
+   "a scene, by its text": 2,
+   "dated outside his playing years ±1": 5,
+   "art, by its text or categories": 1,
+   "face: profile: not facing the camera": 1,
+   "face: no face": 2
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:53:02.157Z",
+  "sharpFloor": 300
  }
 }

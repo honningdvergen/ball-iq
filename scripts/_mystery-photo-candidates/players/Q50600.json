@@ -782,5 +782,27 @@
   },
   "added": 0,
   "at": "2026-12-03T10:27:51.870Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 65,
+  "removed": {
+   "already in his lists": 42,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "under 400 px, or very wide": 9,
+   "licence or author": 1,
+   "also in another person's category": 5,
+   "its text names another player": 2,
+   "a scene, by its text": 1,
+   "face: cannot reach 3x at the list size": 1,
+   "face: profile: not facing the camera": 2,
+   "face: a painted figure, not a photograph of a person (read on the before/after sheet)": 1
+  },
+  "measured": 4,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:52:44.827Z",
+  "sharpFloor": 300
  }
 }

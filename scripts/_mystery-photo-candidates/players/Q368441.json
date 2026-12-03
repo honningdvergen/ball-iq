@@ -1930,5 +1930,46 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-03T10:25:33.922Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"james rodriguez\" filetype:bitmap filew:>499"
+  ],
+  "found": 109,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 47,
+   "art, by its name": 14,
+   "file name: a joining word": 9,
+   "not a picture": 1,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 20,
+   "art, by its text or categories": 11,
+   "under 400 px, or very wide": 2,
+   "a scene, by its text": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T10:56:25.166Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 62,
+  "removed": {
+   "not a picture": 1,
+   "already in his lists": 48,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "under 400 px, or very wide": 4,
+   "a scene, by its text": 1,
+   "also in another person's category": 4,
+   "description: another player's last name": 2,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:15:06.571Z",
+  "sharpFloor": 600
  }
 }

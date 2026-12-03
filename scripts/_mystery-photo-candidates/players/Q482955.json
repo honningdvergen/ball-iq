@@ -595,5 +595,26 @@
   },
   "added": 0,
   "at": "2026-12-03T10:27:48.149Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 30,
+  "removed": {
+   "already in his lists": 14,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 5,
+   "not a picture": 2,
+   "its text names another player": 2,
+   "under 400 px, or very wide": 2,
+   "art, by its text or categories": 1,
+   "dated outside his playing years ±1": 2,
+   "face: profile: not facing the camera": 1,
+   "face: crop: no room above the hair": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:51:42.799Z",
+  "sharpFloor": 300
  }
 }
