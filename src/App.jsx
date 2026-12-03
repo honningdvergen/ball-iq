@@ -2954,7 +2954,7 @@ const OfflineBanner = React.memo(function OfflineBannerImpl({ tabBar = false }) 
   const [online, setOnline] = useState(() => {
     try { return navigator.onLine !== false; } catch { return true; }
   });
-  // Briefly show "Back online ✓" for ~2s after reconnect so the user gets a
+  // Briefly show "Back online" for ~2s after reconnect so the user gets a
   // confirmation that things are working again, then fully hide.
   const [showBackOnline, setShowBackOnline] = useState(false);
   const backOnlineTimerRef = useRef(null);
