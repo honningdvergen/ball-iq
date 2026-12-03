@@ -22,7 +22,9 @@
 //   BIQ_DIST       folder to serve (default: dist)
 //   BIQ_OUT        output folder (default: docs/impeccable-groundwork/out/batch-N)
 //   BIQ_ONLY       comma list of screen names to run (default: all)
-//   BIQ_WIDTHS     comma list of widths, from 393,320 (default: both)
+//   BIQ_STATES     comma list of state names to run (default: all)
+//   BIQ_WIDTHS     comma list of widths, from 393,320,1024,1280 (default: 393,320,
+//                  or the state's own `widths`)
 //   BIQ_BROWSER    webkit (default) or chromium
 //   BIQ_HEADED     1 to watch it run
 
@@ -36,7 +38,11 @@ const require = createRequire(path.resolve('package.json'));
 export const SIZES = {
   393: { width: 393, height: 852 },
   320: { width: 320, height: 568 },
+  // Wide windows (batch 8): a laptop browser, no touch, not a phone.
+  1024: { width: 1024, height: 768 },
+  1280: { width: 1280, height: 800 },
 };
+const isWide = (w) => w >= 1000;
 
 // ── 1. Static server ────────────────────────────────────────────────────────
 const MIME = {
@@ -268,6 +274,8 @@ export async function measure(page, selectors = {}) {
 
 // ── Runner ─────────────────────────────────────────────────────────────────
 // A state is { screen, state, daysBack?, seeds?, supabase?, lang?, textScale?,
+//              widths? (its own sizes), isMobile? (false: WebKit without its
+//              phone mode, which hides Notification and PushManager),
 //              offline?, run: async (page, ctx) => {}, selectors?: {} }.
 // run() drives the page to the state; it may throw SKIP('why') to record a
 // state that cannot be reached and carry on.
@@ -278,6 +286,7 @@ export async function runBatch({ batch, states, outDir }) {
   const pw = require('playwright');
   const browserName = process.env.BIQ_BROWSER || 'webkit';
   const only = (process.env.BIQ_ONLY || '').split(',').filter(Boolean);
+  const onlyStates = (process.env.BIQ_STATES || '').split(',').filter(Boolean);
   const widths = (process.env.BIQ_WIDTHS || '393,320').split(',').map(Number);
   const out = path.resolve(process.env.BIQ_OUT || outDir || `docs/impeccable-groundwork/out/batch-${batch}`);
   fs.mkdirSync(out, { recursive: true });
@@ -287,12 +296,16 @@ export async function runBatch({ batch, states, outDir }) {
   try {
     for (const st of states) {
       if (only.length && !only.includes(st.screen)) continue;
-      for (const w of widths) {
+      if (onlyStates.length && !onlyStates.includes(st.state)) continue;
+      // A state may name its own widths (the wide-window states do); the
+      // BIQ_WIDTHS knob still narrows them when it is set.
+      const ws = st.widths ? st.widths.filter((x) => !process.env.BIQ_WIDTHS || widths.includes(x)) : widths;
+      for (const w of ws) {
         const name = `${st.screen}-${st.state}-${w}`;
         const t0 = Date.now();
         const context = await browser.newContext({
-          viewport: SIZES[w], deviceScaleFactor: 2, isMobile: browserName !== 'firefox',
-          hasTouch: true, locale: st.lang === 'es' ? 'es-ES' : 'en-GB', timezoneId: 'Europe/Oslo',
+          viewport: SIZES[w], deviceScaleFactor: isWide(w) ? 1 : 2, isMobile: st.isMobile ?? (browserName !== 'firefox' && !isWide(w)),
+          hasTouch: !isWide(w), locale: st.lang === 'es' ? 'es-ES' : 'en-GB', timezoneId: 'Europe/Oslo',
           serviceWorkers: 'block', reducedMotion: st.reducedMotion ? 'reduce' : 'no-preference',
         });
         const netLog = await routeNetwork(context, server.origin, st.supabase || {});
