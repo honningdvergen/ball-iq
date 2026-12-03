@@ -19,4 +19,22 @@ describe('errors that used to be silent or a dead end', () => {
     expect(s).toMatch(/const tm = setTimeout\(\(\) => setSlow\(true\), 8000\);/);
     expect(s).toMatch(/\{slow && \([\s\S]{0,200}\{t\("ld\.slow"\)\}[\s\S]{0,200}onClick=\{retry\}/);
   });
+  // 3 Dec 2026, bug note 4: the splash spun for ever when the game's chunk never came.
+  it('the splash offers Reload after 8 s', () => {
+    const m = read('main.jsx');
+    expect(m).toContain('const SPLASH_SLOW_MS = 8000');
+    expect(m).toMatch(/setTimeout\(\(\) => setSlow\(true\), SPLASH_SLOW_MS\)/);
+    expect(m).toContain('{slow && <SplashSlow />}');
+    expect(read('components/ErrorBoundary.jsx')).toMatch(/export const SplashSlow = [\s\S]{0,700}window\.location\.reload\(\)[\s\S]{0,120}\{copy\.reload\}/);
+  });
+  // 3 Dec 2026, bug note 5: offline, a sign-in tap drew a failure card below the fold.
+  it('offline, sign-in does not open before its chunk has loaded, and the offline pill says why', () => {
+    const s = read('App.jsx');
+    expect(s).toContain("const loadLogin = () => import('./Login.jsx').then((m) => { loginChunkReady = true; return m; });");
+    expect(s).toContain('const offlineNoLogin = authPromptOpen && !loginChunkReady && typeof document !== "undefined" && document.documentElement.classList.contains("biq-offline");');
+    expect(s).toContain('{authPromptOpen && !offlineNoLogin && (');
+    expect(s).toContain('window.dispatchEvent(new CustomEvent("biq:offline-note", { detail: "signin" }))');
+    expect(s).toContain('note === "signin" ? tl("ap.offlineSignIn")');
+    expect(s).toContain('root.classList.toggle("biq-offline", !online);');
+  });
 });

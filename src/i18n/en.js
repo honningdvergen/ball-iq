@@ -2599,4 +2599,6 @@ export default registerEnglish({
   // The splash's way out when the game never arrives (3 Dec 2026, bug note 4). Printed from
   // ErrorBoundary.jsx's SLOW_COPY, which the step 7 test holds to this key.
   'ld.reload': 'Reload',
+  // The offline pill for a moment, when a sign-in tap cannot open offline (3 Dec 2026, bug note 5).
+  'ap.offlineSignIn': 'You’re offline. Signing in needs a connection.',
 });

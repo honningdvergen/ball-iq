@@ -1271,4 +1271,6 @@ export const STEP7_EN = {
   'top10.failB': 'Check your connection and try again.',
   // The splash's way out (3 Dec 2026, bug note 4).
   'ld.reload': 'Reload',
+  // The offline pill when sign-in cannot open (3 Dec 2026, bug note 5).
+  'ap.offlineSignIn': 'You’re offline. Signing in needs a connection.',
 };

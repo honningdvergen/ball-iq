@@ -125,7 +125,11 @@ const withSuspense = (Comp, label = "Loading") => function LazyScreen(props) {
 // a screen most sessions never open. Genuinely conditional, so unlike the tab
 // panes below this chunk is not merely deferred: it is never fetched at all
 // unless someone taps a sign-in affordance.
-const Login = withSuspense(React.lazy(() => import('./Login.jsx')), "Loading sign-in");
+// loginChunkReady: set once the sign-in chunk is on the device. Offline before
+// that, AppGate does not open the screen at all (bug note 5, below).
+let loginChunkReady = false;
+const loadLogin = () => import('./Login.jsx').then((m) => { loginChunkReady = true; return m; });
+const Login = withSuspense(React.lazy(loadLogin), "Loading sign-in");
 // ⚠️ OnlineHubTab is DEFERRED, NOT ELIMINATED, and the difference matters when
 // reading the budget. Its pane renders whenever Home is up (hidden via
 // HIDDEN_STYLE off-tab) to keep tab state alive, so this chunk still loads —
@@ -2958,6 +2962,19 @@ const OfflineBanner = React.memo(function OfflineBannerImpl({ tabBar = false }) 
   // confirmation that things are working again, then fully hide.
   const [showBackOnline, setShowBackOnline] = useState(false);
   const backOnlineTimerRef = useRef(null);
+  // A note for a moment in place of the offline line: AppGate sends
+  // "signin" when a sign-in tap could not open offline (bug note 5).
+  const [note, setNote] = useState(null);
+  const noteTimerRef = useRef(null);
+  useEffect(() => {
+    const onNote = (e) => {
+      setNote(e?.detail || "signin");
+      if (noteTimerRef.current) clearTimeout(noteTimerRef.current);
+      noteTimerRef.current = setTimeout(() => setNote(null), 4000);
+    };
+    window.addEventListener("biq:offline-note", onNote);
+    return () => { window.removeEventListener("biq:offline-note", onNote); if (noteTimerRef.current) clearTimeout(noteTimerRef.current); };
+  }, []);
 
   // Sprint #95: navigator.onLine has well-known false-positives (browser
   // adapter handovers, VPN reconnects, macOS wake-from-sleep). When it
@@ -3044,7 +3061,7 @@ const OfflineBanner = React.memo(function OfflineBannerImpl({ tabBar = false }) 
   return (
     <div ref={pillRef} className={`notice-pill offline-banner ${online ? "is-online reconnected" : "is-offline"}${tabBar ? " over-tabs" : ""}`} role="status" aria-live="polite">
       {online ? <Check size={18} strokeWidth={2.6} aria-hidden="true" /> : <WifiOff size={18} strokeWidth={2.2} aria-hidden="true" />}
-      <span>{online ? tl("ap.backOnline") : tl("ap.offline")}</span>
+      <span>{online ? tl("ap.backOnline") : note === "signin" ? tl("ap.offlineSignIn") : tl("ap.offline")}</span>
     </div>
   );
 });
@@ -8959,6 +8976,18 @@ function AppGate() {
   // before React mounts. Reusing the .biq-splash classes (defined inline in
   // index.html's <style>) means the moment React replaces the pre-mount DOM,
   // the user sees an identical wordmark + animated bar — no visible swap.
+  // OFFLINE, SIGN-IN CANNOT OPEN (bug note 5, 3 Dec 2026). "Create free
+  // account" and "Challenge your friends" open the sign-in screen, whose chunk
+  // is fetched on first use. Offline (html.biq-offline: the offline pill's
+  // checked state) before it has ever loaded, the screen could only fail, so
+  // the prompt closes again and the offline pill says why for a moment.
+  const offlineNoLogin = authPromptOpen && !loginChunkReady && typeof document !== "undefined" && document.documentElement.classList.contains("biq-offline");
+  useEffect(() => {
+    if (!offlineNoLogin) return;
+    try { closeAuthPrompt?.(); } catch {}
+    try { window.dispatchEvent(new CustomEvent("biq:offline-note", { detail: "signin" })); } catch {}
+  }, [offlineNoLogin, closeAuthPrompt]);
+
   const splash = splashMounted ? (
     <div className={`biq-splash${!effectiveLoading ? ' is-leaving' : ''}`} aria-label={tl("ap.loadingApp", { app: APP_NAME })}>
       <div className="biq-splash-mark">Ball <em>IQ</em></div>
@@ -8978,7 +9007,7 @@ function AppGate() {
     <>
       {splash}
       <AppInner />
-      {authPromptOpen && (
+      {authPromptOpen && !offlineNoLogin && (
         <Login asOverlay promptReason={authPromptReason} onClose={closeAuthPrompt} />
       )}
     </>

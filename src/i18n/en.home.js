@@ -624,4 +624,6 @@ export default {
   // The state card under a crashed screen or tab (3 Dec 2026, design batch 5p; en.js has the why).
   'ap.snagSubScreen': 'The rest of the app is fine. Try\u00a0again, or go back to Home.',
   'ap.snagSubTab': 'The rest of the app is fine. Try\u00a0again, or pick another tab.',
+  // The offline pill when a sign-in tap cannot open offline (3 Dec 2026; en.js has the why).
+  'ap.offlineSignIn': 'You’re offline. Signing in needs a connection.',
 };
