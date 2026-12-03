@@ -924,11 +924,18 @@ const THIRD_VERSION = 2; // 2: 2020 on for current players 25 or older
 // Akinfeev 2009). Was 18°, 10°, 1000, 600 px and a recent photo. For a player
 // playing now an older photo still counts, marked with its year for him to judge.
 const TOP = { yaw: 22, pitch: 12, sharp: 500, faceOrigPx: 340, recentFrom: 2022 };
+// Alex, later the same day: "slightly lower resolution standards for players who
+// retired a while ago as cameras were not as good back then, but current players
+// and recently retired players should have excellent photos". Playing now or
+// stopped in 2015 or later (ERAS[0], ERAS[1]): sharpness 1000 and a 600 px face.
+const TOP_RECENT = { sharp: 1000, faceOrigPx: 600 };
+const topBar = (man) => (man.era === ERAS[0] || man.era === ERAS[1] ? { ...TOP, ...TOP_RECENT } : TOP);
 const facePxOrig = (c) => (c.cloud?.measures?.facePx || 0) * (c.original?.w || 0) / (c.thumb?.w || THUMB_W);
 const isTop = (c, man) => {
   const x = c.cloud?.measures;
   if (!c.cloud?.ok || (c.cloud.flags || []).length || !x || x.faces !== 1) return false;
-  if (!(Math.abs(x.yaw) <= TOP.yaw && Math.abs(x.pitch ?? 0) <= TOP.pitch && x.sharp >= TOP.sharp && facePxOrig(c) >= TOP.faceOrigPx)) return false;
+  const b = topBar(man);
+  if (!(Math.abs(x.yaw) <= b.yaw && Math.abs(x.pitch ?? 0) <= b.pitch && x.sharp >= b.sharp && facePxOrig(c) >= b.faceOrigPx)) return false;
   return true;
 };
 const topOld = (c, man) => isNow(man) && !((yearOf(c.date) || 0) >= recentFrom(man));
