@@ -2419,6 +2419,9 @@ html.biq-offline .toast,html.biq-offline body.biq-web .toast,html.biq-offline .s
 html.biq-offline .streak-toast{animation:fadeIn 0.18s ease;}
 /* ...and the page gets the pill's room at its foot, so the last row can scroll clear of it. */
 html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-notice-h, 44px) + 10px);}
+/* The large well (round 7, 3 Dec 2026): 64 with a 30 icon, where the mark opens a whole screen
+   and replaces an emoji of about 46 to 48 (multiplayer's entry and finish). */
+.mark-well.is-lg{width:64px;height:64px;}
 /* THE BRAND LINE at the top of Help and FAQ, Known issues and Privacy (round 4, 2 Dec 2026): the app's
    own mark (icon-192.png, as Settings' About card and the sign-in screen use it), not a ⚽ emoji, beside
    the name in the accent green. The words and their size are as before. */
@@ -3705,24 +3708,18 @@ html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-
 
 /* ── MP GAME-OVER payoff (frontend-design pass) ──
    Broadcast "full-time graphics" choreography: one orchestrated entrance
-   (emoji pop → headline → board sides slide in → meta → actions), scoreboard
+   (emoji pop → headline → actions), scoreboard
    count-up (JS, LobbyEnded), and a stepped podium for 3+ rooms. Gold stays
    reserved for the winner, silver/bronze mirror the old row accents. Base
    styles only — nothing here touches the ≥1024 reflow or standalone mirror. */
 @keyframes mpGoPop { 0% { opacity:0; transform:scale(0.4); } 60% { opacity:1; transform:scale(1.12); } 100% { opacity:1; transform:scale(1); } }
 @keyframes mpGoRise { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
-@keyframes mpGoSlideL { from { opacity:0; transform:translateX(-18px); } to { opacity:1; transform:none; } }
-@keyframes mpGoSlideR { from { opacity:0; transform:translateX(18px); } to { opacity:1; transform:none; } }
 @keyframes mpGoBlock { from { transform:scaleY(0); } to { transform:scaleY(1); } }
 @keyframes mpGoGlow { 0%, 100% { opacity:0.45; } 50% { opacity:0.9; } }
 .mp-go-emoji { position:relative; display:inline-block; animation:mpGoPop 0.55s cubic-bezier(0.34,1.56,0.64,1) both; }
 .mp-go-emoji.mp-go-winner::before { content:""; position:absolute; inset:-26px; border-radius:50%; background:radial-gradient(circle, rgba(234,179,8,0.28), transparent 65%); animation:mpGoGlow 2.6s ease-in-out 0.6s infinite; pointer-events:none; }
 .mp-go-headline { animation:mpGoRise 0.45s ease-out 0.18s both; }
 .mp-go-sub { animation:mpGoRise 0.45s ease-out 0.30s both; }
-.mp-go-left { animation:mpGoSlideL 0.5s cubic-bezier(0.22,1,0.36,1) 0.35s both; }
-.mp-go-right { animation:mpGoSlideR 0.5s cubic-bezier(0.22,1,0.36,1) 0.35s both; }
-.mp-go-vs { animation:mpGoPop 0.4s cubic-bezier(0.34,1.56,0.64,1) 0.55s both; }
-.mp-go-meta { animation:mpGoRise 0.45s ease-out 0.85s both; }
 .mp-go-actions { animation:mpGoRise 0.5s ease-out 1.0s both; }
 .mp-go-rest { animation:mpGoRise 0.45s ease-out 0.95s both; }
 /* Stepped podium — columns render [2nd, 1st, 3rd]; blocks grow from the
@@ -3741,8 +3738,7 @@ html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-
 .mp-podium-2 .mp-podium-who { animation-delay:0.58s; }
 .mp-podium-3 .mp-podium-who { animation-delay:0.38s; }
 @media (prefers-reduced-motion: reduce) {
-  .mp-go-emoji, .mp-go-headline, .mp-go-sub, .mp-go-left, .mp-go-right, .mp-go-vs,
-  .mp-go-meta, .mp-go-actions, .mp-go-rest, .mp-podium-block, .mp-podium-who { animation:none; }
+  .mp-go-emoji, .mp-go-headline, .mp-go-sub, .mp-go-actions, .mp-go-rest, .mp-podium-block, .mp-podium-who { animation:none; }
   .mp-go-emoji.mp-go-winner::before { animation:none; opacity:0.5; }
 }
 
@@ -4291,3 +4287,51 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
    file gives every element a 0.01ms transition of every property, so the size FitName sets to
    measure is still the old one when it reads the width, and it chose wrong. */
 .fit-name{display:block;min-width:0;overflow:hidden;transition-property:none;}
+/* The play-again board (OnlineMultiplayer.jsx), drawn as the friend row above it. Every row is
+   one height: its text box is two lines of 11 at 1.2 (lh, so it grows with Larger Text), which
+   holds a name that FitName stepped down to two lines. At normal size the row is 50. */
+.mp-again-row{display:flex;align-items:center;gap:10px;box-sizing:border-box;padding:10px 12px;border-radius:11px;
+  font-size:11px;line-height:1.2;min-height:50px;min-height:max(50px, calc(2lh + 22px));}
+.mp-again-name{flex:1;font-size:14.5px;line-height:1.25;font-weight:700;color:var(--text);}
+/* THE 1v1 RESULT (Direction A, round 8, 3 Dec 2026; Alex approved it the same day). A centred
+   headline at 24 (a gold trophy before "You won"), one line of margin and XP at 13.5, then one card
+   split by a hairline: each half a 48 face, the name at 15 and the points at 30 in tabular figures.
+   The winner's face wears a gold ring and a crown; the loser's points are grey. The overall head to
+   head is the card's footer. OnlineMultiplayer.jsx, LobbyEnded. */
+.mp-res{margin:2px 0 18px;}
+.mp-res-h{display:flex;align-items:center;justify-content:center;gap:8px;margin:0;font:800 24px/1.15 var(--font);letter-spacing:-0.02em;color:var(--text);text-align:center;text-wrap:balance;}
+.mp-res-h svg{flex:none;color:var(--gold);}
+.mp-res-sub{margin:6px 0 14px;text-align:center;font:600 13.5px/1.35 var(--font);color:var(--t2);font-variant-numeric:tabular-nums;}
+.mp-res-card{background:var(--s1);border:1px solid var(--border);border-radius:16px;overflow:hidden;}
+.mp-res-vs{display:grid;grid-template-columns:minmax(0,1fr) 1px minmax(0,1fr);padding:10px 0 8px;}
+.mp-res-vs > i{display:block;background:var(--border);margin:6px 0;}
+.mp-res-side{min-width:0;display:flex;flex-direction:column;align-items:center;gap:7px;padding:0 10px;}
+.mp-res-face{position:relative;flex:none;display:inline-flex;width:48px;height:48px;border-radius:50%;box-shadow:0 0 0 2px var(--s1),0 0 0 3.5px var(--bd2);}
+.mp-res-side.is-win .mp-res-face{box-shadow:0 0 0 2px var(--s1),0 0 0 4px var(--gold);}
+.mp-res-crown{position:absolute;right:-7px;top:-8px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--s1);color:var(--gold);}
+.mp-res-name{max-width:100%;font-size:15px;line-height:1.2;font-weight:700;color:var(--text);text-align:center;}
+.mp-res-pts{margin-top:auto;font:800 30px/1 var(--font);letter-spacing:-0.01em;color:var(--text);font-variant-numeric:tabular-nums;}
+.mp-res-side.is-lose .mp-res-pts{color:var(--t3);}
+/* The half of someone who left: an open door in a dashed well where the face was. */
+.mp-res-door{display:grid;place-items:center;background:var(--s2);border:1px dashed var(--bd3);color:var(--t3);box-shadow:none;box-sizing:border-box;}
+.mp-res-gone{color:var(--t3);}
+.mp-res-none{margin-top:auto;padding-top:6px;font:700 13.5px/1.3 var(--font);color:var(--t3);}
+.mp-res-state{margin-top:-2px;font:600 12px/1.3 var(--font);color:var(--t2);}
+.mp-res-side.is-lose .mp-res-state{color:var(--t3);}
+.mp-res-foot{display:flex;align-items:center;justify-content:center;gap:7px;padding:8px 12px;border-top:1px solid var(--border);font:600 12.5px/1.3 var(--font);color:var(--t2);font-variant-numeric:tabular-nums;text-align:center;}
+.mp-res-foot svg{flex:none;color:var(--t3);}
+/* The offer under it, "Good game. Keep playing them": a play-again row with Add mate as the quiet
+   pill (card fill, the stronger edge, a drawn user-plus), not a second green. A name too long for
+   two lines beside it makes the row tight (FriendOfferRow): the pill becomes a 36 round button. */
+.mp-offer-row{padding:6px 7px 6px 12px;gap:8px;background:var(--s2);border:1px solid var(--border);}
+.mp-offer-who{flex:1;min-width:0;display:flex;flex-direction:column;}
+.mp-offer-who > span:first-child{display:block;min-width:0;}
+.mp-offer-played{display:block;font:600 12px/1.25 var(--font);color:var(--t2);white-space:nowrap;overflow:hidden;}
+.mp-offer-add{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:none;min-height:36px;padding:0 13px 0 11px;border-radius:999px;background:var(--s1);border:1px solid var(--bd3);color:var(--text);font:700 13.5px/1 var(--font);cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-text-fill-color:currentColor;}
+.mp-offer-add.is-tight{width:36px;padding:0;}
+.mp-offer-add:disabled{opacity:0.6;cursor:default;}
+.mp-offer-sent{display:inline-flex;align-items:center;gap:6px;flex:none;min-height:36px;padding:0 6px 0 4px;font:700 13px/1.2 var(--font);color:var(--t2);}
+/* The quiet pills of the finish's lower stack (Share result, Play today's Daily 7): drawn icons, no
+   green, so the play-again button is the one green thing on the screen. */
+.mp-quiet{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;margin:0 0 10px;padding:12px 16px;border-radius:999px;background:var(--s1);border:1px solid var(--bd2);color:var(--text);font:700 14.5px/1.25 var(--font);cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-text-fill-color:currentColor;}
+.mp-quiet svg{flex:none;color:var(--t2);}

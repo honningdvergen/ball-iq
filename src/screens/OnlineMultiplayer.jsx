@@ -7,7 +7,7 @@ import { useMultiplayerRoom } from '../useMultiplayerRoom.js';
 import { supabase } from '../supabase.js';
 import { useProfilePhotos } from '../lib/profilePhotos.js';
 import { useAuth } from '../useAuth.jsx';
-import { gameEverStarted } from '../lib/mpRoom.js';
+import { gameEverStarted, mpOutcome } from '../lib/mpRoom.js';
 import { useMpRetryStatus, mpCreateRoom, mpClaimRematch, mpJoinRoom, mpRevealQuestion, mpSetPlayerName, mpSetPlayerReady, mpStartNextRound } from '../multiplayerRpc.js';
 import { LETTERS, QUESTION_DURATION_MS, INVITE_BASE_URL, buildInviteUrl, pickMultiplayerQuestions, recordMpQuestionsSeen, readMpHistory, recordMpResult, getMpXP, setGuestDisplayName } from '../App.jsx';
 import { Confetti } from '../components/Confetti.jsx';
@@ -16,8 +16,9 @@ import { loopEvent } from '../lib/funnel.js';
 import { topicMeta, TopicPickerSheet } from '../components/TopicPickerSheet.jsx';
 import { maybeRequestReview } from '../lib/review.js';
 import { ProfilePic } from '../components/ProfilePic.jsx';
+import { FitName } from '../components/FitName.jsx';
 import { ordinalText } from '../i18n/names.js';
-import { Dices, Flag, Gamepad2, Link2, Pencil, Skull, Target, Zap } from 'lucide-react';
+import { CalendarDays, Check, Crown, Dices, DoorOpen, Equal, Flag, Gamepad2, Link2, Medal, Pencil, Share, Skull, Swords, Target, Trophy, UserPlus, Zap } from 'lucide-react';
 // The invite and result share texts are in the sharer's language (i18n step
 // 6), and since step 7 the whole lobby, game and podium (the mp.* keys; each
 // component subscribes with useT and prints through tNow). The questions are
@@ -26,9 +27,17 @@ import '../i18n/en.js'; // the full English table: not on Home's eager path
 
 // 1st, 2nd, 3rd, 4th: the English place after a game (Spanish takes ord.n, "3.º").
 const enOrdinal = (n) => { const v = n % 100; return `${n}${v >= 11 && v <= 13 ? 'th' : ({ 1: 'st', 2: 'nd', 3: 'rd' }[n % 10] || 'th')}`; };
-import { t as tNow, useT, getLang } from '../i18n/index.js';
+import { t as tNow, useT, getLang, fmtLocale } from '../i18n/index.js';
 import { rich } from '../i18n/rich.jsx';
 import BackArrow from "../components/BackArrow.jsx";
+
+// A play-again name too long for its row tries 13 on one line before it takes
+// two lines of 11 (FitName): "Kristoffer Haugland-Johansen" is never cut.
+const AGAIN_NAME_STEP = [13];
+// The 1v1 card's names (15 at full size) try 13.5 on one line, then two lines of 12.
+const RES_NAME_STEP = [13.5];
+// The offer row's name (14.5) tries 13.5 on one line, then two lines of 12.
+const OFFER_NAME_STEP = [13.5];
 
 // ── Online multiplayer (Stage 1) — extracted from App.jsx and lazy-loaded so
 // this ~1,700-line subtree stays out of the first-paint bundle. The logic is
@@ -199,7 +208,10 @@ function OnlineEntry({ onBack, onLobbyEnter, defaultName, defaultAvatar, autoJoi
       </div>
       <div style={{ maxWidth: 360, margin: "0 auto", padding: "0 4px", minHeight: "66vh", display: "flex", flexDirection: "column", justifyContent: "center" }}>
         <div style={{ textAlign: "center", marginBottom: 30 }}>
-          <div style={{ fontSize: 46, lineHeight: 1, marginBottom: 12 }}>⚔️</div>
+          {/* A drawn mark, not the 46px ⚔️ (round 7, 3 Dec 2026). The large well
+              (.mark-well.is-lg, 64 with a 30 icon) carries about the emoji's weight;
+              the 52 well with a 24 icon tried on 2 Dec read as a small badge. */}
+          <span className="mark-well is-lg is-grn" style={{ marginBottom: 14 }} aria-hidden="true"><Swords size={30} strokeWidth={2.2} /></span>
           <div style={{ fontSize: 21, fontWeight: 800, color: "var(--text)", marginBottom: 6, letterSpacing: "-0.3px" }}>{tNow("mp.entryH")}</div>
           <div style={{ fontSize: 13.5, color: "var(--t2)", lineHeight: 1.5 }}>{tNow("mp.entrySub")}</div>
         </div>
@@ -337,7 +349,9 @@ function MultiplayerLobby({ code, onExit, defaultName, defaultAvatar, onRematch,
       const rows = players.map(p => ({ id: p.user_id, name: p.name, avatar: p.avatar || "", score: p.score || 0, m: metric(p) }));
       const mine = rows.find(r => r.id === myPlayer.user_id);
       const opps = rows.filter(r => r.id !== myPlayer.user_id);
-      const iWon = !!mine && opps.length > 0 && mine.m > Math.max(...opps.map(o => o.m));
+      // The rule lives in mpOutcome (lib/mpRoom.js) since round 8, so the
+      // results screen reads the same one: a level score is not a win.
+      const iWon = mpOutcome(players, myPlayer.user_id, gameMode).won;
       recordMpResult({
         roomId: room.id,
         at: Date.now(),
@@ -1110,7 +1124,7 @@ export function friendableOpponents(players, myUserId) {
   return (players || []).filter(p => p.user_id && p.user_id !== myUserId);
 }
 
-function AddFriendRow({ players, myUserId, isAnonUser, openAuthPrompt }) {
+function AddFriendRow({ players, myUserId, isAnonUser, openAuthPrompt, gamePlayed = true }) {
   useT();
   const opponents = useMemo(
     () => friendableOpponents(players, myUserId),
@@ -1271,49 +1285,105 @@ function AddFriendRow({ players, myUserId, isAnonUser, openAuthPrompt }) {
           bury them in arrival order. */}
       <div style={{ fontSize: 11.5, fontWeight: 700, letterSpacing: '.06em', textTransform: 'uppercase',
                     color: 'var(--t3)', marginBottom: 8 }}>
-        {offerable.some(o => (h2h[o.user_id] || 0) >= 2) ? tNow('mp.rivals') : tNow('mp.gg')}
+        {offerable.some(o => (h2h[o.user_id] || 0) >= 2) ? tNow('mp.rivals') : gamePlayed ? tNow('mp.gg') : tNow('mp.addThem')}
       </div>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 7 }}>
-        {[...offerable].sort((a, b) => (h2h[b.user_id] || 0) - (h2h[a.user_id] || 0)).map(p => {
-          const done = sent.has(p.user_id);
-          const played = h2h[p.user_id] || 0;
-          const rival = played >= 2;
-          return (
-            <div key={p.user_id} style={{ display: 'flex', alignItems: 'center', gap: 10,
-                   padding: rival ? '12px 12px' : '10px 12px', borderRadius: 11,
-                   background: rival ? 'rgba(88,204,2,0.07)' : 'var(--s2)',
-                   border: `1px solid ${rival ? 'rgba(88,204,2,0.32)' : 'var(--border)'}` }}>
-              <span style={{ width: rival ? 32 : 26, height: rival ? 32 : 26, flexShrink: 0 }}><ProfilePic value={p.avatar} name={p.name} /></span>
-              <span style={{ flex: 1, minWidth: 0 }}>
-                <span style={{ display: 'block', fontSize: 14.5, fontWeight: 700, color: 'var(--text)',
-                               overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                  {p.name || tNow('pf.player')}
-                </span>
-                {rival && (
-                  <span style={{ display: 'block', fontSize: 12, fontWeight: 600, color: 'var(--accent)', marginTop: 1 }}>
-                    {tNow('mp.played', { n: played })}
-                  </span>
-                )}
-              </span>
-              <button
-                type="button"
-                className="hit44"
-                onClick={() => send(p)}
-                disabled={done || busy.has(p.user_id)}
-                aria-label={done ? tNow('mp.sentTo', { name: p.name || tNow('mp.playerLc') }) : tNow('mp.addAria', { name: p.name || tNow('mp.playerLc') })}
-                style={{ flexShrink: 0, padding: '8px 14px', borderRadius: 10, border: 'none',
-                         // The soft green (2 Dec 2026): it was one solid green per opponent, beside the finish's own main button.
-                         background: done ? 'var(--s3)' : 'rgba(88,204,2,0.16)',
-                         color: done ? 'var(--t2)' : 'var(--grn-soft)',
-                         fontFamily: 'inherit', fontSize: 13, fontWeight: 800,
-                         cursor: done ? 'default' : 'pointer' }}
-              >
-                {done ? tNow('mp.reqSent') : busy.has(p.user_id) ? '…' : tNow('mp.addFriend')}
-              </button>
-            </div>
-          );
-        })}
+        {[...offerable].sort((a, b) => (h2h[b.user_id] || 0) - (h2h[a.user_id] || 0)).map(p => (
+          <FriendOfferRow
+            key={p.user_id}
+            p={p}
+            played={h2h[p.user_id] || 0}
+            done={sent.has(p.user_id)}
+            busy={busy.has(p.user_id)}
+            onSend={send}
+          />
+        ))}
       </div>
+    </div>
+  );
+}
+
+/* One offer row (Direction A, round 8, 3 Dec 2026). Drawn as the play-again
+   rows under it (.mp-again-row: s2, a 26 face, the name at 14.5, every row one
+   height), with Add mate as the house's quiet pill: card fill, a stronger edge,
+   a drawn user-plus. It was a soft green block, a second green beside I'm ready.
+
+   ⚠️ THE BUTTON IS NAMED BY ITS OWN WORDS. Its aria-label used to read "Add
+   Kristoffer as a mate" over the visible "Add mate", and axe flags a name that
+   does not contain the visible words (WCAG 2.5.3, label-content-name-mismatch).
+   Now the words name it and the player's name describes it (aria-describedby).
+
+   A name that will not fit in two lines beside the pill (one line, with the
+   "You've played 4 times" line under it, on a rival's row) (a very long name at
+   320, or Larger Text) makes the row tight: "Request sent" says "Sent", and
+   Add mate, as a last resort, becomes a 36 round button with the same icon,
+   named "Add mate" by aria-label since it has no words to show. */
+function FriendOfferRow({ p, played, done, busy, onSend }) {
+  const rowRef = useRef(null);
+  const nameRef = useRef(null);
+  const nameId = React.useId();
+  const [tight, setTight] = useState(false);
+  const tightAt = useRef(0);
+  const rival = played >= 2;
+  useLayoutEffect(() => {
+    const row = rowRef.current;
+    if (!row) return undefined;
+    const measure = () => {
+      const el = nameRef.current?.querySelector('.fit-name');
+      if (!el) return;
+      const w = row.clientWidth;
+      // Once tight, only a wider row (a turned phone) gives the words back;
+      // measuring the tight row would find room and flip back and forth.
+      if (tightAt.current) {
+        if (w > tightAt.current + 1) { tightAt.current = 0; setTight(false); }
+        return;
+      }
+      const lh = parseFloat(getComputedStyle(el).lineHeight) || parseFloat(getComputedStyle(el).fontSize) * 1.25;
+      // A rival's row also says how often you have played, on a second line, so
+      // its name has one line to itself; any other name may take two.
+      const sub = nameRef.current.querySelector('.mp-offer-played');
+      const lines = sub ? 1 : 2;
+      if (el.getBoundingClientRect().height > lh * lines + 1 || el.scrollWidth > el.clientWidth + 0.5
+        || (sub && sub.scrollWidth > sub.clientWidth + 0.5)) {
+        tightAt.current = w;
+        setTight(true);
+      }
+    };
+    // After FitName has chosen its size (its own layout effect and its frame).
+    const raf = typeof requestAnimationFrame === 'function' ? requestAnimationFrame(measure) : 0;
+    measure();
+    let ro;
+    if (typeof ResizeObserver === 'function') { ro = new ResizeObserver(measure); ro.observe(row); }
+    let alive = true;
+    const again = () => { if (alive) measure(); };
+    try { document.fonts?.ready?.then(again); } catch { /* no font API */ }
+    return () => { alive = false; ro?.disconnect(); if (raf) cancelAnimationFrame(raf); };
+  }, [done, p.name]);
+  return (
+    <div ref={rowRef} className="mp-again-row mp-offer-row">
+      <span style={{ width: 26, height: 26, flexShrink: 0 }}><ProfilePic value={p.avatar} name={p.name} /></span>
+      <span ref={nameRef} className="mp-offer-who">
+        <span id={nameId}>
+          <FitName className="mp-again-name" steps={OFFER_NAME_STEP} small={12}>{p.name || tNow('pf.player')}</FitName>
+        </span>
+        {rival && <span className="mp-offer-played">{tNow('mp.played', { n: played })}</span>}
+      </span>
+      {done ? (
+        <span className="mp-offer-sent" role="status">
+          <Check size={15} strokeWidth={2.6} aria-hidden="true" />{tight ? tNow('mp.sentShort') : tNow('mp.reqSent')}
+        </span>
+      ) : (
+        <button
+          type="button"
+          className={'mp-offer-add hit44' + (tight ? ' is-tight' : '')}
+          onClick={() => onSend(p)}
+          disabled={busy}
+          aria-describedby={nameId}
+          aria-label={tight ? tNow('mp.addFriend') : undefined}
+        >
+          <UserPlus size={16} strokeWidth={2.2} aria-hidden="true" />{!tight && <span>{tNow('mp.addFriend')}</span>}
+        </button>
+      )}
     </div>
   );
 }
@@ -1353,7 +1423,16 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
     && friendableOpponents(players, myUserId).length > 0);
   const myRank = myUserId ? sorted.findIndex(p => p.user_id === myUserId) + 1 : 0;
   const winner = sorted[0];
-  const isWinner = !!myUserId && !!winner && winner.user_id === myUserId;
+  // ⚠️ A LEVEL SCORE IS A DRAW (round 8, 3 Dec 2026). Ties sort by who joined
+  // first, so a race that ended level used to tell the earlier joiner "You
+  // won!" with confetti and the winner's XP; only the survival draw was
+  // handled. mpOutcome is the rule the XP award reads too.
+  const outcome = mpOutcome(players, myUserId, isSurvival ? 'survival' : 'race');
+  const isDraw = gamePlayed && outcome.level;
+  // Alone in the room after a game (the opponent left mid-game) is not a win
+  // either: the award pays nobody the winner's rate for it, and the screen used
+  // to say "You won!" over a list of one (round 8, 3 Dec 2026).
+  const isWinner = !!myUserId && !!winner && winner.user_id === myUserId && !isDraw && !outcome.alone;
   const [reportedQs, setReportedQs] = useState(() => new Set());
   // Review collapsed by default — the rematch board owns the screen.
   const [reviewOpen, setReviewOpen] = useState(false);
@@ -1395,12 +1474,12 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
   const reviewAskedRef = useRef(false);
   useEffect(() => {
     if (reviewAskedRef.current) return;
-    if (gamePlayed && isWinner && !survivalDraw && (players?.length || 0) >= 2) {
+    if (gamePlayed && isWinner && (players?.length || 0) >= 2) {
       reviewAskedRef.current = true;
       const t = setTimeout(() => { maybeRequestReview(); }, 3500);
       return () => clearTimeout(t);
     }
-  }, [gamePlayed, isWinner, survivalDraw, players]);
+  }, [gamePlayed, isWinner, players]);
 
   // The winner's sensory beat: confetti already falls (below), but the screen
   // was silent to the hand and ear while every SOLO win pulses + chords —
@@ -1410,12 +1489,12 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
   const winBeatRef = useRef(false);
   useEffect(() => {
     if (winBeatRef.current) return;
-    if (gamePlayed && isWinner && !survivalDraw) {
+    if (gamePlayed && isWinner) {
       winBeatRef.current = true;
       haptic("hardCorrect");
       try { playSound("daily_complete"); } catch { /* audio unavailable */ }
     }
-  }, [gamePlayed, isWinner, survivalDraw]);
+  }, [gamePlayed, isWinner]);
 
   // ── STAY IN THE ROOM AND READY UP ─────────────────────────────────────────
   //
@@ -1439,6 +1518,9 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
   // Matches start_next_round's escape hatch: if the host closed the app, the
   // room must not be stuck forever, so anyone left can start it.
   const iCanStart = iAmHost || !hostPresent;
+  // Alone in the room: I'm ready can never start anything. Only with a way to
+  // open a new room (onRematch), or the board would leave no way to play on.
+  const cantReady = totalHere < 2 && !!onRematch;
   const [readyBusy, setReadyBusy] = useState(false);
   const [nextBusy, setNextBusy] = useState(false);
   const [nextError, setNextError] = useState("");
@@ -1556,7 +1638,8 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
     if (rematching) return; // a rematch room is already being created via the other button
     const opp = sorted.find(p => p.user_id !== myUserId);
     const opp1 = opp?.name ? tNow("share.mpAgainst", { name: opp.name }) : "";
-    const text = tNow(survivalDraw ? "share.mpDraw" : isWinner ? "share.mpWon" : "share.mpLost", { opp: opp1, app: APP_NAME });
+    // Alone after a game keeps the share it always had (the opponent walked off).
+    const text = tNow(isDraw ? "share.mpDraw" : (isWinner || outcome.alone) ? "share.mpWon" : "share.mpLost", { opp: opp1, app: APP_NAME });
     // The copy promises a rematch but the link used to be the bare homepage —
     // an ended room isn't joinable, so spin up the rematch room FIRST (same
     // create as handleRematch) and share its canonical /join/CODE link.
@@ -1643,7 +1726,10 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
       role: 'button',
       tabIndex: 0,
       onKeyDown: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openCard(p); } },
-      'aria-label': tNow('oh.viewProfile', { name: p.name || tNow('mp.playerLc') }),
+      // The name comes from what the row shows (axe label-content-name-mismatch:
+      // "View Kristoffer's profile" hid the score and place the eye reads), and
+      // what a tap does is said as the description (3 Dec 2026).
+      'aria-description': tNow('nc.viewProfileBare'),
       style: { cursor: 'pointer' },
     } : {};
   };
@@ -1658,16 +1744,16 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
   // gold accent regardless of whether the viewer is the winner.
   function rowStyle(player, idx) {
     const isMe = !!myUserId && player.user_id === myUserId;
-    const isFirst = idx === 0 && !survivalDraw;
+    const isFirst = idx === 0 && !isDraw;
     let borderColor = 'var(--border)';
     let background = 'var(--s1)';
     if (isFirst) {
       borderColor = 'rgba(234,179,8,0.45)'; // gold
       background = 'rgba(234,179,8,0.06)';
-    } else if (idx === 1 && !survivalDraw) {
+    } else if (idx === 1 && !isDraw) {
       borderColor = 'rgba(148,163,184,0.4)'; // silver
       background = 'rgba(148,163,184,0.05)';
-    } else if (idx === 2 && !survivalDraw) {
+    } else if (idx === 2 && !isDraw) {
       borderColor = 'rgba(196,132,72,0.4)'; // bronze
       background = 'rgba(196,132,72,0.05)';
     }
@@ -1694,7 +1780,6 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
   const oppP = twoPlayer ? sorted.find(p => p !== meP) : null;
   const metricOf = (p) => isSurvival ? (p?.eliminated_at_q == null ? Infinity : p.eliminated_at_q) : (p?.score || 0);
   const metricText = (p) => isSurvival ? (p?.eliminated_at_q == null ? '❤️' : `Q${p.eliminated_at_q + 1}`) : `${p?.score ?? 0}`;
-  const metricUnit = isSurvival ? tNow('mp.survived') : tNow('mp.points');
   const boardDraw = twoPlayer && (survivalDraw || metricOf(meP) === metricOf(oppP));
   const iWonBoard = twoPlayer && !boardDraw && metricOf(meP) > metricOf(oppP);
 
@@ -1703,24 +1788,31 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
   // (❤️ / 💀 Qn) and render directly without a count.
   const meCount = useCountUp(!isSurvival && twoPlayer ? (meP?.score || 0) : 0, { delay: 700 });
   const oppCount = useCountUp(!isSurvival && twoPlayer ? (oppP?.score || 0) : 0, { delay: 700 });
-  const showPodium = !twoPlayer && sorted.length >= 3 && !survivalDraw;
+  const showPodium = !twoPlayer && sorted.length >= 3 && !isDraw;
   const p1Count = useCountUp(!isSurvival && showPodium ? (sorted[0]?.score || 0) : 0, { delay: 950 });
   const p2Count = useCountUp(!isSurvival && showPodium ? (sorted[1]?.score || 0) : 0, { delay: 750 });
   const p3Count = useCountUp(!isSurvival && showPodium ? (sorted[2]?.score || 0) : 0, { delay: 550 });
   const podiumCounts = [p1Count, p2Count, p3Count];
 
-  // Margin line ("You won by 3") — numeric modes only; survival margins mix
-  // question indexes with the alive-Infinity sentinel, so it gets a phrase.
+  // The line under the 1v1 headline (Direction A, round 8, 3 Dec 2026): the
+  // margin and the XP in one line, "By 2,060 points · +206 XP". Points carry
+  // the locale's thousands grouping. Survival margins mix question indexes with
+  // the still-in sentinel, so survival says it in words.
+  const fmtN = (n) => Number(n || 0).toLocaleString(fmtLocale());
+  const xpPaid = myPlayer ? getMpXP(outcome.won, myPlayer.score || 0) : 0;
   const boardMargin = (() => {
-    if (!twoPlayer || boardDraw) return null;
+    if (!twoPlayer || !gamePlayed) return null;
     if (isSurvival) {
+      if (survivalDraw) return tNow('mp.allOut', { q: (winner?.eliminated_at_q ?? 0) + 1 });
+      if (boardDraw) return tNow('mp.bothSurvived');
       const w = iWonBoard ? meP : oppP;
       return w?.eliminated_at_q == null
         ? (iWonBoard ? tNow('mp.youSurvived') : tNow('mp.theySurvived', { name: oppP?.name || tNow('mp.they') }))
         : (iWonBoard ? tNow('mp.youLonger') : tNow('mp.theyLonger', { name: oppP?.name || tNow('mp.they') }));
     }
+    if (boardDraw) return tNow('mp.eachPts', { count: meP?.score || 0, n: fmtN(meP?.score) });
     const diff = Math.abs(metricOf(meP) - metricOf(oppP));
-    return tNow(iWonBoard ? 'mp.wonBy' : 'mp.beatenBy', { count: diff, n: diff });
+    return tNow('mp.byPts', { count: diff, n: fmtN(diff) });
   })();
 
   // Lifetime head-to-head vs this opponent, from the local biq_mp_history
@@ -1736,7 +1828,8 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
   // showed "3–0" — every prior game counted, the one just finished missing.
   // Reading live board state removes the race entirely.
   const h2h = useMemo(() => {
-    if (!twoPlayer || !oppP?.user_id) return null;
+    // A room nobody played is not a game: it must not count as a draw.
+    if (!gamePlayed || !twoPlayer || !oppP?.user_id) return null;
     try {
       const prior = readMpHistory().filter(e =>
         e.roomId !== room?.id && (e.opponents || []).some(o => o.id === oppP.user_id));
@@ -1760,58 +1853,112 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
         draws: d,
       };
     } catch { return null; }
-  }, [twoPlayer, oppP?.user_id, oppP?.name, room?.id, iWonBoard, boardDraw]);
-  const vsSide = (p, mine, won, display, cls) => (
-    <div className={cls} style={{
-      flex: 1, minWidth: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8,
-      padding: '20px 10px', borderRadius: 16,
-      background: won ? 'rgba(88,204,2,0.08)' : 'var(--s1)',
-      border: `1.5px solid ${won ? 'rgba(88,204,2,0.5)' : 'var(--border)'}`,
-      opacity: (!won && !boardDraw && !mine) ? 0.9 : 1,
-    }}>
-      <span style={{ position: 'relative', display: 'inline-flex', flex: '0 0 auto' }}>
-        {/* Crown the 1v1 winner — the headline says "You won!", but the board
-            itself should show WHO. Sits inside the card's 20px top padding. */}
-        {won && (
-          <span aria-hidden="true" style={{
-            position: 'absolute', top: -17, left: '50%',
-            transform: 'translateX(-50%) rotate(-12deg)', fontSize: 19,
-            filter: 'drop-shadow(0 1px 5px rgba(234,179,8,0.55))',
-          }}>👑</span>
+  }, [gamePlayed, twoPlayer, oppP?.user_id, oppP?.name, room?.id, iWonBoard, boardDraw]);
+  // The 1v1 card, and the same card when I am the only one left in the room
+  // (they left mid-game, or before kick-off): their half is an open door.
+  const lone = outcome.alone;
+  const showRes = (twoPlayer && !!meP && !!oppP) || (lone && !!meP);
+  // One half of the 1v1 card (Direction A, round 8, 3 Dec 2026): a 48 face,
+  // the name, and the points at 30 in tabular figures. The winner wears a gold
+  // ring and a crown; the loser's points go grey. Totals run to four figures,
+  // so they sit under each face rather than between the two. In survival the
+  // line under the points says who lasted: "Survived" or "Out at Q7".
+  const resSide = (p, mine, display) => {
+    const won = twoPlayer && gamePlayed && !boardDraw && (mine ? iWonBoard : !iWonBoard);
+    const lost = twoPlayer && gamePlayed && !boardDraw && !won;
+    return (
+      <div className={'mp-res-side' + (won ? ' is-win' : lost ? ' is-lose' : '')}>
+        <span className="mp-res-face">
+          <ProfilePic value={p?.avatar} url={photos[p?.user_id]} name={p?.name} />
+          {won && <span className="mp-res-crown" aria-hidden="true"><Crown size={14} strokeWidth={2.4} /></span>}
+        </span>
+        <FitName className="mp-res-name" steps={RES_NAME_STEP} small={12}>
+          {mine ? tNow('mp.youCap') : (p?.name || tNow('pf.player'))}
+        </FitName>
+        {gamePlayed
+          ? <span className="mp-res-pts">{fmtN(display)}</span>
+          : <span className="mp-res-none">{tNow('mp.noGame')}</span>}
+        {gamePlayed && isSurvival && (
+          <span className="mp-res-state">
+            {p?.eliminated_at_q == null ? tNow('mp.stillIn') : tNow('mp.outAt', { q: p.eliminated_at_q + 1 })}
+          </span>
         )}
-        <span style={{
-          width: 62, height: 62, borderRadius: '50%',
-          display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: 30,
-          background: 'var(--s2)',
-          border: `2.5px solid ${won ? 'var(--accent)' : mine ? 'rgba(88,204,2,0.4)' : 'var(--border)'}`,
-          boxShadow: won ? '0 0 0 5px rgba(88,204,2,0.12)' : 'none',
-          overflow: 'hidden',
-        }}><ProfilePic value={p?.avatar} name={p?.name} /></span>
-      </span>
-      <span style={{ fontSize: 14, fontWeight: 800, color: 'var(--text)', maxWidth: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-        {mine ? tNow('mp.youCap') : (p?.name || tNow('pf.player'))}
-      </span>
-      <span style={{ fontFamily: MONO, fontSize: 40, fontWeight: 800, lineHeight: 1, color: won ? 'var(--grn-soft)' : 'var(--text)', fontVariantNumeric: 'tabular-nums' }}>
-        {display ?? metricText(p)}
-      </span>
-      <span style={{ fontSize: 10.5, color: 'var(--t3)', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase' }}>{metricUnit}</span>
-    </div>
-  );
+      </div>
+    );
+  };
 
   return (
     <div className="screen">
       {/* Multiplayer winners deserve the same celebration solo wins get.
           (Not for a draw — nobody outlasted anybody.) */}
-      {gamePlayed && isWinner && !survivalDraw && <Confetti />}
+      {gamePlayed && isWinner && <Confetti />}
       <div className="page-hdr">
         <div className="page-title">{tNow('mp.gameOver')}</div>
       </div>
       <div style={{ padding: '12px 4px', maxWidth: 480, margin: '0 auto' }}>
-        {/* Headline — winner / your-result framing */}
+        {/* THE 1v1 RESULT (Direction A, round 8, 3 Dec 2026; Alex approved it the
+            same day). A centred headline, one line of margin and XP, then one
+            card split by a hairline with both players side by side and the
+            overall head to head as its footer. It replaces the 64 mark, the
+            two tall boxes with a VS between them and the chip under them, and
+            wins back the height that pushed I'm ready under the fold. */}
+        {showRes && (
+          <section className="mp-res">
+            <h2 className="mp-res-h mp-go-headline">
+              {gamePlayed && isWinner && (survivalLastStanding
+                ? <Crown size={22} strokeWidth={2.2} aria-hidden="true" />
+                : <Trophy size={22} strokeWidth={2.2} aria-hidden="true" />)}
+              <span>
+                {!gamePlayed ? tNow('mp.leftEarly')
+                  : outcome.alone ? tNow('mp.leftMid')
+                  : isDraw ? tNow('mp.draw')
+                    : isWinner ? (survivalLastStanding ? tNow('mp.youLongest') : tNow('mp.youWon'))
+                      : tNow(survivalLastStanding ? 'mp.theyLongest' : 'mp.theyWin', { name: winner?.name || tNow('pf.player') })}
+              </span>
+            </h2>
+            <p className="mp-res-sub mp-go-sub">
+              {!gamePlayed ? tNow('mp.nothingScored')
+                : tNow('mp.subXp', { what: outcome.alone ? tNow('mp.beforeLeft', { count: meP?.score || 0, n: fmtN(meP?.score) }) : boardMargin, n: xpPaid })}
+            </p>
+            <div className="mp-res-card mp-go-sub">
+              <div className="mp-res-vs">
+                {resSide(meP, true, isSurvival || !twoPlayer ? meP?.score : meCount)}
+                <i aria-hidden="true" />
+                {oppP ? resSide(oppP, false, isSurvival ? oppP?.score : oppCount) : (
+                  /* Nobody on the other side: they left. An open door where the face was. */
+                  <div className="mp-res-side">
+                    <span className="mp-res-face mp-res-door"><DoorOpen size={24} strokeWidth={2} aria-hidden="true" /></span>
+                    <span className="mp-res-name mp-res-gone">{tNow('mp.leftShort')}</span>
+                    <span className="mp-res-none">{gamePlayed ? tNow('mp.midGame') : tNow('mp.noGame')}</span>
+                  </div>
+                )}
+              </div>
+              {h2h && (
+                <div className="mp-res-foot">
+                  <Swords size={14} strokeWidth={2.4} aria-hidden="true" />
+                  <span>{h2h.line}{h2h.draws > 0 ? tNow('mp.draws', { count: h2h.draws, n: h2h.draws }) : ''}</span>
+                </div>
+              )}
+            </div>
+          </section>
+        )}
+        {/* Headline — winner / your-result framing (rooms of three or more, and an empty room) */}
+        {!showRes && (
         <div style={{ textAlign: 'center', padding: '8px 12px 20px' }}>
-          <div className={'mp-go-emoji' + (gamePlayed && isWinner && !survivalDraw ? ' mp-go-winner' : '')} style={{ fontSize: 48, marginBottom: 8 }}>{!gamePlayed ? '\u{1F44B}' : survivalDraw ? '\u{1F91D}' : isWinner ? (survivalLastStanding ? '\u{1F3C5}' : '\u{1F3C6}') : '\u{1F44B}'}</div>
+          {/* The moment's mark, drawn (round 7, 3 Dec 2026), was a 48px emoji: 🏆 a win,
+              🏅 the last one standing, 🤝 a draw and 👋 for everything else, so a loss
+              and a room nobody played both waved (Alex: "the applause thing is not
+              right"). Now: a trophy for a win and a crown for outlasting everyone, in
+              gold; an equals sign for a draw; a medal for a place behind the winner; an
+              open door when nobody scored. The pop and the winner's glow stay. */}
+          <div className={'mp-go-emoji' + (gamePlayed && isWinner ? ' mp-go-winner' : '')} style={{ lineHeight: 0, marginBottom: 12 }} aria-hidden="true">
+            {!gamePlayed ? <span className="mark-well is-lg"><DoorOpen size={30} strokeWidth={2.2} /></span>
+              : isDraw ? <span className="mark-well is-lg"><Equal size={30} strokeWidth={2.4} /></span>
+                : isWinner ? <span className="mark-well is-lg is-gold">{survivalLastStanding ? <Crown size={30} strokeWidth={2.2} /> : <Trophy size={30} strokeWidth={2.2} />}</span>
+                  : <span className="mark-well is-lg"><Medal size={30} strokeWidth={2.2} /></span>}
+          </div>
           <div className="mp-go-headline" style={{ fontSize: 18, fontWeight: 800, color: 'var(--text)', marginBottom: 4 }}>
-            {!gamePlayed ? tNow('mp.leftEarly') : survivalDraw ? tNow('mp.draw') : winner ? (isWinner ? (survivalLastStanding ? tNow('mp.youLongest') : tNow('mp.youWon')) : tNow(survivalLastStanding ? 'mp.theyLongest' : 'mp.theyWin', { name: winner.name || tNow('pf.player') })) : tNow('mp.gameOver')}
+            {!gamePlayed ? tNow('mp.leftEarly') : isDraw ? tNow('mp.draw') : winner ? (isWinner ? (survivalLastStanding ? tNow('mp.youLongest') : tNow('mp.youWon')) : tNow(survivalLastStanding ? 'mp.theyLongest' : 'mp.theyWin', { name: winner.name || tNow('pf.player') })) : tNow('mp.gameOver')}
           </div>
           {!gamePlayed ? (
             <div className="mp-go-sub" style={{ fontSize: 13, color: 'var(--t2)' }}>
@@ -1821,7 +1968,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
             <div className="mp-go-sub" style={{ fontSize: 13, color: 'var(--t2)' }}>
               {tNow('mp.allOut', { q: (winner.eliminated_at_q ?? 0) + 1 })}
             </div>
-          ) : myRank > 0 && !isWinner && (
+          ) : myRank > 0 && !isWinner && !(isDraw && outcome.metric(sorted[myRank - 1]) === outcome.metric(winner)) && (
             <div className="mp-go-sub" style={{ fontSize: 13, color: 'var(--t2)' }}>
               {tNow('mp.finished', { r: ordinalText(myRank, enOrdinal) })}
             </div>
@@ -1831,45 +1978,24 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
               live win visibly counts toward the same level as everything else.
               Recomputed from getMpXP rather than passed down — the award itself
               fires from the once-per-room effect in MultiplayerLobby, and this
-              must never be the thing that pays it. */}
+              must never be the thing that pays it.
+              ⚠️ IT READS THE AWARD'S OWN RULE (round 8, 3 Dec 2026): outcome.won,
+              not "first in the list". A draw and a room the opponent left
+              mid-game are paid the non-winner's rate (the award has always
+              done that), and this line used to show the winner's. The award is
+              computed here on the client and sent as a delta to increment_xp,
+              which adds what it is given; the server knows nothing of the result. */}
           {gamePlayed && myPlayer && (
             <div style={{ marginTop: 10, fontSize: 14, fontWeight: 800, color: 'var(--accent)' }}>
-              {tNow('mp.xp', { n: getMpXP(isWinner && !survivalDraw, myPlayer.score || 0) })}
+              {tNow('mp.xp', { n: getMpXP(outcome.won, myPlayer.score || 0) })}
             </div>
           )}
         </div>
-
-        {/* Head-to-head VS board (1v1, the common case) or the ranked list (3+). */}
-        {twoPlayer && meP && oppP && (
-          <div style={{ marginBottom: 24 }}>
-            <div style={{ display: 'flex', alignItems: 'stretch', gap: 12 }}>
-              {vsSide(meP, true, iWonBoard, isSurvival ? undefined : meCount, 'mp-go-left')}
-              <div className="mp-go-vs" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', padding: '0 2px' }}>
-                <span style={{ fontFamily: MONO, fontSize: 16, fontWeight: 800, color: 'var(--t3)' }}>VS</span>
-              </div>
-              {vsSide(oppP, false, !iWonBoard && !boardDraw, isSurvival ? undefined : oppCount, 'mp-go-right')}
-            </div>
-            {(boardMargin || h2h) && (
-              <div className="mp-go-meta" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6, marginTop: 12 }}>
-                {boardMargin && (
-                  <div style={{ fontSize: 13, fontWeight: 700, color: 'var(--t2)' }}>{boardMargin}</div>
-                )}
-                {h2h && (
-                  <div style={{
-                    fontSize: 12, fontWeight: 700, color: 'var(--t2)',
-                    padding: '5px 12px', borderRadius: 999,
-                    background: 'var(--s1)', border: '1px solid var(--border)',
-                  }}>
-                    ⚔️ {h2h.line}{h2h.draws > 0 ? tNow('mp.draws', { count: h2h.draws, n: h2h.draws }) : ''}
-                  </div>
-                )}
-              </div>
-            )}
-          </div>
         )}
+
         {/* Final scores (3+ players): stepped podium for the top 3, list for the rest.
             Draws and tiny rooms keep the flat list — a podium implies separation. */}
-        {!twoPlayer && (
+        {!twoPlayer && !showRes && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 8, marginBottom: 24 }}>
           <div style={{
             fontSize: 11, color: 'var(--t2)',
@@ -1878,7 +2004,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
           }}>
             {isSurvival ? tNow('mp.lastStanding') : tNow('mp.finalScores')}
           </div>
-          {isSurvival && !survivalDraw && (
+          {isSurvival && !isDraw && (
             <div style={{ fontSize: 11, color: 'var(--t3)', paddingLeft: 4, marginBottom: 6 }}>
               {tNow('mp.koRule')}
             </div>
@@ -1930,7 +2056,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
                   fontFamily: MONO, fontSize: 15,
                   fontWeight: 800, fontVariantNumeric: 'tabular-nums',
                   width: 32, textAlign: 'center',
-                  color: idx === 0 && !survivalDraw ? 'var(--gold)' : 'var(--t2)',
+                  color: idx === 0 && !isDraw ? 'var(--gold)' : 'var(--t2)',
                 }}>
                   {rankBadge(idx)}
                 </div>
@@ -1987,6 +2113,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
             are both exits, and an offer placed after them is an offer made
             to someone already leaving. */}
         <AddFriendRow
+          gamePlayed={gamePlayed}
           players={players}
           myUserId={myUserId}
           isAnonUser={isAnonUser}
@@ -2014,23 +2141,48 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
               The board is the point: you can see who is coming back before you
               commit. Previously this was a single Rematch button that moved you
               to a new empty room and left the others behind a notification. */}
-          <div style={{ marginBottom: 12, padding: '12px 12px 10px', borderRadius: 14, background: 'var(--s1)', border: '1px solid var(--border)' }}>
-            <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', marginBottom: 8 }}>
-              <div style={{ fontSize: 13, fontWeight: 800, color: 'var(--t1)', letterSpacing: '-0.2px' }}>{tNow('lp.again')}</div>
-              <div style={{ fontSize: 12, fontWeight: 700, color: readyCount >= 2 ? 'var(--accent)' : 'var(--t3)', fontVariantNumeric: 'tabular-nums' }}>
+          {/* Drawn as the rest of this screen (round 7, 3 Dec 2026). It was its own
+              small card: 20px faces, 13px names and the state in grey words, and
+              read as a different game under the results (Alex). It now copies the
+              block right above it, "Good game, keep playing them" (AddFriendRow):
+              the same label, the same gap and the same row (s2, 26 face, 14.5
+              name), and the state is a pill: green when ready, grey while waiting.
+              A long name steps down rather than ending in "..." (FitName). */}
+          {/* ⚠️ NOBODY LEFT TO READY UP WITH (round 8, 3 Dec 2026). With the
+              opponent gone the board was a list of one, "0/1 ready", and an I'm
+              ready that could never start a round (start_next_round needs two).
+              The board goes and Start a new room, the claim_rematch path that
+              was the small link under it, becomes the green button. */}
+          {cantReady ? (
+            <button
+              type="button"
+              className="btn-3d"
+              onClick={handleRematch}
+              disabled={rematching}
+              style={{ marginTop: 14, marginBottom: 12 }}
+            >
+              {rematching ? tNow('mp.settingUpShort') : tNow('mp.newRoom')}
+            </button>
+          ) : (
+          <div style={{ marginTop: 14, marginBottom: 12 }}>
+            <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 12, marginBottom: 8 }}>
+              <div style={{ fontSize: 11.5, fontWeight: 700, letterSpacing: '.06em', textTransform: 'uppercase', color: 'var(--t3)' }}>{tNow('lp.again')}</div>
+              <div style={{ fontSize: 11.5, fontWeight: 700, color: readyCount >= 2 ? 'var(--grn-soft)' : 'var(--t3)', fontVariantNumeric: 'tabular-nums' }}>
                 {tNow('mp.readyCount', { n: readyCount, total: totalHere })}
               </div>
             </div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 4, marginBottom: 10 }}>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 7, marginBottom: 10 }}>
               {(players || []).map(p => (
-                <div key={p.user_id} style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13 }}>
-                  <span style={{ width: 20, height: 20, flexShrink: 0 }}><ProfilePic value={p.avatar} url={photos[p.user_id]} name={p.name} /></span>
-                  <span style={{ flex: 1, minWidth: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', color: p.ready ? 'var(--t1)' : 'var(--t3)', fontWeight: p.ready ? 700 : 600 }}>
-                    {p.name}{p.user_id === myPlayer?.user_id ? ` ${tNow('mp.you')}` : ''}
-                  </span>
+                <div key={p.user_id} className="mp-again-row" style={{ background: 'var(--s2)', border: `1px solid ${p.ready ? 'rgba(88,204,2,0.32)' : 'var(--border)'}` }}>
+                  <span style={{ width: 26, height: 26, flexShrink: 0 }}><ProfilePic value={p.avatar} url={photos[p.user_id]} name={p.name} /></span>
+                  <FitName className="mp-again-name" steps={AGAIN_NAME_STEP}>
+                    {p.name}{p.user_id === myPlayer?.user_id && (
+                      <span style={{ fontSize: 11, color: 'var(--t2)', fontWeight: 500, marginLeft: 6 }}>{tNow('mp.you')}</span>
+                    )}
+                  </FitName>
                   {/* Glyph as well as colour — the same rule the quiz options
                       follow, so this reads for red-green colour blindness. */}
-                  <span style={{ fontSize: 12, fontWeight: 800, color: p.ready ? 'var(--accent)' : 'var(--t3)' }}>
+                  <span style={{ flexShrink: 0, padding: '4px 10px', borderRadius: 999, fontSize: 11, fontWeight: 800, background: p.ready ? 'rgba(88,204,2,0.16)' : 'var(--s3)', color: p.ready ? 'var(--grn-soft)' : 'var(--t2)' }}>
                     {p.ready ? tNow('mp.isReady') : tNow('mp.isWaiting')}
                   </span>
                 </div>
@@ -2074,10 +2226,11 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
               <div style={{ color: '#FF6B6B', fontSize: 12.5, textAlign: 'center', marginTop: 8 }}>{nextError}</div>
             )}
           </div>
+          )}
           {/* Fallback for a room somebody has actually left — mints a fresh room
               and pulls them back by notification. Demoted below the board: it is
               the answer to "they're gone", not to "let's go again". */}
-          {onRematch && (
+          {onRematch && !cantReady && (
             <button
               onClick={handleRematch}
               disabled={rematching}
@@ -2092,12 +2245,12 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
           {/* Nothing happened, so there is no result. Offering "Share result"
               on a 0-0 abandoned lobby asks someone to broadcast their own
               disappointment under our name. */}
+          {/* Share and the Daily 7 are quiet pills with drawn icons (Direction A,
+              round 8): I'm ready is the one green thing on the screen. They were
+              green outlines led by a megaphone emoji and trailed by an arrow. */}
           {gamePlayed && (
-          <button
-            onClick={handleShareResult}
-            style={{ width: '100%', marginBottom: 10, padding: 14, borderRadius: 14, background: 'transparent', border: '1.5px solid rgba(88,204,2,0.5)', color: 'var(--accent)', fontFamily: 'inherit', fontSize: 15, fontWeight: 800, cursor: 'pointer' }}
-          >
-            {tNow('mp.shareResult')}
+          <button type="button" className="mp-quiet" onClick={handleShareResult}>
+            <Share size={17} strokeWidth={2.2} aria-hidden="true" />{tNow('mp.shareResult')}
           </button>
           )}
 {/* ⚠️ THE ONLY ROUTE OUT OF MULTIPLAYER THAT IS NOT AN EXIT. Measured
@@ -2108,17 +2261,13 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
               a daily habit on its own; the daily games can. Offered only when
               the parent says a daily is still open, so it never points at
               something already done. */}
-          {/* When no game happened this is the ONLY thing worth offering, so it
-              becomes the solid primary rather than an outline also-ran — the
-              screen's whole job is turning a dead room into a first play. */}
+          {/* A quiet pill when nobody played too (round 8, 3 Dec 2026). It was
+              the solid green there, a second green under I'm ready (or under
+              Start a new room when I am alone), so the room offered two play
+              buttons at once. The play-again button is the one green thing. */}
           {onPlayDaily && (
-            <button
-              onClick={onPlayDaily}
-              style={gamePlayed
-                ? { width: '100%', marginBottom: 10, padding: 14, borderRadius: 14, background: 'transparent', border: '1.5px solid rgba(88,204,2,0.5)', color: 'var(--accent)', fontFamily: 'inherit', fontSize: 15, fontWeight: 800, cursor: 'pointer' }
-                : { width: '100%', marginBottom: 10, padding: 14, borderRadius: 14, background: 'var(--accent)', border: 'none', color: 'var(--grn-ink)', fontFamily: 'inherit', fontSize: 15, fontWeight: 800, cursor: 'pointer' }}
-            >
-              {gamePlayed ? tNow('mp.notDoneD7') : tNow('mp.playD7')}
+            <button type="button" className="mp-quiet" onClick={onPlayDaily}>
+              <CalendarDays size={17} strokeWidth={2.2} aria-hidden="true" />{tNow('mp.playD7')}
             </button>
           )}
           <button

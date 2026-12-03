@@ -32,3 +32,39 @@ export function gameEverStarted(room, players) {
   if ((room.current_question ?? 0) > 0) return true;
   return (players || []).some((p) => (p.score || 0) > 0);
 }
+
+/**
+ * How a finished game came out for me: the ONE rule the XP award and the
+ * results screen both read (round 8, 3 Dec 2026).
+ *
+ * ⚠️ THE SCREEN AND THE AWARD USED TO DISAGREE. The award (MultiplayerLobby's
+ * ended effect) has always counted a win only when my metric is strictly above
+ * every opponent's. The screen instead named the first row of its sorted list
+ * the winner, and ties sort by who joined first. So a race that ended level
+ * told the earlier joiner "You won!" with confetti and the winner's XP, while
+ * the award paid them the non-winner's rate. Only the survival draw (everyone
+ * out on the same question) was handled.
+ *
+ * The metric is the one the room ranks by: survival is how long you lasted
+ * (still in beats any knock-out), race is points.
+ *
+ *   won    my metric is strictly above every opponent's (and there is one)
+ *   level  two or more players share the top metric: nobody won
+ *   alone  nobody else is left in the room (they left during the game)
+ */
+export function mpOutcome(players, myUserId, mode) {
+  const metric = (p) => mode === 'survival'
+    ? (p.eliminated_at_q == null ? Number.MAX_SAFE_INTEGER : p.eliminated_at_q)
+    : (p.score || 0);
+  const list = players || [];
+  const mine = list.find((p) => p.user_id === myUserId) || null;
+  const opps = list.filter((p) => p.user_id !== myUserId);
+  const top = list.length ? Math.max(...list.map(metric)) : 0;
+  const atTop = list.filter((p) => metric(p) === top).length;
+  return {
+    won: !!mine && opps.length > 0 && metric(mine) > Math.max(...opps.map(metric)),
+    level: list.length > 1 && atTop >= 2,
+    alone: !!mine && opps.length === 0,
+    metric,
+  };
+}
