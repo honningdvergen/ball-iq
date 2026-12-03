@@ -475,10 +475,20 @@ function fitTable(root) {
   const rows = [...tb.querySelectorAll(".lg-r")];
   rows.forEach((r) => delete r.dataset.fit);
   // One size for the whole table: if any name runs past one line, every name takes the 13.5 step.
-  const nm = (r) => r.querySelector(".lg-nm");
-  if (rows.some((r) => nm(r) && lines(nm(r)) > 1)) {
+  // A name "runs past one line" when its text's lines start more than half a line apart: the smaller
+  // "You" tag beside a name sits a few pixels lower on the same line and is not a second line.
+  const wraps = (r) => {
+    const el = r.querySelector(".lg-nm");
+    if (!el) return false;
+    const g = document.createRange();
+    g.selectNodeContents(el);
+    const tops = [...g.getClientRects()].filter((q) => q.width > 0).map((q) => q.top);
+    const half = (parseFloat(getComputedStyle(el).lineHeight) || 20) / 2;
+    return tops.length > 1 && Math.max(...tops) - Math.min(...tops) > half * (el.getBoundingClientRect().height / (el.offsetHeight || 1) || 1);
+  };
+  if (rows.some(wraps)) {
     rows.forEach((r) => { r.dataset.fit = "s"; });
-    rows.forEach((r) => { if (nm(r) && lines(nm(r)) > 1) r.dataset.fit = "w"; });
+    rows.forEach((r) => { if (wraps(r)) r.dataset.fit = "w"; });
   }
   const hs = rows.map((r) => r.getBoundingClientRect().height);
   const top = Math.max(0, ...hs);
