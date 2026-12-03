@@ -1,0 +1,1042 @@
+{
+ "players": {
+  "Q10520": {
+   "name": "David Beckham",
+   "era": "everyone else",
+   "found": 5,
+   "records": 5,
+   "measured": 0,
+   "passRules": 0,
+   "top": 0,
+   "topIfLarger": 0,
+   "rows": [
+    {
+     "id": "0c78cf2c-57da-4639-98a9-85eab93b5aee",
+     "title": "Madam Tusaudes, David Beckham",
+     "creator": "Martin Pettitt",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/95012874@N00/52807856034",
+     "url": "https://live.staticflickr.com/65535/52807856034_c8c1114a2e_b.jpg",
+     "w": 683,
+     "h": 1024,
+     "strike": "not a photograph of him (\"tussaud\" in its name, description or categories)"
+    },
+    {
+     "id": "30292f17-aa88-456d-ac7b-3a538528062c",
+     "title": "127 David Beckham (3)",
+     "creator": "The Fun Chronicles",
+     "licence": "CC0",
+     "page": "https://www.flickr.com/photos/196406308@N04/52945441939",
+     "url": "https://live.staticflickr.com/65535/52945441939_c1e5f03982_b.jpg",
+     "w": 768,
+     "h": 1024,
+     "strike": "not a photograph of him (\"tussaud\" in its name, description or categories)"
+    },
+    {
+     "id": "97045869-2401-43e7-8c31-4e650a0bf443",
+     "title": "126 David Beckham (2)",
+     "creator": "The Fun Chronicles",
+     "licence": "CC0",
+     "page": "https://www.flickr.com/photos/196406308@N04/52945295446",
+     "url": "https://live.staticflickr.com/65535/52945295446_cbf4f72c0d_b.jpg",
+     "w": 1024,
+     "h": 768,
+     "strike": "not a photograph of him (\"art\" in its name, description or categories)"
+    },
+    {
+     "id": "fd08d4a1-0cae-44c9-acdb-459941a9faf7",
+     "title": "Sweeter after difficulties: Dulcius ex asperis #Ferguson",
+     "creator": "dullhunk",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/14829735@N00/51960034751",
+     "url": "https://live.staticflickr.com/65535/51960034751_a842700d0f_b.jpg",
+     "w": 1024,
+     "h": 582,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "7de74f14-6c3e-4183-9ef8-520b70ccd685",
+     "title": "Everyone calls it #football apart from the Americans #soccer ⚽ 🇺🇲 🏈",
+     "creator": "dullhunk",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/14829735@N00/53520995395",
+     "url": "https://live.staticflickr.com/65535/53520995395_8a51ebfaf6_b.jpg",
+     "w": 1024,
+     "h": 582,
+     "strike": "the file does not name the player"
+    }
+   ]
+  },
+  "Q108111889": {
+   "name": "Gavi",
+   "era": "playing now",
+   "found": 67,
+   "records": 40,
+   "measured": 29,
+   "passRules": 0,
+   "top": 0,
+   "topIfLarger": 0,
+   "rows": [
+    {
+     "id": "2d990a38-7d5c-463c-8416-5ae88f4f1b54",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019322174",
+     "url": "https://live.staticflickr.com/65535/53019322174_3dc12a0b53_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "more than one face"
+    },
+    {
+     "id": "22294f04-f63e-47c4-9387-1c6c375eb1f8",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019549690",
+     "url": "https://live.staticflickr.com/65535/53019549690_253ee5af1b_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "688b5891-b1c0-4fab-8daa-e8849a8b0b03",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019160386",
+     "url": "https://live.staticflickr.com/65535/53019160386_c589a91a81_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "e2b7a748-3a0e-4496-b501-54ffc35c8dc4",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019322549",
+     "url": "https://live.staticflickr.com/65535/53019322549_38c15d3741_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "7aa36298-96d9-43c5-8fe9-7dc3e6b41529",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019643078",
+     "url": "https://live.staticflickr.com/65535/53019643078_61fa6d698d_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "f310b7a2-ef0e-40c8-b820-f0a623b74f21",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019642883",
+     "url": "https://live.staticflickr.com/65535/53019642883_cab462c201_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "4f4c37a4-499d-4365-b5a7-a6350089d5c4",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019325159",
+     "url": "https://live.staticflickr.com/65535/53019325159_2c8986f368_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "a18ca95f-424f-4ced-a18f-e94c5e415498",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019157286",
+     "url": "https://live.staticflickr.com/65535/53019157286_a84bfe4367_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "bb7a104e-b941-4fd5-9122-173df4105598",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019548260",
+     "url": "https://live.staticflickr.com/65535/53019548260_131736e95f_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "c89e0d9c-11a8-4cf2-8e7c-efa6fd818119",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019321489",
+     "url": "https://live.staticflickr.com/65535/53019321489_778cebe6bb_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "23bf89c2-bf3b-49df-8821-43888b0b9c6f",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019324959",
+     "url": "https://live.staticflickr.com/65535/53019324959_83eb510dd4_b.jpg",
+     "w": 683,
+     "h": 1024,
+     "strike": "no face"
+    },
+    {
+     "id": "637b955a-56f8-48fd-9594-0442b4da381d",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53018577507",
+     "url": "https://live.staticflickr.com/65535/53018577507_2d267d0a0a_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "6b6d7411-f265-479a-81fe-440ed41aa207",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019156876",
+     "url": "https://live.staticflickr.com/65535/53019156876_acfd421281_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "65ef9289-f675-4153-981a-ee6abd7161d0",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019324264",
+     "url": "https://live.staticflickr.com/65535/53019324264_ab01c93e0c_b.jpg",
+     "w": 683,
+     "h": 1024,
+     "strike": "no face"
+    },
+    {
+     "id": "69a38497-659d-4f7e-b20c-a49760ba9684",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019546975",
+     "url": "https://live.staticflickr.com/65535/53019546975_3d015e5e62_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "f92139ec-43b5-40c3-8ceb-a963cd6834c0",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019158941",
+     "url": "https://live.staticflickr.com/65535/53019158941_000cd95d35_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "5936eff9-8629-4a17-85a8-b40359623eae",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019322529",
+     "url": "https://live.staticflickr.com/65535/53019322529_25c4293a17_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "19a178e0-7109-41a3-9553-760a67b43408",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019324714",
+     "url": "https://live.staticflickr.com/65535/53019324714_e780bcd0fe_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "543009ad-fa6c-46ca-ae8d-b49b9507be95",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53018576412",
+     "url": "https://live.staticflickr.com/65535/53018576412_aca44725db_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "9ff34106-95da-4eec-8afd-82b861c59839",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019548335",
+     "url": "https://live.staticflickr.com/65535/53019548335_a76cb7d160_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "3940c98d-3744-477d-a588-2da479fafa53",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53018574722",
+     "url": "https://live.staticflickr.com/65535/53018574722_9da9962214_b.jpg",
+     "w": 683,
+     "h": 1024,
+     "strike": "no face"
+    },
+    {
+     "id": "05ad9e6a-817b-41fd-9e53-db6329c37ea2",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019547195",
+     "url": "https://live.staticflickr.com/65535/53019547195_8a06acfff5_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "f7088f36-5f71-40a7-b7d5-439ddaf9a003",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019641863",
+     "url": "https://live.staticflickr.com/65535/53019641863_e29e82cc3c_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "9c838126-1abb-4363-9652-183620b80b94",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019325274",
+     "url": "https://live.staticflickr.com/65535/53019325274_f8bb088669_b.jpg",
+     "w": 683,
+     "h": 1024,
+     "strike": "no face"
+    },
+    {
+     "id": "bc0b005e-e1bf-4418-9cf1-5d49fe993df0",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53018578087",
+     "url": "https://live.staticflickr.com/65535/53018578087_6f0036c6f2_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "4ad2c09a-4c5e-4e8d-b40a-e80a8176f8ea",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019641433",
+     "url": "https://live.staticflickr.com/65535/53019641433_66dcebc3f6_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "0ca233d7-1d44-4b91-bc43-675f4d869aa7",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019642348",
+     "url": "https://live.staticflickr.com/65535/53019642348_1a929e9f4d_b.jpg",
+     "w": 683,
+     "h": 1024,
+     "strike": "no face"
+    },
+    {
+     "id": "af9d24f6-4251-497c-856d-1952d19a08d0",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019322804",
+     "url": "https://live.staticflickr.com/65535/53019322804_e73f967a87_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "eae666bf-efd6-4dd4-bd2b-6857b4b712f1",
+     "title": "Gavi, Alessandria",
+     "creator": "Viaggia e Scopri",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/63098437@N04/53019549215",
+     "url": "https://live.staticflickr.com/65535/53019549215_6d03633aee_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "no face"
+    },
+    {
+     "id": "1332c3ec-10b7-4239-a69f-63c6279ee0c4",
+     "title": "©UNICEF/ECU/2021/Escobar",
+     "creator": "UNICEF Ecuador",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/37021522@N02/51900048325",
+     "url": "https://live.staticflickr.com/65535/51900048325_7e31a3987d_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "f4c0a882-b3d9-4d8f-814e-fd436879d93b",
+     "title": "Get out of",
+     "creator": "7C0",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/39453974@N04/52041186034",
+     "url": "https://live.staticflickr.com/65535/52041186034_821627af7e_b.jpg",
+     "w": 1024,
+     "h": 684,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "9e3b81c3-15c7-46e6-a026-8eebc176d01f",
+     "title": "Socialización de borrador de CONPES para la labor de defensa de DD. HH. llegó a Popayán",
+     "creator": "DNP_Colombia",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/142236467@N07/51555352974",
+     "url": "https://live.staticflickr.com/65535/51555352974_3a39ff92f3_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "204ef734-b2eb-408e-a618-d44912abe8cc",
+     "title": "Socialización de borrador de CONPES para la labor de defensa de DD. HH. llegó a Popayán",
+     "creator": "DNP_Colombia",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/142236467@N07/51553833292",
+     "url": "https://live.staticflickr.com/65535/51553833292_0d4850554c_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "e5d38962-d6c3-48b1-a51b-6c57fbe3e612",
+     "title": "©UNICEF/ECU/2021/Escobar",
+     "creator": "UNICEF Ecuador",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/37021522@N02/51899398866",
+     "url": "https://live.staticflickr.com/65535/51899398866_389b18190f_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "441b3ed9-06ac-4fa3-ae5e-682d68c46400",
+     "title": "©UNICEF/ECU/2021/Escobar",
+     "creator": "UNICEF Ecuador",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/37021522@N02/51900048650",
+     "url": "https://live.staticflickr.com/65535/51900048650_0bdd00d620_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "1a01c8e5-2a41-4366-8d0a-537e35d592fe",
+     "title": "©UNICEF/ECU/2021/Escobar",
+     "creator": "UNICEF Ecuador",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/37021522@N02/51900049040",
+     "url": "https://live.staticflickr.com/65535/51900049040_c5d7bdcc07_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "208f9cd6-8c91-4bf3-beed-adbbf1bb3ca3",
+     "title": "©UNICEF/ECU/2021/Escobar",
+     "creator": "UNICEF Ecuador",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/37021522@N02/51899488438",
+     "url": "https://live.staticflickr.com/65535/51899488438_394b6ec702_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "d0931bff-7b7c-4abe-9bb5-76cb03b2d41e",
+     "title": "©UNICEF/ECU/2021/Escobar",
+     "creator": "UNICEF Ecuador",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/37021522@N02/51899725344",
+     "url": "https://live.staticflickr.com/65535/51899725344_57dd2993b6_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "1d5601d9-1696-48f5-a1f0-ccc19af51801",
+     "title": "©UNICEF/ECU/2021/Escobar",
+     "creator": "UNICEF Ecuador",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/37021522@N02/51898440927",
+     "url": "https://live.staticflickr.com/65535/51898440927_ebafbc6684_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "9a37a692-be32-4f27-85cc-f74269da7c18",
+     "title": "©UNICEF/ECU/2021/Escobar",
+     "creator": "UNICEF Ecuador",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/37021522@N02/51899485903",
+     "url": "https://live.staticflickr.com/65535/51899485903_c4f68f08c5_b.jpg",
+     "w": 1024,
+     "h": 683,
+     "strike": "the file does not name the player"
+    }
+   ]
+  },
+  "Q13014035": {
+   "name": "Jordan Pickford",
+   "era": "playing now",
+   "found": 0,
+   "records": 0,
+   "measured": 0,
+   "passRules": 0,
+   "top": 0,
+   "topIfLarger": 0,
+   "rows": []
+  },
+  "Q142794": {
+   "name": "Neymar",
+   "era": "playing now",
+   "found": 3,
+   "records": 3,
+   "measured": 2,
+   "passRules": 1,
+   "top": 0,
+   "topIfLarger": 0,
+   "rows": [
+    {
+     "id": "525a5f3c-8a62-4684-95d4-7c1983c66eca",
+     "title": "Neymar",
+     "creator": "bongdaluer",
+     "licence": "Public domain",
+     "page": "https://www.flickr.com/photos/198400310@N06/53545884257",
+     "url": "https://live.staticflickr.com/65535/53545884257_060e95cffd_b.jpg",
+     "w": 503,
+     "h": 1024,
+     "strike": "more than one face"
+    },
+    {
+     "id": "172ae0f0-4d58-4b2e-9449-ddb274edbac4",
+     "title": "POST-CARD-MONTAGEM---neymar",
+     "creator": "soccerdigital",
+     "licence": "Public domain",
+     "page": "https://www.flickr.com/photos/132986455@N04/52951385222",
+     "url": "https://live.staticflickr.com/65535/52951385222_493b3210d2_b.jpg",
+     "w": 819,
+     "h": 1024,
+     "measures": {
+      "yaw": -3,
+      "roll": 3,
+      "eyes": 2,
+      "noseOffset": 0.009,
+      "sharp": 799,
+      "quality": 0.57,
+      "lum": 172,
+      "faceShare": 0.42,
+      "pitch": 1,
+      "facePx": 104
+     },
+     "flags": [
+      "smallFace"
+     ],
+     "top": false,
+     "topIfOriginalAtLeast": null,
+     "below": [
+      "flags: smallFace",
+      "sharpness 799",
+      "undated (Openverse gives no date)"
+     ],
+     "score": 69
+    },
+    {
+     "id": "339c70a2-62f4-4573-938c-b9be2f300601",
+     "title": "PYRAMIDE CÔTÉ EST",
+     "creator": "marsupilami92",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/41538865@N06/52565018638",
+     "url": "https://live.staticflickr.com/65535/52565018638_e3a0ec7cc7_b.jpg",
+     "w": 1024,
+     "h": 768,
+     "strike": "the file does not name the player"
+    }
+   ]
+  },
+  "Q1835": {
+   "name": "Zinedine Zidane",
+   "era": "everyone else",
+   "found": 1,
+   "records": 1,
+   "measured": 0,
+   "passRules": 0,
+   "top": 0,
+   "topIfLarger": 0,
+   "rows": [
+    {
+     "id": "d7eb8d13-a92b-4b9b-b99b-f9f18ed54fcb",
+     "title": "Ne pas regardé en arrière",
+     "creator": "Fan.D & Dav.C Photgraphy",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/98815931@N07/51784517037",
+     "url": "https://live.staticflickr.com/65535/51784517037_971a909eec_b.jpg",
+     "w": 460,
+     "h": 1024,
+     "strike": "the file does not name the player"
+    }
+   ]
+  },
+  "Q1912": {
+   "name": "Karim Benzema",
+   "era": "playing now",
+   "found": 2,
+   "records": 2,
+   "measured": 0,
+   "passRules": 0,
+   "top": 0,
+   "topIfLarger": 0,
+   "rows": [
+    {
+     "id": "303caeb2-852f-4746-9177-c26fdc6fbd9f",
+     "title": "202211_0227",
+     "creator": "etienne.baudon",
+     "licence": "Public domain",
+     "page": "https://www.flickr.com/photos/186165403@N05/52496789371",
+     "url": "https://live.staticflickr.com/65535/52496789371_f8db439ee9_b.jpg",
+     "w": 768,
+     "h": 1024,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "0dffc720-f954-4a38-b1df-127e78267fec",
+     "title": "202210_0152",
+     "creator": "etienne.baudon",
+     "licence": "Public domain",
+     "page": "https://www.flickr.com/photos/186165403@N05/52467817680",
+     "url": "https://live.staticflickr.com/65535/52467817680_cee2d0afa4_b.jpg",
+     "w": 768,
+     "h": 1024,
+     "strike": "the file does not name the player"
+    }
+   ]
+  },
+  "Q26932598": {
+   "name": "Achraf Hakimi",
+   "era": "playing now",
+   "found": 0,
+   "records": 0,
+   "measured": 0,
+   "passRules": 0,
+   "top": 0,
+   "topIfLarger": 0,
+   "rows": []
+  },
+  "Q45901": {
+   "name": "Thierry Henry",
+   "era": "everyone else",
+   "found": 32,
+   "records": 31,
+   "measured": 0,
+   "passRules": 0,
+   "top": 0,
+   "topIfLarger": 0,
+   "rows": [
+    {
+     "id": "ab247a99-6fe3-4220-9a71-065dde6c8686",
+     "title": "Thierry Henry, by Paul Don Smith",
+     "creator": "Matt From London",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/57868312@N00/53680799052",
+     "url": "https://live.staticflickr.com/65535/53680799052_41962a885e_b.jpg",
+     "w": 1024,
+     "h": 768,
+     "strike": "not a photograph of him (\"streetart\" in its name, description or categories)"
+    },
+    {
+     "id": "b974a9bd-301a-4db8-967b-784503053b02",
+     "title": "Thierry Henry Statue by Margot Roulleau-Gallais, Arsenal Stadium Grounds",
+     "creator": "Loz Flowers",
+     "licence": "CC BY-SA 2.0",
+     "page": "https://www.flickr.com/photos/99245765@N00/53537002180",
+     "url": "https://live.staticflickr.com/65535/53537002180_49749f39ff_b.jpg",
+     "w": 768,
+     "h": 1024,
+     "strike": "not a photograph of him (\"Statue\" in its name, description or categories)"
+    },
+    {
+     "id": "498dc0af-e5e5-4e8b-b36a-aab994d98244",
+     "title": "Thierry Henry Statue by Margot Roulleau-Gallais, Arsenal Stadium Grounds",
+     "creator": "Loz Flowers",
+     "licence": "CC BY-SA 2.0",
+     "page": "https://www.flickr.com/photos/99245765@N00/53536770738",
+     "url": "https://live.staticflickr.com/65535/53536770738_c5b5ce0212_b.jpg",
+     "w": 683,
+     "h": 1024,
+     "strike": "not a photograph of him (\"Statue\" in its name, description or categories)"
+    },
+    {
+     "id": "de31849a-c0de-40bd-bb26-e43d240722db",
+     "title": "HM1_7442",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649686749",
+     "url": "https://live.staticflickr.com/65535/51649686749_e11908bc83_b.jpg",
+     "w": 1024,
+     "h": 649,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "ce5aa2d0-db7c-4395-9aa3-1fa3c3a4d07c",
+     "title": "HM3_3916",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649869685",
+     "url": "https://live.staticflickr.com/65535/51649869685_0a121fa0d9_b.jpg",
+     "w": 1024,
+     "h": 666,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "6bf2ff0c-cf66-4a96-8525-63bbc5d212d6",
+     "title": "HM3_4060",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51648227152",
+     "url": "https://live.staticflickr.com/65535/51648227152_4e2d2e9493_b.jpg",
+     "w": 1024,
+     "h": 659,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "17d6b76b-a2f5-4baf-8c12-2964b0265550",
+     "title": "DG1_8737a",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649035951",
+     "url": "https://live.staticflickr.com/65535/51649035951_eb2c0a9656_b.jpg",
+     "w": 1024,
+     "h": 706,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "bb1fd766-e13f-48fd-bd16-411f76b14f0a",
+     "title": "HM1_7499",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649880875",
+     "url": "https://live.staticflickr.com/65535/51649880875_54785b39e0_b.jpg",
+     "w": 1024,
+     "h": 638,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "d74384a7-4c89-44de-9a8f-b1af23dfe619",
+     "title": "HM1_7509",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649686969",
+     "url": "https://live.staticflickr.com/65535/51649686969_30fb58401a_b.jpg",
+     "w": 1024,
+     "h": 672,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "dcd866b1-e84c-496b-9c1c-7db678594b5b",
+     "title": "HM1_7532",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649251738",
+     "url": "https://live.staticflickr.com/65535/51649251738_ed1a027114_b.jpg",
+     "w": 1024,
+     "h": 560,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "41d5ecf5-eeda-4679-ba81-4265928534a8",
+     "title": "HM1_7544",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649252008",
+     "url": "https://live.staticflickr.com/65535/51649252008_c83b0d60fe_b.jpg",
+     "w": 1024,
+     "h": 646,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "4b3600e0-0c68-4f63-a2e5-afd5ca36e7e2",
+     "title": "HM3_4014",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649058936",
+     "url": "https://live.staticflickr.com/65535/51649058936_5dba889a0f_b.jpg",
+     "w": 1024,
+     "h": 701,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "714a03d5-fe3c-4392-a62b-a46d486441a6",
+     "title": "HM3_3912",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51648183857",
+     "url": "https://live.staticflickr.com/65535/51648183857_dae265d777_b.jpg",
+     "w": 1024,
+     "h": 699,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "4cb0c21f-4331-4b68-a578-7d38760ed153",
+     "title": "HM3_3906",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649241978",
+     "url": "https://live.staticflickr.com/65535/51649241978_2c3c1f74fc_b.jpg",
+     "w": 1024,
+     "h": 663,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "1c169e93-b3ab-4c41-ae93-064f0446230e",
+     "title": "HM3_3959",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649014161",
+     "url": "https://live.staticflickr.com/65535/51649014161_03234200d7_b.jpg",
+     "w": 1024,
+     "h": 666,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "95b9a367-2208-4ba3-89dd-04042112f404",
+     "title": "HM1_7483",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649244338",
+     "url": "https://live.staticflickr.com/65535/51649244338_07de90d08f_b.jpg",
+     "w": 1024,
+     "h": 618,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "6edc8420-515b-4e24-832b-de0442fae897",
+     "title": "HM3_3946",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649869610",
+     "url": "https://live.staticflickr.com/65535/51649869610_389e6ed3cd_b.jpg",
+     "w": 786,
+     "h": 1024,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "7305459e-2a01-4956-978d-8fc977686fe2",
+     "title": "HM3_3950",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649675689",
+     "url": "https://live.staticflickr.com/65535/51649675689_563de0ba64_b.jpg",
+     "w": 1024,
+     "h": 692,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "5d05e651-7830-4a47-80a2-127650ad9666",
+     "title": "HM3_3986",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51648186197",
+     "url": "https://live.staticflickr.com/65535/51648186197_d5f26d6f4c_b.jpg",
+     "w": 1024,
+     "h": 681,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "3ee93535-9dfb-4dca-8632-eec3608ea4a5",
+     "title": "HM3_3974",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649018266",
+     "url": "https://live.staticflickr.com/65535/51649018266_b365fd0eee_b.jpg",
+     "w": 1024,
+     "h": 691,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "6065882f-c419-4be9-b7d8-7b3628b5ef6c",
+     "title": "HM1_7423",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649026086",
+     "url": "https://live.staticflickr.com/65535/51649026086_294a9b7030_b.jpg",
+     "w": 1024,
+     "h": 650,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "976ebbed-8343-484e-b930-95e33b08cdfb",
+     "title": "DG1_8717",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649263408",
+     "url": "https://live.staticflickr.com/65535/51649263408_21fb86f1c3_b.jpg",
+     "w": 1024,
+     "h": 753,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "f0a775f5-daf6-4c81-bbdb-fc9c3a4e976b",
+     "title": "DG1_8730",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649263333",
+     "url": "https://live.staticflickr.com/65535/51649263333_2fedb5f8f0_b.jpg",
+     "w": 1024,
+     "h": 666,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "98f55185-9fa3-4284-a09e-c9bf80985361",
+     "title": "DG1_8737",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649697279",
+     "url": "https://live.staticflickr.com/65535/51649697279_4dd0d78b75_b.jpg",
+     "w": 1024,
+     "h": 684,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "bdb3c8ec-7825-4009-808d-971dddeb801d",
+     "title": "DG4_1045",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649037171",
+     "url": "https://live.staticflickr.com/65535/51649037171_fd6d8049f9_b.jpg",
+     "w": 1024,
+     "h": 676,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "e4699e9d-0519-40ee-8c2c-8da4653a25e7",
+     "title": "HM3_4068",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649059036",
+     "url": "https://live.staticflickr.com/65535/51649059036_438a5e4a4f_b.jpg",
+     "w": 861,
+     "h": 1024,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "c427bdfa-a096-4643-9e47-d05c49655261",
+     "title": "HM1_7430",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649880790",
+     "url": "https://live.staticflickr.com/65535/51649880790_7db132baec_b.jpg",
+     "w": 1024,
+     "h": 654,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "38c283b7-dc73-433d-a935-6f1c8ceb9d5d",
+     "title": "HM3_4071",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649721049",
+     "url": "https://live.staticflickr.com/65535/51649721049_be47ceb715_b.jpg",
+     "w": 1024,
+     "h": 678,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "0cad6135-c894-4a6f-9cae-7bf0702b0008",
+     "title": "HM1_7410",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649285318",
+     "url": "https://live.staticflickr.com/65535/51649285318_94fc4a24ba_b.jpg",
+     "w": 1024,
+     "h": 659,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "9f743c3c-0675-431e-a471-4a4869cf996a",
+     "title": "DG1_8738",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649233603",
+     "url": "https://live.staticflickr.com/65535/51649233603_8205892aa6_b.jpg",
+     "w": 1024,
+     "h": 715,
+     "strike": "the file does not name the player"
+    },
+    {
+     "id": "bf264ec8-50ce-4826-99ac-96ff4e38c041",
+     "title": "Poster premiere Giacomo Meyerbeer's opera",
+     "creator": null,
+     "licence": "CC0",
+     "page": "https://www.rawpixel.com/image/7666823/image-paper-art-vintage",
+     "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA4L2xyL3drNzk5NDYzNTQtaW1hZ2UuanBn.jpg",
+     "w": 6460,
+     "h": 8364,
+     "strike": "licence, author or format"
+    }
+   ]
+  },
+  "Q94699949": {
+   "name": "Florian Wirtz",
+   "era": "playing now",
+   "found": 0,
+   "records": 0,
+   "measured": 0,
+   "passRules": 0,
+   "top": 0,
+   "topIfLarger": 0,
+   "rows": []
+  }
+ },
+ "tool": "Apple Vision (scripts/facebox/portrait.swift) through pass 3 judge() and headCrop",
+ "top": {
+  "yaw": 18,
+  "pitch": 10,
+  "sharp": 1000,
+  "faceOrigPx": 600,
+  "recentFrom": 2022
+ },
+ "measuredAt": "Openverse's largest linked size (Flickr _b, 1024 px)"
+}

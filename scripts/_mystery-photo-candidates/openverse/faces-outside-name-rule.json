@@ -1,0 +1,711 @@
+{
+ "players": {
+  "Q45901": {
+   "name": "Thierry Henry",
+   "era": "everyone else",
+   "found": 32,
+   "records": 31,
+   "measured": 27,
+   "passRules": 13,
+   "top": 0,
+   "topIfLarger": 0,
+   "rows": [
+    {
+     "id": "ab247a99-6fe3-4220-9a71-065dde6c8686",
+     "title": "Thierry Henry, by Paul Don Smith",
+     "creator": "Matt From London",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/57868312@N00/53680799052",
+     "url": "https://live.staticflickr.com/65535/53680799052_41962a885e_b.jpg",
+     "w": 1024,
+     "h": 768,
+     "strike": "not a photograph of him (\"streetart\" in its name, description or categories)"
+    },
+    {
+     "id": "b974a9bd-301a-4db8-967b-784503053b02",
+     "title": "Thierry Henry Statue by Margot Roulleau-Gallais, Arsenal Stadium Grounds",
+     "creator": "Loz Flowers",
+     "licence": "CC BY-SA 2.0",
+     "page": "https://www.flickr.com/photos/99245765@N00/53537002180",
+     "url": "https://live.staticflickr.com/65535/53537002180_49749f39ff_b.jpg",
+     "w": 768,
+     "h": 1024,
+     "strike": "not a photograph of him (\"Statue\" in its name, description or categories)"
+    },
+    {
+     "id": "498dc0af-e5e5-4e8b-b36a-aab994d98244",
+     "title": "Thierry Henry Statue by Margot Roulleau-Gallais, Arsenal Stadium Grounds",
+     "creator": "Loz Flowers",
+     "licence": "CC BY-SA 2.0",
+     "page": "https://www.flickr.com/photos/99245765@N00/53536770738",
+     "url": "https://live.staticflickr.com/65535/53536770738_c5b5ce0212_b.jpg",
+     "w": 683,
+     "h": 1024,
+     "strike": "not a photograph of him (\"Statue\" in its name, description or categories)"
+    },
+    {
+     "id": "de31849a-c0de-40bd-bb26-e43d240722db",
+     "title": "HM1_7442",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649686749",
+     "url": "https://live.staticflickr.com/65535/51649686749_e11908bc83_b.jpg",
+     "w": 1024,
+     "h": 649,
+     "strike": "more than one face"
+    },
+    {
+     "id": "ce5aa2d0-db7c-4395-9aa3-1fa3c3a4d07c",
+     "title": "HM3_3916",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649869685",
+     "url": "https://live.staticflickr.com/65535/51649869685_0a121fa0d9_b.jpg",
+     "w": 1024,
+     "h": 666,
+     "measures": {
+      "yaw": -33,
+      "roll": -1,
+      "eyes": 2,
+      "noseOffset": 0.176,
+      "sharp": 605,
+      "quality": 0.43,
+      "lum": 72,
+      "faceShare": 0.421,
+      "pitch": 3,
+      "facePx": 163
+     },
+     "flags": [
+      "wide"
+     ],
+     "top": false,
+     "topIfOriginalAtLeast": null,
+     "below": [
+      "flags: wide",
+      "turned -33°",
+      "sharpness 605"
+     ],
+     "score": 52
+    },
+    {
+     "id": "6bf2ff0c-cf66-4a96-8525-63bbc5d212d6",
+     "title": "HM3_4060",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51648227152",
+     "url": "https://live.staticflickr.com/65535/51648227152_4e2d2e9493_b.jpg",
+     "w": 1024,
+     "h": 659,
+     "strike": "more than one face"
+    },
+    {
+     "id": "17d6b76b-a2f5-4baf-8c12-2964b0265550",
+     "title": "DG1_8737a",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649035951",
+     "url": "https://live.staticflickr.com/65535/51649035951_eb2c0a9656_b.jpg",
+     "w": 1024,
+     "h": 706,
+     "measures": {
+      "yaw": -1,
+      "roll": 2,
+      "eyes": 2,
+      "noseOffset": 0.02,
+      "sharp": 2306,
+      "quality": 0.61,
+      "lum": 98,
+      "faceShare": 0.42,
+      "pitch": 4,
+      "facePx": 162
+     },
+     "flags": [
+      "wide",
+      "offCentre"
+     ],
+     "top": false,
+     "topIfOriginalAtLeast": null,
+     "below": [
+      "flags: wide, offCentre"
+     ],
+     "score": 78
+    },
+    {
+     "id": "bb1fd766-e13f-48fd-bd16-411f76b14f0a",
+     "title": "HM1_7499",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649880875",
+     "url": "https://live.staticflickr.com/65535/51649880875_54785b39e0_b.jpg",
+     "w": 1024,
+     "h": 638,
+     "measures": {
+      "yaw": -27,
+      "roll": 5,
+      "eyes": 2,
+      "noseOffset": 0.154,
+      "sharp": 319,
+      "quality": 0.45,
+      "lum": 73,
+      "faceShare": 0.42,
+      "pitch": -6,
+      "facePx": 89
+     },
+     "flags": [
+      "smallFace",
+      "wide"
+     ],
+     "top": false,
+     "topIfOriginalAtLeast": null,
+     "below": [
+      "flags: smallFace, wide",
+      "turned -27°",
+      "sharpness 319"
+     ],
+     "score": 39
+    },
+    {
+     "id": "d74384a7-4c89-44de-9a8f-b1af23dfe619",
+     "title": "HM1_7509",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649686969",
+     "url": "https://live.staticflickr.com/65535/51649686969_30fb58401a_b.jpg",
+     "w": 1024,
+     "h": 672,
+     "strike": "profile: not facing the camera"
+    },
+    {
+     "id": "dcd866b1-e84c-496b-9c1c-7db678594b5b",
+     "title": "HM1_7532",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649251738",
+     "url": "https://live.staticflickr.com/65535/51649251738_ed1a027114_b.jpg",
+     "w": 1024,
+     "h": 560,
+     "strike": "more than one face"
+    },
+    {
+     "id": "41d5ecf5-eeda-4679-ba81-4265928534a8",
+     "title": "HM1_7544",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649252008",
+     "url": "https://live.staticflickr.com/65535/51649252008_c83b0d60fe_b.jpg",
+     "w": 1024,
+     "h": 646,
+     "strike": "more than one face"
+    },
+    {
+     "id": "4b3600e0-0c68-4f63-a2e5-afd5ca36e7e2",
+     "title": "HM3_4014",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649058936",
+     "url": "https://live.staticflickr.com/65535/51649058936_5dba889a0f_b.jpg",
+     "w": 1024,
+     "h": 701,
+     "strike": "no face"
+    },
+    {
+     "id": "714a03d5-fe3c-4392-a62b-a46d486441a6",
+     "title": "HM3_3912",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51648183857",
+     "url": "https://live.staticflickr.com/65535/51648183857_dae265d777_b.jpg",
+     "w": 1024,
+     "h": 699,
+     "strike": "profile: not facing the camera"
+    },
+    {
+     "id": "4cb0c21f-4331-4b68-a578-7d38760ed153",
+     "title": "HM3_3906",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649241978",
+     "url": "https://live.staticflickr.com/65535/51649241978_2c3c1f74fc_b.jpg",
+     "w": 1024,
+     "h": 663,
+     "measures": {
+      "yaw": -29,
+      "roll": 9,
+      "eyes": 2,
+      "noseOffset": 0.167,
+      "sharp": 533,
+      "quality": 0.48,
+      "lum": 69,
+      "faceShare": 0.42,
+      "pitch": -9,
+      "facePx": 159
+     },
+     "flags": [
+      "dark",
+      "wide"
+     ],
+     "top": false,
+     "topIfOriginalAtLeast": null,
+     "below": [
+      "flags: dark, wide",
+      "turned -29°",
+      "sharpness 533"
+     ],
+     "score": 29
+    },
+    {
+     "id": "1c169e93-b3ab-4c41-ae93-064f0446230e",
+     "title": "HM3_3959",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649014161",
+     "url": "https://live.staticflickr.com/65535/51649014161_03234200d7_b.jpg",
+     "w": 1024,
+     "h": 666,
+     "measures": {
+      "yaw": -13,
+      "roll": 12,
+      "eyes": 2,
+      "noseOffset": 0.086,
+      "sharp": 1210,
+      "quality": 0.34,
+      "lum": 67,
+      "faceShare": 0.42,
+      "pitch": -4,
+      "facePx": 158
+     },
+     "flags": [
+      "dark",
+      "wide",
+      "offCentre"
+     ],
+     "top": false,
+     "topIfOriginalAtLeast": null,
+     "below": [
+      "flags: dark, wide, offCentre"
+     ],
+     "score": 42
+    },
+    {
+     "id": "95b9a367-2208-4ba3-89dd-04042112f404",
+     "title": "HM1_7483",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649244338",
+     "url": "https://live.staticflickr.com/65535/51649244338_07de90d08f_b.jpg",
+     "w": 1024,
+     "h": 618,
+     "measures": {
+      "yaw": -7,
+      "roll": 8,
+      "eyes": 2,
+      "noseOffset": 0.04,
+      "sharp": 620,
+      "quality": 0.42,
+      "lum": 73,
+      "faceShare": 0.42,
+      "pitch": -1,
+      "facePx": 99
+     },
+     "flags": [
+      "smallFace",
+      "wide"
+     ],
+     "top": false,
+     "topIfOriginalAtLeast": null,
+     "below": [
+      "flags: smallFace, wide",
+      "sharpness 620"
+     ],
+     "score": 64
+    },
+    {
+     "id": "6edc8420-515b-4e24-832b-de0442fae897",
+     "title": "HM3_3946",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649869610",
+     "url": "https://live.staticflickr.com/65535/51649869610_389e6ed3cd_b.jpg",
+     "w": 786,
+     "h": 1024,
+     "measures": {
+      "yaw": -13,
+      "roll": 12,
+      "eyes": 2,
+      "noseOffset": 0.079,
+      "sharp": 1070,
+      "quality": 0.46,
+      "lum": 48,
+      "faceShare": 0.42,
+      "pitch": -3,
+      "facePx": 182
+     },
+     "flags": [
+      "dark"
+     ],
+     "top": false,
+     "topIfOriginalAtLeast": null,
+     "below": [
+      "flags: dark"
+     ],
+     "score": 46
+    },
+    {
+     "id": "7305459e-2a01-4956-978d-8fc977686fe2",
+     "title": "HM3_3950",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649675689",
+     "url": "https://live.staticflickr.com/65535/51649675689_563de0ba64_b.jpg",
+     "w": 1024,
+     "h": 692,
+     "strike": "profile: not facing the camera"
+    },
+    {
+     "id": "5d05e651-7830-4a47-80a2-127650ad9666",
+     "title": "HM3_3986",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51648186197",
+     "url": "https://live.staticflickr.com/65535/51648186197_d5f26d6f4c_b.jpg",
+     "w": 1024,
+     "h": 681,
+     "measures": {
+      "yaw": 21,
+      "roll": 12,
+      "eyes": 2,
+      "noseOffset": 0.13,
+      "sharp": 918,
+      "quality": 0.52,
+      "lum": 79,
+      "faceShare": 0.419,
+      "pitch": 5,
+      "facePx": 130
+     },
+     "flags": [
+      "smallFace",
+      "wide"
+     ],
+     "top": false,
+     "topIfOriginalAtLeast": null,
+     "below": [
+      "flags: smallFace, wide",
+      "turned 21°",
+      "sharpness 918"
+     ],
+     "score": 56
+    },
+    {
+     "id": "3ee93535-9dfb-4dca-8632-eec3608ea4a5",
+     "title": "HM3_3974",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649018266",
+     "url": "https://live.staticflickr.com/65535/51649018266_b365fd0eee_b.jpg",
+     "w": 1024,
+     "h": 691,
+     "measures": {
+      "yaw": 1,
+      "roll": 1,
+      "eyes": 2,
+      "noseOffset": 0.002,
+      "sharp": 951,
+      "quality": 0.39,
+      "lum": 74,
+      "faceShare": 0.42,
+      "pitch": 10,
+      "facePx": 205
+     },
+     "flags": [
+      "wide",
+      "offCentre"
+     ],
+     "top": false,
+     "topIfOriginalAtLeast": null,
+     "below": [
+      "flags: wide, offCentre",
+      "tilted 10°",
+      "sharpness 951"
+     ],
+     "score": 86
+    },
+    {
+     "id": "6065882f-c419-4be9-b7d8-7b3628b5ef6c",
+     "title": "HM1_7423",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649026086",
+     "url": "https://live.staticflickr.com/65535/51649026086_294a9b7030_b.jpg",
+     "w": 1024,
+     "h": 650,
+     "measures": {
+      "yaw": 30,
+      "roll": -2,
+      "eyes": 2,
+      "noseOffset": 0.145,
+      "sharp": 735,
+      "quality": 0.72,
+      "lum": 56,
+      "faceShare": 0.437,
+      "pitch": -4,
+      "facePx": 284
+     },
+     "flags": [
+      "dark",
+      "wide"
+     ],
+     "top": false,
+     "topIfOriginalAtLeast": null,
+     "below": [
+      "flags: dark, wide",
+      "turned 30°",
+      "sharpness 735"
+     ],
+     "score": 45
+    },
+    {
+     "id": "976ebbed-8343-484e-b930-95e33b08cdfb",
+     "title": "DG1_8717",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649263408",
+     "url": "https://live.staticflickr.com/65535/51649263408_21fb86f1c3_b.jpg",
+     "w": 1024,
+     "h": 753,
+     "strike": "more than one face"
+    },
+    {
+     "id": "f0a775f5-daf6-4c81-bbdb-fc9c3a4e976b",
+     "title": "DG1_8730",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649263333",
+     "url": "https://live.staticflickr.com/65535/51649263333_2fedb5f8f0_b.jpg",
+     "w": 1024,
+     "h": 666,
+     "strike": "more than one face"
+    },
+    {
+     "id": "98f55185-9fa3-4284-a09e-c9bf80985361",
+     "title": "DG1_8737",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649697279",
+     "url": "https://live.staticflickr.com/65535/51649697279_4dd0d78b75_b.jpg",
+     "w": 1024,
+     "h": 684,
+     "measures": {
+      "yaw": -2,
+      "roll": -1,
+      "eyes": 2,
+      "noseOffset": 0.018,
+      "sharp": 2104,
+      "quality": 0.6,
+      "lum": 91,
+      "faceShare": 0.42,
+      "pitch": 2,
+      "facePx": 120
+     },
+     "flags": [
+      "smallFace",
+      "wide"
+     ],
+     "top": false,
+     "topIfOriginalAtLeast": null,
+     "below": [
+      "flags: smallFace, wide"
+     ],
+     "score": 71
+    },
+    {
+     "id": "bdb3c8ec-7825-4009-808d-971dddeb801d",
+     "title": "DG4_1045",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649037171",
+     "url": "https://live.staticflickr.com/65535/51649037171_fd6d8049f9_b.jpg",
+     "w": 1024,
+     "h": 676,
+     "strike": "no face"
+    },
+    {
+     "id": "e4699e9d-0519-40ee-8c2c-8da4653a25e7",
+     "title": "HM3_4068",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649059036",
+     "url": "https://live.staticflickr.com/65535/51649059036_438a5e4a4f_b.jpg",
+     "w": 861,
+     "h": 1024,
+     "measures": {
+      "yaw": 7,
+      "roll": 8,
+      "eyes": 2,
+      "noseOffset": 0.055,
+      "sharp": 732,
+      "quality": 0.46,
+      "lum": 104,
+      "faceShare": 0.421,
+      "pitch": 17,
+      "facePx": 83
+     },
+     "flags": [
+      "smallFace",
+      "lookingDown"
+     ],
+     "top": false,
+     "topIfOriginalAtLeast": null,
+     "below": [
+      "flags: smallFace, lookingDown",
+      "tilted 17°",
+      "sharpness 732"
+     ],
+     "score": 61
+    },
+    {
+     "id": "c427bdfa-a096-4643-9e47-d05c49655261",
+     "title": "HM1_7430",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649880790",
+     "url": "https://live.staticflickr.com/65535/51649880790_7db132baec_b.jpg",
+     "w": 1024,
+     "h": 654,
+     "strike": "profile: not facing the camera"
+    },
+    {
+     "id": "38c283b7-dc73-433d-a935-6f1c8ceb9d5d",
+     "title": "HM3_4071",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649721049",
+     "url": "https://live.staticflickr.com/65535/51649721049_be47ceb715_b.jpg",
+     "w": 1024,
+     "h": 678,
+     "strike": "more than one face"
+    },
+    {
+     "id": "0cad6135-c894-4a6f-9cae-7bf0702b0008",
+     "title": "HM1_7410",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649285318",
+     "url": "https://live.staticflickr.com/65535/51649285318_94fc4a24ba_b.jpg",
+     "w": 1024,
+     "h": 659,
+     "strike": "profile: not facing the camera"
+    },
+    {
+     "id": "9f743c3c-0675-431e-a471-4a4869cf996a",
+     "title": "DG1_8738",
+     "creator": "Web Summit",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/74711243@N06/51649233603",
+     "url": "https://live.staticflickr.com/65535/51649233603_8205892aa6_b.jpg",
+     "w": 1024,
+     "h": 715,
+     "measures": {
+      "yaw": 2,
+      "roll": 1,
+      "eyes": 2,
+      "noseOffset": 0.009,
+      "sharp": 2809,
+      "quality": 0.63,
+      "lum": 88,
+      "faceShare": 0.419,
+      "pitch": -1,
+      "facePx": 119
+     },
+     "flags": [
+      "smallFace",
+      "wide"
+     ],
+     "top": false,
+     "topIfOriginalAtLeast": null,
+     "below": [
+      "flags: smallFace, wide"
+     ],
+     "score": 71
+    },
+    {
+     "id": "bf264ec8-50ce-4826-99ac-96ff4e38c041",
+     "title": "Poster premiere Giacomo Meyerbeer's opera",
+     "creator": null,
+     "licence": "CC0",
+     "page": "https://www.rawpixel.com/image/7666823/image-paper-art-vintage",
+     "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA4L2xyL3drNzk5NDYzNTQtaW1hZ2UuanBn.jpg",
+     "w": 6460,
+     "h": 8364,
+     "strike": "licence, author or format"
+    }
+   ]
+  },
+  "Q1912": {
+   "name": "Karim Benzema",
+   "era": "playing now",
+   "found": 2,
+   "records": 2,
+   "measured": 2,
+   "passRules": 0,
+   "top": 0,
+   "topIfLarger": 0,
+   "rows": [
+    {
+     "id": "303caeb2-852f-4746-9177-c26fdc6fbd9f",
+     "title": "202211_0227",
+     "creator": "etienne.baudon",
+     "licence": "Public domain",
+     "page": "https://www.flickr.com/photos/186165403@N05/52496789371",
+     "url": "https://live.staticflickr.com/65535/52496789371_f8db439ee9_b.jpg",
+     "w": 768,
+     "h": 1024,
+     "strike": "low face confidence"
+    },
+    {
+     "id": "0dffc720-f954-4a38-b1df-127e78267fec",
+     "title": "202210_0152",
+     "creator": "etienne.baudon",
+     "licence": "Public domain",
+     "page": "https://www.flickr.com/photos/186165403@N05/52467817680",
+     "url": "https://live.staticflickr.com/65535/52467817680_cee2d0afa4_b.jpg",
+     "w": 768,
+     "h": 1024,
+     "strike": "no face"
+    }
+   ]
+  },
+  "Q1835": {
+   "name": "Zinedine Zidane",
+   "era": "everyone else",
+   "found": 1,
+   "records": 1,
+   "measured": 0,
+   "passRules": 0,
+   "top": 0,
+   "topIfLarger": 0,
+   "rows": [
+    {
+     "id": "d7eb8d13-a92b-4b9b-b99b-f9f18ed54fcb",
+     "title": "Ne pas regardé en arrière",
+     "creator": "Fan.D & Dav.C Photgraphy",
+     "licence": "CC BY 2.0",
+     "page": "https://www.flickr.com/photos/98815931@N07/51784517037",
+     "url": "https://live.staticflickr.com/65535/51784517037_971a909eec_b.jpg",
+     "w": 460,
+     "h": 1024,
+     "strike": "a scene, not a portrait (\"Fan\")"
+    }
+   ]
+  }
+ },
+ "outsideNameRule": true,
+ "tool": "Apple Vision (scripts/facebox/portrait.swift) through pass 3 judge() and headCrop",
+ "top": {
+  "yaw": 18,
+  "pitch": 10,
+  "sharp": 1000,
+  "faceOrigPx": 600,
+  "recentFrom": 2022
+ },
+ "measuredAt": "Openverse's largest linked size (Flickr _b, 1024 px)"
+}
