@@ -4,7 +4,7 @@ import { createPortal } from "react-dom";
 import { useAuth } from "../useAuth.jsx";
 import { supabase } from "../supabase.js";
 import { useModalA11y } from "../useModalA11y.js";
-import { APP_NAME, LEVELS, getLevelInfo, iqPercentile, computeBadges, MIN_RATED_ANSWERS } from '../lib/scoring.js';
+import { APP_NAME, LEVELS, getLevelInfo, computeBadges, MIN_RATED_ANSWERS } from '../lib/scoring.js';
 import { isProfaneUsername } from "../lib/profanity.js";
 import { listBlockMaskIds, blockUser, unblockUser, submitReport, REPORT_REASONS } from "../lib/userReports.js";
 import { computeCard, CARD_TIERS, CARD_COMPS, tierPalette, LEAGUE_FACES, pickLeagueFace, rawAnswered } from "../lib/ballIqCard.js";
@@ -78,7 +78,7 @@ function accuracyLabel(card, stats) {
   const a = stats?.totalAnswered || 0, c = stats?.totalCorrect || 0;
   return (a > 0 && c <= a) ? `${Math.round(100 * c / a)}%` : "—";
 }
-import { Pencil, Share2, Milestone, Compass, Target, Medal, CircleCheck, Search, Flag, Flame, CalendarCheck, Zap, Brain, Star, Gem, Heart, GraduationCap, Repeat, Crown, Globe, Trophy, Shirt, Lock, Check, X, ClipboardList, Route, ListOrdered, UserRoundSearch, ChevronRight, ArrowLeft, Plus, Award, Shield, Share, BarChart3, ScrollText } from 'lucide-react';
+import { Pencil, Milestone, Medal, CircleCheck, Search, Flag, Flame, CalendarCheck, Zap, Brain, Star, Gem, Heart, GraduationCap, Repeat, Crown, Globe, Trophy, Shirt, Lock, Check, X, ClipboardList, Route, ListOrdered, UserRoundSearch, ChevronRight, ArrowLeft, Plus, Award, Shield, Share, BarChart3, ScrollText } from 'lucide-react';
 import { avatarColour } from '../lib/avatarColour.js';
 import { currentAvatarId } from '../lib/currentAvatar.js';
 // lift() exists because a dark brand colour at low alpha on a dark card is
@@ -1125,13 +1125,13 @@ function FriendProfileScreenImpl({ friendId, onBack, onChallenge, onToast }) {
       return (
         <div className="stat-grid" style={{marginBottom:16}}>
           <div className="stat-tile"><div className="st-val">{gamesPlayed}</div><div className="ds-eyebrow st-key">{t("pf.games")}</div></div>
-          <div className="stat-tile"><div className="st-val" style={{color:"var(--accent)"}}>{fCorrect}</div><div className="ds-eyebrow st-key">{t("rs.correct")}</div></div>
+          <div className="stat-tile"><div className="st-val" style={{color:"var(--t1)"}}>{fCorrect}</div><div className="ds-eyebrow st-key">{t("rs.correct")}</div></div>
           <div className="stat-tile"><div className="st-val" style={{color:"var(--t1)"}}>{Math.min(10, friendStats.bestScore||0)}<span style={{fontSize:12,color:"var(--t3)"}}>/10</span></div><div className="ds-eyebrow st-key">{t("pf.bestScore")}</div></div>
           <div className="stat-tile"><div className="st-val" style={{color:"var(--t1)"}}>{friendStats.bestStreak||0}</div><div className="ds-eyebrow st-key">{t("pf.bestStreak")}</div></div>
-          <div className="stat-tile"><div className="st-val" style={{color:"var(--accent)"}}>{
+          <div className="stat-tile"><div className="st-val" style={{color:"var(--t1)"}}>{
             accuracyLabel(fCard, { totalCorrect, totalAnswered })
           }</div><div className="ds-eyebrow st-key">{t("home.rail.accuracy")}</div></div>
-          {friendStats.bestIQ > 0 && <div className="stat-tile"><div className="st-val" style={{color:"var(--accent)"}}>{friendStats.bestIQ}</div><div className="ds-eyebrow st-key">{t("pf.bestIq")}</div></div>}
+          {friendStats.bestIQ > 0 && <div className="stat-tile"><div className="st-val" style={{color:"var(--t1)"}}>{friendStats.bestIQ}</div><div className="ds-eyebrow st-key">{t("pf.bestIq")}</div></div>}
           {friendStats.bestHotStreak > 0 && <div className="stat-tile"><div className="st-val" style={{color:"var(--gold)"}}>{friendStats.bestHotStreak}</div><div className="ds-eyebrow st-key">{t("home.mode.hotstreak")}</div></div>}
           {friendStats.bestTrueFalse > 0 && <div className="stat-tile"><div className="st-val" style={{color:"var(--t1)"}}>{friendStats.bestTrueFalse}<span style={{fontSize:12,color:"var(--t3)"}}>/20</span></div><div className="ds-eyebrow st-key">{t("pf.tfBest")}</div></div>}
         </div>
@@ -1573,7 +1573,7 @@ function MatesManage({ fr, userId, onChallenge, onOpenFriend, onShareProfile }) 
 }
 
 // ─── PROFILE SCREEN ───────────────────────────────────────────────────────────
-function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLoginStreak, level: levelProp, earnedBadges, onShareProfile, onSaveCard, onShowWeekly, onToast, onChallenge, onOpenFriend, onPlayDaily, onPlayLeague, onSetCardLeague, nameEditNonce, isActiveTab = true, openDailies }) {
+function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLoginStreak, level: levelProp, earnedBadges, onShareProfile, onSaveCard, onToast, onChallenge, onOpenFriend, onPlayDaily, onPlayLeague, onSetCardLeague, nameEditNonce, isActiveTab = true, openDailies }) {
   // Declared first: saveName (well above where this used to sit) calls it.
   // Sprint #71 MM1: fall back to the app-wide toast bus instead of the
   // native window.alert dialog if no onToast prop was provided. In
@@ -1866,15 +1866,18 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
   activeTabRef.current = isActiveTab;
   const openSub = useCallback((name) => { try { subScroll.current = window.scrollY || 0; } catch { /* no window */ } setSub(name); }, []);
   const closeSub = useCallback(() => setSub(null), []);
-  const subOpen = !!sub && !guestView && isActiveTab;
+  // A player who is not signed in has the ladder and the badge wall behind
+  // their Next up and Badges rows too (3 Dec 2026, the guest page on the
+  // kit); the mates screen is for an account only.
+  const subOpen = !!sub && (!guestView || sub !== "mates") && isActiveTab;
   // Android's back button, the iOS edge swipe and Escape close the open
   // screen before anything else happens: the same hook every sheet uses, so
   // App.jsx's back handler (closeTopModal) finds it with no code of its own.
   // The focus goes to the screen itself, not to its first control.
   useModalA11y({ isOpen: subOpen, onClose: closeSub, ref: subRef, focusContainer: true });
-  // Another tab is tapped while one is open (or the player signs out): the
-  // Profile is its first page again on return.
-  useEffect(() => { if ((!isActiveTab || guestView) && sub) setSub(null); }, [isActiveTab, guestView, sub]);
+  // Another tab is tapped while one is open (or the player signs out with the
+  // mates screen open): the Profile is its first page again on return.
+  useEffect(() => { if ((!isActiveTab || (guestView && sub === "mates")) && sub) setSub(null); }, [isActiveTab, guestView, sub]);
   // While one is open the strip over the tab (App.jsx's bell and gear) steps
   // aside for its back arrow (signedProfile.css, html.pf-sub), the page starts
   // at its top, and closing it puts the Profile back where the player left it.
@@ -1913,8 +1916,6 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
   const level = levelProp || getLevelInfo(xp).level;
   // Same best-streak rule as AppInner's earnedBadges memo — streak badges never un-earn.
   const earned = earnedBadges || computeBadges(stats, xp, Math.max(bestLoginStreak || 0, loginStreak || 0));
-  const iq = stats.bestIQ || null;
-  const pctile = iq ? iqPercentile(iq) : null;
   const avatarUrl = authProfile?.avatar_url || null;
   // Show the uploaded photo only when it hasn't been overridden by a fresh
   // emoji pick this session. Emoji itself is local-first (the just-picked value
@@ -2414,6 +2415,100 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
         // fixed on 2026-08-28, still live here until 2026-09-06.
         const hasPlayed = (stats?.totalAnswered || 0) >= MIN_RATED_ANSWERS;
         const pal = tierPalette(_card.tier);
+        // GUEST-FIRST (2026-09-06): the account ask comes AFTER the player's own
+        // card, not above it, and names what it does — the tab used to open on a
+        // glowing "Save your progress" slab over a rating card of dashes. Same
+        // row anatomy as the Today rows; a quiet pill. Anonymous (invite-link)
+        // players already HAVE a server account — for them it is "attach an
+        // email so it can't be lost".
+        // 25 Nov 2026: that row is two things now, and only these two. One row
+        // for today's next open daily, the kit's row (well, title, one grey
+        // line, a soft Play in the game's own colour): the Daily 7 while it is
+        // open, since its seven answers are what fill the card; then whichever
+        // daily is next. And the account: ONE solid green button, the one loud
+        // thing on the screen, with a line under it that holds "Sign in". Both
+        // open the sheet the old row and its pill opened (openAccount). An
+        // invite-link player already has an account on the server, so their
+        // button says "Save my account".
+        const guestAccount = () => {
+          const next = (openDailies || []).find((d) => d && d.key === "daily7") || (openDailies || []).find((d) => d && GUEST_DAILY[d.key]) || null;
+          const g = next ? GUEST_DAILY[next.key] : null;
+          return (
+            <>
+              {g && (
+                <div className="gp-list">
+                  <button type="button" className={`todays-seven-secondary ${next.key}-row`} style={{ "--mode": MODE_ACCENT[next.key], "--mode-rgb": MODE_RGB[next.key] }} onClick={next.onTap} aria-label={t("home.row.ariaPlay", { mode: g.game })}>
+                    <span className="t7s-icon" aria-hidden="true">{g.Icon ? <g.Icon size={22} strokeWidth={2} /> : <span className="fh-tile fh-tile-green t7s-f">F</span>}</span>
+                    <span className="t7s-body">
+                      <span className="t7s-title"><span className="t7s-name">{t("dd.today", { g: g.game })}</span></span>
+                      <span className="t7s-sub">{rowLine(t(g.sub))}</span>
+                    </span>
+                    <span className="t7s-cta">{t(next.open ? "home.row.continue" : "common.play")}</span>
+                  </button>
+                </div>
+              )}
+              <button type="button" className="gp-cta" onClick={openAccount}>{t(isAnonUser ? "pf.saveAcct" : "gp.create")}</button>
+              <div className="gp-alt">{t("gp.keeps")}<span aria-hidden="true"> · </span><button type="button" onClick={openAccount}>{t("site.signIn")}</button></div>
+            </>
+          );
+        };
+        // THE KIT FOR A NOT-SIGNED-IN PLAYER WHO HAS PLAYED (3 Dec 2026, round 8;
+        // Alex said yes to the drawing). The same column as a signed-in
+        // player's (signedPhone), with the account where MATES is: the card
+        // with "Share my card" inside it, today's next daily, "Create free
+        // account" and its line, NEXT UP and one Badges row; the ladder and the
+        // badge wall are behind those rows, as they are for an account. Gone
+        // for them: the separate Share button, the scouting report, and the
+        // journey and badge grid drawn in full under it (guestProfile.css hides
+        // that column on a phone). Part way to a rating (`v` is null) the card
+        // is the one still counting down, outside the kit's column, and the
+        // rest of the column follows it.
+        const guestKit = (cardEl, v) => {
+          if (sub === "ladder") return ladderScreen();
+          if (sub === "badges") return badgeScreen();
+          const nr = nextRank(xp);
+          const held = badgeCount(earned, PHONE_BADGE_IDS);
+          const weak = v ? v.weakest : null;
+          const weakInk = weak ? inkOn(weak.color) : null;
+          // The Needs work row is named by its own words ("Needs work, Legends · 74, Play"), with no
+          // aria-label: "Play a Legends & History quiz" did not hold the words on the row (WCAG 2.5.3).
+          const rest = (
+            <>
+              {guestAccount()}
+              <div className="home-section-title">{t("dd.nextUp")}</div>
+              <section className="gp-list">
+                <KitRow Icon={Award} ink="#FFC107" rgb="255,193,7" title={levelName(nr.name)}
+                  sub={nr.top ? t("sp.topRank") : t("pf.toGo", { n: num(nr.toGo) })} onTap={() => openSub("ladder")} />
+                {weak && (
+                  <KitRow Icon={Shield} ink={weakInk} rgb={rgbOf(weakInk)} title={t("pf.needsWork")} sub={<span className="t7s-p">{`${faceWord(weak.abbr)} · ${weak.rating}`}</span>}
+                    onTap={onPlayLeague ? () => onPlayLeague(weak.cat) : undefined} pill={onPlayLeague ? t("common.play") : undefined} />
+                )}
+              </section>
+              <section className="gp-list sp-gap">
+                <KitRow Icon={Medal} ink="var(--t2)" rgb="155,160,184" title={t("sp.badges")} sub={t("sp.nOfM", { n: held.n, m: held.m })}
+                  onTap={() => { setSelectedBadgeId(null); openSub("badges"); }} />
+              </section>
+              {canRateInStore() && (stats.gamesPlayed || 0) >= 5 && (
+                <button type="button" className="sp-rate" onClick={() => { const store = openStoreRating(); loopEvent("rate-link-tap", { surface: "profile", store }); }}>
+                  {t(ratingStore() === "play" ? "st.rateGp" : "st.rateAs")}
+                </button>
+              )}
+            </>
+          );
+          if (!v) return <>{cardEl}<div className="sp gp-kit">{rest}</div></>;
+          return (
+            <div className="sp gp-kit">
+              {cardEl}
+              {(stats?.totalAnswered || 0) >= MIN_RATED_ANSWERS && !recalSeen && (
+                <div className="pd-recal" role="status">
+                  <span>{rich(t("pf.recal"), { d: recalDate() })}</span>
+                  <button type="button" className="pd-recal-x" aria-label={t("pf.dismiss")} onClick={dismissRecal}><X size={14} strokeWidth={2.6} aria-hidden="true" /></button>
+                </div>
+              )}
+              {rest}
+            </div>
+          );
+        };
         // NOT SIGNED IN AND NOT YET RATED: the card in the gold card's style, not
         // yet unlocked. Gold because it is the card they are promised (the tiers
         // start lower; the real card under it takes its own tier's colours the
@@ -2424,7 +2519,7 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
         if (guestView && !hasPlayed) {
           const answered = Math.min(MIN_RATED_ANSWERS, Math.max(0, stats?.totalAnswered || 0));
           const left = MIN_RATED_ANSWERS - answered;
-          return (
+          const gpCard = (
             <section className="gp-card">
               <div className="gp-eye"><span>BALL IQ</span><span aria-hidden="true"> · </span>{t("gp.yourCard")}</div>
               <div className="gp-hero">
@@ -2462,6 +2557,8 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
               </div>
             </section>
           );
+          if ((stats?.gamesPlayed || 0) > 0) return guestKit(gpCard, null);
+          return <>{gpCard}{guestAccount()}</>;
         }
         // A signed-in player's card on a phone (25 Nov 2026), as drawn: the
         // face 84 across in its tier's frame, a tap on it still the way to a
@@ -2518,232 +2615,18 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
             played={hasPlayed}
             answered={stats?.totalAnswered || 0}
             onPickLeague={onSetCardLeague ? () => setLeaguePickerOpen(true) : undefined}
-            kit={!guestView}
-            footer={guestView ? undefined : kitShare}
-            style={guestView ? { marginBottom: 14 } : undefined}
-            avatar={guestView ? guestFace(96, pal.accent) :
-                kitFace
-            }
-            name={!guestView ? kitName :
-                    (authLoading && !currentName) ? (
-                      <span className="profile-name" style={{opacity:0.4, animation:"profileSkeletonPulse 1.4s ease-in-out infinite", color:pal.text}}>{t("pf.loading")}</span>
-                    ) : editingName ? (
-                      <span style={{display:"inline-flex", alignItems:"center", gap:6, maxWidth:"100%"}}>
-                        <input className="profile-name-input" style={{textAlign:"left", flex:1, minWidth:0, color:pal.text}} value={nameDraft} onChange={e => setNameDraft(e.target.value.slice(0, 24))} onKeyDown={e => { if (e.key === "Enter") saveName(); else if (e.key === "Escape") setEditingName(false); }} onBlur={() => saveName(true)} placeholder={t("pf.yourName")} autoFocus aria-label={t("pf.displayName")} />
-                        <button type="button" onMouseDown={e => e.preventDefault()} onClick={saveName} aria-label={t("pf.saveName")}
-                          style={{flexShrink:0, width:34, height:34, borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)", border:"none", background:"var(--accent)", color:"var(--bg)", fontSize:16, fontWeight:900, cursor:"pointer", display:"inline-flex", alignItems:"center", justifyContent:"center", lineHeight:1}}>✓</button>
-                        <button type="button" onMouseDown={e => e.preventDefault()} onClick={() => setEditingName(false)} aria-label={t("pf.cancelName")}
-                          style={{flexShrink:0, width:34, height:34, borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)", border:"1px solid var(--border)", background:"var(--s2)", color:"var(--t2)", fontSize:15, fontWeight:800, cursor:"pointer", display:"inline-flex", alignItems:"center", justifyContent:"center", lineHeight:1}}>✕</button>
-                      </span>
-                    ) : showNameCTA ? (
-                      <button className="profile-name" onClick={startNameEdit} style={{background:"none",border:"none",padding:0,fontFamily:"inherit",color:pal.text,cursor:"pointer",display:"inline-flex",alignItems:"center",gap:6}} aria-label={t("pf.setName")}>
-                        {t("pf.setName") + " "}<Pencil size={13} strokeWidth={2.5} aria-hidden="true" style={{display:"inline",verticalAlign:"-2px",marginLeft:3,opacity:0.7}} />
-                      </button>
-                    ) : (
-                      <button className="profile-name" onClick={startNameEdit} style={{background:"none",border:"none",padding:0,fontFamily:"inherit",color:pal.text,cursor:"pointer",display:"inline-flex",alignItems:"center",gap:6}} aria-label={t("pf.editName")}>
-                        {currentName || authProfile?.username || profile?.name || t("pf.player")}
-                        <Pencil size={13} strokeWidth={2.5} aria-hidden="true" style={{display:"inline",verticalAlign:"-2px",marginLeft:3,opacity:0.65}} />
-                      </button>
-                    )
-            }
-            /* ⚠️ NOT `.profile-level-badge` HERE. That class is a GREEN pill,
-               and a green pill on a gold card puts the app's "correct / go"
-               colour in direct competition with the tier it is supposed to sit
-               quietly beneath — the same reason the tiers stopped being green
-               at all. The class is untouched and still used by the desktop
-               pane and the journey list; this card just does not wear it. */
-            subline={!guestView ? kitSub : <>
-              <div style={{ fontSize: 12.5, fontWeight: 700, letterSpacing: 0.2, color: pal.text, opacity: 0.55, display: "flex", alignItems: "center", gap: 6 }}>
-                <level.Icon size={13} strokeWidth={2.3} aria-hidden="true" /> {levelName(level.name)} · {xp.toLocaleString(fmtLocale())} XP
-              </div>
-              {iq ? <div style={{ marginTop: 3, fontSize: 12.5, fontWeight: 700, color: pal.text, opacity: 0.42 }}>{rich(t("pf.iqLine"), { app: APP_NAME, iq, p: 100 - pctile })}</div> : null}
-            </>}
+            kit
+            footer={kitShare}
+            avatar={guestView ? guestFace(84, pal.accent) : kitFace}
+            name={kitName}
+            subline={kitSub}
           />
         );
-        // Not signed in and rated: the card, and what follows it below as it did.
-        if (guestView) return cardEl;
+        // Not signed in and rated: the same card on the kit, and the column
+        // under it (guestKit, above).
+        if (guestView) return guestKit(cardEl, v);
         return signedPhone(cardEl, _card, hasPlayed, v);
       })()}
-      {/* ONE-TIME NOTE (2026-09-09): the scale was recalibrated to the measured
-          population (ballIqCard.js) and most numbers moved — the median player
-          from 74 to 65. A number that drops with no word is the annoyance the
-          rebuild exists to end, so the first sight of the new card says why. */}
-      {/* From here to the end of the phone column is a not-signed-in player's
-          alone since 25 Nov 2026: a signed-in player's column is signedPhone,
-          which carries this note itself. */}
-      {guestView && (stats?.totalAnswered || 0) >= MIN_RATED_ANSWERS && !recalSeen && (
-        <div className="pd-recal" role="status" style={{ marginTop: 0, marginBottom: 14 }}>
-          <span>{rich(t("pf.recal"), { d: recalDate() })}</span>
-          <button type="button" className="pd-recal-x" aria-label={t("pf.dismiss")} onClick={dismissRecal}>✕</button>
-        </div>
-      )}
-      {/* GUEST-FIRST (2026-09-06): the account ask comes AFTER the player's own
-          card, not above it, and names what it does — the tab used to open on a
-          glowing "Save your progress" slab over a rating card of dashes. Same
-          row anatomy as the Today rows; a quiet pill. Anonymous (invite-link)
-          players already HAVE a server account — for them it is "attach an
-          email so it can't be lost". */}
-      {/* 25 Nov 2026: that row is two things now, and only these two. One row
-          for today's next open daily, the kit's row (well, title, one grey
-          line, a soft Play in the game's own colour): the Daily 7 while it is
-          open, since its seven answers are what fill the card; then whichever
-          daily is next. And the account: ONE solid green button, the one loud
-          thing on the screen, with a line under it that holds "Sign in". Both
-          open the sheet the old row and its pill opened (openAccount). An
-          invite-link player already has an account on the server, so their
-          button says "Save my account". */}
-      {guestView && (() => {
-        const next = (openDailies || []).find((d) => d && d.key === "daily7") || (openDailies || []).find((d) => d && GUEST_DAILY[d.key]) || null;
-        const g = next ? GUEST_DAILY[next.key] : null;
-        return (
-          <>
-            {g && (
-              <div className="gp-list">
-                <button type="button" className={`todays-seven-secondary ${next.key}-row`} style={{ "--mode": MODE_ACCENT[next.key], "--mode-rgb": MODE_RGB[next.key] }} onClick={next.onTap} aria-label={t("home.row.ariaPlay", { mode: g.game })}>
-                  <span className="t7s-icon" aria-hidden="true">{g.Icon ? <g.Icon size={22} strokeWidth={2} /> : <span className="fh-tile fh-tile-green t7s-f">F</span>}</span>
-                  <span className="t7s-body">
-                    <span className="t7s-title"><span className="t7s-name">{t("dd.today", { g: g.game })}</span></span>
-                    <span className="t7s-sub">{rowLine(t(g.sub))}</span>
-                  </span>
-                  <span className="t7s-cta">{t(next.open ? "home.row.continue" : "common.play")}</span>
-                </button>
-              </div>
-            )}
-            <button type="button" className="gp-cta" onClick={openAccount}>{t(isAnonUser ? "pf.saveAcct" : "gp.create")}</button>
-            <div className="gp-alt">{t("gp.keeps")}<span aria-hidden="true"> · </span><button type="button" onClick={openAccount}>{t("site.signIn")}</button></div>
-          </>
-        );
-      })()}
-      {/* Two peer secondary actions. Both are ghost buttons; the gap-based
-          flex container replaces the previous marginTop:-4 hack that was
-          overlapping the .share-profile-btn bottom margins. Sprint #34
-          BB1 F-P4: `.profile-secondary-actions` class lets desktop CSS
-          flip to side-by-side and cap each button to 280px so the pair
-          reads as secondary, not as two competing primary actions. */}
-      {/* ⚠️ BOTH OF THESE ARE MEANINGLESS BEFORE THE FIRST GAME, and they were
-          rendering directly above the "No stats yet — play your first game"
-          card. So the most prominent thing on a brand-new profile was an
-          invitation to share an empty scorecard, and a weekly summary of a
-          week with nothing in it. Gated on the SAME condition the empty state
-          uses, so the two can never disagree. */}
-      {guestView && (stats.gamesPlayed || 0) > 0 && (
-        <div className="profile-secondary-actions gp-quiet" style={{display:"flex", flexDirection:"column", gap:8, marginBottom:12}}>
-          {/* The card goes as a PICTURE (onSaveCard: the 1080x1440 card, with
-              the link as a separate text item the native sheet keeps away from
-              Snapchat). The /p?... link it used to send showed as a thumbnail
-              the size of a stamp in Snapchat and a small preview in Messages
-              (Alex, 23 Oct). The share sheet has Save Image in it, so one
-              button does both jobs; the link is the fallback where there is no
-              picture share. */}
-          <div className="card-actions">
-            <button className="card-action-primary" onClick={onSaveCard || onShareProfile}>
-              <Share2 size={16} strokeWidth={2.6} aria-hidden="true" />{" " + t("pf.shareCard")}
-            </button>
-          </div>
-          {onShowWeekly && (
-            <button className="share-profile-btn" style={{marginBottom:0}} onClick={onShowWeekly}>{t("pf.weekly")}</button>
-          )}
-          {/* ⭐ Rate link (ASO deep-dive, 2026-10-04). The native sheet is
-              Apple's ~3-a-year lottery; a link the player taps is outside that
-              budget and allowed by both stores. App only (a web player has
-              nothing installed to rate), and only after five games, so the
-              ask has a basis — same idea as the Footle prior-solve gate. */}
-          {canRateInStore() && (stats.gamesPlayed || 0) >= 5 && (
-            <button
-              className="share-profile-btn"
-              style={{marginBottom:0, display:"inline-flex", alignItems:"center", justifyContent:"center", gap:6}}
-              onClick={() => { const store = openStoreRating(); loopEvent("rate-link-tap", { surface: "profile", store }); }}
-            >
-              <Star size={15} strokeWidth={2.4} aria-hidden="true" />
-              {t(ratingStore() === "play" ? "st.rateGp" : "st.rateAs")}
-            </button>
-          )}
-        </div>
-      )}
-      {/* The "No stats yet" box that stood here for a signed-in player before a
-          first game went with the scouting report it was the empty state of
-          (25 Nov 2026): their Next up rows say what to do instead. */}
-      {guestView && (stats.gamesPlayed || 0) > 0 && (
-        (() => {
-          // Scouting Report — turns the old stat dashboard into a verdict on the
-          // player: strongest + weakest competition (from the card data), a
-          // skill comparison (percentile), records, and a specialist title.
-          const acc = (stats?.totalAnswered > 0 && (stats.totalCorrect || 0) <= stats.totalAnswered) ? (stats.totalCorrect || 0) / stats.totalAnswered : 0.4;
-          const card = computeCard(stats?.catStats || {}, acc, { c: stats?.totalCorrect || 0, a: stats?.totalAnswered || 0 }, pinnedLeague);
-          // Base the verdict only on competitions the player has actually
-          // answered — computeCard prior-seeds unplayed comps from overall
-          // accuracy, so ranking the raw six would name "Strongest"/"Needs work"
-          // for leagues with zero data.
-          const played = [...card.ratings].filter(r => r.answered >= MIN_RATED_ANSWERS).sort((a, b) => b.rating - a.rating);
-          const strongest = played[0] || null;
-          const weakest = played.length >= 2 ? played[played.length - 1] : null;
-          const spread = strongest && weakest ? strongest.rating - weakest.rating : 0;
-          // `short`, not `name` — see CARD_COMPS. "Legends & History Specialist"
-          // and "Clubs worldwide Specialist" are what `name` produces here.
-          const title = strongest && spread >= 5 ? t("pf.specialist", { c: compName(strongest, true) })
-            : t(played.length >= 3 ? "pf.allRounder" : "pf.rising");
-          const accPct = accuracyLabel(card, stats);
-          // THE REPORT HANDS YOU A QUIZ (2026-09-09). "Strongest" repeated what the
-          // card's accented face already says, and "Best score 10/10" repeated
-          // "Best run 10 in a row". What the card cannot do is act: the weakest
-          // rated league now carries a Play pill that opens that league's quiz —
-          // the report describes you less and moves you more.
-          const rows = [];
-          // DRAWN, NOT EMOJI (2 Dec 2026). The faces' own emoji (📊 Records, 📜
-          // Legends, 🛡️ Clubs, ⭐ UCL, 🌍 International) stood in a column of
-          // line icons. The screen draws a line icon for those; the league
-          // flags stay. ballIqCard.js keeps its emoji: the share card uses them.
-          const faceMark = (f) => (FACE_ICONS[f.abbr] ? { Icon: FACE_ICONS[f.abbr] } : { icon: f.icon });
-          // The code, not the name: "Premier League · 63" plus a label plus a
-          // pill wraps twice at 375. The card above spells the codes out.
-          if (weakest) rows.push({ ...faceMark(weakest), label: t("pf.needsWork"), value: `${weakest.abbr} · ${weakest.rating}`, color: "var(--t1)",
-            action: onPlayLeague ? { label: t("common.play"), color: weakest.color, name: compName(weakest), onTap: () => onPlayLeague(weakest.cat) } : null });
-          else if (strongest) rows.push({ ...faceMark(strongest), label: t("home.rail.strongest"), value: `${compName(strongest)} · ${strongest.rating}`, color: "var(--accent)" });
-          else rows.push({ Icon: Compass, label: t("dd.nextUp"), value: t("pf.playMore"), color: "var(--t2)" });
-          // Only show "Top X%" when it's actually a flex — iqPercentile floors
-          // at 15, so a weak player would otherwise read "Top 85%" (sounds great,
-          // means bottom-ish). Show it only for genuine top-half players.
-          rows.push({ Icon: Target, label: t("home.rail.accuracy"), value: accPct, sub: (pctile && pctile >= 50) ? t("dd.cmp.top", { p: 100 - pctile }) : null, color: "var(--accent)" });
-          // Suppress a 0 day-streak (gold flame next to 0 reads as broken, and
-          // the rest of the app hides a zero streak).
-          if (loginStreak >= 1) rows.push({ Icon: Flame, label: t("home.rail.dayStreak"), value: String(loginStreak), color: "var(--gold)" });
-          rows.push({ Icon: Medal, label: t("pf.bestRun"), value: t("quiz.inARow", { n: stats.bestStreak || 0 }), color: "var(--text)" });
-          if (stats.bestHotStreak > 0) rows.push({ Icon: Zap, label: t("home.mode.hotstreak"), value: String(stats.bestHotStreak), color: "var(--gold)" });
-          if (stats.bestTrueFalse > 0) rows.push({ Icon: CircleCheck, label: t("pf.tf"), value: `${stats.bestTrueFalse}/20`, color: "var(--t1)" });
-          return (
-            <div className="scouting-report" style={{ marginBottom: 16 }}>
-              <div className="ds-eyebrow" style={{ marginBottom: 8, display: "inline-flex", alignItems: "center", gap: 6 }}><Search size={13} strokeWidth={2.4} />{" " + t("pf.scout")}</div>
-              <div style={{ background: "var(--s1)", border: "1px solid var(--border)", borderRadius: 14, padding: "2px 16px" }}>
-                {rows.map((r, i) => (
-                  <div key={r.label} style={{ display: "flex", alignItems: "center", gap: 10, padding: "11px 0", borderTop: i === 0 ? "none" : "1px solid var(--border)" }}>
-                    <div style={{ width: 22, flexShrink: 0, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 16 }}>
-                      {r.Icon ? <r.Icon size={17} strokeWidth={2.2} color={r.color} /> : r.icon}
-                    </div>
-                    <div style={{ fontSize: 13, color: "var(--t2)", fontWeight: 600, whiteSpace: "nowrap" }}>{r.label}</div>
-                    <div style={{ marginLeft: "auto", display: "flex", alignItems: "center", gap: 9 }}>
-                      {r.sub ? <span style={{ fontSize: 11.5, color: "var(--t3)", fontWeight: 700 }}>{r.sub}</span> : null}
-                      <span style={{ fontSize: 15, fontWeight: 800, color: r.color }}>{r.value}</span>
-                      {r.action && (
-                        <button type="button" className="hit44" onClick={r.action.onTap} aria-label={t("pf.playQuiz", { c: r.action.name })}
-                          // 51 by 29 to the eye, 44 tall to the thumb (.hit44; round 7, 3 Dec 2026).
-                          // Lifted toward white: the PL's #3D195B is invisible on --s1 as-is.
-                          // 15px clear of the value (9 + 6): Alex, 11 Nov 2026, "CLUBS · 70 sits a bit too close to Play".
-                          style={{ marginLeft: 6, padding: "6px 12px", borderRadius: 999, fontSize: 12, fontWeight: 800, fontFamily: "inherit", cursor: "pointer", flexShrink: 0,
-                                   background: `color-mix(in srgb, ${r.action.color} 22%, transparent)`, color: `color-mix(in srgb, ${r.action.color} 40%, #F0F1F5)`, border: `1px solid color-mix(in srgb, ${r.action.color} 55%, transparent)` }}>
-                          {r.action.label}
-                        </button>
-                      )}
-                    </div>
-                  </div>
-                ))}
-              </div>
-              <div style={{ textAlign: "center", marginTop: 10, fontSize: 14, fontWeight: 800, color: "var(--accent)", fontStyle: "italic" }}>
-                "{title}"
-              </div>
-            </div>
-          );
-        })()
-      )}
       </div>
       </div>
       {/* ── DESKTOP (>=1024) RIGHT column — mock #04. Scouting report + a

@@ -24,6 +24,13 @@ const ES = (await import('../../src/i18n/es.js')).default;
 // player's alone, each behind guestView; the kit's gp- classes are also drawn by the signed-in phone
 // column, in its own marked blocks; and the screen has one more useState, declared last. What a
 // not-signed-in player sees has not moved: their three golden entries are byte-identical.
+// 3 Dec 2026 (round 8; Alex said yes to the drawing): a not-signed-in player who has played is on
+// that kit too (guestKit in ProfileScreen.jsx): the card with Share inside it, today's daily, the
+// account button and its line, NEXT UP and one Badges row. The separate Share button (the gp-quiet
+// block), the scouting report and the journey and badge grid under the card are gone from their
+// phone, so the lines and zones below that named those blocks now name guestAccount and guestKit,
+// and the stylesheet may hide the column under the card for them (the one selector that is not a
+// gp- class: .profile-col-below without pd-wide-only is drawn for guestView alone).
 describe('only the not-signed-in state changed', () => {
   it('one test decides it; the strip above the tab is tiled over every Profile', () => {
     expect(PROFILE).toContain('const guestView = !user || isGuest || isAnonUser;');
@@ -39,14 +46,12 @@ describe('only the not-signed-in state changed', () => {
     for (const line of [
       '{isActiveTab && !guestView && (stats?.gamesPlayed || 0) === 0 && !sampleDismissed && (() => {',
       'if (guestView && !hasPlayed) {',
-      'avatar={guestView ? guestFace(96, pal.accent) :',
-      '{guestView && (() => {',
-      '{guestView && (stats?.totalAnswered || 0) >= MIN_RATED_ANSWERS && !recalSeen && (',
-      '{guestView && (stats.gamesPlayed || 0) > 0 && (\n        <div className="profile-secondary-actions gp-quiet"',
-      '{guestView && (stats.gamesPlayed || 0) > 0 && (\n        (() => {',
+      'avatar={guestView ? guestFace(84, pal.accent) : kitFace}',
+      'if ((stats?.gamesPlayed || 0) > 0) return guestKit(gpCard, null);',
+      'const subOpen = !!sub && (!guestView || sub !== "mates") && isActiveTab;',
       '{(!guestView || xp > 0) && (() => {',
       '{(!guestView || earned.size > 0) && (',
-      'if (guestView) return cardEl;',
+      'if (guestView) return guestKit(cardEl, v);',
     ]) expect(PROFILE, line).toContain(line);
     // And nothing new is drawn outside those: each gp- class in the markup sits in a guest branch,
     // or in one of the signed-in phone column's own blocks (its rows, its card parts, its screens).
@@ -55,8 +60,7 @@ describe('only the not-signed-in state changed', () => {
     const zones = [
       [PROFILE.indexOf('const guestFace = (size, accent) => ('), PROFILE.indexOf('const handleCropConfirm = async (blob) => {')],
       [PROFILE.indexOf('if (guestView && !hasPlayed) {'), PROFILE.indexOf('// ⚠️ ONE CARD, THREE SURFACES.')],
-      [PROFILE.indexOf('{guestView && (() => {'), PROFILE.indexOf('{/* Two peer secondary actions.')],
-      [PROFILE.indexOf('<div className="profile-secondary-actions gp-quiet"'), PROFILE.indexOf('<div className="profile-secondary-actions gp-quiet"') + 120],
+      [PROFILE.indexOf('const guestAccount = () => {'), PROFILE.indexOf('if (guestView && !hasPlayed) {')],
       [PROFILE.indexOf('// ─── THE SIGNED-IN PROFILE ON A PHONE: ITS ROWS'), PROFILE.indexOf('// ─── PROFILE SCREEN ───')],
       [PROFILE.indexOf('const kitFace = ('), PROFILE.indexOf('const cardEl = (')],
       [PROFILE.indexOf('// ── THE SIGNED-IN PHONE COLUMN'), PROFILE.indexOf('  return (\n    <div className="tab-content profile-screen"')],
@@ -78,7 +82,8 @@ describe('only the not-signed-in state changed', () => {
     const body = CSS.replace(/\/\*[\s\S]*?\*\//g, '').replace(/@media[^{]*\{/g, '').replace(/\}\s*\}/g, '}');
     const selectors = [...body.matchAll(/([^{}]+)\{[^{}]*\}/g)].flatMap((m) => m[1].split(',')).map((s) => s.trim()).filter(Boolean);
     expect(selectors.length).toBeGreaterThan(40);
-    for (const s of selectors) expect(/^\.profile-screen \.gp-|^\.hdr\.hdr-guest\b/.test(s), s).toBe(true);
+    for (const s of selectors) expect(/^\.profile-screen \.gp-|^\.hdr\.hdr-guest\b|^\.profile-screen \.profile-col-below:not\(\.pd-wide-only\)$/.test(s), s).toBe(true);
+    expect(PROFILE).toContain('<div className={guestView ? "profile-col-below" : "profile-col-below pd-wide-only"}>');
     expect(CSS, 'filled, not outlined').not.toMatch(/border:1(\.5)?px solid var\(--border/);
     expect(CSS, 'no glow').not.toMatch(/box-shadow:(?!inset |none)/);
   });
@@ -121,7 +126,11 @@ describe('what a first-timer sees', () => {
     expect(phone).toContain('>Create free account</button>');
     expect(phone).not.toContain('card-action-primary');
     expect(CSS).toMatch(/\.profile-screen \.gp-cta\{[^}]*height:50px;[^}]*background:var\(--accent\);color:var\(--grn-ink\);/);
-    expect(CSS, 'a player who has played keeps Share, as the quiet button').toContain('.profile-screen .gp-quiet .card-action-primary{background:var(--s1);color:var(--t1);-webkit-text-fill-color:var(--t1);box-shadow:none;}');
+    // A player who has played keeps Share, as the quiet button inside the card (3 Dec 2026).
+    const rated = GOLDEN['profile: anonymous invite player, rated'];
+    expect((rated.match(/class="gp-cta"/g) || []).length).toBe(1);
+    expect((rated.match(/class="sp-share"/g) || []).length).toBe(1);
+    expect(rated).not.toMatch(/card-action-primary|gp-quiet|scouting-report|Scouting Report/);
   });
 });
 

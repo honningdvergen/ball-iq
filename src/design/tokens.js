@@ -113,6 +113,10 @@ export const TOKENS = {
   'red-l': 'rgba(255,71,71,0.10)',
   gold: 'var(--amber)',
   'gold-l': 'rgba(255,193,7,0.10)',
+  // Gold's own line and ink (3 Dec 2026, round 8: the journey's current rung is gold, as the
+  // ladder's is, where it was green): the hairline round a gold wash, and words or an icon ON gold.
+  'gold-b': 'rgba(255,193,7,0.30)',
+  'gold-ink': '#241B00',
   info: 'var(--amber)',
   // The primary button look, as two tokens (Alex 2026-08-25: "that slight
   // shine that makes it more tempting to tap") — 1.5px of light at the top,

@@ -491,6 +491,37 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // display:flex;justify-content:center"> holding <button type="button" class="rf-pill"> with
 // the PILL style and the text Back to Home. The copy above it is unchanged. The old golden
 // rewritten by it equals the new render byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (round 8: the Profile of a player who is not signed in moves onto
+// the signed-in Profile's kit; Alex said yes to the drawing). Two entries, and only them:
+// "profile: guest, 4 answered, example dismissed" and "profile: anonymous invite player, rated".
+// The rule, exact: everything before <div class="profile-mobile-identity"> and from
+// <div class="profile-col-right"> on is unchanged. Inside that phone column, a player who has
+// played gets <div class="sp gp-kit">: the rated card is BallIqCardFace with kit (the 92px rating,
+// the kit's ground, the signed-in subline "rank · identity", and "Share my card" inside it as
+// class="sp-share"); part way, the gp-card counting down is unchanged and sits just before it.
+// Then the account block as it was (today's daily row, gp-cta, gp-alt), then "Next up" with the
+// rank row (XP to go) and, when rated, the "Needs work" row, then one "Badges, N of 11" row.
+// Gone from that column: the separate Share card and Weekly Summary buttons, the scouting report
+// and the "Ball IQ: N, Top N%" line. The old golden rewritten by this rule equals the new render
+// byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (round 8: the kit card a little shorter; Alex: "are the cards
+// taking slightly too much vertical space or no?"). Every entry that draws the Profile's kit card,
+// and only those: the twelve "profile: ..." entries with BallIqCardFace kit (a friend's card and
+// the screens behind the rows do not move). The rule, exact, on each: the name block's
+// "position:relative;margin-top:16px" becomes 12px; the six's "position:relative;margin-top:20px;
+// display:grid;" becomes 16px; each of the six rows' "height:40px;box-sizing:border-box;min-width:0;
+// border-top:1px solid" becomes 36px (six per card); the footer's "position:relative;
+// margin-top:20px" before class="sp-share" becomes 16px. Nothing else. The old golden rewritten
+// by this rule equals the new render byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (round 8: a mate's page without the stray green; Alex said yes).
+// The six "friend: ..." entries, and only them. The rule, exact: each
+// <div class="st-val" style="color:var(--accent)"> becomes <div class="st-val" style="color:var(--t1)">
+// (three per entry: Correct, Accuracy and Best IQ). The Hot Streak value stays gold. The old golden
+// rewritten by this rule equals the new render byte for byte. (The journey's gold is app.css only.)
+// INTENDED CHANGE, 3 Dec 2026 (round 8: the not-signed-in kit's Needs work row is named by its
+// own words, WCAG 2.5.3). One entry, "profile: anonymous invite player, rated", and only it. The rule,
+// exact: the one ' aria-label="Play a Legends &amp; History quiz"' on that row's button is removed.
+// The old golden rewritten by this rule equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

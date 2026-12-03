@@ -126,7 +126,14 @@ describe('DailyDone — one panel, four surfaces', () => {
     // under it. It still comes after the card, and it still opens the sheet the row opened.
     const PROFILE = read('../../src/screens/ProfileScreen.jsx');
     expect(PROFILE).not.toMatch(/>Save your progress</);
-    expect(PROFILE.lastIndexOf('"gp.create"')).toBeGreaterThan(PROFILE.lastIndexOf('<BallIqCardFace'));
+    // 3 Dec 2026 (round 8): the account block is a function now (guestAccount), written above the
+    // card it follows, so the order is read from the render: the button comes after the card.
+    const GOLDEN = JSON.parse(read('./i18n-screens.golden.json'));
+    for (const [k, card] of [['profile: guest, 4 answered, example dismissed', 'class="gp-card"'], ['profile: anonymous invite player, rated', 'class="bq-pick"']]) {
+      const g = GOLDEN[k];
+      expect(g.indexOf(card), k).toBeGreaterThan(0);
+      expect(g.indexOf('class="gp-cta"'), k).toBeGreaterThan(g.indexOf(card));
+    }
     expect(PROFILE).toContain("const openAccount = () => { try { openAuthPrompt?.(isAnonUser ? 'upgrade' : 'save'); } catch {} };");
     expect(PROFILE).toContain('<button type="button" className="gp-cta" onClick={openAccount}>{t(isAnonUser ? "pf.saveAcct" : "gp.create")}</button>');
     expect([EN['gp.create'], EN['gp.keeps']]).toEqual(['Create free account', 'Keeps your card on any phone']);

@@ -46,10 +46,16 @@ import { tierName, compName } from "../i18n/names.js";
  * @param {function}  [onPickLeague] owner only — makes the FIRST row (the
  *   league face) a button that opens the league picker. Omitted on a friend's
  *   card and in the canvas share render, which are read-only.
- * @param {boolean}   [kit] the signed-in Profile on a phone only (25 Nov 2026).
+ * @param {boolean}   [kit] the Profile on a phone only (25 Nov 2026; a player who
+ *   is not signed in has it too since 3 Dec 2026).
  *   The same card, the same parts in the same order, set in that screen's type
  *   sizes: 11 for the capitals, 16 for the six ratings, 24 for the name the
- *   caller passes, 92 for the rating; rows 40 high; padding 20 all round.
+ *   caller passes, 92 for the rating; rows 36 high; padding 20 all round.
+ *   (3 Dec 2026, round 8, Alex: "are the cards taking slightly too much
+ *   vertical space or no?": the rows went from 40 to 36, the name 12 under
+ *   the rating where it was 16, the six 16 under the line where they were 20,
+ *   and the footer 16 under them where it was 20. The league row still has a
+ *   44 high tap, .bq-pick::after in app.css.
  *   Some of its measures are CSS variables with those values as their
  *   fallbacks (--bq-pad, --bq-gap, --bq-rg, --bq-ls), so that screen's
  *   stylesheet can bring them in on the smallest phones, where "LEGENDS" and
@@ -190,7 +196,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
       {/* Identity runs the FULL width under both columns — the name is the
           second thing you read, and boxing it under the numeral had it wrapping
           at ten characters. */}
-      <div style={{ position: "relative", marginTop: k(14, 16) }}>
+      <div style={{ position: "relative", marginTop: k(14, 12) }}>
         {/* ⚠️ EACH ON ITS OWN BLOCK. The name is an inline-flex button (it
             carries an edit pencil) and the level line used to be an inline-flex
             pill, so they rendered SIDE BY SIDE — "Alex ✏️ (Champions League
@@ -212,7 +218,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
           colour says which competition this is; it belongs in both states.
           Played is signalled by the number being there, and the best of the six
           carrying the tier accent. */}
-      <div style={{ position: "relative", marginTop: k(18, 20), display: "grid", gridTemplateColumns: "1fr 1fr", columnGap: k("var(--bq-face-gap, 20px)", "var(--bq-gap, 24px)") }}>
+      <div style={{ position: "relative", marginTop: k(18, 16), display: "grid", gridTemplateColumns: "1fr 1fr", columnGap: k("var(--bq-face-gap, 20px)", "var(--bq-gap, 24px)") }}>
         {card.ratings.map((r, i) => {
           const has = r.answered >= MIN_RATED_ANSWERS;
           // Provisional (3–9 answers): the number shows, muted, never accented —
@@ -247,7 +253,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
                  the row may decide its own line box. iOS gives some emoji
                  different metrics from others, which made two of six rows
                  shorter on device and identical in Chrome. */
-              height: k(42, 40), boxSizing: "border-box", minWidth: 0,
+              height: k(42, 36), boxSizing: "border-box", minWidth: 0,
               borderTop: `1px solid ${tint(pal.text, 0.10)}`,
               ...(pickable ? {
                 /* a button re-introduces UA styling the div never had */
@@ -274,7 +280,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
           );
         })}
       </div>
-      {footer ? <div style={{ position: "relative", marginTop: 20 }}>{footer}</div> : null}
+      {footer ? <div style={{ position: "relative", marginTop: 16 }}>{footer}</div> : null}
     </div>
   );
 }

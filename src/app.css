@@ -1574,29 +1574,6 @@ html.is-android .tab-bar{ bottom:56px; }
 .profile-iq-line strong{font-family:var(--font);font-variant-numeric:tabular-nums;color:var(--accent);}
 .share-profile-btn{width:100%;padding:14px;border-radius:12px;background:transparent;border:1.5px solid var(--accent-b);color:var(--accent);font-family:var(--font);font-size:14px;font-weight:700;cursor:pointer;transition:all 0.15s;margin-bottom:12px;}
 .share-profile-btn:hover{background:var(--accent-dim);}
-/* ⚠️ NEW CLASSES ON PURPOSE, NOT A REWRITE OF .share-profile-btn.
-   That class is mirrored in the standalone block and in the desktop reflow, so
-   editing it means editing three places and missing one. These are additive.
-
-   Alex on the old pair: "the two buttons below the card look really bad and not
-   tempting to click at all". They were two identical hollow outlines stacked
-   full-width under the most valuable object on the screen — nothing said which
-   one to press, and neither looked pressable. Sharing the card is the action
-   this app most wants people to take, so it gets the app's go colour and a
-   filled pill; saving is a quieter sibling beside it, not a competing bar. */
-.card-actions{display:flex;gap:10px;margin:0 0 14px;}
-.card-actions button{flex:1 1 0;min-width:0;padding:15px 12px;border-radius:14px;border:0;
-  font-family:var(--font);font-size:14.5px;font-weight:800;cursor:pointer;
-  display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  transition:filter .15s,background .15s;}
-.card-action-primary{background:var(--accent);color:#06250F;box-shadow:0 6px 20px rgba(88,204,2,0.22);}
-.card-action-primary:active{filter:brightness(0.96);}
-.card-action-secondary{background:var(--s2);color:var(--t1);border:1px solid var(--border)!important;}
-.card-action-secondary:active{background:var(--s3,var(--s2));}
-@media (hover:hover){
-  .card-action-primary:hover{filter:brightness(1.06);}
-  .card-action-secondary:hover{border-color:var(--accent-b)!important;color:var(--accent);}
-}
 /* ── YOUR JOURNEY (league pyramid) ── */
 .journey-section{margin:2px 0 16px;background:var(--s1);border:1px solid var(--border);border-radius:14px;padding:14px 14px 10px;box-shadow:0 2px 10px rgba(0,0,0,0.28);}
 .journey-title{font-size:14px;font-weight:800;color:var(--t1);letter-spacing:-0.2px;margin-bottom:12px;display:flex;align-items:center;gap:8px;}
@@ -1605,18 +1582,21 @@ html.is-android .tab-bar{ bottom:56px; }
 .journey-row{display:flex;align-items:center;gap:12px;padding:7px 8px;border-radius:10px;position:relative;z-index:1;transition:background 0.15s;}
 .journey-row + .journey-row{margin-top:2px;}
 .journey-dot{width:34px;height:34px;border-radius:50%;background:var(--s2);border:2px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;transition:background 0.2s,border-color 0.2s;}
-.journey-row.current{background:var(--accent-dim);border:1px solid rgba(88,204,2,0.3);padding:7px 9px;}
-.journey-row.current .journey-dot{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 4px rgba(88,204,2,0.18);}
-.journey-row.current .journey-name{color:var(--accent);}
+.journey-row.current{background:var(--gold-l);border:1px solid var(--gold-b);padding:7px 9px;}
+.journey-row.current .journey-dot{background:var(--gold);border-color:var(--gold);color:var(--gold-ink);box-shadow:0 0 0 4px rgba(255,193,7,0.18);}
+.journey-row.current .journey-name{color:var(--gold);}
 .journey-row.done{opacity:0.6;}
-.journey-row.done .journey-dot{background:rgba(88,204,2,0.12);border-color:rgba(88,204,2,0.3);color:var(--accent);font-weight:800;}
+.journey-row.done .journey-dot{background:var(--gold-l);border-color:var(--gold-b);color:var(--gold);font-weight:800;}
 .journey-body{flex:1;min-width:0;}
 .journey-name{font-size:14px;font-weight:700;color:var(--t1);line-height:1.2;}
 .journey-sub{font-size:11px;color:var(--t3);margin-top:2px;font-weight:500;}
-/* .journey-badge reuses the .pill tokens (tone variants map: current=green solid, next=pill--green, goal=pill--amber). */
+/* .journey-badge reuses the .pill tokens (tone variants map: current=gold solid, next=grey, goal=pill--amber).
+   3 Dec 2026 (round 8): the current rung, its dot, name and pill, and the done ticks were green; they
+   are gold, as the ladder behind the Profile's Next up row is. Green is for Play and Challenge. The
+   "XP to go" pill is grey: a figure, not an action. */
 .journey-badge{display:inline-flex;align-items:center;font-family:var(--font);font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px;white-space:nowrap;flex-shrink:0;}
-.journey-badge.current{background:var(--accent);color:var(--grn-ink);} /* white on green was 2.09:1 (2 Dec 2026) */
-.journey-badge.next{background:rgba(88,204,2,0.15);color:var(--green-ink);}
+.journey-badge.current{background:var(--gold);color:var(--gold-ink);} /* white on green was 2.09:1 (2 Dec 2026) */
+.journey-badge.next{background:var(--s3);color:var(--t2);}
 .journey-badge.goal{background:rgba(255,193,7,0.15);color:var(--gold);}
 
 

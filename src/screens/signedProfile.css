@@ -16,8 +16,10 @@
    type at 11 / 13.5 / 16 / 24 and nothing between) and the few parts no other screen has: a mates
    row, a rung of the ladder, a badge tile.
    Every rule starts at .sp (the signed-in phone column) or at a class only that column draws, so
-   the not-signed-in Profile, the wide window and every other screen stay as they are. This file
-   rides in the Profile's own chunk. */
+   the wide window and every other screen stay as they are. This file rides in the Profile's own
+   chunk. Since 3 Dec 2026 (round 8) a player who is not signed in but has played is on this column
+   too (.sp.gp-kit, the account where MATES is; guestProfile.css has the few lines that are theirs
+   alone), so what is set here is set for them as well. */
 
 /* ── A screen behind a row. While one is open the strip over the tab (App.jsx's bell and gear)
    steps aside and the screen's own strip, with the back arrow, stands exactly where it stood: it
@@ -35,8 +37,8 @@ html.pf-sub .hdr:not(.sp-top){display:none !important;} /* !important: an instal
    short is worse than a line that wraps. Words, so no tabular figures (Inter's tabular hyphen
    opens a gap in "All-Rounder"). */
 .profile-screen .sp .gp-sub{margin-top:0;font-size:13.5px;line-height:1.25;font-weight:500;font-variant-numeric:normal;color:rgba(255,255,255,0.62);-webkit-text-fill-color:rgba(255,255,255,0.62);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere;text-wrap:balance;}
-/* Share, inside the card: the quiet button. 48 high, a wash of white, no outline. */
-.profile-screen .sp-share{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;height:48px;margin:0;padding:0 16px;border:0;border-radius:999px;background:rgba(255,255,255,0.12);color:#fff;-webkit-text-fill-color:#fff;font-family:inherit;font-size:16px;line-height:1;font-weight:800;letter-spacing:-0.01em;white-space:nowrap;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
+/* Share, inside the card: the quiet button. 44 high (48 until 3 Dec 2026), a wash of white, no outline. */
+.profile-screen .sp-share{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;height:44px;margin:0;padding:0 16px;border:0;border-radius:999px;background:rgba(255,255,255,0.12);color:#fff;-webkit-text-fill-color:#fff;font-family:inherit;font-size:16px;line-height:1;font-weight:800;letter-spacing:-0.01em;white-space:nowrap;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
 .profile-screen .sp-share:active{background:rgba(255,255,255,0.18);}
 .profile-screen .sp-share svg{flex:none;}
 /* The one-time note about a rescale (three weeks after one, then never): in the kit while it shows. */
@@ -167,7 +169,11 @@ html.pf-sub .hdr:not(.sp-top){display:none !important;} /* !important: an instal
   .profile-screen .sp{--bq-pad:14px;--bq-gap:10px;--bq-rg:6px;--bq-ls:0.08em;--bq-ls-long:-0.02em;--bq-rg-long:5px;--bq-chev:3px;}
   .profile-screen .sp .gp-list{padding-left:12px;padding-right:12px;}
   .profile-screen .sp .gp-list > .todays-seven-secondary,.profile-screen .sp .mp-row-open,.profile-screen .sp-mate,.profile-screen .sp-seat-open{gap:10px;}
-  .profile-screen .sp .gp-list > .todays-seven-secondary .t7s-cta{padding:0 12px;font-size:13.5px;}
+  .profile-screen .sp .gp-list > .todays-seven-secondary .t7s-cta{padding:0 10px;font-size:13.5px;}
+  /* A kit row with a pill: 8 either side of the text, the pill's own padding 10 (3 Dec 2026, round 8).
+     "Today's Daily 7" beside Play, on a not-signed-in player's column, was 6px short at 320 wide
+     with the phone's text at 120%; this gives it 8. The pill stays 36 high, its tap 44. */
+  .profile-screen .sp .gp-list > .todays-seven-secondary{gap:8px;}
   .profile-screen .sp-invite{padding:0 12px;}
   .profile-screen .sp .gp-card{padding-left:14px;padding-right:14px;}
   /* The tiles' side padding 3 where it was 6: "Perfeccionista" then stands on one line at 320. */
