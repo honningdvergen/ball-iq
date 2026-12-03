@@ -109,8 +109,30 @@ export function faceCrop(face, img) {
 export const YAW_SHIFT = -0.5;
 
 /**
+ * The whole head, hair included, from a person mask (3 Dec 2026). The owner
+ * on the cloud's preview: Cucurella (a big mop of hair) "too low on the
+ * screen", Paredes (wet, slicked-back hair) "too small", Özil "slightly too
+ * small"; Lewandowski, Balotelli, Dembélé, Rashford, Alisson, Rodri, Perišić,
+ * Ferran Torres, Mitrović, Leão, Ronaldinho and Iniesta framed well. Their
+ * face boxes and eye spacing matched; the hair did not. Measured on those 15
+ * frames (person mask over the face's middle, MediaPipe in the cloud), the
+ * liked ones have the head, from the top of the hair to the chin, at a median
+ * HEAD_SHARE of the circle's height, its middle HEAD_MID of the way down.
+ * The criticised ones were 0.56 (Paredes) and at 0.46 (Cucurella, Özil).
+ */
+export const HEAD_SHARE = 0.6;
+export const HEAD_MID = 0.4;
+/** The hair counted above the face box, in face-box heights: never less than HAIR_LIFT, never more than this (a big afro or a hat is not the head). */
+export const HAIR_MAX = 0.6;
+/** With the whole head measured, the face box's width may take at most this share of the circle. */
+export const FACE_SHARE_MAX = 0.5;
+
+/**
  * faceCrop for NEW pictures, centred sideways on the whole head. Same limits,
- * and at yaw 0 and scale 1 exactly the same numbers.
+ * and at yaw 0 and scale 1 exactly the same numbers. Given `headTop` (the top
+ * of the head, hair included, as a fraction of the picture's height, from a
+ * person mask), it is sized and placed on the whole head instead: the head
+ * HEAD_SHARE of the circle, its middle at HEAD_MID.
  *
  * ⚠️ faceCrop itself must never change: the owner approved its crops, number
  * by number, and the build gate compares them. Do not fold the two together.
@@ -121,21 +143,30 @@ export const YAW_SHIFT = -0.5;
  * @param {{scale?: number}} [opt]  the crop's size against faceCrop's
  * @returns the same shape as faceCrop
  */
-export function headCrop(face, img, yaw, { scale = 1 } = {}) {
+export function headCrop(face, img, yaw, { scale = 1, headTop = null } = {}) {
   const W = Number(img?.w), H = Number(img?.h);
   if (!face || !(W > 0) || !(H > 0) || !(face.w > 0) || !(face.h > 0)) return { ok: false, reason: 'no face box or size' };
   if (!Number.isFinite(yaw)) return { ok: false, reason: 'no yaw' };
   const fx = face.x * W, fy = face.y * H, fw = face.w * W, fh = face.h * H;
   const shift = YAW_SHIFT * fw * Math.sin((yaw * Math.PI) / 180);
-  const cx = fx + fw / 2 + shift, cy = fy - (HAIR_LIFT * fh) / 2 + fh / 2;
+  // The whole head when a mask measured it: from the hair (HAIR_LIFT to
+  // HAIR_MAX face-heights over the box) to the chin.
+  const hair = Number.isFinite(headTop) ? Math.min(HAIR_MAX, Math.max(HAIR_LIFT, (fy - headTop * H) / fh)) : null;
+  const headH = hair == null ? null : fh * (1 + hair);
+  const want = hair == null
+    ? scale * Math.max(fw / FACE_SHARE, fh * (1 + ROOM_ABOVE + ROOM_BELOW))
+    : scale * Math.max(headH / HEAD_SHARE, fw / FACE_SHARE_MAX);
   // What the sides must keep whole: the face box, and a head as wide as it
   // round the new middle (measured: 1.06 face widths, the median of 60).
   const l = fx + Math.min(0, shift), r = fx + fw + Math.max(0, shift);
-  const want = scale * Math.max(fw / FACE_SHARE, fh * (1 + ROOM_ABOVE + ROOM_BELOW));
   const least = Math.max((r - l) + fw * 2 * MIN_ROOM_SIDE, fh * (1 + MIN_ROOM_ABOVE + MIN_ROOM_BELOW));
   const room = Math.min(W, H);
   if (least > room) return { ok: false, reason: 'tight' };
   const side = Math.min(Math.max(want, least), room);
+  // The crop's middle: the head's middle; measured, the head's middle placed
+  // HEAD_MID of the way down the crop.
+  const cx = fx + fw / 2 + shift;
+  const cy = hair == null ? fy - (HAIR_LIFT * fh) / 2 + fh / 2 : fy + fh - headH / 2 + (0.5 - HEAD_MID) * side;
   const left = Math.max(0, Math.min(W - side, cx - side / 2));
   const top = Math.max(0, Math.min(H - side, cy - side / 2));
   const above = (fy - top) / fh, below = (top + side - (fy + fh)) / fh;

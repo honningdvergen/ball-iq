@@ -11,7 +11,9 @@ noseOffset, sharpness, brightness, judge(), headCrop) runs unchanged on them:
   file, ok, faces, x, y, w, h (largest face, top-left origin, fractions),
   conf, roll, yaw, pitch (degrees; pitch positive DOWN, as pass 3 reads it),
   quality (None: Vision's capture quality has no MediaPipe equivalent),
-  leftEye, rightEye, nose (centres, fractions of the picture), err
+  leftEye, rightEye, nose (centres, fractions of the picture),
+  headTop (the top of the head, hair included, as a fraction of the picture's
+  height, from the person mask; None when the mask does not reach the face), err
 
 The numbers are not Vision's. They are used in the cloud only to put the
 likely-good frames first and to mark clear failures; the Mac measures again
@@ -28,6 +30,7 @@ import numpy as np
 
 det = mp.solutions.face_detection.FaceDetection(model_selection=1, min_detection_confidence=0.5)
 mesh = mp.solutions.face_mesh.FaceMesh(static_image_mode=True, max_num_faces=1, refine_landmarks=False, min_detection_confidence=0.3)
+seg = mp.solutions.selfie_segmentation.SelfieSegmentation(model_selection=0)
 
 # Eye contours and the nose (bridge, tip, wings) of the 468-point mesh; their
 # means stand in for Vision's eye and nose regions.
@@ -38,7 +41,7 @@ NOSE = [168, 6, 197, 195, 5, 4, 1, 19, 94, 2, 98, 327, 64, 294]
 
 def row(path, **k):
     base = dict(file=path, ok=False, faces=0, x=None, y=None, w=None, h=None, conf=None, roll=None, yaw=None, pitch=None,
-                quality=None, leftEye=None, rightEye=None, nose=None, err=None)
+                quality=None, leftEye=None, rightEye=None, nose=None, headTop=None, err=None)
     base.update(k)
     print(json.dumps(base), flush=True)
 
@@ -59,6 +62,27 @@ def pose(lm, cw, ch):
     # Looking down tips the forehead nearer and the chin away: z grows from forehead to chin.
     pitch = math.degrees(math.atan2(v[2], v[1]))
     return yaw, pitch - PITCH_LEVEL, roll
+
+
+def head_top(rgb, bx, by, bw, bh):
+    """The top of the head over the face box, hair included (as headspan.swift
+    and portrait.swift read Vision's mask): over the middle 40% of the face's
+    width, walk up from the box's top while at least half the row is person;
+    three rows short of that end the head. A fraction of the picture's height."""
+    H, W = rgb.shape[:2]
+    m = seg.process(rgb).segmentation_mask >= 0.5
+    c0, c1 = int((bx + bw * 0.3) * W), max(int((bx + bw * 0.3) * W) + 1, int((bx + bw * 0.7) * W))
+    row = int(by * H)
+    if row >= H or m[row, c0:c1].mean() < 0.5:
+        return None
+    top, miss = row, 0
+    while row > 0 and miss < 3:
+        row -= 1
+        if m[row, c0:c1].mean() >= 0.5:
+            top, miss = row, 0
+        else:
+            miss += 1
+    return top / H
 
 
 # The mesh's forehead-to-chin line leans back a little on a level face; this
@@ -87,7 +111,7 @@ for path in sys.argv[1:]:
     crop = rgb[y0:y1, x0:x1]
     k = 384 / max(1, max(crop.shape[:2]))
     res = mesh.process(cv2.resize(crop, (max(1, int(crop.shape[1] * k)), max(1, int(crop.shape[0] * k)))))
-    common = dict(ok=True, faces=len(found), x=bx, y=by, w=bw, h=bh, conf=float(best.score[0]))
+    common = dict(ok=True, faces=len(found), x=bx, y=by, w=bw, h=bh, conf=float(best.score[0]), headTop=head_top(rgb, bx, by, bw, bh))
     if not res.multi_face_landmarks:
         # A face box but no landmarks: no eyes, so pass 3 calls it not frontal.
         row(path, **common)
