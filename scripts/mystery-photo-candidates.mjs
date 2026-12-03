@@ -1106,7 +1106,7 @@ if (PHASE === 'sheet') {
     // His own list, then the second and third looks (separate lists the Mac
     // import does not read): the best frame of all three, marked where it came from.
     const from = (list, how) => (list || []).filter((c) => c.cloud?.ok && existsSync(thumbPath(id, c))).map((c) => ({ c, how }));
-    const pool = [...from(man.candidates, ''), ...from(man.secondLook?.list, 'second look'), ...from(man.thirdLook?.list, 'third look: a name check set this aside; check it is him'), ...from(man.faceLook?.list, 'identity by face, not by name: its name and description do not name him; check it is him')];
+    const pool = [...from(man.candidates, ''), ...from(man.secondLook?.list, 'second look'), ...from(man.thirdLook?.list, 'third look: a name check set this aside; check it is him'), ...from(man.faceLook?.list, '').map((x) => ({ ...x, how: x.c.faceMatch?.alsoFiledUnder ? `filed under ${x.c.faceMatch.alsoFiledUnder.map((t) => t.name).join(', ')} too: its face is his, not theirs; check it is him` : 'identity by face, not by name: its name and description do not name him; check it is him' }))];
     const best = (a, b) => (isNow(man) ? (yearOf(b.c.date) || 0) - (yearOf(a.c.date) || 0) : 0) || b.c.cloud.score - a.c.cloud.score;
     const t = pool.filter((x) => isTop(x.c, man)).sort((a, b) => facePxOrig(b.c) * b.c.cloud.measures.sharp - facePxOrig(a.c) * a.c.cloud.measures.sharp)[0];
     const g = t || pool.filter((x) => isGood(x.c, man)).sort(best)[0];
