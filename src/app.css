@@ -1718,15 +1718,22 @@ button.friends-lb-row:hover{background:var(--s3);}
 
 /* ── STAT GRID (used in Profile) ── */
 @keyframes slideUp{from{transform:translateY(100%);}to{transform:translateY(0);}}
-.stat-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:16px;}
+/* minmax(0,1fr), not 1fr: a bare 1fr column is never narrower than its widest key, so at 320 the
+   third tile ("BEST SCORE") ran to x 333, off the screen (batch 8, 3 Dec 2026). */
+.stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:16px;}
 .stat-tile{background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:14px 10px;text-align:center;contain:layout paint style;}
 /* The numerals are the app's own face, as on the rating card above them (10 Nov 2026).
    They were JetBrains Mono, a second number style right under the card; Alex: "the
    fonts of these numbers just looks wrong". */
 .st-val{font-family:inherit;font-variant-numeric:tabular-nums;font-size:26px;font-weight:800;letter-spacing:-0.03em;line-height:1.1;}
-/* One line per label, so every tile in the grid is the same height. */
+/* Every tile in the grid is the same height (the rows are 1fr). A key that has no room on one line
+   wraps to two, and its row's neighbours take the same height, where the key used to be cut with
+   "…" or, because the column could not shrink, run the tile off the screen (Spanish, large text). */
 .stat-grid{grid-auto-rows:1fr;}
-.stat-tile .st-key{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:0.08em;}
+.stat-tile .st-key{white-space:normal;text-wrap:balance;overflow-wrap:anywhere;letter-spacing:0.08em;}
+/* Under 360 wide a third of the row is 90: the tile's sides 4 where they were 10 and the key set a
+   little closer, so the English keys ("BEST STREAK", "BEST SCORE") still stand on one line. */
+@media (max-width:359px){.stat-tile{padding-left:4px;padding-right:4px;}.stat-tile .st-key{letter-spacing:0.02em;}}
 /* .st-key — layout-only; visual tokens from .ds-eyebrow. */
 .st-key{margin-top:4px;}
 /* DAILY 4-STAT ROW removed Sprint #16 Stage 6 — replaced by the
