@@ -1,0 +1,16 @@
+// Design's errors, offline and loading pass (3 Dec 2026): behaviour bugs, no look decision.
+import { describe, it, expect } from 'vitest';
+import { readFileSync } from 'node:fs';
+const read = (p) => readFileSync(new URL(`../../src/${p}`, import.meta.url), 'utf8');
+
+describe('errors that used to be silent or a dead end', () => {
+  it('Top 10\'s failure screen offers Try again (the hook always returned retry)', () => {
+    const s = read('screens/Top10.jsx');
+    expect(s).toContain('const { data, failed, retry } = useTop10Data(date, listId);');
+    expect(s).toMatch(/\{failed && <button type="button" className="t10-ghost t10lib-retry"[^>]*onClick=\{retry\}>\{t\("pf\.retry"\)\}<\/button>\}/);
+  });
+  it('a league join with no session says why instead of returning in silence', () => {
+    const s = read('screens/LeagueScreen.jsx');
+    expect(s).toMatch(/if \(!\(await ensureSession\?\.\(\)\)\) \{ setBusy\(false\); saveLeagueUi\(\{ kind: "join", token, name: n \}\); setErr\(errorText\("offline"\)\);/);
+  });
+});

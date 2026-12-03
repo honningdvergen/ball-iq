@@ -849,7 +849,9 @@ export function LeagueJoinSheet({ token, displayName = "", isGuest = false, ensu
     if (!n) { setErr(errorText("bad_display_name")); return; }
     setBusy(true); setErr("");
     saveLeagueUi({ kind: "join", token, name: n, joining: true });
-    if (!(await ensureSession?.())) { setBusy(false); saveLeagueUi({ kind: "join", token, name: n }); track?.("league-join-fail", { reason: "session" }); return; }
+    // No session (offline, or the guest sign-in failed): say so. It used to return in silence and the
+    // button simply stopped spinning (3 Dec 2026, design errors pass).
+    if (!(await ensureSession?.())) { setBusy(false); saveLeagueUi({ kind: "join", token, name: n }); setErr(errorText("offline")); track?.("league-join-fail", { reason: "session" }); return; }
     const r = await joinLeague({ code: invite.code, displayName: n });
     setBusy(false);
     if (r?.error) { saveLeagueUi({ kind: "join", token, name: n }); setErr(errorText(r.error)); track?.("league-join-fail", { reason: r.error }); return; }

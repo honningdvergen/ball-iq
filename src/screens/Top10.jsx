@@ -178,7 +178,7 @@ function AboutSheet({ list, onClose }) {
 
 export default function Top10({ date = new Date(), listId, onBack, onReport, onMoreLists, services, embedded = false }) {
   const t = useT();
-  const { data, failed } = useTop10Data(date, listId);
+  const { data, failed, retry } = useTop10Data(date, listId);
   // `listId` plays one list by name instead of the day's: the door the archive
   // and the club lists will use. It has no number and never counts as a daily.
   const number = listId ? 0 : getTop10Number(date);
@@ -208,6 +208,8 @@ export default function Top10({ date = new Date(), listId, onBack, onReport, onM
         <div style={{ fontSize: 14, color: "var(--t2)", marginTop: 8 }}>
           {t(failed ? "top10.loadFail" : "top10.soon")}
         </div>
+        {/* The hook could always load again; the screen never offered it (3 Dec 2026, design errors pass). */}
+        {failed && <button type="button" className="t10-ghost t10lib-retry" style={{ marginTop: 16 }} onClick={retry}>{t("pf.retry")}</button>}
       </div>
     );
   }
