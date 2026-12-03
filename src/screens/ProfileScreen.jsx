@@ -1232,7 +1232,7 @@ const rgbOf = (hex) => { const n = parseInt(String(hex).slice(1), 16); return `$
 // not set in tabular figures (Inter's tabular hyphen opens a gap in a word).
 // `sub` as a string is cut at " · " (lib/rowLine.jsx: on a narrow phone the
 // second piece gives way); pass an element to keep a line whole.
-function KitRow({ Icon, ink, rgb, title, sub, words, onTap, pill, ariaLabel }) {
+function KitRow({ Icon, ink, rgb, title, sub, words, onTap, pill }) {
   const style = { "--mode": ink, "--mode-rgb": rgb };
   const body = (
     <>
@@ -1245,7 +1245,7 @@ function KitRow({ Icon, ink, rgb, title, sub, words, onTap, pill, ariaLabel }) {
     </>
   );
   return onTap
-    ? <button type="button" className="todays-seven-secondary" style={style} onClick={onTap} aria-label={ariaLabel}>{body}</button>
+    ? <button type="button" className="todays-seven-secondary" style={style} onClick={onTap}>{body}</button>
     : <div className="todays-seven-secondary is-still" style={style}>{body}</div>;
 }
 
@@ -2025,8 +2025,7 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
             // here), in every language, so the two can be matched by eye; and
             // one piece, so the rating can never be the part that gives way.
             <KitRow Icon={Shield} ink={weakInk} rgb={rgbOf(weakInk)} title={t("pf.needsWork")} sub={<span className="t7s-p">{`${faceWord(weak.abbr)} · ${weak.rating}`}</span>}
-              onTap={onPlayLeague ? () => onPlayLeague(weak.cat) : undefined} pill={onPlayLeague ? t("common.play") : undefined}
-              ariaLabel={onPlayLeague ? t("pf.playQuiz", { c: compName(weak) }) : undefined} />
+              onTap={onPlayLeague ? () => onPlayLeague(weak.cat) : undefined} pill={onPlayLeague ? t("common.play") : undefined} />
           )}
         </section>
       </>

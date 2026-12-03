@@ -566,6 +566,11 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // "not rated yet" dash is a <span> with an aria-label and no role). The rule, exact: a
 // '<span aria-label="<area> — not rated yet"' gains role="img" before its label. Nineteen Profile and
 // friend entries, 31 dashes. The old golden rewritten by it equals the new render byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (round 10: the signed-in Needs work row's button was named
+// "Play a <league> quiz" while it shows "Needs work, <abbr> · <rating>, Play", axe
+// label-content-name-mismatch; round 8 fixed the guest row the same way). The rule, exact:
+// ' aria-label="Play a Legends &amp; History quiz"' is removed. Nine signed-in Profile entries.
+// The old golden rewritten by it equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

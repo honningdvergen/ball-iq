@@ -376,7 +376,6 @@ export const STEP4_EN = {
   'pf.rising': "Rising Talent",
   'pf.needsWork': "Needs work",
   'pf.bestRun': "Best run",
-  'pf.playQuiz': "Play a {c} quiz",
   'pf.journey': "Your Journey",
   'pf.theirJourney': "{name}'s Journey",
   'pf.CURRENT': "CURRENT",

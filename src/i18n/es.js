@@ -787,7 +787,6 @@ export default {
   'pf.rising': 'Promesa',
   'pf.needsWork': 'A mejorar',
   'pf.bestRun': 'Mejor racha',
-  'pf.playQuiz': 'Jugar un quiz de {c}',
   'pf.journey': 'Tu camino',
   'pf.theirJourney': 'El camino de {name}',
   'pf.CURRENT': 'ACTUAL',
