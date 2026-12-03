@@ -917,14 +917,19 @@ if (PHASE === 'onename') {
 // owner to check by eye that it is him.
 const THIRD_VERSION = 2; // 2: 2020 on for current players 25 or older
 // Playing now: a photo from recentFrom on, or seniorFrom for a player 25 or older (recentFrom(man), above).
-const TOP = { yaw: 18, pitch: 10, sharp: 1000, faceOrigPx: 600, recentFrom: 2022 };
+// Alex's bar (3 Dec 2026), set by the photos he approved on the first-batch page
+// (Laporte turned 20°, Maldini sharpness 547 and a 345 px face, Ginter 2019,
+// Akinfeev 2009). Was 18°, 10°, 1000, 600 px and a recent photo. For a player
+// playing now an older photo still counts, marked with its year for him to judge.
+const TOP = { yaw: 22, pitch: 12, sharp: 500, faceOrigPx: 340, recentFrom: 2022 };
 const facePxOrig = (c) => (c.cloud?.measures?.facePx || 0) * (c.original?.w || 0) / (c.thumb?.w || THUMB_W);
 const isTop = (c, man) => {
   const x = c.cloud?.measures;
   if (!c.cloud?.ok || (c.cloud.flags || []).length || !x || x.faces !== 1) return false;
   if (!(Math.abs(x.yaw) <= TOP.yaw && Math.abs(x.pitch ?? 0) <= TOP.pitch && x.sharp >= TOP.sharp && facePxOrig(c) >= TOP.faceOrigPx)) return false;
-  return !isNow(man) || (yearOf(c.date) || 0) >= recentFrom(man);
+  return true;
 };
+const topOld = (c, man) => isNow(man) && !((yearOf(c.date) || 0) >= recentFrom(man));
 const topShort = (c, man) => {
   const x = c.cloud.measures, out = [];
   if (Math.abs(x.yaw) > TOP.yaw) out.push(`turned ${x.yaw}°`);
@@ -932,7 +937,6 @@ const topShort = (c, man) => {
   if (x.sharp < TOP.sharp) out.push(`sharpness ${x.sharp}`);
   if (facePxOrig(c) < TOP.faceOrigPx) out.push(`face ${Math.round(facePxOrig(c))} px in the original`);
   if (x.faces !== 1) out.push('more than one face');
-  if (isNow(man) && !((yearOf(c.date) || 0) >= recentFrom(man))) out.push(`from ${yearOf(c.date) || 'no date'}`);
   return out.length ? `short of the top level: ${out.join(', ')}` : 'short of the top level';
 };
 const hasTop = (man) => [...man.candidates, ...(man.secondLook?.list || []), ...(man.thirdLook?.list || [])].some((c) => isTop(c, man));
@@ -1108,7 +1112,7 @@ if (PHASE === 'sheet') {
     const from = (list, how) => (list || []).filter((c) => c.cloud?.ok && existsSync(thumbPath(id, c))).map((c) => ({ c, how }));
     const pool = [...from(man.candidates, ''), ...from(man.secondLook?.list, 'second look'), ...from(man.thirdLook?.list, 'third look: a name check set this aside; check it is him'), ...from(man.faceLook?.list, '').map((x) => ({ ...x, how: x.c.faceMatch?.alsoFiledUnder ? `filed under ${x.c.faceMatch.alsoFiledUnder.map((t) => t.name).join(', ')} too: its face is his, not theirs; check it is him` : 'identity by face, not by name: its name and description do not name him; check it is him' }))];
     const best = (a, b) => (isNow(man) ? (yearOf(b.c.date) || 0) - (yearOf(a.c.date) || 0) : 0) || b.c.cloud.score - a.c.cloud.score;
-    const t = pool.filter((x) => isTop(x.c, man)).sort((a, b) => facePxOrig(b.c) * b.c.cloud.measures.sharp - facePxOrig(a.c) * a.c.cloud.measures.sharp)[0];
+    const t = pool.filter((x) => isTop(x.c, man)).sort((a, b) => topOld(a.c, man) - topOld(b.c, man) || facePxOrig(b.c) * b.c.cloud.measures.sharp - facePxOrig(a.c) * a.c.cloud.measures.sharp)[0];
     const g = t || pool.filter((x) => isGood(x.c, man)).sort(best)[0];
     const pick = g || pool.filter((x) => !x.how).sort((a, b) => a.c.cloud.rank - b.c.cloud.rank)[0];
     if (pick) picks.push({ id, man, c: pick.c, how: pick.how, top: !!t, good: !!g }); else none.push(man);
@@ -1135,7 +1139,7 @@ h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:22px;margin:28px 0
 .tag{display:inline-block;font-size:10px;padding:0 5px;border:1px solid var(--brick);color:var(--brick);border-radius:8px;margin-left:5px;vertical-align:middle;font-weight:400}</style></head><body>
 <h1>${esc(process.env.SHEET_TITLE || "The cloud's best frame per player")}</h1>${process.env.SHEET_NOTE ? `<p>${esc(process.env.SHEET_NOTE)}</p>` : ''}
 <p>Good means: one clean, frontal face on the cloud's measures, sharpness at least ${SHARP_GOOD}, and for a player playing now, sharpness at least ${SHARP_GOOD_NOW} and a photo from ${RECENT_FROM} or later (${SENIOR_FROM} or later for a player ${SENIOR_AGE} or older). Each circle is cut as the app will cut it (the whole head ${Math.round(100 * HEAD_SHARE)}% of the circle, its middle ${Math.round(100 * HEAD_MID)}% of the way down), from a copy big enough to show it sharp; "circle N px" is how many pixels of the photo it holds. Measured with MediaPipe, not Apple Vision: the Mac measures again, and Alex reviews every one. Nothing here is approved. Tap a face for its Commons page.</p>
-<h2>Top level (${tops.length})</h2><p>At the level of the Dembélé, Leão and Ferran Torres frames: one clean face, turned at most ${TOP.yaw}° and tilted at most ${TOP.pitch}°, sharpness at least ${TOP.sharp}, the face at least ${TOP.faceOrigPx} px wide in the original photo, and for a player playing now a photo from ${TOP.recentFrom} or later (${SENIOR_FROM} or later for a player ${SENIOR_AGE} or older). A red border means it comes from a second or third look, which the Mac import does not read.</p><div class="g">${tops.map((x) => card(x)).join('')}</div>
+<h2>Top level (${tops.length})</h2><p>One clean face, turned at most ${TOP.yaw}° and tilted at most ${TOP.pitch}°, sharpness at least ${TOP.sharp}, the face at least ${TOP.faceOrigPx} px wide in the original photo, Alex's bar, set by the photos he approved on 3 Dec 2026. For a player playing now, a photo from before ${TOP.recentFrom} (${SENIOR_FROM} for a player ${SENIOR_AGE} or older) still counts, marked with its year in red: does he still look like this? A red border means it comes from a second or third look, which the Mac import does not read.</p><div class="g">${tops.map((x) => card(x, topOld(x.c, x.man) ? `from ${yearOf(x.c.date) || 'no date'}: does he still look like this?` : '')).join('')}</div>
 <h2>Good, but below the top level (${good.length})</h2><p>These pass the earlier bar; the red line says where each falls short of the top level.</p><div class="g">${good.map((x) => card(x, x.why)).join('')}</div>
 <h2>Best we have, but not good enough (${short.length})</h2><p>Each player's best frame, and why it falls short. These need a better photo.</p><div class="g">${short.map((x) => card(x, x.why)).join('')}</div>
 <h2>No frame passes at all (${none.length})</h2><p>${none.map((x) => esc(x.name)).join(' · ')}</p></body></html>`;
