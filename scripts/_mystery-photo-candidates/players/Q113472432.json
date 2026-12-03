@@ -1,0 +1,63 @@
+{
+ "id": "Q113472432",
+ "name": "Carlos Baleba",
+ "era": "playing now",
+ "rank": 8126,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Carlos Baleba 2026.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Carlos Baleba 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carlos_Baleba_2026.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Carlos_Baleba_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 412,
+    "h": 840,
+    "original": true
+   },
+   "original": {
+    "w": 412,
+    "h": 840,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Carlos_Baleba_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 16:06:17",
+   "object": "Carlos Baleba 2026",
+   "desc": "Carlos Baleba pictured during the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Carlos Baleba",
+    "Fulham vs Brighton & Hove Albion, 24 January 2026"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "carlosbaleba2026",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "412 x 840: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:58:31.207Z"
+}

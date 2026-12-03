@@ -1,0 +1,145 @@
+{
+ "id": "Q98100512",
+ "name": "Senne Lammens",
+ "era": "playing now",
+ "rank": 3069,
+ "category": "Senne Lammens",
+ "categoriesOnRecord": [
+  "Senne Lammens"
+ ],
+ "p18": [
+  "Senne Lammens USMNT v Belgium Mar 28 2026-98 (cropped).jpg",
+  "Senne Lammens Belgium v USA 6 July 2026-012.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Senne Lammens"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "doubts": [
+  [
+   "Senne Lammens USMNT v Belgium Mar 28 2026-25.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Senne Lammens USMNT v Belgium Mar 28 2026-98 (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Senne Lammens USMNT v Belgium Mar 28 2026-98.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Senne Lammens Belgium v USA 6 July 2026-012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Senne_Lammens_Belgium_v_USA_6_July_2026-012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Senne_Lammens_Belgium_v_USA_6_July_2026-012.jpg/500px-Senne_Lammens_Belgium_v_USA_6_July_2026-012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Senne_Lammens_Belgium_v_USA_6_July_2026-012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-06 19:22:07",
+   "object": "Senne Lammens Belgium v USA 6 July 2026-012",
+   "desc": "Senne Lammens during Belgium v United States at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 94, United States v Belgium",
+    "Senne Lammens",
+    "WikiPortraits at 2026 FIFA World Cup (Belgium v United States, 6 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Senne Lammens"
+    ]
+   ],
+   "photoKey": "sennelammensbelgiumvusa6july2026012",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Senne Lammens Belgium v USA 6 July 2026-002.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Senne_Lammens_Belgium_v_USA_6_July_2026-002.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Senne_Lammens_Belgium_v_USA_6_July_2026-002.jpg/500px-Senne_Lammens_Belgium_v_USA_6_July_2026-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Senne_Lammens_Belgium_v_USA_6_July_2026-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-06 19:05:34",
+   "object": "Senne Lammens Belgium v USA 6 July 2026-002",
+   "desc": "Senne Lammens during Belgium v United States at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 94, United States v Belgium",
+    "Senne Lammens",
+    "WikiPortraits at 2026 FIFA World Cup (Belgium v United States, 6 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Senne Lammens"
+    ]
+   ],
+   "photoKey": "sennelammensbelgiumvusa6july2026002",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Senne Lammens\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T17:58:25.245Z"
+}

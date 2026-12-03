@@ -1,0 +1,78 @@
+{
+ "id": "Q27960175",
+ "name": "Manuel Ugarte",
+ "era": "playing now",
+ "rank": 3276,
+ "category": "Manuel Ugarte Ribeiro",
+ "categoriesOnRecord": [
+  "Manuel Ugarte Ribeiro"
+ ],
+ "p18": [
+  "M.UGARTE.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Manuel Ugarte Ribeiro"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "M.UGARTE.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:M.UGARTE.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/M.UGARTE.jpg/500px-M.UGARTE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 796,
+    "original": false
+   },
+   "original": {
+    "w": 584,
+    "h": 930,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/M.UGARTE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Atmedia25",
+   "date": "2025-01-26",
+   "object": "M.UGARTE",
+   "desc": "Manuel Ugarte following a 1-0 win against Fulham FC in January 2025",
+   "cats": [
+    "Manuel Ugarte Ribeiro"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Manuel Ugarte Ribeiro"
+    ]
+   ],
+   "photoKey": "mugarte",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "584 x 930: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:58:29.242Z"
+}
