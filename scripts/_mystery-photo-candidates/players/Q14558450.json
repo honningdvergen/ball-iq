@@ -1,0 +1,199 @@
+{
+ "id": "Q14558450",
+ "name": "Adnan Januzaj",
+ "era": "playing now",
+ "rank": 1874,
+ "category": "Adnan Januzaj",
+ "categoriesOnRecord": [
+  "Adnan Januzaj"
+ ],
+ "p18": [
+  "Januzaj and Hazard (cropped) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 3,
+  "also in another person's category": 2,
+  "his whole name is not in its name or description": 55
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Adnan Januzaj"
+   ],
+   "files": 66,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 66,
+ "someoneElse": [
+  [
+   "Januzaj and Hazard (cropped) (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Januzaj and Hazard (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Januzaj and Hazard.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Adnan Januzaj 2018.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Willian José da Silva\")"
+  ],
+  [
+   "Adnan Januzaj scores.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jan Vertonghen\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Adnan Januzaj - July 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adnan_Januzaj_-_July_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Adnan_Januzaj_-_July_2015.jpg/500px-Adnan_Januzaj_-_July_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 700,
+    "original": false
+   },
+   "original": {
+    "w": 2188,
+    "h": 3065,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Adnan_Januzaj_-_July_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Matt Janzer from Missoula, USA",
+   "date": "2015-07-17 22:06",
+   "object": "Adnan Januzaj - July 2015",
+   "desc": "Adnan Januzaj playing for Manchester United in pre-season friendly against Club America",
+   "cats": [
+    "Adnan Januzaj",
+    "Manchester United v Club América, 17 July 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adnan Januzaj"
+    ]
+   ],
+   "photoKey": "adnanjanuzajjuly2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adnan Januzaj\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2188 x 3065: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Adnan Januzaj 24-11-13.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adnan_Januzaj_24-11-13.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Adnan_Januzaj_24-11-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 484,
+    "h": 771,
+    "original": true
+   },
+   "original": {
+    "w": 484,
+    "h": 771,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Adnan_Januzaj_24-11-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2013-11-24 17:20:09",
+   "object": "Adnan Januzaj 24-11-13",
+   "desc": "Adnan Januzaj v Cardiff City, 24/11/2013",
+   "cats": [
+    "Adnan Januzaj",
+    "Cardiff City v Manchester United, 24 November 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adnan Januzaj"
+    ]
+   ],
+   "photoKey": "adnanjanuzaj241113",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adnan Januzaj\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "484 x 771: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Adnan Januzaj.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Adnan_Januzaj.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Adnan_Januzaj.JPG/500px-Adnan_Januzaj.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1282,
+    "h": 854,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Adnan_Januzaj.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Delval Loïc",
+   "date": "2014-05-20 10:46:16",
+   "object": "Adnan Januzaj",
+   "desc": "Adnan Junuzaj during a training session with the belgian red devils",
+   "cats": [
+    "Adnan Januzaj",
+    "Association football training"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adnan Januzaj"
+    ]
+   ],
+   "photoKey": "adnanjanuzaj",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adnan Januzaj\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1282 x 854: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:56:47.431Z"
+}

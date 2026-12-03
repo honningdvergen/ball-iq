@@ -1,0 +1,227 @@
+{
+ "id": "Q357912",
+ "name": "Tom Heaton",
+ "era": "playing now",
+ "rank": 2120,
+ "category": "Tom Heaton",
+ "categoriesOnRecord": [
+  "Tom Heaton"
+ ],
+ "p18": [
+  "Tom Heaton playing for Burnley (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 1,
+  "file name: its name is about a club or a place, not him": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tom Heaton"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Arsenal Vs Burnley (24108379784).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "James Tarkowski TomHeaton.jpg",
+   "another player's whole name",
+   "james tarkowski"
+  ],
+  [
+   "Manchester United v BSC Young Boys, 8 December 2021 (38).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tom Heaton playing for Burnley (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Heaton_playing_for_Burnley_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Tom_Heaton_playing_for_Burnley_%28cropped%29.jpg/500px-Tom_Heaton_playing_for_Burnley_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 685,
+    "original": false
+   },
+   "original": {
+    "w": 869,
+    "h": 1190,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Tom_Heaton_playing_for_Burnley_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Kelvin Stuttard",
+   "date": "2015-08-01",
+   "object": "Tom Heaton playing for Burnley (cropped)",
+   "desc": "Tom Heaton playing for Burnley in 2015",
+   "cats": [
+    "Tom Heaton"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tom Heaton"
+    ]
+   ],
+   "photoKey": "tomheatonplayingforburnley",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "869 x 1190: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Tom Heaton.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Heaton.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Tom_Heaton.jpg/500px-Tom_Heaton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 600,
+    "original": false
+   },
+   "original": {
+    "w": 807,
+    "h": 969,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Tom_Heaton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2011-05-02 18:19",
+   "object": "Tom Heaton",
+   "desc": "Tom Heaton 02/05/11 Cardiff V Middlesbrough, Championship, Cardiff City Stadium, Cardiff, Wales",
+   "cats": [
+    "Tom Heaton"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Heaton"
+    ]
+   ],
+   "photoKey": "tomheaton",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Heaton\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "807 x 969: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Tom Heaton playing for Burnley.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Heaton_playing_for_Burnley.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Tom_Heaton_playing_for_Burnley.jpg/500px-Tom_Heaton_playing_for_Burnley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 700,
+    "original": false
+   },
+   "original": {
+    "w": 3609,
+    "h": 5052,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Tom_Heaton_playing_for_Burnley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Kelvin Stuttard",
+   "date": "2015-08-01",
+   "object": "Tom Heaton playing for Burnley",
+   "desc": "Tom Heaton playing for Burnley in 2015",
+   "cats": [
+    "Tom Heaton"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Heaton"
+    ]
+   ],
+   "photoKey": "tomheatonplayingforburnley",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Heaton\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3609 x 5052: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Tom Heaton watches proceedings.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Heaton_watches_proceedings.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Tom_Heaton_watches_proceedings.jpg/500px-Tom_Heaton_watches_proceedings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 357,
+    "original": false
+   },
+   "original": {
+    "w": 4989,
+    "h": 3564,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Tom_Heaton_watches_proceedings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Kelvin Stuttard",
+   "date": "2015-08-01",
+   "object": "Tom Heaton watches proceedings",
+   "desc": "Tom Heaton watches proceedings as Burnley play Bradford City in a pre-season friendly at Turf Moor.",
+   "cats": [
+    "Tom Heaton"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Heaton"
+    ]
+   ],
+   "photoKey": "tomheatonwatchesproceedings",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Heaton\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4989 x 3564: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T17:58:09.286Z"
+}

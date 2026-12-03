@@ -1,0 +1,34 @@
+{
+ "id": "Q11059683",
+ "name": "Pierre-Emile Højbjerg",
+ "era": "playing now",
+ "rank": 1871,
+ "category": "Pierre Emile Højbjerg",
+ "categoriesOnRecord": [
+  "Pierre Emile Højbjerg"
+ ],
+ "p18": [
+  "Højbjerg asse om 2425.png"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pierre Emile Højbjerg"
+   ],
+   "files": 0,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:56:41.188Z"
+}

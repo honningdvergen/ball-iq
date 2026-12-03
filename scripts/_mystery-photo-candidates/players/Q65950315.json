@@ -1,0 +1,468 @@
+{
+ "id": "Q65950315",
+ "name": "Benjamin Šeško",
+ "era": "playing now",
+ "rank": 1756,
+ "category": "Benjamin Šeško",
+ "categoriesOnRecord": [
+  "Benjamin Šeško"
+ ],
+ "p18": [
+  "FC RB Salzburg gegen SK Austria Klagenfurt (2023-05-28) 38 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 14,
+  "file name: its name is about a club or a place, not him": 13,
+  "file name: a joining word": 48,
+  "his whole name is not in its name or description": 296,
+  "under 400 px, or very wide": 75
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Benjamin Šeško"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Benjamin Šeško",
+    "Benjamin Šeško by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Benjamin Šeško",
+    "Benjamin Šeško by year",
+    "Benjamin Šeško in 2019"
+   ],
+   "files": 48,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Benjamin Šeško",
+    "Benjamin Šeško by year",
+    "Benjamin Šeško in 2020"
+   ],
+   "files": 35,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Benjamin Šeško",
+    "Benjamin Šeško by year",
+    "Benjamin Šeško in 2021"
+   ],
+   "files": 132,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Benjamin Šeško",
+    "Benjamin Šeško by year",
+    "Benjamin Šeško in 2022"
+   ],
+   "files": 113,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Benjamin Šeško",
+    "Benjamin Šeško by year",
+    "Benjamin Šeško in 2023"
+   ],
+   "files": 118,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 446,
+ "someoneElse": [
+  [
+   "FC Salzburg (U19) gegen SSC Napoli (U19) UEFA Youth-League 2019-23.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg (U19) gegen SSC Napoli (U19) UEFA Youth-League 2019-25.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg (U19) gegen SSC Napoli (U19) UEFA Youth-League 2019-29.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg (U19) gegen SSC Napoli (U19) UEFA Youth-League 2019-34.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg (U19) gegen SSC Napoli (U19) UEFA Youth-League 2019-37.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg (U19) gegen SSC Napoli (U19) UEFA Youth-League 2019-38.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg (U19) gegen SSC Napoli (U19) UEFA Youth-League 2019-41.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg (U19) gegen SSC Napoli (U19) UEFA Youth-League 2019-50.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg (U19) gegen SSC Napoli (U19) UEFA Youth-League 2019-58.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg (U19) gegen SSC Napoli (U19) UEFA Youth-League 2019-59.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg (U19) gegen SSC Napoli (U19) UEFA Youth-League 2019-60.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg (U19) gegen SSC Napoli (U19) UEFA Youth-League 2019-77.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg (U19) gegen SSC Napoli (U19) UEFA Youth-League 2019-91.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz (23. Mai 2021) 05.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz (23. Mai 2021) 14.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz (23. Mai 2021) 25.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz (23. Mai 2021) 40.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz (23. Mai 2021) 56.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz (23. Mai 2021) 10.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz (23. Mai 2021) 11.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz (23. Mai 2021) 15.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz (23. Mai 2021) 19.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz (23. Mai 2021) 23.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz (23. Mai 2021) 36.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz (23. Mai 2021) 41.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Liefering gegen FC Blau-Weiß Linz (23. Mai 2021) 53.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC RB Salzburg vs. Liverpool FC (2022-07-27, Testspiel) 12.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. Liverpool FC (2022-07-27, Testspiel) 18.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. Liverpool FC (2022-07-27, Testspiel) 23.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. Liverpool FC (2022-07-27, Testspiel) 25.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. Liverpool FC (2022-07-27, Testspiel) 39.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (2022-09-18) 06.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (2022-09-18) 24.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (2022-09-18) 25.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (2022-09-18) 29.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (2022-09-18) 30.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (2022-09-18) 38.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (2022-09-18) 46.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (2022-09-18) 55.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. TSV Hartberg (2022-10-29) 26.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. TSV Hartberg (2022-10-29) 30.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. TSV Hartberg (2022-10-29) 34.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. TSV Hartberg (2022-10-29) 37.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. TSV Hartberg (2022-10-29) 38.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. TSV Hartberg (2022-10-29) 39.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. TSV Hartberg (2022-10-29) 43.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. TSV Hartberg (2022-10-29) 48.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 11.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 59.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 60.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 61.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 63.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 11.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 35.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 42.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 43.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 49.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 57.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 59.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 64.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 66.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 70.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 71.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 72.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 73.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 74.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 77.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 85.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 86.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 89.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 93.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. SK Sturm Graz (ÖFB-Cup, 2023-02-03) 02.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. SK Sturm Graz (ÖFB-Cup, 2023-02-03) 76.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. SK Sturm Graz (ÖFB-Cup, 2023-02-03) 86.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 76.jpg",
+   "another player's last name",
+   "roma"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:56:26.194Z"
+}

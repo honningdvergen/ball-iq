@@ -1,0 +1,353 @@
+{
+ "id": "Q72603655",
+ "name": "Amad Diallo",
+ "era": "playing now",
+ "rank": 2042,
+ "category": "Amad Diallo",
+ "categoriesOnRecord": [
+  "Amad Diallo"
+ ],
+ "p18": [
+  "Amad Diallo Cote D'Ivoire v Ecuador 14 June 2026-256 (cropped 2).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "file name: its name is about a club or a place, not him": 4,
+  "file name: a joining word": 1,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Amad Diallo"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Amad Diallo Angelo Preciado Cote D'Ivoire v Ecuador 14 June 2026-229.jpg",
+   "another player's whole name",
+   "angelo preciado"
+  ],
+  [
+   "Angelo Preciado Cote D'Ivoire v Ecuador 14 June 2026-230.jpg",
+   "another player's whole name",
+   "angelo preciado"
+  ],
+  [
+   "Manchester United v BSC Young Boys, 8 December 2021 (06).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v BSC Young Boys, 8 December 2021 (15).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v BSC Young Boys, 8 December 2021 (17) (cropped).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v BSC Young Boys, 8 December 2021 (17).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "MU VS GMLIT 2024 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Amad Diallo Cote D'Ivoire v Ecuador 14 June 2026-260.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Hernán Galíndez\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Amad Diallo Cote D'Ivoire v Ecuador 14 June 2026-256 (cropped 2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256_(cropped_2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256_%28cropped_2%29.jpg/500px-Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1202,
+    "h": 1803,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 21:03:38",
+   "object": "Amad Diallo Cote D'Ivoire v Ecuador 14 June 2026-256 (cropped 2)",
+   "desc": "Amad Diallo during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Amad Diallo",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Amad Diallo"
+    ]
+   ],
+   "photoKey": "amaddiallocotedivoirevecuador14june2026256",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1202 x 1803: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Amad Diallo Cote D'Ivoire v Ecuador 14 June 2026-256 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256_%28cropped%29.jpg/500px-Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 842,
+    "original": false
+   },
+   "original": {
+    "w": 1099,
+    "h": 1851,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 21:03:38",
+   "object": "Amad Diallo Cote D'Ivoire v Ecuador 14 June 2026-256 (cropped)",
+   "desc": "Amad Diallo during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Amad Diallo",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amad Diallo"
+    ]
+   ],
+   "photoKey": "amaddiallocotedivoirevecuador14june2026256",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amad Diallo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1099 x 1851: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Amad Diallo Cote D'Ivoire v Ecuador 14 June 2026-223.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-223.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-223.jpg/500px-Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-223.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-223.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 20:51:09",
+   "object": "Amad Diallo Cote D'Ivoire v Ecuador 14 June 2026-223",
+   "desc": "Amad Diallo during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Amad Diallo",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amad Diallo"
+    ]
+   ],
+   "photoKey": "amaddiallocotedivoirevecuador14june2026223",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amad Diallo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Amad Diallo Cote D'Ivoire v Ecuador 14 June 2026-253.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-253.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-253.jpg/500px-Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-253.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-253.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 21:03:19",
+   "object": "Amad Diallo Cote D'Ivoire v Ecuador 14 June 2026-253",
+   "desc": "Amad Diallo during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Amad Diallo",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amad Diallo"
+    ]
+   ],
+   "photoKey": "amaddiallocotedivoirevecuador14june2026253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amad Diallo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Amad Diallo Cote D'Ivoire v Ecuador 14 June 2026-256.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256.jpg/500px-Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 21:03:38",
+   "object": "Amad Diallo Cote D'Ivoire v Ecuador 14 June 2026-256",
+   "desc": "Amad Diallo during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Amad Diallo",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amad Diallo"
+    ]
+   ],
+   "photoKey": "amaddiallocotedivoirevecuador14june2026256",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amad Diallo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Amad Diallo Cote D'Ivoire v Ecuador 14 June 2026-248.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-248.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-248.jpg/500px-Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-248.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-248.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 21:00:58",
+   "object": "Amad Diallo Cote D'Ivoire v Ecuador 14 June 2026-248",
+   "desc": "Amad Diallo during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Amad Diallo",
+    "Pedro Vite",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amad Diallo"
+    ]
+   ],
+   "photoKey": "amaddiallocotedivoirevecuador14june2026248",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amad Diallo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T17:58:05.251Z"
+}

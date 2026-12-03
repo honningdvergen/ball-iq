@@ -134,7 +134,8 @@ const live = (id) => !!(reviewed[id] && lean[id]);
 // SCOPE=bank (3 Dec 2026, Alex: "all current premier league players … la liga
 // … bundesliga … all legends of stature … get the big names in first"): every
 // pool player with no live photo who plays now at a 2026–27 club of the big
-// five leagues (an open career spell begun 2016 or later, at a club in
+// five leagues (an open career spell begun 2016 or later, or any open spell
+// for a player born 1988 or later, e.g. Luke Shaw at United since 2014; at a club in
 // <outdir>/leagues-2026-27.json, read from each league's season article), or
 // whose fame is at least FAME_MIN (default 55), any era. Most famous first.
 // Without SCOPE the targets are the answers, in pass 3's order, as before.
@@ -144,7 +145,7 @@ const LEAGUES = existsSync(`${OUT}/leagues-2026-27.json`) ? read(`${OUT}/leagues
 const clubLeague = new Map(Object.entries(LEAGUES).flatMap(([lg, cs]) => cs.flatMap((c) => [c.article, ...c.labels].map((n) => [n, lg]))));
 /** The big-five league he plays in now, by his career's open spells; null if none. */
 const leagueNow = (id) => {
-  for (const [c, from, to] of careers.p?.[id] || []) if (to == null && from >= 2016 && clubLeague.has(careers.c[c])) return clubLeague.get(careers.c[c]);
+  for (const [c, from, to] of careers.p?.[id] || []) if (to == null && (from >= 2016 || (byId.get(id)?.born || 0) >= 1988) && clubLeague.has(careers.c[c])) return clubLeague.get(careers.c[c]);
   return null;
 };
 // In the pool but famous for something else (their Wikidata description, read

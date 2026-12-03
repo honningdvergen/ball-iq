@@ -1,0 +1,47 @@
+{
+ "id": "Q58494476",
+ "name": "Mykhailo Mudryk",
+ "era": "playing now",
+ "rank": 1892,
+ "category": "Mykhailo Mudryk",
+ "categoriesOnRecord": [
+  "Mykhailo Mudryk"
+ ],
+ "p18": [
+  "Михаил Мудрик. 26 мая 2021 года — 1233123 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 19
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mykhailo Mudryk"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "Mykhailo Mudryk - Spain U21 vs Ukraine U21, 5 July 2023 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Mykhailo Mudryk - Spain U21 vs Ukraine U21, 5 July 2023.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:57:15.341Z"
+}

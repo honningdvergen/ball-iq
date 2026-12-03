@@ -1,0 +1,603 @@
+{
+ "id": "Q44737396",
+ "name": "Marc Guéhi",
+ "era": "playing now",
+ "rank": 1894,
+ "category": "Marc Guéhi",
+ "categoriesOnRecord": [
+  "Marc Guéhi"
+ ],
+ "p18": [
+  "Marc Guehi England v Panama 27 June 26-182.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 10,
+  "file name: another player's last name": 1,
+  "a scene, by its text": 2,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 20,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marc Guéhi"
+   ],
+   "files": 46,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 46,
+ "someoneElse": [
+  [
+   "Abdul Fatawu 7 England v Ghana at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "abdul fatawu"
+  ],
+  [
+   "Caleb Yirenkyi England v Ghana 23 June 2026-210.jpg",
+   "another player's whole name",
+   "caleb yirenkyi"
+  ],
+  [
+   "Elliot Anderson 8, Caleb Yirenkyi 3 England v Ghana at 2026 Fifa World Cup.jpg",
+   "another player's whole name",
+   "elliot anderson"
+  ],
+  [
+   "Harry Kane 9, Jordan Ayew 9 England v Ghana at 2026 Fifa World Cup by YantsImages 02.jpg",
+   "another player's whole name",
+   "harry kane"
+  ],
+  [
+   "Harry Kane 9, Jordan Ayew 9 England v Ghana at 2026 Fifa World Cup by YantsImages 03.jpg",
+   "another player's whole name",
+   "harry kane"
+  ],
+  [
+   "Jonas Adjetey England v Ghana 23 June 2026-158.jpg",
+   "another player's last name",
+   "jonas"
+  ],
+  [
+   "Jordan Ayew England v Ghana 23 June 2026-163.jpg",
+   "another player's whole name",
+   "jordan ayew"
+  ],
+  [
+   "Jordan Pickford 1 England v Ghana at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "jordan pickford"
+  ],
+  [
+   "Jordan Pickford England v Ghana 23 June 2026-255.jpg",
+   "another player's whole name",
+   "jordan pickford"
+  ],
+  [
+   "Marc Guehi Caleb Yirenkyi England v Ghana 23 June 2026-283.jpg",
+   "another player's whole name",
+   "caleb yirenkyi"
+  ],
+  [
+   "Marc Guehi Jordan Ayew England v Ghana 23 June 2026-259.jpg",
+   "another player's whole name",
+   "jordan ayew"
+  ]
+ ],
+ "doubts": [
+  [
+   "Marc Guéhi at 2026 FIFA World Cup by YantsImages.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jordan Pickford\")"
+  ],
+  [
+   "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 B23.jpg",
+   "its text names another player",
+   "\"chris richards\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marc Guehi England v Panama 27 June 26-182.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Guehi_England_v_Panama_27_June_26-182.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Marc_Guehi_England_v_Panama_27_June_26-182.jpg/500px-Marc_Guehi_England_v_Panama_27_June_26-182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Marc_Guehi_England_v_Panama_27_June_26-182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 18:07:08",
+   "object": "Marc Guehi England v Panama 27 June 26-182",
+   "desc": "Marc Guehi during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Marc Guéhi",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marc Guéhi"
+    ]
+   ],
+   "photoKey": "marcguehienglandvpanama27june26182",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Marc Guehi England v Ghana 23 June 2026-032.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Guehi_England_v_Ghana_23_June_2026-032.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Marc_Guehi_England_v_Ghana_23_June_2026-032.jpg/500px-Marc_Guehi_England_v_Ghana_23_June_2026-032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Marc_Guehi_England_v_Ghana_23_June_2026-032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 15:24:29",
+   "object": "Marc Guehi England v Ghana 23 June 2026-032",
+   "desc": "Marc Guehi during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Marc Guéhi",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Guéhi"
+    ]
+   ],
+   "photoKey": "marcguehienglandvghana23june2026032",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Guéhi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Marc Guehi England v Ghana 23 June 2026-122.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Guehi_England_v_Ghana_23_June_2026-122.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Marc_Guehi_England_v_Ghana_23_June_2026-122.jpg/500px-Marc_Guehi_England_v_Ghana_23_June_2026-122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Marc_Guehi_England_v_Ghana_23_June_2026-122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 16:01:07",
+   "object": "Marc Guehi England v Ghana 23 June 2026-122",
+   "desc": "Marc Guehi during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Marc Guéhi",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Guéhi"
+    ]
+   ],
+   "photoKey": "marcguehienglandvghana23june2026122",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Guéhi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Marc Guehi England v Panama 27 June 26-181.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Guehi_England_v_Panama_27_June_26-181.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Marc_Guehi_England_v_Panama_27_June_26-181.jpg/500px-Marc_Guehi_England_v_Panama_27_June_26-181.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Marc_Guehi_England_v_Panama_27_June_26-181.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 18:07:07",
+   "object": "Marc Guehi England v Panama 27 June 26-181",
+   "desc": "Marc Guehi during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Marc Guéhi",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Guéhi"
+    ]
+   ],
+   "photoKey": "marcguehienglandvpanama27june26181",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Guéhi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Marc Guehi Azarias Londono England v Panama 27 June 26-242.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Guehi_Azarias_Londono_England_v_Panama_27_June_26-242.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Marc_Guehi_Azarias_Londono_England_v_Panama_27_June_26-242.jpg/500px-Marc_Guehi_Azarias_Londono_England_v_Panama_27_June_26-242.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Marc_Guehi_Azarias_Londono_England_v_Panama_27_June_26-242.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 18:44:16",
+   "object": "Marc Guehi Azarias Londono England v Panama 27 June 26-242",
+   "desc": "Marc Guehi Azarias Londono during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Azarias Londono",
+    "Marc Guéhi",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Guéhi"
+    ]
+   ],
+   "photoKey": "marcguehiazariaslondonoenglandvpanama27june26242",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Guéhi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Marc Guehi Prince Kwabena Adu England v Ghana 23 June 2026-300.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Guehi_Prince_Kwabena_Adu_England_v_Ghana_23_June_2026-300.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Marc_Guehi_Prince_Kwabena_Adu_England_v_Ghana_23_June_2026-300.jpg/500px-Marc_Guehi_Prince_Kwabena_Adu_England_v_Ghana_23_June_2026-300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Marc_Guehi_Prince_Kwabena_Adu_England_v_Ghana_23_June_2026-300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 17:48:29",
+   "object": "Marc Guehi Prince Kwabena Adu England v Ghana 23 June 2026-300",
+   "desc": "Marc Guehi Prince Kwabena Adu during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Daniel Gaspar",
+    "Marc Guéhi",
+    "Prince Kwabena Adu",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Guéhi"
+    ]
+   ],
+   "photoKey": "marcguehiprincekwabenaaduenglandvghana23june2026300",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Guéhi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Marc Guéhi at 2026 FIFA World Cup by YantsImages (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Gu%C3%A9hi_at_2026_FIFA_World_Cup_by_YantsImages_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Marc_Gu%C3%A9hi_at_2026_FIFA_World_Cup_by_YantsImages_%28cropped%29.jpg/500px-Marc_Gu%C3%A9hi_at_2026_FIFA_World_Cup_by_YantsImages_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 744,
+    "original": false
+   },
+   "original": {
+    "w": 771,
+    "h": 1148,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Marc_Gu%C3%A9hi_at_2026_FIFA_World_Cup_by_YantsImages_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:YantsImages",
+   "date": null,
+   "object": "Marc Guéhi at 2026 FIFA World Cup by YantsImages (cropped)",
+   "desc": "FOXBOROUGH, UNITED STATES - June 23: Marc Guéhi of England during the FIFA World Cup 2026 Group C match between England and Ghana on June 23, 2026.",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Marc Guéhi",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Guéhi"
+    ]
+   ],
+   "photoKey": "marcguehiat2026fifaworldcupbyyantsimages",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Guéhi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "771 x 1148: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Marc Guehi Azarias Londono England v Panama 27 June 26-243.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Guehi_Azarias_Londono_England_v_Panama_27_June_26-243.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Marc_Guehi_Azarias_Londono_England_v_Panama_27_June_26-243.jpg/500px-Marc_Guehi_Azarias_Londono_England_v_Panama_27_June_26-243.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Marc_Guehi_Azarias_Londono_England_v_Panama_27_June_26-243.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 18:44:17",
+   "object": "Marc Guehi Azarias Londono England v Panama 27 June 26-243",
+   "desc": "Marc Guehi Azarias Londono during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Azarias Londono",
+    "Marc Guéhi",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Guéhi"
+    ]
+   ],
+   "photoKey": "marcguehiazariaslondonoenglandvpanama27june26243",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Guéhi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 B23 (Marc Guehi).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fredrikstad_Fotballklubb_v_Crystal_Palace_FC,_28_August_2025_B23_(Marc_Guehi).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_B23_%28Marc_Guehi%29.jpg/500px-Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_B23_%28Marc_Guehi%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 563,
+    "original": false
+   },
+   "original": {
+    "w": 2251,
+    "h": 2534,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_B23_%28Marc_Guehi%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "MichaelEmilio",
+   "date": "2025-08-28 18:56:07",
+   "object": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 B23 (Marc Guehi)",
+   "desc": "Marc Guehi after Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 A01.jpg",
+   "cats": [
+    "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025",
+    "Marc Guéhi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Guéhi"
+    ]
+   ],
+   "photoKey": "fredrikstadfotballklubbvcrystalpalacefc28august2025b23marcguehi",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Guéhi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2251 x 2534: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Marc Guehi England v Ghana 23 June 2026-165.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Guehi_England_v_Ghana_23_June_2026-165.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Marc_Guehi_England_v_Ghana_23_June_2026-165.jpg/500px-Marc_Guehi_England_v_Ghana_23_June_2026-165.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Marc_Guehi_England_v_Ghana_23_June_2026-165.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 16:24:04",
+   "object": "Marc Guehi England v Ghana 23 June 2026-165",
+   "desc": "Marc Guehi during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Marc Guéhi",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Guéhi"
+    ]
+   ],
+   "photoKey": "marcguehienglandvghana23june2026165",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Guéhi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Marc Guehi Azarias Londono England v Panama 27 June 26-244.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Guehi_Azarias_Londono_England_v_Panama_27_June_26-244.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Marc_Guehi_Azarias_Londono_England_v_Panama_27_June_26-244.jpg/500px-Marc_Guehi_Azarias_Londono_England_v_Panama_27_June_26-244.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Marc_Guehi_Azarias_Londono_England_v_Panama_27_June_26-244.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 18:44:24",
+   "object": "Marc Guehi Azarias Londono England v Panama 27 June 26-244",
+   "desc": "Marc Guehi Azarias Londono during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Azarias Londono",
+    "Marc Guéhi",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Guéhi"
+    ]
+   ],
+   "photoKey": "marcguehiazariaslondonoenglandvpanama27june26244",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Guéhi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 11,
+ "at": "2026-12-03T17:57:25.419Z"
+}
