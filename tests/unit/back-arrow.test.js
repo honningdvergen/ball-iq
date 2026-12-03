@@ -39,6 +39,8 @@ describe('one back arrow', () => {
     // the shared game header's is one more and Draft's own one less (30 Nov 2026); the lobby's
     // connecting screen one more, the Daily 7 review's own one less, now on the shared header, and
     // the Top 10 library's own one less: it draws the shared header (2 Dec 2026)
-    expect(n).toBe(32);
+    // INTENDED CHANGE, 3 Dec 2026 (errors kit, design batch 5p): Top 10's failure screen is its own
+    // branch now (the state card), apart from the "soon" screen, so its back arrow is one more
+    expect(n).toBe(33);
   });
 });
