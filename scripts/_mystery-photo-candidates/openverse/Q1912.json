@@ -1,0 +1,54 @@
+{
+ "id": "Q1912",
+ "name": "Karim Benzema",
+ "query": "\"Karim Benzema\"",
+ "licences": "by,by-sa,cc0,pdm",
+ "searched": "2026-12-03T12:41:22.638Z",
+ "resultCount": 2,
+ "results": [
+  {
+   "id": "303caeb2-852f-4746-9177-c26fdc6fbd9f",
+   "title": "202211_0227",
+   "creator": "etienne.baudon",
+   "creator_url": "https://www.flickr.com/photos/186165403@N05",
+   "license": "pdm",
+   "license_version": "1.0",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "provider": "flickr",
+   "source": "flickr",
+   "url": "https://live.staticflickr.com/65535/52496789371_f8db439ee9_b.jpg",
+   "thumbnail": "https://api.openverse.org/v1/images/303caeb2-852f-4746-9177-c26fdc6fbd9f/thumb/",
+   "width": 768,
+   "height": 1024,
+   "filetype": "jpg",
+   "foreign_landing_url": "https://www.flickr.com/photos/186165403@N05/52496789371",
+   "tags": [
+    "bron",
+    "ruejeanvoillot"
+   ],
+   "attribution": "\"202211_0227\" by etienne.baudon is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+  },
+  {
+   "id": "0dffc720-f954-4a38-b1df-127e78267fec",
+   "title": "202210_0152",
+   "creator": "etienne.baudon",
+   "creator_url": "https://www.flickr.com/photos/186165403@N05",
+   "license": "pdm",
+   "license_version": "1.0",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "provider": "flickr",
+   "source": "flickr",
+   "url": "https://live.staticflickr.com/65535/52467817680_cee2d0afa4_b.jpg",
+   "thumbnail": "https://api.openverse.org/v1/images/0dffc720-f954-4a38-b1df-127e78267fec/thumb/",
+   "width": 768,
+   "height": 1024,
+   "filetype": "jpg",
+   "foreign_landing_url": "https://www.flickr.com/photos/186165403@N05/52467817680",
+   "tags": [
+    "bron",
+    "ruejeanvoillot"
+   ],
+   "attribution": "\"202210_0152\" by etienne.baudon is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/."
+  }
+ ]
+}
