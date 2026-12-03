@@ -1723,8 +1723,12 @@ button.friends-lb-row:hover{background:var(--s3);}
 
 /* One line when it fits, wrapped inside the screen when it does not. It was
    white-space:nowrap with no max width, so "Already done today, 4/7, come
-   back tomorrow" ran off both edges of a 320-wide phone (found 2 Dec 2026). */
-.toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%);background:var(--s2);color:var(--text);border:1px solid var(--border);padding:10px 18px;border-radius:9px;font-size:13px;font-weight:600;z-index:999;width:max-content;max-width:calc(100vw - 32px);box-sizing:border-box;white-space:normal;text-align:center;text-wrap:balance;box-shadow:var(--sh-lg);}
+   back tomorrow" ran off both edges of a 320-wide phone (found 2 Dec 2026).
+   ONE RULE FOR EVERY TOAST (design session, 3 Dec 2026): a toast never sits on the tab bar. It
+   stands where the notice pill stands (24 above the safe area, or 10 above the tab bar with
+   .over-tabs, below) and wears its look without an icon: --s2 fill, --bd2 border, 600 13.5/18,
+   max-content, centred. While the offline pill is up it stands on top of it, as a failed load does. */
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:999;width:max-content;max-width:calc(100% - 32px);min-height:44px;box-sizing:border-box;padding:13px 16px;border-radius:22px;background:var(--s2);border:1px solid var(--bd2);box-shadow:0 10px 30px rgba(0,0,0,0.5);font:600 13.5px/18px var(--font);color:var(--tx2);white-space:normal;text-align:center;text-wrap:pretty;animation:fadeIn 0.18s ease;}
 /* Sprint #27 Y3 F1: at desktop, recenter the toast against the .app column
    instead of the full viewport. Sidebar (220px) + .app left margin (40px)
    + half of .app max-width (440px) = 700px from viewport left. The base
@@ -2409,14 +2413,14 @@ body.biq-web .state-area.is-screen{position:relative;top:auto;right:auto;bottom:
 .notice-pill.is-online > svg{color:var(--grn-soft);}
 .notice-pill.is-fail > svg{color:#FF8A8A;}
 /* Over the tab bar: its bottom (the base .tab-bar rule) + its 60 height + 10. Moves with .tab-bar. */
-.notice-pill.over-tabs{bottom:calc(max(calc(env(safe-area-inset-bottom, 0px) - 12px), 16px) + 70px);}
-html.is-android .notice-pill.over-tabs{bottom:126px;}
+.notice-pill.over-tabs,.toast.over-tabs{bottom:calc(max(calc(env(safe-area-inset-bottom, 0px) - 12px), 16px) + 70px);}
+html.is-android .notice-pill.over-tabs,html.is-android .toast.over-tabs{bottom:126px;}
 @media (min-width: 1024px){
-  .notice-pill.over-tabs{bottom:calc(max(calc(env(safe-area-inset-bottom, 0px) - 12px), 16px) + 66px);}
-  html.is-android .notice-pill.over-tabs{bottom:122px;}
+  .notice-pill.over-tabs,.toast.over-tabs{bottom:calc(max(calc(env(safe-area-inset-bottom, 0px) - 12px), 16px) + 66px);}
+  html.is-android .notice-pill.over-tabs,html.is-android .toast.over-tabs{bottom:122px;}
 }
-/* With the offline pill up, a failed load's pill stands on top of it rather than over it. */
-html.biq-offline .notice-pill.is-fail{transform:translateX(-50%) translateY(calc(-1 * (var(--biq-notice-h, 44px) + 10px)));}
+/* With the offline pill up, a failed load's pill (and any toast) stands on top of it rather than over it. */
+html.biq-offline .toast,html.biq-offline .notice-pill.is-fail{transform:translateX(-50%) translateY(calc(-1 * (var(--biq-notice-h, 44px) + 10px)));}
 /* ...and the page gets the pill's room at its foot, so the last row can scroll clear of it. */
 html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-notice-h, 44px) + 10px);}
 /* THE BRAND LINE at the top of Help and FAQ, Known issues and Privacy (round 4, 2 Dec 2026): the app's

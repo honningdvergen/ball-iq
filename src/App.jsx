@@ -7826,7 +7826,7 @@ function AppInner() {
         {/* Global toasts */}
         {toast && (toastKind === "fail"
           ? <div className={`notice-pill is-fail${tabBarShown ? " over-tabs" : ""}`} role="status" aria-live="polite"><CircleAlert size={18} strokeWidth={2.2} aria-hidden="true" /><span>{toast}</span></div>
-          : <div className="toast" role="status" aria-live="polite">{toast}</div>)}
+          : <div className={`toast${tabBarShown ? " over-tabs" : ""}`} role="status" aria-live="polite">{toast}</div>)}
 
         {/* The first-session tip card left the home on 2026-09-06 (critique: the
             first block on the screen had no action but a ✕, and it said "start
