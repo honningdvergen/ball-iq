@@ -1,0 +1,41 @@
+{
+ "id": "Q18637339",
+ "name": "Nico Elvedi",
+ "era": "playing now",
+ "rank": 2365,
+ "category": "Nico Elvedi",
+ "categoriesOnRecord": [
+  "Nico Elvedi"
+ ],
+ "p18": [
+  "Wales-Switzerland match at Euro 2020 in Baku (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nico Elvedi"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "someoneElse": [
+  [
+   "Wales-Switzerland match at Euro 2020 in Baku (cropped).jpg",
+   "another player's last name",
+   "baku"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:19:17.038Z"
+}

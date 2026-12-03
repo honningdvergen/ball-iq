@@ -1,0 +1,48 @@
+{
+ "id": "Q113184832",
+ "name": "Kenan Yıldız",
+ "era": "playing now",
+ "rank": 2369,
+ "category": "Kenan Yıldiz",
+ "categoriesOnRecord": [
+  "Kenan Yıldiz"
+ ],
+ "p18": [
+  "Kenan Yıldız in the international match (March 2025) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kenan Yıldiz"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Fiola and Kenan Yıldız in the international match (March 2025).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Kenan Yıldız in the international match (March 2025) (cropped).jpg",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:19:29.953Z"
+}
