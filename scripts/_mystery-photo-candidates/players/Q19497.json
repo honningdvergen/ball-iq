@@ -378,6 +378,11 @@
    "SP worldcup players event tavener.jpg",
    "its text names another player",
    "\"daniel alves\""
+  ],
+  [
+   "OSCAR HENK (25120883240).jpg",
+   "description: another player's last name",
+   "cesar"
   ]
  ],
  "candidates": [
@@ -968,7 +973,7 @@
      }
     },
     "score": 26,
-    "rank": 1
+    "rank": 3
    }
   },
   {
@@ -1169,20 +1174,434 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 14,
+   "file": "Oscar Threlkeld 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oscar_Threlkeld_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Oscar_Threlkeld_2021.jpg/500px-Oscar_Threlkeld_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 680,
+    "original": false
+   },
+   "original": {
+    "w": 644,
+    "h": 876,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Oscar_Threlkeld_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Bradford City AFC",
+   "date": "2021-08-07",
+   "object": "Oscar Threlkeld 2021",
+   "desc": "Oscar Threlkeld in 2021",
+   "cats": [
+    "Men's association football defenders from England",
+    "Men's association football midfielders from England",
+    "Players of Bolton Wanderers FC",
+    "Players of Bradford City AFC",
+    "Players of Morecambe FC",
+    "Players of Oldham Athletic AFC",
+    "Players of Plymouth Argyle FC",
+    "Players of Salford City FC",
+    "Players of Torquay United FC",
+    "Players of Waasland-Beveren"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "oscarthrelkeld2021",
+   "photoNumber": null,
+   "uploader": "Dudek1337",
+   "passed": [
+    "found among the uploads of Commons user \"Dudek1337\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "644 x 876: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 34,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.249,
+     "sharp": 429,
+     "quality": null,
+     "lum": 180,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 300
+    },
+    "face": {
+     "x": 0.32149285078048706,
+     "y": 0.2608233094215393,
+     "w": 0.5992398262023926,
+     "h": 0.4407859444618225,
+     "conf": 0.7112694978713989
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "Devin Padelford Oscar Verhoeven Red Bulls v San Diego 10 October 2026-080.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Devin_Padelford_Oscar_Verhoeven_Red_Bulls_v_San_Diego_10_October_2026-080.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Devin_Padelford_Oscar_Verhoeven_Red_Bulls_v_San_Diego_10_October_2026-080.jpg/500px-Devin_Padelford_Oscar_Verhoeven_Red_Bulls_v_San_Diego_10_October_2026-080.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Devin_Padelford_Oscar_Verhoeven_Red_Bulls_v_San_Diego_10_October_2026-080.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-10-10 19:45:04",
+   "object": "Devin Padelford Oscar Verhoeven Red Bulls v San Diego 10 October 2026-080",
+   "desc": "Devin Padelford Oscar Verhoeven during New York Red Bulls vs San Diego FC 10 October 2026",
+   "cats": [
+    "Devin Padelford",
+    "Oscar Verhoeven",
+    "WikiPortraits at 2026 Major League Soccer season (New York Red Bulls v San Diego FC, 10 October 2026)"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "devinpadelfordoscarverhoevenredbullsvsandiego10october2026080",
+   "photoNumber": null,
+   "uploader": "Berlination",
+   "passed": [
+    "found among the uploads of Commons user \"Berlination\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "Oscar Verhoeven Red Bulls v San Diego 10 October 2026-069.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oscar_Verhoeven_Red_Bulls_v_San_Diego_10_October_2026-069.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Oscar_Verhoeven_Red_Bulls_v_San_Diego_10_October_2026-069.jpg/500px-Oscar_Verhoeven_Red_Bulls_v_San_Diego_10_October_2026-069.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Oscar_Verhoeven_Red_Bulls_v_San_Diego_10_October_2026-069.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-10-10 19:40:08",
+   "object": "Oscar Verhoeven Red Bulls v San Diego 10 October 2026-069",
+   "desc": "Oscar Verhoeven during New York Red Bulls vs San Diego FC 10 October 2026",
+   "cats": [
+    "Oscar Verhoeven",
+    "WikiPortraits at 2026 Major League Soccer season (New York Red Bulls v San Diego FC, 10 October 2026)"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "oscarverhoevenredbullsvsandiego10october2026069",
+   "photoNumber": null,
+   "uploader": "Berlination",
+   "passed": [
+    "found among the uploads of Commons user \"Berlination\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -6,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.049,
+     "sharp": 2564,
+     "quality": null,
+     "lum": 158,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 168
+    },
+    "face": {
+     "x": 0.33159399032592773,
+     "y": 0.16284483671188354,
+     "w": 0.3366241455078125,
+     "h": 0.22446894645690918,
+     "conf": 0.9341157674789429
+    },
+    "crop": {
+     "x": 0.1154,
+     "y": 0,
+     "s": 0.8015,
+     "side": 2671,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 84,
+    "rank": 1
+   }
+  },
+  {
+   "order": 17,
+   "file": "Oscar Verhoeven Red Bulls v San Diego 10 October 2026-092.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oscar_Verhoeven_Red_Bulls_v_San_Diego_10_October_2026-092.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Oscar_Verhoeven_Red_Bulls_v_San_Diego_10_October_2026-092.jpg/500px-Oscar_Verhoeven_Red_Bulls_v_San_Diego_10_October_2026-092.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Oscar_Verhoeven_Red_Bulls_v_San_Diego_10_October_2026-092.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-10-10 19:49:34",
+   "object": "Oscar Verhoeven Red Bulls v San Diego 10 October 2026-092",
+   "desc": "Oscar Verhoeven during New York Red Bulls vs San Diego FC 10 October 2026",
+   "cats": [
+    "Oscar Verhoeven",
+    "WikiPortraits at 2026 Major League Soccer season (New York Red Bulls v San Diego FC, 10 October 2026)"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "oscarverhoevenredbullsvsandiego10october2026092",
+   "photoNumber": null,
+   "uploader": "Berlination",
+   "passed": [
+    "found among the uploads of Commons user \"Berlination\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 26,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.202,
+     "sharp": 2521,
+     "quality": null,
+     "lum": 157,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 169
+    },
+    "face": {
+     "x": 0.39586514234542847,
+     "y": 0.13989847898483276,
+     "w": 0.3382164239883423,
+     "h": 0.22542810440063477,
+     "conf": 0.8804895281791687
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 18,
+   "file": "GAE - FC Utrecht - Oscar Fraulo).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GAE_-_FC_Utrecht_-_Oscar_Fraulo).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/GAE_-_FC_Utrecht_-_Oscar_Fraulo%29.jpg/500px-GAE_-_FC_Utrecht_-_Oscar_Fraulo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 668,
+    "h": 1188,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/GAE_-_FC_Utrecht_-_Oscar_Fraulo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2023-12-10 13:47:35",
+   "object": "GAE - FC Utrecht - Oscar Fraulo)",
+   "desc": "Deventer, zondag 10 December 2023, seizoen 2023 / 2024 , competitiewedstrijd tussen Go Ahead Eagles en FC Utrecht, einduitslag 0-2 (0-2)",
+   "cats": [
+    "Go Ahead Eagles v FC Utrecht, 10 December 2023",
+    "Oscar Fraulo"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "gaefcutrechtoscarfraulo",
+   "photoNumber": null,
+   "uploader": "Serg Stallone",
+   "passed": [
+    "found among the uploads of Commons user \"Serg Stallone\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "668 x 1188: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -49,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.511,
+     "sharp": 1450,
+     "quality": null,
+     "lum": 107,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 187
+    },
+    "face": {
+     "x": 0.059843629598617554,
+     "y": 0.14455008506774902,
+     "w": 0.37469255924224854,
+     "h": 0.21074727177619934,
+     "conf": 0.7955838441848755
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 19,
+   "file": "Oscar Verhoeven Red Bulls v San Diego 10 October 2026-133.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oscar_Verhoeven_Red_Bulls_v_San_Diego_10_October_2026-133.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Oscar_Verhoeven_Red_Bulls_v_San_Diego_10_October_2026-133.jpg/500px-Oscar_Verhoeven_Red_Bulls_v_San_Diego_10_October_2026-133.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Oscar_Verhoeven_Red_Bulls_v_San_Diego_10_October_2026-133.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-10-10 20:12:53",
+   "object": "Oscar Verhoeven Red Bulls v San Diego 10 October 2026-133",
+   "desc": "Oscar Verhoeven during New York Red Bulls vs San Diego FC 10 October 2026",
+   "cats": [
+    "Oscar Verhoeven",
+    "WikiPortraits at 2026 Major League Soccer season (New York Red Bulls v San Diego FC, 10 October 2026)"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "oscarverhoevenredbullsvsandiego10october2026133",
+   "photoNumber": null,
+   "uploader": "Berlination",
+   "passed": [
+    "found among the uploads of Commons user \"Berlination\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 21,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.19,
+     "sharp": 372,
+     "quality": null,
+     "lum": 112,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.5029098987579346,
+     "y": 0.09821295738220215,
+     "w": 0.10200846195220947,
+     "h": 0.06797850131988525,
+     "conf": 0.8147141337394714
+    },
+    "crop": {
+     "x": 0.4146,
+     "y": 0.0428,
+     "s": 0.2429,
+     "side": 810,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 39,
+    "rank": 2
+   }
   }
  ],
  "measuredOnMac": 13,
  "at": "2026-12-02T20:33:57.173Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T22:08:33.249Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 8,
-  "pass": 1,
-  "clean": 0,
-  "best": "20141118 1935 AUTBRA 5352.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -1205,5 +1624,54 @@
   },
   "added": 0,
   "at": "2026-12-02T22:56:51.895Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 106,
+  "removed": {
+   "file name: another player's whole name": 20,
+   "file name: another player's last name": 44,
+   "file name: a joining word": 11,
+   "already in his list, or already set aside there": 1,
+   "under 400 px, or very wide": 2,
+   "outside his category: no football word in its categories or text": 3,
+   "outside his category: no date, or a date outside his playing years": 13,
+   "art, by its text or categories": 1,
+   "description: another player's last name": 1,
+   "licence or author": 4
+  },
+  "added": 6,
+  "at": "2026-12-03T10:28:56.492Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T10:30:38.198Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 14,
+  "pass": 3,
+  "clean": 2,
+  "best": "Oscar Verhoeven Red Bulls v San Diego 10 October 2026-069.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

@@ -1057,5 +1057,39 @@
   "clean": 1,
   "best": "Pepe - Portugal v Mexico 02072017 (cropped).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 17,
+  "removed": {
+   "file name: another player's whole name": 6,
+   "already in his list, or already set aside there": 7,
+   "shown for another player": 1,
+   "art, by its name": 1,
+   "outside his category: no football word in its categories or text": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T10:27:53.861Z"
  }
 }

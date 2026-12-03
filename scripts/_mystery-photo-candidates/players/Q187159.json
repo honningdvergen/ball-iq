@@ -1530,5 +1530,35 @@
   "clean": 3,
   "best": "Jordi Alba NE Revolution Inter Miami 7.9.25-047.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 11
+  },
+  "added": 0,
+  "at": "2026-12-03T10:27:38.309Z"
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T23:34:47.674Z",
+ "generated": "2026-12-03T10:30:48.807Z",
  "data": {
   "ref": "origin/main",
   "commit": "069a35ffd74e750503fa313c7711853cbeb0655e"
@@ -12,7 +12,7 @@
  "done": 265,
  "notDone": [],
  "candidates": {
-  "total": 2553,
+  "total": 2562,
   "min": 0,
   "median": 6,
   "max": 126
@@ -223,9 +223,9 @@
   }
  ],
  "requests": {
-  "lines": 5218,
-  "ok": 5155,
-  "s429": 0,
+  "lines": 5754,
+  "ok": 5690,
+  "s429": 1,
   "s503": 0,
   "noAnswer": 0
  },
@@ -255,7 +255,7 @@
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
   "measuredPlayers": 265,
-  "withCleanFrame": 82,
+  "withCleanFrame": 83,
   "withPassingFrame": 147,
   "noPassingFrame": [
    {
@@ -850,6 +850,32 @@
    }
   ]
  },
+ "photographers": {
+  "looked": 265,
+  "withNew": 3,
+  "added": 9,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ]
+ },
  "wider": {
   "searched": 186,
   "withNew": 13,
@@ -971,7 +997,7 @@
    "rank": 79,
    "category": "Ousmane Dembélé",
    "listed": 347,
-   "candidates": 20,
+   "candidates": 22,
    "measuredOnMac": 20,
    "cloudPass": 6,
    "cloudClean": 4
@@ -1103,7 +1129,7 @@
    "rank": 167,
    "category": "Rodrigo Hernández Cascante",
    "listed": 115,
-   "candidates": 18,
+   "candidates": 19,
    "measuredOnMac": 18,
    "cloudPass": 6,
    "cloudClean": 2
@@ -2639,10 +2665,10 @@
    "rank": 373,
    "category": "Oscar (footballer born 1991)",
    "listed": 126,
-   "candidates": 13,
+   "candidates": 19,
    "measuredOnMac": 13,
-   "cloudPass": 1,
-   "cloudClean": 0
+   "cloudPass": 3,
+   "cloudClean": 2
   },
   {
    "id": "Q191885",

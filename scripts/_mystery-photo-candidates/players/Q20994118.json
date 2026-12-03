@@ -1721,15 +1721,99 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 19,
+   "file": "Spain World Cup winners Argentina v Spain 19 July 2026-341 (Rodri).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spain_World_Cup_winners_Argentina_v_Spain_19_July_2026-341_(Rodri).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Spain_World_Cup_winners_Argentina_v_Spain_19_July_2026-341_%28Rodri%29.jpg/500px-Spain_World_Cup_winners_Argentina_v_Spain_19_July_2026-341_%28Rodri%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1228,
+    "original": false
+   },
+   "original": {
+    "w": 568,
+    "h": 1395,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Spain_World_Cup_winners_Argentina_v_Spain_19_July_2026-341_%28Rodri%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 18:44:20",
+   "object": "Spain World Cup winners Argentina v Spain 19 July 2026-341 (Rodri)",
+   "desc": "Spain World Cup winners during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "People with FIFA World Cup trophy",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "spainworldcupwinnersargentinavspain19july2026341rodri",
+   "photoNumber": null,
+   "uploader": "MajorPrince",
+   "passed": [
+    "found among the uploads of Commons user \"MajorPrince\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "568 x 1395: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"trophy\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 18,
  "at": "2026-12-02T20:07:14.900Z",
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 24,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 22
+  },
+  "added": 1,
+  "at": "2026-12-03T10:26:03.875Z"
+ },
  "faces": {
   "version": 1,
-  "at": "2026-12-02T21:29:14.116Z",
+  "at": "2026-12-03T10:30:23.504Z",
   "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 18,
+  "measured": 19,
   "pass": 6,
   "clean": 2,
   "best": "Rodri France v Spain 7.24.26-095.jpg",
