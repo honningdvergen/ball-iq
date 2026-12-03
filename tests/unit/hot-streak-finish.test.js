@@ -1,5 +1,10 @@
 // Hot Streak's finish lists every miss (3 Dec 2026, design batch 3; Alex: "Yes, build them").
 //
+// 3 Dec 2026, later (HQ): the run's answers moved into lib/hotStreakRun.js and the
+// count became right plus missed (was `total: idx`, which left out the question
+// answered as the run ended). The engine assertions below follow the move; the
+// four runs are pinned in hot-streak-count.test.js.
+//
 // The "Why?" box left play by Alex's choice, so the explanations moved to the
 // finish: the Quiz's own WrongAnswersReview, under the buttons. These pin that
 // the engine hands its misses over in the Quiz's shape (and nothing that would
@@ -34,9 +39,9 @@ describe('the Hot Streak finish', () => {
     expect(t).toMatch(/Question 7 .*Question text 2\? Right one Your answer: Wrong one Because 2\./);
   });
   it('a miss that ended the run still has its own number', async () => {
-    // The last miss spends the last seconds: total counts the questions moved past (App.jsx).
-    const html = await render({ result: { score: 4, total: 5 }, wrongAnswers: [MISS(6, 1)] });
-    expect(text(html)).toContain('Question 6');
+    // The last miss spends the last seconds: it is counted, so it is question 5 of 5.
+    const html = await render({ result: { score: 4, total: 5 }, wrongAnswers: [MISS(5, 1)] });
+    expect(text(html)).toContain('Question 5');
   });
   it('shows no list when there was no miss', async () => {
     const html = await render({ result: { score: 9, total: 9 }, wrongAnswers: [] });
@@ -46,12 +51,14 @@ describe('the Hot Streak finish', () => {
   it('the engine keeps its misses in the Quiz\'s shape and hands over only those', () => {
     const app = read('src/App.jsx');
     const hs = app.slice(app.indexOf('function HotStreakEngine('), app.indexOf('\nfunction ', app.indexOf('function HotStreakEngine(') + 10));
-    expect(hs).toContain('missedRef.current = [...missedRef.current, { id: q.id, q: q.q, correct: q.o[q.a], user: q.o[i], cat: q.cat, hint: q.hint, at: idx + 1 }];');
-    expect(hs).toContain('onComplete({ score, total: idx, bestStreak: score, wrongAnswers: missedRef.current })');
+    expect(hs).toContain('runRef.current = hotStreakAnswer(runRef.current, q, i);');
+    expect(hs).toContain('if (done) onComplete(hotStreakFinish(runRef.current));');
+    expect(hs).not.toMatch(/total:\s*idx/);
     // allAnswers would feed the rating's category counts (saveStats): not from this mode.
     expect(hs).not.toMatch(/allAnswers\s*:/);
-    // The run's end is not a miss: only a tap records one.
-    expect((hs.match(/missedRef\.current = /g) || []).length).toBe(1);
+    expect(read('src/lib/hotStreakRun.js')).not.toMatch(/allAnswers\s*:/);
+    // The run's end is not an answer: only a tap records one.
+    expect((hs.match(/runRef\.current = /g) || []).length).toBe(1);
     expect(app).toContain('wrongAnswers={wrongAnswers}\n            onReport={reportQuestion}\n            onRetry={() => startMode("hotstreak")}');
   });
   it('no toast on a new Hot Streak best: the finish says it', () => {

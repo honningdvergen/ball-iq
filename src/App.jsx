@@ -30,6 +30,7 @@ import { useInstallPrompt, useInstallBanner } from './installPrompt.js';
 import { FOOTLE_SHORT } from './lib/modeCopy.js';
 import { noBreakScores } from './lib/noBreakScore.js';
 import { APP_NAME, LEVELS, getLevelInfo, computeBadges, getXPForResult } from './lib/scoring.js';
+import { newHotStreakRun, hotStreakAnswer, hotStreakFinish } from './lib/hotStreakRun.js';
 import { levelName } from './i18n/names.js';
 import { dateToYMD, keyForDate, dayIndexForDate, msToNextLocalMidnight, formatCountdown } from './lib/date.js';
 import { bumpUsage } from './lib/usageCounters.js';
@@ -1170,16 +1171,14 @@ function HotStreakEngine({ questions, onComplete, onBack, onHowToPlay, rulesOpen
   const timerRef = useRef(null);
   // medical correctness-state (low): the per-answer advance setTimeout had no
   // cleanup — if the 60s clock ended during the reveal delay, the pending
-  // setIdx fired after unmount (harmless no-op in React 18, but `total: idx`
-  // could under-count by one). Mirror TrueFalseEngine's ref+cleanup pattern.
+  // setIdx fired after unmount (harmless no-op in React 18). Mirror
+  // TrueFalseEngine's ref+cleanup pattern.
   const advanceTimeoutRef = useRef(null);
-  // The misses, for the finish's list. A ref, written in the same breath as the
-  // answer, so a miss that spends the last seconds is in the list too. The shape
-  // is QuizEngine's ({ id, q, correct, user, cat, hint }, English option texts:
-  // the list shows them in the player's language and a report files the English),
-  // plus `at`, the question's own number in the run. Only `wrongAnswers` goes to
-  // onComplete: allAnswers would feed the rating's category counts.
-  const missedRef = useRef([]);
+  // Every answer of the run, for the finish (lib/hotStreakRun.js). A ref, written
+  // in the same breath as the answer, so the question answered as the run ends
+  // counts too: a miss that spends the last seconds, or a right answer whose
+  // reveal the clock cuts. The count is right plus missed, never `idx`.
+  const runRef = useRef(newHotStreakRun());
   const q = questions[idx % questions.length];
 
   useEffect(() => () => clearTimeout(advanceTimeoutRef.current), []);
@@ -1202,7 +1201,7 @@ function HotStreakEngine({ questions, onComplete, onBack, onHowToPlay, rulesOpen
   }, [rulesOpen, done]);
 
   useEffect(() => {
-    if (done) onComplete({ score, total: idx, bestStreak: score, wrongAnswers: missedRef.current });
+    if (done) onComplete(hotStreakFinish(runRef.current));
   }, [done]);
 
   /**
@@ -1225,7 +1224,7 @@ function HotStreakEngine({ questions, onComplete, onBack, onHowToPlay, rulesOpen
   const answer = (i) => {
     if (done || picked) return;
     const correct = i === q.a;
-    if (!correct) missedRef.current = [...missedRef.current, { id: q.id, q: q.q, correct: q.o[q.a], user: q.o[i], cat: q.cat, hint: q.hint, at: idx + 1 }];
+    runRef.current = hotStreakAnswer(runRef.current, q, i);
     haptic(correct ? "correct" : "wrong");
     playSound(correct ? "correct" : "wrong");
     if (correct) setScore(s => s + 1);
