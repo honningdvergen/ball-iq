@@ -1,0 +1,461 @@
+{
+ "id": "Q17501875",
+ "name": "Nikola Vlašić",
+ "era": "playing now",
+ "rank": 1616,
+ "category": "Nikola Vlašić",
+ "categoriesOnRecord": [
+  "Nikola Vlašić"
+ ],
+ "p18": [
+  "Nikola Vlasic Croatia v Portugal 2 July 2026-189.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 12,
+  "under 400 px, or very wide": 2,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nikola Vlašić"
+   ],
+   "files": 27,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "Nikola Vlasic Rafael Leao Croatia v Portugal 2 July 2026-115.jpg",
+   "another player's whole name",
+   "rafael leao"
+  ],
+  [
+   "Nikola Vlasic Rafael Leao Croatia v Portugal 2 July 2026-125.jpg",
+   "another player's whole name",
+   "rafael leao"
+  ]
+ ],
+ "doubts": [
+  [
+   "Nikola Vlasic Croatia v Portugal 2 July 2026-059.jpg",
+   "its text names another player",
+   "\"nikola moro\""
+  ],
+  [
+   "CSKA-KRAsN (1).jpg",
+   "description: another player's last name",
+   "petrov"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nikola Vlasic Croatia v Portugal 2 July 2026-189.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikola_Vlasic_Croatia_v_Portugal_2_July_2026-189.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Nikola_Vlasic_Croatia_v_Portugal_2_July_2026-189.jpg/500px-Nikola_Vlasic_Croatia_v_Portugal_2_July_2026-189.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Nikola_Vlasic_Croatia_v_Portugal_2_July_2026-189.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 20:07:51",
+   "object": "Nikola Vlasic Croatia v Portugal 2 July 2026-189",
+   "desc": "Nikola Vlasic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Nikola Vlašić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nikola Vlašić"
+    ]
+   ],
+   "photoKey": "nikolavlasiccroatiavportugal2july2026189",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Nikola Vlašić.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikola_Vla%C5%A1i%C4%87.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Nikola_Vla%C5%A1i%C4%87.jpg/500px-Nikola_Vla%C5%A1i%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 716,
+    "original": false
+   },
+   "original": {
+    "w": 620,
+    "h": 888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Nikola_Vla%C5%A1i%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-10-02 20:36:18",
+   "object": "Nikola Vlašić",
+   "desc": "ЦСКА бьёт «Реал» при полных «Лужниках»",
+   "cats": [
+    "CSKA Moscow v Real Madrid, 2 October 2018",
+    "Nikola Vlašić",
+    "Sportspeople from Croatia in 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nikola Vlašić"
+    ]
+   ],
+   "photoKey": "nikolavlasic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nikola Vlašić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "620 x 888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Nikola Vlašić 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikola_Vla%C5%A1i%C4%87_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Nikola_Vla%C5%A1i%C4%87_2018.jpg/500px-Nikola_Vla%C5%A1i%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 605,
+    "original": false
+   },
+   "original": {
+    "w": 611,
+    "h": 739,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Nikola_Vla%C5%A1i%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "2018-08-18",
+   "object": "Nikola Vlašić 2018",
+   "desc": "Nikola Vlašić with PFC CSKA Moscow in a game against FC Arsenal Tula.",
+   "cats": [
+    "Nikola Vlašić",
+    "Sportspeople from Croatia in 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nikola Vlašić"
+    ]
+   ],
+   "photoKey": "nikolavlasic2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nikola Vlašić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "611 x 739: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Nikola Vlasic Croatia v Portugal 2 July 2026-194.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikola_Vlasic_Croatia_v_Portugal_2_July_2026-194.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Nikola_Vlasic_Croatia_v_Portugal_2_July_2026-194.jpg/500px-Nikola_Vlasic_Croatia_v_Portugal_2_July_2026-194.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Nikola_Vlasic_Croatia_v_Portugal_2_July_2026-194.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 20:08:30",
+   "object": "Nikola Vlasic Croatia v Portugal 2 July 2026-194",
+   "desc": "Nikola Vlasic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Nikola Vlašić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nikola Vlašić"
+    ]
+   ],
+   "photoKey": "nikolavlasiccroatiavportugal2july2026194",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nikola Vlašić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Nikola Vlašić in 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikola_Vla%C5%A1i%C4%87_in_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Nikola_Vla%C5%A1i%C4%87_in_2018.jpg/500px-Nikola_Vla%C5%A1i%C4%87_in_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 721,
+    "h": 1082,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Nikola_Vla%C5%A1i%C4%87_in_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-11-03 22:41:41",
+   "object": "Nikola Vlašić in 2018",
+   "desc": "«Динамо» и ЦСКА не забили голов в Химках",
+   "cats": [
+    "Nikola Vlašić",
+    "Sportspeople from Croatia in 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nikola Vlašić"
+    ]
+   ],
+   "photoKey": "nikolavlasicin2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nikola Vlašić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "721 x 1082: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Nikola Vlašić (CSKA Moscow, 19.08.2019).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikola_Vla%C5%A1i%C4%87_(CSKA_Moscow,_19.08.2019).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Nikola_Vla%C5%A1i%C4%87_%28CSKA_Moscow%2C_19.08.2019%29.jpg/500px-Nikola_Vla%C5%A1i%C4%87_%28CSKA_Moscow%2C_19.08.2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 757,
+    "original": false
+   },
+   "original": {
+    "w": 764,
+    "h": 1156,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Nikola_Vla%C5%A1i%C4%87_%28CSKA_Moscow%2C_19.08.2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2019-08-19",
+   "object": "Nikola Vlašić (CSKA Moscow, 19.08.2019)",
+   "desc": "Никола Влашич в матче против «Спартака» 19 августа 2019 года",
+   "cats": [
+    "FC Spartak Moscow vs. CSKA Moscow, 19 August 2019",
+    "Nikola Vlašić",
+    "Sportspeople from Croatia in 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nikola Vlašić"
+    ]
+   ],
+   "photoKey": "nikolavlasiccskamoscow19082019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nikola Vlašić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "764 x 1156: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Cska-sm18 (14).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cska-sm18_(14).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Cska-sm18_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 463,
+    "h": 1000,
+    "original": true
+   },
+   "original": {
+    "w": 463,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Cska-sm18_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-09-29 22:47:06",
+   "object": "Cska-sm18 (14)",
+   "desc": "Nikola Vlašić",
+   "cats": [
+    "CSKA Moscow v Spartak Moscow, 23 September 2018",
+    "Nikola Vlašić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nikola Vlašić"
+    ]
+   ],
+   "photoKey": "cskasm1814",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nikola Vlašić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "463 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Cska-sm18 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cska-sm18_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Cska-sm18_%283%29.jpg/500px-Cska-sm18_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 790,
+    "original": false
+   },
+   "original": {
+    "w": 537,
+    "h": 848,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Cska-sm18_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-09-29 22:48:12",
+   "object": "Cska-sm18 (3)",
+   "desc": "Nikola Vlašić",
+   "cats": [
+    "CSKA Moscow v Spartak Moscow, 23 September 2018",
+    "Nikola Vlašić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nikola Vlašić"
+    ]
+   ],
+   "photoKey": "cskasm183",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nikola Vlašić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "537 x 848: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Nikola Vlasic Croatia v Portugal 2 July 2026-221.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikola_Vlasic_Croatia_v_Portugal_2_July_2026-221.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Nikola_Vlasic_Croatia_v_Portugal_2_July_2026-221.jpg/500px-Nikola_Vlasic_Croatia_v_Portugal_2_July_2026-221.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Nikola_Vlasic_Croatia_v_Portugal_2_July_2026-221.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 20:18:40",
+   "object": "Nikola Vlasic Croatia v Portugal 2 July 2026-221",
+   "desc": "Nikola Vlasic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Nikola Vlašić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nikola Vlašić"
+    ]
+   ],
+   "photoKey": "nikolavlasiccroatiavportugal2july2026221",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nikola Vlašić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-03T17:52:11.352Z"
+}

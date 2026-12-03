@@ -1,0 +1,480 @@
+{
+ "id": "Q66801705",
+ "name": "Noni Madueke",
+ "era": "playing now",
+ "rank": 1751,
+ "category": "Noni Madueke",
+ "categoriesOnRecord": [
+  "Noni Madueke"
+ ],
+ "p18": [
+  "Noni Madueke England v Panama 27 June 26-054.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 3,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "also in another person's category": 2,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Noni Madueke"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "Caleb Yirenkyi 3 England v Ghana at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "caleb yirenkyi"
+  ],
+  [
+   "Chelsea and Wolves teams line up 20 January 2025.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Declan Rice 4 England v Ghana at 2026 Fifa World Cup by YantsImages 02.jpg",
+   "another player's whole name",
+   "declan rice"
+  ],
+  [
+   "Jonas Adjetey Declan Rice England v Ghana 23 June 2026-149.jpg",
+   "another player's whole name",
+   "declan rice"
+  ]
+ ],
+ "doubts": [
+  [
+   "Noni Madueke England v Ghana 23 June 2026-184.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Gideon Mensah in 2026\")"
+  ],
+  [
+   "Noni Madueke England v Ghana 23 June 2026-257.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Antoine Semenyo\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Noni Madueke England v Panama 27 June 26-054.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Noni_Madueke_England_v_Panama_27_June_26-054.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Noni_Madueke_England_v_Panama_27_June_26-054.jpg/500px-Noni_Madueke_England_v_Panama_27_June_26-054.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Noni_Madueke_England_v_Panama_27_June_26-054.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 16:56:22",
+   "object": "Noni Madueke England v Panama 27 June 26-054",
+   "desc": "Noni Madueke during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Noni Madueke",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Noni Madueke"
+    ]
+   ],
+   "photoKey": "nonimaduekeenglandvpanama27june26054",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Noni Madueke England v Ghana 23 June 2026-222 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Noni_Madueke_England_v_Ghana_23_June_2026-222_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Noni_Madueke_England_v_Ghana_23_June_2026-222_%28cropped%29.jpg/500px-Noni_Madueke_England_v_Ghana_23_June_2026-222_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 733,
+    "original": false
+   },
+   "original": {
+    "w": 1886,
+    "h": 2764,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Noni_Madueke_England_v_Ghana_23_June_2026-222_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 16:52:05",
+   "object": "Noni Madueke England v Ghana 23 June 2026-222 (cropped)",
+   "desc": "Noni Madueke during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Noni Madueke",
+    "Number 20 on association football kits",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Noni Madueke"
+    ]
+   ],
+   "photoKey": "nonimaduekeenglandvghana23june2026222",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Noni Madueke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1886 x 2764: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "1 Noni Madueke.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_Noni_Madueke.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/1_Noni_Madueke.jpg/500px-1_Noni_Madueke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 764,
+    "original": false
+   },
+   "original": {
+    "w": 4132,
+    "h": 6316,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/1_Noni_Madueke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2026-05-24 16:42:57",
+   "object": "1 Noni Madueke",
+   "desc": "Noni Madueke 2026",
+   "cats": [
+    "Crystal Palace v Arsenal, 24 May 2026",
+    "Gigapixel retouched pictures",
+    "Noni Madueke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Noni Madueke"
+    ]
+   ],
+   "photoKey": "1nonimadueke",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Noni Madueke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4132 x 6316: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Noni Madueke England v Ghana 23 June 2026-156.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Noni_Madueke_England_v_Ghana_23_June_2026-156.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Noni_Madueke_England_v_Ghana_23_June_2026-156.jpg/500px-Noni_Madueke_England_v_Ghana_23_June_2026-156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Noni_Madueke_England_v_Ghana_23_June_2026-156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 16:17:04",
+   "object": "Noni Madueke England v Ghana 23 June 2026-156",
+   "desc": "Noni Madueke during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Noni Madueke",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Noni Madueke"
+    ]
+   ],
+   "photoKey": "nonimaduekeenglandvghana23june2026156",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Noni Madueke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Noni Madueke England v Ghana 23 June 2026-212.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Noni_Madueke_England_v_Ghana_23_June_2026-212.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Noni_Madueke_England_v_Ghana_23_June_2026-212.jpg/500px-Noni_Madueke_England_v_Ghana_23_June_2026-212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Noni_Madueke_England_v_Ghana_23_June_2026-212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 16:48:27",
+   "object": "Noni Madueke England v Ghana 23 June 2026-212",
+   "desc": "Noni Madueke during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Noni Madueke",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Noni Madueke"
+    ]
+   ],
+   "photoKey": "nonimaduekeenglandvghana23june2026212",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Noni Madueke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Noni Madueke England v Panama 27 June 26-055.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Noni_Madueke_England_v_Panama_27_June_26-055.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Noni_Madueke_England_v_Panama_27_June_26-055.jpg/500px-Noni_Madueke_England_v_Panama_27_June_26-055.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Noni_Madueke_England_v_Panama_27_June_26-055.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 16:56:26",
+   "object": "Noni Madueke England v Panama 27 June 26-055",
+   "desc": "Noni Madueke during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Noni Madueke",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Noni Madueke"
+    ]
+   ],
+   "photoKey": "nonimaduekeenglandvpanama27june26055",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Noni Madueke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Team England England v Ghana at 2026 Fifa World Cup by YantsImages 03 (Noni Madueke) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Team_England_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03_(Noni_Madueke)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Team_England_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03_%28Noni_Madueke%29_%28cropped%29.jpg/500px-Team_England_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03_%28Noni_Madueke%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 858,
+    "original": false
+   },
+   "original": {
+    "w": 697,
+    "h": 1196,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Team_England_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03_%28Noni_Madueke%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-24 15:57:14",
+   "object": "Team England England v Ghana at 2026 Fifa World Cup by YantsImages 03 (Noni Madueke) (cropped)",
+   "desc": "FOXBOROUGH, UNITED STATES - June 23: Squad of England ahead of the FIFA World Cup 2026 Group L match between England and Ghana on June 23, 2026 Boston Stadium , Foxborough, Massachusetts",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Noni Madueke",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Noni Madueke"
+    ]
+   ],
+   "photoKey": "teamenglandenglandvghanaat2026fifaworldcupbyyantsimages03nonimadueke",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Noni Madueke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "697 x 1196: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Noni Madueke England v Ghana 23 June 2026-213.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Noni_Madueke_England_v_Ghana_23_June_2026-213.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Noni_Madueke_England_v_Ghana_23_June_2026-213.jpg/500px-Noni_Madueke_England_v_Ghana_23_June_2026-213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Noni_Madueke_England_v_Ghana_23_June_2026-213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 16:48:31",
+   "object": "Noni Madueke England v Ghana 23 June 2026-213",
+   "desc": "Noni Madueke during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Noni Madueke",
+    "Number 20 on association football kits",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Noni Madueke"
+    ]
+   ],
+   "photoKey": "nonimaduekeenglandvghana23june2026213",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Noni Madueke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Noni Madueke England v Ghana 23 June 2026-222.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Noni_Madueke_England_v_Ghana_23_June_2026-222.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Noni_Madueke_England_v_Ghana_23_June_2026-222.jpg/500px-Noni_Madueke_England_v_Ghana_23_June_2026-222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Noni_Madueke_England_v_Ghana_23_June_2026-222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 16:52:05",
+   "object": "Noni Madueke England v Ghana 23 June 2026-222",
+   "desc": "Noni Madueke during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Noni Madueke",
+    "Number 20 on association football kits",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Noni Madueke"
+    ]
+   ],
+   "photoKey": "nonimaduekeenglandvghana23june2026222",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Noni Madueke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-03T17:55:08.331Z"
+}

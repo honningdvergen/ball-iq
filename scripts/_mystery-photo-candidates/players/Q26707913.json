@@ -1,0 +1,92 @@
+{
+ "id": "Q26707913",
+ "name": "Carlos Soler",
+ "era": "playing now",
+ "rank": 1738,
+ "category": "Carlos Soler Barragán",
+ "categoriesOnRecord": [
+  "Carlos Soler Barragán"
+ ],
+ "p18": [
+  "Carlos Soler 2020.png"
+ ],
+ "removed": {
+  "file name: another player's last name": 7,
+  "file name: its name is about a club or a place, not him": 1,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Carlos Soler Barragán"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (22).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (23).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (25).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (33).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (34).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Recepció Ajuntament València CF Copa 2019 (6).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Valencia CF squad - Europa League 2019 (cropped) 2.jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "West Ham United players 14092024 (3).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Carlos Soler 2020 (cropped).png",
+   "description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Carlos Soler 2020.png",
+   "description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:54:56.220Z"
+}

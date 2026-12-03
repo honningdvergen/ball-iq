@@ -1,0 +1,274 @@
+{
+ "id": "Q19422",
+ "name": "Sergio Canales Madrazo",
+ "era": "playing now",
+ "rank": 1742,
+ "category": "Sergio Canales",
+ "categoriesOnRecord": [
+  "Sergio Canales"
+ ],
+ "p18": [
+  "Real Sociedad - Red Bull Salzburgo 52 (39408621605) (cropped) 2.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 5,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 15
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sergio Canales"
+   ],
+   "files": 28,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "someoneElse": [
+  [
+   "Canales València CF.JPG",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "ZENIT VS. REAL SOCIEDAD 3 - 1 (1).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Sergio-Canales.jpg",
+   "its text names another player",
+   "\"franz beckenbauer\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sergio Canales.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sergio_Canales.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sergio_Canales.jpg/500px-Sergio_Canales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 624,
+    "h": 935,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Sergio_Canales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "https://www.flickr.com/photos/apasciuto/",
+   "date": "2010-08-05",
+   "object": "Sergio Canales",
+   "desc": "Sergio Canales",
+   "cats": [
+    "Sergio Canales"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergio Canales"
+    ]
+   ],
+   "photoKey": "sergiocanales",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergio Canales\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "624 x 935: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Canales al corner.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Canales_al_corner.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Canales_al_corner.jpg/500px-Canales_al_corner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 580,
+    "original": false
+   },
+   "original": {
+    "w": 1034,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Canales_al_corner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alejandro Ramos",
+   "date": "2010-11-10 21:37:25",
+   "object": "Canales al corner",
+   "desc": "Sergio Canales, Real Madrid player",
+   "cats": [
+    "Sergio Canales"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergio Canales"
+    ]
+   ],
+   "photoKey": "canalesalcorner",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergio Canales\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1034 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Krasnodar-Real Sosiedad (15).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Krasnodar-Real_Sosiedad_(15).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Krasnodar-Real_Sosiedad_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 403,
+    "h": 756,
+    "original": true
+   },
+   "original": {
+    "w": 403,
+    "h": 756,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Krasnodar-Real_Sosiedad_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Владислав Федченко",
+   "date": "2014-09-03 18:29:52",
+   "object": "Krasnodar-Real Sosiedad (15)",
+   "desc": "Sergio Canales",
+   "cats": [
+    "Sergio Canales"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergio Canales"
+    ]
+   ],
+   "photoKey": "krasnodarrealsosiedad15",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergio Canales\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "403 x 756: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Krasnodar-Real Sosiedad (19).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Krasnodar-Real_Sosiedad_(19).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Krasnodar-Real_Sosiedad_%2819%29.jpg/500px-Krasnodar-Real_Sosiedad_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 380,
+    "original": false
+   },
+   "original": {
+    "w": 608,
+    "h": 462,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Krasnodar-Real_Sosiedad_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Владислав Федченко",
+   "date": "2014-09-03 18:31:56",
+   "object": "Krasnodar-Real Sosiedad (19)",
+   "desc": "Sergio Canales",
+   "cats": [
+    "Sergio Canales"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergio Canales"
+    ]
+   ],
+   "photoKey": "krasnodarrealsosiedad19",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergio Canales\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "608 x 462: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Sergio Canales scores at friendly match against Club América 2010-08-04.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Sergio_Canales_scores_at_friendly_match_against_Club_Am%C3%A9rica_2010-08-04.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Sergio_Canales_scores_at_friendly_match_against_Club_Am%C3%A9rica_2010-08-04.JPG/500px-Sergio_Canales_scores_at_friendly_match_against_Club_Am%C3%A9rica_2010-08-04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 374,
+    "original": false
+   },
+   "original": {
+    "w": 2288,
+    "h": 1712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Sergio_Canales_scores_at_friendly_match_against_Club_Am%C3%A9rica_2010-08-04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-08-04",
+   "object": "Sergio Canales scores at friendly match against Club América 2010-08-04",
+   "desc": "Real Madrid midfielder Sergio Canales scores at a friendly match against Club América at Candlestick Park in San Francisco. Real Madrid won 3-2.",
+   "cats": [
+    "Club América v Real Madrid, 4 August 2010",
+    "Sergio Canales"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergio Canales"
+    ]
+   ],
+   "photoKey": "sergiocanalesscoresatfriendlymatchagainstclubamerica20100804",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergio Canales\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "2288 x 1712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T17:55:00.400Z"
+}

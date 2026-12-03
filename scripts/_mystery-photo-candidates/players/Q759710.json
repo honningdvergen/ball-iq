@@ -1,0 +1,463 @@
+{
+ "id": "Q759710",
+ "name": "Yussuf Poulsen",
+ "era": "playing now",
+ "rank": 1706,
+ "category": "Yussuf Poulsen",
+ "categoriesOnRecord": [
+  "Yussuf Poulsen"
+ ],
+ "p18": [
+  "Yussuf Poulsen (cropped).JPG"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "file name: a joining word": 4,
+  "its text names another player": 12,
+  "description: another player's whole name": 1,
+  "his whole name is not in its name or description": 23,
+  "also in another person's category": 5,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yussuf Poulsen"
+   ],
+   "files": 55,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 55,
+ "someoneElse": [
+  [
+   "RB Leipzig vs Hamburger SV, 18 October 2025 (c).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "RB Leipzig vs. FC Liefering (Testspiel 9. August 2016) 16.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Leipzig vs. FC Liefering (Testspiel 9. August 2016) 20.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Leipzig vs. FC Liefering (Testspiel 9. August 2016) 23.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8073.jpg",
+   "its text names another player",
+   "\"marcel sabitzer\""
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8085.jpg",
+   "its text names another player",
+   "\"diadie samassekou\""
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8099.jpg",
+   "its text names another player",
+   "\"kevin kampl\""
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8101.jpg",
+   "description: another player's whole name",
+   "andre ramalho"
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8111.jpg",
+   "its text names another player",
+   "\"konrad laimer\""
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8116.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Amadou Haidara in 2018\")"
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8138.jpg",
+   "its text names another player",
+   "\"marin pongracic\""
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8139.jpg",
+   "its text names another player",
+   "\"marin pongracic\""
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8145.jpg",
+   "its text names another player",
+   "\"marin pongracic\""
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8146.jpg",
+   "its text names another player",
+   "\"marin pongracic\""
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8147.jpg",
+   "its text names another player",
+   "\"marin pongracic\""
+  ],
+  [
+   "2019-10-23 Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg 1DX 2771 by Stepro.jpg",
+   "its text names another player",
+   "\"douglas santos\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0119.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Joachim Andersen (footballer)\")"
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0120.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Joachim Andersen (footballer)\")"
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0082.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Joachim Andersen (footballer)\")"
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0083.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Joachim Andersen (footballer)\")"
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0111.jpg",
+   "its text names another player",
+   "\"joachim andersen\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0212.jpg",
+   "its text names another player",
+   "\"dayot upamecano\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yussuf Poulsen (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Yussuf_Poulsen_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Yussuf_Poulsen_%28cropped%29.JPG/500px-Yussuf_Poulsen_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 725,
+    "original": false
+   },
+   "original": {
+    "w": 1073,
+    "h": 1556,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Yussuf_Poulsen_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Christian Bier",
+   "date": "2016-05-16 16:46:26",
+   "object": "Yussuf Poulsen (cropped)",
+   "desc": "Yussuf Poulsen bei der Aufstiegsfeier RB Leipzig 2016",
+   "cats": [
+    "RB Leipzig Bundesliga promotion ceremony 2016",
+    "Yussuf Poulsen"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yussuf Poulsen"
+    ]
+   ],
+   "photoKey": "yussufpoulsen",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1073 x 1556: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Yussuf Poulsen.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Yussuf_Poulsen.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Yussuf_Poulsen.JPG/500px-Yussuf_Poulsen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1244,
+    "h": 1867,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Yussuf_Poulsen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Christian Bier",
+   "date": "2016-05-16 16:46:26",
+   "object": "Yussuf Poulsen",
+   "desc": "Yussuf Poulsen bei der Aufstiegsfeier RB Leipzig 2016",
+   "cats": [
+    "RB Leipzig Bundesliga promotion ceremony 2016",
+    "Yussuf Poulsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yussuf Poulsen"
+    ]
+   ],
+   "photoKey": "yussufpoulsen",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yussuf Poulsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1244 x 1867: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2747.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2747.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2747.jpg/500px-2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2747.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2747.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-10-04",
+   "object": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2747",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: Yussuf Poulsen (RB Leipzig, 9); Porträt, Einzelbild",
+   "cats": [
+    "2023-10-04 CL RB Leipzig - Manchester City",
+    "Yussuf Poulsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yussuf Poulsen"
+    ]
+   ],
+   "photoKey": "20231004fussballmanneruefachampionsleaguerbleipzigmanchestercityfc1dx2747",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yussuf Poulsen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "2019-10-23 Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg 1DX 2758 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-10-23_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2758_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2758_by_Stepro.jpg/500px-2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2758_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2758_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-10-23",
+   "object": "2019-10-23 Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg 1DX 2758 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg; v.li.: Yussuf Poulsen (RB Leipzig, 9), Magomed Osdojew (Магомед Оздоев, Zenit St. Petersburg, 27)",
+   "cats": [
+    "2019-20 CL Match RB Leipzig - FC Zenit St. Petersburg",
+    "Yussuf Poulsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yussuf Poulsen"
+    ]
+   ],
+   "photoKey": "20191023fussballmanneruefachampionsleaguerbleipzigfczenitstpetersburg1dx2758bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yussuf Poulsen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "2019-10-23 Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg 1DX 2759 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-10-23_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2759_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2759_by_Stepro.jpg/500px-2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2759_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3353,
+    "h": 2235,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2759_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-10-23",
+   "object": "2019-10-23 Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg 1DX 2759 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg; v.li.: Yussuf Poulsen (RB Leipzig, 9), Magomed Osdojew (Магомед Оздоев, Zenit St. Petersburg, 27); Laufduell",
+   "cats": [
+    "2019-20 CL Match RB Leipzig - FC Zenit St. Petersburg",
+    "Yussuf Poulsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yussuf Poulsen"
+    ]
+   ],
+   "photoKey": "20191023fussballmanneruefachampionsleaguerbleipzigfczenitstpetersburg1dx2759bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yussuf Poulsen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3353 x 2235: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2743.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2743.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2743.jpg/500px-2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2743.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2743.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-10-04",
+   "object": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2743",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: Yussuf Poulsen (RB Leipzig, 9); applaudierend",
+   "cats": [
+    "2023-10-04 CL RB Leipzig - Manchester City",
+    "Yussuf Poulsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yussuf Poulsen"
+    ]
+   ],
+   "photoKey": "20231004fussballmanneruefachampionsleaguerbleipzigmanchestercityfc1dx2743",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yussuf Poulsen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2744.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2744.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2744.jpg/500px-2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2744.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2744.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-10-04",
+   "object": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2744",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: Yussuf Poulsen (RB Leipzig, 9); applaudierend",
+   "cats": [
+    "2023-10-04 CL RB Leipzig - Manchester City",
+    "Yussuf Poulsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yussuf Poulsen"
+    ]
+   ],
+   "photoKey": "20231004fussballmanneruefachampionsleaguerbleipzigmanchestercityfc1dx2744",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yussuf Poulsen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T17:53:37.456Z"
+}

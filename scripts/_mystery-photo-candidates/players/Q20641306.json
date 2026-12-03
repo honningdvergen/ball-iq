@@ -1,0 +1,337 @@
+{
+ "id": "Q20641306",
+ "name": "Nicolas Pépé",
+ "era": "playing now",
+ "rank": 1736,
+ "category": "Nicolas Pépé",
+ "categoriesOnRecord": [
+  "Nicolas Pépé"
+ ],
+ "p18": [
+  "Nicolas Pepe Cote D'Ivoire v Ecuador 14 June 2026-30.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's whole name": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 16
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nicolas Pépé"
+   ],
+   "files": 27,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "Joueur guinéen et ivoirien 02.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur guinéen et ivoirien 03.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur guinéen et ivoirien 04.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Willian Pacho Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-167.jpg",
+   "another player's whole name",
+   "willian pacho"
+  ]
+ ],
+ "doubts": [
+  [
+   "Nicolas Pepe Cote D'Ivoire v Ecuador 14 June 2026-120.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Willian Pacho in 2026\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nicolas Pepe Cote D'Ivoire v Ecuador 14 June 2026-30.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Pepe_Cote_D%27Ivoire_v_Ecuador_14_June_2026-30.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Nicolas_Pepe_Cote_D%27Ivoire_v_Ecuador_14_June_2026-30.jpg/500px-Nicolas_Pepe_Cote_D%27Ivoire_v_Ecuador_14_June_2026-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Nicolas_Pepe_Cote_D%27Ivoire_v_Ecuador_14_June_2026-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 18:27:41",
+   "object": "Nicolas Pepe Cote D'Ivoire v Ecuador 14 June 2026-30",
+   "desc": "Nicolas Pépé during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Nicolas Pépé",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nicolas Pépé"
+    ]
+   ],
+   "photoKey": "nicolaspepecotedivoirevecuador14june202630",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Nicolas Pepe LOSC (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Pepe_LOSC_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Nicolas_Pepe_LOSC_%28cropped%29.jpg/500px-Nicolas_Pepe_LOSC_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 660,
+    "original": false
+   },
+   "original": {
+    "w": 701,
+    "h": 926,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Nicolas_Pepe_LOSC_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bigmatbasket",
+   "date": "2019-01-25 23:31:28",
+   "object": "Nicolas Pepe LOSC (cropped)",
+   "desc": "Nicolas Pepe in the shirt of Lille OSC during the match against Olympique Marseille on Friday, January 26, 2019",
+   "cats": [
+    "Nicolas Pépé",
+    "Number 19 on association football kits",
+    "Olympique de Marseille - Lille OSC, 25 jan 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolas Pépé"
+    ]
+   ],
+   "photoKey": "nicolaspepelosc",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolas Pépé\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "701 x 926: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Nicolas Pepe LOSC (cropped2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Pepe_LOSC_(cropped2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Nicolas_Pepe_LOSC_%28cropped2%29.jpg/500px-Nicolas_Pepe_LOSC_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 680,
+    "original": false
+   },
+   "original": {
+    "w": 1367,
+    "h": 1859,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Nicolas_Pepe_LOSC_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bigmatbasket",
+   "date": "2019-01-25 23:31:28",
+   "object": "Nicolas Pepe LOSC (cropped2)",
+   "desc": "Nicolas Pepe in the shirt of Lille OSC during the match against Olympique Marseille on Friday, January 26, 2019",
+   "cats": [
+    "Nicolas Pépé",
+    "Number 19 on association football kits",
+    "Olympique de Marseille - Lille OSC, 25 jan 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolas Pépé"
+    ]
+   ],
+   "photoKey": "nicolaspepelosccropped2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolas Pépé\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1367 x 1859: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Nicolas Pepe LOSC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Pepe_LOSC.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Nicolas_Pepe_LOSC.jpg/500px-Nicolas_Pepe_LOSC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1034,
+    "original": false
+   },
+   "original": {
+    "w": 1544,
+    "h": 3192,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Nicolas_Pepe_LOSC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bigmatbasket",
+   "date": "2019-01-25 23:31:28",
+   "object": "Nicolas Pepe LOSC",
+   "desc": "Nicolas Pepe in the shirt of Lille OSC during the match against Olympique Marseille on Friday, January 26, 2019",
+   "cats": [
+    "Nicolas Pépé",
+    "Number 19 on association football kits",
+    "Olympique de Marseille - Lille OSC, 25 jan 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolas Pépé"
+    ]
+   ],
+   "photoKey": "nicolaspepelosc",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolas Pépé\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1544 x 3192: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Nicolas Pepe Cote D'Ivoire v Ecuador 14 June 2026-142.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Pepe_Cote_D%27Ivoire_v_Ecuador_14_June_2026-142.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Nicolas_Pepe_Cote_D%27Ivoire_v_Ecuador_14_June_2026-142.jpg/500px-Nicolas_Pepe_Cote_D%27Ivoire_v_Ecuador_14_June_2026-142.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Nicolas_Pepe_Cote_D%27Ivoire_v_Ecuador_14_June_2026-142.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 19:26:04",
+   "object": "Nicolas Pepe Cote D'Ivoire v Ecuador 14 June 2026-142",
+   "desc": "Nicolas Pépé during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Nicolas Pépé",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolas Pépé"
+    ]
+   ],
+   "photoKey": "nicolaspepecotedivoirevecuador14june2026142",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolas Pépé\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Nicolas Pépé Cote D'Ivoire v Ecuador 14 June 2026-23.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_P%C3%A9p%C3%A9_Cote_D%27Ivoire_v_Ecuador_14_June_2026-23.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Nicolas_P%C3%A9p%C3%A9_Cote_D%27Ivoire_v_Ecuador_14_June_2026-23.jpg/500px-Nicolas_P%C3%A9p%C3%A9_Cote_D%27Ivoire_v_Ecuador_14_June_2026-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Nicolas_P%C3%A9p%C3%A9_Cote_D%27Ivoire_v_Ecuador_14_June_2026-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 18:23:00",
+   "object": "Nicolas Pépé Cote D'Ivoire v Ecuador 14 June 2026-23",
+   "desc": "Nicolas Pépé during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Nicolas Pépé",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolas Pépé"
+    ]
+   ],
+   "photoKey": "nicolaspepecotedivoirevecuador14june202623",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolas Pépé\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T17:54:46.305Z"
+}
