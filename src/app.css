@@ -1497,7 +1497,7 @@ html.is-android .tab-bar{ bottom:56px; }
 .fix-score.is-empty{color:var(--t3);font-weight:500;}
 
 /* ── DAILY REVIEW MINI-STRIP (last 7 days) ── */
-.m7-strip{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-bottom:18px;}
+.m7-strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-bottom:18px;}
 .m7-col{display:flex;flex-direction:column;align-items:center;gap:6px;}
 .m7-cell{position:relative;width:100%;aspect-ratio:1;max-width:38px;border-radius:8px;border:1px solid var(--border);background:var(--s2);}
 .m7-cell::before{content:"";display:block;padding-top:100%;}  /* Sprint #67 II1 aspect-ratio fallback */
@@ -1508,7 +1508,8 @@ html.is-android .tab-bar{ bottom:56px; }
 .m7-cell.m7-pre{background:transparent;border-color:var(--border);opacity:0.45;}
 .m7-cell.m7-today{border-width:2px;border-color:var(--accent);}
 .m7-cell.m7-today.m7-done{box-shadow:inset 0 0 0 2px var(--accent-dim);}
-.m7-label{font-size:10px;font-weight:700;color:var(--t3);letter-spacing:0.5px;font-family:var(--font);text-transform:uppercase;}
+/* 12px, the house minimum for readable text (round 6, was 10px). */
+.m7-label{font-size:12px;font-weight:700;color:var(--t3);letter-spacing:0.2px;font-family:var(--font);text-transform:uppercase;}
 
 
 /* ── PROFILE SCREEN ── */

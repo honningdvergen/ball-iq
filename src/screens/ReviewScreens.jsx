@@ -123,9 +123,10 @@ export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, daily
       <Mini7Strip history={dailyHistory} today={today} />
       {hasAll ? (
         <>
-          <div className="ds-eyebrow settings-section-title" style={{display:"flex", alignItems:"center", justifyContent:"space-between", gap:12}}>
+          {/* The eyebrow and its count at 12px, the house minimum (round 6, were 11). */}
+          <div className="ds-eyebrow settings-section-title" style={{display:"flex", alignItems:"center", justifyContent:"space-between", gap:12, fontSize:12}}>
             <span>{t("rw.full")}</span>
-            <span style={{color:"var(--t3)", fontSize:11, fontWeight:600, letterSpacing:0.4, textTransform:"none"}}>{rich(t("rw.correct7"), { n: score })}</span>
+            <span style={{color:"var(--t3)", fontSize:12, fontWeight:600, letterSpacing:0.4, textTransform:"none"}}>{rich(t("rw.correct7"), { n: score })}</span>
           </div>
           <div className="wrong-review">
             {allAnswers.map((a, i) => <ReviewQuestionCard key={i} a={a} index={i} />)}
@@ -134,7 +135,7 @@ export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, daily
       ) : hasWrong ? (
         <>
           {/* Legacy Phase 5u–5w fallback: missed-answers-only block. */}
-          <div className="ds-eyebrow settings-section-title">
+          <div className="ds-eyebrow settings-section-title" style={{fontSize:12}}>
             {rich(t("rw.missed"), { w: t("rs.answers", { count: wrongAnswers.length }) })}
           </div>
           <div className="wrong-review">

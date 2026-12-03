@@ -414,6 +414,12 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // m7-today) holds lucide's x svg at 14, stroke 3, class "lucide lucide-x m7-x", aria-hidden, as
 // the test renders it. Five strips, 20 cells. Today unplayed (m7-miss m7-today) stays empty. The
 // old golden rewritten by it equals the new render byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (round 6: the Daily review's eyebrow and its count at 12px, the
+// house minimum, not 11). The rule, exact: the "Full review" eyebrow's style gains
+// ;font-size:12px after gap:12px, and its count span's font-size:11px becomes 12px (one entry);
+// the "Missed ..." eyebrow div gains style="font-size:12px" (two entries). The 7-day strip's
+// day names move from 10px to 12px in app.css only. The old golden rewritten by it equals the
+// new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
