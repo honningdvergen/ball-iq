@@ -620,7 +620,7 @@
   "at": "2026-12-03T18:42:47.700Z"
  },
  "faceLook": {
-  "version": 2,
+  "version": 3,
   "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
   "references": 4,
   "listed": 30,
@@ -630,12 +630,13 @@
    "file name: another player's last name": 1,
    "playing now: not dated 2020 or later": 11,
    "under 400 px, or very wide": 1,
-   "also in another person's category": 4
+   "face: soft or blurred face": 1,
+   "face: no face": 3
   },
-  "measured": 0,
+  "measured": 4,
   "kept": 0,
   "list": [],
   "single": false,
-  "at": "2026-12-03T18:45:27.678Z"
+  "at": "2026-12-03T19:40:57.750Z"
  }
 }
