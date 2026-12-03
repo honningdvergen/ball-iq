@@ -1,0 +1,41 @@
+{
+ "id": "Q2195115",
+ "name": "Takashi Hirano",
+ "era": "everyone else",
+ "rank": 710,
+ "category": "Takashi Hirano",
+ "categoriesOnRecord": [
+  "Takashi Hirano"
+ ],
+ "p18": [
+  "Takashi-Hirano.jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Takashi Hirano"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "doubts": [
+  [
+   "Takashi-Hirano.jpg",
+   "description: another player's last name",
+   "wilson"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:40:59.157Z"
+}

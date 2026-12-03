@@ -1,0 +1,76 @@
+{
+ "id": "Q982113",
+ "name": "Mū Kanazaki",
+ "era": "playing now",
+ "rank": 701,
+ "category": "Mū Kanazaki",
+ "categoriesOnRecord": [
+  "Mū Kanazaki"
+ ],
+ "p18": [
+  "Mu Kanazaki FCN 2013.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mū Kanazaki"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mu Kanazaki FCN 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mu_Kanazaki_FCN_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Mu_Kanazaki_FCN_2013.jpg/500px-Mu_Kanazaki_FCN_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 681,
+    "original": false
+   },
+   "original": {
+    "w": 1801,
+    "h": 2453,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Mu_Kanazaki_FCN_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Franconia",
+   "date": "2013-06-23",
+   "object": "Mu Kanazaki FCN 2013",
+   "desc": "Mū Kanazaki, football player for German side 1. FC Nürnberg, 2012/13 season, first training session",
+   "cats": [
+    "Mū Kanazaki"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mū Kanazaki"
+    ]
+   ],
+   "photoKey": "mukanazakifcn2013",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1801 x 2453: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:40:45.131Z"
+}

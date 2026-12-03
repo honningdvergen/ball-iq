@@ -1,0 +1,435 @@
+{
+ "id": "Q828203",
+ "name": "Berti Vogts",
+ "era": "everyone else",
+ "rank": 643,
+ "category": "Berti Vogts",
+ "categoriesOnRecord": [
+  "Berti Vogts"
+ ],
+ "p18": [
+  "Berti Vogts 1 (cropped).JPG"
+ ],
+ "removed": {
+  "file name: another player's last name": 14,
+  "art, by its name": 2,
+  "file name: another player's whole name": 1,
+  "a scene, by its name": 1,
+  "shown for another player": 1,
+  "licence or author": 4,
+  "art, by its text or categories": 2,
+  "his whole name is not in its name or description": 7,
+  "under 400 px, or very wide": 4,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Berti Vogts"
+   ],
+   "files": 45,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 45,
+ "someoneElse": [
+  [
+   "Berti Vogts press conference.JPG",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3073.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3074.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3082.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3085.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3088.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3097 (cropped).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3097.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3098.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3099 (cropped).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3099.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3113.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Paul Breitner penalty 1974.jpg",
+   "another player's whole name",
+   "paul breitner"
+  ],
+  [
+   "Vogts Weisweiler.jpg",
+   "another player's last name",
+   "weisweiler"
+  ],
+  [
+   "Vogts, Seeler, Eckel.JPG",
+   "another player's last name",
+   "seeler"
+  ]
+ ],
+ "doubts": [
+  [
+   "Bundesarchiv Bild 183-N0622-0035, Fußball-Weltmeisterschaft, Spiel DDR-BRD.jpg",
+   "its text names another player",
+   "\"martin hoffmann\""
+  ],
+  [
+   "Bundesarchiv Bild 183-N0716-0314, Fußball-WM, BRD - Niederlande 2-1.jpg",
+   "its text names another player",
+   "\"uli hoeness\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Berti Vogts 1 (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Berti_Vogts_1_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Berti_Vogts_1_%28cropped%29.JPG/500px-Berti_Vogts_1_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 564,
+    "original": false
+   },
+   "original": {
+    "w": 1479,
+    "h": 1667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Berti_Vogts_1_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Eminn",
+   "date": "2014-02-10 16:39:32",
+   "object": "Berti Vogts 1 (cropped)",
+   "desc": "Berti Foqts",
+   "cats": [
+    "Berti Vogts"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Berti Vogts"
+    ]
+   ],
+   "photoKey": "bertivogts1",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1479 x 1667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Berti Vogts 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Berti_Vogts_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Berti_Vogts_2012.jpg/500px-Berti_Vogts_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 509,
+    "original": false
+   },
+   "original": {
+    "w": 730,
+    "h": 743,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Berti_Vogts_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Садовников Дмитрий",
+   "date": "2012-10-16",
+   "object": "Berti Vogts 2012",
+   "desc": "Berti Vogts coaching Azerbaijan in an 2014 FIFA World Cup qualifier against Russia in Moscow in 2012.",
+   "cats": [
+    "Berti Vogts"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Berti Vogts"
+    ]
+   ],
+   "photoKey": "bertivogts2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Berti Vogts\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "730 x 743: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Berti Vogts Azerbaijan.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Berti_Vogts_Azerbaijan.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Berti_Vogts_Azerbaijan.JPG/500px-Berti_Vogts_Azerbaijan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 2001,
+    "h": 2500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Berti_Vogts_Azerbaijan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Eminn",
+   "date": "2014-02-10 16:39:36",
+   "object": "Berti Vogts Azerbaijan",
+   "desc": "Berti Foqts",
+   "cats": [
+    "Berti Vogts"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Berti Vogts"
+    ]
+   ],
+   "photoKey": "bertivogtsazerbaijan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Berti Vogts\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2001 x 2500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Berti Vogts 1.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Berti_Vogts_1.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Berti_Vogts_1.JPG/500px-Berti_Vogts_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2500,
+    "h": 1667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Berti_Vogts_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Eminn",
+   "date": "2014-02-10 16:39:32",
+   "object": "Berti Vogts 1",
+   "desc": "Berti Foqts",
+   "cats": [
+    "Berti Vogts"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Berti Vogts"
+    ]
+   ],
+   "photoKey": "bertivogts1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Berti Vogts\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2500 x 1667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Berti Vogts training.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Berti_Vogts_training.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Berti_Vogts_training.JPG/500px-Berti_Vogts_training.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2500,
+    "h": 1667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Berti_Vogts_training.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Eminn",
+   "date": "2014-02-10 16:39:37",
+   "object": "Berti Vogts training",
+   "desc": "Berti Foqts",
+   "cats": [
+    "Berti Vogts"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Berti Vogts"
+    ]
+   ],
+   "photoKey": "bertivogtstraining",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Berti Vogts\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2500 x 1667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Berti Vogts training camp.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Berti_Vogts_training_camp.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Berti_Vogts_training_camp.JPG/500px-Berti_Vogts_training_camp.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2500,
+    "h": 1667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Berti_Vogts_training_camp.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Eminn",
+   "date": "2014-02-10 16:39:36",
+   "object": "Berti Vogts training camp",
+   "desc": "Berti Foqts",
+   "cats": [
+    "Berti Vogts"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Berti Vogts"
+    ]
+   ],
+   "photoKey": "bertivogtstrainingcamp",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Berti Vogts\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2500 x 1667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Berlin-Alt-Treptow Abteibrücke Brücke der Herzen Berti Vogts.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Berlin-Alt-Treptow_Abteibr%C3%BCcke_Br%C3%BCcke_der_Herzen_Berti_Vogts.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Berlin-Alt-Treptow_Abteibr%C3%BCcke_Br%C3%BCcke_der_Herzen_Berti_Vogts.JPG/500px-Berlin-Alt-Treptow_Abteibr%C3%BCcke_Br%C3%BCcke_der_Herzen_Berti_Vogts.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2592,
+    "h": 1944,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Berlin-Alt-Treptow_Abteibr%C3%BCcke_Br%C3%BCcke_der_Herzen_Berti_Vogts.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Assenmacher",
+   "date": "2014-07-06 09:35:24",
+   "object": "Berlin-Alt-Treptow Abteibrücke Brücke der Herzen Berti Vogts",
+   "desc": "Die herzförmig gestalteten Fliesen ehren Personen und Orgaisationen, die sich um das Wohl von Kindern und Jugendlichen verdient gemacht haben. Sie befinden sich auf dem Aufgang zur Abteibrücke in Berlin-Alt-Treptow.",
+   "cats": [
+    "Abteibrücke (Berlin)",
+    "Berti Vogts"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Berti Vogts"
+    ]
+   ],
+   "photoKey": "berlinalttreptowabteibruckebruckederherzenbertivogts",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Berti Vogts\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2592 x 1944: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T17:40:11.318Z"
+}

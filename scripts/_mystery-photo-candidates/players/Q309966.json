@@ -1,0 +1,1577 @@
+{
+ "id": "Q309966",
+ "name": "Bernd Leno",
+ "era": "playing now",
+ "rank": 741,
+ "category": "Bernd Leno",
+ "categoriesOnRecord": [
+  "Bernd Leno"
+ ],
+ "p18": [
+  "20180602 FIFA Friendly Match Austria vs. Germany Bernd Leno 850 0646.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 12,
+  "file name: another player's whole name": 4,
+  "file name: another player's last name": 3,
+  "file name: its name is about a club or a place, not him": 1,
+  "description: another player's last name": 1,
+  "a scene, by its text": 2,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 39,
+  "under 400 px, or very wide": 3,
+  "description: another player's whole name": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Bernd Leno"
+   ],
+   "files": 100,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 100,
+ "someoneElse": [
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Bernd Leno 850 0646.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Asmir Begović 10052025 (2).jpg",
+   "another player's whole name",
+   "asmir begovic"
+  ],
+  [
+   "Asmir Begović 10052025 (3).jpg",
+   "another player's whole name",
+   "asmir begovic"
+  ],
+  [
+   "Asmir Begović 10052025 (4).jpg",
+   "another player's whole name",
+   "asmir begovic"
+  ],
+  [
+   "Basey, Leno and Tosin 02032024.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Bernd Leno and Calvin Bassey 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Bernd Leno and César Palacios 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Elliot Anderson, Steve Stone and Ian Woan 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Engin Yanova, Anthony Elanga and Bernd Leno 07112026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Fulham v West Ham 0423.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Fulham vs Burnley on 23 December 2023 (1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham vs Burnley on 23 December 2023 (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham vs Leicester City 24082024.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Jordan Pickford 10052025 (2).jpg",
+   "another player's whole name",
+   "jordan pickford"
+  ],
+  [
+   "Shea Charles, Bernd Leno and Sean Steur 07112026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Timothy Castagne and Bernd Leno 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tomáš Souček and Bernd Leno 04032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Viv Busby Moment of Silence (1).jpg",
+   "another player's last name",
+   "busby"
+  ],
+  [
+   "Viv Busby Moment of Silence (3).jpg",
+   "another player's last name",
+   "busby"
+  ],
+  [
+   "West Ham United v Fulham April 2024.jpeg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Bernd Leno 02032024 (1).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Bernd Leno 22122025 (1).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Harrison Reed\")"
+  ],
+  [
+   "Fulham Goalkeepers training 02032024.jpg",
+   "description: another player's whole name",
+   "steven benda"
+  ],
+  [
+   "Fulham Players 21032026 (1).jpg",
+   "its text names another player",
+   "\"alex iwobi\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "1 Bernd Leno.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_Bernd_Leno.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1_Bernd_Leno.jpg/500px-1_Bernd_Leno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 721,
+    "original": false
+   },
+   "original": {
+    "w": 3528,
+    "h": 5086,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/1_Bernd_Leno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2018-07-28 19:41:43",
+   "object": "1 Bernd Leno",
+   "desc": "Bernd Leno Arsenal v PSG International Champions Cup 2018 Singapore National Stadium",
+   "cats": [
+    "Arsenal v Paris Saint-Germain, 28 July 2018",
+    "Bernd Leno"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "1berndleno",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3528 x 5086: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Bernd Leno 01112025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_01112025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Bernd_Leno_01112025_%281%29.jpg/500px-Bernd_Leno_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 520,
+    "original": false
+   },
+   "original": {
+    "w": 1694,
+    "h": 1763,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Bernd_Leno_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 13:29:39",
+   "object": "Bernd Leno 01112025 (1)",
+   "desc": "Bernd Leno arriving at Craven Cottage prior to the match between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Wolverhampton Wanderers, 1 November 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno011120251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1694 x 1763: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "2017 Confederations Cup - Final - Bernd Leno.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Confederations_Cup_-_Final_-_Bernd_Leno.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2017_Confederations_Cup_-_Final_-_Bernd_Leno.jpg/500px-2017_Confederations_Cup_-_Final_-_Bernd_Leno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1452,
+    "original": false
+   },
+   "original": {
+    "w": 504,
+    "h": 1464,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/2017_Confederations_Cup_-_Final_-_Bernd_Leno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Voltmetro",
+   "date": "2017-07-02 23:03:42",
+   "object": "2017 Confederations Cup - Final - Bernd Leno",
+   "desc": "Финал Кубка конфедераций 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 16, Chile v Germany",
+    "Bernd Leno"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "2017confederationscupfinalberndleno",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "504 x 1464: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Bernd Leno 01112025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_01112025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Bernd_Leno_01112025_%282%29.jpg/500px-Bernd_Leno_01112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 1274,
+    "h": 1913,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Bernd_Leno_01112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 14:37:13",
+   "object": "Bernd Leno 01112025 (2)",
+   "desc": "Bernd Leno training prior to the match between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Wolverhampton Wanderers, 1 November 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno011120252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1274 x 1913: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Bernd Leno 04012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_04012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Bernd_Leno_04012026_%281%29.jpg/500px-Bernd_Leno_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 708,
+    "original": false
+   },
+   "original": {
+    "w": 2209,
+    "h": 3126,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Bernd_Leno_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 14:11:35",
+   "object": "Bernd Leno 04012026 (1)",
+   "desc": "Bernd Leno training prior to the match between Fulham and Liverpool.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Liverpool, 4 January 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno040120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2209 x 3126: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Bernd Leno 04012026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_04012026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Bernd_Leno_04012026_%283%29.jpg/500px-Bernd_Leno_04012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 455,
+    "original": false
+   },
+   "original": {
+    "w": 3657,
+    "h": 3329,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Bernd_Leno_04012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 14:15:13",
+   "object": "Bernd Leno 04012026 (3)",
+   "desc": "Bernd Leno training prior to the match between Fulham and Liverpool.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Liverpool, 4 January 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno040120263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3657 x 3329: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Bernd Leno 04012026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_04012026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Bernd_Leno_04012026_%284%29.jpg/500px-Bernd_Leno_04012026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 515,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Bernd_Leno_04012026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 14:15:17",
+   "object": "Bernd Leno 04012026 (4)",
+   "desc": "Bernd Leno training prior to the match between Fulham and Liverpool.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Liverpool, 4 January 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno040120264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3354 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Bernd Leno 06042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_06042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Bernd_Leno_06042025_%281%29.jpg/500px-Bernd_Leno_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 549,
+    "original": false
+   },
+   "original": {
+    "w": 1986,
+    "h": 2182,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Bernd_Leno_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:36:08",
+   "object": "Bernd Leno 06042025 (1)",
+   "desc": "Bernd Leno arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Liverpool, 6 April 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno060420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1986 x 2182: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Bernd Leno 06042025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_06042025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Bernd_Leno_06042025_%282%29.jpg/500px-Bernd_Leno_06042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 587,
+    "original": false
+   },
+   "original": {
+    "w": 1763,
+    "h": 2071,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Bernd_Leno_06042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 16:53:29",
+   "object": "Bernd Leno 06042025 (2)",
+   "desc": "Bernd Leno pictured after the Premier League match between Fulham and Liverpool on 6 April 2025.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Liverpool, 6 April 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno060420252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1763 x 2071: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Bernd Leno 07112026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_07112026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Bernd_Leno_07112026_%282%29.jpg/500px-Bernd_Leno_07112026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 454,
+    "original": false
+   },
+   "original": {
+    "w": 4278,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Bernd_Leno_07112026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-11-07 13:43:48",
+   "object": "Bernd Leno 07112026 (2)",
+   "desc": "Bernd Leno prior to the match between Fulham and Newcastle United.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Newcastle United, 7 November 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno071120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4278 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Bernd Leno 13092025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_13092025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Bernd_Leno_13092025_%281%29.jpg/500px-Bernd_Leno_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 623,
+    "original": false
+   },
+   "original": {
+    "w": 2079,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Bernd_Leno_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:30:34",
+   "object": "Bernd Leno 13092025 (1)",
+   "desc": "Bernd Leno arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Leeds United, 13 September 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno130920251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2079 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Bernd Leno 13092025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_13092025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bernd_Leno_13092025_%282%29.jpg/500px-Bernd_Leno_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 727,
+    "original": false
+   },
+   "original": {
+    "w": 1649,
+    "h": 2398,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Bernd_Leno_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:30:35",
+   "object": "Bernd Leno 13092025 (2)",
+   "desc": "Bernd Leno arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Leeds United, 13 September 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno130920252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1649 x 2398: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Bernd Leno 13092025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_13092025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Bernd_Leno_13092025_%283%29.jpg/500px-Bernd_Leno_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 906,
+    "original": false
+   },
+   "original": {
+    "w": 1431,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Bernd_Leno_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:37:42",
+   "object": "Bernd Leno 13092025 (3)",
+   "desc": "Bernd Leno training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Leeds United, 13 September 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno130920253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1431 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Bernd Leno 13092025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_13092025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Bernd_Leno_13092025_%284%29.jpg/500px-Bernd_Leno_13092025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 824,
+    "original": false
+   },
+   "original": {
+    "w": 1572,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Bernd_Leno_13092025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:37:42",
+   "object": "Bernd Leno 13092025 (4)",
+   "desc": "Bernd Leno training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Leeds United, 13 September 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno130920254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1572 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Bernd Leno 14092024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_14092024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Bernd_Leno_14092024.jpg/500px-Bernd_Leno_14092024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 726,
+    "original": false
+   },
+   "original": {
+    "w": 1720,
+    "h": 2496,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Bernd_Leno_14092024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-09-14 13:20:06",
+   "object": "Bernd Leno 14092024",
+   "desc": "Bernd Leno arrives at the stadium prior to the Premier League match between Fulham FC and West Ham United FC at Craven Cottage",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v West Ham United, 14 September 2024",
+    "Photographs by Timmy96 in September 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno14092024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1720 x 2496: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Bernd Leno 17102026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_17102026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Bernd_Leno_17102026_%281%29.jpg/500px-Bernd_Leno_17102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 495,
+    "original": false
+   },
+   "original": {
+    "w": 3926,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bernd_Leno_17102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 14:37:39",
+   "object": "Bernd Leno 17102026 (1)",
+   "desc": "Bernd Leno prior to the match between Fulham and Hull City.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Hull City, 17 October 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno171020261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3926 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Bernd Leno 21032026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_21032026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Bernd_Leno_21032026_%281%29.jpg/500px-Bernd_Leno_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 567,
+    "original": false
+   },
+   "original": {
+    "w": 2801,
+    "h": 3178,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Bernd_Leno_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-21 13:25:11",
+   "object": "Bernd Leno 21032026 (1)",
+   "desc": "Bernd Leno arriving at Craven Cottage prior to the match between Fulham and Burnley.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Burnley, 21 March 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno210320261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2801 x 3178: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Bernd Leno 21032026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_21032026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bernd_Leno_21032026_%282%29.jpg/500px-Bernd_Leno_21032026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 878,
+    "original": false
+   },
+   "original": {
+    "w": 2214,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bernd_Leno_21032026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-21 15:45:55",
+   "object": "Bernd Leno 21032026 (2)",
+   "desc": "Bernd Leno leaving the pitch at a half-time match between Fulham and Burnley.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Burnley, 21 March 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno210320262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2214 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Bernd Leno 24052026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_24052026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Bernd_Leno_24052026_%282%29.jpg/500px-Bernd_Leno_24052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 610,
+    "original": false
+   },
+   "original": {
+    "w": 3186,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Bernd_Leno_24052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 15:35:27",
+   "object": "Bernd Leno 24052026 (2)",
+   "desc": "Bernd Leno warming up prior to a match between Fulham and Newcastle United.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Newcastle United, 24 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno240520262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3186 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Bernd Leno 24052026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_24052026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bernd_Leno_24052026_%283%29.jpg/500px-Bernd_Leno_24052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 453,
+    "original": false
+   },
+   "original": {
+    "w": 4294,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bernd_Leno_24052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 16:01:02",
+   "object": "Bernd Leno 24052026 (3)",
+   "desc": "Bernd Leno about to take a goal kick during the match between Fulham and Newcastle United.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Newcastle United, 24 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno240520263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4294 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "Bernd Leno 29122024 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_29122024_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Bernd_Leno_29122024_%281%29.jpg/500px-Bernd_Leno_29122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Bernd_Leno_29122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:30:12",
+   "object": "Bernd Leno 29122024 (1)",
+   "desc": "Bernd Leno arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno291220241",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "Bernd-Leno.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd-Leno.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bernd-Leno.jpg/500px-Bernd-Leno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1050,
+    "h": 1400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Bernd-Leno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fuguito",
+   "date": "2014-08-10 13:19:31",
+   "object": "Bernd-Leno",
+   "desc": "Bernd Leno, deutscher Fußballtorwart",
+   "cats": [
+    "Bernd Leno"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1050 x 1400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "Bernd Leno 20042025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_20042025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Bernd_Leno_20042025_%282%29.jpg/500px-Bernd_Leno_20042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 491,
+    "original": false
+   },
+   "original": {
+    "w": 789,
+    "h": 775,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Bernd_Leno_20042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:27:37",
+   "object": "Bernd Leno 20042025 (2)",
+   "desc": "Bernd Leno arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Chelsea, 20 April 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno200420252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "789 x 775: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "Bernd Leno 04012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_04012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bernd_Leno_04012026_%282%29.jpg/500px-Bernd_Leno_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 424,
+    "original": false
+   },
+   "original": {
+    "w": 3752,
+    "h": 3185,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Bernd_Leno_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 14:15:10",
+   "object": "Bernd Leno 04012026 (2)",
+   "desc": "Bernd Leno training prior to the match between Fulham and Liverpool.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Liverpool, 4 January 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno040120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3752 x 3185: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "Bernd Leno 04032026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_04032026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bernd_Leno_04032026_%281%29.jpg/500px-Bernd_Leno_04032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bernd_Leno_04032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-04 19:03:56",
+   "object": "Bernd Leno 04032026 (1)",
+   "desc": "Bernd Leno warming up prior to the match between Fulham and West Ham United.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v West Ham United, 4 March 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno040320261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 26,
+   "file": "Bernd Leno 04032026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_04032026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bernd_Leno_04032026_%282%29.jpg/500px-Bernd_Leno_04032026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Bernd_Leno_04032026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-04 19:04:02",
+   "object": "Bernd Leno 04032026 (2)",
+   "desc": "Bernd Leno warming up prior to the match between Fulham and West Ham United.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v West Ham United, 4 March 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno040320262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 27,
+   "file": "Bernd Leno 07112026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_07112026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Bernd_Leno_07112026_%281%29.jpg/500px-Bernd_Leno_07112026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 436,
+    "original": false
+   },
+   "original": {
+    "w": 4062,
+    "h": 3541,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Bernd_Leno_07112026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-11-07 13:43:44",
+   "object": "Bernd Leno 07112026 (1)",
+   "desc": "Bernd Leno prior to the match between Fulham and Newcastle United.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Newcastle United, 7 November 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno071120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4062 x 3541: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 28,
+   "file": "Bernd Leno 09052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_09052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Bernd_Leno_09052026_%281%29.jpg/500px-Bernd_Leno_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Bernd_Leno_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 14:37:57",
+   "object": "Bernd Leno 09052026 (1)",
+   "desc": "Bernd Leno leaving the pitch prior to the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v AFC Bournemouth, 9 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno090520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 29,
+   "file": "Bernd Leno 17102026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_17102026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Bernd_Leno_17102026_%282%29.jpg/500px-Bernd_Leno_17102026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 387,
+    "original": false
+   },
+   "original": {
+    "w": 4535,
+    "h": 3513,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bernd_Leno_17102026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 14:37:40",
+   "object": "Bernd Leno 17102026 (2)",
+   "desc": "Bernd Leno prior to the match between Fulham and Hull City.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Hull City, 17 October 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno171020262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4535 x 3513: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 30,
+   "file": "Bernd Leno 24052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_24052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Bernd_Leno_24052026_%281%29.jpg/500px-Bernd_Leno_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Bernd_Leno_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 14:32:41",
+   "object": "Bernd Leno 24052026 (1)",
+   "desc": "Bernd Leno arriving at Craven Cottage prior to a match between Fulham and Newcastle United.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Newcastle United, 24 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno240520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 31,
+   "file": "Bernd Leno 20042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno_20042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Bernd_Leno_20042025_%281%29.jpg/500px-Bernd_Leno_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 370,
+    "original": false
+   },
+   "original": {
+    "w": 1020,
+    "h": 755,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Bernd_Leno_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:27:36",
+   "object": "Bernd Leno 20042025 (1)",
+   "desc": "Bernd Leno arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Bernd Leno",
+    "Fulham v Chelsea, 20 April 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno200420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1020 x 755: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 32,
+   "file": "Bernd Leno.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Leno.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Bernd_Leno.jpg/500px-Bernd_Leno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 660,
+    "original": false
+   },
+   "original": {
+    "w": 576,
+    "h": 760,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Bernd_Leno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Vfb-exklusiv.de",
+   "date": null,
+   "object": "Bernd Leno",
+   "desc": "Bernd Leno zum Auftakttraining des VfB Profikaders. Aufgenommen von https://www.vfb-exklusiv.de",
+   "cats": [
+    "Bernd Leno"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Leno"
+    ]
+   ],
+   "photoKey": "berndleno",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Leno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "576 x 760: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 32,
+ "at": "2026-12-03T17:41:11.331Z"
+}
