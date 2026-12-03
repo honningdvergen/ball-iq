@@ -23,7 +23,7 @@
 // note on board() in draftModel.js for why it is not a full daily yet.
 import GameHeader, { GameLine } from "../components/GameHeader.jsx";
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { pitchName } from "../lib/draftNames.js";
+import { pitchName, shortName } from "../lib/draftNames.js";
 import { Info, RefreshCw } from "lucide-react";
 import { dayIndexForDate } from "../lib/date.js";
 import {
@@ -51,18 +51,6 @@ const TICK_MS = 85;                      // one match of the season
 const KEEP_DAYS = 7;                     // saved boards older than this are cleared
 const isCalm = () => {
   try { return window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch { return false; }
-};
-// The name for a place on the pitch: the surname. A Korean name is written
-// family name first ("Son Heung-min", "Park Ji-sung"), and its given name is
-// the hyphenated, lower-cased-after-the-hyphen part, so there the FIRST word
-// is the one to show (seen in the simulator, 12 Oct 2026: the pitch said
-// "Heung-min"). "Alexander-Arnold" has a capital after its hyphen and is a
-// surname like any other.
-const surname = (n) => {
-  const w = n.split(" ");
-  if (w.length < 2) return n;
-  if (w.length === 2 && /^[A-Z][a-z]+-[a-z]+$/.test(w[1])) return w[0];
-  return w.slice(1).join(" ");
 };
 // The games a player played, as one number. It was "29+1" (starts plus games
 // off the bench), football-stats shorthand that read as a sum to work out
@@ -416,8 +404,8 @@ function Pitch({ picks, chosen, done }) {
               const ghost = !!at[i]?.ghost;
               return (
                 <div key={i} role="listitem" className={`dr-slot${x ? " is-on" : ghost ? " is-ghost" : ""}`}>
-                  {x ? <><b>{done ? pitchName(x.p.id, surname(x.p.n)) : surname(x.p.n)}</b><i>{x.sq.season.slice(2)}</i></>
-                    : ghost ? <b>{surname(chosen.n)}</b>
+                  {x ? <><b>{done ? pitchName(x.p.id, shortName(x.p.id, x.p.n)) : shortName(x.p.id, x.p.n)}</b><i>{x.sq.season.slice(2)}</i></>
+                    : ghost ? <b>{shortName(chosen.id, chosen.n)}</b>
                       : <span>{t(`dr.ab.${pos}`)}</span>}
                 </div>
               );

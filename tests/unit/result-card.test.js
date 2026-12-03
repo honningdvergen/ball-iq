@@ -452,3 +452,23 @@ describe('Transfer Trail and Top 10 end on the card (23 Nov 2026)', () => {
     expect([pick({ perfect: true, score: 10 }), pick({ score: 0 }), pick({ out: true, score: 2 }), pick({ out: true, score: 7 }), pick({ score: 9 }), pick({ score: 5 }), pick({ score: 3 })]).toEqual(['All', 'Hard', 'Out', 'Past', 'Near', 'Half', 'Tough']);
   });
 });
+
+// Design review of batch 3 (3 Dec 2026): a club or league name never breaks inside a word.
+describe('a club or league name on its own line', () => {
+  const css = readFileSync(new URL('../../src/components/resultCard.css', import.meta.url), 'utf8');
+  it('with a badge, the name leaves the top line and wraps at spaces only', () => {
+    const html = renderToStaticMarkup(React.createElement(ResultCard, { title: 'Quiz', tag: 'Borussia Mönchengladbach', badge: React.createElement('span', { className: 'rc-badge' }, 'BMG'), score: 7, outOf: 10, verdict: 'Good' }));
+    expect(html).toContain('<div class="rc-eye"><span>Quiz</span>');
+    expect(html).toMatch(/<div class="rc-name"><span class="rc-badge">BMG<\/span><span>Borussia Mönchengladbach<\/span><\/div>/);
+    expect(css).toMatch(/\.rc-name span\{flex:1;min-width:0;overflow-wrap:normal;word-break:normal;\}/);
+  });
+  it('without a badge (Trail, Top 10) the tag stays on the top line', () => {
+    const html = renderToStaticMarkup(React.createElement(ResultCard, { title: 'Transfer Trail', tag: 'No. 118', score: 3, outOf: 3, verdict: 'Brilliant' }));
+    expect(html).toContain('Transfer Trail · No. 118');
+    expect(html).not.toContain('rc-name');
+  });
+  it('the mark labels are 12 at every width', () => {
+    expect(css).toMatch(/\.rc-k em\{font-style:normal;font-size:12px;/);
+    expect(css).not.toMatch(/\.rc-k em\{font-size:10\.5px;\}/);
+  });
+});

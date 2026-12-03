@@ -399,10 +399,11 @@ describe('where it lives', () => {
     expect(app).toMatch(/draft: "tt\.draft"/);
     expect(readFileSync(new URL('../../src/i18n/en.js', import.meta.url), 'utf8')).toContain("'tt.draft': 'Draft',");
   });
-  it('the pitch shows a surname, and for a Korean name that is the first word', () => {
-    const src = screen.slice(screen.indexOf('const surname = '), screen.indexOf('const games = '));
-    const surname = new Function(`${src}; return surname;`)();
-    expect(['Thierry Henry', 'Son Heung-min', 'Park Ji-sung', 'Ki Sung-yueng', 'Trent Alexander-Arnold', 'Ruud van Nistelrooy', 'Pelé', 'Emile Smith-Rowe'].map(surname))
+  // The rule moved to src/lib/draftNames.js (shortName) on 3 Dec 2026, with a table of team-sheet exceptions.
+  it('the pitch shows a surname, and for a Korean name that is the first word', async () => {
+    const { shortName } = await import('../../src/lib/draftNames.js');
+    expect(screen).not.toMatch(/const surname = /);
+    expect(['Thierry Henry', 'Son Heung-min', 'Park Ji-sung', 'Ki Sung-yueng', 'Trent Alexander-Arnold', 'Ruud van Nistelrooy', 'Pelé', 'Emile Smith-Rowe'].map((n) => shortName(0, n)))
       .toEqual(['Henry', 'Son', 'Park', 'Ki', 'Alexander-Arnold', 'van Nistelrooy', 'Pelé', 'Smith-Rowe']);
   });
   it('a finished game is not logged as one that was walked away from', () => {

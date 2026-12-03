@@ -74,7 +74,7 @@
 //                  never touching.
 //   `badge`        a small mark before the game's name on the top line: a club
 //                  or league quiz says whose it was with the club's own badge.
-import React from "react";
+import React, { useLayoutEffect, useRef } from "react";
 import { useT } from "../i18n/index.js";
 import { rich } from "../i18n/rich.jsx";
 import "../i18n/en.js";
@@ -118,6 +118,26 @@ export function hardStory(t, marks, levels) {
 
 export function ResultCard({ title, tag = null, score, scoreNode = null, outOf, verdict, sub = null, xp = null, marks = null, shares = null, levels = null, note: hostNote = null, picture = null, action = null, head = true, badge = null, xpLine = true }) {
   const t = useT();
+  // A CLUB OR LEAGUE NAME HAS A LINE OF ITS OWN (3 Dec 2026, design review of batch 3). Beside
+  // "balliq.app" at 320 with Larger Text, "Borussia Mönchengladbach" broke inside a word
+  // ("Mönchengladba / ch") and "Quiz ·" stood alone. With a badge (a club or a league), the name
+  // goes under the top line at the card's full width and wraps at spaces only; a single word that
+  // still does not fit steps the size down (13, 12, 11, 10.5; the Draft pitch's rule).
+  const ownLine = !!(tag && badge);
+  const nameRef = useRef(null);
+  useLayoutEffect(() => {
+    const el = nameRef.current;
+    if (!el) return undefined;
+    const fit = () => {
+      for (const size of ["13px", "12px", "11px", "10.5px"]) {
+        el.style.fontSize = size;
+        if (el.scrollWidth <= el.clientWidth + 0.5) break;
+      }
+    };
+    fit();
+    window.addEventListener("resize", fit);
+    return () => window.removeEventListener("resize", fit);
+  }, [tag, ownLine]);
   const withShares = Array.isArray(shares) && Array.isArray(marks) && shares.length === marks.length && shares.every((p) => Number.isFinite(p));
   const star = withShares ? starIndex(marks, shares) : -1;
   const story = withShares ? null : hardStory(t, marks, levels);
@@ -147,10 +167,11 @@ export function ResultCard({ title, tag = null, score, scoreNode = null, outOf, 
     <section className={head ? "rc" : "rc is-bare"} aria-label={score != null ? (outOf != null ? t("rc.aria", { title, score, total: outOf }) : `${title}: ${score}`) : title}>
       {head && (
         <div className="rc-eye">
-          <span>{badge}{tag ? `${title} · ${tag}` : title}</span>
+          <span>{ownLine ? title : <>{badge}{tag ? `${title} · ${tag}` : title}</>}</span>
           <span className="rc-site">balliq.app</span>
         </div>
       )}
+      {head && ownLine && <div className="rc-name">{badge}<span ref={nameRef}>{tag}</span></div>}
       <div className={`rc-hero${score == null ? " is-name" : ""}${xpOn && !subStays ? " is-foot" : ""}`}>
         {/* No score on a lost guess game: the answer is the headline then. */}
         {score != null && <div className="rc-num"><b>{scoreNode ?? score}</b>{outOf != null && <span>/{outOf}</span>}</div>}

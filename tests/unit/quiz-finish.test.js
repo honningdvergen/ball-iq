@@ -101,9 +101,11 @@ describe('the score is on the result card', () => {
     // neither: no line
     expect(await render({ classicBest: 9 })).not.toContain('rc-note');
   });
-  it('a club or league quiz says whose it was on the top line, with its own badge', async () => {
+  // Since 3 Dec 2026 the club's or league's name has a line of its own under the top line (design
+  // review of batch 3: at 320 with Larger Text "Mönchengladbach" broke inside a word beside balliq.app).
+  it('a club or league quiz says whose it was on its own line, with its own badge', async () => {
     const html = await render({ mode: 'speed', label: 'Liverpool', badge: { abbr: 'LIV', color: '#C8102E', fg: '#FFFFFF' } });
-    expect(html).toContain('<div class="rc-eye"><span><span class="rc-badge" aria-hidden="true" style="background:#C8102E;color:#FFFFFF;-webkit-text-fill-color:#FFFFFF">LIV</span>Quiz · Liverpool</span><span class="rc-site">balliq.app</span></div>');
+    expect(html).toContain('<div class="rc-eye"><span>Quiz</span><span class="rc-site">balliq.app</span></div><div class="rc-name"><span class="rc-badge" aria-hidden="true" style="background:#C8102E;color:#FFFFFF;-webkit-text-fill-color:#FFFFFF">LIV</span><span>Liverpool</span></div>');
     expect(html).toContain('aria-label="Quiz: 7 out of 10"');
     // Legends and Chaos keep their own names
     expect(await render({ mode: 'legends' })).toContain('<div class="rc-eye"><span>Legends</span>');
@@ -269,9 +271,9 @@ describe('the card\'s three new switches are off unless a host asks', () => {
     expect(html).toContain('aria-label="Survival: 12"');
     expect(html).toContain('<div class="rc-num"><b>12</b></div>');
   });
-  it('a badge sits before the name on the top line; without one the line is as it was', () => {
+  it('a badge sits before the name on its own line; without one the top line is as it was', () => {
     expect(renderToStaticMarkup(el(ResultCard, base))).toContain('<div class="rc-eye"><span>Quiz</span><span class="rc-site">balliq.app</span></div>');
-    expect(renderToStaticMarkup(el(ResultCard, { ...base, tag: 'Arsenal', badge: el('i', { id: 'b' }) }))).toContain('<div class="rc-eye"><span><i id="b"></i>Quiz · Arsenal</span>');
+    expect(renderToStaticMarkup(el(ResultCard, { ...base, tag: 'Arsenal', badge: el('i', { id: 'b' }) }))).toContain('<div class="rc-name"><i id="b"></i><span>Arsenal</span></div>');
   });
   it('seven marks or fewer keep their fixed size', () => {
     expect(renderToStaticMarkup(el(ResultCard, { ...base, marks: Array(7).fill(true) }))).not.toContain('is-many');
