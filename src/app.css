@@ -1871,7 +1871,10 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
 .dr-typed-correct .dr-typed-mark{color:var(--accent);}
 .dr-typed-user-wrong .dr-typed-mark{color:#FF5A5A;}
 .xp-streak-pill{background:rgba(251,191,36,0.12);border:1px solid rgba(251,191,36,0.25);color:var(--gold);font-size:11px;font-weight:700;padding:2px 8px;border-radius:20px;font-family:var(--font);}
-.streak-toast{position:fixed;bottom:72px;left:50%;transform:translateX(-50%);background:var(--gold);color:#1a0a00;padding:10px 18px;border-radius:20px;font-size:13px;font-weight:700;z-index:998;display:flex;align-items:center;gap:7px;box-shadow:0 4px 20px rgba(251,191,36,0.4);animation:xpPop 0.3s cubic-bezier(0.22,1,0.36,1);white-space:nowrap;}
+/* The gold streak toast stands on the one toast anchor (design ruling 3 Dec 2026; was bottom:72):
+   24 above the safe area, 10 above the tab bar with .over-tabs, on top of the offline pill while it
+   is up. lib/toastQueue.js keeps it and the plain toast from ever showing together. */
+.streak-toast{position:fixed;bottom:calc(24px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--gold);color:#1a0a00;padding:10px 18px;border-radius:20px;font-size:13px;font-weight:700;z-index:998;display:flex;align-items:center;gap:7px;box-shadow:0 4px 20px rgba(251,191,36,0.4);animation:xpPop 0.3s cubic-bezier(0.22,1,0.36,1);white-space:nowrap;}
 /* ── OFFLINE BANNER ── informational, sits above tab-bar, never blocks UI */
 /* While the offline pill shows, every page ends with room for it, so the last row can always be
    scrolled clear of it (batch 8, 3 Dec 2026: "Share my card" on Profile at 320). The pill keeps the
@@ -2413,14 +2416,16 @@ body.biq-web .state-area.is-screen{position:relative;top:auto;right:auto;bottom:
 .notice-pill.is-online > svg{color:var(--grn-soft);}
 .notice-pill.is-fail > svg{color:#FF8A8A;}
 /* Over the tab bar: its bottom (the base .tab-bar rule) + its 60 height + 10. Moves with .tab-bar. */
-.notice-pill.over-tabs,.toast.over-tabs{bottom:calc(max(calc(env(safe-area-inset-bottom, 0px) - 12px), 16px) + 70px);}
-html.is-android .notice-pill.over-tabs,html.is-android .toast.over-tabs{bottom:126px;}
+.notice-pill.over-tabs,.toast.over-tabs,.streak-toast.over-tabs{bottom:calc(max(calc(env(safe-area-inset-bottom, 0px) - 12px), 16px) + 70px);}
+html.is-android .notice-pill.over-tabs,html.is-android .toast.over-tabs,html.is-android .streak-toast.over-tabs{bottom:126px;}
 @media (min-width: 1024px){
-  .notice-pill.over-tabs,.toast.over-tabs{bottom:calc(max(calc(env(safe-area-inset-bottom, 0px) - 12px), 16px) + 66px);}
-  html.is-android .notice-pill.over-tabs,html.is-android .toast.over-tabs{bottom:122px;}
+  .notice-pill.over-tabs,.toast.over-tabs,.streak-toast.over-tabs{bottom:calc(max(calc(env(safe-area-inset-bottom, 0px) - 12px), 16px) + 66px);}
+  html.is-android .notice-pill.over-tabs,html.is-android .toast.over-tabs,html.is-android .streak-toast.over-tabs{bottom:122px;}
 }
 /* With the offline pill up, a failed load's pill (and any toast) stands on top of it rather than over it. */
-html.biq-offline .toast,html.biq-offline body.biq-web .toast,html.biq-offline .notice-pill.is-fail{transform:translateX(-50%) translateY(calc(-1 * (var(--biq-notice-h, 44px) + 10px)));}
+html.biq-offline .toast,html.biq-offline body.biq-web .toast,html.biq-offline .streak-toast,html.biq-offline .notice-pill.is-fail{transform:translateX(-50%) translateY(calc(-1 * (var(--biq-notice-h, 44px) + 10px)));}
+/* The streak toast's pop animates transform, which would draw it below the pill and then jump up: it fades in there. */
+html.biq-offline .streak-toast{animation:fadeIn 0.18s ease;}
 /* ...and the page gets the pill's room at its foot, so the last row can scroll clear of it. */
 html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-notice-h, 44px) + 10px);}
 /* THE BRAND LINE at the top of Help and FAQ, Known issues and Privacy (round 4, 2 Dec 2026): the app's

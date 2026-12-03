@@ -31,6 +31,7 @@ import { FOOTLE_SHORT } from './lib/modeCopy.js';
 import { noBreakScores } from './lib/noBreakScore.js';
 import { APP_NAME, LEVELS, getLevelInfo, computeBadges, getXPForResult } from './lib/scoring.js';
 import { newHotStreakRun, hotStreakAnswer, hotStreakFinish } from './lib/hotStreakRun.js';
+import { createToastQueue } from './lib/toastQueue.js';
 import { HELD_KEY, holdToast, dropHeld, holdFinishCelebrations, nextHeld, heldToastFor, celebratedPatch } from './lib/heldToasts.js';
 import { levelName } from './i18n/names.js';
 import { dateToYMD, keyForDate, dayIndexForDate, msToNextLocalMidnight, formatCountdown } from './lib/date.js';
@@ -3912,7 +3913,6 @@ function AppInner() {
       return () => clearTimeout(t);
     }
   }, [loginStreak]);
-  const streakToastTimerRef = useRef(null);
   // Audit Phase 5 (H1): cluster-track the 9 unguarded celebration setTimeouts
   // in handleComplete (perfect score, personal bests, streak milestones,
   // comeback, category mastery, IQ best, survival best, rate prompt). Each
@@ -3968,7 +3968,6 @@ function AppInner() {
   // tabbing away mid-toast doesn't leave dangling setState callbacks.
   useEffect(() => () => {
     if (levelUpTimerRef.current) clearTimeout(levelUpTimerRef.current);
-    if (streakToastTimerRef.current) clearTimeout(streakToastTimerRef.current);
     celebrationTimeoutsRef.current.forEach(clearTimeout);
     celebrationTimeoutsRef.current = [];
   }, []);
@@ -3978,17 +3977,26 @@ function AppInner() {
   // const declared below them is a TDZ read the moment one of them runs
   // during render (review 2026-09-06, E15; ESLint no-use-before-define now
   // fails the build on that shape).
-  const toastTimerRef = useRef(null);
   // kind "fail": a failed load, drawn as the notice pill (design batch 5p).
   const [toastKind, setToastKind] = useState(null);
+  // ONE SPOT, ONE TOAST AT A TIME (design ruling, 3 Dec 2026): this toast and
+  // the gold streak toast share one anchor and never show together; the queue
+  // (lib/toastQueue.js) lets the one showing finish, and cuts a plain toast
+  // short to ~1.2 s when the streak toast arrives. Created once, on first render.
+  const toastQueueRef = useRef(null);
+  if (!toastQueueRef.current) {
+    toastQueueRef.current = createToastQueue({
+      show: (kind, payload) => {
+        if (kind === "streak") { setStreakToast(payload); return; }
+        setToast(payload.msg);
+        setToastKind(payload.kind);
+      },
+      hide: (kind) => { if (kind === "streak") setStreakToast(null); else setToast(null); },
+    });
+  }
+  useEffect(() => () => toastQueueRef.current?.dispose(), []);
   const showToast = useCallback((msg, duration = 2800, kind = null) => {
-    setToast(msg);
-    setToastKind(kind);
-    if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
-    toastTimerRef.current = setTimeout(() => {
-      setToast(null);
-      toastTimerRef.current = null;
-    }, duration);
+    toastQueueRef.current.push("plain", { msg, kind }, duration);
   }, []);
 
   // Phase G (audit finding 2.1): server-authoritative login streak.
@@ -4201,9 +4209,7 @@ function AppInner() {
       // does (the credit after a sign-in), and never beside a milestone's.
       const milestone = [3, 7, 30, 100].includes(result.streak);
       if (!onPanel && !milestone) {
-        if (streakToastTimerRef.current) clearTimeout(streakToastTimerRef.current);
-        setStreakToast(result.streak);
-        streakToastTimerRef.current = setTimeout(() => setStreakToast(null), TIMINGS.STREAK_TOAST);
+        toastQueueRef.current.push("streak", result.streak, TIMINGS.STREAK_TOAST);
       }
       haptic("heavy");
       playSound("streak");
@@ -8113,7 +8119,7 @@ function AppInner() {
             <button onClick={() => setLevelUpOverlay(null)} style={{marginTop:40,padding:"12px 32px",background:"var(--accent)",color:"var(--grn-ink)",border:"none",borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)",fontSize:15,fontWeight:700,fontFamily:"inherit",cursor:"pointer"}}>{t("lu.go")}</button>
           </div>
         )}
-        {streakToast && <div className="streak-toast" role="status" aria-live="polite"><Flame size={15} strokeWidth={2.6} aria-hidden="true" /><span>{rich(t("ts.dayStreak"), { s: <strong>{t("ts.dayStreakB", { n: streakToast })}</strong> })}</span></div>}
+        {streakToast && <div className={`streak-toast${tabBarShown ? " over-tabs" : ""}`} role="status" aria-live="polite"><Flame size={15} strokeWidth={2.6} aria-hidden="true" /><span>{rich(t("ts.dayStreak"), { s: <strong>{t("ts.dayStreakB", { n: streakToast })}</strong> })}</span></div>}
 
         {/* ── PLAY WITH FRIENDS SHEET ── */}
         {showFriendsPicker && (
