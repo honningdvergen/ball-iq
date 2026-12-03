@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T12:16:48.485Z",
+ "generated": "2026-12-03T12:27:36.286Z",
  "data": {
   "ref": "origin/main",
   "commit": "069a35ffd74e750503fa313c7711853cbeb0655e"
@@ -230,10 +230,10 @@
   }
  ],
  "requests": {
-  "lines": 8675,
-  "ok": 8611,
+  "lines": 8967,
+  "ok": 8902,
   "s429": 1,
-  "s503": 0,
+  "s503": 1,
   "noAnswer": 0
  },
  "removedBeforeMeasuring": {
