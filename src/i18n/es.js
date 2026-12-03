@@ -2169,9 +2169,10 @@ export default {
   'us.title': 'Elige tu nombre de usuario',
   'us.body': 'Así te verán en las clasificaciones y tus colegas. Puedes cambiarlo más tarde en tu perfil.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'us.ph': 'Tu nombre de usuario',
-  'eb.title': 'Algo ha fallado',
-  'eb.body': 'Hasta los mejores equipos tienen un mal día. Toca abajo para reiniciar.',
-  'eb.restart': 'Reiniciar la app',
+  // 3 Dec 2026 (design batch 5p). Not yet read by a native reviewer.
+  'eb.title': 'Algo ha ido mal',
+  'eb.body': 'Hasta los mejores equipos tienen un mal día. Reinicia y vuelves al momento.',
+  'eb.restart': 'Reiniciar',
   'rem.d0': 'El Footle y el Daily 7 de hoy siguen abiertos: no pierdas la racha 🔥',
   'rem.d1': 'Dos minutos, siete preguntas: el Daily 7 de hoy te espera ⚽',
   'rem.d2': 'El Footle de hoy sigue sin resolver. Un buen intento puede bastar 🧠',

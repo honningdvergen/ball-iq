@@ -820,8 +820,9 @@ export const STEP7_EN = {
   'us.body': 'This is how you\'ll show up on leaderboards and to mates. You can change it later in your profile.',
   'us.ph': 'Your username',
   'eb.title': 'Something went wrong',
-  'eb.body': 'Even the best teams have bad days. Tap below to restart.',
-  'eb.restart': 'Restart App',
+  // 3 Dec 2026 (design batch 5p): the words Alex approved for the whole-app crash.
+  'eb.body': 'Even the best teams have bad days. Restart and you’re straight back in.',
+  'eb.restart': 'Restart',
   'rem.d0': 'Today\'s Footle & Daily 7 are still open — keep your streak going 🔥',
   'rem.d1': 'Two minutes, seven questions — today\'s Daily 7 is waiting ⚽',
   'rem.d2': 'Today\'s Footle is still unsolved. One good guess could do it 🧠',

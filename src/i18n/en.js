@@ -2219,8 +2219,8 @@ export default registerEnglish({
   // The root crash screen (components/ErrorBoundary.jsx CRASH_COPY, which
   // carries these inline: it cannot import the i18n runtime).
   'eb.title': 'Something went wrong',
-  'eb.body': 'Even the best teams have bad days. Tap below to restart.',
-  'eb.restart': 'Restart App',
+  'eb.body': 'Even the best teams have bad days. Restart and you’re straight back in.',
+  'eb.restart': 'Restart',
   // The scheduled daily reminders (lib/notifications.js): rem.d<weekday>, the
   // win-back tail rem.w<day offset>, and the streak-at-risk one.
   'rem.d0': 'Today\'s Footle & Daily 7 are still open — keep your streak going 🔥',
