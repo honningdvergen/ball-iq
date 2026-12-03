@@ -1977,8 +1977,9 @@ export default {
   'ap.pwRepeat': 'Repite la contraseña nueva',
   'ap.saving': 'Guardando…',
   'ap.pwSave': 'Guardar la contraseña nueva',
-  'ap.backOnline': '✓ Conexión recuperada',
-  'ap.offline': 'Estás sin conexión. Tu progreso se sincronizará cuando vuelvas.',
+  // 3 Dec 2026 (design batch 5p). Not yet read by a native reviewer.
+  'ap.backOnline': 'Conexión recuperada',
+  'ap.offline': 'Sin conexión. Tu progreso se sincronizará luego.',
   'ap.gameFinished': 'Esa partida ya ha terminado',
   'ap.joinFail': 'No has podido entrar en la sala',
   'ap.loadingApp': 'Cargando {app}',
@@ -2057,10 +2058,12 @@ export default {
   'ts.d7Done': 'Ya lo has jugado hoy: {n}/7. Vuelve mañana',
   'ts.notEnough': 'No hay preguntas suficientes para este modo',
   'ts.noneFound': 'No hay preguntas: prueba con otra categoría u otra dificultad',
-  'ts.modeFail': 'Las preguntas no se han cargado. Revisa tu conexión.',
+  // 3 Dec 2026 (design batch 5p). Not yet read by a native reviewer.
+  'ts.modeFail': 'Las preguntas no han cargado. Revisa tu conexión.',
   'ts.packDone': 'Te sabes el paquete de {name} de memoria: alguna de estas se repetirá',
   'ts.noClubQs': 'Aún no hay preguntas de este club',
-  'ts.clubLoadFail': 'Las preguntas no se han cargado. Revisa tu conexión.',
+  // 3 Dec 2026 (design batch 5p). Not yet read by a native reviewer.
+  'ts.clubLoadFail': 'Las preguntas no han cargado. Revisa tu conexión.',
   'ts.clubFail': 'No se ha podido empezar el quiz del club',
   'ts.noCompQs': 'Aún no hay preguntas de esta competición',
   'ts.leagueFail': 'No se ha podido empezar el quiz de la liga',

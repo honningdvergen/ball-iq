@@ -1869,13 +1869,9 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
 .xp-streak-pill{background:rgba(251,191,36,0.12);border:1px solid rgba(251,191,36,0.25);color:var(--gold);font-size:11px;font-weight:700;padding:2px 8px;border-radius:20px;font-family:var(--font);}
 .streak-toast{position:fixed;bottom:72px;left:50%;transform:translateX(-50%);background:var(--gold);color:#1a0a00;padding:10px 18px;border-radius:20px;font-size:13px;font-weight:700;z-index:998;display:flex;align-items:center;gap:7px;box-shadow:0 4px 20px rgba(251,191,36,0.4);animation:xpPop 0.3s cubic-bezier(0.22,1,0.36,1);white-space:nowrap;}
 /* ── OFFLINE BANNER ── informational, sits above tab-bar, never blocks UI */
-.offline-banner{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(58px + max(env(safe-area-inset-bottom,34px),34px));width:100%;max-width:420px;padding:10px 16px;background:#F97316;color:#1A0F05;font-size:13px;font-weight:600;text-align:center;z-index:150;box-shadow:0 -4px 16px rgba(0,0,0,0.2);animation:fadeIn 0.18s ease;}
-.offline-banner.reconnected{background:var(--accent);color:#0a1a00;}
-/* The banner covered a row (batch 8, 3 Dec 2026: "Share my card" on Profile at 320). In a browser
-   tab there is no tab bar for it to sit on, yet it floated 92 above the screen's foot over the middle
-   of the page. There it now sits on the foot, as a bar. And while it shows, every page ends with
-   room for it, so the last row can always be scrolled clear of it. Nothing above moves. */
-body.biq-web .offline-banner{bottom:0;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px));}
+/* While the offline pill shows, every page ends with room for it, so the last row can always be
+   scrolled clear of it (batch 8, 3 Dec 2026: "Share my card" on Profile at 320). The pill keeps the
+   offline-banner class for the e2e audit, which is what this matches. */
 body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
 .xp-earned-badge{text-align:center;font-size:13px;font-weight:700;color:var(--accent);background:var(--accent-dim);border:1px solid var(--accent-b);border-radius:8px;padding:8px 14px;margin-bottom:8px;}
 
@@ -2420,9 +2416,9 @@ html.is-android .notice-pill.over-tabs{bottom:126px;}
   html.is-android .notice-pill.over-tabs{bottom:122px;}
 }
 /* With the offline pill up, a failed load's pill stands on top of it rather than over it. */
-html.biq-offline .notice-pill.is-fail{transform:translateX(-50%) translateY(-54px);}
+html.biq-offline .notice-pill.is-fail{transform:translateX(-50%) translateY(calc(-1 * (var(--biq-notice-h, 44px) + 10px)));}
 /* ...and the page gets the pill's room at its foot, so the last row can scroll clear of it. */
-html.biq-offline main.app::after{content:"";display:block;height:54px;}
+html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-notice-h, 44px) + 10px);}
 /* THE BRAND LINE at the top of Help and FAQ, Known issues and Privacy (round 4, 2 Dec 2026): the app's
    own mark (icon-192.png, as Settings' About card and the sign-in screen use it), not a ⚽ emoji, beside
    the name in the accent green. The words and their size are as before. */
@@ -3975,7 +3971,6 @@ html.biq-cb .fh-tile-yellow{background:#85C0F9;color:#04203A;-webkit-text-fill-c
   /* Wider, but nowhere near full-bleed: past roughly 620px a single column of
      cards stops reading as a column and starts reading as a stretched phone. */
   .app { max-width: 620px !important; }
-  .offline-banner { max-width: 620px !important; }
 
   /* The navigation has to belong to the content. Capped and centred rather
      than spanning the device, so four tabs are not stranded at the far edges

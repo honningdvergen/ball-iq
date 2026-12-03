@@ -2009,8 +2009,8 @@ export default registerEnglish({
   'ap.pwRepeat': 'Repeat new password',
   'ap.saving': 'Saving…',
   'ap.pwSave': 'Save new password',
-  'ap.backOnline': '✓ Back online',
-  'ap.offline': 'You\'re offline. Your progress will sync when you\'re back.',
+  'ap.backOnline': 'Back online',
+  'ap.offline': 'You’re offline. Progress will sync later.',
   'ap.gameFinished': 'That game has finished',
   'ap.joinFail': 'Couldn\'t join room',
   'ap.loadingApp': 'Loading {app}',
@@ -2094,7 +2094,7 @@ export default registerEnglish({
   'ts.d7Done': 'Already done today: {n}/7. Come back tomorrow',
   'ts.notEnough': 'Not enough questions available for this mode',
   'ts.noneFound': 'No questions found. Try a different category or difficulty',
-  'ts.modeFail': 'The questions did not load. Check your connection.',
+  'ts.modeFail': 'The questions didn’t load. Check your connection.',
   'ts.packDone': 'You know the {name} pack inside out. A few of these will come round again',
   'ts.noClubQs': 'No questions yet for this club',
   'ts.clubFail': 'Couldn\'t start club quiz',
@@ -2559,7 +2559,7 @@ export default registerEnglish({
   // Stadiums: a miss, said to a screen reader (round 3, 2 Dec 2026).
   'sg.missSr': 'Not one of these grounds. Try again.',
   // Round 3 fixes (2 Dec 2026).
-  'ts.clubLoadFail': 'The questions did not load. Check your connection.',
+  'ts.clubLoadFail': 'The questions didn’t load. Check your connection.',
   // Stitch-up: a whole link whose player has left the list (round 3, 2 Dec 2026).
   'su.gone': 'This player is no longer in the game',
   'su.goneSub': 'The footballer in this stitch-up has left Ball IQ\'s list, so it can\'t be played. Ask your mate for another, or make one of your own.',

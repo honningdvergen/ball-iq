@@ -21,7 +21,7 @@ import { appDayEvent, playDays } from './lib/cohort.js';
 // on the same Daily 7. See tests/unit/quiz.test.js.
 import { seededShuffle, pickAvoidingConflicts, TOPICAL_PACK, RETIRED_TAGS, optionOrder } from './lib/quiz.js';
 import { MYSTERY_ENABLED, loadMysteryResult } from './lib/mysteryPlayer.js';
-import { CircleAlert, Timer, Flame, Zap, ScrollText, Brain, Sparkles, Trophy, Share, Home, CalendarDays, User, Globe, Users, KeyRound, Gamepad2, Settings, Bell, Lightbulb, Star, Mail, ArrowUpRight, Check, X, ClipboardList, Route, ListOrdered, UserRoundSearch, CircleX, CircleHelp, Pencil, Moon, BrickWall, Flag, Handshake, Smartphone } from 'lucide-react';
+import { CircleAlert, WifiOff, Timer, Flame, Zap, ScrollText, Brain, Sparkles, Trophy, Share, Home, CalendarDays, User, Globe, Users, KeyRound, Gamepad2, Settings, Bell, Lightbulb, Star, Mail, ArrowUpRight, Check, X, ClipboardList, Route, ListOrdered, UserRoundSearch, CircleX, CircleHelp, Pencil, Moon, BrickWall, Flag, Handshake, Smartphone } from 'lucide-react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 import { mpCreateRoom, mpJoinRoom, mpLeaveRoom, mpLookupRoom, useMpRetryStatus } from './multiplayerRpc.js';
 import { useModalA11y, closeTopModal, anyModalOpen } from './useModalA11y.js';
@@ -2942,7 +2942,14 @@ function ReportReasonSheet({ onPick, onSkip, onCancel }) {
 // features (Daily 7, Wordle, etc.) keep working; sync resumes naturally when
 // connection returns. Phase E (audit finding 2.3): banner only — no retry queue,
 // no feature gating, no blocking UI.
-const OfflineBanner = React.memo(function OfflineBannerImpl() {
+// THE NOTICE PILL (design batch 5p, 3 Dec 2026; Alex: "yes, build them"): no
+// longer an orange bar and a lime one, but one dark pill with a drawn icon
+// (WifiOff in #FFB37A offline, Check in --grn-soft back online), 10 above the
+// tab bar when it shows (tabBar) and 24 above the safe area when not. It keeps
+// the offline-banner class, which tests/e2e/viewport-audit.spec.js hides. While
+// it is up, html.biq-offline gives the page its height + 10 at the foot
+// (--biq-notice-h, measured), so the last row scrolls clear of it.
+const OfflineBanner = React.memo(function OfflineBannerImpl({ tabBar = false }) {
   useT();
   const [online, setOnline] = useState(() => {
     try { return navigator.onLine !== false; } catch { return true; }
@@ -3016,10 +3023,28 @@ const OfflineBanner = React.memo(function OfflineBannerImpl() {
     return () => clearInterval(id);
   }, [online, verifyOnline]);
 
+  useEffect(() => {
+    const root = document.documentElement;
+    root.classList.toggle("biq-offline", !online);
+    return () => root.classList.remove("biq-offline");
+  }, [online]);
+  const pillRef = useRef(null);
+  useEffect(() => {
+    const el = pillRef.current;
+    if (online || !el) return undefined;
+    const root = document.documentElement;
+    const fit = () => { try { root.style.setProperty("--biq-notice-h", `${el.offsetHeight}px`); } catch {} };
+    fit();
+    let ro = null;
+    try { ro = new ResizeObserver(fit); ro.observe(el); } catch {}
+    return () => { try { ro?.disconnect(); } catch {} root.style.removeProperty("--biq-notice-h"); };
+  }, [online]);
+
   if (online && !showBackOnline) return null;
   return (
-    <div className={`offline-banner${online ? " reconnected" : ""}`} role="status" aria-live="polite">
-      {online ? tl("ap.backOnline") : tl("ap.offline")}
+    <div ref={pillRef} className={`notice-pill offline-banner ${online ? "is-online reconnected" : "is-offline"}${tabBar ? " over-tabs" : ""}`} role="status" aria-live="polite">
+      {online ? <Check size={18} strokeWidth={2.6} aria-hidden="true" /> : <WifiOff size={18} strokeWidth={2.2} aria-hidden="true" />}
+      <span>{online ? tl("ap.backOnline") : tl("ap.offline")}</span>
     </div>
   );
 });
@@ -3937,8 +3962,11 @@ function AppInner() {
   // during render (review 2026-09-06, E15; ESLint no-use-before-define now
   // fails the build on that shape).
   const toastTimerRef = useRef(null);
-  const showToast = useCallback((msg, duration = 2800) => {
+  // kind "fail": a failed load, drawn as the notice pill (design batch 5p).
+  const [toastKind, setToastKind] = useState(null);
+  const showToast = useCallback((msg, duration = 2800, kind = null) => {
     setToast(msg);
+    setToastKind(kind);
     if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
     toastTimerRef.current = setTimeout(() => {
       setToast(null);
@@ -5208,7 +5236,7 @@ function AppInner() {
       setScreen("quiz");
     } catch (err) {
       console.error("[startMode]", err?.message || "Unknown error");
-      showToast(tl("ts.modeFail"));
+      showToast(tl("ts.modeFail"), undefined, "fail");
       // Sprint #77 SS6: forward to Sentry. This is the entry point for
       // every game mode — chunk-fetch failures on the lazy questions
       // bundle, malformed QB rows, getDailyQs throws, etc., all funnel
@@ -5319,7 +5347,7 @@ function AppInner() {
       // once is not fetched again by this page: a second tap fails with no
       // request, even after the file is back (checked 2 Dec 2026 with the
       // server answering 404). The retry belongs in the loader, not here.
-      if (!qs.length) { showToast(tl(loadFailed ? "ts.clubLoadFail" : "ts.noClubQs"), loadFailed ? 4200 : undefined); return; }
+      if (!qs.length) { showToast(tl(loadFailed ? "ts.clubLoadFail" : "ts.noClubQs"), loadFailed ? 4200 : undefined, loadFailed ? "fail" : null); return; }
       setActiveLeague(null);
       setActiveClub(clubKey);
       setMode("classic");
@@ -7237,6 +7265,8 @@ function AppInner() {
   const isWebBrowser = (() => {
     try { return !IS_NATIVE && !(window.matchMedia?.('(display-mode: standalone)')?.matches || window.navigator.standalone === true); } catch { return false; }
   })();
+  // The tab bar's own condition, shared with the notice pills that sit above it.
+  const tabBarShown = !isWebBrowser && !inGame && screen === "home";
   const hubJoinRoom = useCallback(async (rawCode) => {
     // Device test 2026-08-30: signed out, a TYPED code hit the auth wall and
     // was silently discarded — while the same room admits link-tapping guests.
@@ -7770,7 +7800,9 @@ function AppInner() {
         )}
 
         {/* Global toasts */}
-        {toast && <div className="toast" role="status" aria-live="polite">{toast}</div>}
+        {toast && (toastKind === "fail"
+          ? <div className={`notice-pill is-fail${tabBarShown ? " over-tabs" : ""}`} role="status" aria-live="polite"><CircleAlert size={18} strokeWidth={2.2} aria-hidden="true" /><span>{toast}</span></div>
+          : <div className="toast" role="status" aria-live="polite">{toast}</div>)}
 
         {/* The first-session tip card left the home on 2026-09-06 (critique: the
             first block on the screen had no action but a ✕, and it said "start
@@ -8787,7 +8819,7 @@ function AppInner() {
         )}
 
         {/* ── TAB BAR ── */}
-        {!isWebBrowser && !inGame && screen === "home" && (
+        {tabBarShown && (
           <nav className="tab-bar" ref={tabBarRef}>
             {/* ONE capsule shared by all four tabs, so it can travel. It used to
                 be .tab-item.active::after — a pseudo-element on whichever tab
@@ -8837,7 +8869,7 @@ function AppInner() {
         )}
         </>}
       </main>
-      <OfflineBanner />
+      <OfflineBanner tabBar={tabBarShown} />
       <OverlayBoundary name="reset-password"><ResetPasswordOverlay /></OverlayBoundary>
       <OverlayBoundary name="notification-centre" resetKey={notifOpen} onError={() => setNotifOpen(false)}>
       <NotificationCenter

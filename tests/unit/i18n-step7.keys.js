@@ -5,7 +5,7 @@
 // printed for that count; ord.n is never printed in English (ordinalText).
 export const STEP7_EN = {
   // Round 3 fixes (2 Dec 2026): new words, not a replaced literal.
-  'ts.clubLoadFail': 'The questions did not load. Check your connection.',
+  'ts.clubLoadFail': 'The questions didn’t load. Check your connection.',
   'share.footleStreak_one': '🔥 {n}-day Footle streak',
   'share.footleStreak_other': '🔥 {n}-day Footle streak',
   'ord.n': '{n}',
@@ -627,8 +627,8 @@ export const STEP7_EN = {
   'ap.pwRepeat': 'Repeat new password',
   'ap.saving': 'Saving…',
   'ap.pwSave': 'Save new password',
-  'ap.backOnline': '✓ Back online',
-  'ap.offline': 'You\'re offline. Your progress will sync when you\'re back.',
+  'ap.backOnline': 'Back online',
+  'ap.offline': 'You’re offline. Progress will sync later.',
   'ap.gameFinished': 'That game has finished',
   'ap.joinFail': 'Couldn\'t join room',
   'ap.loadingApp': 'Loading {app}',
@@ -707,7 +707,7 @@ export const STEP7_EN = {
   'ts.d7Done': 'Already done today: {n}/7. Come back tomorrow',
   'ts.notEnough': 'Not enough questions available for this mode',
   'ts.noneFound': 'No questions found. Try a different category or difficulty',
-  'ts.modeFail': 'The questions did not load. Check your connection.',
+  'ts.modeFail': 'The questions didn’t load. Check your connection.',
   'ts.packDone': 'You know the {name} pack inside out. A few of these will come round again',
   'ts.noClubQs': 'No questions yet for this club',
   'ts.clubFail': 'Couldn\'t start club quiz',
