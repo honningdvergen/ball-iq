@@ -412,6 +412,11 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // Played for m7-done, Before your first puzzle for m7-pre, Pending for m7-miss with m7-today,
 // else Missed. Five strips, 35 days. Nothing shows. The old golden rewritten by it equals the
 // new render byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (round 6: a missed day in the 7-day strip carries a cross, not the
+// faint red alone). The rule, exact: every <div class="m7-cell m7-miss"></div> (a cell without
+// m7-today) holds lucide's x svg at 14, stroke 3, class "lucide lucide-x m7-x", aria-hidden, as
+// the test renders it. Five strips, 20 cells. Today unplayed (m7-miss m7-today) stays empty. The
+// old golden rewritten by it equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
