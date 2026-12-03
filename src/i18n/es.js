@@ -707,11 +707,11 @@ export default {
   'st.reviewSub': 'Revisión interna del banco de preguntas',
   'st.about': 'Acerca de',
   'st.tagline': 'El quiz de fútbol para los que saben',
-  'st.rateGp': 'Valora Ball IQ en Google Play',
-  'st.rateAs': 'Valora Ball IQ en la App Store',
+  'st.rateGp': 'Valorar Ball IQ en Google Play', // Not yet read by a native reviewer (round 10: the spoken name starts with the printed Valorar, WCAG 2.5.3, 3 Dec 2026)
+  'st.rateAs': 'Valorar Ball IQ en la App Store', // Not yet read by a native reviewer (round 10: the spoken name starts with the printed Valorar, WCAG 2.5.3, 3 Dec 2026)
   'st.rate': 'Valorar',
   'st.shareAria': 'Compartir Ball IQ',
-  'st.feedbackAria': 'Enviar comentarios',
+  'st.feedbackAria': 'Enviar tu opinión', // Not yet read by a native reviewer (round 10: the spoken name holds the printed Opinión, WCAG 2.5.3, 3 Dec 2026)
   'st.feedback': 'Opinión',
   'st.built': 'Hecho por una sola persona en Noruega',
   'st.data': 'Datos',
