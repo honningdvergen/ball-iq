@@ -1,0 +1,106 @@
+{
+ "id": "Q21286402",
+ "name": "Takehiro Tomiyasu",
+ "era": "playing now",
+ "rank": 922,
+ "category": "Takehiro Tomiyasu",
+ "categoriesOnRecord": [
+  "Takehiro Tomiyasu"
+ ],
+ "p18": [
+  "Takehiro Tomiyasu, 2019 AFC Asian Cup 1.jpg",
+  "Takehiro Tomiyasu 2026.JPG"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 2,
+  "art, by its text or categories": 1,
+  "his whole name is not in its name or description": 16
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Takehiro Tomiyasu"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "someoneElse": [
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 28.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 29.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Vietnam vs. Japan AFC Asian Cup 2019 3.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Vietnam vs. Japan AFC Asian Cup 2019 5.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Takehiro Tomiyasu 2026.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Takehiro_Tomiyasu_2026.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Takehiro_Tomiyasu_2026.JPG/500px-Takehiro_Tomiyasu_2026.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 503,
+    "original": false
+   },
+   "original": {
+    "w": 3033,
+    "h": 3052,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Takehiro_Tomiyasu_2026.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Hans Reefman",
+   "date": "11-04-2026",
+   "object": "Takehiro Tomiyasu 2026",
+   "desc": "Takehiro Tomiyasu bij Ajax (2026)",
+   "cats": [
+    "Heracles Almelo v Ajax, 11 April 2026",
+    "Takehiro Tomiyasu"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Takehiro Tomiyasu"
+    ]
+   ],
+   "photoKey": "takehirotomiyasu2026",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3033 x 3052: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:42:59.304Z"
+}

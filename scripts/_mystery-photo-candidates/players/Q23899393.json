@@ -1,0 +1,107 @@
+{
+ "id": "Q23899393",
+ "name": "Manuel Locatelli",
+ "era": "playing now",
+ "rank": 925,
+ "category": "Manuel Locatelli",
+ "categoriesOnRecord": [
+  "Manuel Locatelli"
+ ],
+ "p18": [
+  "MANUEL LOCATELLI - ZENIT vs JUVENTUS.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Manuel Locatelli"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 08.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 34 (Manuel Locatelli).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 34.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "MANUEL LOCATELLI - ZENIT vs JUVENTUS.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 14.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Locatelli Nazionale 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Locatelli_Nazionale_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Locatelli_Nazionale_2021.jpg/500px-Locatelli_Nazionale_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 438,
+    "original": false
+   },
+   "original": {
+    "w": 2549,
+    "h": 2235,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Locatelli_Nazionale_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-06 22:12:54",
+   "object": "Locatelli Nazionale 2021",
+   "desc": "Giocatore Manuel Locatelli alla semifinale di UEFA Nations League 2021 Italia-Spagna.",
+   "cats": [
+    "Italy - Spain, 6 October 2021 (Italy national association football team)",
+    "Manuel Locatelli"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Manuel Locatelli"
+    ]
+   ],
+   "photoKey": "locatellinazionale2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Manuel Locatelli\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2549 x 2235: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:43:03.164Z"
+}

@@ -1,0 +1,413 @@
+{
+ "id": "Q127914",
+ "name": "Sead Kolašinac",
+ "era": "playing now",
+ "rank": 845,
+ "category": "Sead Kolašinac",
+ "categoriesOnRecord": [
+  "Sead Kolašinac"
+ ],
+ "p18": [
+  "1 Sead Kolašinac 2018 (cropped2).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 2,
+  "his whole name is not in its name or description": 11,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sead Kolašinac"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "10 Kolasinac & Bellerin Goal celebrations IMG 3767 (26289149839).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 01.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 26.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Lens - Marseille (22-01-2022) 23.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (22-01-2022) 24.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "1 Sead Kolašinac 2018 (cropped2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_Sead_Kola%C5%A1inac_2018_(cropped2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/1_Sead_Kola%C5%A1inac_2018_%28cropped2%29.jpg/500px-1_Sead_Kola%C5%A1inac_2018_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 704,
+    "original": false
+   },
+   "original": {
+    "w": 1174,
+    "h": 1654,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/1_Sead_Kola%C5%A1inac_2018_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2018-07-28 21:10:54",
+   "object": "1 Sead Kolašinac 2018 (cropped2)",
+   "desc": "Sead Kolašinac Arsenal v PSG International Champions Cup 2018 Singapore National Stadium",
+   "cats": [
+    "Arsenal v Paris Saint-Germain, 28 July 2018",
+    "Sead Kolašinac"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sead Kolašinac"
+    ]
+   ],
+   "photoKey": "1seadkolasinac2018cropped2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1174 x 1654: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "1 Sead Kolašinac 2018 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_Sead_Kola%C5%A1inac_2018_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/1_Sead_Kola%C5%A1inac_2018_%28cropped%29.jpg/500px-1_Sead_Kola%C5%A1inac_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 765,
+    "original": false
+   },
+   "original": {
+    "w": 1540,
+    "h": 2355,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/1_Sead_Kola%C5%A1inac_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2018-07-28 21:10:54",
+   "object": "1 Sead Kolašinac 2018 (cropped)",
+   "desc": "Sead Kolašinac Arsenal v PSG International Champions Cup 2018 Singapore National Stadium",
+   "cats": [
+    "Arsenal v Paris Saint-Germain, 28 July 2018",
+    "Sead Kolašinac"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sead Kolašinac"
+    ]
+   ],
+   "photoKey": "1seadkolasinac2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sead Kolašinac\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1540 x 2355: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Sead Kolašinac S04 2015 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sead_Kola%C5%A1inac_S04_2015_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Sead_Kola%C5%A1inac_S04_2015_%28cropped%29.jpg/500px-Sead_Kola%C5%A1inac_S04_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 565,
+    "original": false
+   },
+   "original": {
+    "w": 1069,
+    "h": 1207,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Sead_Kola%C5%A1inac_S04_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Daniel Kraski",
+   "date": "2015-02-05 16:07",
+   "object": "Sead Kolašinac S04 2015 (cropped)",
+   "desc": "Sead Kolašinac in training with FC Schalke 04",
+   "cats": [
+    "Sead Kolašinac"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sead Kolašinac"
+    ]
+   ],
+   "photoKey": "seadkolasinacs042015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sead Kolašinac\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1069 x 1207: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "1 Sead Kolašinac 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_Sead_Kola%C5%A1inac_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/1_Sead_Kola%C5%A1inac_2018.jpg/500px-1_Sead_Kola%C5%A1inac_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 715,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4292,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/1_Sead_Kola%C5%A1inac_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2018-07-28 21:10:54",
+   "object": "1 Sead Kolašinac 2018",
+   "desc": "Sead Kolašinac Arsenal v PSG International Champions Cup 2018 Singapore National Stadium",
+   "cats": [
+    "Arsenal v Paris Saint-Germain, 28 July 2018",
+    "Sead Kolašinac"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sead Kolašinac"
+    ]
+   ],
+   "photoKey": "1seadkolasinac2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sead Kolašinac\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3000 x 4292: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Sead Kolašinac.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Sead_Kola%C5%A1inac.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Sead_Kola%C5%A1inac.JPG/500px-Sead_Kola%C5%A1inac.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 655,
+    "original": false
+   },
+   "original": {
+    "w": 1150,
+    "h": 1506,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Sead_Kola%C5%A1inac.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ultraslansi",
+   "date": "2013-02-20 23:17:06",
+   "object": "Sead Kolašinac",
+   "desc": "Sead Kolašinac vs Galatasaray",
+   "cats": [
+    "Sead Kolašinac"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sead Kolašinac"
+    ]
+   ],
+   "photoKey": "seadkolasinac",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sead Kolašinac\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1150 x 1506: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Kolasinac 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kolasinac_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Kolasinac_2015.jpg/500px-Kolasinac_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 709,
+    "original": false
+   },
+   "original": {
+    "w": 779,
+    "h": 1104,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Kolasinac_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Daniel Kraski",
+   "date": "2015-04-16 22:56:34",
+   "object": "Kolasinac 2015",
+   "desc": "German-Bosnian footballer Sead Kolašinac.",
+   "cats": [
+    "Sead Kolašinac"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sead Kolašinac"
+    ]
+   ],
+   "photoKey": "kolasinac2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sead Kolašinac\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "779 x 1104: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Sead Kolašinac S04 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sead_Kola%C5%A1inac_S04_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Sead_Kola%C5%A1inac_S04_2015.jpg/500px-Sead_Kola%C5%A1inac_S04_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 344,
+    "original": false
+   },
+   "original": {
+    "w": 4438,
+    "h": 3049,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Sead_Kola%C5%A1inac_S04_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Daniel Kraski",
+   "date": "2015-02-05 16:07",
+   "object": "Sead Kolašinac S04 2015",
+   "desc": "Sead Kolašinac in training with FC Schalke 04",
+   "cats": [
+    "Sead Kolašinac"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sead Kolašinac"
+    ]
+   ],
+   "photoKey": "seadkolasinacs042015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sead Kolašinac\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4438 x 3049: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Shalke tran (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shalke_tran_(3).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Shalke_tran_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 418,
+    "h": 693,
+    "original": true
+   },
+   "original": {
+    "w": 418,
+    "h": 693,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Shalke_tran_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2016-02-19 23:01:18",
+   "object": "Shalke tran (3)",
+   "desc": "Sead Kolašinac",
+   "cats": [
+    "2016-02-17 FC Schalke 04 open training",
+    "Sead Kolašinac"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sead Kolašinac"
+    ]
+   ],
+   "photoKey": "shalketran3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sead Kolašinac\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "418 x 693: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-03T17:41:43.297Z"
+}

@@ -1,0 +1,186 @@
+{
+ "id": "Q16648816",
+ "name": "Yerry Mina",
+ "era": "playing now",
+ "rank": 1042,
+ "category": "Yerry Mina",
+ "categoriesOnRecord": [
+  "Yerry Mina"
+ ],
+ "p18": [
+  "Yerry Mina, Colombia NT presidential send-off, Jun 2026.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "not a picture": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 35
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yerry Mina"
+   ],
+   "files": 45,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 45,
+ "someoneElse": [
+  [
+   "Poland vs Colombia 2018 World Cup 11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Poland vs Colombia 2018 World Cup 25.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Poland vs Colombia 2018 World Cup 28.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yerry Mina, Colombia NT presidential send-off, Jun 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yerry_Mina,_Colombia_NT_presidential_send-off,_Jun_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Yerry_Mina%2C_Colombia_NT_presidential_send-off%2C_Jun_2026.jpg/500px-Yerry_Mina%2C_Colombia_NT_presidential_send-off%2C_Jun_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 682,
+    "original": false
+   },
+   "original": {
+    "w": 1403,
+    "h": 1914,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Yerry_Mina%2C_Colombia_NT_presidential_send-off%2C_Jun_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Fotografía oficial de la Presidencia de Colombia",
+   "date": "2026-06-04",
+   "object": "Yerry Mina, Colombia NT presidential send-off, Jun 2026",
+   "desc": "Yerry Mina , Colombian footballer, during the presidential farewell of the Colombia national football team, prior to their trip for the 2026 FIFA World Cup .",
+   "cats": [
+    "2026 FIFA World Cup presidential send-off of Colombia national football team",
+    "Yerry Mina"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yerry Mina"
+    ]
+   ],
+   "photoKey": "yerryminacolombiantpresidentialsendoffjun2026",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1403 x 1914: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Yerry-mina-palmeiras-nov2016.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Yerry-mina-palmeiras-nov2016.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Yerry-mina-palmeiras-nov2016.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 414,
+    "h": 754,
+    "original": true
+   },
+   "original": {
+    "w": 414,
+    "h": 754,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Yerry-mina-palmeiras-nov2016.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "NullReason",
+   "date": "2016-11-20",
+   "object": "Yerry-mina-palmeiras-nov2016",
+   "desc": "Yerry Mina, jogador do Palmeiras, em partida contra o Botafogo, em novembro de 2016.",
+   "cats": [
+    "Yerry Mina"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yerry Mina"
+    ]
+   ],
+   "photoKey": "yerryminapalmeirasnov2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yerry Mina\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "414 x 754: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 048.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_048.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_048.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_048.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_048.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-03 23:05:20",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 048",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England. Yerry Mina scores his goal",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Yerry Mina"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yerry Mina"
+    ]
+   ],
+   "photoKey": "fwc2018roundof16colvengphoto048",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yerry Mina\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:45:04.897Z"
+}

@@ -1,0 +1,401 @@
+{
+ "id": "Q15915040",
+ "name": "Andy Robertson",
+ "era": "playing now",
+ "rank": 811,
+ "category": "Andrew Robertson (footballer)",
+ "categoriesOnRecord": [
+  "Andrew Robertson (footballer)"
+ ],
+ "p18": [
+  "Andy Robertson Scotland v Bolivia 6 June 2026-43.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 8,
+  "file name: a joining word": 10,
+  "a scene, by its name": 1,
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 19,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Andrew Robertson (footballer)"
+   ],
+   "files": 51,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 51,
+ "someoneElse": [
+  [
+   "Andrew Robertson 04012026 (1).jpg",
+   "another player's last name",
+   "andrew"
+  ],
+  [
+   "Andrew Robertson 04012026 (2).jpg",
+   "another player's last name",
+   "andrew"
+  ],
+  [
+   "Andrew Robertson 06042025 (1).jpg",
+   "another player's last name",
+   "andrew"
+  ],
+  [
+   "Andrew Robertson 2019.jpg",
+   "another player's last name",
+   "andrew"
+  ],
+  [
+   "Andrew Robertson and Calvin Ramsay 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Andrew Robertson and Calvin Ramsay 04012026 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Andrew Robertson v Russia 2019 (cropped).jpg",
+   "another player's last name",
+   "andrew"
+  ],
+  [
+   "Andrew Robertson v Russia 2019 (cropped2).jpg",
+   "another player's last name",
+   "andrew"
+  ],
+  [
+   "Andrew Robertson v Russia 2019.jpg",
+   "another player's last name",
+   "andrew"
+  ],
+  [
+   "FC RB Salzburg vs. Liverpool FC (2022-07-27, Testspiel) 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "First Minister meets with Scottish National Football Team (2).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "First Minister meets with Scottish National Football Team (3).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "First Minister meets with Scottish National Football Team (cropped 2).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "First Minister meets with Scottish National Football Team - 55168603663.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "First Minister meets with Scottish National Football Team.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Nike Phantom GX Elite Firm Ground (Andrew Robertson).jpg",
+   "another player's last name",
+   "andrew"
+  ],
+  [
+   "Robertson & Clucas (34807034041) (cropped).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Robertson & Clucas (34807034041).jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Liver-RM (10).jpg",
+   "its text names another player",
+   "\"luka modric\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Andy Robertson Scotland v Bolivia 6 June 2026-43.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andy_Robertson_Scotland_v_Bolivia_6_June_2026-43.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Andy_Robertson_Scotland_v_Bolivia_6_June_2026-43.jpg/500px-Andy_Robertson_Scotland_v_Bolivia_6_June_2026-43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Andy_Robertson_Scotland_v_Bolivia_6_June_2026-43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-06 15:58:15",
+   "object": "Andy Robertson Scotland v Bolivia 6 June 2026-43",
+   "desc": "Andy Robertson during Scotland v Bolivia on June 6, 2026",
+   "cats": [
+    "Andrew Robertson (footballer)",
+    "Scotland v Bolivia, 6 June 2026"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Andrew Robertson (footballer)"
+    ]
+   ],
+   "photoKey": "andyrobertsonscotlandvbolivia6june202643",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Andy Robertson (19596759769) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andy_Robertson_(19596759769)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Andy_Robertson_%2819596759769%29_%28cropped%29.jpg/500px-Andy_Robertson_%2819596759769%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 616,
+    "original": false
+   },
+   "original": {
+    "w": 1089,
+    "h": 1341,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Andy_Robertson_%2819596759769%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dom fellowes from UK",
+   "date": "2015-07-17 19:19",
+   "object": "Andy Robertson (19596759769) (cropped)",
+   "desc": "Andy Robertson playing for Hull City in 2015",
+   "cats": [
+    "Andrew Robertson (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrew Robertson (footballer)"
+    ]
+   ],
+   "photoKey": "andyrobertson19596759769",
+   "photoNumber": "19596759769",
+   "passed": [
+    "in his own category \"Andrew Robertson (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1089 x 1341: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Andy Robertson (19596759769).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andy_Robertson_(19596759769).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Andy_Robertson_%2819596759769%29.jpg/500px-Andy_Robertson_%2819596759769%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 632,
+    "original": false
+   },
+   "original": {
+    "w": 1714,
+    "h": 2168,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Andy_Robertson_%2819596759769%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dom fellowes from UK",
+   "date": "2015-07-17 19:19",
+   "object": "Andy Robertson (19596759769)",
+   "desc": "Andy Robertson playing for Hull City in 2015",
+   "cats": [
+    "Andrew Robertson (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrew Robertson (footballer)"
+    ]
+   ],
+   "photoKey": "andyrobertson19596759769",
+   "photoNumber": "19596759769",
+   "passed": [
+    "in his own category \"Andrew Robertson (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1714 x 2168: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "LFC Parade 2019 01 Andy Robertson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LFC_Parade_2019_01_Andy_Robertson.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/LFC_Parade_2019_01_Andy_Robertson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 426,
+    "h": 684,
+    "original": true
+   },
+   "original": {
+    "w": 426,
+    "h": 684,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/LFC_Parade_2019_01_Andy_Robertson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Eric The Fish from UK",
+   "date": "2019-06-02 18:59",
+   "object": "LFC Parade 2019 01 Andy Robertson",
+   "desc": "DSC_4798",
+   "cats": [
+    "2019 Liverpool F.C. Champions League victory parade",
+    "Andrew Robertson (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrew Robertson (footballer)"
+    ]
+   ],
+   "photoKey": "lfcparade201901andyrobertson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrew Robertson (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "426 x 684: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Andy Robertson Scotland v Bolivia 6 June 2026-34.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andy_Robertson_Scotland_v_Bolivia_6_June_2026-34.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Andy_Robertson_Scotland_v_Bolivia_6_June_2026-34.jpg/500px-Andy_Robertson_Scotland_v_Bolivia_6_June_2026-34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Andy_Robertson_Scotland_v_Bolivia_6_June_2026-34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-06 15:39:59",
+   "object": "Andy Robertson Scotland v Bolivia 6 June 2026-34",
+   "desc": "Andy Robertson during Scotland v Bolivia on June 6, 2026",
+   "cats": [
+    "Andrew Robertson (footballer)",
+    "Scotland v Bolivia, 6 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrew Robertson (footballer)"
+    ]
+   ],
+   "photoKey": "andyrobertsonscotlandvbolivia6june202634",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrew Robertson (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Andy Robertson Scotland v Bolivia 6 June 2026-99.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andy_Robertson_Scotland_v_Bolivia_6_June_2026-99.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Andy_Robertson_Scotland_v_Bolivia_6_June_2026-99.jpg/500px-Andy_Robertson_Scotland_v_Bolivia_6_June_2026-99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Andy_Robertson_Scotland_v_Bolivia_6_June_2026-99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-06 16:24:51",
+   "object": "Andy Robertson Scotland v Bolivia 6 June 2026-99",
+   "desc": "Andy Robertson during Scotland v Bolivia on June 6, 2026",
+   "cats": [
+    "Andrew Robertson (footballer)",
+    "Scotland v Bolivia, 6 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrew Robertson (footballer)"
+    ]
+   ],
+   "photoKey": "andyrobertsonscotlandvbolivia6june202699",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrew Robertson (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T17:41:35.368Z"
+}

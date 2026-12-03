@@ -1,0 +1,1806 @@
+{
+ "id": "Q21621168",
+ "name": "Rúben Dias",
+ "era": "playing now",
+ "rank": 1046,
+ "category": "Rúben Dias",
+ "categoriesOnRecord": [
+  "Rúben Dias"
+ ],
+ "p18": [
+  "Ruben Dias Croatia v Portugal 2 July 2026-228 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 3,
+  "file name: a joining word": 3,
+  "not a picture": 2,
+  "file name: another player's last name": 2,
+  "file name: its name is about a club or a place, not him": 282,
+  "its text names another player": 2,
+  "description: another player's last name": 5,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 11,
+  "art, by its text or categories": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rúben Dias"
+   ],
+   "files": 33,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Rúben Dias",
+    "Rúben Dias in 2025"
+   ],
+   "files": 288,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 321,
+ "someoneElse": [
+  [
+   "Diogo Costa Nelson Semedo Ruben Dias Croatia v Portugal 2 July 2026-254.jpg",
+   "another player's whole name",
+   "diogo costa"
+  ],
+  [
+   "Diogo Costa Ruben Dias Croatia v Portugal 2 July 2026-181 (cropped).jpg",
+   "another player's whole name",
+   "diogo costa"
+  ],
+  [
+   "Diogo Costa Ruben Dias Croatia v Portugal 2 July 2026-181.jpg",
+   "another player's whole name",
+   "diogo costa"
+  ],
+  [
+   "Fulham vs Manchester City, 11 May 2024 (4).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham vs Manchester City, 11 May 2024 (5).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Viv Busby Moment of Silence (1).jpg",
+   "another player's last name",
+   "busby"
+  ],
+  [
+   "Viv Busby Moment of Silence (3).jpg",
+   "another player's last name",
+   "busby"
+  ],
+  [
+   "Eduard Spertsyan and Rúben Dias 2236.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (1117).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (1122).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (13).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (16).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (162).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (163).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (164).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (165).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (168) (cropped).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (168).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (169).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (170).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (171).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (184).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (186).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (187).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (188).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (192).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (193).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (194).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (195).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (196).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (204).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (207).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (208).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (209).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (210).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (216).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (217).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (218).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (219).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (220).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (221).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (222).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (223).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (224).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (225).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (226).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (227).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (233).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (234).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (235).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (236).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (238).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (239).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (240).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (241).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (242).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (243).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (246).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (247).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (248).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (249).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (250).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (254).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (259).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (260).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (268).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (27).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (288).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (293).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (294).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (295).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (296).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (297).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (298).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (302).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (304).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (305).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (306).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (307).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (308).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (309).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (31).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (310).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (312).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (316).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (317).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (318).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (319).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (320).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (321).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (322).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (323).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (325).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (326).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (327).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (328).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (330).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (331).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (336).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (343).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (346).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (347).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (348).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (350).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (352).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (353).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (356).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (369).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (370).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (371).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (372).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (373).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (374).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (375).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (377).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (378).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (379).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (384).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (385).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (386).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (39).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (390).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (391).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (392).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (393).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (401).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (402).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (403).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (412).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (413).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (414).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (415).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (416).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (417).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (425).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (426).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (428).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (429).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (430).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (431).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (432).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (458).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (46).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (462).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (463).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (464).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (465).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (466).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (477).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (482).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (483).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (484).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (485).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (487).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (488).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (489).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (490).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (493).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (494).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (495).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (496).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (497).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (498).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (499).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (5).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (500).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (501).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (502).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (503).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (506).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (507).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (514).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (515).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (516).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (517).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (518).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (524).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (525).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (528).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (534).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (536).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (537).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (538).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (546).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (547).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (557).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (558).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (563).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (564).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (565).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (566).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (567).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (568).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (569).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (570).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (578).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (579).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (580).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (582).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (583).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (584).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (589).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (59).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (597).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (598).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (599).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (600).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (601).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (602).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (603).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (607).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (608).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (609).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (61).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (610).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (611).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (612).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (613).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (615).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (616).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (617).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (618).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (619).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (620).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (623).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (624).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (625).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (626).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (627).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (628).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (629).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (630).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (631).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (632).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (633).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (634).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (635).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (636).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (637).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (638).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (643).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (645).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (647).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (65).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (66).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (660).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (661).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (663).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (664).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (665).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (67).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (673).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (674).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (675).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (68).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (687).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (688).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (69).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (691).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (692).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (693).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (698).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (699).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (70).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (700).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (701).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (702).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (703).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (704).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (705).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (706).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (707).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (708).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (709).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (71).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (710).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (711).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (712).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (715).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (717).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (718).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (719).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (72).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (724).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (73).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (74).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (75).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (76).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (77).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Paris Saint-Germain - Manchester City FC, 22 January 2025 (78).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Ruben Dias Croatia v Portugal 2 July 2026-181 (cropped).jpg",
+   "its text names another player",
+   "\"diogo costa\""
+  ],
+  [
+   "Ruben Dias, 14 November 2024 (2).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Ruben Dias, 14 November 2024 (3).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Ruben Dias, 14 November 2024 (4) (cropped).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Ruben Dias, 14 November 2024 (4).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Ruben Dias, 14 November 2024.jpg",
+   "description: another player's last name",
+   "pereira"
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2828 by Stepro.jpg",
+   "its text names another player",
+   "\"mohamed simakan\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ruben Dias Croatia v Portugal 2 July 2026-228 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ruben_Dias_Croatia_v_Portugal_2_July_2026-228_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ruben_Dias_Croatia_v_Portugal_2_July_2026-228_%28cropped%29.jpg/500px-Ruben_Dias_Croatia_v_Portugal_2_July_2026-228_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2779,
+    "h": 4168,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Ruben_Dias_Croatia_v_Portugal_2_July_2026-228_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 20:31:46",
+   "object": "Ruben Dias Croatia v Portugal 2 July 2026-228 (cropped)",
+   "desc": "Ruben Dias during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Rúben Dias",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Rúben Dias"
+    ]
+   ],
+   "photoKey": "rubendiascroatiavportugal2july2026228",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2779 x 4168: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ruben Dias Croatia v Portugal 2 July 2026-228.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ruben_Dias_Croatia_v_Portugal_2_July_2026-228.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Ruben_Dias_Croatia_v_Portugal_2_July_2026-228.jpg/500px-Ruben_Dias_Croatia_v_Portugal_2_July_2026-228.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Ruben_Dias_Croatia_v_Portugal_2_July_2026-228.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 20:31:46",
+   "object": "Ruben Dias Croatia v Portugal 2 July 2026-228",
+   "desc": "Ruben Dias during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Rúben Dias",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rúben Dias"
+    ]
+   ],
+   "photoKey": "rubendiascroatiavportugal2july2026228",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rúben Dias\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "RubenDiasPortugal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:RubenDiasPortugal.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/RubenDiasPortugal.jpg/500px-RubenDiasPortugal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 563,
+    "original": false
+   },
+   "original": {
+    "w": 890,
+    "h": 1002,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/RubenDiasPortugal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Creatina23",
+   "date": "2024-09-07",
+   "object": "RubenDiasPortugal",
+   "desc": "Rúben Dias in a press conference for Portugal",
+   "cats": [
+    "Rúben Dias"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rúben Dias"
+    ]
+   ],
+   "photoKey": "rubendiasportugal",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rúben Dias\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "890 x 1002: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Ruben Dias Igor Matanovic Croatia v Portugal 2 July 2026-200.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ruben_Dias_Igor_Matanovic_Croatia_v_Portugal_2_July_2026-200.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Ruben_Dias_Igor_Matanovic_Croatia_v_Portugal_2_July_2026-200.jpg/500px-Ruben_Dias_Igor_Matanovic_Croatia_v_Portugal_2_July_2026-200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Ruben_Dias_Igor_Matanovic_Croatia_v_Portugal_2_July_2026-200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 20:12:38",
+   "object": "Ruben Dias Igor Matanovic Croatia v Portugal 2 July 2026-200",
+   "desc": "Ruben Dias Igor Matanovic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Igor Matanović",
+    "Rúben Dias",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rúben Dias"
+    ]
+   ],
+   "photoKey": "rubendiasigormatanoviccroatiavportugal2july2026200",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rúben Dias\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Rúben DIas Benfica-Zenit UCL201920.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:R%C3%BAben_DIas_Benfica-Zenit_UCL201920.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/R%C3%BAben_DIas_Benfica-Zenit_UCL201920.jpg/500px-R%C3%BAben_DIas_Benfica-Zenit_UCL201920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 816,
+    "h": 816,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/R%C3%BAben_DIas_Benfica-Zenit_UCL201920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Vyacheslav Evdokimov / FC Zenit",
+   "date": "2019-12-11 00:07:03",
+   "object": "Rúben DIas Benfica-Zenit UCL201920",
+   "desc": "Benfica-Zenit UEFA Champions League 2019/20 (10/12/2019)",
+   "cats": [
+    "Rúben Dias",
+    "SL Benfica v FC Zenit St. Petersburg, 10 December 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rúben Dias"
+    ]
+   ],
+   "photoKey": "rubendiasbenficazenitucl201920",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rúben Dias\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "816 x 816: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Man City team arrive — Ruben Dias - 54726440139.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Man_City_team_arrive_%E2%80%94_Ruben_Dias_-_54726440139.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Man_City_team_arrive_%E2%80%94_Ruben_Dias_-_54726440139.jpg/500px-Man_City_team_arrive_%E2%80%94_Ruben_Dias_-_54726440139.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3293,
+    "h": 2469,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Man_City_team_arrive_%E2%80%94_Ruben_Dias_-_54726440139.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Bex.Walton",
+   "date": "2025-08-16 16:06:43",
+   "object": "Man City team arrive — Ruben Dias - 54726440139",
+   "desc": "Man City team bus",
+   "cats": [
+    "Rúben Dias in 2025",
+    "Wolverhampton Wanderers v Manchester City, 17 August 2025"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Rúben Dias",
+     "Rúben Dias in 2025"
+    ]
+   ],
+   "photoKey": "mancityteamarriverubendias54726440139",
+   "photoNumber": "54726440139",
+   "passed": [
+    "in \"Rúben Dias > Rúben Dias in 2025\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "3293 x 2469: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T17:45:50.991Z"
+}

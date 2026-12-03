@@ -1,0 +1,368 @@
+{
+ "id": "Q18044401",
+ "name": "Franck Kessié",
+ "era": "playing now",
+ "rank": 912,
+ "category": "Franck Kessié",
+ "categoriesOnRecord": [
+  "Franck Kessié"
+ ],
+ "p18": [
+  "Franck Kessie Cote D'Ivoire v Ecuador 14 June 2026-15 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 6,
+  "file name: a joining word": 3,
+  "a scene, by its name": 2,
+  "also in another person's category": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 21
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Franck Kessié"
+   ],
+   "files": 41,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 41,
+ "someoneElse": [
+  [
+   "Franck Kessie Enner Valencia Cote D'Ivoire v Ecuador 14 June 2026-202.jpg",
+   "another player's whole name",
+   "enner valencia"
+  ],
+  [
+   "Guela Doue Cote D'Ivoire v Ecuador 14 June 2026-131.jpg",
+   "another player's whole name",
+   "guela doue"
+  ],
+  [
+   "John Yeboah Yan Diomande Cote D'Ivoire v Ecuador 14 June 2026-178.jpg",
+   "another player's whole name",
+   "john yeboah"
+  ],
+  [
+   "Joueur guinéen et ivoirien 05.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur ivoirien et guinéen 18.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur ivoirien et guinéen 32.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Nilson Angulo Cote D'Ivoire v Ecuador 14 June 2026-262.jpg",
+   "another player's whole name",
+   "nilson angulo"
+  ],
+  [
+   "Odilon Kossounou Kevin Rodriguez Cote D'Ivoire v Ecuador 14 June 2026-254.jpg",
+   "another player's whole name",
+   "odilon kossounou"
+  ],
+  [
+   "Pedro Vite Bazoumana Toure Cote D'Ivoire v Ecuador 14 June 2026-149.jpg",
+   "another player's whole name",
+   "bazoumana toure"
+  ]
+ ],
+ "doubts": [
+  [
+   "Franck Kessie Cote D'Ivoire v Ecuador 14 June 2026-110.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Enner Valencia\")"
+  ],
+  [
+   "Franck Kessie Cote D'Ivoire v Ecuador 14 June 2026-123.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Gonzalo Plata\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Franck Kessie Cote D'Ivoire v Ecuador 14 June 2026-15 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Franck_Kessie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-15_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Franck_Kessie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-15_%28cropped%29.jpg/500px-Franck_Kessie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-15_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 766,
+    "original": false
+   },
+   "original": {
+    "w": 1826,
+    "h": 2797,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Franck_Kessie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-15_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 18:18:27",
+   "object": "Franck Kessie Cote D'Ivoire v Ecuador 14 June 2026-15 (cropped)",
+   "desc": "Franck Kessie during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Franck Kessié",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Franck Kessié"
+    ]
+   ],
+   "photoKey": "franckkessiecotedivoirevecuador14june202615",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1826 x 2797: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Franck Kessié.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Franck_Kessi%C3%A9.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Franck_Kessi%C3%A9.jpg/500px-Franck_Kessi%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 992,
+    "original": false
+   },
+   "original": {
+    "w": 605,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Franck_Kessi%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Dimka Pukalik",
+   "date": "2017-03-24 21:36:32",
+   "object": "Franck Kessié",
+   "desc": "Россия – Кот-д'Ивуар",
+   "cats": [
+    "Franck Kessié",
+    "Number 11 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Franck Kessié"
+    ]
+   ],
+   "photoKey": "franckkessie",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Franck Kessié\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "605 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Franck Kessie Cote D'Ivoire v Ecuador 14 June 2026-116.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Franck_Kessie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-116.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Franck_Kessie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-116.jpg/500px-Franck_Kessie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-116.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Franck_Kessie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-116.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 19:16:25",
+   "object": "Franck Kessie Cote D'Ivoire v Ecuador 14 June 2026-116",
+   "desc": "Franck Kessie during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Franck Kessié",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Franck Kessié"
+    ]
+   ],
+   "photoKey": "franckkessiecotedivoirevecuador14june2026116",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Franck Kessié\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Franck Kessie Cote D'Ivoire v Ecuador 14 June 2026-122.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Franck_Kessie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-122.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Franck_Kessie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-122.jpg/500px-Franck_Kessie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Franck_Kessie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 19:19:29",
+   "object": "Franck Kessie Cote D'Ivoire v Ecuador 14 June 2026-122",
+   "desc": "Franck Kessie during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Franck Kessié",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Franck Kessié"
+    ]
+   ],
+   "photoKey": "franckkessiecotedivoirevecuador14june2026122",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Franck Kessié\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Kessie Milan-Torino 2021-22.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kessie_Milan-Torino_2021-22.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Kessie_Milan-Torino_2021-22.jpg/500px-Kessie_Milan-Torino_2021-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 427,
+    "original": false
+   },
+   "original": {
+    "w": 2734,
+    "h": 2335,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Kessie_Milan-Torino_2021-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-26 21:21:37",
+   "object": "Kessie Milan-Torino 2021-22",
+   "desc": "Giocatore Franck Kessié durante la partita Milan-Torino del campionato 2021-2022.",
+   "cats": [
+    "2021-2022 Serie A Milan vs Torino",
+    "A.C. Milan team jerseys (Puma)",
+    "Franck Kessié"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Franck Kessié"
+    ]
+   ],
+   "photoKey": "kessiemilantorino202122",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Franck Kessié\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2734 x 2335: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Franck Kessie Cote D'Ivoire v Ecuador 14 June 2026-15.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Franck_Kessie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-15.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Franck_Kessie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-15.jpg/500px-Franck_Kessie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Franck_Kessie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 18:18:27",
+   "object": "Franck Kessie Cote D'Ivoire v Ecuador 14 June 2026-15",
+   "desc": "Franck Kessie during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Franck Kessié",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Franck Kessié"
+    ]
+   ],
+   "photoKey": "franckkessiecotedivoirevecuador14june202615",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Franck Kessié\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T17:41:55.336Z"
+}

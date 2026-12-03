@@ -1,0 +1,108 @@
+{
+ "id": "Q62657",
+ "name": "Neto",
+ "era": "playing now",
+ "rank": 815,
+ "category": "Norberto Murara Neto",
+ "categoriesOnRecord": [
+  "Norberto Murara Neto"
+ ],
+ "p18": [
+  "Norberto Murara Neto 2019.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 1,
+  "description: another player's last name": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Norberto Murara Neto"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Bournemouth v West Ham 2023 line up.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "WWFC and Bournemouth AFC players lining up.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Norberto Murara Neto 2019.jpg",
+   "description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Juventus Football Club 2016-17.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Andrea Barzagli\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Norberto Murara Neto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norberto_Murara_Neto.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Norberto_Murara_Neto.jpg/500px-Norberto_Murara_Neto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 426,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Norberto_Murara_Neto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto Vicario",
+   "date": "circa 2014 date QS:P,+2014-00-00T00:00:0",
+   "object": "Norberto Murara Neto",
+   "desc": "Il portiere di calcio brasiliano Norberto Murara Neto, noto più semplicemente come Neto (Araxá, 19 luglio 1989), in allenamento alla Fiorentina nel 2014.",
+   "cats": [
+    "History of ACF Fiorentina",
+    "Norberto Murara Neto"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Norberto Murara Neto"
+    ]
+   ],
+   "photoKey": "norbertomuraraneto",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Norberto Murara Neto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "640 x 426: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:41:39.239Z"
+}

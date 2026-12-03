@@ -1,0 +1,121 @@
+{
+ "id": "Q326159",
+ "name": "Niclas Füllkrug",
+ "era": "playing now",
+ "rank": 951,
+ "category": "Niclas Füllkrug",
+ "categoriesOnRecord": [
+  "Niclas Füllkrug"
+ ],
+ "p18": [
+  "NiclasFüllkrug (cropped).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Niclas Füllkrug"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "NiclasFüllkrug (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NiclasF%C3%BCllkrug_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/NiclasF%C3%BCllkrug_%28cropped%29.jpg/500px-NiclasF%C3%BCllkrug_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 747,
+    "original": false
+   },
+   "original": {
+    "w": 886,
+    "h": 1323,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/NiclasF%C3%BCllkrug_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2021-10-24 15:14:23",
+   "object": "NiclasFüllkrug (cropped)",
+   "desc": "Der Fussballprofi Niclas Füllkrug im Trikot vom SV Werder Bremen beim Auswärtsspiel gegen den SV Sandhausen am 24.10.2021.",
+   "cats": [
+    "Niclas Füllkrug"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Niclas Füllkrug"
+    ]
+   ],
+   "photoKey": "niclasfullkrug",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "886 x 1323: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "NiclasFüllkrug.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NiclasF%C3%BCllkrug.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/NiclasF%C3%BCllkrug.jpg/500px-NiclasF%C3%BCllkrug.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 995,
+    "original": false
+   },
+   "original": {
+    "w": 1345,
+    "h": 2677,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/NiclasF%C3%BCllkrug.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2021-10-24 15:14:23",
+   "object": "NiclasFüllkrug",
+   "desc": "Der Fussballprofi Niclas Füllkrug im Trikot vom SV Werder Bremen beim Auswärtsspiel gegen den SV Sandhausen am 24.10.2021.",
+   "cats": [
+    "Niclas Füllkrug"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Niclas Füllkrug"
+    ]
+   ],
+   "photoKey": "niclasfullkrug",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Niclas Füllkrug\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1345 x 2677: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T17:44:36.805Z"
+}
