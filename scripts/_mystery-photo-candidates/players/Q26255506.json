@@ -388,5 +388,28 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-03T18:11:09.853Z"
+ },
+ "faceLook": {
+  "version": 1,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 2,
+  "listed": 89,
+  "removed": {
+   "file name: its name is about a club or a place, not him": 18,
+   "already in his lists": 1,
+   "file name: another player's last name": 2,
+   "file name: a joining word": 3,
+   "playing now: not dated 2022 or later": 29,
+   "passes everything: belongs in the main list, left for \"candidates\"": 6,
+   "also in another person's category": 23,
+   "under 400 px, or very wide": 5,
+   "face: profile: not facing the camera": 1,
+   "below the top level": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T18:33:49.823Z"
  }
 }
