@@ -690,7 +690,7 @@ function HomeScreenImpl({
                   <div className="hr-streak-best">{t("home.rail.best", { n: best })}</div>
                 </div>
               </div>
-              <div className="hr-form" aria-label={t("home.rail.formAria", { n: loginStreak || 0 })}>
+              <div className="hr-form" role="img" aria-label={t("home.rail.formAria", { n: loginStreak || 0 })}>
                 {cells.map((c, i) => (
                   <span key={i} className={`hr-form-cell${c.done ? " is-done" : ""}${c.isToday ? " is-today" : ""}`} />
                 ))}

@@ -91,6 +91,10 @@
 // 22 old entries was rewritten by one rule (every English line that said friend or friends, HTML
 // escaped, is the same line saying mate or mates) and this test holds them all to the new render
 // byte for byte. i18n-games.golden.json has no such line and did not move.
+// INTENDED CHANGE, 3 Dec 2026 (round 10: the streak rail's fourteen squares are named as one
+// picture, role="img", so their aria-label is read; on a plain div axe flags it as
+// aria-prohibited-attr and screen readers skip it). Thirteen Home entries moved, each by that one
+// attribute and nothing else. The golden was proven to re-serialise first, then rewritten by one rule.
 import { describe, it, expect, beforeAll, afterAll, beforeEach } from 'vitest';
 import { vi } from 'vitest';
 import { readFileSync } from 'node:fs';
