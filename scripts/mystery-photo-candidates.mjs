@@ -549,13 +549,17 @@ if (PHASE === 'faces') {
 // enough and it is old"). A frame is good only if it is clean on the cloud's
 // measures and sharp enough; for a player playing now, also dated RECENT_FROM or later.
 const RECENT_FROM = 2022, SHARP_GOOD = 300, SHARP_GOOD_NOW = 600;
+// A player 25 or older this season (by birth year) has changed less: photos from
+// 2020 on count as recent for him (Alex, 3 Dec 2026). Younger players keep 2022.
+const SENIOR_FROM = 2020, SENIOR_AGE = 25, SEASON_YEAR = 2026;
+const recentFrom = (man) => ((SEASON_YEAR - (byId.get(man.id)?.born || SEASON_YEAR)) >= SENIOR_AGE ? SENIOR_FROM : RECENT_FROM);
 const isNow = (man) => man.era === ERAS[0];
 function shortOf(c, man) {
   if (!c.cloud?.clean) return c.cloud?.ok ? `flagged: ${c.cloud.flags.join(', ')}` : 'does not pass';
   const why = [];
   if (!(c.cloud.measures.sharp >= (isNow(man) ? SHARP_GOOD_NOW : SHARP_GOOD))) why.push(`soft (sharpness ${c.cloud.measures.sharp})`);
   const y = yearOf(c.date);
-  if (isNow(man) && !(y >= RECENT_FROM)) why.push(y ? `old (${y})` : 'undated');
+  if (isNow(man) && !(y >= recentFrom(man))) why.push(y ? `old (${y})` : 'undated');
   return why.join(', ');
 }
 const isGood = (c, man) => !shortOf(c, man);
@@ -911,18 +915,19 @@ if (PHASE === 'onename') {
 // level is kept. Pass 3's rules are not changed: like the second look, this is
 // a separate list (man.thirdLook) that pass 3's import does not read, for the
 // owner to check by eye that it is him.
-const THIRD_VERSION = 1;
+const THIRD_VERSION = 2; // 2: 2020 on for current players 25 or older
+// Playing now: a photo from recentFrom on, or seniorFrom for a player 25 or older (recentFrom(man), above).
 const TOP = { yaw: 18, pitch: 10, sharp: 1000, faceOrigPx: 600, recentFrom: 2022 };
 const facePxOrig = (c) => (c.cloud?.measures?.facePx || 0) * (c.original?.w || 0) / (c.thumb?.w || THUMB_W);
 const isTop = (c, man) => {
   const x = c.cloud?.measures;
   if (!c.cloud?.ok || (c.cloud.flags || []).length || !x || x.faces !== 1) return false;
   if (!(Math.abs(x.yaw) <= TOP.yaw && Math.abs(x.pitch ?? 0) <= TOP.pitch && x.sharp >= TOP.sharp && facePxOrig(c) >= TOP.faceOrigPx)) return false;
-  return !isNow(man) || (yearOf(c.date) || 0) >= TOP.recentFrom;
+  return !isNow(man) || (yearOf(c.date) || 0) >= recentFrom(man);
 };
 const hasTop = (man) => [...man.candidates, ...(man.secondLook?.list || []), ...(man.thirdLook?.list || [])].some((c) => isTop(c, man));
 const THIRD_REASONS = [/^description: another player's last name$/, /^also in another person's category$/, /^its text names another player$/];
-const needsThird = (id) => { if (!isDone(id)) return false; const d = read(manifestPath(id)); return !d.thirdLook && d.faces && !hasTop(d) && (d.doubts || []).some(([, r]) => THIRD_REASONS.some((x) => x.test(r))); };
+const needsThird = (id) => { if (!isDone(id)) return false; const d = read(manifestPath(id)); return (d.thirdLook?.version || 0) < THIRD_VERSION && d.faces && !hasTop(d) && (d.doubts || []).some(([, r]) => THIRD_REASONS.some((x) => x.test(r))); };
 async function thirdOf(id) {
   const man = read(manifestPath(id)); const player = byId.get(id); const category = man.category;
   const names = wholeNames(player, category);
@@ -955,7 +960,7 @@ async function thirdOf(id) {
     if (!m) { bump('no record on Commons'); continue; }
     const y = yearOf(m.date);
     if (y && years && (y < years.from - 1 || y > years.to + 1)) { bump('dated outside his playing years ±1'); continue; }
-    if (isNow(man) && !(y >= TOP.recentFrom)) { bump(`playing now, and not dated ${TOP.recentFrom} or later`); continue; }
+    if (isNow(man) && !(y >= recentFrom(man))) { bump(`playing now, and not dated ${recentFrom(man)} or later`); continue; }
     if (metas.some((x2) => photoKey(x2.file) === photoKey(m.file))) { bump('the same photograph twice'); continue; }
     metas.push({ ...m, paths: [['set aside by a name check']], direct: false, isP18: false, how: 'third look' });
   }
@@ -1078,7 +1083,7 @@ h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:22px;margin:28px 0
 .c b{display:block;font-size:14px;margin-top:6px}.c span{font-size:12px;color:var(--mute)}.f{color:var(--brick)}a{color:inherit}
 .tag{display:inline-block;font-size:10px;padding:0 5px;border:1px solid var(--brick);color:var(--brick);border-radius:8px;margin-left:5px;vertical-align:middle;font-weight:400}</style></head><body>
 <h1>The cloud's best frame per player</h1>
-<p>Good means: one clean, frontal face on the cloud's measures, sharpness at least ${SHARP_GOOD}, and for a player playing now, sharpness at least ${SHARP_GOOD_NOW} and a photo from ${RECENT_FROM} or later. Measured with MediaPipe, not Apple Vision: the Mac measures again, and Alex reviews every one. Nothing here is approved. Tap a face for its Commons page.</p>
+<p>Good means: one clean, frontal face on the cloud's measures, sharpness at least ${SHARP_GOOD}, and for a player playing now, sharpness at least ${SHARP_GOOD_NOW} and a photo from ${RECENT_FROM} or later (${SENIOR_FROM} or later for a player ${SENIOR_AGE} or older). Measured with MediaPipe, not Apple Vision: the Mac measures again, and Alex reviews every one. Nothing here is approved. Tap a face for its Commons page.</p>
 <h2>Good (${good.length})</h2><div class="g">${good.map((x) => card(x)).join('')}</div>
 <h2>Best we have, but not good enough (${short.length})</h2><p>Each player's best frame, and why it falls short. These need a better photo.</p><div class="g">${short.map((x) => card(x, x.why)).join('')}</div>
 <h2>No frame passes at all (${none.length})</h2><p>${none.map((x) => esc(x.name)).join(' · ')}</p></body></html>`;
@@ -1102,7 +1107,7 @@ h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:22px;margin:28px 0
 // Like the second and third looks, a separate list (man.faceLook) that pass 3's
 // import does not read, for the owner to check by eye. FACE_MODELS: the folder
 // with OpenCV's YuNet and SFace files (huggingface.co/opencv, Apache 2.0).
-const FACE_VERSION = 1;
+const FACE_VERSION = 2; // 2: 2020 on for current players 25 or older; pass 3's description rule
 const FACE_SAME = 0.45, FACE_AGREE = 0.5, FACE_MARGIN = 0.15;
 const faceTool = () => { const py = process.env.MP_PYTHON; return (paths) => {
   const res = new Map();
@@ -1200,7 +1205,7 @@ async function faceLookOf(id, refs, embed) {
     if (SCENE.test(`${m.file} ${m.desc} ${m.object}`)) { bump('a scene, by its text'); continue; }
     if (y && !(y >= player.born + 15)) { bump('dated before he was 15'); continue; }
     if (y && years && (y < years.from - 1 || y > years.to + 1)) { bump('dated outside his playing years ±1'); continue; }
-    if (isNow(man) && !(y >= TOP.recentFrom)) { bump(`playing now: not dated ${TOP.recentFrom} or later`); continue; }
+    if (isNow(man) && !(y >= recentFrom(man))) { bump(`playing now: not dated ${recentFrom(man)} or later`); continue; }
     if (!(m.w >= 400 && m.h >= 400 && m.w / m.h <= 1.6)) { bump('under 400 px, or very wide'); continue; }
     const paths = cache.walk.files[f] || []; const direct = paths.some((p) => p.length === 1);
     const ctx = { player, category, names, index, byId, careers, paths, direct, isP18: false };
@@ -1271,7 +1276,7 @@ async function faceLookOf(id, refs, embed) {
 }
 if (PHASE === 'facelook') {
   const ids = ARGS.filter((a) => !a.startsWith('--'));
-  const list = (ids.length ? targets.filter((i) => ids.includes(i)) : targets).filter((id) => facesDone(id) && !read(manifestPath(id)).faceLook && !hasTop(read(manifestPath(id))));
+  const list = (ids.length ? targets.filter((i) => ids.includes(i)) : targets).filter((id) => facesDone(id) && (read(manifestPath(id)).faceLook?.version || 0) < FACE_VERSION && !hasTop(read(manifestPath(id))));
   // Whose faces to tell him apart from: the squad named (FACE_SQUAD=<squads/<name>.txt>, plus its top players), else every player asked for.
   const others = process.env.FACE_SQUAD ? readFileSync(`${OUT}/squads/${process.env.FACE_SQUAD}.txt`, 'utf8').split(/\s+/).filter(Boolean) : [];
   const pool2 = [...new Set([...ids, ...others, ...(process.env.FACE_ALSO || '').split(/[\s,]+/).filter(Boolean)])].filter((i) => byId.has(i));
