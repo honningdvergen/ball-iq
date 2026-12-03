@@ -109,15 +109,18 @@ describe("card competition colours", () => {
     // why). It names the six areas and prints NO rating: two dots stand where each number will
     // be. The moment the card unlocks it is BallIqCardFace again. So: the desktop pane first,
     // then that list, inside its guest branch, with no number in it.
+    //
+    // 3 Dec 2026 (round 8): the desktop pane is gone. From 1024 up the Profile is the phone's page
+    // in two columns, so the card there is BallIqCardFace too, and the one list left is that
+    // not-yet-unlocked card's.
     const grids = [...PROFILE.matchAll(/ratings\.map/g)];
-    expect(grids.length, "a phone-side card grid has come back").toBe(2);
-    expect(PROFILE.slice(Math.max(0, grids[0].index - 1200), grids[0].index),
-      "the surviving grid is not the desktop pane").toMatch(/pd-/);
+    expect(grids.length, "a phone-side card grid has come back").toBe(1);
+    expect(PROFILE).not.toMatch(/className="pd-(left|rating|league)/);
     const lockedFrom = PROFILE.indexOf("if (guestView && !hasPlayed) {");
     const lockedTo = PROFILE.indexOf("// ⚠️ ONE CARD, THREE SURFACES.");
-    expect(lockedFrom > 0 && grids[1].index > lockedFrom && grids[1].index < lockedTo,
-      "the second list is not the not-yet-unlocked card").toBe(true);
-    const lockedList = PROFILE.slice(grids[1].index, PROFILE.indexOf("))}", grids[1].index));
+    expect(lockedFrom > 0 && grids[0].index > lockedFrom && grids[0].index < lockedTo,
+      "the one list is not the not-yet-unlocked card").toBe(true);
+    const lockedList = PROFILE.slice(grids[0].index, PROFILE.indexOf("))}", grids[0].index));
     expect(lockedList, "the not-yet-unlocked card prints a rating").not.toMatch(/r\.rating|\.overall/);
     expect(PROFILE.slice(lockedFrom, lockedTo), "the not-yet-unlocked card prints a rating").not.toMatch(/r\.rating|_card\.overall/);
   });

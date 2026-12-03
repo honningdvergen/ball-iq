@@ -83,28 +83,31 @@ describe('only the not-signed-in state changed', () => {
     const selectors = [...body.matchAll(/([^{}]+)\{[^{}]*\}/g)].flatMap((m) => m[1].split(',')).map((s) => s.trim()).filter(Boolean);
     expect(selectors.length).toBeGreaterThan(40);
     for (const s of selectors) expect(/^\.profile-screen \.gp-|^\.hdr\.hdr-guest\b|^\.profile-screen \.profile-col-below:not\(\.pd-wide-only\)$/.test(s), s).toBe(true);
-    expect(PROFILE).toContain('<div className={guestView ? "profile-col-below" : "profile-col-below pd-wide-only"}>');
+    // Since 3 Dec 2026 (round 8, P7) only a guest's page draws this block; a signed-in one has none.
+    expect(PROFILE).toContain('{guestView && (\n      <div className="profile-col-below">');
     expect(CSS, 'filled, not outlined').not.toMatch(/border:1(\.5)?px solid var\(--border/);
     expect(CSS, 'no glow').not.toMatch(/box-shadow:(?!inset |none)/);
   });
 
-  it('a signed-in player\'s golden entries carry none of it outside the phone column: the wide window is as it was', () => {
+  it('a signed-in player\'s golden entries carry none of it outside the phone column', () => {
+    // Since 3 Dec 2026 (round 8) a wide window draws the phone column too and nothing after it, so
+    // the column runs to the end of the render; before it there is only the page's own heading.
     const signedIn = Object.keys(GOLDEN).filter((k) => k.startsWith('profile: ') && !/^profile: (guest|anonymous)/.test(k));
     expect(signedIn.length).toBe(14);
     for (const k of signedIn) {
       const g = GOLDEN[k];
-      const a = g.indexOf('<div class="profile-mobile-identity">'), b = g.indexOf('<div class="profile-col-right">');
-      expect(a > 0 && b > a, k).toBe(true);
-      expect(/class="gp-|gp-quiet|hdr-guest|class="sp[ "-]/.test(g.slice(0, a) + g.slice(b)), k).toBe(false);
-      expect(g.slice(a, b), k).not.toContain('gp-quiet');
+      const a = g.indexOf('<div class="profile-mobile-identity">');
+      expect(a > 0, k).toBe(true);
+      expect(/class="gp-|gp-quiet|hdr-guest|class="sp[ "-]/.test(g.slice(0, a)), k).toBe(false);
+      expect(g.slice(a), k).not.toContain('gp-quiet');
     }
   });
 });
 
 describe('what a first-timer sees', () => {
   const first = GOLDEN['profile: guest, first visit (the example card)'];
-  // The phone column: what a phone shows (a wide screen hides it and keeps its own cards).
-  const phone = first.slice(first.indexOf('<div class="profile-mobile-identity">'), first.indexOf('<div class="profile-col-right">'));
+  // The phone column: what a phone shows, up to the lower column a first-timer's page keeps empty.
+  const phone = first.slice(first.indexOf('<div class="profile-mobile-identity">'), first.indexOf('<div class="profile-col-below">'));
   it('the card in gold, not yet unlocked, with one small padlock and one line', () => {
     expect(phone).toContain('<section class="gp-card">');
     expect(phone).toContain('<b>10 answers to unlock your card</b>');

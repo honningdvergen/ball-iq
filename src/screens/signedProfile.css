@@ -180,3 +180,21 @@ html.pf-sub .hdr:not(.sp-top){display:none !important;} /* !important: an instal
   .profile-screen .sp-wall{gap:8px;}
   .profile-screen .sp-badge{padding-left:3px;padding-right:3px;}
 }
+
+/* ── THE WIDE WINDOW (round 8, 3 Dec 2026; from 1024 up, not in an installed app: ProfileScreen.jsx,
+   signedPhone, `wide`). The same pieces in two columns: the card on the left, MATES on the right,
+   and NEXT UP with Badges under whichever column would end first, so the two end level. The tops
+   are level too: the right column's first label loses the 20 over it. A screen behind a row opens
+   in the right column under a row of its own (the strip with the phone's back arrow is not drawn
+   this wide): the back arrow in a 44 tile, as on the phone, and the screen's name at 16. */
+@media (min-width: 1024px){
+  .profile-screen .sp-wide{display:grid;grid-template-columns:1.15fr 0.85fr;column-gap:24px;align-items:start;}
+  .profile-screen .sp-col{min-width:0;}
+  .profile-screen .sp-col-main > .home-section-title:first-child{margin-top:0;}
+  .profile-screen .sp-wtop{display:flex;align-items:center;gap:12px;height:44px;margin:0 0 16px;}
+  .profile-screen .sp-back{flex:none;display:grid;place-items:center;width:44px;height:44px;margin:0;padding:0;border:0;border-radius:14px;background:var(--s1);color:var(--t2);cursor:pointer;-webkit-appearance:none;appearance:none;}
+  .profile-screen .sp-back:hover{background:var(--s2);color:var(--text);}
+  .profile-screen .sp-wtitle{flex:1;min-width:0;margin:0;font-size:16px;line-height:1.2;font-weight:700;letter-spacing:-0.01em;color:var(--t1);-webkit-text-fill-color:var(--t1);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;outline:0;}
+  /* The ladder's card: its label is the panel's name now, so the rank starts at the top. */
+  .profile-screen .sp-wide .sp-jy .gp-name{margin-top:0;}
+}
