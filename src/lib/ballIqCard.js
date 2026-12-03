@@ -1,6 +1,6 @@
 import { MIN_RATED_ANSWERS } from './scoring.js';
 import { CALIBRATION } from '../data/cardCalibration.js';
-import { tint, lift, inkOn } from './colourMath.js';
+import { tint, lift, inkOn, over } from './colourMath.js';
 // Ball IQ player-rating card — six "competition" face stats + a compiled overall
 // + a Bronze / Silver / Gold tier.
 //
@@ -233,7 +233,9 @@ export function qTagStyle(cat) {
   if (!c) return undefined;   // no face: keep the neutral default
   // The WORD is set in a text-grade version of the colour (inkOn); the tint and
   // the border keep lift(), which is right for a wash and too dark for type.
-  return { color: inkOn(c), background: tint(c, 0.10), borderColor: tint(c, 0.25) };
+  // Measured on the chip's own fill (the 0.10 tint over the question card), not
+  // on the bare card: on the bare card six areas read 4.1 to 4.4 to 1 here.
+  return { color: inkOn(c, over(c, 0.10)), background: tint(c, 0.10), borderColor: tint(c, 0.25) };
 }
 
 export function faceLabelType(abbr, base) {

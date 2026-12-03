@@ -148,9 +148,24 @@ export function badgeDisc(hex, ink, min = 4.5) {
   return bg;
 }
 
-export function inkOn(hex, bg = '#13151C', min = 4.5) {
+// The colour a tint of `hex` at alpha `a` paints over `base`: what a pill filled
+// with rgba(colour, a) actually shows, and so what its words must be read on.
+export function over(hex, a, base = '#13151C') {
+  const p = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+  const x = p(hex), b = p(base);
+  return `#${x.map((c, i) => Math.round(c * a + b[i] * (1 - a)).toString(16).padStart(2, '0')).join('')}`;
+}
+
+// `selfTint`: the words sit on a pill filled with a tint of THEIR OWN colour
+// (KitRow's Play pill: rgba(--mode-rgb, 0.16) on the card). That fill is lighter
+// than the card, so an ink that reaches 4.5 to 1 on the bare card falls short
+// on its pill: the Records area's teal came out at 3.9 to 1 (cloud review,
+// 3 Dec 2026), and ten of the eleven area colours with it. Each candidate is
+// measured on its own tint over `bg`.
+export function inkOn(hex, bg = '#13151C', min = 4.5, selfTint = 0) {
   if (!/^#[0-9a-f]{6}$/i.test(hex || '')) return hex;
-  if (contrast(hex, bg) >= min) return hex;
+  const on = (c) => (selfTint ? over(c, selfTint, bg) : bg);
+  if (contrast(hex, on(hex)) >= min) return hex;
   const n = parseInt(hex.slice(1), 16);
   const r = ((n >> 16) & 255) / 255, g = ((n >> 8) & 255) / 255, b = (n & 255) / 255;
   const max = Math.max(r, g, b), mn = Math.min(r, g, b), d = max - mn;
@@ -168,7 +183,7 @@ export function inkOn(hex, bg = '#13151C', min = 4.5) {
     const out = sat === 0 ? [L, L, L] : [hue(p, q, h + 1 / 3), hue(p, q, h), hue(p, q, h - 1 / 3)];
     return `#${out.map((c) => Math.round(Math.max(0, Math.min(1, c)) * 255).toString(16).padStart(2, '0')).join('')}`;
   };
-  for (let L = Math.max(l0, 0.3); L <= 0.97; L += 0.02) { const c = at(L); if (contrast(c, bg) >= min) return c; }
+  for (let L = Math.max(l0, 0.3); L <= 0.97; L += 0.02) { const c = at(L); if (contrast(c, on(c)) >= min) return c; }
   return at(0.97);
 }
 

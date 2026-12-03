@@ -1979,7 +1979,7 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
     const weak = v.weakest;
     // The area's own colour, lifted until it reads on the card: the Premier
     // League's purple and the Champions League's blue are too dark as they are.
-    const weakInk = weak ? inkOn(weak.color) : null;
+    const weakInk = weak ? inkOn(weak.color, '#13151C', 4.5, 0.16) : null;
     const recalEl = (stats?.totalAnswered || 0) >= MIN_RATED_ANSWERS && !recalSeen && (
           <div className="pd-recal" role="status">
             <span>{rich(t("pf.recal"), { d: recalDate() })}</span>
@@ -2257,7 +2257,7 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
           const nr = nextRank(xp);
           const held = badgeCount(earned, PHONE_BADGE_IDS);
           const weak = v ? v.weakest : null;
-          const weakInk = weak ? inkOn(weak.color) : null;
+          const weakInk = weak ? inkOn(weak.color, '#13151C', 4.5, 0.16) : null;
           const recalEl = v && (stats?.totalAnswered || 0) >= MIN_RATED_ANSWERS && !recalSeen && (
             <div className="pd-recal" role="status">
               <span>{rich(t("pf.recal"), { d: recalDate() })}</span>
