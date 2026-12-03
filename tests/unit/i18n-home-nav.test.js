@@ -95,6 +95,10 @@
 // picture, role="img", so their aria-label is read; on a plain div axe flags it as
 // aria-prohibited-attr and screen readers skip it). Thirteen Home entries moved, each by that one
 // attribute and nothing else. The golden was proven to re-serialise first, then rewritten by one rule.
+// INTENDED CHANGE, 3 Dec 2026 (round 10, WCAG 2.5.3; axe label-content-name-mismatch): the app
+// banner's two store links read "Download on theApp Store" and "Get it onGoogle Play" as visible
+// text, which their names did not hold. A space now stands between the two lines of each badge. The
+// same thirteen entries moved, twice each, by that space and nothing else; same method as above.
 import { describe, it, expect, beforeAll, afterAll, beforeEach } from 'vitest';
 import { vi } from 'vitest';
 import { readFileSync } from 'node:fs';
