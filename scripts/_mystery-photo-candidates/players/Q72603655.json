@@ -552,5 +552,23 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-03T18:11:17.706Z"
+ },
+ "faceLook": {
+  "version": 1,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 4,
+  "listed": 14,
+  "removed": {
+   "file name: another player's whole name": 2,
+   "already in his lists": 6,
+   "file name: its name is about a club or a place, not him": 4,
+   "file name: a joining word": 1,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T18:36:30.536Z"
  }
 }

@@ -204,5 +204,22 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-03T18:11:27.854Z"
+ },
+ "faceLook": {
+  "version": 1,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 5,
+  "removed": {
+   "already in his lists": 1,
+   "passes everything: belongs in the main list, left for \"candidates\"": 1,
+   "playing now: not dated 2022 or later": 2,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T18:36:48.543Z"
  }
 }

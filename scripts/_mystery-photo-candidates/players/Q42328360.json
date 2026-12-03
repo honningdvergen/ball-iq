@@ -1,0 +1,136 @@
+{
+ "id": "Q42328360",
+ "name": "Lutsharel Geertruida",
+ "era": "playing now",
+ "rank": 2855,
+ "category": "Lutsharel Geertruida",
+ "categoriesOnRecord": [
+  "Lutsharel Geertruida"
+ ],
+ "p18": [
+  "Lutsharel Geertruida (Testspiel 2022-07-09) 14 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 2,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lutsharel Geertruida"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Go Ahead Eagles - Feyenoord - 53678028157.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Go Ahead Eagles - Feyenoord - 53679251479.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lutsharel Geertruida (Testspiel 2022-07-09) 14 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lutsharel_Geertruida_(Testspiel_2022-07-09)_14_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Lutsharel_Geertruida_%28Testspiel_2022-07-09%29_14_%28cropped%29.jpg/500px-Lutsharel_Geertruida_%28Testspiel_2022-07-09%29_14_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 759,
+    "original": false
+   },
+   "original": {
+    "w": 988,
+    "h": 1499,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Lutsharel_Geertruida_%28Testspiel_2022-07-09%29_14_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2022-07-09 14:17:39",
+   "object": "Lutsharel Geertruida (Testspiel 2022-07-09) 14 (cropped)",
+   "desc": "Vorbereitungsspiel für die Saison 2022/23",
+   "cats": [
+    "FC RB Salzburg gegen Feyenoord Rotterdam (Testspiel 2022-07-09)",
+    "Lutsharel Geertruida"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Lutsharel Geertruida"
+    ]
+   ],
+   "photoKey": "lutsharelgeertruidatestspiel2022070914",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "988 x 1499: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Go Ahead Eagles - Feyenoord - 53679251479 (Lutsharel Geertruida).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53679251479_(Lutsharel_Geertruida).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Go_Ahead_Eagles_-_Feyenoord_-_53679251479_%28Lutsharel_Geertruida%29.jpg/500px-Go_Ahead_Eagles_-_Feyenoord_-_53679251479_%28Lutsharel_Geertruida%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 766,
+    "original": false
+   },
+   "original": {
+    "w": 816,
+    "h": 1250,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Go_Ahead_Eagles_-_Feyenoord_-_53679251479_%28Lutsharel_Geertruida%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2024-04-25 22:05:42",
+   "object": "Go Ahead Eagles - Feyenoord - 53679251479 (Lutsharel Geertruida)",
+   "desc": "Deventer, donderdag 25 April 2024, seizoen 2023 / 2024 , competitiewedstrijd tussen Go Ahead Eagles en Feyenoord, einduitslag 1-3 (1-2)",
+   "cats": [
+    "Go Ahead Eagles v Feyenoord, 25 April 2024",
+    "Lutsharel Geertruida"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lutsharel Geertruida"
+    ]
+   ],
+   "photoKey": "goaheadeaglesfeyenoord53679251479lutsharelgeertruida",
+   "photoNumber": "53679251479",
+   "passed": [
+    "in his own category \"Lutsharel Geertruida\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "816 x 1250: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:37:19.583Z"
+}

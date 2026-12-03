@@ -543,5 +543,33 @@
   "list": [],
   "at": "2026-12-03T18:10:44.419Z",
   "sharpFloor": 600
+ },
+ "faceLook": {
+  "version": 1,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 446,
+  "removed": {
+   "file name: another player's last name": 14,
+   "file name: its name is about a club or a place, not him": 13,
+   "file name: a joining word": 48,
+   "playing now: not dated 2022 or later": 189,
+   "under 400 px, or very wide": 37,
+   "also in another person's category": 58,
+   "the same photograph twice": 3,
+   "its text names another player": 2,
+   "face: profile: not facing the camera": 34,
+   "below the top level": 2,
+   "face: no face": 16,
+   "face: more than one face": 20,
+   "face: lookingDown": 3,
+   "face: soft or blurred face": 4,
+   "face: low face confidence": 3
+  },
+  "measured": 82,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T18:36:27.540Z"
  }
 }

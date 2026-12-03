@@ -1,0 +1,64 @@
+{
+ "id": "Q7599020",
+ "name": "Stanislav Lobotka",
+ "era": "playing now",
+ "rank": 2865,
+ "category": "Stanislav Lobotka",
+ "categoriesOnRecord": [
+  "Stanislav Lobotka"
+ ],
+ "p18": [
+  "Stanislav Lobotka 2021.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stanislav Lobotka"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Memorial Quinocho (RC Celta vs Mainz 05) - 45 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 45 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 45.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 46.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Stanislav Lobotka 2021.jpg",
+   "description: another player's last name",
+   "napoli"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:37:37.564Z"
+}

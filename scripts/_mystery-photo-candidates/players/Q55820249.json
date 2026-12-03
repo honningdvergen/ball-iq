@@ -1,0 +1,1054 @@
+{
+ "id": "Q55820249",
+ "name": "Emile Smith Rowe",
+ "era": "playing now",
+ "rank": 2858,
+ "category": "Emile Smith Rowe",
+ "categoriesOnRecord": [
+  "Emile Smith Rowe"
+ ],
+ "p18": [
+  "Emile Smith Rowe 14092024 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 19,
+  "file name: its name is about a club or a place, not him": 2,
+  "file name: another player's whole name": 3,
+  "under 400 px, or very wide": 4,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 35
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emile Smith Rowe"
+   ],
+   "files": 84,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 84,
+ "someoneElse": [
+  [
+   "Alex Scott and Emile Smith Rowe 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Andrew Madley and Emile Smith Rowe 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Calvin Bassey and Emile Smith Rowe 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Emile Smith Rowe and Alex Scott 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Emile Smith Rowe and Craig Pawson 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Emile Smith Rowe and Kevin 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Emile Smith Rowe and Morgan Gibbs-White 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Emile Smith Rowe and Sander Berge 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Emile Smith Rowe, Issa Diop and Nick Woltemade 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Emile Smith Rowe, Marcos Senesi and Adam Smith 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Emile Smith Rowe, Yasin Ayari and Jan Paul van Hecke 24012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Fulham v West Ham United 14092024 (3).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Fulham v West Ham United 14092024 (7).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Fulham vs Brighton & Hove Albion 24012026 (4).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham vs Leicester City 24082024.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Jack Harrison, Antonee Robinson and Emile Smith Rowe 13092025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joe Willock and Emile Smith Rowe 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Marco Silva giving advice on 14092024 (1).jpg",
+   "another player's whole name",
+   "marco silva"
+  ],
+  [
+   "Marco Silva giving advice on 14092024 (2).jpg",
+   "another player's whole name",
+   "marco silva"
+  ],
+  [
+   "Marco Silva giving advice on 14092024 (3).jpg",
+   "another player's whole name",
+   "marco silva"
+  ],
+  [
+   "Marcos Senesi and Emile Smith Rowe 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Raúl Jiménez, Emile Smith Rowe and Harry Wilson 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sander Berge, Bruno Guimarães and Emile Smith Rowe 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tyler Adams, Marcus Tavernier and Emile Smith Rowe 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Fulham Corner-Kick 09052026 (1).jpg",
+   "its text names another player",
+   "\"ryan christie\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Emile Smith Rowe 14092024 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_14092024_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Emile_Smith_Rowe_14092024_%28cropped%29.jpg/500px-Emile_Smith_Rowe_14092024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 735,
+    "h": 979,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Emile_Smith_Rowe_14092024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-09-14 17:57:32",
+   "object": "Emile Smith Rowe 14092024 (cropped)",
+   "desc": "Emile Smith Rowe walking after the Premier League match between Fulham FC and West Ham United FC",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham v West Ham United, 14 September 2024",
+    "Photographs by Timmy96 in September 2024"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe14092024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "735 x 979: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Emile Smith Rowe 14092024 (cropped2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_14092024_(cropped2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Emile_Smith_Rowe_14092024_%28cropped2%29.jpg/500px-Emile_Smith_Rowe_14092024_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 725,
+    "original": false
+   },
+   "original": {
+    "w": 1202,
+    "h": 1744,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Emile_Smith_Rowe_14092024_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-09-14 17:57:32",
+   "object": "Emile Smith Rowe 14092024 (cropped2)",
+   "desc": "Emile Smith Rowe walking after the Premier League match between Fulham FC and West Ham United FC",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham v West Ham United, 14 September 2024",
+    "Photographs by Timmy96 in September 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe14092024cropped2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1202 x 1744: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Emile Smith Rowe 04012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_04012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Emile_Smith_Rowe_04012026_%281%29.jpg/500px-Emile_Smith_Rowe_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 988,
+    "original": false
+   },
+   "original": {
+    "w": 1148,
+    "h": 2268,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Emile_Smith_Rowe_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:37:14",
+   "object": "Emile Smith Rowe 04012026 (1)",
+   "desc": "Emile Smith Rowe arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham v Liverpool, 4 January 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe040120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1148 x 2268: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Emile Smith Rowe 04012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_04012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Emile_Smith_Rowe_04012026_%282%29.jpg/500px-Emile_Smith_Rowe_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 478,
+    "original": false
+   },
+   "original": {
+    "w": 3428,
+    "h": 3277,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Emile_Smith_Rowe_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 14:28:35",
+   "object": "Emile Smith Rowe 04012026 (2)",
+   "desc": "Emile Smith Rowe training prior to the match between Fulham and Liverpool.",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham v Liverpool, 4 January 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe040120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3428 x 3277: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Emile Smith Rowe 04012026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_04012026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Emile_Smith_Rowe_04012026_%283%29.jpg/500px-Emile_Smith_Rowe_04012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 986,
+    "original": false
+   },
+   "original": {
+    "w": 1753,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Emile_Smith_Rowe_04012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 14:28:44",
+   "object": "Emile Smith Rowe 04012026 (3)",
+   "desc": "Emile Smith Rowe training prior to the match between Fulham and Liverpool.",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham v Liverpool, 4 January 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe040120263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1753 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Emile Smith Rowe 06042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_06042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Emile_Smith_Rowe_06042025_%281%29.jpg/500px-Emile_Smith_Rowe_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 803,
+    "original": false
+   },
+   "original": {
+    "w": 1540,
+    "h": 2474,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Emile_Smith_Rowe_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:38:48",
+   "object": "Emile Smith Rowe 06042025 (1)",
+   "desc": "Emile Smith Rowe arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025.",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham v Liverpool, 6 April 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe060420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1540 x 2474: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Emile Smith Rowe 13092025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_13092025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Emile_Smith_Rowe_13092025_%281%29.jpg/500px-Emile_Smith_Rowe_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 482,
+    "original": false
+   },
+   "original": {
+    "w": 2687,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Emile_Smith_Rowe_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:33:17",
+   "object": "Emile Smith Rowe 13092025 (1)",
+   "desc": "Emile Smith Rowe arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham v Leeds United, 13 September 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe130920251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2687 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Emile Smith Rowe 13092025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_13092025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Emile_Smith_Rowe_13092025_%282%29.jpg/500px-Emile_Smith_Rowe_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 555,
+    "original": false
+   },
+   "original": {
+    "w": 2018,
+    "h": 2241,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Emile_Smith_Rowe_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:33:17",
+   "object": "Emile Smith Rowe 13092025 (2)",
+   "desc": "Emile Smith Rowe arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham v Leeds United, 13 September 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe130920252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2018 x 2241: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Emile Smith Rowe 14092024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_14092024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Emile_Smith_Rowe_14092024.jpg/500px-Emile_Smith_Rowe_14092024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1328,
+    "original": false
+   },
+   "original": {
+    "w": 1202,
+    "h": 3192,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Emile_Smith_Rowe_14092024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-09-14 17:57:32",
+   "object": "Emile Smith Rowe 14092024",
+   "desc": "Emile Smith Rowe walking after the Premier League match between Fulham FC and West Ham United FC",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham v West Ham United, 14 September 2024",
+    "Photographs by Timmy96 in September 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe14092024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1202 x 3192: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Emile Smith Rowe 24012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_24012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Emile_Smith_Rowe_24012026_%282%29.jpg/500px-Emile_Smith_Rowe_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 663,
+    "original": false
+   },
+   "original": {
+    "w": 2608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Emile_Smith_Rowe_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 13:27:44",
+   "object": "Emile Smith Rowe 24012026 (2)",
+   "desc": "Emile Smith Rowe arriving at Craven Cottage prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham vs Brighton & Hove Albion, 24 January 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe240120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Emile Smith Rowe 24052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_24052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Emile_Smith_Rowe_24052026_%281%29.jpg/500px-Emile_Smith_Rowe_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 685,
+    "original": false
+   },
+   "original": {
+    "w": 2501,
+    "h": 3424,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Emile_Smith_Rowe_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 14:36:43",
+   "object": "Emile Smith Rowe 24052026 (1)",
+   "desc": "Emile Smith Rowe arriving at Craven Cottage prior to a match between Fulham and Newcastle United.",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham v Newcastle United, 24 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe240520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2501 x 3424: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Emile Smith Rowe.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Emile_Smith_Rowe.jpg/500px-Emile_Smith_Rowe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 834,
+    "original": false
+   },
+   "original": {
+    "w": 1310,
+    "h": 2184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Emile_Smith_Rowe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Quintin Soloviev",
+   "date": "2025-12-13 17:30:20",
+   "object": "Emile Smith Rowe",
+   "desc": "Emile Smith Rowe playing for Fulham against Burnley during a Premier League match on 13 December 2025.",
+   "cats": [
+    "Burnley v Fulham, 13 December 2025",
+    "Emile Smith Rowe",
+    "Photographs by Quintin Soloviev in December 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1310 x 2184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Emile Smith-Rowe 29122024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith-Rowe_29122024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Emile_Smith-Rowe_29122024.jpg/500px-Emile_Smith-Rowe_29122024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1224,
+    "original": false
+   },
+   "original": {
+    "w": 1249,
+    "h": 3057,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Emile_Smith-Rowe_29122024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:33:20",
+   "object": "Emile Smith-Rowe 29122024",
+   "desc": "Emile Smith-Rowe arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe29122024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1249 x 3057: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Emile Smith Rowe 04032026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_04032026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Emile_Smith_Rowe_04032026_%281%29.jpg/500px-Emile_Smith_Rowe_04032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Emile_Smith_Rowe_04032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-04 19:13:03",
+   "object": "Emile Smith Rowe 04032026 (1)",
+   "desc": "Emile Smith Rowe on the pitch prior to the match between Fulham and West Ham United.",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham v West Ham United, 4 March 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe040320261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Emile Smith Rowe 21032026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_21032026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Emile_Smith_Rowe_21032026_%281%29.jpg/500px-Emile_Smith_Rowe_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Emile_Smith_Rowe_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-21 16:42:48",
+   "object": "Emile Smith Rowe 21032026 (1)",
+   "desc": "Emile Smith Rowe looking on during the match between Fulham and Burnley.",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham v Burnley, 21 March 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe210320261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Emile Smith Rowe 22122025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_22122025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Emile_Smith_Rowe_22122025_%281%29.jpg/500px-Emile_Smith_Rowe_22122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Emile_Smith_Rowe_22122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-22 19:43:11",
+   "object": "Emile Smith Rowe 22122025 (1)",
+   "desc": "Emile Smith Rowe warming up prior to the match between Fulham and Nottingham Forest",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham v Nottingham Forest, 22 December 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe221220251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Emile Smith Rowe 22122025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_22122025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Emile_Smith_Rowe_22122025_%282%29.jpg/500px-Emile_Smith_Rowe_22122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Emile_Smith_Rowe_22122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-22 21:35:44",
+   "object": "Emile Smith Rowe 22122025 (2)",
+   "desc": "Emile Smith Rowe during the match between Fulham and Nottingham Forest.",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham v Nottingham Forest, 22 December 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe221220252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Emile Smith Rowe 24012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_24012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Emile_Smith_Rowe_24012026_%281%29.jpg/500px-Emile_Smith_Rowe_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 449,
+    "original": false
+   },
+   "original": {
+    "w": 3851,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Emile_Smith_Rowe_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 13:27:44",
+   "object": "Emile Smith Rowe 24012026 (1)",
+   "desc": "Emile Smith Rowe arriving at Craven Cottage prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham vs Brighton & Hove Albion, 24 January 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe240120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3851 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Emile Smith Rowe 24012026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_24012026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Emile_Smith_Rowe_24012026_%283%29.jpg/500px-Emile_Smith_Rowe_24012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Emile_Smith_Rowe_24012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 14:59:54",
+   "object": "Emile Smith Rowe 24012026 (3)",
+   "desc": "Emile Smith Rowe about to run during the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham vs Brighton & Hove Albion, 24 January 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe240120263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Emile Smith Rowe 24052026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_24052026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Emile_Smith_Rowe_24052026_%282%29.jpg/500px-Emile_Smith_Rowe_24052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Emile_Smith_Rowe_24052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 16:04:37",
+   "object": "Emile Smith Rowe 24052026 (2)",
+   "desc": "Emile Smith Rowe looking on during the match between Fulham and Newcastle United.",
+   "cats": [
+    "Emile Smith Rowe",
+    "Fulham v Newcastle United, 24 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Smith Rowe"
+    ]
+   ],
+   "photoKey": "emilesmithrowe240520262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Smith Rowe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 20,
+ "at": "2026-12-03T18:37:29.768Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "Q110001765",
+ "name": "Álvaro Fernández",
+ "era": "playing now",
+ "rank": 2875,
+ "category": "Álvaro Carreras",
+ "categoriesOnRecord": [
+  "Álvaro Carreras"
+ ],
+ "p18": [
+  "ÁlvaroCarreras.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 4,
+  "a namesake": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Álvaro Carreras"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "doubts": [
+  [
+   "ÁlvaroCarreras.jpg",
+   "a namesake",
+   "a namesake is in the game and the date fits both"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:37:47.632Z"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "Q27801691",
+ "name": "David Neres",
+ "era": "playing now",
+ "rank": 2872,
+ "category": "David Neres",
+ "categoriesOnRecord": [
+  "David Neres"
+ ],
+ "p18": [
+  "Club Brugge x SL Benfica 07.png"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "a scene, by its text": 5,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "David Neres"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "URUGUAY vs BRASIL SUDAMERICANO SUB 20 (31832300484).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "URUGUAY vs BRASIL SUDAMERICANO SUB 20 (32298324300).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "URUGUAY vs BRASIL SUDAMERICANO SUB 20 (32636763576).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "URUGUAY vs BRASIL SUDAMERICANO SUB 20 (32636765156).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:37:41.662Z"
+}

@@ -816,7 +816,7 @@ async function secondOf(id) {
     // A year folder: pass 3's rule for a subcategory, a date that agrees with its year, still holds.
     const ctx = { player, category, names, index, byId, careers, paths, direct, isP18: false };
     const first = identityDoubt(m, ctx);
-    if (!first) { bump('passes everything: belongs in the main list, left for "candidates"'); continue; }
+    if (!first) { bump('passes every rule by its name and date (the main list removes it only for a reason checked later, or has it already)'); continue; }
     if (first.step !== WHOLE) { bump(first.step); continue; }
     // His name from his own category: every later identity rule still runs.
     const d = identityDoubt({ ...m, object: `${names[0]} | ${m.object || ''}` }, ctx);
@@ -1205,10 +1205,12 @@ async function faceLookOf(id, refs, embed) {
     const paths = cache.walk.files[f] || []; const direct = paths.some((p) => p.length === 1);
     const ctx = { player, category, names, index, byId, careers, paths, direct, isP18: false };
     const first = identityDoubt(m, ctx);
-    if (!first) { bump('passes everything: belongs in the main list, left for "candidates"'); continue; }
+    if (!first) { bump('passes every rule by its name and date (the main list removes it only for a reason checked later, or has it already)'); continue; }
     if (first.step !== WHOLE) { bump(first.step); continue; }
     const d = identityDoubt({ ...m, object: `${names[0]} | ${m.object || ''}` }, ctx);
     if (d) { bump(d.step); continue; }
+    const x = otherInDescription(`${m.object || ''}. ${m.desc || ''}`, player, people, known);
+    if (x) { bump(`description: ${x.how}`); continue; }
     if (metas.some((x2) => photoKey(x2.file) === photoKey(m.file))) { bump('the same photograph twice'); continue; }
     metas.push({ ...m, paths, direct, isP18: false, how: 'face match' });
   }

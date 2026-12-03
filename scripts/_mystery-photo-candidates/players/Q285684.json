@@ -1,0 +1,162 @@
+{
+ "id": "Q285684",
+ "name": "Marten de Roon",
+ "era": "playing now",
+ "rank": 2931,
+ "category": "Marten de Roon",
+ "categoriesOnRecord": [
+  "Marten de Roon"
+ ],
+ "p18": [
+  "Marten de Roon (2).JPG"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marten de Roon"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marten de Roon (2).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Marten_de_Roon_(2).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Marten_de_Roon_%282%29.JPG/500px-Marten_de_Roon_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1197,
+    "h": 1596,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Marten_de_Roon_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2015-08-30",
+   "object": "Marten de Roon (2)",
+   "desc": "Marten de Roon, calciatore olandese, con la maglia dell'Atalanta",
+   "cats": [
+    "Marten de Roon"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marten de Roon"
+    ]
+   ],
+   "photoKey": "martenderoon2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1197 x 1596: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Marten de Roon (1).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Marten_de_Roon_(1).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Marten_de_Roon_%281%29.JPG/500px-Marten_de_Roon_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1293,
+    "h": 1724,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Marten_de_Roon_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2015-08-30",
+   "object": "Marten de Roon (1)",
+   "desc": "Gaetano Monachello, calciatore olandese, con la maglia dell'Atalanta",
+   "cats": [
+    "Marten de Roon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marten de Roon"
+    ]
+   ],
+   "photoKey": "martenderoon1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marten de Roon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1293 x 1724: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Marten de Roon 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marten_de_Roon_03.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Marten_de_Roon_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 431,
+    "h": 574,
+    "original": true
+   },
+   "original": {
+    "w": 431,
+    "h": 574,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Marten_de_Roon_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2016-05-16",
+   "object": "Marten de Roon 03",
+   "desc": "Marten de Roon, dutch footballer",
+   "cats": [
+    "Marten de Roon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marten de Roon"
+    ]
+   ],
+   "photoKey": "martenderoon03",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marten de Roon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "431 x 574: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:37:59.588Z"
+}

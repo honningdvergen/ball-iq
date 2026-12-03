@@ -1,0 +1,173 @@
+{
+ "id": "Q100602910",
+ "name": "Hugo Ekitike",
+ "era": "playing now",
+ "rank": 2877,
+ "category": "Hugo Ekitike",
+ "categoriesOnRecord": [
+  "Hugo Ekitike"
+ ],
+ "p18": [
+  "Hugo Ekitike (PSG 2023).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hugo Ekitike"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Renato Sanches (PSG 2023).jpg",
+   "another player's whole name",
+   "renato sanches"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hugo Ekitike (PSG 2023).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hugo_Ekitike_(PSG_2023).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Hugo_Ekitike_%28PSG_2023%29.jpg/500px-Hugo_Ekitike_%28PSG_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 936,
+    "original": false
+   },
+   "original": {
+    "w": 1303,
+    "h": 2439,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Hugo_Ekitike_%28PSG_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2023-01-23 22:29:55",
+   "object": "Hugo Ekitike (PSG 2023)",
+   "desc": "Hugo Ekitike (PSG 2023)",
+   "cats": [
+    "Hugo Ekitike",
+    "US Pays de Cassel v Paris Saint-Germain, 23 January 2023"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Hugo Ekitike"
+    ]
+   ],
+   "photoKey": "hugoekitikepsg2023",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1303 x 2439: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Hugo Ekitike (PSG 2023) (cropped2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hugo_Ekitike_(PSG_2023)_(cropped2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Hugo_Ekitike_%28PSG_2023%29_%28cropped2%29.jpg/500px-Hugo_Ekitike_%28PSG_2023%29_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 710,
+    "original": false
+   },
+   "original": {
+    "w": 1042,
+    "h": 1479,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Hugo_Ekitike_%28PSG_2023%29_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2023-01-23 22:29:55",
+   "object": "Hugo Ekitike (PSG 2023) (cropped2)",
+   "desc": "Hugo Ekitike (PSG 2023)",
+   "cats": [
+    "Hugo Ekitike",
+    "US Pays de Cassel v Paris Saint-Germain, 23 January 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hugo Ekitike"
+    ]
+   ],
+   "photoKey": "hugoekitikepsg2023cropped2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hugo Ekitike\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1042 x 1479: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Hugo Ekitike (PSG 2023) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hugo_Ekitike_(PSG_2023)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Hugo_Ekitike_%28PSG_2023%29_%28cropped%29.jpg/500px-Hugo_Ekitike_%28PSG_2023%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 413,
+    "original": false
+   },
+   "original": {
+    "w": 1126,
+    "h": 929,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Hugo_Ekitike_%28PSG_2023%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2023-01-23 22:29:55",
+   "object": "Hugo Ekitike (PSG 2023) (cropped)",
+   "desc": "Hugo Ekitike (PSG 2023)",
+   "cats": [
+    "Hugo Ekitike"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hugo Ekitike"
+    ]
+   ],
+   "photoKey": "hugoekitikepsg2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hugo Ekitike\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1126 x 929: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:37:55.599Z"
+}

@@ -1,0 +1,134 @@
+{
+ "id": "Q50628268",
+ "name": "Zeki Çelik",
+ "era": "playing now",
+ "rank": 2857,
+ "category": "Zeki Çelik",
+ "categoriesOnRecord": [
+  "Zeki Çelik"
+ ],
+ "p18": [
+  "Zeki çelik 2020.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Zeki Çelik"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "RC Lens - Lille OSC (17-09-2021) 15.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 74.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zeki çelik 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zeki_%C3%A7elik_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Zeki_%C3%A7elik_2020.jpg/500px-Zeki_%C3%A7elik_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 924,
+    "original": false
+   },
+   "original": {
+    "w": 535,
+    "h": 989,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Zeki_%C3%A7elik_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "soccer.ru",
+   "date": "2020-10-11",
+   "object": "Zeki çelik 2020",
+   "desc": "xeki çelik",
+   "cats": [
+    "Zeki Çelik"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Zeki Çelik"
+    ]
+   ],
+   "photoKey": "zekicelik2020",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "535 x 989: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Zeki Çelik (LOSC).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zeki_%C3%87elik_(LOSC).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Zeki_%C3%87elik_%28LOSC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 474,
+    "h": 805,
+    "original": true
+   },
+   "original": {
+    "w": 474,
+    "h": 805,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Zeki_%C3%87elik_%28LOSC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2019-10-02 21:13:33",
+   "object": "Zeki Çelik (LOSC)",
+   "desc": "Zeki Çelik (LOSC)",
+   "cats": [
+    "Zeki Çelik"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zeki Çelik"
+    ]
+   ],
+   "photoKey": "zekiceliklosc",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zeki Çelik\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "474 x 805: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:37:23.579Z"
+}

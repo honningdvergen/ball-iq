@@ -1,0 +1,163 @@
+{
+ "id": "Q713627",
+ "name": "Lukas Hradecky",
+ "era": "playing now",
+ "rank": 2861,
+ "category": "Lukas Hradecky",
+ "categoriesOnRecord": [
+  "Lukas Hradecky"
+ ],
+ "p18": [
+  "Lukáš Hrádecký August 2018.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lukas Hradecky"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lukáš Hrádecký August 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luk%C3%A1%C5%A1_Hr%C3%A1deck%C3%BD_August_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Luk%C3%A1%C5%A1_Hr%C3%A1deck%C3%BD_August_2018.jpg/500px-Luk%C3%A1%C5%A1_Hr%C3%A1deck%C3%BD_August_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Luk%C3%A1%C5%A1_Hr%C3%A1deck%C3%BD_August_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fuguito",
+   "date": "2018-08-19 14:07:28",
+   "object": "Lukáš Hrádecký August 2018",
+   "desc": "Lukáš Hrádecký, finnischer Fußballtorwart",
+   "cats": [
+    "Lukas Hradecky",
+    "Sportspeople from Finland in 2018"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Lukas Hradecky"
+    ]
+   ],
+   "photoKey": "lukashradeckyaugust2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Lukas hradecky.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_hradecky.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Lukas_hradecky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 465,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 465,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Lukas_hradecky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Petteri Lehtonen / BEAT at Finnish Wikipedia",
+   "date": "07-10-2011",
+   "object": "Lukas hradecky",
+   "desc": "Jalkapalloilija Lukas Hradecky",
+   "cats": [
+    "Lukas Hradecky"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lukas Hradecky"
+    ]
+   ],
+   "photoKey": "lukashradecky",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lukas Hradecky\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "465 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Lukáš Hrádecký, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luk%C3%A1%C5%A1_Hr%C3%A1deck%C3%BD,_2022-07-31,_Saisoner%C3%B6ffnung_Bayer_04,_Leverkusen_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Luk%C3%A1%C5%A1_Hr%C3%A1deck%C3%BD%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg/500px-Luk%C3%A1%C5%A1_Hr%C3%A1deck%C3%BD%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 648,
+    "original": false
+   },
+   "original": {
+    "w": 2976,
+    "h": 3856,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Luk%C3%A1%C5%A1_Hr%C3%A1deck%C3%BD%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pyaet",
+   "date": "2022-07-31 13:45:13",
+   "object": "Lukáš Hrádecký, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1)",
+   "desc": "Lukáš Hrádecký auf der Saisoneröffnung 2022/23 von Bayer 04 Leverkusen",
+   "cats": [
+    "Lukas Hradecky"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lukas Hradecky"
+    ]
+   ],
+   "photoKey": "lukashradecky20220731saisoneroffnungbayer04leverkusen1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lukas Hradecky\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2976 x 3856: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:37:33.590Z"
+}
