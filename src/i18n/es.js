@@ -1574,13 +1574,13 @@ export default {
   'mp.loadRoomFail': 'No se ha podido cargar la sala',
   'mp.closedSub': 'Quien la creó la cerró antes de que llegaras. Pídele un enlace nuevo, o juega al reto de hoy mientras tanto.',
   'mp.notFound': 'La sala no existe o ya no está activa',
-  'mp.playD7': 'Juega al Daily 7 de hoy',
+  'mp.playD7': 'Juega al Daily 7 de hoy', // Not yet read by a native reviewer (round 8, 3 Dec 2026)
   'mp.requestFail': 'No se ha podido enviar la solicitud. Vuelve a intentarlo',
   'mp.saveAddOne': 'Guarda tus estadísticas y añade a {name} como colega', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'mp.saveAddMany': 'Guarda tus estadísticas y añade a estos jugadores como colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'mp.them': 'tu rival',
   'mp.rivals': 'Tus rivales',
-  'mp.gg': 'Buen partido. Sigue jugando contra ellos',
+  'mp.gg': 'Buen partido. Sigue jugando contra ellos', // Not yet read by a native reviewer (round 8, 3 Dec 2026)
   'mp.played': 'Habéis jugado {n} veces',
   'mp.playerLc': 'jugador',
   'mp.reqSent': 'Solicitud enviada',
@@ -1598,24 +1598,24 @@ export default {
   'mp.youLonger': 'Has aguantado más',
   'mp.theyLonger': '{name} ha aguantado más',
   'mp.they': 'Tu rival',
-  'mp.h2hLead': 'Vas ganando {a} a {b} en total',
-  'mp.h2hTrail': '{name} va ganando {a} a {b} en total',
-  'mp.h2hLevel': 'Empate {a} a {b} en total',
+  'mp.h2hLead': 'Vas ganando {a} a {b} en total', // Not yet read by a native reviewer (round 8, 3 Dec 2026)
+  'mp.h2hTrail': '{name} va ganando {a} a {b} en total', // Not yet read by a native reviewer (round 8, 3 Dec 2026)
+  'mp.h2hLevel': 'Empate {a} a {b} en total', // Not yet read by a native reviewer (round 8, 3 Dec 2026)
   'mp.youCap': 'Tú',
   'mp.gameOver': 'Fin de la partida',
   'mp.leftEarly': 'Tu colega se fue antes del pitido inicial',
-  'mp.draw': 'Empate',
-  'mp.youLongest': 'Has aguantado más que nadie',
-  'mp.youWon': 'Has ganado',
+  'mp.draw': 'Empate', // Not yet read by a native reviewer (round 8, 3 Dec 2026)
+  'mp.youLongest': 'Has aguantado más que nadie', // Not yet read by a native reviewer (round 8, 3 Dec 2026)
+  'mp.youWon': 'Has ganado', // Not yet read by a native reviewer (round 8, 3 Dec 2026)
   'mp.theyLongest': '{name} ha aguantado más que nadie',
   'mp.theyWin': 'Gana {name}',
-  'mp.nothingScored': 'No ha puntuado nadie.',
+  'mp.nothingScored': 'No ha puntuado nadie.', // Not yet read by a native reviewer (round 8, 3 Dec 2026)
   'mp.allOut': 'Todos eliminados en la P{q}',
   'mp.finished': 'Has quedado {r}',
   'mp.finishedPlace': 'Has quedado en el puesto {r}',
   'mp.xp': '+{n} XP ganados ⚡',
-  'mp.draws_one': ', {n} empate',
-  'mp.draws_other': ', {n} empates',
+  'mp.draws_one': ', {n} empate', // Not yet read by a native reviewer (round 8, 3 Dec 2026)
+  'mp.draws_other': ', {n} empates', // Not yet read by a native reviewer (round 8, 3 Dec 2026)
   'mp.lastStanding': 'El último en pie',
   'mp.finalScores': 'Puntuación final',
   'mp.koRule': 'Caer más tarde = mejor puesto',
@@ -1634,7 +1634,7 @@ export default {
   'mp.sitOut': 'Quien no esté listo se quedará fuera de esta.',
   'mp.settingUpShort': 'Preparando…',
   'mp.oppGone': '¿Se ha ido tu rival? Crea una sala nueva',
-  'mp.shareResult': 'Compartir resultado',
+  'mp.shareResult': 'Compartir resultado', // Not yet read by a native reviewer (round 8, 3 Dec 2026)
   'mp.hideQs': 'OCULTAR LAS PREGUNTAS ▴',
   'mp.reviewQs': 'REPASAR LAS {n} PREGUNTAS DE ESTA RONDA ▾',
   'mp.reported': '✓ Reportada',
