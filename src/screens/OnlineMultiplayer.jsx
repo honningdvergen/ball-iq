@@ -1313,7 +1313,8 @@ function AddFriendRow({ players, myUserId, isAnonUser, openAuthPrompt, gamePlaye
    does not contain the visible words (WCAG 2.5.3, label-content-name-mismatch).
    Now the words name it and the player's name describes it (aria-describedby).
 
-   A name that will not fit in two lines beside the pill (a very long name at
+   A name that will not fit in two lines beside the pill (one line, with the
+   "You've played 4 times" line under it, on a rival's row) (a very long name at
    320, or Larger Text) makes the row tight: "Request sent" says "Sent", and
    Add mate, as a last resort, becomes a 36 round button with the same icon,
    named "Add mate" by aria-label since it has no words to show. */
@@ -1338,7 +1339,12 @@ function FriendOfferRow({ p, played, done, busy, onSend }) {
         return;
       }
       const lh = parseFloat(getComputedStyle(el).lineHeight) || parseFloat(getComputedStyle(el).fontSize) * 1.25;
-      if (el.getBoundingClientRect().height > lh * 2 + 1 || el.scrollWidth > el.clientWidth + 0.5) {
+      // A rival's row also says how often you have played, on a second line, so
+      // its name has one line to itself; any other name may take two.
+      const sub = nameRef.current.querySelector('.mp-offer-played');
+      const lines = sub ? 1 : 2;
+      if (el.getBoundingClientRect().height > lh * lines + 1 || el.scrollWidth > el.clientWidth + 0.5
+        || (sub && sub.scrollWidth > sub.clientWidth + 0.5)) {
         tightAt.current = w;
         setTight(true);
       }
