@@ -27,4 +27,16 @@ describe('the sign-in path after design batch 4', () => {
     expect(i).toBeGreaterThan(0); expect(j).toBeGreaterThan(i);
     expect(login).toContain("if (taken) { fail('au.userTaken'); setLoading(false); return }");
   });
+  it('a field error from a submit focuses that field, caret at the end, every field reachable', async () => {
+    const { ERROR_FIELD } = await import('../../src/lib/signinErrors.js');
+    const map = login.match(/const FIELD_INPUT = (\{[^}]+\})/)[1];
+    const FIELD_INPUT = Function(`return ${map}`)();
+    for (const field of new Set(Object.values(ERROR_FIELD))) {
+      expect(FIELD_INPUT[field], field).toBeTruthy();
+      expect(login, field).toContain(`name="${FIELD_INPUT[field]}"`);
+    }
+    expect(login).toContain('<form ref={formRef}');
+    expect(login).toMatch(/useEffect\(\(\) => \{\n    const field = err \? errorField\(err\.key\) : null/);
+    expect(login).toMatch(/el\.setSelectionRange\(n, n\)/);
+  });
 });

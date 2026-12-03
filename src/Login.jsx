@@ -8,6 +8,9 @@ import { t, useT } from './i18n/index.js'
 import { rich } from './i18n/rich.jsx'
 import { errorField, authErrorKey } from './lib/signinErrors.js'
 
+// The input each error field names (lib/signinErrors.js), by its name attribute.
+const FIELD_INPUT = { username: 'username', email: 'email', password: 'password', age: 'age13' }
+
 // ── Brand-moment login (Claude Design "Ball IQ Sign In" handoff) ──────────────
 // A RE-STYLE of the auth screen: progressive disclosure (choices first, email
 // form on demand), an immersive flaming-ball brand moment, and one-tap social.
@@ -198,6 +201,20 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
   const clearErr = () => setErr(null)
   // A field's error goes when that field changes.
   const clearAt = (field) => setErr((e) => (e && errorField(e.key) === field ? null : e))
+  // A field's error from a submit takes the player to that field (design,
+  // 3 Dec 2026): focus with the caret at the end, nothing selected. Only on a
+  // new error (each fail() is a new object), never while typing, which clears
+  // it. On a phone the keyboard is already up, so nothing jumps; a screen
+  // reader lands where the fix is.
+  const formRef = useRef(null)
+  useEffect(() => {
+    const field = err ? errorField(err.key) : null
+    if (!field) return
+    const el = formRef.current?.querySelector(`[name="${FIELD_INPUT[field] || field}"]`)
+    if (!el) return
+    try { el.focus({ preventScroll: false }) } catch { /* older WebViews */ }
+    try { const n = el.value?.length ?? 0; if (el.type !== 'checkbox') el.setSelectionRange(n, n) } catch { /* email inputs refuse a selection */ }
+  }, [err])
   const [loading, setLoading] = useState(false)
   const [message, setMessage] = useState('')
   // "Check your email" / "You already have an account" (design batch 4): their
@@ -605,7 +622,7 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
 
                 {banner && <div style={{ marginTop: 18 }}>{banner}</div>}
 
-                <form style={{ display: 'flex', flexDirection: 'column', gap: 14, marginTop: 22 }}
+                <form ref={formRef} style={{ display: 'flex', flexDirection: 'column', gap: 14, marginTop: 22 }}
                   onSubmit={(e) => { e.preventDefault(); if (emailBusy) return; handleSubmit() }}>
                   {isSignup && (
                     <label style={{ display: 'block' }}>
