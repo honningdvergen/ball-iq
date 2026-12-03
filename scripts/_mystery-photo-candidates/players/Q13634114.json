@@ -1,0 +1,378 @@
+{
+ "id": "Q13634114",
+ "name": "José María Giménez",
+ "era": "playing now",
+ "rank": 1040,
+ "category": "José María Giménez",
+ "categoriesOnRecord": [
+  "José María Giménez"
+ ],
+ "p18": [
+  "José María Giménez (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "not a picture": 30,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 5,
+  "his whole name is not in its name or description": 15,
+  "a relative": 1,
+  "its text names another player": 6,
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José María Giménez"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "José María Giménez",
+    "José María Giménez by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "José María Giménez",
+    "José María Giménez by year",
+    "José María Giménez in 2014"
+   ],
+   "files": 15,
+   "skipped": []
+  },
+  {
+   "path": [
+    "José María Giménez",
+    "José María Giménez by year",
+    "José María Giménez in 2015"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "José María Giménez",
+    "José María Giménez by year",
+    "José María Giménez in 2017"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "José María Giménez",
+    "José María Giménez by year",
+    "José María Giménez in 2018"
+   ],
+   "files": 25,
+   "skipped": []
+  },
+  {
+   "path": [
+    "José María Giménez",
+    "José María Giménez by year",
+    "José María Giménez in 2021"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "José María Giménez",
+    "José María Giménez by year",
+    "José María Giménez in 2022"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 70,
+ "someoneElse": [
+  [
+   "Atlético de Madrid vs UD Almería - 11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Atlético de Madrid vs UD Almería - 12 (José María Giménez).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Atlético de Madrid vs UD Almería - 12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "1 James Rodríguez.jpg",
+   "another player's whole name",
+   "james rodriguez"
+  ],
+  [
+   "Cacha & Josema - 140619-6356-jikatu (14492451184).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "2018 FIFA World Cup Group A march EGY-URU - Warm-up.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group A march URU-KSA - Anthems 2.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group A march URU-KSA - Uruguay squad.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (32).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (36).jpg",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "doubts": [
+  [
+   "Gracias Muchachos por haber dejado todo! - Thanks guys for giving all! - 140628-8053-jikatu (14347237519).jpg",
+   "a relative",
+   "\"filho\""
+  ],
+  [
+   "20171114 AUT URU 7801 (cropped) 2.jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ],
+  [
+   "20171114 AUT URU 7801.jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ],
+  [
+   "Uruguay 4 - Bolivia 2 - Camino a Rusia! - 171011-0269-jikatu (37580552676).jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ],
+  [
+   "Uruguay 4 - Bolivia 2 - Camino a Rusia! - 171011-0325-jikatu (37597143392).jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ],
+  [
+   "Uruguay 4 - Bolivia 2 - Camino a Rusia! - 171011-0378-jikatu (23776233708).jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ],
+  [
+   "Loko-AM2018 (2).jpg",
+   "its text names another player",
+   "\"jefferson farfan\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "José María Giménez (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Gim%C3%A9nez_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Jos%C3%A9_Mar%C3%ADa_Gim%C3%A9nez_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 467,
+    "h": 522,
+    "original": true
+   },
+   "original": {
+    "w": 467,
+    "h": 522,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Jos%C3%A9_Mar%C3%ADa_Gim%C3%A9nez_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-06-30 15:23:06",
+   "object": "José María Giménez (cropped)",
+   "desc": "День, когда Роналду попрощался с ЧМ. Кавани и Суарес идут дальше",
+   "cats": [
+    "2018 FIFA World Cup Match 49, Uruguay v Portugal",
+    "José María Giménez in 2018"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "José María Giménez",
+     "José María Giménez by year",
+     "José María Giménez in 2018"
+    ]
+   ],
+   "photoKey": "josemariagimenez",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "467 x 522: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "José María Giménez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Gim%C3%A9nez.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Jos%C3%A9_Mar%C3%ADa_Gim%C3%A9nez.jpg/500px-Jos%C3%A9_Mar%C3%ADa_Gim%C3%A9nez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 758,
+    "h": 1137,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Jos%C3%A9_Mar%C3%ADa_Gim%C3%A9nez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-06-30 15:23:06",
+   "object": "José María Giménez",
+   "desc": "День, когда Роналду попрощался с ЧМ. Кавани и Суарес идут дальше",
+   "cats": [
+    "2018 FIFA World Cup Match 49, Uruguay v Portugal",
+    "José María Giménez in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "José María Giménez",
+     "José María Giménez by year",
+     "José María Giménez in 2018"
+    ]
+   ],
+   "photoKey": "josemariagimenez",
+   "photoNumber": null,
+   "passed": [
+    "in \"José María Giménez > José María Giménez by year > José María Giménez in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "758 x 1137: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "20171114 AUT URU 4522.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_4522.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/20171114_AUT_URU_4522.jpg/500px-20171114_AUT_URU_4522.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1652,
+    "h": 1101,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/20171114_AUT_URU_4522.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2017-11-14 20:42:01",
+   "object": "20171114 AUT URU 4522",
+   "desc": "Wien, Österreich, 14.11.2017, Sport, Fussball, OEFB Freundschaftliches Laenderspiel - Österreich vs Uruguay. Bild zeigt Jose Maria Gimenez (URU).",
+   "cats": [
+    "AUT vs. URU 2017-11-14",
+    "José María Giménez in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "José María Giménez",
+     "José María Giménez by year",
+     "José María Giménez in 2017"
+    ]
+   ],
+   "photoKey": "20171114auturu4522",
+   "photoNumber": null,
+   "passed": [
+    "in \"José María Giménez > José María Giménez by year > José María Giménez in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1652 x 1101: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Loko-AM2018 tren (19).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loko-AM2018_tren_(19).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Loko-AM2018_tren_%2819%29.jpg/500px-Loko-AM2018_tren_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 700,
+    "original": false
+   },
+   "original": {
+    "w": 714,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Loko-AM2018_tren_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-03-17 11:50:09",
+   "object": "Loko-AM2018 tren (19)",
+   "desc": "José María Giménez",
+   "cats": [
+    "23-year-old human males",
+    "FC Lokomotiv Moscow vs. Atlético de Madrid, 15 March 2018",
+    "José María Giménez in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "José María Giménez",
+     "José María Giménez by year",
+     "José María Giménez in 2018"
+    ]
+   ],
+   "photoKey": "lokoam2018tren19",
+   "photoNumber": null,
+   "passed": [
+    "in \"José María Giménez > José María Giménez by year > José María Giménez in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "714 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:12:21.604Z"
+}

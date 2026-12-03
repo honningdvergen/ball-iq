@@ -1,0 +1,271 @@
+{
+ "id": "Q356797",
+ "name": "Joel Campbell",
+ "era": "playing now",
+ "rank": 1974,
+ "category": "Joel Campbell",
+ "categoriesOnRecord": [
+  "Joel Campbell"
+ ],
+ "p18": [
+  "Joel Campbell.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 8,
+  "file name: its name is about a club or a place, not him": 2,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joel Campbell"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Arsenal U21s Vs West Brom (18235281420).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Jose Miguel Cubero, David Ramírez and Joel Campbell (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jose Miguel Cubero, David Ramírez and Joel Campbell.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "New England Revolution vs Liga Deportivo Alajuense 2024-03-06 53572538416.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "New England Revolution vs Liga Deportivo Alajuense 2024-03-06 53572538446.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "New England Revolution vs Liga Deportivo Alajuense 2024-03-06 53572539221.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "New England Revolution vs Liga Deportivo Alajuense 2024-03-06 53572863199.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (02).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (14).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (20).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Community Shield 34 - Joel Campbell makes his debut (14698312340).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Aaron Ramsey in 2014\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Joel Campbell.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joel_Campbell.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Joel_Campbell.jpg/500px-Joel_Campbell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 708,
+    "original": false
+   },
+   "original": {
+    "w": 958,
+    "h": 1356,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Joel_Campbell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "https://www.flickr.com/photos/hallison97photo/",
+   "date": "2014-08-28",
+   "object": "Joel Campbell",
+   "desc": "Arsenal player Joel Campbell",
+   "cats": [
+    "Joel Campbell"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Joel Campbell"
+    ]
+   ],
+   "photoKey": "joelcampbell",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "958 x 1356: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Joel Campbell'14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Joel_Campbell%2714.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Joel_Campbell%2714.JPG/500px-Joel_Campbell%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 794,
+    "original": false
+   },
+   "original": {
+    "w": 1534,
+    "h": 2436,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Joel_Campbell%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ultraslansi",
+   "date": "2014-12-09 22:32:27",
+   "object": "Joel Campbell'14",
+   "desc": "Joel Campbell",
+   "cats": [
+    "Joel Campbell"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joel Campbell"
+    ]
+   ],
+   "photoKey": "joelcampbell14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joel Campbell\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1534 x 2436: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Joel Campbell 28.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joel_Campbell_28.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Joel_Campbell_28.jpg/500px-Joel_Campbell_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3579,
+    "h": 2387,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Joel_Campbell_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "joshjdss",
+   "date": "2016-03-13 14:07:02",
+   "object": "Joel Campbell 28",
+   "desc": "Joel Campbell of Arsenal on the ball during the game against Watford.",
+   "cats": [
+    "Joel Campbell"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joel Campbell"
+    ]
+   ],
+   "photoKey": "joelcampbell28",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joel Campbell\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3579 x 2387: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Joel Campbell - Arsenal U21.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joel_Campbell_-_Arsenal_U21.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Joel_Campbell_-_Arsenal_U21.jpg/500px-Joel_Campbell_-_Arsenal_U21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 843,
+    "original": false
+   },
+   "original": {
+    "w": 687,
+    "h": 1158,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Joel_Campbell_-_Arsenal_U21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "joshjdss",
+   "date": "2014-08-28 19:14",
+   "object": "Joel Campbell - Arsenal U21",
+   "desc": "Joel Campbell of Arsenal is marked by West Brom players.",
+   "cats": [
+    "Emirates Stadium",
+    "Joel Campbell"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joel Campbell"
+    ]
+   ],
+   "photoKey": "joelcampbellarsenalu21",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joel Campbell\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "687 x 1158: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:12:51.519Z"
+}

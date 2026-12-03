@@ -1,0 +1,43 @@
+{
+ "id": "Q6752290",
+ "name": "Manu Trigueros",
+ "era": "playing now",
+ "rank": 1148,
+ "category": "Manu Trigueros",
+ "categoriesOnRecord": [
+  "Manu Trigueros"
+ ],
+ "p18": [
+  "Manu Trigueros.JPG"
+ ],
+ "removed": {
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 11,
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Manu Trigueros"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "doubts": [
+  [
+   "Manu Trigueros.JPG",
+   "description: another player's last name",
+   "vila"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:12:25.513Z"
+}
