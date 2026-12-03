@@ -8802,7 +8802,9 @@ function AppInner() {
                   <div style={{fontSize:14,fontWeight:800,color:"var(--t1)",letterSpacing:"-0.2px"}}>{t("pn.title")}</div>
                   <div style={{fontSize:12.5,color:"var(--t2)",lineHeight:1.4,marginTop:2}}>{t("pn.sub")}</div>
                 </div>
+                {/* .hit44 on both: Add drew 31 tall and Later 33 by 40. */}
                 <button
+                  className="hit44"
                   onClick={() => { dismissPhotoNudge(); loopEvent('photo-nudge-tap'); setTab('profile'); setScreen('home'); }}
                   style={{flexShrink:0,padding:"8px 14px",borderRadius:999,background:"var(--s2)",border:"1px solid var(--border2)",color:"var(--t1)",WebkitTextFillColor:"var(--t1)",fontFamily:"inherit",fontSize:13,fontWeight:800,cursor:"pointer"}}
                 >
@@ -8810,8 +8812,8 @@ function AppInner() {
                 </button>
                 {/* A nudge you cannot decline is a wall. */}
                 <button
+                  className="hit44"
                   onClick={() => { dismissPhotoNudge(); loopEvent('photo-nudge-dismiss'); }}
-                  aria-label={t("lg.notNow")}
                   style={{flexShrink:0,padding:"9px 6px",background:"none",border:"none",color:"var(--t3)",fontFamily:"inherit",fontSize:13,fontWeight:700,cursor:"pointer"}}
                 >
                   {t("pn.later")}
