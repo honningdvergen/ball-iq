@@ -423,7 +423,7 @@
   "at": "2026-12-03T18:42:57.663Z"
  },
  "faceLook": {
-  "version": 2,
+  "version": 4,
   "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
   "references": 3,
   "listed": 12,
@@ -434,12 +434,12 @@
    "already in his lists": 4,
    "description: another player's last name": 1,
    "playing now: not dated 2020 or later": 3,
-   "also in another person's category": 1
+   "face: no face": 1
   },
-  "measured": 0,
+  "measured": 1,
   "kept": 0,
   "list": [],
   "single": false,
-  "at": "2026-12-03T18:46:03.674Z"
+  "at": "2026-12-03T20:22:09.038Z"
  }
 }
