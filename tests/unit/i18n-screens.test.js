@@ -26,6 +26,14 @@
 // (the scouting report and Share, 17) and, for a signed-in player, <div class="profile-col-below
 // pd-wide-only"> (the full journey, the friends block and leaderboard, the second badge grid, 14).
 // Nothing a phone shows moved. Script: r8c-golden.py in the round 8 scratchpad.
+// INTENDED CHANGE, 3 Dec 2026 (round 8, P7 put on R8-A's guest kit): a not-signed-in player's page has
+// no block under the column any more (it was hidden on a phone, and from 1024 up the kit splits in two
+// columns of its own). Three entries were replaced, and only those: "profile: guest, first visit (the
+// example card)", "profile: guest, 4 answered, example dismissed" and "profile: anonymous invite
+// player, rated". The golden was proven to re-serialise byte for byte first, the new render was dumped
+// with a temporary copy of this test (93 of 96 entries byte-identical), and each of the three, rewritten
+// by one rule, equals its new render byte for byte. The rule: <div class="profile-col-below"> is cut
+// whole, with its own closing tag. Script: r8ac-golden2.py in the round 8 scratchpad.
 // INTENDED CHANGE, 3 Dec 2026 (the results card: marks with a shape and a new best told on the card,
 // design batch 3; Alex, 11:41 Oslo: "Yes, build them"). Five entries were replaced, and only those: the
 // four "results: ..." entries that draw the card's marks or its best line, and "results: daily 7 on 5,
@@ -830,7 +838,8 @@ describe('no copy left behind in the source', () => {
   it('each screen component subscribes to the language (useT/useLang), so a switch re-renders it', () => {
     for (const f of FILES) expect(read(f), f).toMatch(/useT\(\)|useLang\(\)/);
     const p = read('screens/ProfileScreen.jsx');
-    for (const fn of ['function CropModal(', 'function FriendsSection(', 'function FriendProfileScreenImpl(', 'function BlockedUsersScreenImpl(', 'function ProfileScreenImpl(']) {
+    // (FriendsSection left this list on 3 Dec 2026, round 8: nothing drew it any more, and it went.)
+    for (const fn of ['function CropModal(', 'function FriendProfileScreenImpl(', 'function BlockedUsersScreenImpl(', 'function ProfileScreenImpl(']) {
       expect(p.slice(p.indexOf(fn), p.indexOf(fn) + 1200), fn).toMatch(/const t = useT\(\);/);
     }
     const app = read('App.jsx');

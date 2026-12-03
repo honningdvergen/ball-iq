@@ -204,22 +204,23 @@ describe('the screens behind its rows', () => {
 
 describe('the wide window is the phone\'s page, and the not-signed-in Profile kept its own', () => {
   it('a wide window draws nothing of its own (3 Dec 2026, round 8; Alex said yes to P7)', () => {
-    // Gone: the rating card and league grid, the scouting report and Share, and for a signed-in
-    // player the lower column (the full journey, the friends block and its leaderboard by score,
-    // the second badge grid). The lower column is a not-signed-in player's only.
-    expect(PROFILE).not.toMatch(/className="pd-left"|className="profile-col-right"|pd-wide-only/);
-    expect(PROFILE).toContain('{guestView && (\n      <div className="profile-col-below">');
-    expect(APPCSS).not.toMatch(/\.pd-left|\.profile-col-right|pd-wide-only|\.pd-rating|\.pd-scout|\.pd-share/);
+    // Gone: the rating card and league grid, the scouting report and Share, and the lower column
+    // (the full journey, the friends block and its leaderboard by score, the second badge grid), for
+    // every player: a not-signed-in player's went when P7 was put on R8-A's guest kit, and
+    // FriendsSection, which only that column drew, with it.
+    expect(PROFILE).not.toMatch(/className="pd-left"|className="profile-col-right"|pd-wide-only|profile-col-below|function FriendsSection\(/);
+    expect(APPCSS).not.toMatch(/\.pd-left|\.profile-col-right|pd-wide-only|\.pd-rating|\.pd-scout|\.pd-share|profile-col-below/);
     for (const k of Object.keys(GOLDEN).filter((n) => n.startsWith('profile: '))) {
-      expect(GOLDEN[k], k).not.toMatch(/class="pd-left"|class="profile-col-right"|pd-wide-only|friends-lb/);
+      expect(GOLDEN[k], k).not.toMatch(/class="pd-left"|class="profile-col-right"|pd-wide-only|friends-lb|profile-col-below/);
     }
-    for (const k of Object.keys(GOLDEN).filter((n) => n.startsWith('profile: ') && !/^profile: (guest|anonymous)/.test(n))) {
-      expect(GOLDEN[k], k).not.toContain('profile-col-below');
-    }
-    // A signed-in player's two columns are the phone's pieces (signedPhone, `wide`): the card on
-    // the left, MATES on the right, NEXT UP and Badges where the columns end most nearly level.
+    // A player's two columns are the phone's pieces (signedPhone and guestKit, `wide`): the card on
+    // the left, MATES (or, not signed in, the account) on the right, NEXT UP and Badges where the
+    // columns end most nearly level (kitPlan).
     expect(PROFILE).toContain('if (!wide) return <div className="sp">{cardEl}{recalEl}{matesEl}{nextEl}{badgesEl}</div>;');
     expect(PROFILE).toContain('<div className="sp sp-wide">');
+    expect(PROFILE).toContain('<div className="sp sp-wide gp-kit">');
+    expect(PROFILE).toContain('const kitPlan = (hLeft, hRight, hNext, hBadges) => {');
+    expect((PROFILE.match(/kitPlan\(/g) || []).length).toBe(2); // the two columns that use it
     expect(CSS).toContain('.profile-screen .sp-wide{display:grid;grid-template-columns:1.15fr 0.85fr;');
     // An installed app keeps the phone's page at every width.
     expect(PROFILE).toContain('const WIDE_MQ = ["(min-width: 1024px)", "(display-mode: standalone)"];');

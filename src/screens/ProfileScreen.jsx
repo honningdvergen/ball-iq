@@ -235,6 +235,24 @@ const GUEST_DAILY = {
   top10: { game: "Top 10", sub: "home.top10.sub", Icon: ListOrdered },
   mystery: { game: "Mystery Player", sub: "home.mystery.sub", Icon: UserRoundSearch },
 };
+// THE WIDE WINDOW'S BALANCE (round 8). The heights of the kit's pieces from
+// 1024 up, in px, measured in WebKit at 1024 and 1280 (the same at both: the
+// rows have fixed heights). signedPhone and guestKit put NEXT UP and the
+// Badges row under whichever column would end first, from these.
+//   card: the kit card; count: the card still counting down (part way to a
+//   rating); recal: the one-time note under the card (not measured);
+//   acct: today's daily, the green button and its line; acctNoDaily: the
+//   button and its line alone (worked out from those, not measured);
+//   mates: MATES with no rows, mate: each row (the seat is a row);
+//   next: NEXT UP with no rows, row: each of its rows; badges: the Badges row.
+const KIT_H = { card: 393, count: 315, recal: 60, acct: 164, acctNoDaily: 79, mates: 25, mate: 56, next: 45, row: 68, badges: 82 };
+// The plan whose taller column is shortest wins; on a tie, the earlier plan.
+// Each is [NEXT UP left?, Badges left?], in order of preference.
+const kitPlan = (hLeft, hRight, hNext, hBadges) => {
+  const plans = [[0, 0], [0, 1], [1, 0], [1, 1]];
+  const tall = plans.map(([n, b]) => Math.max(hLeft + n * hNext + b * hBadges, hRight + (1 - n) * hNext + (1 - b) * hBadges));
+  return plans[tall.indexOf(Math.min(...tall))];
+};
 
 
 // ─── IMAGE CROPPER (cropperjs from CDN) ──────────────────────────────────────
@@ -467,10 +485,11 @@ function CropModal({ file, onCancel, onConfirm, onLoadError }) {
 // asks the server nothing. It loads friendships on mount and after any action
 // so counts + lists stay fresh when the user returns to the Profile tab.
 //
-// 25 Nov 2026: this was the top half of FriendsSection. It is a hook now
-// because two things on the page read it: the wide window's friends section
-// (below, unchanged) and the phone's Mates card with the screen behind its
-// "Add a mate" row. One load, one realtime channel, whichever is on screen.
+// 25 Nov 2026: this was the top half of FriendsSection. It became a hook when
+// two things on the page read it: the wide window's friends section and the
+// phone's Mates card with the screen behind its "Add a mate" row. Since round 8
+// (3 Dec 2026) the Mates card is the only one: the wide window draws it too,
+// and FriendsSection is gone.
 function useFriends({ userId, onToast }) {
   const [search, setSearch] = useState("");
   const [results, setResults] = useState([]);
@@ -708,227 +727,6 @@ function useFriends({ userId, onToast }) {
   };
 
   return { search, setSearch, results, searching, friendships, loading, loadError, loaded, blockMask, incoming, outgoing, accepted, loadFriendships, sendRequest, setStatus, cancelRequest };
-}
-
-// ─── FRIENDS SECTION ──────────────────────────────────────────────────────────
-// The wide window's friends block (search, requests, the list, the table on
-// total score). It lives inside ProfileScreen and draws what useFriends holds;
-// on a phone a signed-in player gets the Mates card instead.
-function FriendsSection({ fr, userId, currentUserScore, currentUserName, currentUserAvatar, currentUserPhoto, onChallenge, onOpenFriend, onShareProfile }) {
-  const t = useT();
-  const { search, setSearch, results, searching, friendships, loading, loadError, blockMask, incoming, outgoing, accepted, loadFriendships, sendRequest, setStatus, cancelRequest } = fr;
-
-  // Mini-leaderboard: accepted friends + me, sorted by total_score desc.
-  // Depend on `friendships` (stable state ref) not on derived `accepted` which
-  // is a fresh array every render — otherwise the memo never actually hits.
-  const leaderboard = useMemo(() => {
-    const rows = friendships
-      .filter(f => f.status === "accepted")
-      .map(f => {
-        const other = f.requester_id === userId ? f.addressee : f.requester;
-        return other ? { id: other.id, username: other.username, avatar: other.avatar, photo: other.photo, score: other.total_score || 0, isMe: false } : null;
-      })
-      .filter(Boolean)
-      // Sprint #84 AAA3: blocked users disappear from the leaderboard too.
-      .filter(r => !blockMask.has(r.id));
-    rows.push({ id: userId, username: currentUserName || tl("pf.you"), avatar: currentUserAvatar, photo: currentUserPhoto, score: currentUserScore || 0, isMe: true });
-    rows.sort((a, b) => b.score - a.score);
-    return rows;
-  }, [friendships, userId, currentUserScore, currentUserName, currentUserAvatar, currentUserPhoto, blockMask]);
-
-  const otherOf = (f) => f.requester_id === userId ? f.addressee : f.requester;
-
-  return (
-    <div className="friends-section">
-      {/* Search */}
-      <div className="friends-search-wrap">
-        <input
-          className="friends-search-inp"
-          type="search"
-          inputMode="search"
-          autoCorrect="off"
-          autoCapitalize="none"
-          placeholder={t("pf.find")}
-          value={search}
-          onChange={e => setSearch(e.target.value)}
-        />
-      </div>
-      {search.trim().length >= 2 && (
-        <div className="friends-results">
-          {searching && <div className="friends-muted">{t("pf.searching")}</div>}
-          {/* ⚠️ THE "usernames don't contain spaces" TIP WAS A LIE, and it was
-              the five-star sign-up blocker wearing a different hat.
-              UsernameSetupModal used to reject its own pre-filled suggestion
-              for containing a space; that was fixed. This half was not.
-
-              Measured in prod 2026-08-24: profiles has NO check constraint on
-              username, and 27 of 218 named accounts (12.4%) carry something
-              the tip called impossible — 17 with a space, 10 with a special
-              character. deriveUsernameFromIdentity writes them deliberately
-              (`fullName.trim().replace(/\s+/g, " ")`, collision suffix
-              `${cleaned} ${n}` — another space).
-
-              Search itself is fine: `.ilike("username", "%q%")` matches a
-              spaced name correctly. The tip only ever appeared on ZERO
-              results, i.e. exactly when someone was already failing to find a
-              friend — and it sent them off to retype the name WITHOUT the
-              space, which is the one spelling guaranteed not to match. On the
-              loop whose k-factor is already 0.23. */}
-          {!searching && results.length === 0 && (
-            <div className="friends-muted" style={{display:"flex",flexDirection:"column",gap:4}}>
-              <div>{t("pf.none")}</div>
-              <div style={{fontSize:12,color:"var(--t3)"}}>{t("pf.noneTip")}</div>
-            </div>
-          )}
-          {results.map(r => (
-            <div key={r.id} className="friends-row">
-              <div className="friends-avatar"><ProfilePic value={r.avatar} url={r.photo} name={r.username} /></div>
-              <div className="friends-meta">
-                <div className="friends-name">{r.username}</div>
-                <div className="friends-sub numeric-mono">{rich(t("pf.score"), { n: (r.total_score || 0).toLocaleString(fmtLocale()) })}</div>
-              </div>
-              <button className="friends-action" onClick={() => sendRequest(r)}>{t("pf.add")}</button>
-            </div>
-          ))}
-        </div>
-      )}
-
-      {/* Incoming pending */}
-      {incoming.length > 0 && (
-        <div className="friends-block">
-          <div className="friends-block-title">{t("pf.incoming")}</div>
-          {incoming.map(f => {
-            const p = otherOf(f);
-            if (!p) return null;
-            return (
-              <div key={f.id} className="friends-row">
-                <div className="friends-avatar"><ProfilePic value={p.avatar} url={p.photo} name={p.username} /></div>
-                <div className="friends-meta">
-                  <div className="friends-name">{p.username}</div>
-                  <div className="friends-sub numeric-mono">{rich(t("pf.score"), { n: (p.total_score || 0).toLocaleString(fmtLocale()) })}</div>
-                </div>
-                <div style={{display:"flex", gap:6}}>
-                  <button className="friends-action accept" onClick={() => setStatus(f.id, "accepted")}>{t("pf.accept")}</button>
-                  <button className="friends-action decline" onClick={() => setStatus(f.id, "declined")}>{t("pf.decline")}</button>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      )}
-
-      {/* Outgoing pending */}
-      {outgoing.length > 0 && (
-        <div className="friends-block">
-          <div className="friends-block-title">{t("pf.pending")}</div>
-          {outgoing.map(f => {
-            const p = otherOf(f);
-            if (!p) return null;
-            return (
-              <div key={f.id} className="friends-row">
-                <div className="friends-avatar"><ProfilePic value={p.avatar} url={p.photo} name={p.username} /></div>
-                <div className="friends-meta">
-                  <div className="friends-name">{p.username}</div>
-                  <div className="friends-sub">{t("pf.pendingDots")}</div>
-                </div>
-                <button className="friends-action decline" onClick={() => cancelRequest(f.id)} aria-label={t("pf.cancelReq")}>{t("st.cancel")}</button>
-              </div>
-            );
-          })}
-        </div>
-      )}
-
-      {/* Friends list */}
-      <div className="friends-block">
-        <div className="friends-block-title">{t("pf.friends")}{accepted.length > 0 ? ` · ${accepted.length}` : ""}</div>
-        {loading && accepted.length === 0 && (
-          <div style={{display:"flex",flexDirection:"column",gap:8}} aria-busy="true" aria-label={t("pf.loadingFriends")}>
-            {[0,1,2].map(i => (
-              <div key={i} style={{display:"flex",alignItems:"center",gap:12,padding:"10px 12px"}}>
-                <div className="skeleton" style={{width:38,height:38,borderRadius:"50%",flexShrink:0}} />
-                <div style={{flex:1,display:"flex",flexDirection:"column",gap:6}}>
-                  <div className="skeleton" style={{height:12,width:`${55-i*10}%`,borderRadius:6}} />
-                  <div className="skeleton" style={{height:9,width:`${35-i*5}%`,borderRadius:6}} />
-                </div>
-              </div>
-            ))}
-          </div>
-        )}
-        {/* Sprint #62 fix 2: error state takes precedence over the empty
-            state. A failed network load is otherwise indistinguishable
-            from "no friends" — users with real friends were being told
-            they had none on a flaky connection. */}
-        {!loading && loadError && (
-          <div className="friends-muted" style={{display:"flex",flexDirection:"column",gap:6}}>
-            <div>{t("pf.loadFail")}</div>
-            <button
-              onClick={loadFriendships}
-              style={{background:"transparent",border:"1px solid var(--accent)",color:"var(--accent)",borderRadius:8,padding:"6px 12px",fontSize:12,fontWeight:700,cursor:"pointer",alignSelf:"flex-start",fontFamily:"inherit"}}
-            >
-              {t("pf.retry")}
-            </button>
-          </div>
-        )}
-        {!loading && !loadError && accepted.length === 0 && (
-          <div style={{
-            background:"var(--s1)",
-            border:"1px solid var(--border)",
-            borderRadius:14,
-            padding:"22px 16px",
-            textAlign:"center",
-          }}>
-            <div style={{fontSize:32, marginBottom:8}}>👥</div>
-            <div style={{fontSize:14, fontWeight:700, color:"var(--text)", marginBottom:4}}>{t("pf.noFriends")}</div>
-            <div style={{fontSize:12, color:"var(--t2)", lineHeight:1.5, marginBottom:14}}>{t("pf.noFriendsSub")}</div>
-            <button className="share-profile-btn" style={{marginBottom:0}} onClick={onShareProfile}>{t("pf.invite")}</button>
-          </div>
-        )}
-        {accepted.map(f => {
-          const p = otherOf(f);
-          if (!p) return null;
-          return (
-            <div key={f.id} className="friends-row">
-              <button className="friends-row-tap" onClick={() => onOpenFriend && onOpenFriend(p)} aria-label={t("pf.view", { name: p.username })}>
-                <div className="friends-avatar"><ProfilePic value={p.avatar} url={p.photo} name={p.username} /></div>
-                <div className="friends-meta">
-                  <div className="friends-name">{p.username}</div>
-                  <div className="friends-sub numeric-mono">{rich(t("pf.score"), { n: (p.total_score || 0).toLocaleString(fmtLocale()) })}</div>
-                </div>
-              </button>
-              <button className="friends-action challenge" onClick={() => onChallenge && onChallenge(p)}>{t("pf.challenge")}</button>
-            </div>
-          );
-        })}
-      </div>
-
-      {/* Leaderboard */}
-      {leaderboard.length > 1 && (
-        <div className="friends-block">
-          <div className="friends-block-title">{t("pf.lb")}</div>
-          <div className="friends-lb">
-            {leaderboard.map((row, i) => {
-              const inner = (
-                <>
-                  <div className="friends-lb-rank numeric-mono">#{i + 1}</div>
-                  <div className="friends-avatar"><ProfilePic value={row.avatar} url={row.photo} name={row.username} /></div>
-                  <div className="friends-name" style={{flex:1}}>{row.username}{row.isMe && <span className="friends-you-pill" aria-label={t("pf.you")}>{t("pf.YOU")}</span>}</div>
-                  <div className="friends-lb-score numeric-mono">{row.score.toLocaleString(fmtLocale())}</div>
-                </>
-              );
-              if (row.isMe) {
-                return <div key={row.id} className="friends-lb-row you">{inner}</div>;
-              }
-              return (
-                <button key={row.id} className="friends-lb-row" onClick={() => onOpenFriend && onOpenFriend(row)}>
-                  {inner}
-                </button>
-              );
-            })}
-          </div>
-        </div>
-      )}
-    </div>
-  );
 }
 
 // ─── FRIEND PROFILE SCREEN ────────────────────────────────────────────────────
@@ -1952,12 +1750,11 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
   // the selection ring told you anything had happened. Same class as the Trail
   // keyboard reveal. `nearest` leaves an already-visible card alone; the
   // clearance for the nav bar is scroll-margin-bottom on .badge-detail-card.
-  const badgeDetailRef = useRef(null);
+  // The badge wall is the one place a badge's detail shows (round 8: the wide
+  // window's grid went).
   useEffect(() => {
     if (!selectedBadgeId) return;
-    // Two places can show a badge's detail (the wide window's grid, the phone's
-    // badge wall); only one of them is on screen.
-    const el = [wallDetailRef.current, badgeDetailRef.current].find((n) => n && n.offsetParent !== null) || badgeDetailRef.current;
+    const el = wallDetailRef.current;
     if (!el || typeof el.scrollIntoView !== "function") return;
     let reduced = false;
     try { reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch { /* no matchMedia */ }
@@ -2256,19 +2053,11 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
     // MATES on the right. NEXT UP and the Badges row go where the two columns
     // end most nearly level, so neither runs on with empty space under the other
     // (round 8; Alex dislikes space with nothing in it). Each is moved whole and
-    // keeps the phone's order. Heights measured in WebKit at 1024 and 1280 (they
-    // are the same at both, the rows have fixed heights): the card 421, the
-    // one-time note under it 60, MATES 28 and 56 a row (the seat is a row),
-    // NEXT UP 34 and 68 a row, the Badges row 90 with its gap. The plan whose
-    // taller column is shortest wins; on a tie, the earlier plan.
+    // keeps the phone's order. The heights are KIT_H's (kitPlan, at the top).
     // The screen behind a row opens in the right column; the page under it stays
     // drawn (hidden), so the focus goes back to the button that opened it.
-    const hLeft = 421 + (recalEl ? 60 : 0), hMates = 28 + 56 * (table.length + 1);
-    const hNext = 34 + 68 * (weak ? 2 : 1), hBadges = 90;
-    // Plans, in order of preference: [NEXT UP left?, Badges left?].
-    const plans = [[0, 0], [0, 1], [1, 0], [1, 1]];
-    const tall = plans.map(([n, b]) => Math.max(hLeft + n * hNext + b * hBadges, hMates + (1 - n) * hNext + (1 - b) * hBadges));
-    const [nextLeft, badgesLeft] = plans[tall.indexOf(Math.min(...tall))];
+    const [nextLeft, badgesLeft] = kitPlan(KIT_H.card + (recalEl ? KIT_H.recal : 0), KIT_H.mates + KIT_H.mate * (table.length + 1),
+      KIT_H.next + KIT_H.row * (weak ? 2 : 1), KIT_H.badges);
     const panel = sub === "ladder" ? ladderScreen() : sub === "badges" ? badgeScreen() : sub === "mates" ? matesScreen() : null;
     return (
       <div className="sp sp-wide">
@@ -2463,17 +2252,22 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
         // is the one still counting down, outside the kit's column, and the
         // rest of the column follows it.
         const guestKit = (cardEl, v) => {
-          if (sub === "ladder") return ladderScreen();
-          if (sub === "badges") return badgeScreen();
+          if (!wide && sub === "ladder") return ladderScreen();
+          if (!wide && sub === "badges") return badgeScreen();
           const nr = nextRank(xp);
           const held = badgeCount(earned, PHONE_BADGE_IDS);
           const weak = v ? v.weakest : null;
           const weakInk = weak ? inkOn(weak.color) : null;
+          const recalEl = v && (stats?.totalAnswered || 0) >= MIN_RATED_ANSWERS && !recalSeen && (
+            <div className="pd-recal" role="status">
+              <span>{rich(t("pf.recal"), { d: recalDate() })}</span>
+              <button type="button" className="pd-recal-x" aria-label={t("pf.dismiss")} onClick={dismissRecal}><X size={14} strokeWidth={2.6} aria-hidden="true" /></button>
+            </div>
+          );
           // The Needs work row is named by its own words ("Needs work, Legends · 74, Play"), with no
           // aria-label: "Play a Legends & History quiz" did not hold the words on the row (WCAG 2.5.3).
-          const rest = (
+          const nextEl = (
             <>
-              {guestAccount()}
               <div className="home-section-title">{t("dd.nextUp")}</div>
               <section className="gp-list">
                 <KitRow Icon={Award} ink="#FFC107" rgb="255,193,7" title={levelName(nr.name)}
@@ -2483,6 +2277,10 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
                     onTap={onPlayLeague ? () => onPlayLeague(weak.cat) : undefined} pill={onPlayLeague ? t("common.play") : undefined} />
                 )}
               </section>
+            </>
+          );
+          const badgesEl = (
+            <>
               <section className="gp-list sp-gap">
                 <KitRow Icon={Medal} ink="var(--t2)" rgb="155,160,184" title={t("sp.badges")} sub={t("sp.nOfM", { n: held.n, m: held.m })}
                   onTap={() => { setSelectedBadgeId(null); openSub("badges"); }} />
@@ -2494,17 +2292,27 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
               )}
             </>
           );
-          if (!v) return <>{cardEl}<div className="sp gp-kit">{rest}</div></>;
+          if (!wide) {
+            const rest = <>{guestAccount()}{nextEl}{badgesEl}</>;
+            if (!v) return <>{cardEl}<div className="sp gp-kit">{rest}</div></>;
+            return <div className="sp gp-kit">{cardEl}{recalEl}{rest}</div>;
+          }
+          // THE WIDE WINDOW, as a signed-in player's (signedPhone): the card on
+          // the left (the kit card, or the one still counting down), the
+          // account where MATES is on the right, and NEXT UP with the Badges
+          // row under whichever column ends first (kitPlan, KIT_H). The screen
+          // behind a row opens in the right column.
+          const hasDaily = (openDailies || []).some((d) => d && GUEST_DAILY[d.key]);
+          const [nextLeft, badgesLeft] = kitPlan((v ? KIT_H.card : KIT_H.count) + (recalEl ? KIT_H.recal : 0), hasDaily ? KIT_H.acct : KIT_H.acctNoDaily,
+            KIT_H.next + KIT_H.row * (weak ? 2 : 1), KIT_H.badges);
+          const panel = sub === "ladder" ? ladderScreen() : sub === "badges" ? badgeScreen() : null;
           return (
-            <div className="sp gp-kit">
-              {cardEl}
-              {(stats?.totalAnswered || 0) >= MIN_RATED_ANSWERS && !recalSeen && (
-                <div className="pd-recal" role="status">
-                  <span>{rich(t("pf.recal"), { d: recalDate() })}</span>
-                  <button type="button" className="pd-recal-x" aria-label={t("pf.dismiss")} onClick={dismissRecal}><X size={14} strokeWidth={2.6} aria-hidden="true" /></button>
-                </div>
-              )}
-              {rest}
+            <div className="sp sp-wide gp-kit">
+              <div className="sp-col">{cardEl}{recalEl}{nextLeft ? nextEl : null}{badgesLeft ? badgesEl : null}</div>
+              <div className="sp-col">
+                <div className="sp-col-main" hidden={!!panel}>{guestAccount()}{nextLeft ? null : nextEl}{badgesLeft ? null : badgesEl}</div>
+                {panel}
+              </div>
             </div>
           );
         };
@@ -2628,133 +2436,6 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
       })()}
       </div>
       </div>
-      {/* Under the phone column: a not-signed-in player's journey, an invite-link
-          player's mates block and the badges. A signed-in player's copy of it
-          was the wide window's alone, and went with that layout (round 8). */}
-      {guestView && (
-      <div className="profile-col-below">
-      {/* Not signed in: the ladder and the badges wait until there is something in them. */}
-      {(!guestView || xp > 0) && (() => {
-        const currentIdx = LEVELS.indexOf(level);
-        const topIdx = LEVELS.length - 1;
-        // Ascending order: current level lands at the top so the user
-        // immediately sees "you are here" without scrolling, with progression
-        // reading top→bottom toward the ultimate-goal tier.
-        const ordered = LEVELS.map((l, i) => ({ ...l, idx: i }));
-        return (
-          <div className="journey-section">
-            <div className="journey-title"><Milestone size={17} strokeWidth={2.2} />{" " + t("pf.journey")}</div>
-            <div className="journey-list">
-              <div className="journey-line" />
-              {ordered.map(tier => {
-                const isCurrent = tier.idx === currentIdx;
-                const isDone = tier.idx < currentIdx;
-                const isNext = tier.idx === currentIdx + 1;
-                const isTop = tier.idx === topIdx;
-                const state = isCurrent ? "current" : isDone ? "done" : "";
-                const xpToGo = Math.max(0, tier.xpNeeded - xp);
-                return (
-                  <div key={tier.name} className={`journey-row ${state}`}>
-                    <div className="journey-dot">{isDone ? "✓" : <tier.Icon size={17} strokeWidth={2.1} />}</div>
-                    <div className="journey-body">
-                      <div className="journey-name">{levelName(tier.name)}</div>
-                      <div className="journey-sub">{tier.xpNeeded.toLocaleString(fmtLocale())} XP</div>
-                    </div>
-                    {isCurrent && <div className="journey-badge current">{t("pf.HERE")}</div>}
-                    {isNext && <div className="journey-badge next">{rich(t("pf.toGo"), { n: xpToGo.toLocaleString(fmtLocale()) })}</div>}
-                    {!isCurrent && !isNext && !isDone && isTop && (
-                      <div className="journey-badge goal">{t("pf.goal")}</div>
-                    )}
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-        );
-      })()}
-      {user && !isGuest && (
-        <FriendsSection
-          fr={fr}
-          userId={user.id}
-          currentUserScore={authProfile?.total_score || 0}
-          currentUserName={authProfile?.username || profile?.name || t("pf.you")}
-          currentUserAvatar={currentAvatarId(authProfile, profile)}
-          currentUserPhoto={authProfile?.avatar_url || profile?.photo}
-          onChallenge={onChallenge}
-          onOpenFriend={onOpenFriend}
-          onShareProfile={onShareProfile}
-        />
-      )}
-      {(!guestView || earned.size > 0) && (
-      <div className="badges-section">
-        <div className="badges-title">{rich(t("pf.badges"), { n: earned.size, total: BADGE_DEFS.length })}</div>
-        {earned.size === 0 && (
-          <div style={{textAlign:"center",padding:"12px 0",color:"var(--t3)",fontSize:13,marginBottom:8}}>
-            {t("pf.badgesEmpty")}
-          </div>
-        )}
-        <div className="badges-grid">
-          {/* Earned badges sort to the front so the user's accomplishments
-              read first. Locked tiles still show, just demoted. Within each
-              group the original BADGE_DEFS order is preserved. */}
-          {[...BADGE_DEFS].sort((a, b) => {
-            const aE = earned.has(a[0]);
-            const bE = earned.has(b[0]);
-            if (aE === bE) return 0;
-            return aE ? -1 : 1;
-          }).map(([id, Icon]) => {
-            const name = t(`bd.${id}`);
-            const isEarned = earned.has(id);
-            const isSelected = selectedBadgeId === id;
-            const baseStyle = isEarned ? {background:"rgba(88,204,2,0.1)",borderColor:"rgba(88,204,2,0.25)"} : {};
-            const selectedStyle = isSelected ? {boxShadow:"0 0 0 2px var(--accent)", transform:"scale(0.97)"} : {};
-            return (
-              <button
-                key={id}
-                type="button"
-                className={`badge-tile ${isEarned?"earned":"locked"}`}
-                style={{...baseStyle, ...selectedStyle, cursor:"pointer", fontFamily:"inherit"}}
-                onClick={() => setSelectedBadgeId(prev => prev === id ? null : id)}
-                aria-label={t("pf.badgeAria", { name, s: t(isEarned ? "pf.earned" : "pf.locked") })}
-                aria-expanded={isSelected}
-              >
-                {/* grayscale() did the dimming when this was emoji; an SVG has
-                    no colour to remove, so the locked state now uses the muted
-                    token directly. The tile itself is no longer dimmed — that
-                    was the 1.71:1 label bug. */}
-                <span className="badge-icon" aria-hidden="true">
-                  <Icon size={22} strokeWidth={2.1} color={isEarned ? "var(--accent)" : "var(--t3)"} />
-                </span>
-                <span className="badge-name" style={{color:isEarned?"var(--t1)":"var(--t3)"}}>{name}</span>
-              </button>
-            );
-          })}
-        </div>
-        {selectedBadgeId && (() => {
-          const def = BADGE_DEFS.find(b => b[0] === selectedBadgeId);
-          if (!def) return null;
-          const [id, Icon] = def;
-          const name = t(`bd.${id}`), desc = t(`bd.${id}.d`);
-          const isEarned = earned.has(id);
-          return (
-            <div className="badge-detail-card" ref={badgeDetailRef}>
-              <div className="bd-icon" aria-hidden="true">
-                <Icon size={26} strokeWidth={2.1} color={isEarned ? "var(--accent)" : "var(--t3)"} />
-              </div>
-              <div className="bd-body">
-                <div className="bd-name">{name}</div>
-                <div className="bd-desc">{desc}</div>
-                <div className={`bd-status ${isEarned?"bd-status-earned":"bd-status-locked"}`}>
-                  {t(isEarned ? "pf.earnedTag" : "pf.lockedTag")}
-                </div>
-              </div>
-            </div>
-          );
-        })()}
-      </div>
-      )}
-      </div>
-      )}
       {showAvatarMenu && (
         <div className="emoji-picker-overlay" onClick={() => setShowAvatarMenu(false)}>
           <div className="emoji-picker-sheet" onClick={e => e.stopPropagation()}>

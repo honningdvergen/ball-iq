@@ -21,13 +21,14 @@ const HOME = read('../../src/screens/HomeScreen.jsx');
  * shape was wrong — which is why reading the JSX would never have found it.
  */
 describe('a chosen photo follows the player', () => {
-  it('carries photo into BOTH leaderboard row constructors', () => {
-    // The friend rows...
-    expect(PROFILE).toMatch(/username: other\.username, avatar: other\.avatar, photo: other\.photo/);
+  it('carries photo into BOTH row constructors of the mates table', () => {
+    // 3 Dec 2026 (round 8): the friends leaderboard went with the wide window's own Profile, and its
+    // two constructors with it. The one table left is MATES (a phone's and, since then, a wide
+    // window's), and the same rule holds there. The mate rows...
+    expect(PROFILE).toMatch(/username: p\.username, avatar: p\.avatar, photo: p\.photo/);
     // ...and the "me" row, which had the identical omission. Fixing one and
     // shipping is the habit this project keeps paying for.
-    expect(PROFILE).toMatch(/avatar: currentUserAvatar, photo: currentUserPhoto/);
-    expect(PROFILE).toMatch(/currentUserPhoto=\{authProfile\?\.avatar_url/);
+    expect(PROFILE).toMatch(/avatar: currentAvatarId\(authProfile, profile\), photo: authProfile\?\.avatar_url \|\| profile\?\.photo/);
   });
 
   it('falls back to the monogram when a photo URL is dead', () => {
