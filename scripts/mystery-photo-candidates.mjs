@@ -70,7 +70,7 @@ import { join, resolve } from 'path';
 import { withCareerFixes } from '../src/lib/mysteryCareer.js';
 import { normaliseName } from '../src/lib/mysteryPlayer.js';
 import { photoPass, API, ART, SCENE, FREE, NOTFREE, title, yearOf } from './lib/mystery-photo-rules.mjs';
-import { wholeNames, nameIndex, subcategorySkip, identityDoubt, namesWhole, oneWordNameAlone, sameAsAny, careerYears, eraOf, ERAS, photoKey, photoNumber } from './lib/mystery-photo-identity.mjs';
+import { wholeNames, nameIndex, subcategorySkip, identityDoubt, namesWhole, oneWordNameAlone, sameAsAny, careerYears, eraOf, ERAS, photoKey, photoNumber, otherPlayerIn } from './lib/mystery-photo-identity.mjs';
 import { peopleIndex, knownNames, nameSources, fileNameDoubt, otherInDescription } from './lib/mystery-photo-people.mjs';
 import { politeWiki } from './lib/polite-wiki.mjs';
 import { STADIUM_LEAGUES } from '../src/data/stadiums.js';
@@ -152,8 +152,10 @@ const leagueNow = (id) => {
 // 3 Dec 2026): nobody guesses them, and their Commons categories are huge.
 const NOT_FOOTBALL = new Set(['Q7085', 'Q57641', 'Q122003', 'Q57775', 'Q152274', 'Q202693']); // Bohr, Orbán, Iglesias, Borissov, Beneš, Nesbø
 if (!['answers', 'bank'].includes(SCOPE)) { console.error(`SCOPE must be answers or bank, not ${SCOPE}`); process.exit(1); }
+// Alex (3 Dec 2026): the current Premier League, La Liga and Bundesliga squads first, then everyone else by fame.
+const FIRST_LEAGUES = new Set(['Premier League', 'La Liga', 'Bundesliga']);
 const targets = SCOPE === 'bank'
-  ? pool.map((p) => p.id).filter((id) => !live(id) && !NOT_FOOTBALL.has(id) && (leagueNow(id) || (byId.get(id).fame || 0) >= FAME_MIN)).sort((a, b) => rank.get(a) - rank.get(b))
+  ? pool.map((p) => p.id).filter((id) => !live(id) && !NOT_FOOTBALL.has(id) && (leagueNow(id) || (byId.get(id).fame || 0) >= FAME_MIN)).sort((a, b) => FIRST_LEAGUES.has(leagueNow(b)) - FIRST_LEAGUES.has(leagueNow(a)) || rank.get(a) - rank.get(b))
   : answers.filter((id) => byId.has(id) && !live(id)).sort((a, b) => era(a) - era(b) || rank.get(a) - rank.get(b));
 
 // ── Files never to offer ────────────────────────────────────────────────────
@@ -1107,7 +1109,7 @@ h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:22px;margin:28px 0
 // Like the second and third looks, a separate list (man.faceLook) that pass 3's
 // import does not read, for the owner to check by eye. FACE_MODELS: the folder
 // with OpenCV's YuNet and SFace files (huggingface.co/opencv, Apache 2.0).
-const FACE_VERSION = 2; // 2: 2020 on for current players 25 or older; pass 3's description rule
+const FACE_VERSION = 3; // 2: 2020 on for current players 25 or older; pass 3's description rule. 3: files also filed under another player (Alex, 3 Dec 2026: "just get us full coverage with top level")
 const FACE_SAME = 0.45, FACE_AGREE = 0.5, FACE_MARGIN = 0.15;
 const faceTool = () => { const py = process.env.MP_PYTHON; return (paths) => {
   const res = new Map();
@@ -1162,6 +1164,7 @@ async function referencesOf(id, embed) {
 async function faceLookOf(id, refs, embed) {
   const man = read(manifestPath(id)); const player = byId.get(id); const category = man.category;
   const names = wholeNames(player, category);
+  if (!refs.has(id)) refs.set(id, await referencesOf(id, embed));
   const mine = refs.get(id) || [];
   const out = { version: FACE_VERSION, rule: `anywhere in his own category tree; every rule but "his whole name in its name or description", which his face replaces (within ${FACE_SAME} of his references, ${FACE_MARGIN} closer than anyone else's); one face, at the top level`, references: mine.length, listed: 0, removed: {}, measured: 0, kept: 0, list: [] };
   const bump = (k, n = 1) => { if (n) out.removed[k] = (out.removed[k] || 0) + n; };
@@ -1194,6 +1197,7 @@ async function faceLookOf(id, refs, embed) {
   saveCache();
   if (files.some((f) => !(title(f) in S.meta))) { console.log(`  ! ${id}: some file records could not be read, left for the next run`); current = null; return; }
   const years = careerYears(player, careers);
+  const cofiled = new Map(); // file -> the other players it is also filed under
   const metas = [];
   for (const f of files) {
     const m = S.meta[title(f)];
@@ -1211,12 +1215,25 @@ async function faceLookOf(id, refs, embed) {
     const ctx = { player, category, names, index, byId, careers, paths, direct, isP18: false };
     const first = identityDoubt(m, ctx);
     if (!first) { bump('passes every rule by its name and date (the main list removes it only for a reason checked later, or has it already)'); continue; }
-    if (first.step !== WHOLE) { bump(first.step); continue; }
-    const d = identityDoubt({ ...m, object: `${names[0]} | ${m.object || ''}` }, ctx);
-    if (d) { bump(d.step); continue; }
+    // Version 3: a file whose ONLY doubt is that it is also filed under another
+    // player (his whole name in its text, every other rule holding) may go on to
+    // the face match, which must then also tell his face from each of theirs.
+    // A namesake's category is never let through.
+    // His name from his own category when the file lacks it (the face look's first exception).
+    const named = first.step === WHOLE ? { ...m, object: `${names[0]} | ${m.object || ''}` } : m;
+    const doubt = first.step === WHOLE ? identityDoubt(named, ctx) : first;
+    let others = [];
+    if (doubt && doubt.step === "also in another person's category" && /another player/.test(doubt.why)) {
+      const theirCats = (m.cats || []).filter((c) => otherPlayerIn(c.replace(/\([^)]*\)/g, ' '), player, names, index));
+      others = [...new Set(theirCats.flatMap((c) => index.get(otherPlayerIn(c.replace(/\([^)]*\)/g, ' '), player, names, index)) || []))].filter((o) => o !== id);
+      const rest = identityDoubt({ ...named, cats: (m.cats || []).filter((c) => !theirCats.includes(c)) }, ctx);
+      if (rest || !others.length) { bump(rest ? rest.step : doubt.step); continue; }
+    } else if (first.step !== WHOLE) { bump(first.step); continue; }
+    else if (doubt) { bump(doubt.step); continue; }
     const x = otherInDescription(`${m.object || ''}. ${m.desc || ''}`, player, people, known);
     if (x) { bump(`description: ${x.how}`); continue; }
     if (metas.some((x2) => photoKey(x2.file) === photoKey(m.file))) { bump('the same photograph twice'); continue; }
+    if (others.length) cofiled.set(m.file, others);
     metas.push({ ...m, paths, direct, isP18: false, how: 'face match' });
   }
   const list = measureOrder(metas, player).map((m, i) => candidate(m, i, player, names)).filter(isStandardThumb);
@@ -1251,11 +1268,22 @@ async function faceLookOf(id, refs, embed) {
     const his = near(mine);
     let other = { id: null, d: 2 };
     for (const [oid, rs] of refs) if (oid !== id && rs.length) { const n = near(rs)[0]; if (n < other.d) other = { id: oid, d: n }; }
+    // Filed under another player too: his face must be told from THEIRS, so
+    // each of them needs reference photos of his own, and must not be close.
+    const theirs = [];
+    for (const oid of cofiled.get(c.file) || []) {
+      if (!refs.has(oid)) refs.set(oid, await referencesOf(oid, embed));
+      const rs = refs.get(oid);
+      theirs.push({ id: oid, name: byId.get(oid)?.name || oid, d: rs.length ? near(rs)[0] : null });
+    }
+    const unsure = theirs.find((t) => t.d == null || t.d <= FACE_SAME || t.d - his[0] < FACE_MARGIN);
+    if (unsure) { bump(unsure.d == null ? `filed under another player too, who has no reference photo to tell them apart (${unsure.name})` : `filed under another player too, and the face is too close to theirs (${unsure.name} ${unsure.d.toFixed(2)} against his ${his[0].toFixed(2)})`); continue; }
+    for (const t of theirs) if (t.d < other.d) other = { id: t.id, d: t.d };
     const close = his.filter((x) => x <= FACE_SAME).length;
     if (close < Math.min(2, mine.length) || close === 0) { bump(`face match: not his face (nearest of his references ${his[0].toFixed(2)})`); continue; }
     if (!(other.d - his[0] >= FACE_MARGIN)) { bump(`face match: too close to ${byId.get(other.id)?.name || other.id} (${other.d.toFixed(2)} against his ${his[0].toFixed(2)})`); continue; }
-    c.faceMatch = { his: his.slice(0, 3).map((x) => Number(x.toFixed(3))), close, of: mine.length, nearestOther: { id: other.id, name: byId.get(other.id)?.name || null, d: Number(other.d.toFixed(3)) } };
-    c.passed[0] = `in his own category tree; his whole name is NOT in its file name or description, but its face is his: within ${FACE_SAME} of ${close} of his ${mine.length} reference photos, nearest other player ${c.faceMatch.nearestOther.name} at ${c.faceMatch.nearestOther.d}`;
+    c.faceMatch = { his: his.slice(0, 3).map((x) => Number(x.toFixed(3))), close, of: mine.length, nearestOther: { id: other.id, name: byId.get(other.id)?.name || null, d: Number(other.d.toFixed(3)) }, ...(theirs.length ? { alsoFiledUnder: theirs.map((t) => ({ id: t.id, name: t.name, d: Number(t.d.toFixed(3)) })) } : {}) };
+    c.passed[0] = theirs.length ? `in his own category tree, but ALSO filed under ${theirs.map((t) => t.name).join(', ')}; its one face is his, not theirs (${theirs.map((t) => `${t.name} ${t.d.toFixed(2)}`).join(', ')} against his ${his[0].toFixed(2)}):` : `in his own category tree; his whole name is NOT in its file name or description, but its face is his: within ${FACE_SAME} of ${close} of his ${mine.length} reference photos, nearest other player ${c.faceMatch.nearestOther.name} at ${c.faceMatch.nearestOther.d}`;
     out.list.push(c);
   }
   // One reference only: a frame also needs another kept frame that agrees with it.

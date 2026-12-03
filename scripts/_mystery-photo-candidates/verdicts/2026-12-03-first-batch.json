@@ -1,0 +1,37 @@
+{
+ "said": "laporte and Igor Akinfeev, ginter and maldini are good enough",
+ "by": "Alex",
+ "on": "2026-12-03",
+ "page": "https://claude.ai/artifact/Hz7SwTEv7gF3gh9q2KA1Pp (version 2)",
+ "note": "Alex's words in chat about the photo shown for each player on the first-batch review page. Not yet in src/data/mysteryPhotoReviewed.json: that is written only by apply-mystery-photo-approvals.mjs on the Mac, with the exact crop he saw.",
+ "players": [
+  {
+   "id": "Q3855340",
+   "name": "Aymeric Laporte",
+   "file": "Aymeric Laporte France v Spain 7.24.26-033.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aymeric_Laporte_France_v_Spain_7.24.26-033.jpg",
+   "verdict": "good enough"
+  },
+  {
+   "id": "Q203002",
+   "name": "Igor Akinfeev",
+   "file": "Igor Akinfeev.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Igor_Akinfeev.jpg",
+   "verdict": "good enough"
+  },
+  {
+   "id": "Q129109",
+   "name": "Matthias Ginter",
+   "file": "Matthias Ginter 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthias_Ginter_2019.jpg",
+   "verdict": "good enough"
+  },
+  {
+   "id": "Q483027",
+   "name": "Paolo Maldini",
+   "file": "Maldini2008.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Maldini2008.JPG",
+   "verdict": "good enough"
+  }
+ ]
+}
