@@ -438,7 +438,7 @@
   "at": "2026-12-03T18:42:45.415Z"
  },
  "faceLook": {
-  "version": 1,
+  "version": 2,
   "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
   "references": 4,
   "listed": 84,
@@ -449,13 +449,17 @@
    "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
    "already in his lists": 4,
    "under 400 px, or very wide": 5,
-   "also in another person's category": 12,
-   "playing now: not dated 2022 or later": 57
+   "also in another person's category": 38,
+   "playing now: not dated 2020 or later": 23,
+   "face: no face": 3,
+   "face: soft or blurred face": 3,
+   "face: profile: not facing the camera": 1,
+   "face: more than one face": 1
   },
-  "measured": 0,
+  "measured": 8,
   "kept": 0,
   "list": [],
   "single": false,
-  "at": "2026-12-03T18:32:45.641Z"
+  "at": "2026-12-03T18:45:07.017Z"
  }
 }

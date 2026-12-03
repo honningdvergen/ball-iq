@@ -1,0 +1,343 @@
+{
+ "id": "Q60889488",
+ "name": "Felix Nmecha",
+ "era": "playing now",
+ "rank": 3282,
+ "category": "Felix Nmecha",
+ "categoriesOnRecord": [
+  "Felix Nmecha"
+ ],
+ "p18": [
+  "Felix Nmecha Ecuador v Germany 25 June 2026-150.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 10,
+  "file name: another player's last name": 5,
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 11,
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Felix Nmecha"
+   ],
+   "files": 36,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 37,
+ "someoneElse": [
+  [
+   "Felix Nmecha 23, Gonzalo Plata 19 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "gonzalo plata"
+  ],
+  [
+   "Felix Nmecha 23, Nilson Angulo 20 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 02.jpg",
+   "another player's whole name",
+   "nilson angulo"
+  ],
+  [
+   "Felix Nmecha 23, Nilson Angulo 20 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 03.jpg",
+   "another player's whole name",
+   "nilson angulo"
+  ],
+  [
+   "Felix Nmecha 23, Nilson Angulo 20 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 04.jpg",
+   "another player's whole name",
+   "nilson angulo"
+  ],
+  [
+   "Felix Nmecha 23, Nilson Angulo 20 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 05.jpg",
+   "another player's whole name",
+   "nilson angulo"
+  ],
+  [
+   "Felix Nmecha 23, Nilson Angulo 20 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 06.jpg",
+   "another player's whole name",
+   "nilson angulo"
+  ],
+  [
+   "Felix Nmecha 23, Nilson Angulo 20 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 07.jpg",
+   "another player's whole name",
+   "nilson angulo"
+  ],
+  [
+   "Felix Nmecha 23, Pedro Vite 15 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's last name",
+   "pedro"
+  ],
+  [
+   "Nilson Angulo 20, Felix Nmecha 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "nilson angulo"
+  ],
+  [
+   "Nilson Angulo 20, Felix Nmecha 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 02.jpg",
+   "another player's whole name",
+   "nilson angulo"
+  ],
+  [
+   "Nilson Angulo 20, Felix Nmecha 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 03.jpg",
+   "another player's whole name",
+   "nilson angulo"
+  ],
+  [
+   "Pedro Vite 15, Felix Nmecha 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's last name",
+   "pedro"
+  ],
+  [
+   "Pedro Vite 15, Felix Nmecha 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 02.jpg",
+   "another player's last name",
+   "pedro"
+  ],
+  [
+   "Pedro Vite 15, Felix Nmecha 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 03.jpg",
+   "another player's last name",
+   "pedro"
+  ],
+  [
+   "Pedro Vite 15, Felix Nmecha 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 04.jpg",
+   "another player's last name",
+   "pedro"
+  ]
+ ],
+ "doubts": [
+  [
+   "Felix Nmecha 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 03.jpg",
+   "its text names another player",
+   "\"alexander nubel\""
+  ],
+  [
+   "Felix Nmecha 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 04.jpg",
+   "its text names another player",
+   "\"alexander nubel\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Felix Nmecha Ecuador v Germany 25 June 2026-150.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Felix_Nmecha_Ecuador_v_Germany_25_June_2026-150.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Felix_Nmecha_Ecuador_v_Germany_25_June_2026-150.jpg/500px-Felix_Nmecha_Ecuador_v_Germany_25_June_2026-150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Felix_Nmecha_Ecuador_v_Germany_25_June_2026-150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-25 16:49:45",
+   "object": "Felix Nmecha Ecuador v Germany 25 June 2026-150",
+   "desc": "Felix Nmecha during Ecuador v Germany on 25 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "felixnmechaecuadorvgermany25june2026150",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Felix Nmecha 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Felix_Nmecha_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Felix_Nmecha_2021.jpg/500px-Felix_Nmecha_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 933,
+    "original": false
+   },
+   "original": {
+    "w": 819,
+    "h": 1529,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Felix_Nmecha_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-10-20 18:11:45",
+   "object": "Felix Nmecha 2021",
+   "desc": "3. Runde Gruppenphase 2021/22",
+   "cats": [
+    "FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021)",
+    "Felix Nmecha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Felix Nmecha"
+    ]
+   ],
+   "photoKey": "felixnmecha2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Felix Nmecha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "819 x 1529: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Felix Nmecha 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Felix_Nmecha_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Felix_Nmecha_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_01.jpg/500px-Felix_Nmecha_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3669,
+    "h": 5504,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Felix_Nmecha_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-25 16:25:08",
+   "object": "Felix Nmecha 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01",
+   "desc": "EAST RUTHERFORD, UNITED STATES - June 25: Felix Nmecha #23 of Germany battles in the air during the FIFA World Cup 2026 Group E match between Ecuador and Germany on June 25, 2026 MetLife Stadium, East Rutherford, New Jersey",
+   "cats": [
+    "Felix Nmecha",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Felix Nmecha"
+    ]
+   ],
+   "photoKey": "felixnmecha23ecuadorvgermanyat2026fifaworldcupbyyantsimages01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Felix Nmecha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3669 x 5504: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Team Germany players, Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01 Felix Nmecha.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Team_Germany_players,_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_01_Felix_Nmecha.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Team_Germany_players%2C_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_01_Felix_Nmecha.jpg/500px-Team_Germany_players%2C_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_01_Felix_Nmecha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 752,
+    "original": false
+   },
+   "original": {
+    "w": 727,
+    "h": 1093,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Team_Germany_players%2C_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_01_Felix_Nmecha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-25 15:57:18",
+   "object": "Team Germany players, Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01 Felix Nmecha",
+   "desc": "EAST RUTHERFORD, UNITED STATES - June 25: Germany players pose for a team photograph before the FIFA World Cup 2026 Group E match between Ecuador and Germany at New York New Jersey Stadium",
+   "cats": [
+    "Felix Nmecha",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Felix Nmecha"
+    ]
+   ],
+   "photoKey": "teamgermanyplayersecuadorvgermanyat2026fifaworldcupbyyantsimages01felixnmecha",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Felix Nmecha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "727 x 1093: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Felix Nmecha 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Felix_Nmecha_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Felix_Nmecha_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_02.jpg/500px-Felix_Nmecha_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4601,
+    "h": 3067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Felix_Nmecha_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-25 16:25:08",
+   "object": "Felix Nmecha 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 02",
+   "desc": "EAST RUTHERFORD, UNITED STATES - June 25: Felix Nmecha #23 of Germany battles in the air during the FIFA World Cup 2026 Group E match between Ecuador and Germany on June 25, 2026 MetLife Stadium, East Rutherford, New Jersey",
+   "cats": [
+    "Felix Nmecha",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Felix Nmecha"
+    ]
+   ],
+   "photoKey": "felixnmecha23ecuadorvgermanyat2026fifaworldcupbyyantsimages02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Felix Nmecha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4601 x 3067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T18:46:29.730Z"
+}

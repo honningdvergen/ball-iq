@@ -1,0 +1,46 @@
+{
+ "id": "Q61439485",
+ "name": "Dan Ndoye",
+ "era": "playing now",
+ "rank": 3283,
+ "category": "Dan Ndoye",
+ "categoriesOnRecord": [
+  "Dan Ndoye"
+ ],
+ "p18": [
+  "Lens - Nice (23-01-2021) 52.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dan Ndoye"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "someoneElse": [
+  [
+   "Lens - Nice (23-01-2021) 42.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Nice (23-01-2021) 52.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:46:30.680Z"
+}
