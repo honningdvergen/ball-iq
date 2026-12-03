@@ -4324,3 +4324,11 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
    signed-in card, 42 on the others. 44 to the thumb (round 3, 2 Dec 2026), unchanged to the eye. */
 .bq-pick{position:relative;}
 .bq-pick::after{content:"";position:absolute;left:0;right:0;top:50%;min-height:44px;height:100%;transform:translateY(-50%);}
+
+/* ── A NAME THAT FITS ITS ROW (components/FitName.jsx, round 7, 3 Dec 2026). One line at the
+   row's size; too long for that, smaller sizes (set inline), the last on up to two lines.
+   Never "...".
+   ⚠️ transition-property:none is load-bearing. Under Reduce Motion the rule at the top of this
+   file gives every element a 0.01ms transition of every property, so the size FitName sets to
+   measure is still the old one when it reads the width, and it chose wrong. */
+.fit-name{display:block;min-width:0;overflow:hidden;transition-property:none;}
