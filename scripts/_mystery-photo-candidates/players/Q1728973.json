@@ -1,0 +1,121 @@
+{
+ "id": "Q1728973",
+ "name": "Stefan Šćepović",
+ "era": "playing now",
+ "rank": 5321,
+ "category": "Stefan Šćepović",
+ "categoriesOnRecord": [
+  "Stefan Šćepović"
+ ],
+ "p18": [
+  "Stefan Scepovic.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stefan Šćepović"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Stefan Scepovic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stefan_Scepovic.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Stefan_Scepovic.jpg/500px-Stefan_Scepovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2560,
+    "h": 1920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Stefan_Scepovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Asturkian",
+   "date": "2017-12-03 21:27:24",
+   "object": "Stefan Scepovic",
+   "desc": "Stefan Šćepović, Serbian footballer.",
+   "cats": [
+    "Stefan Šćepović"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Stefan Šćepović"
+    ]
+   ],
+   "photoKey": "stefanscepovic",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2560 x 1920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Stefan Scepovic (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stefan_Scepovic_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Stefan_Scepovic_%28cropped%29.jpg/500px-Stefan_Scepovic_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 658,
+    "original": false
+   },
+   "original": {
+    "w": 1373,
+    "h": 1808,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Stefan_Scepovic_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Asturkian",
+   "date": "2017-12-03 21:27:24",
+   "object": "Stefan Scepovic (cropped)",
+   "desc": "Stefan Šćepović, Serbian footballer.",
+   "cats": [
+    "Stefan Šćepović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stefan Šćepović"
+    ]
+   ],
+   "photoKey": "stefanscepovic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stefan Šćepović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1373 x 1808: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:55:46.778Z"
+}

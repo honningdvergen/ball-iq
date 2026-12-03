@@ -1,0 +1,666 @@
+{
+ "id": "Q105812639",
+ "name": "Abdul Fatawu Issahak",
+ "era": "playing now",
+ "rank": 5384,
+ "category": "Abdul Fatawu",
+ "categoriesOnRecord": [
+  "Abdul Fatawu"
+ ],
+ "p18": [
+  "Abdul Fatawu England v Ghana 23 June 2026-277 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "file name: another player's last name": 2,
+  "file name: another player's whole name": 1,
+  "file name: its name is about a club or a place, not him": 5,
+  "also in another person's category": 2,
+  "under 400 px, or very wide": 6,
+  "a scene, by its text": 2,
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Abdul Fatawu"
+   ],
+   "files": 46,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 46,
+ "someoneElse": [
+  [
+   "Abdul Fatawu and Jakub Stolarczyk 23082025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Abdul Fatawu and Jakub Stolarczyk 23082025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Abdul Fatawu and Josh Edwards 3082025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Abdul Fatawu and Josh Edwards 3082025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Andrew Hughes 23082025 (5).jpg",
+   "another player's last name",
+   "andrew"
+  ],
+  [
+   "Andrew Hughes 23082025 (6).jpg",
+   "another player's last name",
+   "andrew"
+  ],
+  [
+   "Andy King 23082025 (3).jpg",
+   "another player's whole name",
+   "andy king"
+  ],
+  [
+   "Charlton Athletic v Leicester City 23082025 (10).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Charlton Athletic v Leicester City 23082025 (4).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Charlton Athletic v Leicester City 23082025 (6).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Charlton Athletic v Leicester City 23082025 (8).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Charlton Athletic v Leicester City 23082025 (9).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Rob Apter and Jeremy Monga 23082025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Wout Faes and Ricardo Pereira 23082025 (4).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Abdul Fatawu 23082025 (1).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jordan Ayew\")"
+  ],
+  [
+   "Abdul Fatawu 7 England v Ghana at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Djed Spence\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Abdul Fatawu England v Ghana 23 June 2026-277 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdul_Fatawu_England_v_Ghana_23_June_2026-277_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Abdul_Fatawu_England_v_Ghana_23_June_2026-277_%28cropped%29.jpg/500px-Abdul_Fatawu_England_v_Ghana_23_June_2026-277_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 778,
+    "original": false
+   },
+   "original": {
+    "w": 1343,
+    "h": 2089,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Abdul_Fatawu_England_v_Ghana_23_June_2026-277_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 17:30:27",
+   "object": "Abdul Fatawu England v Ghana 23 June 2026-277 (cropped)",
+   "desc": "Abdul Fatawu during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Abdul Fatawu",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Abdul Fatawu"
+    ]
+   ],
+   "photoKey": "abdulfatawuenglandvghana23june2026277",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1343 x 2089: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Abdul Fatawu 24082024 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdul_Fatawu_24082024_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Abdul_Fatawu_24082024_%282%29.jpg/500px-Abdul_Fatawu_24082024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 899,
+    "original": false
+   },
+   "original": {
+    "w": 2243,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Abdul_Fatawu_24082024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 17:54:50",
+   "object": "Abdul Fatawu 24082024 (2)",
+   "desc": "Abdul Fatawu signing autographs after the Fulham and Leicester City match.",
+   "cats": [
+    "Abdul Fatawu",
+    "Fulham vs Leicester City, 24 August 2024",
+    "Photographs by Timmy96 in August 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abdul Fatawu"
+    ]
+   ],
+   "photoKey": "abdulfatawu240820242",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abdul Fatawu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2243 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Abdul Fatawu 24082024 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdul_Fatawu_24082024_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Abdul_Fatawu_24082024_%283%29.jpg/500px-Abdul_Fatawu_24082024_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 730,
+    "original": false
+   },
+   "original": {
+    "w": 2763,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Abdul_Fatawu_24082024_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 17:55:02",
+   "object": "Abdul Fatawu 24082024 (3)",
+   "desc": "Abdul Fatawu signing autographs after the Fulham and Leicester City match.",
+   "cats": [
+    "Abdul Fatawu",
+    "Fulham vs Leicester City, 24 August 2024",
+    "Photographs by Timmy96 in August 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abdul Fatawu"
+    ]
+   ],
+   "photoKey": "abdulfatawu240820243",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abdul Fatawu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2763 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Abdul Fatawu England v Ghana 23 June 2026-112.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdul_Fatawu_England_v_Ghana_23_June_2026-112.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Abdul_Fatawu_England_v_Ghana_23_June_2026-112.jpg/500px-Abdul_Fatawu_England_v_Ghana_23_June_2026-112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Abdul_Fatawu_England_v_Ghana_23_June_2026-112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 15:56:35",
+   "object": "Abdul Fatawu England v Ghana 23 June 2026-112",
+   "desc": "Abdul Fatawu during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Abdul Fatawu",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abdul Fatawu"
+    ]
+   ],
+   "photoKey": "abdulfatawuenglandvghana23june2026112",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abdul Fatawu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Abdul Fatawu England v Ghana 23 June 2026-277.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdul_Fatawu_England_v_Ghana_23_June_2026-277.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Abdul_Fatawu_England_v_Ghana_23_June_2026-277.jpg/500px-Abdul_Fatawu_England_v_Ghana_23_June_2026-277.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Abdul_Fatawu_England_v_Ghana_23_June_2026-277.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 17:30:27",
+   "object": "Abdul Fatawu England v Ghana 23 June 2026-277",
+   "desc": "Abdul Fatawu during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Abdul Fatawu",
+    "Said Martínez",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abdul Fatawu"
+    ]
+   ],
+   "photoKey": "abdulfatawuenglandvghana23june2026277",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abdul Fatawu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Abdul Fatawu 24082024 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdul_Fatawu_24082024_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Abdul_Fatawu_24082024_%284%29.jpg/500px-Abdul_Fatawu_24082024_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Abdul_Fatawu_24082024_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 17:55:09",
+   "object": "Abdul Fatawu 24082024 (4)",
+   "desc": "Abdul Fatawu signing autographs after the Fulham and Leicester City match.",
+   "cats": [
+    "Abdul Fatawu",
+    "Fulham vs Leicester City, 24 August 2024",
+    "Photographs by Timmy96 in August 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abdul Fatawu"
+    ]
+   ],
+   "photoKey": "abdulfatawu240820244",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abdul Fatawu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Abdul Fatawu 24082024 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdul_Fatawu_24082024_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Abdul_Fatawu_24082024_%285%29.jpg/500px-Abdul_Fatawu_24082024_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Abdul_Fatawu_24082024_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 17:55:26",
+   "object": "Abdul Fatawu 24082024 (5)",
+   "desc": "Abdul Fatawu signing autographs after the Fulham and Leicester City match.",
+   "cats": [
+    "Abdul Fatawu",
+    "Fulham vs Leicester City, 24 August 2024",
+    "Photographs by Timmy96 in August 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abdul Fatawu"
+    ]
+   ],
+   "photoKey": "abdulfatawu240820245",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abdul Fatawu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Abdul Fatawu 24082024 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdul_Fatawu_24082024_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Abdul_Fatawu_24082024_%286%29.jpg/500px-Abdul_Fatawu_24082024_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 2085,
+    "h": 3123,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Abdul_Fatawu_24082024_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 17:55:53",
+   "object": "Abdul Fatawu 24082024 (6)",
+   "desc": "Abdul Fatawu signing autographs after the Fulham and Leicester City match.",
+   "cats": [
+    "Abdul Fatawu",
+    "Fulham vs Leicester City, 24 August 2024",
+    "Photographs by Timmy96 in August 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abdul Fatawu"
+    ]
+   ],
+   "photoKey": "abdulfatawu240820246",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abdul Fatawu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2085 x 3123: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Abdul Fatawu 24082024 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdul_Fatawu_24082024_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Abdul_Fatawu_24082024_%287%29.jpg/500px-Abdul_Fatawu_24082024_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 724,
+    "original": false
+   },
+   "original": {
+    "w": 2780,
+    "h": 4026,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Abdul_Fatawu_24082024_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 17:55:58",
+   "object": "Abdul Fatawu 24082024 (7)",
+   "desc": "Abdul Fatawu signing autographs after the Fulham and Leicester City match.",
+   "cats": [
+    "Abdul Fatawu",
+    "Fulham vs Leicester City, 24 August 2024",
+    "Photographs by Timmy96 in August 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abdul Fatawu"
+    ]
+   ],
+   "photoKey": "abdulfatawu240820247",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abdul Fatawu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2780 x 4026: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Abdul Fatawu 24082024 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdul_Fatawu_24082024_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Abdul_Fatawu_24082024_%288%29.jpg/500px-Abdul_Fatawu_24082024_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 917,
+    "original": false
+   },
+   "original": {
+    "w": 1655,
+    "h": 3034,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Abdul_Fatawu_24082024_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 17:56:00",
+   "object": "Abdul Fatawu 24082024 (8)",
+   "desc": "Abdul Fatawu signing autographs after the Fulham and Leicester City match.",
+   "cats": [
+    "Abdul Fatawu",
+    "Fulham vs Leicester City, 24 August 2024",
+    "Photographs by Timmy96 in August 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abdul Fatawu"
+    ]
+   ],
+   "photoKey": "abdulfatawu240820248",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abdul Fatawu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1655 x 3034: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Abdul Fatawu 24082024 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdul_Fatawu_24082024_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Abdul_Fatawu_24082024_%281%29.jpg/500px-Abdul_Fatawu_24082024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 711,
+    "original": false
+   },
+   "original": {
+    "w": 880,
+    "h": 1251,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Abdul_Fatawu_24082024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 13:38:45",
+   "object": "Abdul Fatawu 24082024 (1)",
+   "desc": "Abdul Fatawu arrives at the stadium prior to the Premier League match between Fulham FC and Leicester City FC at Craven Cottage",
+   "cats": [
+    "Abdul Fatawu",
+    "Fulham vs Leicester City, 24 August 2024",
+    "Photographs by Timmy96 in August 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abdul Fatawu"
+    ]
+   ],
+   "photoKey": "abdulfatawu240820241",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abdul Fatawu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "880 x 1251: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Abdul Fatawu 23082025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdul_Fatawu_23082025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Abdul_Fatawu_23082025_%282%29.jpg/500px-Abdul_Fatawu_23082025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Abdul_Fatawu_23082025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-23 13:37:09",
+   "object": "Abdul Fatawu 23082025 (2)",
+   "desc": "Abdul Fatawu walking to the pitch before the second half between the Charlton Athletic and Leicester City match start on 23 August 2025.",
+   "cats": [
+    "Abdul Fatawu",
+    "Charlton Athletic v Leicester City, 23 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abdul Fatawu"
+    ]
+   ],
+   "photoKey": "abdulfatawu230820252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abdul Fatawu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-03T23:56:03.024Z"
+}

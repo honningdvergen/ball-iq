@@ -1,0 +1,256 @@
+{
+ "id": "Q130442747",
+ "name": "Max Dowman",
+ "era": "playing now",
+ "rank": 5390,
+ "category": "Max Dowman",
+ "categoriesOnRecord": [
+  "Max Dowman"
+ ],
+ "p18": [
+  "1 max dowman 2026b (cropped).jpg"
+ ],
+ "removed": {
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Max Dowman"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "1 max dowman 2026b (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_max_dowman_2026b_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/1_max_dowman_2026b_%28cropped%29.jpg/500px-1_max_dowman_2026b_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 564,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 1156,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/1_max_dowman_2026b_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2026-05-24 16:10:24",
+   "object": "1 max dowman 2026b (cropped)",
+   "desc": "max downman crystal palace",
+   "cats": [
+    "Max Dowman"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Max Dowman"
+    ]
+   ],
+   "photoKey": "1maxdowman2026b",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1024 x 1156: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "1 max dowman arsenal 2025 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_max_dowman_arsenal_2025_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/1_max_dowman_arsenal_2025_%28cropped%29.jpg/500px-1_max_dowman_arsenal_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 2524,
+    "h": 3373,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/1_max_dowman_arsenal_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2025-07-23 20:35:06",
+   "object": "1 max dowman arsenal 2025 (cropped)",
+   "desc": "max dowman",
+   "cats": [
+    "Arsenal v AC Milan, 23 July 2025",
+    "Gigapixel retouched pictures",
+    "Max Dowman"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Max Dowman"
+    ]
+   ],
+   "photoKey": "1maxdowmanarsenal2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Max Dowman\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2524 x 3373: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "1 max dowman arsenal 2025 (cropped1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_max_dowman_arsenal_2025_(cropped1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/1_max_dowman_arsenal_2025_%28cropped1%29.jpg/500px-1_max_dowman_arsenal_2025_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 769,
+    "original": false
+   },
+   "original": {
+    "w": 4588,
+    "h": 7056,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/1_max_dowman_arsenal_2025_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2025-07-23 20:35:06",
+   "object": "1 max dowman arsenal 2025 (cropped1)",
+   "desc": "max dowman",
+   "cats": [
+    "Arsenal v AC Milan, 23 July 2025",
+    "Gigapixel retouched pictures",
+    "Max Dowman"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Max Dowman"
+    ]
+   ],
+   "photoKey": "1maxdowmanarsenal2025cropped1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Max Dowman\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "4588 x 7056: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "1 max dowman 2026b.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_max_dowman_2026b.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/1_max_dowman_2026b.jpg/500px-1_max_dowman_2026b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 789,
+    "original": false
+   },
+   "original": {
+    "w": 1548,
+    "h": 2443,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/1_max_dowman_2026b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2026-05-24 16:10:24",
+   "object": "1 max dowman 2026b",
+   "desc": "max downman crystal palace",
+   "cats": [
+    "Max Dowman"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Max Dowman"
+    ]
+   ],
+   "photoKey": "1maxdowman2026b",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Max Dowman\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1548 x 2443: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "1 max dowman arsenal 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_max_dowman_arsenal_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/1_max_dowman_arsenal_2025.jpg/500px-1_max_dowman_arsenal_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 767,
+    "original": false
+   },
+   "original": {
+    "w": 8766,
+    "h": 13446,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/1_max_dowman_arsenal_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2025-07-23 20:35:06",
+   "object": "1 max dowman arsenal 2025",
+   "desc": "max dowman",
+   "cats": [
+    "Arsenal v AC Milan, 23 July 2025",
+    "Gigapixel retouched pictures",
+    "Max Dowman"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Max Dowman"
+    ]
+   ],
+   "photoKey": "1maxdowmanarsenal2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Max Dowman\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "8766 x 13446: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T23:56:16.740Z"
+}

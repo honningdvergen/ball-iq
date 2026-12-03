@@ -1,0 +1,166 @@
+{
+ "id": "Q110458872",
+ "name": "Cristhian Mosquera",
+ "era": "playing now",
+ "rank": 5387,
+ "category": "Cristhian Mosquera",
+ "categoriesOnRecord": [
+  "Cristhian Mosquera"
+ ],
+ "p18": [
+  "2 Cristhian Mosquera.jpg"
+ ],
+ "removed": {
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Cristhian Mosquera"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2 Cristhian Mosquera.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2_Cristhian_Mosquera.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/2_Cristhian_Mosquera.jpg/500px-2_Cristhian_Mosquera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 645,
+    "original": false
+   },
+   "original": {
+    "w": 2035,
+    "h": 2626,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/2_Cristhian_Mosquera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2026-05-24 17:25:13",
+   "object": "2 Cristhian Mosquera",
+   "desc": "Cristhian Mosquera Arsenal 2026",
+   "cats": [
+    "Cristhian Mosquera"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Cristhian Mosquera"
+    ]
+   ],
+   "photoKey": "2cristhianmosquera",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2035 x 2626: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "2 Cristhian Mosquera (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2_Cristhian_Mosquera_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/2_Cristhian_Mosquera_%28cropped%29.jpg/500px-2_Cristhian_Mosquera_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 583,
+    "original": false
+   },
+   "original": {
+    "w": 803,
+    "h": 937,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/2_Cristhian_Mosquera_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2026-05-24 17:25:13",
+   "object": "2 Cristhian Mosquera (cropped)",
+   "desc": "Cristhian Mosquera Arsenal 2026",
+   "cats": [
+    "Cristhian Mosquera"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cristhian Mosquera"
+    ]
+   ],
+   "photoKey": "2cristhianmosquera",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cristhian Mosquera\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "803 x 937: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "1 Cristhian Mosquera 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_Cristhian_Mosquera_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/1_Cristhian_Mosquera_2026.jpg/500px-1_Cristhian_Mosquera_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 785,
+    "original": false
+   },
+   "original": {
+    "w": 7420,
+    "h": 11648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/1_Cristhian_Mosquera_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2026-05-24 17:25:46",
+   "object": "1 Cristhian Mosquera 2026",
+   "desc": "Cristhian Mosquera",
+   "cats": [
+    "Cristhian Mosquera",
+    "Crystal Palace v Arsenal, 24 May 2026",
+    "Gigapixel retouched pictures"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cristhian Mosquera"
+    ]
+   ],
+   "photoKey": "1cristhianmosquera2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cristhian Mosquera\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "7420 x 11648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:56:10.763Z"
+}

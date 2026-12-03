@@ -1,0 +1,184 @@
+{
+ "id": "Q2705713",
+ "name": "Allan Nyom",
+ "era": "playing now",
+ "rank": 5331,
+ "category": "Allan Nyom",
+ "categoriesOnRecord": [
+  "Allan Nyom"
+ ],
+ "p18": [
+  "Allan Nyom.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 2,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 11
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Allan Nyom"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (19).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (30).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Newcastle United vs Watford, 19 September 2015 (15).JPG",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Allan Nyom.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Allan_Nyom.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Allan_Nyom.jpg/500px-Allan_Nyom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 960,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Allan_Nyom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "No machine-readable author provided. Trick1s assumed (based on copyright claims).",
+   "date": "21 July 2012 (original upload date)",
+   "object": "Allan Nyom",
+   "desc": "football",
+   "cats": [
+    "Allan Nyom"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Allan Nyom"
+    ]
+   ],
+   "photoKey": "allannyom",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "640 x 960: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Allan Nyom 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Allan_Nyom_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Allan_Nyom_2019.jpg/500px-Allan_Nyom_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 824,
+    "original": false
+   },
+   "original": {
+    "w": 549,
+    "h": 905,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Allan_Nyom_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Пукалик",
+   "date": "2019-10-03",
+   "object": "Allan Nyom 2019",
+   "desc": "Allan Nyom with Getafe CF in an Europa League game against FC Krasnodar.",
+   "cats": [
+    "Allan Nyom"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Allan Nyom"
+    ]
+   ],
+   "photoKey": "allannyom2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Allan Nyom\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "549 x 905: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Watford v Norwich (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Watford_v_Norwich_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Watford_v_Norwich_%284%29.jpg/500px-Watford_v_Norwich_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 816,
+    "original": false
+   },
+   "original": {
+    "w": 819,
+    "h": 1336,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Watford_v_Norwich_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Franziska",
+   "date": "2015-12-05 14:33:06",
+   "object": "Watford v Norwich (4)",
+   "desc": "Allan Nyom",
+   "cats": [
+    "Allan Nyom"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Allan Nyom"
+    ]
+   ],
+   "photoKey": "watfordvnorwich4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Allan Nyom\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "819 x 1336: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:55:50.824Z"
+}

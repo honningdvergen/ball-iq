@@ -1,0 +1,188 @@
+{
+ "id": "Q3177357",
+ "name": "Jeremy Toljan",
+ "era": "playing now",
+ "rank": 5359,
+ "category": "Jeremy Toljan",
+ "categoriesOnRecord": [
+  "Jeremy Toljan"
+ ],
+ "p18": [
+  "20161011 U21 AUT GER 9302.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 11,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jeremy Toljan"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "someoneElse": [
+  [
+   "2017083211008 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0661 - DV3P6987 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083211145 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0241 - AK8I3054 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083211251 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0299 - AK8I3112 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083211252 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0300 - AK8I3113 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083211458 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0339 - AK8I3152 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083212602 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0800 - DV3P7126 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083212604 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0807 - DV3P7133 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083213239 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0843 - DV3P7169 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083213500 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0891 - DV3P7217 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083213517 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0412 - AK8I3225 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083215132 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0513 - AK8I3326 mod.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Jeremy Toljan.jpg",
+   "description: another player's last name",
+   "mane"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rusu21vsGeru21 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rusu21vsGeru21_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Rusu21vsGeru21_%282%29.jpg/500px-Rusu21vsGeru21_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 770,
+    "original": false
+   },
+   "original": {
+    "w": 691,
+    "h": 1064,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Rusu21vsGeru21_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2016-04-10",
+   "object": "Rusu21vsGeru21 (2)",
+   "desc": "Jeremy Toljan",
+   "cats": [
+    "Jeremy Toljan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jeremy Toljan"
+    ]
+   ],
+   "photoKey": "rusu21vsgeru212",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jeremy Toljan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "691 x 1064: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Rusu21vsGeru21 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rusu21vsGeru21_(6).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Rusu21vsGeru21_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 457,
+    "h": 692,
+    "original": true
+   },
+   "original": {
+    "w": 457,
+    "h": 692,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Rusu21vsGeru21_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2016-04-10",
+   "object": "Rusu21vsGeru21 (6)",
+   "desc": "Jeremy Toljan",
+   "cats": [
+    "Jeremy Toljan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jeremy Toljan"
+    ]
+   ],
+   "photoKey": "rusu21vsgeru216",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jeremy Toljan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "457 x 692: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:55:59.277Z"
+}

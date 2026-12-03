@@ -1,0 +1,132 @@
+{
+ "id": "Q14551682",
+ "name": "Levin Öztunalı",
+ "era": "playing now",
+ "rank": 5393,
+ "category": "Levin Öztunali",
+ "categoriesOnRecord": [
+  "Levin Öztunali"
+ ],
+ "p18": [
+  "Levin-Oeztunali.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "his whole name is not in its name or description": 15,
+  "under 400 px, or very wide": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Levin Öztunali"
+   ],
+   "files": 35,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 35,
+ "someoneElse": [
+  [
+   "2017083210643 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0617 - DV3P6943 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083210802 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0644 - DV3P6970 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083210802 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0645 - DV3P6971 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083211145 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0241 - AK8I3054 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083211455 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0335 - AK8I3148 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083213009 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0840 - DV3P7166 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083213239 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0843 - DV3P7169 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083214020 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0497 - AK8I3310 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083214021 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0500 - AK8I3313 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083215132 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0513 - AK8I3326 mod.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Levin-Oeztunali.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Levin-Oeztunali.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Levin-Oeztunali.jpg/500px-Levin-Oeztunali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Levin-Oeztunali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fuguito",
+   "date": "2014-08-10 13:52:55",
+   "object": "Levin-Oeztunali",
+   "desc": "Levin Öztunali, deutscher Fußballspieler",
+   "cats": [
+    "Levin Öztunali"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Levin Öztunali"
+    ]
+   ],
+   "photoKey": "levinoeztunali",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:56:25.002Z"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "Q12208555",
+ "name": "Hachim Mastour",
+ "era": "playing now",
+ "rank": 5392,
+ "category": "Hachim Mastour",
+ "categoriesOnRecord": [
+  "Hachim Mastour"
+ ],
+ "p18": [
+  "Hachim Mastour crop.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 1,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hachim Mastour"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Hachim Mastour and Stephan El Shaarawy.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mastour Press Conf.jpg",
+   "another player's last name",
+   "press"
+  ]
+ ],
+ "doubts": [
+  [
+   "Hachim Mastour crop.jpg",
+   "its text names another player",
+   "\"stephan el shaarawy\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:56:20.732Z"
+}

@@ -1,0 +1,403 @@
+{
+ "id": "Q327205",
+ "name": "Alexander Merkel",
+ "era": "stopped in 2015 or later",
+ "rank": 5455,
+ "category": "Alexander Merkel",
+ "categoriesOnRecord": [
+  "Alexander Merkel"
+ ],
+ "p18": [
+  "20180505 AUSADM 8617.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 3,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alexander Merkel"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Alexander Merkel - beIN-Sports-Reklam (2021).png",
+   "another player's last name",
+   "bein"
+  ],
+  [
+   "Battocchio and Merkel Watford training.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (014).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (017).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20180505 AUSADM 8617.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20180505_AUSADM_8617.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/20180505_AUSADM_8617.jpg/500px-20180505_AUSADM_8617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1948,
+    "h": 1299,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/20180505_AUSADM_8617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2018-05-05 18:26:36",
+   "object": "20180505 AUSADM 8617",
+   "desc": "5/5/2018, Vienna, Austria, sports, soccer, Tipico Fussball Bundesliga - FK Austria Wien vs FC Flyeralarm Admira. Image shows Alexander Merkel (ADM).",
+   "cats": [
+    "Alexander Merkel"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Alexander Merkel"
+    ]
+   ],
+   "photoKey": "20180505ausadm8617",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1948 x 1299: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Alexander Merkel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Merkel.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Alexander_Merkel.jpg/500px-Alexander_Merkel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1328,
+    "h": 1328,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Alexander_Merkel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Franziska",
+   "date": "2014-04-15 13:47:33",
+   "object": "Alexander Merkel",
+   "desc": "Alexander Merkel",
+   "cats": [
+    "Alexander Merkel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexander Merkel"
+    ]
+   ],
+   "photoKey": "alexandermerkel",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexander Merkel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1328 x 1328: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Alexander Merkel Watford training 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Merkel_Watford_training_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Alexander_Merkel_Watford_training_01.jpg/500px-Alexander_Merkel_Watford_training_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 532,
+    "original": false
+   },
+   "original": {
+    "w": 1617,
+    "h": 1722,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Alexander_Merkel_Watford_training_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Franziska - bluebirdwfc",
+   "date": "2014-04-15 12:12:53",
+   "object": "Alexander Merkel Watford training 01",
+   "desc": "Alexander Merkel training with Watford",
+   "cats": [
+    "Alexander Merkel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexander Merkel"
+    ]
+   ],
+   "photoKey": "alexandermerkelwatfordtraining01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexander Merkel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1617 x 1722: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Alexander Merkel Watford training 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Merkel_Watford_training_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Alexander_Merkel_Watford_training_02.jpg/500px-Alexander_Merkel_Watford_training_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 906,
+    "original": false
+   },
+   "original": {
+    "w": 1236,
+    "h": 2240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Alexander_Merkel_Watford_training_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Franziska - bluebirdwfc",
+   "date": "2014-04-15 12:13:03",
+   "object": "Alexander Merkel Watford training 02",
+   "desc": "Alexander Merkel training with Watford",
+   "cats": [
+    "Alexander Merkel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexander Merkel"
+    ]
+   ],
+   "photoKey": "alexandermerkelwatfordtraining02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexander Merkel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1236 x 2240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "20180505 AUSADM 8617 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20180505_AUSADM_8617_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/20180505_AUSADM_8617_%28cropped%29.jpg/500px-20180505_AUSADM_8617_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 757,
+    "h": 1137,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/20180505_AUSADM_8617_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2018-05-05 18:26:36",
+   "object": "20180505 AUSADM 8617 (cropped)",
+   "desc": "5/5/2018, Vienna, Austria, sports, soccer, Tipico Fussball Bundesliga - FK Austria Wien vs FC Flyeralarm Admira. Image shows Alexander Merkel (ADM).",
+   "cats": [
+    "Alexander Merkel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexander Merkel"
+    ]
+   ],
+   "photoKey": "20180505ausadm8617",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexander Merkel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "757 x 1137: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Alexander Merkel Watford training 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Merkel_Watford_training_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Alexander_Merkel_Watford_training_04.jpg/500px-Alexander_Merkel_Watford_training_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 639,
+    "original": false
+   },
+   "original": {
+    "w": 1470,
+    "h": 1878,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Alexander_Merkel_Watford_training_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Franziska - bluebirdwfc",
+   "date": "2014-04-15 13:45:48",
+   "object": "Alexander Merkel Watford training 04",
+   "desc": "Alexander Merkel training with Watford",
+   "cats": [
+    "Alexander Merkel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexander Merkel"
+    ]
+   ],
+   "photoKey": "alexandermerkelwatfordtraining04",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexander Merkel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1470 x 1878: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Alexander Merkel Watford training 06.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Merkel_Watford_training_06.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Alexander_Merkel_Watford_training_06.jpg/500px-Alexander_Merkel_Watford_training_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 678,
+    "original": false
+   },
+   "original": {
+    "w": 1343,
+    "h": 1822,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Alexander_Merkel_Watford_training_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Franziska - bluebirdwfc",
+   "date": "2014-04-15 13:45:40",
+   "object": "Alexander Merkel Watford training 06",
+   "desc": "Alexander Merkel training with Watford",
+   "cats": [
+    "Alexander Merkel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexander Merkel"
+    ]
+   ],
+   "photoKey": "alexandermerkelwatfordtraining06",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexander Merkel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1343 x 1822: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Alexander Merkel Watford training 05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Merkel_Watford_training_05.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Alexander_Merkel_Watford_training_05.jpg/500px-Alexander_Merkel_Watford_training_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 403,
+    "original": false
+   },
+   "original": {
+    "w": 1178,
+    "h": 950,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Alexander_Merkel_Watford_training_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Franziska - bluebirdwfc",
+   "date": "2014-04-15 13:47:33",
+   "object": "Alexander Merkel Watford training 05",
+   "desc": "Alexander Merkel training with Watford",
+   "cats": [
+    "Alexander Merkel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexander Merkel"
+    ]
+   ],
+   "photoKey": "alexandermerkelwatfordtraining05",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexander Merkel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1178 x 950: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-03T23:56:28.857Z"
+}

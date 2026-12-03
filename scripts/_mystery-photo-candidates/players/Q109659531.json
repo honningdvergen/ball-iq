@@ -1,0 +1,46 @@
+{
+ "id": "Q109659531",
+ "name": "Roony Bardghji",
+ "era": "playing now",
+ "rank": 5386,
+ "category": "Roony Bardghji",
+ "categoriesOnRecord": [
+  "Roony Bardghji"
+ ],
+ "p18": [
+  "Roony Bardghji, Vejle Boldklub - FC København, 29. July 2023 - opvarmning (cropped).jpg"
+ ],
+ "removed": {
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Roony Bardghji"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "doubts": [
+  [
+   "Roony Bardghji, Vejle Boldklub - FC København, 29. July 2023 - opvarmning (cropped).jpg",
+   "its text names another player",
+   "\"jordan larsson\""
+  ],
+  [
+   "Vejle Boldklub - FC København, 29. July 2023 - opvarmning.jpg",
+   "its text names another player",
+   "\"jordan larsson\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:56:06.733Z"
+}
