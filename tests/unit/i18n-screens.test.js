@@ -16,6 +16,17 @@
 //     row for a player's first days: "dd: footle won in 3, everything on,
 //     loading" and the two Daily 7 results. DailyDone.jsx says why. The only
 //     difference in each is that button.)
+// INTENDED CHANGE, 3 Dec 2026 (the results card: marks with a shape and a new best told on the card,
+// design batch 3; Alex, 11:41 Oslo: "Yes, build them"). Five entries were replaced, and only those: the
+// four "results: ..." entries that draw the card's marks or its best line, and "results: daily 7 on 5,
+// the panel". The golden was proven to re-serialise byte for byte first, the new render was dumped with a
+// temporary copy of this test (91 of 96 entries byte-identical, the five "hot streak: ..." entries among
+// them), and each of the five, rewritten by one rule, equals its new render byte for byte. The rule: the
+// marks' row is role="group" where it was role="img" (same label); each mark gains role="img" and
+// aria-label="Question N: right" or "wrong" (N its place in the row, right when it is "is-in"); and
+// "<strong>Personal best</strong>" (with " — was N", then " · " before the run) becomes
+// "<strong class="rc-best">New personal best</strong>" with the run straight after it.
+// Script: ball-iq-audit/2026-12-03/hotstreak-build/how/golden.py.
 // INTENDED CHANGE, 3 Dec 2026 (the first screen, round 2: the Quiz's tiles and reveal inside today's
 // composition; Alex approved the drawings at 14:17 Oslo). Three entries were replaced, and only those:
 // the three "onboarding: ..." entries. The golden was proven to re-serialise byte for byte first, the

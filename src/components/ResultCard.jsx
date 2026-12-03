@@ -189,9 +189,12 @@ export function ResultCard({ title, tag = null, score, scoreNode = null, outOf, 
         </div>
       </div>
       {Array.isArray(marks) && marks.length > 0 && (
-        <div className={`rc-kicks${withShares ? " has-shares" : ""}${close ? " is-close" : ""}${marks.length > 7 ? " is-many" : ""}`} role="img" aria-label={t("rc.kicksAria", { n: right, total: marks.length })}>
+        // MARKS WITH A SHAPE (3 Dec 2026, design batch 3; Alex: "Yes, build them"). A miss is an
+        // empty ring, a right answer a solid green dot, so the order reads without colour; and each
+        // mark says which question and how it went to a screen reader (the row is a group of them).
+        <div className={`rc-kicks${withShares ? " has-shares" : ""}${close ? " is-close" : ""}${marks.length > 7 ? " is-many" : ""}`} role="group" aria-label={t("rc.kicksAria", { n: right, total: marks.length })}>
           {marks.map((ok, i) => (
-            <span key={i} className={`rc-k${ok ? " is-in" : ""}${ringed(i) ? " is-star" : ""}`}>
+            <span key={i} className={`rc-k${ok ? " is-in" : ""}${ringed(i) ? " is-star" : ""}`} role="img" aria-label={t(ok ? "rc.markRight" : "rc.markWrong", { n: i + 1 })}>
               <i />
               {withShares ? <em>{Math.round(shares[i])}%</em>
                 // Every column keeps the label's line once one has it, so the discs stay level.

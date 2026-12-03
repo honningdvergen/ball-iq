@@ -205,9 +205,10 @@ export function Results({ result, mode, onHome, onRetry, onShare, onPlayFootle, 
   // line under the marks; a winner (pass-and-play) keeps its line under the
   // card; a Survival run has no denominator and no marks ("12", "in a row").
   const quizCard = cardFinish ? null : (() => {
-    const pb = isNewPersonalBest
-      ? <strong>{t("rs.pb")}{isNewBest && classicBest ? t("rs.was", { n: classicBest }) : survivalNewBest && survivalBest ? t("rs.was", { n: survivalBest }) : ""}</strong>
-      : null;
+    // A NEW PERSONAL BEST IS TOLD ON THE CARD (3 Dec 2026, design batch 3; Alex: "Yes, build
+    // them"). The toast that said it went: "New personal best" in yellow on a line of its own, then
+    // the card's line as before.
+    const pb = isNewPersonalBest ? <strong className="rc-best">{t("rc.newBest")}</strong> : null;
     const run = bestRun > 0 ? rich(t("rs.bestRun"), { n: bestRun }) : null;
     return {
       title: isDaily ? "Daily 7" : isSurvival ? t("home.mode.survival") : mode === "legends" || mode === "chaos" ? t(RD_MODE_LABEL[mode]) : t("home.quiz.title"),
@@ -219,7 +220,7 @@ export function Results({ result, mode, onHome, onRetry, onShare, onPlayFootle, 
       // The marks are drawn only for a round of fixed length whose answers on
       // hand add up to the score (a run could spray dozens across the card).
       marks: !isSurvival && result.total <= 12 && rdDots.filter(Boolean).length === result.score ? rdDots : null,
-      note: isSurvival && rdZero ? t("rs.survZero") : pb || run ? <>{pb}{pb && run ? " · " : null}{run}</> : null,
+      note: isSurvival && rdZero ? t("rs.survZero") : pb || run ? <>{pb}{run}</> : null,
     };
   })();
   // "Share my 7/10". At 30 percent or under, and for a Survival run, it is

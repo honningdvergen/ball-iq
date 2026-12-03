@@ -2071,11 +2071,8 @@ export default {
   'ts.games100': '100 partidas: eres una leyenda de {app}',
   'ts.gamesN': '{n} partidas jugadas, sigue así',
   'ts.perfect': 'Perfecto: todas bien',
-  'ts.firstScore': 'Primera puntuación: ¡{n}/10!',
-  'ts.pb': 'Nuevo récord personal: ¡{n}/10!',
   'ts.comeback': 'Gran remontada: solo un fallo tras un mal comienzo',
   'ts.mastery': 'Dominas {cat}: {n} seguidas',
-  'ts.survivalBest': 'Nuevo récord de A muerte: {n} seguidas',
   'ts.histCleared': 'Historial de preguntas borrado',
   'ts.deleteFail': 'No se ha podido eliminar la cuenta: vuelve a probar',
   'ts.deleted': 'Tu cuenta se ha eliminado',
@@ -2461,4 +2458,8 @@ export default {
   // Los puntos de Crono, «1 pt» y «2 pts» (3 Dec 2026). Not yet read by a native reviewer.
   'hs.pts_one': 'pt',
   'hs.pts_other': 'pts',
+  // La tarjeta del resultado: el nuevo récord en la tarjeta y cada marca con nombre (3 Dec 2026). Not yet read by a native reviewer.
+  'rc.newBest': 'Nuevo récord personal',
+  'rc.markRight': 'Pregunta {n}: acertada',
+  'rc.markWrong': 'Pregunta {n}: fallada',
 };

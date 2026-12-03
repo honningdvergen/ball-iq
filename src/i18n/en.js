@@ -2108,11 +2108,8 @@ export default registerEnglish({
   'ts.games100': '100 games. You\'re a {app} legend',
   'ts.gamesN': '{n} games played, keep going',
   'ts.perfect': 'Perfect. Every question right',
-  'ts.firstScore': 'First score: {n}/10!',
-  'ts.pb': 'New personal best: {n}/10!',
   'ts.comeback': 'Great comeback. Only missed one after a slow start',
   'ts.mastery': '{cat} mastery: {n} in a row',
-  'ts.survivalBest': 'New Survival best: {n} in a row',
   'ts.histCleared': 'Question history cleared',
   'ts.deleteFail': 'Couldn\'t delete account. Please try again',
   'ts.deleted': 'Your account has been deleted',
@@ -2592,4 +2589,9 @@ export default registerEnglish({
   // hs.skip ("tap to skip") went with the Why box, which left play.
   'hs.pts_one': 'pt',
   'hs.pts_other': 'pts',
+  // The results card (3 Dec 2026, design batch 3): a new personal best told on the card (the toasts that said it
+  // went: ts.firstScore, ts.pb, ts.survivalBest, ts.hotFirst, ts.hotBest), and each mark named to a screen reader.
+  'rc.newBest': 'New personal best',
+  'rc.markRight': 'Question {n}: right',
+  'rc.markWrong': 'Question {n}: wrong',
 });

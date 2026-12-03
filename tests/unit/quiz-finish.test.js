@@ -63,7 +63,10 @@ describe('the score is on the result card', () => {
   it('ten marks in question order, in the Daily 7 colours, sharing the row', async () => {
     const html = await render();
     const strip = html.slice(html.indexOf('<div class="rc-kicks'), html.indexOf('</div>', html.indexOf('<div class="rc-kicks')));
-    expect(strip).toContain('<div class="rc-kicks is-many" role="img" aria-label="7 of 10 right">');
+    // 3 Dec 2026 (design batch 3): the row is a group and each mark is named; a miss is an empty red ring.
+    expect(strip).toContain('<div class="rc-kicks is-many" role="group" aria-label="7 of 10 right">');
+    expect(strip).toContain('<span class="rc-k" role="img" aria-label="Question 3: wrong"><i></i></span>');
+    expect(strip).toContain('<span class="rc-k is-in" role="img" aria-label="Question 10: right"><i></i></span>');
     const marks = strip.split('<span class="rc-k').slice(1).map((m) => m.startsWith(' is-in'));
     expect(marks).toEqual([true, true, false, true, true, true, false, true, false, true]);
     expect(strip).not.toMatch(/is-star|<em>/);                              // no rings and no labels on ten marks
@@ -72,9 +75,9 @@ describe('the score is on the result card', () => {
     // 24, the same as the seven-dot row since 28 Nov 2026 (it was 26 when that row was 34).
     expect(rule(css, '.rc-kicks.is-many .rc-k')).toBe('.rc-kicks.is-many .rc-k{flex:1 1 0;width:auto;max-width:24px;');
     expect(rule(css, '.rc-kicks.is-many .rc-k i')).toBe('.rc-kicks.is-many .rc-k i{width:100%;height:auto;aspect-ratio:1;');
-    // the colours are the card's own: green for right, the deeper red for wrong
-    expect(rule(css, '.rc-k.is-in i')).toContain('background:#66E61A');
-    expect(rule(css, '.rc-k i')).toContain('background:#FF3232');
+    // a solid green dot for right, an empty red ring for wrong (3 Dec 2026: marks with a shape)
+    expect(rule(css, '.rc-k.is-in i')).toContain('background:var(--grn);box-shadow:none');
+    expect(rule(css, '.rc-k i')).toContain('background:transparent;box-shadow:inset 0 0 0 2.5px #FF5A5F');
     // and the Daily 7's seven keep their fixed size
     const seven = renderToStaticMarkup(el(ResultCard, { title: 'Daily 7', score: 5, outOf: 7, verdict: 'x', marks: [true, true, true, true, true, false, false] }));
     expect(seven).not.toContain('is-many');
@@ -94,10 +97,17 @@ describe('the score is on the result card', () => {
     expect(src).toContain('<button type="button" className="rc-act" onClick={onShare}>');
     expect(read('src/App.jsx')).toContain(': shareScore(result?.score, result?.total, mode, { streak: result?.bestStreak, club: activeClub, league: activeLeague }))}');
   });
-  it('a personal best and the best run are the line under the marks, the best in gold', async () => {
+  // INTENDED CHANGE, 3 Dec 2026 (design batch 3; Alex: "Yes, build them"): the toast that said a new best
+  // went, and the card says it: "New personal best" in yellow on a line of its own, 2px over the line.
+  it('a new personal best is its own yellow line on the card, then the best run', async () => {
     const html = await render({ classicBest: 5, result: { score: 7, total: 10, bestStreak: 4, allAnswers: answers(10, MISS7) } });
-    expect(html).toContain('<p class="rc-note"><strong>Personal best — was 5</strong> · Best run 4 in a row</p>');
+    expect(html).toContain('<p class="rc-note"><strong class="rc-best">New personal best</strong>Best run 4 in a row</p>');
     expect(rule(read('src/components/resultCard.css'), '.rc-note strong')).toContain('color:#FFD34D');
+    expect(rule(read('src/components/resultCard.css'), '.rc-note .rc-best')).toBe('.rc-note .rc-best{display:block;margin-bottom:2px;');
+    // The best from BEFORE the round reaches the card (saveStats has already raised stats.bestScore).
+    const app = read('src/App.jsx');
+    expect(app).toContain('...(mode === "classic" ? { prevClassicBest: stats.bestScore || 0 } : {})');
+    expect(app).toContain('classicBest={result?.prevClassicBest ?? (stats.bestScore || 0)}');
     // neither: no line
     expect(await render({ classicBest: 9 })).not.toContain('rc-note');
   });
@@ -244,7 +254,7 @@ describe('Survival uses the same screen with other words', () => {
     expect(html).toMatch(/<\/svg>Share my result<\/button>/);
   });
   it('a new best is the gold line', async () => {
-    expect(await surv(12, { survivalBest: 8 })).toContain('<p class="rc-note"><strong>Personal best — was 8</strong></p>');
+    expect(await surv(12, { survivalBest: 8 })).toContain('<p class="rc-note"><strong class="rc-best">New personal best</strong></p>');
     expect(await surv(2)).not.toContain('rc-note');                         // under three is not a best worth a line
   });
   it('the list says "Go again" and the rule of the run', async () => {
@@ -286,16 +296,17 @@ describe('the words', () => {
     expect(en['rs.againSub']).toBe('{n} more questions');
     expect(es['rs.againSub']).toBe('Otras {n} preguntas');
   });
-  it('the first-score toast (and the personal-best one, the same call) opens with no system emoji', () => {
-    const EMOJI = /[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u;
-    for (const k of ['ts.firstScore', 'ts.pb']) {
-      expect(en[k], k).not.toMatch(EMOJI);
-      expect(es[k], k).not.toMatch(EMOJI);
-      expect(enHome[k], k).toBe(en[k]);
+  // INTENDED CHANGE, 3 Dec 2026 (design batch 3): no new-best toast on a finish; the card says it.
+  it('no new-best toast: the card says it, in both tables', () => {
+    for (const k of ['ts.firstScore', 'ts.pb', 'ts.survivalBest', 'ts.hotFirst', 'ts.hotBest']) {
+      expect(en[k], k).toBeUndefined();
+      expect(enHome[k], k).toBeUndefined();
+      expect(read('src/App.jsx'), k).not.toContain(`"${k}"`);
     }
-    expect(en['ts.firstScore']).toBe('First score: {n}/10!');
-    expect(en['ts.pb']).toBe('New personal best: {n}/10!');
-    expect(read('src/App.jsx')).toContain('showToast(tl(isFirst ? "ts.firstScore" : "ts.pb", { n: res.score })), 1400)');
+    expect(en['rc.newBest']).toBe('New personal best');
+    expect(es['rc.newBest']).toBe('Nuevo récord personal');
+    expect(en['rc.markRight']).toBe('Question {n}: right');
+    expect(es['rc.markWrong']).toBe('Pregunta {n}: fallada');
   });
   it('Spanish has every line this screen shows', () => {
     for (const k of ['home.quiz.title', 'home.mode.survival', 'quiz.mode.legends', 'quiz.mode.chaos', 'rs.inARow', 'rs.runOver', 'rs.survZero', 'rs.pb', 'rs.was', 'rs.bestRun', 'rs.playAgain', 'rs.goAgain', 'quiz.survRule', 'rs.againSub', 'dd.shareMy', 'dd.shareMine', 'dd.today', 'dd.contToday', 'common.play', 'home.row.continue', 'quiz.backHome', 'rs.ratedLive', 'rs.toRated_one', 'rs.toRated_other', 'tag.0', 'tag.2', 'tag.4']) {

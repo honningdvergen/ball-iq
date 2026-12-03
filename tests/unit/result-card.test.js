@@ -10,6 +10,11 @@ import { ResultCard, starIndex } from '../../src/components/ResultCard.jsx';
 const h = (props) => renderToStaticMarkup(React.createElement(ResultCard, { title: 'Daily 7', tag: '22 Nov', outOf: 7, verdict: 'Keep going.', ...props }));
 const text = (html) => html.replace(/<[^>]+>/g, ' ').replace(/&#x27;/g, "'").replace(/\s+/g, ' ').trim();
 const marks5 = [true, true, false, true, true, true, false];
+// INTENDED CHANGE, 3 Dec 2026 (design batch 3; Alex: "Yes, build them"): MARKS WITH A SHAPE. A miss is an
+// empty dot in a 2.5px #FF5A5F ring and a right answer a solid green dot (--grn, #58CC02), so the order
+// reads without colour; the row is a role="group" named "N of M right" and each mark a role="img" named
+// "Question 3: right" or "wrong". The pins below that said "filled red dot" and role="img" on the row were
+// changed for that, and only for that.
 
 describe('the card', () => {
   it('says the game and its day, the site by name, the score with the verdict beside it', () => {
@@ -24,9 +29,11 @@ describe('the card', () => {
   });
   it('draws the seven as discs, in order, and says the count to a screen reader', () => {
     const html = h({ score: 5, marks: marks5 });
-    const ks = [...html.matchAll(/<span class="rc-k( is-in)?( is-star)?">/g)].map((m) => !!m[1]);
-    expect(ks).toEqual(marks5);
-    expect(html).toContain('role="img" aria-label="5 of 7 right"');
+    const ks = [...html.matchAll(/<span class="rc-k( is-in)?( is-star)?" role="img" aria-label="Question (\d): (right|wrong)">/g)];
+    expect(ks.map((m) => !!m[1])).toEqual(marks5);
+    expect(ks.map((m) => +m[3])).toEqual([1, 2, 3, 4, 5, 6, 7]);
+    expect(ks.map((m) => m[4] === 'right')).toEqual(marks5);
+    expect(html).toContain('<div class="rc-kicks" role="group" aria-label="5 of 7 right">');
   });
   it('draws nothing about other players until it is given their numbers', () => {
     const html = h({ score: 5, marks: marks5 });
@@ -44,7 +51,7 @@ describe('the card', () => {
     const html = h({ score: 5, marks: marks5, shares: [88, 71, 34, 63, 52, 12, 41] });
     expect([...html.matchAll(/<em>(\d+)%<\/em>/g)].map((m) => +m[1])).toEqual([88, 71, 34, 63, 52, 12, 41]);
     expect(html.match(/is-star/g).length).toBe(1);
-    expect(html).toContain('<span class="rc-k is-in is-star"><i></i><em>12%</em></span>');
+    expect(html).toContain('<span class="rc-k is-in is-star" role="img" aria-label="Question 6: right"><i></i><em>12%</em></span>');
     expect(text(html)).toContain('You got number 6. Only 12% did.');
   });
   it('on a bad day it still finds the best true thing', () => {
@@ -69,8 +76,8 @@ describe('the card', () => {
     // "Hard" that explained nothing). Number 6 was hard and right: gold. Number 3 was hard and wrong: a
     // red dot like any miss, with no word under it.
     expect(labels).toEqual(['', '', '', '', '', 'Hard', '']);
-    expect(html).toContain('<span class="rc-k is-in is-star"><i></i><em>Hard</em></span>');
-    expect(html).not.toContain('<span class="rc-k"><i></i><em>Hard</em></span>');
+    expect(html).toContain('<span class="rc-k is-in is-star" role="img" aria-label="Question 6: right"><i></i><em>Hard</em></span>');
+    expect(html).not.toMatch(/<span class="rc-k"[^>]*><i><\/i><em>Hard<\/em><\/span>/);
     expect(html.match(/is-star/g).length).toBe(1);
     expect(text(html)).toContain("You got number 6. One of today's hard ones.");
     expect(html).not.toContain('%');
@@ -119,8 +126,8 @@ describe('the look that was agreed', () => {
     expect((css.match(/repeating-linear-gradient/g) || []).length).toBe(1);
     expect(css).not.toMatch(/radial-gradient|::before|::after/);
   });
-  it('a wrong answer is a filled red dot, not a cross', () => {
-    expect(rule('.rc-k i')).toContain('background:#FF3232');
+  it('a wrong answer is an empty red ring, not a cross (3 Dec 2026)', () => {
+    expect(rule('.rc-k i')).toContain('background:transparent;box-shadow:inset 0 0 0 2.5px #FF5A5F');
     expect(rule('.rc-k i')).not.toContain('border:');
     const src = readFileSync(new URL('../../src/components/ResultCard.jsx', import.meta.url), 'utf8');
     expect(src.slice(src.indexOf('export function ResultCard'))).not.toMatch(/✓|✗|✕|<svg|lucide/);
@@ -136,17 +143,17 @@ describe('the marks and the XP (24 Nov 2026)', () => {
   const levels = ['easy', 'medium', 'hard', 'medium', 'easy', 'hard', 'medium'];
   // Number 3 is hard and missed, number 6 is hard and got.
   const mixed = { score: 5, marks: marks5, levels, sub: 'Some tough ones in there today.', xp: 50 };
-  it('right is a filled green dot, wrong a filled red one', () => {
-    expect(rule('.rc-k.is-in i')).toContain('background:#66E61A');
-    expect(rule('.rc-k i')).toContain('background:#FF3232');
-    // filled, never outlined: neither has a border of its own
+  it('right is a solid green dot, wrong an empty red ring (3 Dec 2026: marks with a shape)', () => {
+    expect(rule('.rc-k.is-in i')).toBe('.rc-k.is-in i{background:var(--grn);box-shadow:none;');
+    expect(rule('.rc-k i')).toContain('background:transparent;box-shadow:inset 0 0 0 2.5px #FF5A5F');
+    // the ring is drawn inside the dot's own box: neither has a border of its own
     expect(rule('.rc-k i')).not.toContain('border:');
     expect(rule('.rc-k.is-in i')).not.toContain('border');
     expect(css).not.toMatch(/\.rc-k[^{]*i\{[^}]*background:#fff/);
   });
   it('a hard one got is the same green dot with a gold ring 2.5px wide, 2.5px clear of it', () => {
     const html = h(mixed);
-    expect(html).toContain('<span class="rc-k is-in is-star"><i></i><em>Hard</em></span>');
+    expect(html).toContain('<span class="rc-k is-in is-star" role="img" aria-label="Question 6: right"><i></i><em>Hard</em></span>');
     const star = rule('.rc-k.is-star i');
     expect(star).toContain('border:2.5px solid #FFD34D');
     expect(star).toContain('padding:2.5px');
@@ -160,7 +167,7 @@ describe('the marks and the XP (24 Nov 2026)', () => {
   });
   it('a hard one missed is red like any miss, with no label under it', () => {
     const html = h(mixed);
-    expect(html).not.toContain('<span class="rc-k"><i></i><em>Hard</em></span>');
+    expect(html).not.toMatch(/<span class="rc-k"[^>]*><i><\/i><em>Hard<\/em><\/span>/);
     expect(rule('.rc-k em')).toContain('color:rgba(255,255,255,0.5)');
     // the gold label and the gold words in the line are as they were
     expect(rule('.rc-k.is-star em')).toContain('color:#FFD34D');
@@ -213,22 +220,22 @@ describe('the marks and the XP (24 Nov 2026)', () => {
   });
   it('two ringed marks side by side: the row says so, and steps down a size on a narrow phone so the rings do not touch', () => {
     const side = h({ score: 7, marks: Array(7).fill(true), levels: ['medium', 'hard', 'medium', 'hard', 'hard', 'hard', 'medium'], xp: 120 });
-    expect(side).toContain('<div class="rc-kicks is-close" role="img"');
+    expect(side).toContain('<div class="rc-kicks is-close" role="group"');
     // apart, or one of the pair missed: the row is as drawn
-    expect(h(mixed)).toContain('<div class="rc-kicks" role="img"');
-    expect(h({ score: 6, marks: [true, true, true, true, false, true, true], levels: ['easy', 'easy', 'easy', 'hard', 'hard', 'easy', 'easy'], xp: 60 })).toContain('<div class="rc-kicks" role="img"');
+    expect(h(mixed)).toContain('<div class="rc-kicks" role="group"');
+    expect(h({ score: 6, marks: [true, true, true, true, false, true, true], levels: ['easy', 'easy', 'easy', 'hard', 'hard', 'easy', 'easy'], xp: 60 })).toContain('<div class="rc-kicks" role="group"');
     // 28 Nov 2026: the dots are 24 wide and spread, 20px or more apart on every
     // phone, so the rings (5px out) cannot touch and the row no longer steps
     // down for a close pair. The class stays on the row; no rule hangs on it.
     expect(css).not.toContain('.rc-kicks.is-close');
     expect(css).toContain('.rc-k{display:flex;flex-direction:column;align-items:center;gap:7px;width:28px;}');
-    expect(css).toContain('.rc-k i{display:block;width:24px;height:24px;border-radius:50%;background:#FF3232;}');
+    expect(css).toContain('.rc-k i{display:block;width:24px;height:24px;border-radius:50%;background:transparent;box-shadow:inset 0 0 0 2.5px #FF5A5F;}');
     expect(css).toContain('.rc-kicks{display:flex;justify-content:space-between;margin-top:22px;}');
   });
   it('with the crowd\'s numbers the colours and the ring are the same', () => {
     const html = h({ score: 5, marks: marks5, shares: [88, 71, 34, 63, 52, 12, 41], xp: 50 });
-    expect(html).toContain('<span class="rc-k is-in is-star"><i></i><em>12%</em></span>');
-    expect(html).toContain('<span class="rc-k"><i></i><em>34%</em></span>');
+    expect(html).toContain('<span class="rc-k is-in is-star" role="img" aria-label="Question 6: right"><i></i><em>12%</em></span>');
+    expect(html).toContain('<span class="rc-k" role="img" aria-label="Question 3: wrong"><i></i><em>34%</em></span>');
     expect(html).toContain('<div class="rc-xp">+50 XP</div>');
   });
 });

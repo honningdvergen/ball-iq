@@ -718,12 +718,10 @@ export const STEP7_EN = {
   'ts.games100': '100 games. You\'re a {app} legend',
   'ts.gamesN': '{n} games played, keep going',
   'ts.perfect': 'Perfect. Every question right',
-  'ts.firstScore': 'First score: {n}/10!',
-  'ts.pb': 'New personal best: {n}/10!',
-  // ts.hotFirst and ts.hotBest went on 3 Dec 2026 with the Hot Streak best toast (the finish says it).
+  // ts.hotFirst and ts.hotBest went on 3 Dec 2026 with the Hot Streak best toast (the finish says it), and
+  // ts.firstScore, ts.pb and ts.survivalBest with the Quiz's and Survival's (the card says it).
   'ts.comeback': 'Great comeback. Only missed one after a slow start',
   'ts.mastery': '{cat} mastery: {n} in a row',
-  'ts.survivalBest': 'New Survival best: {n} in a row',
   'ts.histCleared': 'Question history cleared',
   'ts.deleteFail': 'Couldn\'t delete account. Please try again',
   'ts.deleted': 'Your account has been deleted',
@@ -1262,4 +1260,8 @@ export const STEP7_EN = {
   // count, new words that replace hs.pts ("pts" for every count). hs.skip went with the Why box.
   'hs.pts_one': 'pt',
   'hs.pts_other': 'pts',
+  // 3 Dec 2026, the results card (design batch 3): a new best on the card, and each mark named. New words.
+  'rc.newBest': 'New personal best',
+  'rc.markRight': 'Question {n}: right',
+  'rc.markWrong': 'Question {n}: wrong',
 };

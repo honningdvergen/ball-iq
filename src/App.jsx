@@ -6441,10 +6441,9 @@ function AppInner() {
       celebrationTimeoutsRef.current.push(setTimeout(() => askAfterResults(false), 3500));
     }
 
-    // 🏅 PERSONAL BEST celebration — only for standard quiz modes (not daily)
+    // 🏅 PERSONAL BEST celebration — only for standard quiz modes (not daily).
+    // No toast since 3 Dec 2026 (design batch 3): the card says "New personal best".
     if (mode === "classic" && res.score && res.total === 10 && res.score > (stats.bestScore || 0)) {
-      const isFirst = !stats.bestScore;
-      celebrationTimeoutsRef.current.push(setTimeout(() => showToast(tl(isFirst ? "ts.firstScore" : "ts.pb", { n: res.score })), 1400));
       haptic("hardCorrect");
     }
 
@@ -6468,11 +6467,8 @@ function AppInner() {
     // SURVIVAL new best. ⚠️ Saved for EVERY new best, not only from 10 up: the
     // screen's "PB" read the Daily 7's best run instead (stats.bestStreak) and
     // a real Survival best under 10 was never kept (play-test, 14 Oct 2026).
-    // The toast still waits for a run worth announcing.
+    // No toast since 3 Dec 2026 (design batch 3): the card says "New personal best".
     if (mode === "survival" && res.score && res.score > (stats.bestSurvival || 0)) {
-      if (res.score >= 10 || (stats.bestSurvival || 0) > 0) {
-        celebrationTimeoutsRef.current.push(setTimeout(() => showToast(tl("ts.survivalBest", { n: res.score })), 1400));
-      }
       // Written straight to storage, as setCardLeague does: saveStats ran
       // earlier in this handler from the old stats, so a state update alone
       // was lost when the app closed (review, 14 Oct 2026).
@@ -6685,7 +6681,10 @@ function AppInner() {
     const dailyDay = mode === "daily" ? dayIndexForDate(activeDailyDate || new Date()) : null;
     // `prevBest`: the Survival best from BEFORE this run, so the results screen
     // can say "Personal best, was N" (stats.bestSurvival already holds the new one).
-    setResult({ ...res, mode, ...(mode === "survival" ? { prevBest: stats.bestSurvival || 0 } : {}), ...(dailyDay != null ? { dailyEdition: dailyDay, dailyArchive: dailyDay !== dayIndexForDate(new Date()) } : {}) });
+    // `prevClassicBest`, the same for the Quiz (3 Dec 2026): saveStats has already
+    // raised stats.bestScore by the time the card draws, so the card's new best
+    // was never shown; the toast carried it, and the toast is gone.
+    setResult({ ...res, mode, ...(mode === "survival" ? { prevBest: stats.bestSurvival || 0 } : {}), ...(mode === "classic" ? { prevClassicBest: stats.bestScore || 0 } : {}), ...(dailyDay != null ? { dailyEdition: dailyDay, dailyArchive: dailyDay !== dayIndexForDate(new Date()) } : {}) });
     setWrongAnswers(res.wrongAnswers || []);
     setScreen("results");
   }, [mode, stats, loginStreak, cat, ratePromptShown, todayKey, hotstreakBest, saveStats, showToast, activeDailyDate, questions, pendingChallenge, clearChallenge, awardXp, isGuest, openAuthPrompt, xp, markFirstGameFinished]);
@@ -8735,7 +8734,7 @@ function AppInner() {
                 </button>
               </div>
             ) : null}
-            classicBest={stats.bestScore || 0}
+            classicBest={result?.prevClassicBest ?? (stats.bestScore || 0)}
             label={activePack ? activePack.name
               : activeLeague && LEAGUE_QUIZ_BY_CAT[activeLeague] ? catLabel(t, activeLeague)
               : null}
