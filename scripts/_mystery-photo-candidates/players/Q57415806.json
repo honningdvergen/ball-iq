@@ -1,0 +1,48 @@
+{
+ "id": "Q57415806",
+ "name": "Altay Bayındır",
+ "era": "playing now",
+ "rank": 2690,
+ "category": "Altay Bayındır",
+ "categoriesOnRecord": [
+  "Altay Bayındır"
+ ],
+ "p18": [
+  "Altay Bayındır (2021-22 Süper Lig) - Resim1.png"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Altay Bayındır"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Miguel Crespo ve Altay Bayındır (2021-22 Süper Lig).png",
+   "another player's last name",
+   "miguel"
+  ],
+  [
+   "MKE Ankaragücü – Training with Goalkeepers, January 2019 .png",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:58:13.242Z"
+}

@@ -1,0 +1,92 @@
+{
+ "id": "Q49561427",
+ "name": "Bryan Mbeumo",
+ "era": "playing now",
+ "rank": 2856,
+ "category": "Bryan Mbeumo",
+ "categoriesOnRecord": [
+  "Bryan Mbeumo"
+ ],
+ "p18": [
+  "Bryan Mbeumo 00-02-31.18.png"
+ ],
+ "removed": {
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Bryan Mbeumo"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "doubts": [
+  [
+   "Bryan Mbeumo 00-02-31.18.png",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Bryan Mbeumo.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Bryan Mbeumo 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bryan_Mbeumo_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Bryan_Mbeumo_2018.jpg/500px-Bryan_Mbeumo_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 505,
+    "original": false
+   },
+   "original": {
+    "w": 1070,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Bryan_Mbeumo_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "ESTAC Troyes",
+   "date": "2018-12-07",
+   "object": "Bryan Mbeumo 2018",
+   "desc": "Bryan Mbeumo in December 2018",
+   "cats": [
+    "Bryan Mbeumo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bryan Mbeumo"
+    ]
+   ],
+   "photoKey": "bryanmbeumo2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bryan Mbeumo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1070 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:58:21.254Z"
+}
