@@ -1719,7 +1719,7 @@ export default {
   'au.p.upgrade.s': 'Añade un correo y una contraseña para conservar tus estadísticas, XP y partidas: todo lo que jugaste como invitado se viene contigo, y te avisaremos cuando salgan los retos de mañana.',
   'au.codeShort': 'Ese código parece demasiado corto: revísalo y vuelve a probar.',
   'au.guestOff': 'Ahora mismo no se puede entrar como invitado: regístrate gratis, es un minuto.',
-  'au.emailFirst': 'Escribe primero tu correo arriba y luego toca «¿La has olvidado?»',
+  'au.emailFirst': 'Escribe primero tu correo y luego toca «¿La has olvidado?»',
   'au.resetFail': 'No se ha podido enviar el correo para restablecerla: revisa la dirección y vuelve a probar.',
   'au.resetSent': 'Enlace enviado a {email}: mira en tu bandeja de entrada (y en spam).',
   'au.userShort': 'Usa al menos 3 caracteres.',
@@ -1727,11 +1727,8 @@ export default {
   'au.pwShort': 'La contraseña debe tener al menos 6 caracteres',
   'au.saveFail': 'No se ha podido guardar tu cuenta: revisa tus datos y vuelve a probar.',
   'au.upTaken': '{name} estaba cogido, así que puedes elegir otro nombre de usuario en tu Perfil.',
-  'au.upDone': 'Ya casi está: mira tu correo para confirmar tu cuenta. Tus estadísticas se quedan como están.',
   'au.userTaken': 'Ese nombre de usuario ya está cogido. Prueba con otro.',
   'au.createFail': 'No se ha podido crear tu cuenta: revisa tus datos y vuelve a probar.',
-  'au.exists': 'Parece que ya tienes una cuenta. Prueba a iniciar sesión.',
-  'au.checkEmail': 'Mira tu correo para confirmar tu cuenta y luego vuelve a iniciar sesión. Tu correo ya estará escrito.',
   'au.loginFail': 'No se ha podido iniciar sesión: revisa tu conexión y vuelve a probar.',
   'au.loginUnfinished': 'No se ha podido terminar de iniciar sesión: vuelve a probar.',
   'au.ourEnd': 'Algo ha fallado por nuestra parte: vuelve a probar.',
@@ -1773,7 +1770,6 @@ export default {
   'au.create': 'Crear cuenta',
   'au.haveAccount': '¿Ya tienes cuenta? ',
   'au.newHere': '¿Eres nuevo en Ball IQ? ',
-  'au.allOptions': '← Todas las formas de entrar',
   // Quiz de clubes
   'cq.title': 'Quiz de clubes',
   'cq.sub': 'Pon a prueba lo que sabes de un club concreto: historia, jugadores, títulos y momentos míticos.',
@@ -2455,4 +2451,14 @@ export default {
   'quiz.falseWord': 'Falso',
   // La línea del veredicto para una difícil acertada (3 Dec 2026). Not yet read by a native reviewer.
   'quiz.hardNailedLine': '¡Clavaste una difícil!',
+  // Las pantallas de «mira tu correo» y «ya tienes una cuenta», y un correo mal escrito (3 Dec 2026). Not yet read by a native reviewer.
+  'au.checkT': 'Mira tu correo',
+  'au.checkB': 'Te hemos enviado un enlace a {email}. Tócalo para confirmar tu cuenta y luego vuelve aquí.',
+  'au.checkGo': 'Ya está, iniciar sesión',
+  'au.checkSpam': '¿No lo encuentras? Mira en la carpeta de spam.',
+  'au.checkBack': '¿Correo equivocado? Volver',
+  'au.existsT': 'Ya tienes una cuenta',
+  'au.existsB': '{email} ya está registrado. Inicia sesión con tu contraseña.',
+  'au.existsBack': 'Usar otro correo',
+  'au.err.email': 'Esa dirección de correo no parece correcta. Revísala y vuelve a probar.',
 };

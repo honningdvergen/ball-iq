@@ -1737,7 +1737,7 @@ export default registerEnglish({
   'au.p.upgrade.s': 'Add an email and password to keep your stats, XP and games. Everything you played as a guest comes with you, and we can nudge you when tomorrow’s puzzles drop.',
   'au.codeShort': 'That code looks too short. Check it and try again.',
   'au.guestOff': 'Guest entry isn\'t available right now. Sign up free instead, it takes a minute.',
-  'au.emailFirst': 'Type your email above first, then tap "Forgot?"',
+  'au.emailFirst': 'Type your email first, then tap Forgot?',
   'au.resetFail': 'Couldn\'t send the reset email. Check the address and try again.',
   'au.resetSent': 'Reset link sent to {email}. Check your inbox (and spam).',
   'au.userShort': 'Use at least 3 characters.',
@@ -1745,11 +1745,8 @@ export default registerEnglish({
   'au.pwShort': 'Password must be at least 6 characters',
   'au.saveFail': 'Couldn\'t save your account. Check your details and try again.',
   'au.upTaken': '{name} was taken, so you can pick another username in your Profile.',
-  'au.upDone': 'Almost done — check your email to confirm your account. Your stats stay right where they are.',
   'au.userTaken': 'That username is taken. Try another.',
   'au.createFail': 'Couldn\'t create your account. Check your details and try again.',
-  'au.exists': 'Looks like you already have an account. Try logging in instead.',
-  'au.checkEmail': 'Check your email to confirm your account — then come back and log in. Your email will be filled in for you.',
   'au.loginFail': 'Couldn\'t log you in. Check your connection and try again.',
   'au.loginUnfinished': 'Couldn\'t finish logging you in. Please try again.',
   'au.ourEnd': 'Something went wrong on our end. Please try again.',
@@ -1791,7 +1788,6 @@ export default registerEnglish({
   'au.create': 'Create account',
   'au.haveAccount': 'Already have an account? ',
   'au.newHere': 'New to Ball IQ? ',
-  'au.allOptions': '← All sign-in options',
   // Club Quizzes (screens/ClubQuizScreen.jsx); a section is a country, cq.sec.<key>.
   'cq.title': 'Club Quizzes',
   'cq.sub': 'Test your deep knowledge of a specific club — history, players, trophies and iconic moments.',
@@ -2586,4 +2582,14 @@ export default registerEnglish({
   'quiz.falseWord': 'False',
   // The verdict panel's line for a hard question got (3 Dec 2026; replaced quiz.hardNailed and quiz.hardNailedTxt).
   'quiz.hardNailedLine': 'Nailed a hard one',
+  // The email sign-in's done screens and an email-format error (3 Dec 2026, design batch 4; Alex: "Yes, build sign-in").
+  'au.checkT': 'Check your email',
+  'au.checkB': 'We sent a link to {email}. Tap it to confirm your account, then come back here.',
+  'au.checkGo': 'I’ve confirmed it, log in',
+  'au.checkSpam': 'Can’t find it? Check your spam folder.',
+  'au.checkBack': 'Wrong address? Go back',
+  'au.existsT': 'You already have an account',
+  'au.existsB': '{email} is already signed up. Log in with your password.',
+  'au.existsBack': 'Use a different email',
+  'au.err.email': 'That email address doesn’t look right. Check it and try again.',
 });

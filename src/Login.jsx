@@ -1,10 +1,12 @@
-import React, { useState, useEffect } from 'react'
+import React, { useState, useEffect, useRef } from 'react'
+import { Mail } from 'lucide-react'
 import { useAuth } from './useAuth.jsx'
 import { supabase } from './supabase.js'
 import { isProfaneUsername } from './lib/profanity.js'
 import './i18n/en.js' // the full English table: not on Home's eager path
 import { t, useT } from './i18n/index.js'
 import { rich } from './i18n/rich.jsx'
+import { errorField, authErrorKey } from './lib/signinErrors.js'
 
 // ── Brand-moment login (Claude Design "Ball IQ Sign In" handoff) ──────────────
 // A RE-STYLE of the auth screen: progressive disclosure (choices first, email
@@ -38,7 +40,7 @@ const MAIL_GLYPH = (
 
 const LOGIN_CSS = `
 .biql input::placeholder { color:var(--t3); }
-.biql input:focus { outline:none; border-color:rgba(88,204,2,0.55); box-shadow:0 0 0 3px rgba(88,204,2,0.16); }
+.biql input:not([type=checkbox]):focus { outline:none; border-color:rgba(88,204,2,0.55); box-shadow:0 0 0 3px rgba(88,204,2,0.16); }
 @keyframes biqGlow { 0%,100%{ opacity:.72; transform:translateX(-50%) scale(1); } 50%{ opacity:1; transform:translateX(-50%) scale(1.06); } }
 @keyframes biqFloat { 0%,100%{ transform:translateY(0) rotate(-3deg); } 50%{ transform:translateY(-9px) rotate(3deg); } }
 .biql-glow { animation:biqGlow 6s ease-in-out infinite; }
@@ -55,13 +57,12 @@ const LOGIN_CSS = `
 .biql a { padding:15.1px 5.1px; margin:0 -5.1px; }
 @media (max-width:371px) { .biql a:lang(es) { padding-bottom:1.5px; } .biql a:lang(es) ~ a { padding-top:1.5px; padding-bottom:15.1px; } }
 .biql-icobtn:hover { border-color:#3E4150 !important; }
-/* The same invisible 44 for three text buttons (2 Dec 2026): the log-in or
-   create-account switch (17 tall) and "All sign-in options" (16). "Forgot?"
-   sits in the 35 between the two inputs, so its box fills that gap and no more:
-   14 above the word, 6 below, measured at 393 and 320. */
-.biql-tap, .biql-forgot { position:relative; }
+/* The same invisible 44 for the log-in or create-account switch (17 tall, 2 Dec
+   2026). "Forgot?" takes its 44 from padding instead (3 Dec 2026, design batch
+   4): 14 above and below the 13.5 word, taken back by a -14 margin, so the
+   label row keeps its height. */
+.biql-tap { position:relative; }
 .biql-tap::after { content:""; position:absolute; top:50%; left:50%; width:100%; min-width:44px; height:44px; transform:translate(-50%,-50%); }
-.biql-forgot::after { content:""; position:absolute; top:-14px; bottom:-6px; left:-8px; right:-8px; }
 .biql-login-top:hover { color:#fff !important; }
 @media (prefers-reduced-motion: reduce) { .biql-glow, .biql-ball { animation:none !important; } }
 /* A NARROW, SHORT PHONE (30 Nov 2026). At 320x568 "Continue as guest" ended at 621
@@ -77,33 +78,35 @@ const LOGIN_CSS = `
   .biql-hero .biql-wm { margin-top:10px !important; }
   .biql-hero h1, .biql-hero p { margin-top:8px !important; }
 }
+/* THE EMAIL VIEW, design batch 4 (Alex, 3 Dec 2026: "Yes, build sign-in").
+   An error sits under the field it is about, and the field gets a red edge
+   (!important: the field's border is an inline style). One lime per screen:
+   the tick box is white when ticked, not lime. #FF5A5F is the drawn error
+   red; it is not a token. */
+.biql .biql-bad { border-color:#FF5A5F !important; box-shadow:inset 0 0 0 1px #FF5A5F !important; }
+.biql-ferr { margin-top:-8px; font-size:13.5px; font-weight:600; line-height:18px; color:#FF5A5F; text-align:left; }
+.biql-gerr { font-size:13.5px; font-weight:600; line-height:1.45; color:#FF5A5F; text-align:center; }
+.biql .biql-age { -webkit-appearance:none; appearance:none; width:22px; height:22px; margin:0; flex:0 0 auto; border-radius:6px; border:2px solid var(--t3); background:transparent center/15px no-repeat; cursor:pointer; }
+.biql .biql-age:checked { background-color:var(--tx2); border-color:var(--tx2); background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B0C10' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E"); }
+.biql .biql-age.biql-bad { box-shadow:none !important; }
+/* "Check your email" and "You already have an account": their own screen,
+   centred both ways, one lime pill, one way back. It never shrinks below its
+   words (flex:0 0 auto): with large text at 320 the centred block was cut off
+   at the top, where no scroll reaches. */
+.biql-done { flex:0 0 auto; min-height:calc(100vh - 140px); min-height:calc(100dvh - 140px); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding-bottom:24px; }
+.biql-done-ic { width:64px; height:64px; border-radius:20px; background:var(--s1); color:var(--tx); display:grid; place-items:center; flex:0 0 auto; }
+.biql-done h2 { margin:20px 0 0; font-size:24px; font-weight:800; line-height:30px; letter-spacing:-0.02em; color:#fff; outline:none; }
+.biql-done p { margin:8px auto 0; max-width:36ch; font-size:16px; line-height:1.5; color:var(--t2); overflow-wrap:anywhere; }
+.biql-done p strong { color:#fff; font-weight:600; }
+.biql-done-go { margin-top:28px; width:100%; min-height:52px; padding:14px 20px; border:0; border-radius:999px; background:var(--accent); color:var(--grn-ink); font:inherit; font-size:16px; font-weight:800; line-height:1.2; cursor:pointer; touch-action:manipulation; -webkit-tap-highlight-color:transparent; }
+.biql-done .biql-done-spam { margin-top:14px; font-size:13.5px; line-height:18px; color:var(--t3); text-wrap:balance; }
+.biql-done-back { margin:6px auto 0; min-height:44px; padding:0 12px; border:0; background:none; font:inherit; font-size:13.5px; font-weight:700; line-height:18px; color:var(--t2); cursor:pointer; -webkit-tap-highlight-color:transparent; }
 `
 
 function readLastEmail() {
   try { return localStorage.getItem('biq_last_email') || '' } catch { return '' }
 }
 
-// gotrue always supplies a `message`, so any `|| 'fallback'` after error.message
-// is dead — the raw string ("Invalid login credentials", "Email not confirmed")
-// is what users actually saw. Map the known codes to copy that names the cause
-// and the next tap. Matches on both `code` (newer gotrue) and `message` (older).
-function authErrorCopy(error, fallback) {
-  const code = error?.code || ''
-  const raw = error?.message || ''
-  if (code === 'invalid_credentials' || /invalid login credentials/i.test(raw)) {
-    return t('au.err.creds')
-  }
-  if (code === 'email_not_confirmed' || /email not confirmed/i.test(raw)) {
-    return t('au.err.confirm')
-  }
-  if (code === 'over_email_send_rate_limit' || code === 'over_request_rate_limit' || /rate limit/i.test(raw)) {
-    return t('au.err.rate')
-  }
-  if (code === 'user_not_found' || /user not found/i.test(raw)) {
-    return t('au.err.noUser')
-  }
-  return fallback
-}
 
 // Sprint #100 guest-first: reward-framed hero copy shown when the Login overlay
 // is opened from a specific gated feature. Keeps the "what's in it for me" front
@@ -188,9 +191,22 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
   // 13+, Norway's digital age of consent; until now nothing asked. Required for
   // every email sign-up, including a guest saving their progress.
   const [ageOk, setAgeOk] = useState(false)
-  const [error, setError] = useState('')
+  // The error is kept as its key (and the values it fills in): the key says
+  // which field it is about (lib/signinErrors.js), t() gives the words.
+  const [err, setErr] = useState(null)
+  const fail = (key, vars) => setErr({ key, vars })
+  const clearErr = () => setErr(null)
+  // A field's error goes when that field changes.
+  const clearAt = (field) => setErr((e) => (e && errorField(e.key) === field ? null : e))
   const [loading, setLoading] = useState(false)
   const [message, setMessage] = useState('')
+  // "Check your email" / "You already have an account" (design batch 4): their
+  // own screen in place of the form. { kind: 'check' | 'exists', email, name? }.
+  // The form's state is untouched under it, so "Go back" finds every field kept.
+  const [done, setDone] = useState(null)
+  const rootRef = useRef(null)
+  const submitRef = useRef(null)
+  const doneTitleRef = useRef(null)
   const [sessionExpired, setSessionExpired] = useState(promptReason === 'expired')
   const prompt = promptReason && PROMPT_COPY[promptReason] ? PROMPT_COPY[promptReason] : null
 
@@ -198,13 +214,13 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
   // balliq.app/reset where the app mounts the new-password overlay.
   const handleForgot = async () => {
     if (loading) return
-    setError(''); setMessage('')
+    clearErr(); setMessage('')
     const target = (email || '').trim()
-    if (!target) { setError(t('au.emailFirst')); return }
+    if (!target) { fail('au.emailFirst'); return }
     setLoading(true)
     try {
       const { error } = await resetPassword(target)
-      if (error) setError(authErrorCopy(error, t('au.resetFail')))
+      if (error) fail(authErrorKey(error) || 'au.resetFail')
       else setMessage(t('au.resetSent', { email: target }))
     } finally { setLoading(false) }
   }
@@ -217,28 +233,31 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
   }, [])
 
   async function handleSubmit() {
-    setError(''); setMessage(''); setLoading(true)
+    clearErr(); setMessage(''); setLoading(true)
+    const sentTo = email.trim()
     try {
       if (mode === 'signup') {
-        if (username.trim().length < 3) { setError(t('au.userShort')); setLoading(false); return }
+        if (username.trim().length < 3) { fail('au.userShort'); setLoading(false); return }
         if (isProfaneUsername(username.trim())) {
           // Client-side gate before hitting Supabase. The SQL trigger
           // profiles_profanity_check is the bypass-proof backstop.
-          setError(t('au.userBad')); setLoading(false); return
+          fail('au.userBad'); setLoading(false); return
         }
-        if (password.length < 6) { setError(t('au.pwShort')); setLoading(false); return }
-        if (!ageOk) { setError(t('au.ageReq')); setLoading(false); return }
+        if (password.length < 6) { fail('au.pwShort'); setLoading(false); return }
+        if (!ageOk) { fail('au.ageReq'); setLoading(false); return }
         if (isAnonUser) {
           // v1.6 guest entry — upgrade the anonymous account IN PLACE
           // (same auth.uid(), stats carry over) instead of creating a
           // second, empty account via signUp.
           const { error: upErr, usernameWarning } = await upgradeAnonAccount(email, password, username.trim())
+          // Both end in "check your email": its screen, with one more line
+          // when the chosen name was taken.
           if (upErr) {
-            setError(authErrorCopy(upErr, t('au.saveFail')))
+            fail(authErrorKey(upErr) || 'au.saveFail')
           } else if (usernameWarning) {
-            setMessage(t('au.upTaken', { name: username.trim() }))
+            setDone({ kind: 'check', email: sentTo, name: username.trim() })
           } else {
-            setMessage(t('au.upDone'))
+            setDone({ kind: 'check', email: sentTo })
           }
           setLoading(false)
           return
@@ -258,41 +277,68 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
               isDupUsername = !!hit
             } catch { /* unknown: the general message below */ }
           }
-          setError(isDupUsername
-            ? t('au.userTaken', { name: username.trim() })
-            : authErrorCopy(error, t('au.createFail')))
+          if (isDupUsername) fail('au.userTaken')
+          else fail(authErrorKey(error) || 'au.createFail')
         } else if (Array.isArray(data?.user?.identities) && data.user.identities.length === 0) {
           // Supabase enumeration-protection returns success with identities=[]
           // when the email already exists (no confirmation email sent).
-          setMessage(t('au.exists'))
+          setDone({ kind: 'exists', email: sentTo })
         } else {
-          setMessage(t('au.checkEmail'))
+          setDone({ kind: 'check', email: sentTo })
         }
       } else {
         const { data, error } = await signIn(email, password)
-        if (error) setError(authErrorCopy(error, t('au.loginFail')))
-        else if (!data?.session) setError(t('au.loginUnfinished'))
+        if (error) fail(authErrorKey(error) || 'au.loginFail')
+        else if (!data?.session) fail('au.loginUnfinished')
         // On success, onAuthStateChange swaps to AppInner, unmounting this.
       }
     } catch (e) {
       console.error('[login] handleSubmit exception', e?.name, e?.message)
       // Raw exception text stays in the console for debugging, never on screen.
-      setError(t('au.ourEnd'))
+      fail('au.ourEnd')
     }
     setLoading(false)
   }
 
   const socialSignIn = (fn, label) => async () => {
-    setError(''); setMessage(''); setLoading(true)
+    clearErr(); setMessage(''); setLoading(true)
     const { error } = await fn()
-    if (error) setError(authErrorCopy(error, t('au.socialFail', { label })))
+    if (error) { const k = authErrorKey(error); fail(k || 'au.socialFail', k ? undefined : { label }) }
     setLoading(false)
   }
 
-  const openEmail  = () => { setError(''); setMessage(''); setMode('signup'); setView('email') }
-  const openSignin = () => { setError(''); setMessage(''); setMode('login'); setView('email') }
-  const backToChoices = () => { setError(''); setMessage(''); setView('choices') }
-  const toggleMode = () => { setMode((m) => (m === 'signup' ? 'login' : 'signup')); setError(''); setMessage('') }
+  const openEmail  = () => { clearErr(); setMessage(''); setDone(null); setMode('signup'); setView('email') }
+  const openSignin = () => { clearErr(); setMessage(''); setDone(null); setMode('login'); setView('email') }
+  const backToChoices = () => { clearErr(); setMessage(''); setDone(null); setView('choices') }
+  const toggleMode = () => { setMode((m) => (m === 'signup' ? 'login' : 'signup')); clearErr(); setMessage('') }
+  // The done screen's two ways on: the pill opens log-in with the address (and
+  // whatever else was typed) kept, as the "Log in" switch did before; the text
+  // button returns to the sign-up form with every field kept.
+  const doneToLogin = () => { setDone(null); clearErr(); setMessage(''); setMode('login') }
+  const doneBack = () => { setDone(null) }
+
+  // An error never leaves the button under the fold (small phones): the sheet
+  // scrolls just enough to show the whole button with 16 under it. Measured
+  // against the sheet's own box (it is the scroller), and against what the
+  // keyboard leaves visible when it is up.
+  useEffect(() => {
+    if (!err) return
+    const root = rootRef.current, sub = submitRef.current
+    if (!root || !sub) return
+    let fold = root.getBoundingClientRect().bottom
+    const vv = window.visualViewport
+    if (vv && vv.height < window.innerHeight * 0.85) fold = Math.min(fold, vv.offsetTop + vv.height)
+    const over = sub.getBoundingClientRect().bottom + 16 - fold
+    if (over > 0) root.scrollTop += over
+  }, [err])
+
+  // The submit that was tapped is gone with the form, so focus moves to the
+  // done screen's title (the live region below reads title and body out).
+  useEffect(() => {
+    if (!done) return
+    if (rootRef.current) rootRef.current.scrollTop = 0
+    try { doneTitleRef.current?.focus({ preventScroll: true }) } catch { /* focus is a nicety */ }
+  }, [done])
   // "Continue as guest": the front door creates a guest session; the on-demand
   // overlay (the user is ALREADY a guest) dismisses AND routes to Home. Landing
   // back on the screen the overlay was opened from (e.g. Settings' sign-in row)
@@ -325,6 +371,23 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
   const heroTitle = t(prompt ? prompt.title : 'au.hero')
   const heroSub = t(prompt ? prompt.sub : 'au.heroSub')
   const emailBusy = loading || !email || !password
+  const errText = err ? t(err.key, err.vars) : ''
+  const errAt = err ? errorField(err.key) : null
+  // An error under its field: the field's red edge, its words, and the link
+  // between them for a screen reader.
+  const fieldErr = (field) => (errAt === field
+    ? <div id={`biql-err-${field}`} role="alert" className="biql-ferr">{errText}</div>
+    : null)
+  const badProps = (field) => (errAt === field
+    ? { className: 'biql-bad', 'aria-invalid': true, 'aria-describedby': `biql-err-${field}` }
+    : {})
+  // The done screen's words.
+  const DONE = {
+    check:  { title: 'au.checkT', body: 'au.checkB', go: 'au.checkGo', back: 'au.checkBack', spam: true },
+    exists: { title: 'au.existsT', body: 'au.existsB', go: 'au.login', back: 'au.existsBack', spam: false },
+  }
+  const dk = done ? DONE[done.kind] : null
+  const doneLive = done ? `${t(dk.title)}. ${t(dk.body, { email: done.email })}${done.name ? ' ' + t('au.upTaken', { name: done.name }) : ''}` : ''
 
   const S = {
     root: {
@@ -383,7 +446,7 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
   const banner = sessionExpired ? <div style={S.banner}>{t('au.expired')}</div> : null
 
   return (
-    <div className="biql" style={S.root}>
+    <div className="biql" style={S.root} ref={rootRef}>
       <style>{LOGIN_CSS}</style>
       <div className="biql-glow" style={S.glow} aria-hidden="true" />
       <div className="biql-panel" style={S.panel}>
@@ -412,10 +475,10 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
             </div>
 
             {/* alerts (social sign-in failures / expired) */}
-            {(banner || error || message) && (
+            {(banner || err || message) && (
               <div style={{ flex: '0 0 auto', display: 'flex', flexDirection: 'column', gap: 8, marginBottom: 12 }}>
                 {banner}
-                {error && <div style={S.err}>{error}</div>}
+                {err && <div style={S.err}>{errText}</div>}
                 {message && <div style={S.msg}>{message}</div>}
               </div>
             )}
@@ -496,98 +559,119 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
           </>
         ) : (
           <>
-            {/* back row */}
-            <div style={{ display: 'flex', alignItems: 'center', gap: 12, flex: '0 0 auto' }}>
-              <button type="button" className="biql-icobtn" style={S.icoBtn} onClick={backToChoices} aria-label={t('game.back')}>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke={C.t2} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6" /></svg>
-              </button>
-              <span style={{ fontSize: 13, fontWeight: 700, color: C.t2 }}>{t('game.back')}</span>
-            </div>
+            {/* Read out when the done screen replaces the form. Always in the
+                page, so the change is announced. */}
+            <div role="status" aria-live="polite" className="sr-only">{doneLive}</div>
 
-            <div style={{ marginTop: 20 }}>
-              <div style={{ fontSize: 24, fontWeight: 800, letterSpacing: '-0.02em', color: '#fff' }}>{isSignup ? (isAnonUser ? t('au.save') : t('au.createTitle')) : t('au.welcome')}</div>
-              <p style={{ margin: '8px 0 0', maxWidth: '36ch', fontSize: 14, lineHeight: 1.5, color: C.t2 }}>
-                {isSignup
-                  ? (isAnonUser
-                    ? t('au.upSub')
-                    : t('au.createSub'))
-                  : t('au.loginSub')}
-              </p>
-            </div>
-
-            {banner && <div style={{ marginTop: 18 }}>{banner}</div>}
-
-            <form style={{ display: 'flex', flexDirection: 'column', gap: 14, marginTop: 22 }}
-              onSubmit={(e) => { e.preventDefault(); if (emailBusy) return; handleSubmit() }}>
-              {isSignup && (
-                <label style={{ display: 'block' }}>
-                  <span style={S.label}>{t('au.username')}</span>
-                  <input type="text" name="username" autoComplete="username" placeholder={t('au.usernamePh')}
-                    value={username} onChange={(e) => setUsername(e.target.value)} style={S.input}
-                    autoCapitalize="none" autoCorrect="off" spellCheck={false} />
-                </label>
-              )}
-              <label style={{ display: 'block' }}>
-                <span style={S.label}>{t('au.emailK')}</span>
-                <input type="email" name="email" autoComplete="email" placeholder={t('au.emailPh')}
-                  value={email} onChange={(e) => setEmail(e.target.value)} style={S.input}
-                  autoCapitalize="none" autoCorrect="off" spellCheck={false} />
-              </label>
-              <label style={{ display: 'block' }}>
-                <span style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
-                  <span style={{ fontSize: 12, fontWeight: 600, color: C.t2 }}>{t('au.password')}</span>
-                  {!isSignup && (
-                    <button type="button" className="biql-forgot" onClick={handleForgot} disabled={loading}
-                      style={{ border: 'none', background: 'none', padding: 0, fontSize: 12, fontWeight: 700, fontFamily: 'inherit', color: C.greenSoft, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>{t('au.forgot')}</button>
-                  )}
-                </span>
-                <span style={{ position: 'relative', display: 'block' }}>
-                  <input type={showPw ? 'text' : 'password'} name="password"
-                    autoComplete={isSignup ? 'new-password' : 'current-password'}
-                    placeholder={isSignup ? t('au.pwNewPh') : t('au.pwPh')}
-                    value={password} onChange={(e) => setPassword(e.target.value)}
-                    style={{ ...S.input, paddingRight: 46 }} />
-                  <button type="button" onClick={() => setShowPw((s) => !s)} aria-label={showPw ? t('au.pwHide') : t('au.pwShow')}
-                    style={{ position: 'absolute', right: 2, top: '50%', transform: 'translateY(-50%)', width: 44, height: 44, border: 'none', background: 'none', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', color: C.t3, WebkitTapHighlightColor: 'transparent' }}>
-                    {showPw ? (
-                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M2 2l20 20" /><path d="M6.7 6.7A10.4 10.4 0 0 0 1 12s4 7 11 7a10 10 0 0 0 5.3-1.5M9.9 4.2A10.9 10.9 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.2 3.2" /><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2" /></svg>
-                    ) : (
-                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z" /><circle cx="12" cy="12" r="3" /></svg>
-                    )}
+            {done ? (
+              <div className="biql-done">
+                <span className="biql-done-ic"><Mail size={26} strokeWidth={2} aria-hidden="true" /></span>
+                <h2 ref={doneTitleRef} tabIndex={-1}>{t(dk.title)}</h2>
+                <p>{rich(t(dk.body), { email: <strong>{done.email}</strong> })}</p>
+                {done.name && <p>{rich(t('au.upTaken'), { name: <strong>{done.name}</strong> })}</p>}
+                <button type="button" className="biql-done-go" onClick={doneToLogin}>{t(dk.go)}</button>
+                {dk.spam && <p className="biql-done-spam">{t('au.checkSpam')}</p>}
+                <button type="button" className="biql-done-back" onClick={doneBack}>{t(dk.back)}</button>
+              </div>
+            ) : (
+              <>
+                {/* back row: the one way out (the "All sign-in options" link did the same, and went 3 Dec 2026) */}
+                <div style={{ display: 'flex', alignItems: 'center', gap: 12, flex: '0 0 auto' }}>
+                  <button type="button" className="biql-icobtn" style={S.icoBtn} onClick={backToChoices} aria-label={t('game.back')}>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke={C.t2} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6" /></svg>
                   </button>
-                </span>
-              </label>
+                  <span style={{ fontSize: 13, fontWeight: 700, color: C.t2 }}>{t('game.back')}</span>
+                </div>
 
-              {isSignup && (
-                <label style={{ display: 'flex', alignItems: 'center', gap: 10, minHeight: 44, fontSize: 14, color: C.t1b, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>
-                  <input type="checkbox" name="age13" checked={ageOk}
-                    onChange={(e) => { setAgeOk(e.target.checked); if (e.target.checked && error === t('au.ageReq')) setError('') }}
-                    style={{ width: 20, height: 20, margin: 0, flex: '0 0 auto', accentColor: 'var(--accent)', cursor: 'pointer' }} />
-                  <span>{t('au.age13')}</span>
-                </label>
-              )}
+                <div style={{ marginTop: 20 }}>
+                  <div style={{ fontSize: 24, fontWeight: 800, letterSpacing: '-0.02em', color: '#fff' }}>{isSignup ? (isAnonUser ? t('au.save') : t('au.createTitle')) : t('au.welcome')}</div>
+                  <p style={{ margin: '8px 0 0', maxWidth: '36ch', fontSize: 14, lineHeight: 1.5, color: C.t2 }}>
+                    {isSignup
+                      ? (isAnonUser
+                        ? t('au.upSub')
+                        : t('au.createSub'))
+                      : t('au.loginSub')}
+                  </p>
+                </div>
 
-              {error && <div style={S.err}>{error}</div>}
-              {message && <div style={S.msg}>{message}</div>}
+                {banner && <div style={{ marginTop: 18 }}>{banner}</div>}
 
-              <button type="submit" disabled={emailBusy}
-                style={{ width: '100%', marginTop: 6, padding: 16, minHeight: 52, border: 'none', borderRadius: 14, background: C.green, color: C.greenOn, fontSize: 16, fontWeight: 800, fontFamily: 'inherit', cursor: emailBusy ? 'not-allowed' : 'pointer', opacity: emailBusy ? 0.5 : 1, boxShadow: '0 10px 26px -8px rgba(88,204,2,0.6)', touchAction: 'manipulation', WebkitTapHighlightColor: 'transparent' }}>
-                {loading ? <span className="btn-spin" role="status" aria-label={isSignup ? t('au.creatingAria') : t('au.loggingAria')} /> : (isSignup ? t('au.create') : t('au.login'))}
-              </button>
-            </form>
+                <form style={{ display: 'flex', flexDirection: 'column', gap: 14, marginTop: 22 }}
+                  onSubmit={(e) => { e.preventDefault(); if (emailBusy) return; handleSubmit() }}>
+                  {isSignup && (
+                    <label style={{ display: 'block' }}>
+                      <span style={S.label}>{t('au.username')}</span>
+                      <input type="text" name="username" autoComplete="username" placeholder={t('au.usernamePh')}
+                        value={username} onChange={(e) => { setUsername(e.target.value); clearAt('username') }} style={S.input}
+                        autoCapitalize="none" autoCorrect="off" spellCheck={false} {...badProps('username')} />
+                    </label>
+                  )}
+                  {fieldErr('username')}
+                  <label style={{ display: 'block' }}>
+                    <span style={S.label}>{t('au.emailK')}</span>
+                    <input type="email" name="email" autoComplete="email" placeholder={t('au.emailPh')}
+                      value={email} onChange={(e) => { setEmail(e.target.value); clearAt('email') }} style={S.input}
+                      autoCapitalize="none" autoCorrect="off" spellCheck={false} {...badProps('email')} />
+                  </label>
+                  {fieldErr('email')}
+                  <label style={{ display: 'block' }}>
+                    <span style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
+                      <span style={{ fontSize: 12, fontWeight: 600, color: C.t2 }}>{t('au.password')}</span>
+                      {!isSignup && (
+                        <button type="button" className="biql-forgot" onClick={handleForgot} disabled={loading}
+                          style={{ border: 'none', background: 'none', padding: '14px 0 14px 12px', margin: '-14px 0', fontSize: 13.5, fontWeight: 700, fontFamily: 'inherit', color: C.t1, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>{t('au.forgot')}</button>
+                      )}
+                    </span>
+                    <span style={{ position: 'relative', display: 'block' }}>
+                      <input type={showPw ? 'text' : 'password'} name="password"
+                        autoComplete={isSignup ? 'new-password' : 'current-password'}
+                        placeholder={isSignup ? t('au.pwNewPh') : t('au.pwPh')}
+                        value={password} onChange={(e) => { setPassword(e.target.value); clearAt('password') }}
+                        style={{ ...S.input, paddingRight: 46 }} {...badProps('password')} />
+                      <button type="button" onClick={() => setShowPw((s) => !s)} aria-label={showPw ? t('au.pwHide') : t('au.pwShow')}
+                        style={{ position: 'absolute', right: 2, top: '50%', transform: 'translateY(-50%)', width: 44, height: 44, border: 'none', background: 'none', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', color: C.t3, WebkitTapHighlightColor: 'transparent' }}>
+                        {showPw ? (
+                          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M2 2l20 20" /><path d="M6.7 6.7A10.4 10.4 0 0 0 1 12s4 7 11 7a10 10 0 0 0 5.3-1.5M9.9 4.2A10.9 10.9 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.2 3.2" /><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2" /></svg>
+                        ) : (
+                          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z" /><circle cx="12" cy="12" r="3" /></svg>
+                        )}
+                      </button>
+                    </span>
+                  </label>
+                  {fieldErr('password')}
 
-            <div style={{ textAlign: 'center', marginTop: 16, fontSize: 14, color: C.t2 }}>
-              {isSignup ? t('au.haveAccount') : t('au.newHere')}
-              <button type="button" className="biql-tap" onClick={toggleMode}
-                style={{ border: 'none', background: 'none', padding: 0, fontSize: 14, fontWeight: 800, fontFamily: 'inherit', color: C.green, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>
-                {isSignup ? t('au.login') : t('au.create')}
-              </button>
-            </div>
+                  {isSignup && (
+                    <label style={{ display: 'flex', alignItems: 'center', gap: 10, minHeight: 44, fontSize: 14, color: C.t1b, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>
+                      {/* A real checkbox (label tap and keyboard still work), drawn
+                          in CSS: white when ticked, red-edged when it is the error. */}
+                      <input type="checkbox" name="age13" checked={ageOk}
+                        onChange={(e) => { setAgeOk(e.target.checked); clearAt('age') }}
+                        {...badProps('age')} className={errAt === 'age' ? 'biql-age biql-bad' : 'biql-age'} />
+                      <span>{t('au.age13')}</span>
+                    </label>
+                  )}
+                  {isSignup && fieldErr('age')}
 
-            <div style={{ marginTop: 22, paddingTop: 18, borderTop: '1px solid #16181F', textAlign: 'center' }}>
-              <button type="button" className="biql-tap" onClick={backToChoices}
-                style={{ border: 'none', background: 'none', fontSize: 13.5, fontWeight: 700, fontFamily: 'inherit', color: C.t3, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>{t('au.allOptions')}</button>
-            </div>
+                  {err && !errAt && <div role="alert" className="biql-gerr">{errText}</div>}
+                  {message && <div style={S.msg}>{message}</div>}
+
+                  {/* The one lime: a pill, no glow. Not ready yet: grey, not a
+                      faded lime. Working (spinner): still lime. */}
+                  <button type="submit" ref={submitRef} disabled={emailBusy}
+                    style={{ width: '100%', marginTop: 6, padding: 16, minHeight: 52, border: 'none', borderRadius: 999, background: emailBusy && !loading ? 'var(--s3)' : C.green, color: emailBusy && !loading ? C.t3 : C.greenOn, fontSize: 16, fontWeight: 800, fontFamily: 'inherit', cursor: emailBusy ? 'not-allowed' : 'pointer', touchAction: 'manipulation', WebkitTapHighlightColor: 'transparent' }}>
+                    {loading ? <span className="btn-spin" role="status" aria-label={isSignup ? t('au.creatingAria') : t('au.loggingAria')} /> : (isSignup ? t('au.create') : t('au.login'))}
+                  </button>
+                </form>
+
+                <div style={{ textAlign: 'center', marginTop: 16, fontSize: 14, color: C.t2 }}>
+                  {isSignup ? t('au.haveAccount') : t('au.newHere')}
+                  <button type="button" className="biql-tap" onClick={toggleMode}
+                    style={{ border: 'none', background: 'none', padding: 0, fontSize: 14, fontWeight: 700, fontFamily: 'inherit', color: C.t1, cursor: 'pointer', WebkitTapHighlightColor: 'transparent' }}>
+                    {isSignup ? t('au.login') : t('au.create')}
+                  </button>
+                </div>
+              </>
+            )}
           </>
         )}
       </div>
