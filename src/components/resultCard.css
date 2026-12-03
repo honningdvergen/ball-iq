@@ -103,9 +103,9 @@
    never cut off. */
 .rc-clubs{list-style:none;margin:0;padding:0;display:grid;gap:8px;}
 .rc-clubs li{display:flex;align-items:center;gap:12px;min-height:44px;box-sizing:border-box;padding:6px 12px 6px 8px;border-radius:12px;background:rgba(0,0,0,0.42);}
-.rc-clubs li i{flex:none;display:flex;align-items:center;justify-content:center;width:32px;height:28px;border-radius:8px;background:var(--s3,#232633);color:var(--t3,#9BA0B8);-webkit-text-fill-color:var(--t3,#9BA0B8);font-size:11px;line-height:1;font-weight:800;font-style:normal;letter-spacing:0.02em;}
+.rc-clubs li i{flex:none;display:flex;align-items:center;justify-content:center;width:32px;height:28px;border-radius:8px;background:var(--s3,#232633);color:var(--t3,#9BA0B8);-webkit-text-fill-color:var(--t3,#9BA0B8);font-size:12px;line-height:1;font-weight:800;font-style:normal;letter-spacing:0.02em;}
 .rc-clubs li b{flex:1;min-width:0;font-size:16px;line-height:1.15;font-weight:700;overflow-wrap:anywhere;}
-.rc-clubs li small{flex:none;font-size:11px;line-height:1;font-weight:700;white-space:nowrap;color:rgba(255,255,255,0.6);-webkit-text-fill-color:rgba(255,255,255,0.6);}
+.rc-clubs li small{flex:none;font-size:12px;line-height:1;font-weight:700;white-space:nowrap;color:rgba(255,255,255,0.6);-webkit-text-fill-color:rgba(255,255,255,0.6);}
 .rc-clubs li small.is-loan{color:#FFD34D;-webkit-text-fill-color:#FFD34D;}
 .rc-clubs li em{flex:none;font-size:12.5px;line-height:1;font-weight:700;font-style:normal;white-space:nowrap;color:rgba(255,255,255,0.6);-webkit-text-fill-color:rgba(255,255,255,0.6);}
 .rc-clubs li.is-got{background:#58CC02;}
@@ -135,7 +135,7 @@
 .rc-tried em{font-style:normal;font-weight:700;color:#FFD34D;-webkit-text-fill-color:#FFD34D;}
 /* The smallest phones (320 wide): a step down, so "Got him here" and a
    three-figure number still sit beside most names on one line. */
-@media (max-width: 359px){.rc-clubs li{gap:9px;padding-right:10px;}.rc-clubs li b{font-size:15px;}.rc-clubs li em{font-size:11.5px;}.rc-ten li b{font-size:13.5px;}.rc-ten li em{font-size:11.5px;}.rc-q{font-size:14px;}}
+@media (max-width: 359px){.rc-clubs li{gap:9px;padding-right:10px;}.rc-clubs li b{font-size:15px;}.rc-clubs li em{font-size:11.5px;}.rc-ten li b{font-size:13.5px;}.rc-ten li em{font-size:12px;}.rc-q{font-size:14px;}}
 
 /* ── THE WON FINISHES, 2 DEC 2026 (design session batch 2; Alex: "yes build them all").
    The answer gets its moment on Footle and Transfer Trail: a small label over the
