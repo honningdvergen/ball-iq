@@ -165,7 +165,7 @@
   "at": "2026-12-03T18:42:45.414Z"
  },
  "faceLook": {
-  "version": 2,
+  "version": 3,
   "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
   "references": 1,
   "listed": 15,
@@ -181,6 +181,6 @@
   "kept": 0,
   "list": [],
   "single": true,
-  "at": "2026-12-03T18:44:40.707Z"
+  "at": "2026-12-03T19:38:59.418Z"
  }
 }
