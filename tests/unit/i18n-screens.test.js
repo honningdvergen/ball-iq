@@ -16,6 +16,17 @@
 //     row for a player's first days: "dd: footle won in 3, everything on,
 //     loading" and the two Daily 7 results. DailyDone.jsx says why. The only
 //     difference in each is that button.)
+// INTENDED CHANGE, 3 Dec 2026 (the first screen, round 2: the Quiz's tiles and reveal inside today's
+// composition; Alex approved the drawings at 14:17 Oslo). Three entries were replaced, and only those:
+// the three "onboarding: ..." entries. The golden was proven to re-serialise byte for byte first, the
+// new render was dumped with a temporary copy of this test (93 of 96 entries byte-identical), and each
+// of the three, rewritten by one rule, equals its new render byte for byte. The rule: the wrap gains
+// "is-sample"; the title and the question lose their inline margins (app.css sets the same ones); each
+// tile holds a key well (its letter A to D, or lucide Check 18 / X 16 on the reveal) and its name in a
+// span where the typed " ✓" / " ✗" spans were, an untouched tile after a tap is "is-dim", and disabled
+// becomes aria-disabled="true"; the verdict gains role="status" aria-live="polite" and loses
+// "is-correct" and its tick disc. Script: ball-iq-audit/2026-12-03/onboarding2-build/how/golden.py,
+// rule screen_round2.
 // INTENDED CHANGE, 3 Dec 2026 (the first screen's verdict loses its dash; Alex approved the round 2 first
 // screen at 14:17 Oslo). Two entries were replaced, and only those: "onboarding: answered right" and
 // "onboarding: answered wrong". The golden was proven to re-serialise byte for byte first, the new render

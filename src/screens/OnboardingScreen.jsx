@@ -1,8 +1,8 @@
 // First-run onboarding — extracted from App.jsx on 2026-09-06 (review E16, brick 7).
 import { supabase } from "../supabase.js";
 import * as Sentry from "@sentry/react";
-import { Check } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { Check, X } from "lucide-react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { haptic } from "../lib/feedback.js";
 import { loopEvent } from "../lib/funnel.js";
 import { useT } from "../i18n/index.js";
@@ -59,6 +59,102 @@ export function readPrebootPick() {
 // the screen — once per page load, no matter how many times React mounts it.
 export let prebootActReplayed = false;
 
+// The key letters on the four tiles, as on the Quiz's (App.jsx LETTERS; not
+// imported, because App.jsx imports this file).
+const KEYS = ["A", "B", "C", "D"];
+
+// ─── THE FIRST SCREEN FITS ITS PHONE (round 2, 3 Dec 2026) ───────────────────
+// Today's composition is kept: the mark at the top, the group (title, question,
+// tiles, verdict) centred in the space between it and the buttons, which are
+// held at the bottom. When the group does not fit (large text, small phones),
+// in this order (Alex on the large-text drawing: "too crammed"):
+//   1. The room under the step is the buttons' measured height + 8, so the
+//      centred group never sits under them.
+//   2. Tighten, only when the step overflows: the same rhythm, smaller
+//      (.onboard-step.is-tight in app.css). Decided with the class off, and
+//      never taken off again because the tightened screen now fits.
+//   3. Only if the verdict still ends under the buttons after an answer,
+//      scroll, and only to a clean edge: the mark's top, a title line, a
+//      question line or a tile, 6 below the step's top (a second line of a
+//      block at the top itself, so no sliver of the line above shows; the
+//      step's 6px soft top edge in app.css takes the rest). The smallest such scroll
+//      that clears the verdict (so the mark stays whenever it can), never past
+//      the right answer's tile.
+// Measured, not computed: large text is CSS zoom, where a unit of scrollTop and
+// a pixel of getBoundingClientRect are not the same size, so the scroll moves,
+// measures how far a tile really went, and corrects.
+//
+// ⚠️ index.html's pre-boot shell runs a copy of this (ES5, no app code there
+// yet). Change one, change the other, or an answered shell jumps on handover.
+export function fitSample(wrap, step, act, { recheck = false } = {}) {
+  if (!wrap || !step || !act) return;
+  step.style.paddingBottom = ""; // any room settleSample added last time
+  wrap.style.setProperty("--ob-room", `${Math.ceil(act.offsetHeight) + 8}px`);
+  if (recheck) step.classList.remove("is-tight");
+  if (!step.classList.contains("is-tight") && step.scrollHeight > step.clientHeight + 1) step.classList.add("is-tight");
+  settleSample(step, act);
+}
+
+export function settleSample(step, act) {
+  const fb = step.querySelector(".onboard-sample-fb");
+  const right = step.querySelector(".onboard-sample-opt.correct");
+  if (!fb || !right || !fb.textContent.trim()) return;
+  // From the top every time, so a second run (the fonts, a resize) lands on
+  // the same edge instead of adding to the first scroll.
+  step.scrollTop = 0;
+  const R = (el) => el.getBoundingClientRect();
+  const need = R(fb).bottom - (R(act).top - 4);
+  if (need <= 0) return;
+  const st = R(step).top;
+  const lineTops = (el) => {
+    const out = [];
+    if (!el) return out;
+    const r = document.createRange();
+    r.selectNodeContents(el);
+    for (const q of r.getClientRects()) if (!out.some((t) => Math.abs(t - q.top) < 3)) out.push(q.top);
+    return out;
+  };
+  const tiles = [...step.querySelectorAll(".onboard-sample-opt")];
+  const mark = step.querySelector(".onboard-mark");
+  // A block's first line (and the mark, and a tile) goes 6 below the edge; a
+  // second line of the same block goes to the edge itself, because the line
+  // above it is only a few px away and would show as a sliver.
+  const lines = (el) => lineTops(el).map((t, i) => (i ? t : t - 6));
+  const offs = [
+    // The mark's own top is an edge too: a scroll that keeps it whole is
+    // preferred whenever it clears the verdict (it is the smallest).
+    ...(mark ? [R(mark).top - 6] : []),
+    ...lines(step.querySelector(".onboard-title")),
+    ...lines(step.querySelector(".onboard-body")),
+    ...tiles.map((e) => R(e).top - 6),
+  ].map((t) => t - st).filter((o) => o > 0).sort((a, b) => a - b);
+  const max = R(right).top - st;
+  let pick = offs.find((o) => o >= need && o <= max);
+  if (pick == null) pick = offs.filter((o) => o <= max).pop() || 0;
+  if (!(pick > 0.5)) return;
+  const probe = tiles[0];
+  const y0 = R(probe).top;
+  let k = 1; // rect px per unit of scrollTop
+  for (let i = 0; i < 5; i++) {
+    const moved = y0 - R(probe).top;
+    const left = pick - moved;
+    if (Math.abs(left) < 0.5) break;
+    const before = step.scrollTop;
+    step.scrollTop = before + left / k;
+    const after = step.scrollTop;
+    if (after === before) {
+      // The step has run out of room (small phones: the edge is further down
+      // than the content is tall). Add the shortfall as blank room under the
+      // buttons, once, rather than stop half way through a line.
+      if (step.style.paddingBottom) break;
+      step.style.paddingBottom = `${parseFloat(getComputedStyle(step).paddingBottom) + Math.ceil(left / k) + 2}px`;
+      continue;
+    }
+    const got = (y0 - R(probe).top) - moved;
+    if (got) k = got / (after - before);
+  }
+}
+
 export function OnboardingScreen({ onDone }) {
   const t = useT();
   // ⚠️ ADOPT THE TAP THE SHELL ALREADY TOOK.
@@ -76,6 +172,25 @@ export function OnboardingScreen({ onDone }) {
   const [sampleAnswered, setSampleAnswered] = useState(
     typeof prebootRef.current.opt === 'number' ? prebootRef.current.opt : null,
   );
+  const answered = sampleAnswered !== null;
+  const wrapRef = useRef(null);
+  const stepRef = useRef(null);
+  const actRef = useRef(null);
+
+  // Fit before the first paint and again on every answer (an answer adopted
+  // from the shell included, so the handover does not jump), on a resize, and
+  // when the buttons change height (the fonts arriving can wrap them).
+  useLayoutEffect(() => {
+    const fit = (recheck) => { try { fitSample(wrapRef.current, stepRef.current, actRef.current, { recheck }); } catch { /* older WebViews */ } };
+    fit(false);
+    const onResize = () => fit(true);
+    const ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(() => fit(false)) : null;
+    if (actRef.current) ro?.observe(actRef.current);
+    window.addEventListener("resize", onResize);
+    let cancelled = false;
+    try { document.fonts?.ready?.then(() => { if (!cancelled) fit(false); }); } catch { /* ignore */ }
+    return () => { cancelled = true; ro?.disconnect(); window.removeEventListener("resize", onResize); };
+  }, [answered]);
 
   const persistAndFinish = (startGame) => {
     try {
@@ -190,67 +305,76 @@ export function OnboardingScreen({ onDone }) {
   }, []);
 
   return (
-    <div className="onboard-wrap">
+    // "is-sample" scopes this screen's look: .onboard-wrap, -step, -step-top,
+    // -title, -body, -actions and -btn are shared with UsernameSetupModal,
+    // which keeps its own.
+    <div ref={wrapRef} className="onboard-wrap is-sample">
       <div className="onboard-viewport">
         <div className="onboard-track">
           {/* Taste it — one quick question (the casual hook). */}
-          <div className="onboard-step">
+          <div ref={stepRef} className="onboard-step">
             {/* The name, as the launch screen has just shown it, moved to the
                 top: the first screen opened with its upper third empty and an
                 emoji football closing its heading (13 Oct 2026). */}
             <div className="onboard-mark" aria-hidden="true">Ball <em>IQ</em></div>
             <div className="onboard-step-top">
-              <div className="onboard-title" style={{ marginTop: 16 }}>{t("ob.title")}</div>
+              <div className="onboard-title">{t("ob.title")}</div>
               {/* ONBOARD_SAMPLE.q is the same question in English (ob.q); the
                   pre-boot shell in index.html paints that English one. */}
-              <div className="onboard-body" style={{ marginBottom: 14 }}>{t("ob.q")}</div>
+              <div className="onboard-body">{t("ob.q")}</div>
               <div className="onboard-sample-opts">
                 {ONBOARD_SAMPLE.o.map((opt, i) => {
-                  const answered = sampleAnswered !== null;
                   const isCorrect = i === ONBOARD_SAMPLE.a;
+                  const isPicked = answered && sampleAnswered === i;
                   let cls = "onboard-sample-opt";
                   if (answered && isCorrect) cls += " correct";
-                  else if (answered && sampleAnswered === i) cls += " wrong";
+                  else if (isPicked) cls += " wrong";
+                  else if (answered) cls += " is-dim";
                   return (
                     <button
                       key={i}
                       className={cls}
-                      disabled={answered}
-                      onClick={() => { haptic(isCorrect ? "heavy" : "soft"); setSampleAnswered(i); }}
+                      // aria-disabled, not disabled, as on the Quiz's tiles: the
+                      // step can scroll (large text, small phones), and a scroll
+                      // area with nothing focusable in it cannot be scrolled from
+                      // a keyboard (axe: scrollable-region-focusable).
+                      aria-disabled={answered || undefined}
+                      onClick={() => { if (answered) return; haptic(isCorrect ? "heavy" : "soft"); setSampleAnswered(i); }}
                     >
-                      {opt}
-                      {/* Glyphs, not just colour (scouting panel, a11y): the green
-                          and red states are indistinguishable for red-green colour
-                          blindness — the same reason every .opt in the real quiz
-                          carries its ✓. First thing a new player ever answers
-                          should not be the one place feedback is colour-only. */}
-                      {answered && isCorrect && <span aria-hidden="true"> ✓</span>}
-                      {answered && !isCorrect && sampleAnswered === i && <span aria-hidden="true"> ✗</span>}
+                      {/* The Quiz's tile (3 Dec 2026): a key well that takes the
+                          tick or the cross on the reveal. A mark, not only a
+                          colour (scouting panel, a11y): green and red are one
+                          colour to red-green colour blindness, so the right tile
+                          is filled and ticked and a wrong tap is ringed and
+                          crossed, as on every tile in the real quiz. */}
+                      <span className="onboard-key" aria-hidden="true">
+                        {answered && isCorrect ? <Check size={18} strokeWidth={3} /> : isPicked ? <X size={16} strokeWidth={3} /> : KEYS[i]}
+                      </span>
+                      <span className="onboard-opt-t">{opt}</span>
                     </button>
                   );
                 })}
               </div>
-              {/* ⚠️ THIS IS THE THREE SECONDS THAT DECIDE RETENTION, and it
-                  was one line of grey-weight text. 36% of accounts never play a
-                  single game, and this is the last thing they see before the
-                  app opens — the review graded it as the app's weakest reward
-                  moment and it was right.
-                  A correct answer now lands: a green tick, accent ink, and a
-                  short pop. The WRONG branch deliberately gets none of it — it
-                  is a teaching moment, and dressing a miss up as a celebration
-                  is the kind of false cheer that reads as condescending.
-                  The global prefers-reduced-motion killswitch at the top of
-                  app.css neutralises the animation without needing a rule here. */}
-              <div className={`onboard-sample-fb${sampleAnswered === ONBOARD_SAMPLE.a ? " is-correct" : ""}`}>
+              {/* ⚠️ THIS IS THE THREE SECONDS THAT DECIDE RETENTION. A miss
+                  teaches (it names the answer) and a right answer is told
+                  plainly, in white. One loud thing per screen, and that is the
+                  green button below: the tick disc, the lime ink and the pop
+                  that sat here went on 3 Dec 2026, so the right tile and the
+                  button are the only greens. A live region, so a screen reader
+                  hears the verdict as soon as a tile is tapped (the tiles'
+                  marks are aria-hidden). */}
+              <div className="onboard-sample-fb" role="status" aria-live="polite">
                 {sampleAnswered === null ? "" : (sampleAnswered === ONBOARD_SAMPLE.a
-                  ? (<><span className="onboard-fb-tick" aria-hidden="true"><Check size={13} strokeWidth={3.5} /></span>{t("ob.right")}</>)
+                  ? <>{t("ob.right")}</>
                   : t("ob.wrong", { a: ONBOARD_SAMPLE.o[ONBOARD_SAMPLE.a] }))}
               </div>
             </div>
             {/* The label is the exit, so it names the destination rather than
-                a step number — there is no next step to go to. */}
-            <div className="onboard-actions">
-              <button className="onboard-skip" onClick={skip}>{t(sampleAnswered !== null && sampleAnswered !== undefined && sampleAnswered !== false ? "ob.later" : "ob.skip")}</button>
+                a step number — there is no next step to go to. Held at the
+                bottom of the screen (3 Dec 2026), so "Let's play" is never
+                below the fold. */}
+            <div ref={actRef} className="onboard-actions">
+              <button className="onboard-skip" onClick={skip}>{t(answered ? "ob.later" : "ob.skip")}</button>
               {/* THE QUESTION IS THE ONE THING TO DO (11 Nov 2026). A solid green
                   "Start playing" sat here from the first frame, louder than the
                   four answers above it, so the eye went to the way past the
