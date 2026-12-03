@@ -571,6 +571,10 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // label-content-name-mismatch; round 8 fixed the guest row the same way). The rule, exact:
 // ' aria-label="Play a Legends &amp; History quiz"' is removed. Nine signed-in Profile entries.
 // The old golden rewritten by it equals the new render byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (round 10, the guest card's next-daily row: named "Play today's
+// <game>" while it shows "Today's <game>, <line>, Play", axe label-content-name-mismatch). The
+// rule, exact: ' aria-label="Play today&#x27;s Daily 7"' and ' aria-label="Play today&#x27;s Footle"'
+// are removed. Two guest Profile entries. The old golden rewritten by it equals the new render.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

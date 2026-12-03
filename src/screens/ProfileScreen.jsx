@@ -2224,7 +2224,7 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
             <>
               {g && (
                 <div className="gp-list">
-                  <button type="button" className={`todays-seven-secondary ${next.key}-row`} style={{ "--mode": MODE_ACCENT[next.key], "--mode-rgb": MODE_RGB[next.key] }} onClick={next.onTap} aria-label={t("home.row.ariaPlay", { mode: g.game })}>
+                  <button type="button" className={`todays-seven-secondary ${next.key}-row`} style={{ "--mode": MODE_ACCENT[next.key], "--mode-rgb": MODE_RGB[next.key] }} onClick={next.onTap}>
                     <span className="t7s-icon" aria-hidden="true">{g.Icon ? <g.Icon size={22} strokeWidth={2} /> : <span className="fh-tile fh-tile-green t7s-f">F</span>}</span>
                     <span className="t7s-body">
                       <span className="t7s-title"><span className="t7s-name">{t("dd.today", { g: g.game })}</span></span>

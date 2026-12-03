@@ -216,7 +216,6 @@ const STEP2_EN = {
   'home.row.continue': "Continue",
   'home.row.open': "Open",
   'home.row.doneScore': "Done · {score}",
-  'home.row.ariaPlay': "Play today's {mode}",
   'home.row.ariaReview': "Today's {mode}: done — review",
   'home.footle.solved': "Solved in {n}",
   'home.footle.lost': "Out of guesses",

@@ -70,7 +70,6 @@ export default {
   'home.row.continue': 'Seguir',
   'home.row.open': 'Abrir',
   'home.row.doneScore': 'Hecho · {score}',
-  'home.row.ariaPlay': 'Jugar al {mode} de hoy',
   'home.row.ariaReview': '{mode} de hoy: hecho. Revisar',
   'home.footle.solved': 'Resuelto en {n}',
   'home.footle.lost': 'Sin intentos',

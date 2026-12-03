@@ -88,7 +88,6 @@ export default registerEnglish({
   'home.row.continue': 'Continue',
   'home.row.open': 'Open',
   'home.row.doneScore': 'Done · {score}',
-  'home.row.ariaPlay': 'Play today\'s {mode}',
   'home.row.ariaReview': 'Today\'s {mode}: done — review',
   // ⚠️ ONE LINE EACH at 320-360 px (see HomeScreen): Spanish is shortened, not English.
   'home.footle.solved': 'Solved in {n}',
