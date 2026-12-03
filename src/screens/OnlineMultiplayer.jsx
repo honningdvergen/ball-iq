@@ -3048,6 +3048,18 @@ function useQuestionTimer(durationMs, resetKey) {
   return remainingMs;
 }
 
+// The figure on the timer bar, in two copies (white, and dark ink over the fill).
+const TIMER_LABEL = {
+  position: "absolute",
+  top: 0, left: 0, right: 0, bottom: 0,
+  display: "flex",
+  alignItems: "center",
+  justifyContent: "center",
+  fontSize: 13,
+  fontWeight: 700,
+  letterSpacing: 0.4,
+};
+
 // QuestionTimer: shrinking-bar countdown + seconds number. Color shifts to
 // red below 5s. Pass questionIdx to reset on question advance — replaces
 // the previous parent-side key={currentQuestionIdx} remount pattern (the
@@ -3095,17 +3107,14 @@ function QuestionTimer({ durationMs, onExpire, questionIdx }) {
         background: isLow ? "#ef4444" : "var(--accent)",
         transition: "width 0.1s linear",
       }} />
-      <div style={{
-        position: "absolute",
-        top: 0, left: 0, right: 0, bottom: 0,
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center",
-        fontSize: 13,
-        fontWeight: 700,
-        color: "var(--text)",
-        letterSpacing: 0.4,
-      }}>
+      <div style={{ ...TIMER_LABEL, color: "var(--text)" }}>
+        {seconds}s
+      </div>
+      {/* The same figure in dark ink, shown only over the fill: white on the
+          green bar was 1.85:1 and on the red one 3.8:1 (R10 sweep, 3 Dec 2026).
+          The clip follows the bar, so each half of the figure reads on its own
+          ground. */}
+      <div aria-hidden="true" style={{ ...TIMER_LABEL, color: "var(--grn-ink)", clipPath: `inset(0 ${100 - pct}% 0 0)`, transition: "clip-path 0.1s linear" }}>
         {seconds}s
       </div>
       {/* SR countdown at thresholds only — same pattern as QuizEngine/HotStreak. */}
