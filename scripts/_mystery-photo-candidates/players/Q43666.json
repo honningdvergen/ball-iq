@@ -3052,5 +3052,29 @@
   },
   "added": 0,
   "at": "2026-12-03T10:25:31.692Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"thomas muller\" filetype:bitmap filew:>499"
+  ],
+  "found": 196,
+  "removed": {
+   "already in his list, or already set aside there": 89,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "not a picture": 2,
+   "file name: another player's last name": 3,
+   "file name: another player's whole name": 2,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 61,
+   "under 400 px, or very wide": 18,
+   "licence or author": 1,
+   "art, by its text or categories": 13,
+   "outside his category: no football word in its categories or text": 1,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "a scene, by its text": 3
+  },
+  "added": 0,
+  "at": "2026-12-03T10:56:11.211Z"
  }
 }
