@@ -1,0 +1,212 @@
+{
+ "id": "Q129116",
+ "name": "Oliver Baumann",
+ "era": "playing now",
+ "rank": 2943,
+ "category": "Oliver Baumann",
+ "categoriesOnRecord": [
+  "Oliver Baumann"
+ ],
+ "p18": [
+  "Oliver Baumann Ecuador v Germany 25 June 2026-066.jpg"
+ ],
+ "removed": {
+  "art, by its name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Oliver Baumann"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Oliver Baumann Ecuador v Germany 25 June 2026-066.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Baumann_Ecuador_v_Germany_25_June_2026-066.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Oliver_Baumann_Ecuador_v_Germany_25_June_2026-066.jpg/500px-Oliver_Baumann_Ecuador_v_Germany_25_June_2026-066.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Oliver_Baumann_Ecuador_v_Germany_25_June_2026-066.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-25 15:56:35",
+   "object": "Oliver Baumann Ecuador v Germany 25 June 2026-066",
+   "desc": "Oliver Baumann during Ecuador v Germany on 25 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Oliver Baumann",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Oliver Baumann"
+    ]
+   ],
+   "photoKey": "oliverbaumannecuadorvgermany25june2026066",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Oliver Baumann.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Baumann.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Oliver_Baumann.jpg/500px-Oliver_Baumann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 710,
+    "original": false
+   },
+   "original": {
+    "w": 860,
+    "h": 1221,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Oliver_Baumann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "James Steakley",
+   "date": "2013-07-27",
+   "object": "Oliver Baumann",
+   "desc": "Torwart Oliver Baumann kurz vorm Ende des Saisoneröffnungsspiels von SC Freiburg gegen Athletico Bilbao am 27. Juli 2013",
+   "cats": [
+    "Association football goalkeeper gloves",
+    "Oliver Baumann",
+    "Portrait photographs of men"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Baumann"
+    ]
+   ],
+   "photoKey": "oliverbaumann",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Baumann\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "860 x 1221: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "OliverBaumann (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:OliverBaumann_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/OliverBaumann_%28cropped%29.jpg/500px-OliverBaumann_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 1118,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/OliverBaumann_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-05-11 14:55:58",
+   "object": "OliverBaumann (cropped)",
+   "desc": "Der Fussballprofi Oliver Baumann im Trikot der TSG 1899 Hoffenheim beim Heimspiel gegen den SV Werder Bremen am 11.05.2019.",
+   "cats": [
+    "Oliver Baumann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Baumann"
+    ]
+   ],
+   "photoKey": "oliverbaumann",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Baumann\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "800 x 1118: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "OliverBaumann.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:OliverBaumann.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/OliverBaumann.jpg/500px-OliverBaumann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 736,
+    "original": false
+   },
+   "original": {
+    "w": 2146,
+    "h": 3161,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/OliverBaumann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-05-11 14:55:58",
+   "object": "OliverBaumann",
+   "desc": "Der Fussballprofi Oliver Baumann im Trikot der TSG 1899 Hoffenheim beim Heimspiel gegen den SV Werder Bremen am 11.05.2019.",
+   "cats": [
+    "Oliver Baumann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Baumann"
+    ]
+   ],
+   "photoKey": "oliverbaumann",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Baumann\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2146 x 3161: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:38:09.607Z"
+}

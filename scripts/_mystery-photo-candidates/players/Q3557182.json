@@ -1,0 +1,316 @@
+{
+ "id": "Q3557182",
+ "name": "Adrián",
+ "era": "playing now",
+ "rank": 3002,
+ "category": "Adrián (footballer)",
+ "categoriesOnRecord": [
+  "Adrián (footballer)"
+ ],
+ "p18": [
+  "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2019 by Stepro.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 24,
+  "file name: another player's last name": 1,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2,
+  "a scene, by its text": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Adrián (footballer)"
+   ],
+   "files": 35,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 35,
+ "someoneElse": [
+  [
+   "Adrián playing for West Ham United vs Chelsea Upton Park 24 Oct 2015.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Adrián West Ham August 2014.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Adrián West Ham Vs Birkrikara (19934092832).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Adrián West Ham Vs Birkrikara (19934096942).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Adrián West Ham Vs Birkrikara (19946599951).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC RB Salzburg vs. Liverpool FC (2022-07-27, Testspiel) 04.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, 14 August 2019 35.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, 14 August 2019 39.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, 14 August 2019 47.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, 14 August 2019 48.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, 14 August 2019 49.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, 14 August 2019 50.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, 14 August 2019 55.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, 14 August 2019 57.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 05.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 13.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 14.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 47.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 48.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 49.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 52.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 53.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 54.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "West Ham United Vs Manchester City (24616059642).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "West Ham Vs Birkrikara (19941483605).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Adrian 2013 001.jpg",
+   "description: another player's last name",
+   "miguel"
+  ],
+  [
+   "Entrenamiento Real Betis 2013.jpg",
+   "description: another player's last name",
+   "molina"
+  ],
+  [
+   "WINNERS (52134492753).jpg",
+   "its text names another player",
+   "\"jordan henderson\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2019 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2019_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2019_by_Stepro.jpg/500px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2019_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3162,
+    "h": 3162,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2019_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-21",
+   "object": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2019 by Stepro",
+   "desc": "Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool: Adrian (FC Liverpool, 13, Torwart, goal keeper)",
+   "cats": [
+    "2022-07-21 RB Leipzig - FC Liverpool",
+    "Adrián (footballer)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Adrián (footballer)"
+    ]
+   ],
+   "photoKey": "20220721fussballmannerfreundschaftsspielrbleipzigfcliverpool1dx2019bystepro",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3162 x 3162: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Adrián Signing autographs Boleyn Ground 15Aug15.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adri%C3%A1n_Signing_autographs_Boleyn_Ground_15Aug15.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Adri%C3%A1n_Signing_autographs_Boleyn_Ground_15Aug15.jpg/500px-Adri%C3%A1n_Signing_autographs_Boleyn_Ground_15Aug15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 460,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 1413,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Adri%C3%A1n_Signing_autographs_Boleyn_Ground_15Aug15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Hilton1949",
+   "date": "2015-08-15",
+   "object": "Adrián Signing autographs Boleyn Ground 15Aug15",
+   "desc": "West Ham United goalkeeper Adrián signing autographs at West Ham United's Boleyn Ground 15Aug2015",
+   "cats": [
+    "Adrián (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adrián (footballer)"
+    ]
+   ],
+   "photoKey": "adriansigningautographsboleynground15aug15",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adrián (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1536 x 1413: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Adrián of West Ham United July 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adri%C3%A1n_of_West_Ham_United_July_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Adri%C3%A1n_of_West_Ham_United_July_2015.jpg/500px-Adri%C3%A1n_of_West_Ham_United_July_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 567,
+    "original": false
+   },
+   "original": {
+    "w": 1906,
+    "h": 2163,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Adri%C3%A1n_of_West_Ham_United_July_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Egghead06",
+   "date": "2015-07-11 13:25:43",
+   "object": "Adrián of West Ham United July 2015",
+   "desc": "West Ham United goalkeeper, Adrián, before their friendly game against Peterborough United at London Road, Peterborough, July 2015",
+   "cats": [
+    "Adrián (footballer)",
+    "Males posing"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adrián (footballer)"
+    ]
+   ],
+   "photoKey": "adrianofwesthamunitedjuly2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adrián (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1906 x 2163: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:38:17.694Z"
+}

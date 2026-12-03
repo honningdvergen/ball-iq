@@ -1,0 +1,46 @@
+{
+ "id": "Q114386",
+ "name": "Silvan Widmer",
+ "era": "playing now",
+ "rank": 2940,
+ "category": "Silvan Widmer",
+ "categoriesOnRecord": [
+  "Silvan Widmer"
+ ],
+ "p18": [
+  "AUT vs. SUI 2015-11-17 (173) Silvan Widmer.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Silvan Widmer"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "someoneElse": [
+  [
+   "AUT vs. SUI 2015-11-17 (173) Silvan Widmer.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (174).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:38:04.668Z"
+}

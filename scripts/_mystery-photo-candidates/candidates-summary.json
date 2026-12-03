@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T18:11:29.228Z",
+ "generated": "2026-12-03T18:36:53.830Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -9,156 +9,8 @@
  "rules": 2,
  "rulesHash": "23ef1b54bdd5",
  "targets": 1305,
- "done": 479,
+ "done": 627,
  "notDone": [
-  "Q13634114",
-  "Q6752290",
-  "Q17505113",
-  "Q15396247",
-  "Q93555",
-  "Q348407",
-  "Q19388",
-  "Q80712",
-  "Q356797",
-  "Q357507",
-  "Q1587689",
-  "Q5370912",
-  "Q10556350",
-  "Q15999945",
-  "Q18608497",
-  "Q20641319",
-  "Q27469970",
-  "Q28065104",
-  "Q15963931",
-  "Q42396622",
-  "Q45819496",
-  "Q28561068",
-  "Q111366053",
-  "Q113551733",
-  "Q62015814",
-  "Q348266",
-  "Q454910",
-  "Q510401",
-  "Q921324",
-  "Q965846",
-  "Q2053358",
-  "Q4241246",
-  "Q11722657",
-  "Q15427728",
-  "Q17505049",
-  "Q21039587",
-  "Q24050378",
-  "Q24068577",
-  "Q25175970",
-  "Q29998966",
-  "Q39498277",
-  "Q44080929",
-  "Q44737408",
-  "Q53952196",
-  "Q10547335",
-  "Q28059260",
-  "Q56877051",
-  "Q97999586",
-  "Q101035007",
-  "Q101053044",
-  "Q54060",
-  "Q60340",
-  "Q78541955",
-  "Q66358",
-  "Q6373051",
-  "Q17517177",
-  "Q18002292",
-  "Q19773058",
-  "Q21622039",
-  "Q21622362",
-  "Q28690600",
-  "Q28717698",
-  "Q28872567",
-  "Q43381082",
-  "Q43402334",
-  "Q44395063",
-  "Q50137347",
-  "Q56043276",
-  "Q56085180",
-  "Q56752774",
-  "Q18616995",
-  "Q18637339",
-  "Q111280241",
-  "Q113184832",
-  "Q98784065",
-  "Q75019636",
-  "Q299703",
-  "Q93504",
-  "Q348813",
-  "Q869214",
-  "Q5951550",
-  "Q13382434",
-  "Q16174734",
-  "Q16729477",
-  "Q18041089",
-  "Q20066885",
-  "Q20204829",
-  "Q20730338",
-  "Q25409292",
-  "Q28699707",
-  "Q30036972",
-  "Q30933054",
-  "Q36184031",
-  "Q43384100",
-  "Q52990659",
-  "Q55999670",
-  "Q18638184",
-  "Q18336397",
-  "Q28363823",
-  "Q59914139",
-  "Q111336539",
-  "Q111479885",
-  "Q112184628",
-  "Q28239",
-  "Q54055",
-  "Q66467324",
-  "Q67198835",
-  "Q129810",
-  "Q180193",
-  "Q577481",
-  "Q1392235",
-  "Q3928977",
-  "Q5213217",
-  "Q5241591",
-  "Q13422031",
-  "Q16235643",
-  "Q17612806",
-  "Q19958843",
-  "Q23887939",
-  "Q26964668",
-  "Q33129609",
-  "Q45935395",
-  "Q49166190",
-  "Q50315237",
-  "Q55286732",
-  "Q56282611",
-  "Q18670270",
-  "Q57017297",
-  "Q99529077",
-  "Q100735281",
-  "Q104762954",
-  "Q61598452",
-  "Q213112",
-  "Q342342",
-  "Q465343",
-  "Q509489",
-  "Q822781",
-  "Q3187831",
-  "Q4162928",
-  "Q6439494",
-  "Q6789694",
-  "Q15410320",
-  "Q15830919",
-  "Q17659996",
-  "Q19274473",
-  "Q19871581",
-  "Q20992981",
-  "Q22237703",
   "Q26250324",
   "Q38053896",
   "Q42328360",
@@ -839,7 +691,7 @@
   "Q134513932"
  ],
  "candidates": {
-  "total": 3523,
+  "total": 4225,
   "min": 0,
   "median": 4,
   "max": 126
@@ -1287,6 +1139,13 @@
    "why": "no file passes the text rules"
   },
   {
+   "id": "Q6752290",
+   "name": "Manu Trigueros",
+   "era": "playing now",
+   "rank": 1148,
+   "why": "no file passes the text rules"
+  },
+  {
    "id": "Q19882816",
    "name": "Denzel Dumfries",
    "era": "playing now",
@@ -1343,6 +1202,20 @@
    "why": "no file passes the text rules"
   },
   {
+   "id": "Q93555",
+   "name": "Ben Davies",
+   "era": "playing now",
+   "rank": 1809,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q348407",
+   "name": "Domenico Berardi",
+   "era": "playing now",
+   "rank": 1828,
+   "why": "no file passes the text rules"
+  },
+  {
    "id": "Q5550103",
    "name": "Gerard Moreno",
    "era": "playing now",
@@ -1364,43 +1237,162 @@
    "why": "no file passes the text rules"
   },
   {
+   "id": "Q5370912",
+   "name": "Emerson Palmieri",
+   "era": "playing now",
+   "rank": 2010,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q45819496",
+   "name": "Keito Nakamura",
+   "era": "playing now",
+   "rank": 2035,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q39498277",
+   "name": "Teun Koopmeiners",
+   "era": "playing now",
+   "rank": 2184,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q78541955",
+   "name": "Georges Mikautadze",
+   "era": "playing now",
+   "rank": 2217,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q18637339",
+   "name": "Nico Elvedi",
+   "era": "playing now",
+   "rank": 2365,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q113184832",
+   "name": "Kenan Yıldız",
+   "era": "playing now",
+   "rank": 2369,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q75019636",
+   "name": "Giovanni Reyna",
+   "era": "playing now",
+   "rank": 2374,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q13382434",
+   "name": "Diego Llorente",
+   "era": "playing now",
+   "rank": 2483,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q25409292",
+   "name": "Eljif Elmas",
+   "era": "playing now",
+   "rank": 2497,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q28699707",
+   "name": "Kim Min-jae",
+   "era": "playing now",
+   "rank": 2499,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q66467324",
+   "name": "Rasmus Højlund",
+   "era": "playing now",
+   "rank": 2537,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q50315237",
+   "name": "Riqui Puig",
+   "era": "playing now",
+   "rank": 2676,
+   "why": "no file passes the text rules"
+  },
+  {
    "id": "Q57415806",
    "name": "Altay Bayındır",
    "era": "playing now",
    "rank": 2690,
    "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q342342",
+   "name": "Gabriel Paletta",
+   "era": "playing now",
+   "rank": 2766,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q6439494",
+   "name": "Giovanni Simeone",
+   "era": "playing now",
+   "rank": 2823,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q6789694",
+   "name": "Matteo Politano",
+   "era": "playing now",
+   "rank": 2824,
+   "why": "no files in his category"
+  },
+  {
+   "id": "Q17659996",
+   "name": "Mahmoud Dahoud",
+   "era": "playing now",
+   "rank": 2840,
+   "why": "no file passes the text rules"
+  },
+  {
+   "id": "Q22237703",
+   "name": "Gianluca Scamacca",
+   "era": "playing now",
+   "rank": 2851,
+   "why": "no file passes the text rules"
   }
  ],
  "requests": {
-  "lines": 10100,
-  "ok": 10034,
+  "lines": 10798,
+  "ok": 10731,
   "s429": 2,
   "s503": 1,
   "noAnswer": 0
  },
  "removedBeforeMeasuring": {
-  "his whole name is not in its name or description": 10151,
-  "file name: its name is about a club or a place, not him": 5767,
-  "file name: a joining word": 5045,
-  "under 400 px, or very wide": 2616,
-  "file name: another player's last name": 1332,
-  "file name: another player's whole name": 670,
-  "its text names another player": 457,
+  "his whole name is not in its name or description": 13229,
+  "file name: its name is about a club or a place, not him": 7138,
+  "file name: a joining word": 6127,
+  "under 400 px, or very wide": 3499,
+  "file name: another player's last name": 1617,
+  "file name: another player's whole name": 813,
+  "its text names another player": 551,
+  "description: another player's last name": 489,
   "the owner rejected this photograph (an earlier pick of his, not approved)": 436,
-  "description: another player's last name": 419,
-  "licence or author": 401,
-  "also in another person's category": 240,
-  "not a picture": 225,
-  "a scene, by its name": 196,
-  "a scene, by its text": 183,
-  "art, by its text or categories": 101,
-  "art, by its name": 58,
-  "a relative": 40,
-  "shown for another player": 38,
+  "a scene, by its name": 409,
+  "licence or author": 403,
+  "not a picture": 295,
+  "also in another person's category": 289,
+  "a scene, by its text": 241,
+  "art, by its text or categories": 105,
+  "art, by its name": 61,
+  "shown for another player": 43,
+  "a relative": 42,
   "its date and its subcategory's year disagree": 23,
   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 17,
-  "dated before he was 15": 7,
-  "description: another player's whole name": 3
+  "dated before he was 15": 10,
+  "description: another player's whole name": 8
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
@@ -6301,6 +6293,16 @@
    "measuredOnMac": 14
   },
   {
+   "id": "Q13634114",
+   "name": "José María Giménez",
+   "era": "playing now",
+   "rank": 1040,
+   "category": "José María Giménez",
+   "listed": 70,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
    "id": "Q16648816",
    "name": "Yerry Mina",
    "era": "playing now",
@@ -6429,6 +6431,16 @@
    "listed": 6,
    "candidates": 2,
    "measuredOnMac": 2
+  },
+  {
+   "id": "Q6752290",
+   "name": "Manu Trigueros",
+   "era": "playing now",
+   "rank": 1148,
+   "category": "Manu Trigueros",
+   "listed": 16,
+   "candidates": 0,
+   "measuredOnMac": 0
   },
   {
    "id": "Q7197034",
@@ -6599,6 +6611,16 @@
    "listed": 58,
    "candidates": 7,
    "measuredOnMac": 7
+  },
+  {
+   "id": "Q17505113",
+   "name": "Joe Gomez",
+   "era": "playing now",
+   "rank": 1297,
+   "category": "Joe Gomez (footballer)",
+   "listed": 31,
+   "candidates": 6,
+   "measuredOnMac": 6
   },
   {
    "id": "Q19938984",
@@ -7091,6 +7113,16 @@
    "measuredOnMac": 5
   },
   {
+   "id": "Q15396247",
+   "name": "José Luis Gayà",
+   "era": "playing now",
+   "rank": 1745,
+   "category": "José Luis Gayà",
+   "listed": 21,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
    "id": "Q117312887",
    "name": "Fermín López",
    "era": "playing now",
@@ -7173,6 +7205,16 @@
    "measuredOnMac": 3
   },
   {
+   "id": "Q93555",
+   "name": "Ben Davies",
+   "era": "playing now",
+   "rank": 1809,
+   "category": "Ben Davies (association football player born 1993)",
+   "listed": 1,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
    "id": "Q155049",
    "name": "Ron-Robert Zieler",
    "era": "playing now",
@@ -7181,6 +7223,16 @@
    "listed": 15,
    "candidates": 6,
    "measuredOnMac": 6
+  },
+  {
+   "id": "Q348407",
+   "name": "Domenico Berardi",
+   "era": "playing now",
+   "rank": 1828,
+   "category": "Domenico Berardi",
+   "listed": 3,
+   "candidates": 0,
+   "measuredOnMac": 0
   },
   {
    "id": "Q5550103",
@@ -7263,6 +7315,16 @@
    "measuredOnMac": 10
   },
   {
+   "id": "Q19388",
+   "name": "Dani Parejo",
+   "era": "playing now",
+   "rank": 1888,
+   "category": "Dani Parejo",
+   "listed": 23,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
    "id": "Q58494476",
    "name": "Mykhailo Mudryk",
    "era": "playing now",
@@ -7333,6 +7395,176 @@
    "measuredOnMac": 3
   },
   {
+   "id": "Q80712",
+   "name": "Michael Keane",
+   "era": "playing now",
+   "rank": 1950,
+   "category": "Michael Keane",
+   "listed": 54,
+   "candidates": 6,
+   "measuredOnMac": 6
+  },
+  {
+   "id": "Q356797",
+   "name": "Joel Campbell",
+   "era": "playing now",
+   "rank": 1974,
+   "category": "Joel Campbell",
+   "listed": 19,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q357507",
+   "name": "Péter Gulácsi",
+   "era": "playing now",
+   "rank": 1975,
+   "category": "Péter Gulácsi",
+   "listed": 726,
+   "candidates": 30,
+   "measuredOnMac": 30
+  },
+  {
+   "id": "Q1587689",
+   "name": "Mathew Ryan",
+   "era": "playing now",
+   "rank": 1993,
+   "category": "Mathew Ryan",
+   "listed": 37,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q5370912",
+   "name": "Emerson Palmieri",
+   "era": "playing now",
+   "rank": 2010,
+   "category": "Emerson Palmieri",
+   "listed": 202,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q10556350",
+   "name": "Mariano Díaz",
+   "era": "playing now",
+   "rank": 2012,
+   "category": "Mariano Díaz",
+   "listed": 7,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q15999945",
+   "name": "Nick Pope",
+   "era": "playing now",
+   "rank": 2013,
+   "category": "Nick Pope (association football player)",
+   "listed": 31,
+   "candidates": 12,
+   "measuredOnMac": 12
+  },
+  {
+   "id": "Q18608497",
+   "name": "Iñaki Williams",
+   "era": "playing now",
+   "rank": 2017,
+   "category": "Iñaki Williams",
+   "listed": 20,
+   "candidates": 8,
+   "measuredOnMac": 8
+  },
+  {
+   "id": "Q20641319",
+   "name": "Kalvin Phillips",
+   "era": "playing now",
+   "rank": 2019,
+   "category": "Kalvin Phillips",
+   "listed": 21,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q27469970",
+   "name": "Robin Le Normand",
+   "era": "playing now",
+   "rank": 2020,
+   "category": "Robin Le Normand",
+   "listed": 31,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q28065104",
+   "name": "Omar Marmoush",
+   "era": "playing now",
+   "rank": 2021,
+   "category": "Omar Marmoush",
+   "listed": 42,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q15963931",
+   "name": "Munir El Haddadi",
+   "era": "playing now",
+   "rank": 2032,
+   "category": "Munir El Haddadi",
+   "listed": 56,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q42396622",
+   "name": "Callum Hudson-Odoi",
+   "era": "playing now",
+   "rank": 2034,
+   "category": "Callum Hudson-Odoi",
+   "listed": 63,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q45819496",
+   "name": "Keito Nakamura",
+   "era": "playing now",
+   "rank": 2035,
+   "category": "Keito Nakamura",
+   "listed": 19,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q28561068",
+   "name": "Alessandro Bastoni",
+   "era": "playing now",
+   "rank": 2036,
+   "category": "Alessandro Bastoni",
+   "listed": 50,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q111366053",
+   "name": "Alejandro Garnacho",
+   "era": "playing now",
+   "rank": 2040,
+   "category": "Alejandro Garnacho",
+   "listed": 18,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q113551733",
+   "name": "João Neves",
+   "era": "playing now",
+   "rank": 2041,
+   "category": "João Neves",
+   "listed": 602,
+   "candidates": 7,
+   "measuredOnMac": 7
+  },
+  {
    "id": "Q72603655",
    "name": "Amad Diallo",
    "era": "playing now",
@@ -7343,6 +7575,26 @@
    "measuredOnMac": 6,
    "cloudPass": 0,
    "cloudClean": 0
+  },
+  {
+   "id": "Q62015814",
+   "name": "Nico Schlotterbeck",
+   "era": "playing now",
+   "rank": 2043,
+   "category": "Nico Schlotterbeck",
+   "listed": 6,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q348266",
+   "name": "Younès Belhanda",
+   "era": "playing now",
+   "rank": 2117,
+   "category": "Younès Belhanda",
+   "listed": 53,
+   "candidates": 8,
+   "measuredOnMac": 8
   },
   {
    "id": "Q357912",
@@ -7357,6 +7609,1026 @@
    "cloudClean": 1
   },
   {
+   "id": "Q454910",
+   "name": "Juan Jesus",
+   "era": "playing now",
+   "rank": 2130,
+   "category": "Juan Jesus",
+   "listed": 7,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q510401",
+   "name": "Martin Dúbravka",
+   "era": "playing now",
+   "rank": 2135,
+   "category": "Martin Dúbravka",
+   "listed": 39,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q921324",
+   "name": "Álex Grimaldo",
+   "era": "playing now",
+   "rank": 2152,
+   "category": "Àlex Grimaldo",
+   "listed": 36,
+   "candidates": 9,
+   "measuredOnMac": 9
+  },
+  {
+   "id": "Q965846",
+   "name": "Papu Gómez",
+   "era": "stopped in 2015 or later",
+   "rank": 2154,
+   "category": "Alejandro Darío Gómez",
+   "listed": 9,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q2053358",
+   "name": "Matías Vecino",
+   "era": "playing now",
+   "rank": 2159,
+   "category": "Matías Vecino",
+   "listed": 94,
+   "candidates": 8,
+   "measuredOnMac": 8
+  },
+  {
+   "id": "Q4241246",
+   "name": "Bryan Cristante",
+   "era": "stopped in 2015 or later",
+   "rank": 2165,
+   "category": "Bryan Cristante",
+   "listed": 13,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q11722657",
+   "name": "Aleksei Miranchuk",
+   "era": "playing now",
+   "rank": 2168,
+   "category": "Aleksei Miranchuk",
+   "listed": 49,
+   "candidates": 24,
+   "measuredOnMac": 24
+  },
+  {
+   "id": "Q15427728",
+   "name": "Ayoze Pérez",
+   "era": "playing now",
+   "rank": 2171,
+   "category": "Ayoze Pérez",
+   "listed": 7,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q17505049",
+   "name": "Ante Budimir",
+   "era": "playing now",
+   "rank": 2174,
+   "category": "Ante Budimir",
+   "listed": 5,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q21039587",
+   "name": "André-Frank Zambo Anguissa",
+   "era": "playing now",
+   "rank": 2177,
+   "category": "Frank Anguissa",
+   "listed": 107,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q24050378",
+   "name": "Tammy Abraham",
+   "era": "playing now",
+   "rank": 2179,
+   "category": "Tammy Abraham",
+   "listed": 91,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q24068577",
+   "name": "Fikayo Tomori",
+   "era": "playing now",
+   "rank": 2180,
+   "category": "Fikayo Tomori",
+   "listed": 39,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q25175970",
+   "name": "Gabriel Magalhães",
+   "era": "playing now",
+   "rank": 2181,
+   "category": "Gabriel (footballer, born 1997)",
+   "listed": 51,
+   "candidates": 12,
+   "measuredOnMac": 12
+  },
+  {
+   "id": "Q29998966",
+   "name": "Weston McKennie",
+   "era": "playing now",
+   "rank": 2183,
+   "category": "Weston McKennie",
+   "listed": 156,
+   "candidates": 17,
+   "measuredOnMac": 17
+  },
+  {
+   "id": "Q39498277",
+   "name": "Teun Koopmeiners",
+   "era": "playing now",
+   "rank": 2184,
+   "category": "Teun Koopmeiners",
+   "listed": 5,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q44080929",
+   "name": "Pedro Porro",
+   "era": "playing now",
+   "rank": 2185,
+   "category": "Pedro Porro",
+   "listed": 35,
+   "candidates": 17,
+   "measuredOnMac": 17
+  },
+  {
+   "id": "Q44737408",
+   "name": "Conor Gallagher",
+   "era": "playing now",
+   "rank": 2186,
+   "category": "Conor Gallagher",
+   "listed": 15,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q53952196",
+   "name": "Jurriën Timber",
+   "era": "playing now",
+   "rank": 2187,
+   "category": "Jurriën Timber",
+   "listed": 6,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q10547335",
+   "name": "John McGinn",
+   "era": "playing now",
+   "rank": 2195,
+   "category": "John McGinn",
+   "listed": 26,
+   "candidates": 5,
+   "measuredOnMac": 5
+  },
+  {
+   "id": "Q28059260",
+   "name": "Dean Henderson",
+   "era": "playing now",
+   "rank": 2197,
+   "category": "Dean Henderson",
+   "listed": 23,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q56877051",
+   "name": "Mohammed Kudus",
+   "era": "playing now",
+   "rank": 2199,
+   "category": "Mohammed Kudus",
+   "listed": 22,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q97999586",
+   "name": "Riccardo Calafiori",
+   "era": "playing now",
+   "rank": 2200,
+   "category": "Riccardo Calafiori",
+   "listed": 9,
+   "candidates": 6,
+   "measuredOnMac": 6
+  },
+  {
+   "id": "Q101035007",
+   "name": "Folarin Balogun",
+   "era": "playing now",
+   "rank": 2201,
+   "category": "Folarin Balogun",
+   "listed": 44,
+   "candidates": 8,
+   "measuredOnMac": 8
+  },
+  {
+   "id": "Q101053044",
+   "name": "Piero Hincapié",
+   "era": "playing now",
+   "rank": 2202,
+   "category": "Piero Hincapié",
+   "listed": 38,
+   "candidates": 12,
+   "measuredOnMac": 12
+  },
+  {
+   "id": "Q54060",
+   "name": "Isaac Cuenca",
+   "era": "playing now",
+   "rank": 2213,
+   "category": "Isaac Cuenca",
+   "listed": 4,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q60340",
+   "name": "Sven Ulreich",
+   "era": "playing now",
+   "rank": 2215,
+   "category": "Sven Ulreich",
+   "listed": 64,
+   "candidates": 30,
+   "measuredOnMac": 30
+  },
+  {
+   "id": "Q78541955",
+   "name": "Georges Mikautadze",
+   "era": "playing now",
+   "rank": 2217,
+   "category": "Georges Mikautadze",
+   "listed": 3,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q66358",
+   "name": "Jannik Vestergaard",
+   "era": "playing now",
+   "rank": 2258,
+   "category": "Jannik Vestergaard",
+   "listed": 34,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q6373051",
+   "name": "Karol Linetty",
+   "era": "playing now",
+   "rank": 2329,
+   "category": "Karol Linetty",
+   "listed": 10,
+   "candidates": 5,
+   "measuredOnMac": 5
+  },
+  {
+   "id": "Q17517177",
+   "name": "James Maddison",
+   "era": "playing now",
+   "rank": 2334,
+   "category": "James Maddison",
+   "listed": 8,
+   "candidates": 5,
+   "measuredOnMac": 5
+  },
+  {
+   "id": "Q18002292",
+   "name": "Karl Toko Ekambi",
+   "era": "playing now",
+   "rank": 2335,
+   "category": "Karl Toko Ekambi",
+   "listed": 103,
+   "candidates": 5,
+   "measuredOnMac": 5
+  },
+  {
+   "id": "Q19773058",
+   "name": "Lorenzo Pellegrini",
+   "era": "playing now",
+   "rank": 2337,
+   "category": "Lorenzo Pellegrini",
+   "listed": 10,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q21622039",
+   "name": "Alex Meret",
+   "era": "playing now",
+   "rank": 2340,
+   "category": "Alex Meret",
+   "listed": 16,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q21622362",
+   "name": "Matteo Pessina",
+   "era": "playing now",
+   "rank": 2341,
+   "category": "Matteo Pessina",
+   "listed": 2,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q28690600",
+   "name": "Kyogo Furuhashi",
+   "era": "playing now",
+   "rank": 2345,
+   "category": "Kyogo Furuhashi",
+   "listed": 9,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q28717698",
+   "name": "Julian Ryerson",
+   "era": "playing now",
+   "rank": 2346,
+   "category": "Julian Ryerson",
+   "listed": 45,
+   "candidates": 8,
+   "measuredOnMac": 8
+  },
+  {
+   "id": "Q28872567",
+   "name": "Nayef Aguerd",
+   "era": "playing now",
+   "rank": 2347,
+   "category": "Nayef Aguerd",
+   "listed": 24,
+   "candidates": 5,
+   "measuredOnMac": 5
+  },
+  {
+   "id": "Q43381082",
+   "name": "Nicolás González",
+   "era": "playing now",
+   "rank": 2348,
+   "category": "Nicolás González (footballer, born 1998)",
+   "listed": 19,
+   "candidates": 8,
+   "measuredOnMac": 8
+  },
+  {
+   "id": "Q43402334",
+   "name": "Sandro Tonali",
+   "era": "playing now",
+   "rank": 2349,
+   "category": "Sandro Tonali",
+   "listed": 52,
+   "candidates": 6,
+   "measuredOnMac": 6
+  },
+  {
+   "id": "Q44395063",
+   "name": "Kaoru Mitoma",
+   "era": "playing now",
+   "rank": 2350,
+   "category": "Kaoru Mitoma",
+   "listed": 31,
+   "candidates": 7,
+   "measuredOnMac": 7
+  },
+  {
+   "id": "Q50137347",
+   "name": "Aaron Wan-Bissaka",
+   "era": "playing now",
+   "rank": 2352,
+   "category": "Aaron Wan-Bissaka",
+   "listed": 63,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q56043276",
+   "name": "Robert Sánchez",
+   "era": "playing now",
+   "rank": 2353,
+   "category": "Robert Sánchez",
+   "listed": 44,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q56085180",
+   "name": "Jonathan David",
+   "era": "playing now",
+   "rank": 2354,
+   "category": "Jonathan David",
+   "listed": 37,
+   "candidates": 9,
+   "measuredOnMac": 9
+  },
+  {
+   "id": "Q56752774",
+   "name": "Harvey Elliott",
+   "era": "playing now",
+   "rank": 2356,
+   "category": "Harvey Elliott",
+   "listed": 18,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q18616995",
+   "name": "Ruben Loftus-Cheek",
+   "era": "playing now",
+   "rank": 2364,
+   "category": "Ruben Loftus-Cheek",
+   "listed": 28,
+   "candidates": 11,
+   "measuredOnMac": 11
+  },
+  {
+   "id": "Q18637339",
+   "name": "Nico Elvedi",
+   "era": "playing now",
+   "rank": 2365,
+   "category": "Nico Elvedi",
+   "listed": 1,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q111280241",
+   "name": "Warren Zaïre-Emery",
+   "era": "playing now",
+   "rank": 2368,
+   "category": "Warren Zaïre-Emery",
+   "listed": 239,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q113184832",
+   "name": "Kenan Yıldız",
+   "era": "playing now",
+   "rank": 2369,
+   "category": "Kenan Yıldiz",
+   "listed": 3,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q98784065",
+   "name": "Ismael Saibari",
+   "era": "playing now",
+   "rank": 2370,
+   "category": "Ismael Saibari",
+   "listed": 40,
+   "candidates": 8,
+   "measuredOnMac": 8
+  },
+  {
+   "id": "Q75019636",
+   "name": "Giovanni Reyna",
+   "era": "playing now",
+   "rank": 2374,
+   "category": "Giovanni Reyna",
+   "listed": 18,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q299703",
+   "name": "Gaël Kakuta",
+   "era": "playing now",
+   "rank": 2391,
+   "category": "Gaël Kakuta",
+   "listed": 18,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q93504",
+   "name": "Roberto Pereyra",
+   "era": "stopped in 2015 or later",
+   "rank": 2416,
+   "category": "Roberto Pereyra",
+   "listed": 5,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q348813",
+   "name": "Fraser Forster",
+   "era": "playing now",
+   "rank": 2446,
+   "category": "Fraser Forster",
+   "listed": 22,
+   "candidates": 10,
+   "measuredOnMac": 10
+  },
+  {
+   "id": "Q869214",
+   "name": "Ørjan Nyland",
+   "era": "playing now",
+   "rank": 2467,
+   "category": "Ørjan Nyland",
+   "listed": 25,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q5951550",
+   "name": "Juan Musso",
+   "era": "playing now",
+   "rank": 2479,
+   "category": "Juan Musso",
+   "listed": 2,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q13382434",
+   "name": "Diego Llorente",
+   "era": "playing now",
+   "rank": 2483,
+   "category": "Diego Llorente",
+   "listed": 42,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q16174734",
+   "name": "Lee Kang-in",
+   "era": "playing now",
+   "rank": 2486,
+   "category": "Lee Kang-in",
+   "listed": 343,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q16729477",
+   "name": "Gonçalo Guedes",
+   "era": "playing now",
+   "rank": 2488,
+   "category": "Gonçalo Guedes",
+   "listed": 18,
+   "candidates": 6,
+   "measuredOnMac": 6
+  },
+  {
+   "id": "Q18041089",
+   "name": "Timothy Castagne",
+   "era": "playing now",
+   "rank": 2490,
+   "category": "Timothy Castagne",
+   "listed": 92,
+   "candidates": 20,
+   "measuredOnMac": 20
+  },
+  {
+   "id": "Q20066885",
+   "name": "Artem Dovbyk",
+   "era": "playing now",
+   "rank": 2491,
+   "category": "Artem Dovbyk",
+   "listed": 26,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q20204829",
+   "name": "Federico Dimarco",
+   "era": "playing now",
+   "rank": 2492,
+   "category": "Federico Dimarco",
+   "listed": 12,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q20730338",
+   "name": "Ola Aina",
+   "era": "stopped in 2015 or later",
+   "rank": 2493,
+   "category": "Ola Aina",
+   "listed": 21,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q25409292",
+   "name": "Eljif Elmas",
+   "era": "playing now",
+   "rank": 2497,
+   "category": "Elif Elmas",
+   "listed": 2,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q28699707",
+   "name": "Kim Min-jae",
+   "era": "playing now",
+   "rank": 2499,
+   "category": "Kim Min-jae (footballer)",
+   "listed": 33,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q30036972",
+   "name": "Pedro Neto",
+   "era": "playing now",
+   "rank": 2501,
+   "category": "Pedro Neto",
+   "listed": 29,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q30933054",
+   "name": "Hiroki Itō",
+   "era": "playing now",
+   "rank": 2502,
+   "category": "Hiroki Ito (footballer, born 1999)",
+   "listed": 14,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q36184031",
+   "name": "Gregor Kobel",
+   "era": "playing now",
+   "rank": 2503,
+   "category": "Gregor Kobel",
+   "listed": 32,
+   "candidates": 16,
+   "measuredOnMac": 16
+  },
+  {
+   "id": "Q43384100",
+   "name": "Pau Torres",
+   "era": "playing now",
+   "rank": 2506,
+   "category": "Pau Torres",
+   "listed": 14,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q52990659",
+   "name": "Antoine Semenyo",
+   "era": "playing now",
+   "rank": 2508,
+   "category": "Antoine Semenyo",
+   "listed": 34,
+   "candidates": 5,
+   "measuredOnMac": 5
+  },
+  {
+   "id": "Q55999670",
+   "name": "Christoph Baumgartner",
+   "era": "playing now",
+   "rank": 2510,
+   "category": "Christoph Baumgartner",
+   "listed": 14,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q18638184",
+   "name": "Harry Winks",
+   "era": "playing now",
+   "rank": 2519,
+   "category": "Harry Winks",
+   "listed": 44,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q18336397",
+   "name": "Dominic Solanke",
+   "era": "playing now",
+   "rank": 2521,
+   "category": "Dominic Solanke",
+   "listed": 21,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q28363823",
+   "name": "Douglas Luiz",
+   "era": "playing now",
+   "rank": 2522,
+   "category": "Douglas Luiz Soares de Paulo",
+   "listed": 31,
+   "candidates": 5,
+   "measuredOnMac": 5
+  },
+  {
+   "id": "Q59914139",
+   "name": "Dejan Kulusevski",
+   "era": "playing now",
+   "rank": 2523,
+   "category": "Dejan Kulusevski",
+   "listed": 31,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q111336539",
+   "name": "Nico Paz",
+   "era": "playing now",
+   "rank": 2525,
+   "category": "Nico Paz",
+   "listed": 9,
+   "candidates": 7,
+   "measuredOnMac": 7
+  },
+  {
+   "id": "Q111479885",
+   "name": "Abdukodir Khusanov",
+   "era": "playing now",
+   "rank": 2526,
+   "category": "Abdukodir Khusanov",
+   "listed": 14,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q112184628",
+   "name": "Dean Huijsen",
+   "era": "playing now",
+   "rank": 2527,
+   "category": "Dean Huijsen",
+   "listed": 7,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q28239",
+   "name": "Gonzalo Castro",
+   "era": "playing now",
+   "rank": 2530,
+   "category": "Gonzalo Castro",
+   "listed": 12,
+   "candidates": 6,
+   "measuredOnMac": 6
+  },
+  {
+   "id": "Q54055",
+   "name": "Cristian Tello",
+   "era": "stopped in 2015 or later",
+   "rank": 2533,
+   "category": "Cristian Tello",
+   "listed": 17,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q66467324",
+   "name": "Rasmus Højlund",
+   "era": "playing now",
+   "rank": 2537,
+   "category": "Rasmus Højlund",
+   "listed": 5,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q67198835",
+   "name": "Jeremie Frimpong",
+   "era": "playing now",
+   "rank": 2538,
+   "category": null,
+   "listed": 1,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q129810",
+   "name": "Kevin Volland",
+   "era": "playing now",
+   "rank": 2584,
+   "category": "Kevin Volland",
+   "listed": 7,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q180193",
+   "name": "Francis Coquelin",
+   "era": "playing now",
+   "rank": 2598,
+   "category": "Francis Coquelin",
+   "listed": 29,
+   "candidates": 10,
+   "measuredOnMac": 10
+  },
+  {
+   "id": "Q577481",
+   "name": "Duván Zapata",
+   "era": "playing now",
+   "rank": 2625,
+   "category": "Duván Zapata",
+   "listed": 8,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q1392235",
+   "name": "Anthony Lopes",
+   "era": "playing now",
+   "rank": 2635,
+   "category": "Anthony Lopes",
+   "listed": 19,
+   "candidates": 7,
+   "measuredOnMac": 7
+  },
+  {
+   "id": "Q3928977",
+   "name": "Rafael Tolói",
+   "era": "playing now",
+   "rank": 2646,
+   "category": "Rafael Tolói",
+   "listed": 3,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q5213217",
+   "name": "Dan Burn",
+   "era": "playing now",
+   "rank": 2647,
+   "category": "Dan Burn",
+   "listed": 63,
+   "candidates": 16,
+   "measuredOnMac": 16
+  },
+  {
+   "id": "Q5241591",
+   "name": "Davide Zappacosta",
+   "era": "playing now",
+   "rank": 2648,
+   "category": "Davide Zappacosta",
+   "listed": 34,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q13422031",
+   "name": "Guillermo Varela",
+   "era": "playing now",
+   "rank": 2655,
+   "category": "Guillermo Varela",
+   "listed": 11,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q16235643",
+   "name": "Tyrone Mings",
+   "era": "playing now",
+   "rank": 2657,
+   "category": "Tyrone Mings",
+   "listed": 26,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q17612806",
+   "name": "Duje Ćaleta-Car",
+   "era": "playing now",
+   "rank": 2659,
+   "category": "Duje Ćaleta-Car",
+   "listed": 1027,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q19958843",
+   "name": "Robert Andrich",
+   "era": "playing now",
+   "rank": 2661,
+   "category": "Robert Andrich",
+   "listed": 3,
+   "candidates": 3,
+   "measuredOnMac": 3
+  },
+  {
+   "id": "Q23887939",
+   "name": "Nikola Milenković",
+   "era": "playing now",
+   "rank": 2667,
+   "category": "Nikola Milenković",
+   "listed": 26,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q26964668",
+   "name": "Jean-Philippe Mateta",
+   "era": "playing now",
+   "rank": 2671,
+   "category": "Jean-Philippe Mateta",
+   "listed": 23,
+   "candidates": 13,
+   "measuredOnMac": 13
+  },
+  {
+   "id": "Q33129609",
+   "name": "Brenden Aaronson",
+   "era": "playing now",
+   "rank": 2673,
+   "category": "Brenden Aaronson",
+   "listed": 225,
+   "candidates": 10,
+   "measuredOnMac": 10
+  },
+  {
+   "id": "Q45935395",
+   "name": "Pape Gueye",
+   "era": "everyone else",
+   "rank": 2674,
+   "category": "Pape Gueye",
+   "listed": 52,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q49166190",
+   "name": "Alexis Saelemaekers",
+   "era": "playing now",
+   "rank": 2675,
+   "category": "Alexis Saelemaekers",
+   "listed": 14,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q50315237",
+   "name": "Riqui Puig",
+   "era": "playing now",
+   "rank": 2676,
+   "category": "Riqui Puig",
+   "listed": 13,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q55286732",
+   "name": "Noah Okafor",
+   "era": "playing now",
+   "rank": 2677,
+   "category": "Noah Okafor",
+   "listed": 302,
+   "candidates": 5,
+   "measuredOnMac": 5
+  },
+  {
+   "id": "Q56282611",
+   "name": "Youssouf Fofana",
+   "era": "playing now",
+   "rank": 2678,
+   "category": "Youssouf Fofana (footballer, born 1999)",
+   "listed": 8,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q18670270",
+   "name": "Konrad Laimer",
+   "era": "playing now",
+   "rank": 2686,
+   "category": "Konrad Laimer",
+   "listed": 629,
+   "candidates": 19,
+   "measuredOnMac": 19
+  },
+  {
+   "id": "Q57017297",
+   "name": "Samuel Chukwueze",
+   "era": "playing now",
+   "rank": 2689,
+   "category": "Samu Chukwueze",
+   "listed": 23,
+   "candidates": 6,
+   "measuredOnMac": 6
+  },
+  {
    "id": "Q57415806",
    "name": "Altay Bayındır",
    "era": "playing now",
@@ -7369,6 +8641,46 @@
    "cloudClean": 0
   },
   {
+   "id": "Q99529077",
+   "name": "Giorgi Mamardashvili",
+   "era": "playing now",
+   "rank": 2691,
+   "category": "Giorgi Mamardashvili",
+   "listed": 6,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q100735281",
+   "name": "Yéremy Pino",
+   "era": "playing now",
+   "rank": 2692,
+   "category": "Yéremy Pino",
+   "listed": 11,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q104762954",
+   "name": "Elliot Anderson",
+   "era": "playing now",
+   "rank": 2693,
+   "category": "Elliot Anderson",
+   "listed": 42,
+   "candidates": 11,
+   "measuredOnMac": 11
+  },
+  {
+   "id": "Q61598452",
+   "name": "Morgan Rogers",
+   "era": "playing now",
+   "rank": 2702,
+   "category": "Morgan Rogers",
+   "listed": 19,
+   "candidates": 10,
+   "measuredOnMac": 10
+  },
+  {
    "id": "Q65675442",
    "name": "Joshua Zirkzee",
    "era": "playing now",
@@ -7379,6 +8691,166 @@
    "measuredOnMac": 1,
    "cloudPass": 0,
    "cloudClean": 0
+  },
+  {
+   "id": "Q213112",
+   "name": "Valter Birsa",
+   "era": "playing now",
+   "rank": 2711,
+   "category": "Valter Birsa",
+   "listed": 7,
+   "candidates": 1,
+   "measuredOnMac": 1
+  },
+  {
+   "id": "Q342342",
+   "name": "Gabriel Paletta",
+   "era": "playing now",
+   "rank": 2766,
+   "category": "Gabriel Paletta",
+   "listed": 2,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q465343",
+   "name": "Eugénie Le Sommer",
+   "era": "playing now",
+   "rank": 2788,
+   "category": "Eugénie Le Sommer",
+   "listed": 40,
+   "candidates": 12,
+   "measuredOnMac": 12
+  },
+  {
+   "id": "Q509489",
+   "name": "Pascal Groß",
+   "era": "playing now",
+   "rank": 2793,
+   "category": "Pascal Groß",
+   "listed": 71,
+   "candidates": 4,
+   "measuredOnMac": 4
+  },
+  {
+   "id": "Q822781",
+   "name": "Jonas Hofmann",
+   "era": "playing now",
+   "rank": 2795,
+   "category": "Jonas Hofmann",
+   "listed": 57,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q3187831",
+   "name": "Jordi Masip",
+   "era": "playing now",
+   "rank": 2811,
+   "category": "Jordi Masip",
+   "listed": 18,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q4162928",
+   "name": "Marko Dmitrović",
+   "era": "playing now",
+   "rank": 2816,
+   "category": "Marko Dmitrović",
+   "listed": 6,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q6439494",
+   "name": "Giovanni Simeone",
+   "era": "playing now",
+   "rank": 2823,
+   "category": "Giovanni Simeone",
+   "listed": 3,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q6789694",
+   "name": "Matteo Politano",
+   "era": "playing now",
+   "rank": 2824,
+   "category": "Matteo Politano",
+   "listed": 0,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q15410320",
+   "name": "Nabil Bentaleb",
+   "era": "playing now",
+   "rank": 2832,
+   "category": "Nabil Bentaleb",
+   "listed": 64,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q15830919",
+   "name": "Daniele Rugani",
+   "era": "playing now",
+   "rank": 2833,
+   "category": "Daniele Rugani",
+   "listed": 10,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q17659996",
+   "name": "Mahmoud Dahoud",
+   "era": "playing now",
+   "rank": 2840,
+   "category": "Mahmoud Dahoud",
+   "listed": 5,
+   "candidates": 0,
+   "measuredOnMac": 0
+  },
+  {
+   "id": "Q19274473",
+   "name": "Nadiem Amiri",
+   "era": "stopped in 2015 or later",
+   "rank": 2841,
+   "category": "Nadiem Amiri",
+   "listed": 32,
+   "candidates": 2,
+   "measuredOnMac": 2
+  },
+  {
+   "id": "Q19871581",
+   "name": "Tyler Adams",
+   "era": "playing now",
+   "rank": 2844,
+   "category": "Tyler Adams",
+   "listed": 93,
+   "candidates": 22,
+   "measuredOnMac": 22
+  },
+  {
+   "id": "Q20992981",
+   "name": "Benjamin Henrichs",
+   "era": "playing now",
+   "rank": 2847,
+   "category": "Benjamin Henrichs",
+   "listed": 26,
+   "candidates": 6,
+   "measuredOnMac": 6
+  },
+  {
+   "id": "Q22237703",
+   "name": "Gianluca Scamacca",
+   "era": "playing now",
+   "rank": 2851,
+   "category": "Gianluca Scamacca",
+   "listed": 2,
+   "candidates": 0,
+   "measuredOnMac": 0
   },
   {
    "id": "Q49561427",

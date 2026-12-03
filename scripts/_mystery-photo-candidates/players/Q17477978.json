@@ -1,0 +1,90 @@
+{
+ "id": "Q17477978",
+ "name": "Joaquín Correa",
+ "era": "playing now",
+ "rank": 3027,
+ "category": "Joaquín Correa",
+ "categoriesOnRecord": [
+  "Joaquín Correa"
+ ],
+ "p18": [
+  "Joaquín Correa in 2023.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: a joining word": 8,
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joaquín Correa"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "Carlos Joaquín Correa.jpg",
+   "another player's last name",
+   "carlos"
+  ],
+  [
+   "Estudiantes de la Plata starting XI against Penarol 22102014.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 022.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 024.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 030.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 052.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 005.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 017.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 019.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 040.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:38:29.724Z"
+}

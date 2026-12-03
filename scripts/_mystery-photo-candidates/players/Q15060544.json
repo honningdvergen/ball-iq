@@ -1,0 +1,107 @@
+{
+ "id": "Q15060544",
+ "name": "Pione Sisto",
+ "era": "playing now",
+ "rank": 3021,
+ "category": "Pione Sisto",
+ "categoriesOnRecord": [
+  "Pione Sisto"
+ ],
+ "p18": [
+  "Pione Sisto 2018 XXIII Memorial Quinocho (RC Celta vs Mainz 05) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pione Sisto"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "LINCOLN - UEFA - 21.07.2015 - 30 (19908523575).jpg",
+   "another player's last name",
+   "lincoln"
+  ],
+  [
+   "Pione Sisto 2018 XXIII Memorial Quinocho (RC Celta vs Mainz 05) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Pione Sisto v Lincoln 2015.jpg",
+   "another player's last name",
+   "lincoln"
+  ],
+  [
+   "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 77.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pione Sisto - RC Celta de Vigo - WMES.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pione_Sisto_-_RC_Celta_de_Vigo_-_WMES.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pione_Sisto_-_RC_Celta_de_Vigo_-_WMES.jpg/500px-Pione_Sisto_-_RC_Celta_de_Vigo_-_WMES.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5788,
+    "h": 3862,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Pione_Sisto_-_RC_Celta_de_Vigo_-_WMES.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 22:56:24",
+   "object": "Pione Sisto - RC Celta de Vigo - WMES",
+   "desc": "Pione Sisto - RC Celta de Vigo",
+   "cats": [
+    "Pione Sisto",
+    "Players of RC Celta de Vigo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pione Sisto"
+    ]
+   ],
+   "photoKey": "pionesistorcceltadevigowmes",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pione Sisto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5788 x 3862: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:38:25.571Z"
+}
