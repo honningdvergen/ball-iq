@@ -1217,7 +1217,7 @@ export default registerEnglish({
   'share.mpLost': '⚔️ Just went down{opp} on {app} — rematch incoming. Join us!',
   // Local pass-and-play (screens/LocalPlay.jsx).
   'lp.player': 'Player {n}',
-  'lp.title': 'Local Multiplayer',
+  'lp.title': 'Pass and play',
   'lp.players': 'Players',
   'lp.topic': 'Topic',
   'lp.mode': 'Mode',

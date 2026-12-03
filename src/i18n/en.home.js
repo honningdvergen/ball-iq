@@ -475,7 +475,7 @@ export default {
   'ld.trail': 'Loading Transfer Trail',
   'lg.joining': 'Joining…',
   'lg.notNow': 'Not now',
-  'lp.title': 'Local Multiplayer',
+  'lp.title': 'Pass and play',
   'lr.aria': 'Leave room confirmation',
   'lr.body': 'You\'ll exit the multiplayer lobby and return to home. Other players will see you leave.',
   'lr.leave': 'Leave room',
