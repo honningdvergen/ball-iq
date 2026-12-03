@@ -250,7 +250,7 @@ describe('the answer reveal after its design review', () => {
     expect(qe).not.toMatch(/querySelectorAll\("\.qq-o\.correct, \.qq-o\.wrong/);
   });
   it('a capped explanation fades at its fold while there is more, and is two lines under 600 tall', () => {
-    expect(css).toMatch(/\.qq \.qq-v-why\.is-more\{-webkit-mask-image:linear-gradient\(#000 calc\(100% - 24px\),transparent\)/);
+    expect(css).toMatch(/\.qq \.qq-v-why\.is-more\{-webkit-mask-image:linear-gradient\(#000 calc\(100% - 10px\),transparent\)/);
     expect(css).toMatch(/@media \(max-height: 599px\)\{\s*\.qq \.qq-v-why\{max-height:calc\(1\.45em \* 2\);\}/);
   });
   it('the "+1" does not fly to a step that is off screen; it pops in place', () => {
