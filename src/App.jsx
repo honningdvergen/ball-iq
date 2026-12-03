@@ -2132,7 +2132,9 @@ function ResetPasswordOverlay() {
               style={{width:"100%",border:"none",borderRadius:999,background:"var(--accent)",boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)",padding:15,fontSize:15,fontWeight:800,color:"var(--grn-ink)",cursor:"pointer",fontFamily:"inherit",opacity:(busy || !pw || !pw2) ? 0.6 : 1}}>
               {busy ? tl("ap.saving") : tl("ap.pwSave")}
             </button>
-            <button onClick={clearPasswordRecovery} style={{marginTop:10,background:"transparent",border:"none",color:"var(--t3)",fontSize:13,fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}>{tl("st.cancel")}</button>
+            {/* 44 tall (it was a bare 20px line of text). The gap above went from 10 to 0
+                so the word sits where it did, 2px lower, and the tap area stops at Save. */}
+            <button onClick={clearPasswordRecovery} style={{marginTop:0,minHeight:44,padding:"0 16px",background:"transparent",border:"none",color:"var(--t3)",fontSize:13,fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}>{tl("st.cancel")}</button>
           </>
         )}
       </div>
