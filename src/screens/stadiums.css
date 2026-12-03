@@ -13,3 +13,6 @@
 .sg-ground{flex:1;min-width:0;font-size:14px;line-height:1.25;font-weight:800;color:var(--t2);letter-spacing:1px;
   overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 .sg-ground.is-solved{color:var(--text);letter-spacing:0;text-overflow:clip;white-space:normal;}
+/* The tick on a ground the player named, at the finish: the only green on a finished row. */
+.sg-tick{flex:none;width:18px;height:18px;margin-left:-2px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+  background:var(--accent);color:var(--grn-ink);-webkit-text-fill-color:currentColor;}
