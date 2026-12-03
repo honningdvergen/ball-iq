@@ -529,5 +529,33 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-03T19:25:59.759Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 3,
+  "listed": 151,
+  "removed": {
+   "file name: its name is about a club or a place, not him": 16,
+   "file name: a joining word": 5,
+   "file name: another player's whole name": 2,
+   "file name: another player's last name": 1,
+   "already in his lists": 3,
+   "playing now: not dated 2020 or later": 23,
+   "under 400 px, or very wide": 7,
+   "description: another player's last name": 3,
+   "passes every rule by its name and date (the main list removes it only for a reason checked later, or has it already)": 2,
+   "face: more than one face": 39,
+   "face: no face": 31,
+   "face: profile: not facing the camera": 6,
+   "face: soft or blurred face": 4,
+   "face: low face confidence": 8,
+   "face match: not exactly one face found by the matcher": 1
+  },
+  "measured": 89,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:59:49.109Z"
  }
 }
