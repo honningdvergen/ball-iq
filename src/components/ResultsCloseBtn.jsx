@@ -38,6 +38,4 @@ export function ResultsCloseBtn({ onClose }) {
   );
 }
 
-// ── Stump-a-mate: one-question challenge screen (balliq.app/q?id=… link) ────
-
 export default ResultsCloseBtn;

@@ -7,7 +7,7 @@ import ogHandler from '../../api/og.js';
  *
  * ⚠️ `api/og.js` carried the comment "No test covers this file" and it was
  * true. That file is the entire share surface — profile cards, Ball IQ rating
- * cards, stump-a-mate, challenges, room invites and club cards — and this
+ * cards, challenges, room invites and club cards — and this
  * project has already shipped a silent, total failure of it once: a
  * `Disallow: /api/` in robots.txt nullified three sprints of share work and
  * every card on every surface unfurled blank, with nothing in the code wrong.
@@ -34,7 +34,6 @@ import ogHandler from '../../api/og.js';
 const CARDS = {
   profile:   '?n=Alexander&e=%F0%9F%A6%81&ov=78',
   iq:        '?t=iq&n=Alexander&b=ARS&r=ELITE&iq=842&sc=6%2F7&c=EF0107',
-  stump:     '?t=stump&qt=Who%20scored%20the%20first%20Premier%20League%20goal%3F&c=Records',
   challenge: '?t=challenge&s=6&n=Alexander&d=24%20Aug',
   invite:    '?t=invite&c=ABC123&n=Alexander',
   club:      '?t=club&n=Arsenal&b=ARS&k=Club%20Quiz&c=EF0107',
@@ -70,12 +69,12 @@ describe('OG share cards', () => {
     }
   }, 60000);
 
-  it('the eight cards are actually different from each other', () => {
+  it('the seven cards are actually different from each other', () => {
     // ⚠️ The assertion that catches a mis-parameterised test. If two card types
     // produce identical bytes, at least one fell through to a default and is
     // not really being exercised.
     const shas = Object.entries(rendered).map(([k, v]) => [k, v.sha]);
-    expect(shas.length).toBe(8);
+    expect(shas.length).toBe(7);
     const seen = new Map();
     const collisions = [];
     for (const [name, sha] of shas) {
