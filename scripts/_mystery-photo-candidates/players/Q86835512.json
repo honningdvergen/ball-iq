@@ -1,0 +1,140 @@
+{
+ "id": "Q86835512",
+ "name": "Radu Drăgușin",
+ "era": "playing now",
+ "rank": 3789,
+ "category": "Radu Drăgușin",
+ "categoriesOnRecord": [
+  "Radu Drăgușin"
+ ],
+ "p18": [
+  "Radu Drăgușin 25072026 (1).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Radu Drăgușin"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Frosinone Calcio - Benito Stirpe - vs Genoa 14 5 2023 - ANT 8557 - Radu Drăgușin (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Frosinone Calcio - Benito Stirpe - vs Genoa 14 5 2023 - ANT 8557 parata gioco Lucioni.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Radu Dragusin - Frosinone vs Genoa 14 May 2023.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Radu Drăgușin 25072026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Radu_Dr%C4%83gu%C8%99in_25072026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Radu_Dr%C4%83gu%C8%99in_25072026_%281%29.jpg/500px-Radu_Dr%C4%83gu%C8%99in_25072026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 560,
+    "original": false
+   },
+   "original": {
+    "w": 3283,
+    "h": 3675,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Radu_Dr%C4%83gu%C8%99in_25072026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-07-25 15:03:56",
+   "object": "Radu Drăgușin 25072026 (1)",
+   "desc": "Radu Drăgușin looking on during the match between Queens Park Rangers and ACF Fiorentina.",
+   "cats": [
+    "Queens Park Rangers v ACF Fiorentina, 25 July 2026",
+    "Radu Drăgușin"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Radu Drăgușin"
+    ]
+   ],
+   "photoKey": "radudragusin250720261",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3283 x 3675: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Radu Drăgușin 25072026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Radu_Dr%C4%83gu%C8%99in_25072026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Radu_Dr%C4%83gu%C8%99in_25072026_%282%29.jpg/500px-Radu_Dr%C4%83gu%C8%99in_25072026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 388,
+    "original": false
+   },
+   "original": {
+    "w": 3342,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Radu_Dr%C4%83gu%C8%99in_25072026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-07-25 17:17:52",
+   "object": "Radu Drăgușin 25072026 (2)",
+   "desc": "Radu Drăgușin signing autographs after the match between Queens Park Rangers and ACF Fiorentina.",
+   "cats": [
+    "Queens Park Rangers v ACF Fiorentina, 25 July 2026",
+    "Radu Drăgușin"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Radu Drăgușin"
+    ]
+   ],
+   "photoKey": "radudragusin250720262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Radu Drăgușin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3342 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:38:56.523Z"
+}

@@ -1,0 +1,88 @@
+{
+ "id": "Q6144020",
+ "name": "James Tarkowski",
+ "era": "playing now",
+ "rank": 3706,
+ "category": "James Tarkowski",
+ "categoriesOnRecord": [
+  "James Tarkowski"
+ ],
+ "p18": [
+  "James Tarkowski (Oct 2017).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "James Tarkowski"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "doubts": [
+  [
+   "James Tarkowski TomHeaton.jpg",
+   "its text names another player",
+   "\"tom heaton\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "James Tarkowski (Oct 2017).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Tarkowski_(Oct_2017).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/James_Tarkowski_%28Oct_2017%29.jpg/500px-James_Tarkowski_%28Oct_2017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 637,
+    "original": false
+   },
+   "original": {
+    "w": 2150,
+    "h": 2739,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/James_Tarkowski_%28Oct_2017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Jon Harris/Press Association",
+   "date": "2017-10-01 15:05:35",
+   "object": "James Tarkowski (Oct 2017)",
+   "desc": "Photograph of James Tarkowski at the end of a Premier League match at Goodison Park , Liverpool.",
+   "cats": [
+    "2017 in association football in Europe",
+    "James Tarkowski",
+    "Number 5 on association football kits"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "James Tarkowski"
+    ]
+   ],
+   "photoKey": "jamestarkowskioct2017",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2150 x 2739: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:36:57.636Z"
+}

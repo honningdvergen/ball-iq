@@ -1,0 +1,275 @@
+{
+ "id": "Q65950201",
+ "name": "Josip Stanišić",
+ "era": "everyone else",
+ "rank": 3541,
+ "category": "Josip Stanišić",
+ "categoriesOnRecord": [
+  "Josip Stanišić"
+ ],
+ "p18": [
+  "Josip Stanisic Croatia v Portugal 2 July 2026-022.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Josip Stanišić"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Josip Stanisic Bruno Fernandes Croatia v Portugal 2 July 2026-145.jpg",
+   "another player's whole name",
+   "bruno fernandes"
+  ],
+  [
+   "Josip Stanisic Rafael Leao Croatia v Portugal 2 July 2026-069.jpg",
+   "another player's whole name",
+   "rafael leao"
+  ],
+  [
+   "Martin Baturina Josip Stanisic Croatia v Portugal 2 July 2026-095.jpg",
+   "another player's last name",
+   "martin"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Josip Stanisic Croatia v Portugal 2 July 2026-022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Josip_Stanisic_Croatia_v_Portugal_2_July_2026-022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Josip_Stanisic_Croatia_v_Portugal_2_July_2026-022.jpg/500px-Josip_Stanisic_Croatia_v_Portugal_2_July_2026-022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Josip_Stanisic_Croatia_v_Portugal_2_July_2026-022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 18:27:32",
+   "object": "Josip Stanisic Croatia v Portugal 2 July 2026-022",
+   "desc": "Josip Stanisic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Josip Stanišić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Josip Stanišić"
+    ]
+   ],
+   "photoKey": "josipstanisiccroatiavportugal2july2026022",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Josip Stanisic Croatia v Portugal 2 July 2026-024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Josip_Stanisic_Croatia_v_Portugal_2_July_2026-024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Josip_Stanisic_Croatia_v_Portugal_2_July_2026-024.jpg/500px-Josip_Stanisic_Croatia_v_Portugal_2_July_2026-024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Josip_Stanisic_Croatia_v_Portugal_2_July_2026-024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 18:28:52",
+   "object": "Josip Stanisic Croatia v Portugal 2 July 2026-024",
+   "desc": "Josip Stanisic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Josip Stanišić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Josip Stanišić"
+    ]
+   ],
+   "photoKey": "josipstanisiccroatiavportugal2july2026024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Josip Stanišić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Josip Stanisic Croatia v Portugal 2 July 2026-080.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Josip_Stanisic_Croatia_v_Portugal_2_July_2026-080.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Josip_Stanisic_Croatia_v_Portugal_2_July_2026-080.jpg/500px-Josip_Stanisic_Croatia_v_Portugal_2_July_2026-080.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Josip_Stanisic_Croatia_v_Portugal_2_July_2026-080.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 19:06:05",
+   "object": "Josip Stanisic Croatia v Portugal 2 July 2026-080",
+   "desc": "Josip Stanisic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Josip Stanišić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Josip Stanišić"
+    ]
+   ],
+   "photoKey": "josipstanisiccroatiavportugal2july2026080",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Josip Stanišić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Josip Stanisic Croatia v Portugal 2 July 2026-150.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Josip_Stanisic_Croatia_v_Portugal_2_July_2026-150.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Josip_Stanisic_Croatia_v_Portugal_2_July_2026-150.jpg/500px-Josip_Stanisic_Croatia_v_Portugal_2_July_2026-150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Josip_Stanisic_Croatia_v_Portugal_2_July_2026-150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 19:39:14",
+   "object": "Josip Stanisic Croatia v Portugal 2 July 2026-150",
+   "desc": "Josip Stanisic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Josip Stanišić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Josip Stanišić"
+    ]
+   ],
+   "photoKey": "josipstanisiccroatiavportugal2july2026150",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Josip Stanišić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Josip Stanisic Croatia v Portugal 2 July 2026-261.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Josip_Stanisic_Croatia_v_Portugal_2_July_2026-261.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Josip_Stanisic_Croatia_v_Portugal_2_July_2026-261.jpg/500px-Josip_Stanisic_Croatia_v_Portugal_2_July_2026-261.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Josip_Stanisic_Croatia_v_Portugal_2_July_2026-261.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 20:58:39",
+   "object": "Josip Stanisic Croatia v Portugal 2 July 2026-261",
+   "desc": "Josip Stanisic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Josip Stanišić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Josip Stanišić"
+    ]
+   ],
+   "photoKey": "josipstanisiccroatiavportugal2july2026261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Josip Stanišić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T23:35:09.524Z"
+}

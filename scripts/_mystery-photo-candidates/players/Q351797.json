@@ -1,0 +1,165 @@
+{
+ "id": "Q351797",
+ "name": "Emiliano Insúa",
+ "era": "playing now",
+ "rank": 3655,
+ "category": "Emiliano Insúa",
+ "categoriesOnRecord": [
+  "Emiliano Insúa"
+ ],
+ "p18": [
+  "EmilianoInsua2.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emiliano Insúa"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "EmilianoInsua2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EmilianoInsua2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/EmilianoInsua2.jpg/500px-EmilianoInsua2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1230,
+    "original": false
+   },
+   "original": {
+    "w": 673,
+    "h": 1655,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/EmilianoInsua2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-09-02 21:55:49",
+   "object": "EmilianoInsua2",
+   "desc": "Der Fussballprofi Emiliano Insua im Trikot vom VfB Stuttgart beim Heimspiel gegen den VfL Bochum am 02.09.2019.",
+   "cats": [
+    "Emiliano Insúa"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Emiliano Insúa"
+    ]
+   ],
+   "photoKey": "emilianoinsua2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "673 x 1655: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "EmilianoInsua.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:EmilianoInsua.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/EmilianoInsua.JPG/500px-EmilianoInsua.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1227,
+    "original": false
+   },
+   "original": {
+    "w": 816,
+    "h": 2002,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/EmilianoInsua.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Elemaki",
+   "date": "2009-08-02",
+   "object": "EmilianoInsua",
+   "desc": "Emiliano Insúa con la camiseta del Liverpool en el partido de presentación del Estadio de Cornella-El Prat disputado ante el RCD Español de Barcelona.",
+   "cats": [
+    "Emiliano Insúa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emiliano Insúa"
+    ]
+   ],
+   "photoKey": "emilianoinsua",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emiliano Insúa\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "816 x 2002: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Emiliano Insua 2009 Singapore.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emiliano_Insua_2009_Singapore.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Emiliano_Insua_2009_Singapore.jpg/500px-Emiliano_Insua_2009_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 349,
+    "original": false
+   },
+   "original": {
+    "w": 661,
+    "h": 462,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Emiliano_Insua_2009_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Saw",
+   "date": "2009-07-24 21:54:06",
+   "object": "Emiliano Insua 2009 Singapore",
+   "desc": "Argentinian football player, Emiliano Insúa, during Liverpool FC Asia Tour.",
+   "cats": [
+    "Emiliano Insúa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emiliano Insúa"
+    ]
+   ],
+   "photoKey": "emilianoinsua2009singapore",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emiliano Insúa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "661 x 462: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:36:39.652Z"
+}

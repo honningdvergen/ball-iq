@@ -1,0 +1,218 @@
+{
+ "id": "Q2577379",
+ "name": "Willi Orban",
+ "era": "playing now",
+ "rank": 3696,
+ "category": "Willi Orban",
+ "categoriesOnRecord": [
+  "Willi Orban"
+ ],
+ "p18": [
+  "2022-04-20 Fußball, Männer, DFB-Pokal, RB Leipzig - 1. FC Union Berlin 1DX 8250 by Stepro (cropped).jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 3,
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 7,
+  "his whole name is not in its name or description": 23,
+  "art, by its text or categories": 1,
+  "its text names another player": 14,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Willi Orban"
+   ],
+   "files": 53,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 53,
+ "someoneElse": [
+  [
+   "Adam Szalai leads Hungary to victory in Germany (September 2022).jpg",
+   "another player's whole name",
+   "adam szalai"
+  ],
+  [
+   "RB LEIPZIG VS. ZENIT (7).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "2019-07-12 Fußball; Freundschaftsspiel RB Leipzig - FC Zürich 1DX 0918 by Stepro.jpg",
+   "its text names another player",
+   "\"peter gulacsi\""
+  ],
+  [
+   "2019-07-12 Fußball; Freundschaftsspiel RB Leipzig - FC Zürich 1DX 0919 by Stepro.jpg",
+   "its text names another player",
+   "\"peter gulacsi\""
+  ],
+  [
+   "2019-07-12 Fußball; Freundschaftsspiel RB Leipzig - FC Zürich 1DX 0920 by Stepro.jpg",
+   "its text names another player",
+   "\"peter gulacsi\""
+  ],
+  [
+   "2019-07-12 Fußball; Freundschaftsspiel RB Leipzig - FC Zürich 1DX 0921 by Stepro.jpg",
+   "its text names another player",
+   "\"peter gulacsi\""
+  ],
+  [
+   "2019-10-23 Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg 1DX 2755 by Stepro.jpg",
+   "its text names another player",
+   "\"sebastian driussi\""
+  ],
+  [
+   "2019-10-23 Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg 1DX 2756 by Stepro.jpg",
+   "its text names another player",
+   "\"sebastian driussi\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0087.jpg",
+   "its text names another player",
+   "\"martin terrier\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0129.jpg",
+   "its text names another player",
+   "\"joachim andersen\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0221.jpg",
+   "its text names another player",
+   "\"thiago mendes\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0145.jpg",
+   "description: another player's last name",
+   "antonio"
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0215.jpg",
+   "its text names another player",
+   "\"martin terrier\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2102 by Stepro.jpg",
+   "its text names another player",
+   "\"mohamed salah\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2178 by Stepro.jpg",
+   "its text names another player",
+   "\"harvey elliott\""
+  ],
+  [
+   "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3208 by Stepro-2.jpg",
+   "its text names another player",
+   "\"sadio mane\""
+  ],
+  [
+   "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3208 by Stepro.jpg",
+   "its text names another player",
+   "\"sadio mane\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Willi Orban1112.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Willi_Orban1112.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Willi_Orban1112.jpg/500px-Willi_Orban1112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Willi_Orban1112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Thomas Hilmes / http://der-betze-brennt.de",
+   "date": "2011-06-30",
+   "object": "Willi Orban1112",
+   "desc": "Willi Orban, Fußballspieler",
+   "cats": [
+    "Willi Orban"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Willi Orban"
+    ]
+   ],
+   "photoKey": "williorban1112",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Willi Orban\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "600 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3296 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3296_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3296_by_Stepro.jpg/500px-2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3296_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3296_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-30",
+   "object": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3296 by Stepro",
+   "desc": "Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München: Willi Orban (RB Leipzig, 4); Enttäuschung, enttäuscht, Frustration, disappointed",
+   "cats": [
+    "2022-07-30 DFL-Supercup RB Leipzig - FC Bayern München",
+    "Willi Orban"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Willi Orban"
+    ]
+   ],
+   "photoKey": "20220730fussballmannerdflsupercuprbleipzigfcbayernmunchen1dx3296bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Willi Orban\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:36:49.843Z"
+}

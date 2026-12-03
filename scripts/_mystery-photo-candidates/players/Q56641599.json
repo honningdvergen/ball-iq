@@ -1,0 +1,109 @@
+{
+ "id": "Q56641599",
+ "name": "Max Aarons",
+ "era": "playing now",
+ "rank": 3781,
+ "category": "Max Aarons",
+ "categoriesOnRecord": [
+  "Max Aarons"
+ ],
+ "p18": [
+  "Max Aarons 2021-08-07 1.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 2,
+  "file name: another player's last name": 1,
+  "not a picture": 1,
+  "description: another player's last name": 1,
+  "a scene, by its text": 4,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Max Aarons"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "-2019-10-05 Carrow Road, Norwich city V Aston Villa, (score 1-5).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "-2021-12-14 Norwich City V Aston Villa, (0-2) (4).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Bournemouth v West Ham 2023 line up.jpeg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "doubts": [
+  [
+   "Max Aarons 2021-08-07 1.jpg",
+   "description: another player's last name",
+   "james"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Norwich 2 Chelsea 3 - Max Aarons.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norwich_2_Chelsea_3_-_Max_Aarons.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Norwich_2_Chelsea_3_-_Max_Aarons.jpg/500px-Norwich_2_Chelsea_3_-_Max_Aarons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 885,
+    "original": false
+   },
+   "original": {
+    "w": 650,
+    "h": 1150,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Norwich_2_Chelsea_3_-_Max_Aarons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-24 12:00",
+   "object": "Norwich 2 Chelsea 3 - Max Aarons",
+   "desc": "24.8.19",
+   "cats": [
+    "Max Aarons",
+    "Norwich vs. Chelsea - 24 August 2019",
+    "Photographs by Chelsea Debs in August 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Max Aarons"
+    ]
+   ],
+   "photoKey": "norwich2chelsea3maxaarons",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Max Aarons\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "650 x 1150: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:38:32.647Z"
+}

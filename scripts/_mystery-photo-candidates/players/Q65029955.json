@@ -1,0 +1,79 @@
+{
+ "id": "Q65029955",
+ "name": "Kaishu Sano",
+ "era": "playing now",
+ "rank": 3784,
+ "category": "Kaishū Sano",
+ "categoriesOnRecord": [
+  "Kaishū Sano"
+ ],
+ "p18": [
+  "Kaishu Sano 2024 (cropped).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kaishū Sano"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kaishu Sano 2024 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaishu_Sano_2024_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Kaishu_Sano_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 400,
+    "h": 530,
+    "original": true
+   },
+   "original": {
+    "w": 400,
+    "h": 530,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Kaishu_Sano_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "RuinDig/Yuki Uchida",
+   "date": "2024-01-01 13:59:32",
+   "object": "Kaishu Sano 2024 (cropped)",
+   "desc": "2024年1月1日、東京都新宿区の国立競技場で行われた、サッカー男子日本代表対タイ代表の国際親善試合、国歌斉唱時の日本代表",
+   "cats": [
+    "Japan vs. Thailand, International Friendly Match 2024.1.1",
+    "Kaishū Sano"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kaishū Sano"
+    ]
+   ],
+   "photoKey": "kaishusano2024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "400 x 530: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:38:40.544Z"
+}

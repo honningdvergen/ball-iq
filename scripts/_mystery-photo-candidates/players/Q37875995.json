@@ -1,0 +1,88 @@
+{
+ "id": "Q37875995",
+ "name": "Vitaliy Mykolenko",
+ "era": "playing now",
+ "rank": 3522,
+ "category": "Vitaliy Mykolenko",
+ "categoriesOnRecord": [
+  "Vitaliy Mykolenko"
+ ],
+ "p18": [
+  "Виталий Миколенко — 1182449 (cropped).jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "his whole name is not in its name or description": 723
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Vitaliy Mykolenko"
+   ],
+   "files": 719,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Vitaliy Mykolenko",
+    "Vitaliy Mykolenko in 2025"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 725,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Vitaliy Mykolenko 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitaliy_Mykolenko_2019.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Vitaliy_Mykolenko_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 492,
+    "h": 654,
+    "original": true
+   },
+   "original": {
+    "w": 492,
+    "h": 654,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Vitaliy_Mykolenko_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Yuliia Perekopaiko",
+   "date": "2019-12-12",
+   "object": "Vitaliy Mykolenko 2019",
+   "desc": "Матч «Динамо» - «Лугано» 1-1. 12 декабря 2019 года. Часть I",
+   "cats": [
+    "2019-12-12 Dynamo Kyiv vs Lugano",
+    "Vitaliy Mykolenko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vitaliy Mykolenko"
+    ]
+   ],
+   "photoKey": "vitaliymykolenko2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vitaliy Mykolenko\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "492 x 654: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:35:00.475Z"
+}

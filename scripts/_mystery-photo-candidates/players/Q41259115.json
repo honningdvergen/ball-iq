@@ -1,0 +1,190 @@
+{
+ "id": "Q41259115",
+ "name": "Eddie Nketiah",
+ "era": "playing now",
+ "rank": 3526,
+ "category": "Eddie Nketiah",
+ "categoriesOnRecord": [
+  "Eddie Nketiah"
+ ],
+ "p18": [
+  "1 Eddie Nketiah 2018.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Eddie Nketiah"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "1 Alexandre Lacazette 2018.jpg",
+   "another player's whole name",
+   "alexandre lacazette"
+  ],
+  [
+   "Ebenezer Addo UA Training with Eddie Nketiah 2025.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "UA Next Training Session 2025.jpg",
+   "description: another player's last name",
+   "addo"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "1 Eddie Nketiah 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_Eddie_Nketiah_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/1_Eddie_Nketiah_2018.jpg/500px-1_Eddie_Nketiah_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 853,
+    "original": false
+   },
+   "original": {
+    "w": 2053,
+    "h": 3502,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/1_Eddie_Nketiah_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2018-07-28 21:03:07",
+   "object": "1 Eddie Nketiah 2018",
+   "desc": "Eddie Nketiah 2018 Singapore National Stadium Arsenal v PSG International Champions Cup",
+   "cats": [
+    "Arsenal v Paris Saint-Germain, 28 July 2018",
+    "Eddie Nketiah"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Eddie Nketiah"
+    ]
+   ],
+   "photoKey": "1eddienketiah2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2053 x 3502: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Eddie Nketiah 2018 (cropped).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Eddie_Nketiah_2018_(cropped).png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Eddie_Nketiah_2018_%28cropped%29.png/500px-Eddie_Nketiah_2018_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 614,
+    "original": false
+   },
+   "original": {
+    "w": 964,
+    "h": 1184,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Eddie_Nketiah_2018_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2018-07-28 21:03:07",
+   "object": "Eddie Nketiah 2018 (cropped)",
+   "desc": "Eddie Nketiah 2018 Singapore National Stadium Arsenal v PSG International Champions Cup",
+   "cats": [
+    "Arsenal v Paris Saint-Germain, 28 July 2018",
+    "Eddie Nketiah"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eddie Nketiah"
+    ]
+   ],
+   "photoKey": "eddienketiah2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eddie Nketiah\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "964 x 1184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Eddie Nketiah, 2017-10-24.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eddie_Nketiah,_2017-10-24.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Eddie_Nketiah%2C_2017-10-24.jpg/500px-Eddie_Nketiah%2C_2017-10-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 2175,
+    "h": 3276,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Eddie_Nketiah%2C_2017-10-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ed g2s",
+   "date": "2017-10-24 22:19:08",
+   "object": "Eddie Nketiah, 2017-10-24",
+   "desc": "Eddie Nketiah playing for Arsenal against Norwich City at the Emirates Stadium, London.",
+   "cats": [
+    "Eddie Nketiah",
+    "Number 62 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eddie Nketiah"
+    ]
+   ],
+   "photoKey": "eddienketiah20171024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eddie Nketiah\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2175 x 3276: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:35:03.552Z"
+}

@@ -1,0 +1,119 @@
+{
+ "id": "Q14623217",
+ "name": "Sergi Samper",
+ "era": "playing now",
+ "rank": 3716,
+ "category": "Sergi Samper",
+ "categoriesOnRecord": [
+  "Sergi Samper"
+ ],
+ "p18": [
+  "2012 2013 - Sergi Samper - Flickr - Castroquini-FCB (cropped).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sergi Samper"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2012 2013 - Sergi Samper - Flickr - Castroquini-FCB (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_Sergi_Samper_-_Flickr_-_Castroquini-FCB_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2012_2013_-_Sergi_Samper_-_Flickr_-_Castroquini-FCB_%28cropped%29.jpg/500px-2012_2013_-_Sergi_Samper_-_Flickr_-_Castroquini-FCB_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 710,
+    "original": false
+   },
+   "original": {
+    "w": 737,
+    "h": 1047,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/2012_2013_-_Sergi_Samper_-_Flickr_-_Castroquini-FCB_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Castroquini-FCB",
+   "date": "2012-11-25 10:07",
+   "object": "2012 2013 - Sergi Samper - Flickr - Castroquini-FCB (cropped)",
+   "desc": "Foto realizada por Javier Segura (@castroquini)",
+   "cats": [
+    "Sergi Samper"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sergi Samper"
+    ]
+   ],
+   "photoKey": "20122013sergisamperflickrcastroquinifcb",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "737 x 1047: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "2012 2013 - Sergi Samper - Flickr - Castroquini-FCB.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_Sergi_Samper_-_Flickr_-_Castroquini-FCB.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2012_2013_-_Sergi_Samper_-_Flickr_-_Castroquini-FCB.jpg/500px-2012_2013_-_Sergi_Samper_-_Flickr_-_Castroquini-FCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/2012_2013_-_Sergi_Samper_-_Flickr_-_Castroquini-FCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Castroquini-FCB",
+   "date": "2012-11-25 10:07",
+   "object": "2012 2013 - Sergi Samper - Flickr - Castroquini-FCB",
+   "desc": "Foto realizada por Javier Segura (@castroquini)",
+   "cats": [
+    "Sergi Samper"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergi Samper"
+    ]
+   ],
+   "photoKey": "20122013sergisamperflickrcastroquinifcb",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergi Samper\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:37:01.662Z"
+}

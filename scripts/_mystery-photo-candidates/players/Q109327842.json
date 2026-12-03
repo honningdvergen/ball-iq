@@ -1,0 +1,35 @@
+{
+ "id": "Q109327842",
+ "name": "Abde Ezzalzouli",
+ "era": "playing now",
+ "rank": 3798,
+ "category": "Abde Ezzalzouli",
+ "categoriesOnRecord": [
+  "Abde Ezzalzouli"
+ ],
+ "p18": [
+  "Abdessamad Ezzalzouli Morocco v Norway 7 June 2026-38.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 6,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Abde Ezzalzouli"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:39:14.554Z"
+}

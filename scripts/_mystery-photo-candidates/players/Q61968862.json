@@ -1,0 +1,123 @@
+{
+ "id": "Q61968862",
+ "name": "Victor Boniface",
+ "era": "playing now",
+ "rank": 3782,
+ "category": "Victor Boniface",
+ "categoriesOnRecord": [
+  "Victor Boniface"
+ ],
+ "p18": [
+  "Boniface Jr.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Victor Boniface"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2026-07-21 Victor Boniface.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Victor_Boniface.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2026-07-21_Victor_Boniface.jpg/500px-2026-07-21_Victor_Boniface.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 980,
+    "original": false
+   },
+   "original": {
+    "w": 1397,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/2026-07-21_Victor_Boniface.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Fuguito",
+   "date": "2026-07-21 12:03:22",
+   "object": "2026-07-21 Victor Boniface",
+   "desc": "Victor Boniface, nigerianischer Fußballspieler (2026)",
+   "cats": [
+    "Victor Boniface"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Victor Boniface"
+    ]
+   ],
+   "photoKey": "20260721victorboniface",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Victor Boniface\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1397 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Boniface.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Boniface.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Boniface.jpg/500px-Boniface.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 736,
+    "original": false
+   },
+   "original": {
+    "w": 1050,
+    "h": 1546,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Boniface.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Jørn Sund-Henriksen",
+   "date": "2021-12-12",
+   "object": "Boniface",
+   "desc": "Victor Boniface celebrating the Norwegian Premiership victory in Mjøndalen in 2021.",
+   "cats": [
+    "People with association football trophies",
+    "Victor Boniface"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Victor Boniface"
+    ]
+   ],
+   "photoKey": "boniface",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Victor Boniface\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1050 x 1546: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:38:36.516Z"
+}

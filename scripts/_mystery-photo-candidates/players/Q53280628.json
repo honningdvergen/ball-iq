@@ -1,0 +1,113 @@
+{
+ "id": "Q53280628",
+ "name": "Ozan Kabak",
+ "era": "playing now",
+ "rank": 3777,
+ "category": "Ozan Kabak",
+ "categoriesOnRecord": [
+  "Ozan Kabak"
+ ],
+ "p18": [
+  "Ozan kabak.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 2,
+  "file name: another player's last name": 2,
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ozan Kabak"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "-2021-12-14 Norwich City V Aston Villa, (0-2) (4).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "-2021-12-14 Norwich City V Aston Villa, (0-2) (5).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Berky Özcan at the ball in the international match (November 2020).jpg",
+   "another player's last name",
+   "ozcan"
+  ],
+  [
+   "Kabak and Könyves in the international match (November 2020).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Kabak and Nikolics in the international match (November 2020).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Matondo 050719.jpg",
+   "another player's last name",
+   "matondo"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ozan kabak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ozan_kabak.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Ozan_kabak.jpg/500px-Ozan_kabak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 623,
+    "original": false
+   },
+   "original": {
+    "w": 642,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ozan_kabak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Jeollo von VfB-exklusiv.de",
+   "date": "2019-01-20",
+   "object": "Ozan kabak",
+   "desc": "Ozan Kabak bei seiner ersten Einheit für den VfB Stuttgart. Aufgenommen von http://www.vfb-exklusiv.de",
+   "cats": [
+    "Ozan Kabak"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ozan Kabak"
+    ]
+   ],
+   "photoKey": "ozankabak",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "642 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:38:24.505Z"
+}

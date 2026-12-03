@@ -1,0 +1,642 @@
+{
+ "id": "Q40471152",
+ "name": "Joe Willock",
+ "era": "playing now",
+ "rank": 3771,
+ "category": "Joe Willock",
+ "categoriesOnRecord": [
+  "Joe Willock"
+ ],
+ "p18": [
+  "1 joe willock 2018.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 23,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 8,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joe Willock"
+   ],
+   "files": 45,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 45,
+ "someoneElse": [
+  [
+   "Alexander Hauser, Joe Willock and Sean Steur 07112026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Andrew Madley, Matthias Jaissle and Joe Willock 07112026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Anthony Elanga, Anthony Gordon and Joe Willock 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Anthony Gordon and Joe Willock 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Anthony Gordon, Anthony Elanga and Joe Willock 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Anthony Gordon, Anthony Elanga and Joe Willock 24052026 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Anthony Gordon, Joe Willock, Harvey Barnes and Alex Iwobi 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joe Willock and Emile Smith Rowe 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joe Willock and Sean Neave 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joe Willock, Tom Cairney and Josh King 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Lewis Miley and Joe Willock 07112026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (03).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (05).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (06).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (07).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (09).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (14).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (15).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (18).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs West Bromwich Albion, 26 August 2026 (08).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Rodrigo Muniz 24052026 (3).jpg",
+   "another player's whole name",
+   "rodrigo muniz"
+  ],
+  [
+   "Rodrigo Muniz and Joe Willock 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sean Neave, Joe Willock and Anthony Gordon 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Shwan Jalal, Joe Willock and Alex Murphy 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "1 joe willock 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_joe_willock_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/1_joe_willock_2018.jpg/500px-1_joe_willock_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 752,
+    "original": false
+   },
+   "original": {
+    "w": 2683,
+    "h": 4034,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/1_joe_willock_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2018-07-28 21:30:10",
+   "object": "1 joe willock 2018",
+   "desc": "Joe Willock Arsenal v PSG International Champions Cup 2018 National Stadium",
+   "cats": [
+    "Joe Willock"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Joe Willock"
+    ]
+   ],
+   "photoKey": "1joewillock2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2683 x 4034: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Joe Willock 07112026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Willock_07112026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Joe_Willock_07112026_%281%29.jpg/500px-Joe_Willock_07112026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 994,
+    "original": false
+   },
+   "original": {
+    "w": 1822,
+    "h": 3621,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Joe_Willock_07112026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-11-07 13:27:56",
+   "object": "Joe Willock 07112026 (1)",
+   "desc": "Joe Willock arriving at Craven Cottage prior to the match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 7 November 2026",
+    "Joe Willock"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Willock"
+    ]
+   ],
+   "photoKey": "joewillock071120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Willock\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1822 x 3621: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Premier League Newcastle-Arsenal 2023-05-07 35 (cropped Joe Willock).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Premier_League_Newcastle-Arsenal_2023-05-07_35_(cropped_Joe_Willock).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Premier_League_Newcastle-Arsenal_2023-05-07_35_%28cropped_Joe_Willock%29.jpg/500px-Premier_League_Newcastle-Arsenal_2023-05-07_35_%28cropped_Joe_Willock%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 945,
+    "original": false
+   },
+   "original": {
+    "w": 668,
+    "h": 1263,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Premier_League_Newcastle-Arsenal_2023-05-07_35_%28cropped_Joe_Willock%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SonoGrazy",
+   "date": "2023-05-08 12:33:58",
+   "object": "Premier League Newcastle-Arsenal 2023-05-07 35 (cropped Joe Willock)",
+   "desc": "Joe Willock",
+   "cats": [
+    "Joe Willock",
+    "Newcastle United vs Arsenal, 7 May 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Willock"
+    ]
+   ],
+   "photoKey": "premierleaguenewcastlearsenal2023050735joewillock",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Willock\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "668 x 1263: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Joe Willock 24052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Willock_24052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Joe_Willock_24052026_%281%29.jpg/500px-Joe_Willock_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 953,
+    "original": false
+   },
+   "original": {
+    "w": 2040,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Joe_Willock_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 15:34:26",
+   "object": "Joe Willock 24052026 (1)",
+   "desc": "Joe Willock warming up prior to a match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 24 May 2026",
+    "Joe Willock"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Willock"
+    ]
+   ],
+   "photoKey": "joewillock240520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Willock\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2040 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Joe Willock 24052026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Willock_24052026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Joe_Willock_24052026_%282%29.jpg/500px-Joe_Willock_24052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 744,
+    "original": false
+   },
+   "original": {
+    "w": 2455,
+    "h": 3653,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Joe_Willock_24052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 15:37:16",
+   "object": "Joe Willock 24052026 (2)",
+   "desc": "Joe Willock warming up prior to a match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 24 May 2026",
+    "Joe Willock"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Willock"
+    ]
+   ],
+   "photoKey": "joewillock240520262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Willock\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2455 x 3653: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Joe Willock 24052026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Willock_24052026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Joe_Willock_24052026_%283%29.jpg/500px-Joe_Willock_24052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1006,
+    "original": false
+   },
+   "original": {
+    "w": 1777,
+    "h": 3575,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Joe_Willock_24052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 15:40:26",
+   "object": "Joe Willock 24052026 (3)",
+   "desc": "Joe Willock warming up prior to a match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 24 May 2026",
+    "Joe Willock"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Willock"
+    ]
+   ],
+   "photoKey": "joewillock240520263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Willock\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1777 x 3575: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Joe Willock 24052026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Willock_24052026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Joe_Willock_24052026_%284%29.jpg/500px-Joe_Willock_24052026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 849,
+    "original": false
+   },
+   "original": {
+    "w": 1970,
+    "h": 3345,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Joe_Willock_24052026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 16:24:51",
+   "object": "Joe Willock 24052026 (4)",
+   "desc": "Joe Willock looking on during the match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 24 May 2026",
+    "Joe Willock"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Willock"
+    ]
+   ],
+   "photoKey": "joewillock240520264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Willock\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1970 x 3345: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Joe Willock 24052026 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Willock_24052026_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Joe_Willock_24052026_%285%29.jpg/500px-Joe_Willock_24052026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 842,
+    "original": false
+   },
+   "original": {
+    "w": 2043,
+    "h": 3440,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Joe_Willock_24052026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 16:25:22",
+   "object": "Joe Willock 24052026 (5)",
+   "desc": "Joe Willock looking on during the match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 24 May 2026",
+    "Joe Willock"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Willock"
+    ]
+   ],
+   "photoKey": "joewillock240520265",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Willock\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2043 x 3440: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Joe Willock 24052026 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Willock_24052026_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Joe_Willock_24052026_%286%29.jpg/500px-Joe_Willock_24052026_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 654,
+    "original": false
+   },
+   "original": {
+    "w": 2974,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Joe_Willock_24052026_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 16:39:55",
+   "object": "Joe Willock 24052026 (6)",
+   "desc": "Joe Willock running during the match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 24 May 2026",
+    "Joe Willock"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Willock"
+    ]
+   ],
+   "photoKey": "joewillock240520266",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Willock\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2974 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Joe Willock 24052026 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Willock_24052026_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Joe_Willock_24052026_%287%29.jpg/500px-Joe_Willock_24052026_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1394,
+    "original": false
+   },
+   "original": {
+    "w": 1210,
+    "h": 3373,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Joe_Willock_24052026_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 17:46:02",
+   "object": "Joe Willock 24052026 (7)",
+   "desc": "Joe Willock looking on during the match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 24 May 2026",
+    "Joe Willock"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Willock"
+    ]
+   ],
+   "photoKey": "joewillock240520267",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Willock\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1210 x 3373: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Joe Willock (2018-07-28).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Willock_(2018-07-28).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Joe_Willock_%282018-07-28%29.jpg/500px-Joe_Willock_%282018-07-28%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Joe_Willock_%282018-07-28%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2018-07-28 21:30:10",
+   "object": "Joe Willock (2018-07-28)",
+   "desc": "Joe Willock Arsenal v PSG International Champions Cup 2018 National Stadium",
+   "cats": [
+    "Joe Willock"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Willock"
+    ]
+   ],
+   "photoKey": "joewillock20180728",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Willock\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1000 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 11,
+ "at": "2026-12-03T23:38:20.700Z"
+}

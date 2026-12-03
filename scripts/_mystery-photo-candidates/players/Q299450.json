@@ -1,0 +1,126 @@
+{
+ "id": "Q299450",
+ "name": "Bebé",
+ "era": "playing now",
+ "rank": 3917,
+ "category": "Bébé",
+ "categoriesOnRecord": [
+  "Bébé"
+ ],
+ "p18": [
+  "Bébé.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: another player's last name": 7,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Bébé"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Emirates Cup - Benfica v Valencia (14675492619).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Emirates Cup - Benfica v Valencia (14839147296).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Emirates Cup - Benfica v Valencia (14859054701).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Emirates Cup - Benfica v Valencia (14859056001).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Emirates Cup - Benfica v Valencia (14859667554).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Emirates Cup - Benfica v Valencia (14862108745).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Tiago Manuel Dias Correia.JPG",
+   "another player's last name",
+   "dias"
+  ]
+ ],
+ "doubts": [
+  [
+   "Bébé.jpg",
+   "description: another player's last name",
+   "correia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Bebé (rayo vallecano)1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beb%C3%A9_(rayo_vallecano)1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Beb%C3%A9_%28rayo_vallecano%291.jpg/500px-Beb%C3%A9_%28rayo_vallecano%291.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Beb%C3%A9_%28rayo_vallecano%291.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Calvin Smith",
+   "date": "2016-03-12 22:07:27",
+   "object": "Bebé (rayo vallecano)1",
+   "desc": "Bebé manejando la pelota en un partido del Rayo Vallecano vs. Eibar",
+   "cats": [
+    "Association football players",
+    "Bébé",
+    "Matches of Rayo Vallecano"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bébé"
+    ]
+   ],
+   "photoKey": "beberayovallecano1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bébé\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:39:38.546Z"
+}

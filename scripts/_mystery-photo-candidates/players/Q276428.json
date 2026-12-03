@@ -1,0 +1,130 @@
+{
+ "id": "Q276428",
+ "name": "Ralf Fährmann",
+ "era": "playing now",
+ "rank": 3590,
+ "category": "Ralf Fährmann",
+ "categoriesOnRecord": [
+  "Ralf Fährmann"
+ ],
+ "p18": [
+  "2018-08-17 1. FC Schweinfurt 05 vs. FC Schalke 04 (DFB-Pokal) by Sandro Halank–509.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 24,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ralf Fährmann"
+   ],
+   "files": 31,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 31,
+ "doubts": [
+  [
+   "Das aktuelle Sportstudio.jpg",
+   "description: another player's last name",
+   "frick"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ralf Fährmann 2013-06-29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ralf_F%C3%A4hrmann_2013-06-29.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ralf_F%C3%A4hrmann_2013-06-29.jpg/500px-Ralf_F%C3%A4hrmann_2013-06-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 747,
+    "original": false
+   },
+   "original": {
+    "w": 2592,
+    "h": 3872,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Ralf_F%C3%A4hrmann_2013-06-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "DerHans04",
+   "date": "2013-06-29",
+   "object": "Ralf Fährmann 2013-06-29",
+   "desc": "Ralf Fährmann",
+   "cats": [
+    "Ralf Fährmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ralf Fährmann"
+    ]
+   ],
+   "photoKey": "ralffahrmann20130629",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ralf Fährmann\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2592 x 3872: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ralf Fährmann.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ralf_F%C3%A4hrmann.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Ralf_F%C3%A4hrmann.jpg/500px-Ralf_F%C3%A4hrmann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 747,
+    "original": false
+   },
+   "original": {
+    "w": 1026,
+    "h": 1533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Ralf_F%C3%A4hrmann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "DerHans04",
+   "date": null,
+   "object": "Ralf Fährmann",
+   "desc": "Ralf Fährmann, Spieler des FC Schalke 04",
+   "cats": [
+    "Ralf Fährmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ralf Fährmann"
+    ]
+   ],
+   "photoKey": "ralffahrmann",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ralf Fährmann\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "1026 x 1533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:36:35.719Z"
+}
