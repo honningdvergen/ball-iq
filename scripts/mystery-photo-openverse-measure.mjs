@@ -35,11 +35,19 @@ import { wholeNames, namesWhole, oneWordNameAlone, nameIndex, otherPlayerIn } fr
 import { laplacianVariance, FACE_CONF_MIN, NOSE_OFFSET_MAX, ART, SCENE, yearOf } from './lib/mystery-photo-rules.mjs';
 
 const DIR = 'scripts/_mystery-photo-candidates';
-const IN = `${DIR}/openverse`;
-const WORK = `${DIR}/work/openverse`;
+// SOURCE=flickr (3 Dec 2026): the records of mystery-photo-flickr.mjs (Flickr
+// searched directly), with their own work folder, record and page. There the
+// text the identity rules read is the title AND the description, as on Commons
+// ("his whole name in the file's name or description"), and the date is
+// Flickr's own "taken" date.
+const SOURCE = process.env.SOURCE || 'openverse';
+if (!['openverse', 'flickr'].includes(SOURCE)) { console.error(`SOURCE must be openverse or flickr, not ${SOURCE}`); process.exit(1); }
+const IN = `${DIR}/${SOURCE}`;
+const WORK = `${DIR}/work/${SOURCE}`;
 const LOG = `${DIR}/requests.log`;
-const OUT_JSON = `${DIR}/openverse-measured.json`;
-const PAGE = `${DIR}/work/openverse-test.html`;
+const OUT_JSON = `${DIR}/${SOURCE}-measured.json`;
+const PAGE = `${DIR}/work/${SOURCE}-test.html`;
+const plain = (h) => String(h || '').replace(/<[^>]*>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').trim();
 const USER_AGENT = 'BallIQ-photo-candidates/1.0 (+https://balliq.app)';
 const GAP_MS = 2000;
 const TOP = { yaw: 18, pitch: 10, sharp: 1000, faceOrigPx: 600, recentFrom: 2022 };
@@ -82,7 +90,7 @@ async function get(u, label, binary) {
 }
 
 const files = existsSync(IN) ? readdirSync(IN).filter((f) => f.endsWith('.json')) : [];
-if (!files.length) { console.log(`no search records in ${IN}: run mystery-photo-openverse.mjs first`); process.exit(1); }
+if (!files.length) { console.log(`no search records in ${IN}: run mystery-photo-${SOURCE}.mjs first`); process.exit(1); }
 const players = [];
 for (const f of files) {
   const s = JSON.parse(readFileSync(`${IN}/${f}`, 'utf8'));
@@ -92,10 +100,10 @@ for (const f of files) {
   const removed = {}; const bump = (k) => { removed[k] = (removed[k] || 0) + 1; };
   const keep = [];
   for (const r of s.results) {
-    const text = `${r.title || ''}`;
+    const text = SOURCE === 'flickr' ? `${r.title || ''} ${plain(r.description)}`.trim() : `${r.title || ''}`;
     if (r.provider === 'wikimedia' || r.source === 'wikimedia') { bump('on Wikimedia Commons already (the Commons job covers it)'); continue; }
     if (!LICENCES.has(r.license) || (/^by/.test(r.license) && !r.creator)) { bump('licence, or no author'); continue; }
-    if (!namesWhole(text, names)) { bump('his whole name not in its title'); continue; }
+    if (!namesWhole(text, names)) { bump(SOURCE === 'flickr' ? 'his whole name not in its title or description' : 'his whole name not in its title'); continue; }
     if (!oneWordNameAlone(text, names, safe)) { bump('a one-word name with another name beside it'); continue; }
     const other = otherPlayerIn(text, player, names, index); if (other) { bump(`another player named ("${other}")`); continue; }
     if (ART.test(`${text} ${(r.tags || []).join(' ')}`)) { bump('art, by its title or tags'); continue; }
@@ -158,8 +166,9 @@ for (const p of players) for (const r of p.keep) {
 // 4. Dates for the frames whose face is at the top level.
 for (const p of players) for (const r of p.keep) {
   if (!r.m || r.out || r.short.length) continue;
-  r.year = yearOf(r.title) || yearOf((r.tags || []).join(' '));
-  r.dateFrom = r.year ? 'title or tags' : null;
+  const taken = /^((?:19|20)\d\d)-/.exec(r.date_taken || '');
+  r.year = taken ? Number(taken[1]) : yearOf(r.title) || yearOf((r.tags || []).join(' '));
+  r.dateFrom = taken ? 'Flickr (taken)' : r.year ? 'title or tags' : null;
   if (!r.year && /flickr\.com\/photos\//.test(r.foreign_landing_url || '')) {
     const html = await get(r.foreign_landing_url, `ov-page ${p.name}`, false);
     const m = html && (/"date_?taken"\s*:\s*"?(\d{4})/i.exec(html) || /Taken on[^<]{0,40}?((?:19|20)\d\d)/i.exec(html));
@@ -196,7 +205,7 @@ for (const p of players) {
   sections.push(`<h2>${esc(p.name)}${p.now ? '<span class="tag">now</span>' : ''} <small>${tops.length} at the top level · ${faced.length} clean faces · ${p.found} records found</small></h2>${cards.length ? `<div class="g">${cards.join('')}</div>` : '<p>No clean face among the Flickr photos found.</p>'}`);
 }
 writeFileSync(OUT_JSON, `${JSON.stringify({ generated: new Date().toISOString(), top: TOP, requests: sent, players: rowsOut }, null, 1)}\n`);
-const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Openverse photo test</title>
+const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${SOURCE === "flickr" ? "Flickr photo test" : "Openverse photo test"}</title>
 <style>:root{--bg:#e7e4df;--ink:#121110;--panel:#fff;--mute:#5b5650;--line:#d3cec7;--brick:#c8371e;--ok:#1f7a3a}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171513;--ink:#eeeae4;--panel:#221f1c;--mute:#a9a39b;--line:#3a3531;--ok:#5cc27a}}
 :root[data-theme=dark]{--bg:#171513;--ink:#eeeae4;--panel:#221f1c;--mute:#a9a39b;--line:#3a3531;--ok:#5cc27a}
@@ -205,7 +214,7 @@ h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:22px;margin:28px 0
 .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}.c{background:var(--panel);border:1px solid var(--line);padding:8px}.c.top{border:2px solid var(--ok)}.c img{width:100%;aspect-ratio:1;border-radius:50%;display:block}
 .c b{display:block;font-size:13px;margin-top:6px}.c.top b{color:var(--ok)}.c span{font-size:12px;color:var(--mute);overflow-wrap:anywhere}.f{color:var(--brick)}a{color:inherit}
 .tag{display:inline-block;font-size:10px;padding:0 5px;border:1px solid var(--brick);color:var(--brick);border-radius:8px;margin-left:6px;vertical-align:middle;font-weight:400}</style></head><body>
-<h1>Openverse photo test</h1>
+<h1>${SOURCE === "flickr" ? "Flickr photo test" : "Openverse photo test"}</h1>
 <p>${players.length} players without a top-level photo on Wikimedia Commons, searched on Openverse (openly licensed photos, mostly from Flickr). <b>${topPlayers} of ${players.length}</b> have a Flickr photo at the level of the Dembélé, Leão and Ferran Torres frames: one clean frontal face, turned at most ${TOP.yaw}° and tilted at most ${TOP.pitch}°, sharpness at least ${TOP.sharp} (measured on a 500 px copy, as on Commons), the face at least ${TOP.faceOrigPx} px wide in the original, and for a player playing now a photo from ${TOP.recentFrom} or later. Green border: at the top level. Each circle is cut as the app will cut it, from an 800 px copy. Identity comes from the photo's title only: check every one is him. Nothing here is approved. Tap a face for its page on Flickr.</p>
 ${sections.join('\n')}</body></html>`;
 writeFileSync(PAGE, html);

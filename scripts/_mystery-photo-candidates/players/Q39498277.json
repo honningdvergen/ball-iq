@@ -1,0 +1,43 @@
+{
+ "id": "Q39498277",
+ "name": "Teun Koopmeiners",
+ "era": "playing now",
+ "rank": 2184,
+ "category": "Teun Koopmeiners",
+ "categoriesOnRecord": [
+  "Teun Koopmeiners"
+ ],
+ "p18": [
+  "Teun Koopmeiners Manchester United v Atalanta BC, 20 October 2021 (12) (cropped).jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Teun Koopmeiners"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "doubts": [
+  [
+   "Teun Koopmeiners Manchester United v Atalanta BC, 20 October 2021 (12) (cropped).jpg",
+   "description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:16:53.975Z"
+}

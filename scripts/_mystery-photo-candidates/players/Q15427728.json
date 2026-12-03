@@ -1,0 +1,110 @@
+{
+ "id": "Q15427728",
+ "name": "Ayoze Pérez",
+ "era": "playing now",
+ "rank": 2171,
+ "category": "Ayoze Pérez",
+ "categoriesOnRecord": [
+  "Ayoze Pérez"
+ ],
+ "p18": [
+  "Ayoze Perez 20150710.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ayoze Pérez"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (08).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (10).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (11).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Sheffield Wednesday, 23 September 2015 (30).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (01).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Watford, 19 September 2015 (10).JPG",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ayoze Perez 20150710.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayoze_Perez_20150710.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ayoze_Perez_20150710.jpg/500px-Ayoze_Perez_20150710.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 681,
+    "original": false
+   },
+   "original": {
+    "w": 2576,
+    "h": 3511,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Ayoze_Perez_20150710.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "David J Nelson Sports Photography",
+   "date": "2015-07-10 20:20",
+   "object": "Ayoze Perez 20150710",
+   "desc": "Ayoze Perez playing for Newcastle United in 2014/15 pre-season friendly against Gateshead.",
+   "cats": [
+    "Ayoze Pérez"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ayoze Pérez"
+    ]
+   ],
+   "photoKey": "ayozeperez20150710",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2576 x 3511: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:16:05.948Z"
+}

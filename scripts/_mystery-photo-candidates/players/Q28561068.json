@@ -1,0 +1,152 @@
+{
+ "id": "Q28561068",
+ "name": "Alessandro Bastoni",
+ "era": "playing now",
+ "rank": 2036,
+ "category": "Alessandro Bastoni",
+ "categoriesOnRecord": [
+  "Alessandro Bastoni"
+ ],
+ "p18": [
+  "Norway Italy - June 2025 A 36 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 38
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alessandro Bastoni"
+   ],
+   "files": 50,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 50,
+ "someoneElse": [
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 18.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 19.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 20.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 34 (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 34.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Bastoni 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bastoni_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Bastoni_2021.jpg/500px-Bastoni_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 405,
+    "original": false
+   },
+   "original": {
+    "w": 2498,
+    "h": 2025,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Bastoni_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-06 20:59:34",
+   "object": "Bastoni 2021",
+   "desc": "Giocatore Alessandro Bastoni alla semifinale di UEFA Nations League 2021 Italia-Spagna.",
+   "cats": [
+    "Alessandro Bastoni",
+    "Italy - Spain, 6 October 2021 (Italy national association football team)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alessandro Bastoni"
+    ]
+   ],
+   "photoKey": "bastoni2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alessandro Bastoni\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2498 x 2025: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Norway Italy - June 2025 B 35 - Bastoni (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_B_35_-_Bastoni_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Norway_Italy_-_June_2025_B_35_-_Bastoni_%28cropped%29.jpg/500px-Norway_Italy_-_June_2025_B_35_-_Bastoni_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2400,
+    "h": 3200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Norway_Italy_-_June_2025_B_35_-_Bastoni_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Original: MichaelEmilio / Derivative work: Danyele",
+   "date": "Taken on 6 June 2025, 20:11:21",
+   "object": "Norway Italy - June 2025 B 35 - Bastoni (cropped)",
+   "desc": "Norway 3 - Italy 0. World Cup 2026 Qualification: Italy's Alessandro Bastoni.",
+   "cats": [
+    "Alessandro Bastoni",
+    "Norway vs Italy, 6 June 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alessandro Bastoni"
+    ]
+   ],
+   "photoKey": "norwayitalyjune2025b35bastoni",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alessandro Bastoni\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2400 x 3200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:14:45.982Z"
+}

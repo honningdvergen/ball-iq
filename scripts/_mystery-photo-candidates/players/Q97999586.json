@@ -1,0 +1,316 @@
+{
+ "id": "Q97999586",
+ "name": "Riccardo Calafiori",
+ "era": "playing now",
+ "rank": 2200,
+ "category": "Riccardo Calafiori",
+ "categoriesOnRecord": [
+  "Riccardo Calafiori"
+ ],
+ "p18": [
+  "2024 Emirates Cup - Riccardo Calafiori (2) (cropped).jpg"
+ ],
+ "removed": {
+  "also in another person's category": 1,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Riccardo Calafiori"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "doubts": [
+  [
+   "2024 Emirates Cup - Riccardo Calafiori*.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jakub Kiwior\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2024 Emirates Cup - Riccardo Calafiori (2) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Emirates_Cup_-_Riccardo_Calafiori_(2)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/2024_Emirates_Cup_-_Riccardo_Calafiori_%282%29_%28cropped%29.jpg/500px-2024_Emirates_Cup_-_Riccardo_Calafiori_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 673,
+    "original": false
+   },
+   "original": {
+    "w": 697,
+    "h": 938,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/2024_Emirates_Cup_-_Riccardo_Calafiori_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-11",
+   "object": "2024 Emirates Cup - Riccardo Calafiori (2) (cropped)",
+   "desc": "Riccardo Calafiori warming up during the Emirates Cup match between Arsenal and Olympique Lyonnais .",
+   "cats": [
+    "2024 Emirates Cup",
+    "Association football matches at Emirates Stadium",
+    "Photographs by Timmy96 in August 2024",
+    "Riccardo Calafiori"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Riccardo Calafiori"
+    ]
+   ],
+   "photoKey": "2024emiratescupriccardocalafiori2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "697 x 938: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "1 Riccardo Calafiori 2026 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_Riccardo_Calafiori_2026_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/1_Riccardo_Calafiori_2026_%28cropped%29.jpg/500px-1_Riccardo_Calafiori_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 1692,
+    "h": 2536,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/1_Riccardo_Calafiori_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2026-05-24 16:37:28",
+   "object": "1 Riccardo Calafiori 2026 (cropped)",
+   "desc": "Riccardo Calafiori Arsenal 2026",
+   "cats": [
+    "Crystal Palace v Arsenal, 24 May 2026",
+    "Gigapixel retouched pictures",
+    "Riccardo Calafiori"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Riccardo Calafiori"
+    ]
+   ],
+   "photoKey": "1riccardocalafiori2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Riccardo Calafiori\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1692 x 2536: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "1 Riccardo Calafiori 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_Riccardo_Calafiori_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/1_Riccardo_Calafiori_2026.jpg/500px-1_Riccardo_Calafiori_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 739,
+    "original": false
+   },
+   "original": {
+    "w": 6660,
+    "h": 9844,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/1_Riccardo_Calafiori_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2026-05-24 16:37:28",
+   "object": "1 Riccardo Calafiori 2026",
+   "desc": "Riccardo Calafiori Arsenal 2026",
+   "cats": [
+    "Crystal Palace v Arsenal, 24 May 2026",
+    "Gigapixel retouched pictures",
+    "Riccardo Calafiori"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Riccardo Calafiori"
+    ]
+   ],
+   "photoKey": "1riccardocalafiori2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Riccardo Calafiori\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "6660 x 9844: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Riccardo Calafiori.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Riccardo_Calafiori.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Riccardo_Calafiori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 463,
+    "h": 646,
+    "original": true
+   },
+   "original": {
+    "w": 463,
+    "h": 646,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Riccardo_Calafiori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pietro Luca Cassarino",
+   "date": "2024-05-22 21:59:38",
+   "object": "Riccardo Calafiori",
+   "desc": "Riccardo Calafiori durante le celebrazioni per la qualificazione del Bologna in Champions League",
+   "cats": [
+    "Piazza Maggiore (Bologna) at night",
+    "Riccardo Calafiori"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Riccardo Calafiori"
+    ]
+   ],
+   "photoKey": "riccardocalafiori",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Riccardo Calafiori\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "463 x 646: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "2024 Emirates Cup - Riccardo Calafiori (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Emirates_Cup_-_Riccardo_Calafiori_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/2024_Emirates_Cup_-_Riccardo_Calafiori_%282%29.jpg/500px-2024_Emirates_Cup_-_Riccardo_Calafiori_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/2024_Emirates_Cup_-_Riccardo_Calafiori_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-11",
+   "object": "2024 Emirates Cup - Riccardo Calafiori (2)",
+   "desc": "Riccardo Calafiori warming up during the Emirates Cup match between Arsenal and Olympique Lyonnais .",
+   "cats": [
+    "2024 Emirates Cup",
+    "Association football matches at Emirates Stadium",
+    "Photographs by Timmy96 in August 2024",
+    "Riccardo Calafiori"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Riccardo Calafiori"
+    ]
+   ],
+   "photoKey": "2024emiratescupriccardocalafiori2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Riccardo Calafiori\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "2024 Emirates Cup - Riccardo Calafiori (2) (cropped2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Emirates_Cup_-_Riccardo_Calafiori_(2)_(cropped2).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/2024_Emirates_Cup_-_Riccardo_Calafiori_%282%29_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 442,
+    "h": 602,
+    "original": true
+   },
+   "original": {
+    "w": 442,
+    "h": 602,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/2024_Emirates_Cup_-_Riccardo_Calafiori_%282%29_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-11",
+   "object": "2024 Emirates Cup - Riccardo Calafiori (2) (cropped2)",
+   "desc": "Riccardo Calafiori warming up during the Emirates Cup match between Arsenal and Olympique Lyonnais .",
+   "cats": [
+    "2024 Emirates Cup",
+    "Association football matches at Emirates Stadium",
+    "Photographs by Timmy96 in August 2024",
+    "Riccardo Calafiori"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Riccardo Calafiori"
+    ]
+   ],
+   "photoKey": "2024emiratescupriccardocalafiori2cropped2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Riccardo Calafiori\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "442 x 602: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T18:17:23.982Z"
+}

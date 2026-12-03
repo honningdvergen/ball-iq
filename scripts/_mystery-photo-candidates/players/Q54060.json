@@ -1,0 +1,172 @@
+{
+ "id": "Q54060",
+ "name": "Isaac Cuenca",
+ "era": "playing now",
+ "rank": 2213,
+ "category": "Isaac Cuenca",
+ "categoriesOnRecord": [
+  "Isaac Cuenca"
+ ],
+ "p18": [
+  "蹴球選手1 - Isaac Cuenca.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Isaac Cuenca"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "蹴球選手1 - Isaac Cuenca.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E8%B9%B4%E7%90%83%E9%81%B8%E6%89%8B1_-_Isaac_Cuenca.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/%E8%B9%B4%E7%90%83%E9%81%B8%E6%89%8B1_-_Isaac_Cuenca.jpg/500px-%E8%B9%B4%E7%90%83%E9%81%B8%E6%89%8B1_-_Isaac_Cuenca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 620,
+    "original": false
+   },
+   "original": {
+    "w": 1125,
+    "h": 1394,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/%E8%B9%B4%E7%90%83%E9%81%B8%E6%89%8B1_-_Isaac_Cuenca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "McRonaldo9",
+   "date": "2021-04-27",
+   "object": "蹴球選手1 - Isaac Cuenca",
+   "desc": "蹴球選手の活動の様子",
+   "cats": [
+    "Isaac Cuenca"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Isaac Cuenca"
+    ]
+   ],
+   "photoKey": "1isaaccuenca",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1125 x 1394: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Isaac Cuenca in Sun Life stadium.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Isaac_Cuenca_in_Sun_Life_stadium.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Isaac_Cuenca_in_Sun_Life_stadium.jpeg/500px-Isaac_Cuenca_in_Sun_Life_stadium.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 370,
+    "original": false
+   },
+   "original": {
+    "w": 1350,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Isaac_Cuenca_in_Sun_Life_stadium.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Manguard",
+   "date": "2011-08-03",
+   "object": "Isaac Cuenca in Sun Life stadium",
+   "desc": "Isaac Cuenca, in the #29 uniform, playing for the FC Barcelona first team in a friendly against Chivas Guadalajara, in Miami, Florida. Cuenca was one of several Barcelona B players undergoing trials with the first team during the friendly.",
+   "cats": [
+    "Association football matches in the United States",
+    "CD Guadalajara",
+    "FC Barcelona matches in 2011",
+    "Isaac Cuenca",
+    "Players of FC Barcelona 2011/2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Isaac Cuenca"
+    ]
+   ],
+   "photoKey": "isaaccuencainsunlifestadium",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Isaac Cuenca\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1350 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Isaac Cuenca 2011 FIFA Club World Cup Final.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Isaac_Cuenca_2011_FIFA_Club_World_Cup_Final.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Isaac_Cuenca_2011_FIFA_Club_World_Cup_Final.jpg/500px-Isaac_Cuenca_2011_FIFA_Club_World_Cup_Final.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 447,
+    "original": false
+   },
+   "original": {
+    "w": 2999,
+    "h": 2682,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Isaac_Cuenca_2011_FIFA_Club_World_Cup_Final.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Christopher Johnson from Tokyo, Japan",
+   "date": "2011-12-15 21:00",
+   "object": "Isaac Cuenca 2011 FIFA Club World Cup Final",
+   "desc": "Isaac Cuenca during the final match of the 2011 FIFA Club World Cup.",
+   "cats": [
+    "2011 FIFA Club World Cup",
+    "Association football jerseys of Nike",
+    "FC Barcelona matches in 2011",
+    "Isaac Cuenca",
+    "Players of FC Barcelona 2011/2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Isaac Cuenca"
+    ]
+   ],
+   "photoKey": "isaaccuenca2011fifaclubworldcupfinal",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Isaac Cuenca\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "2999 x 2682: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:17:35.990Z"
+}
