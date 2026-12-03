@@ -125,6 +125,8 @@ const base = { screen: 'top10-turns', daysBack: D, selectors: S };
 
 export const states = [
   { ...base, state: 'board-start', run: async (p, c) => { await start(p, c.origin); await blur(p); } },
+  // The field with focus and nothing typed (round 6: its focus ring).
+  { ...base, state: 'board-focused', run: async (p, c) => { await start(p, c.origin); await p.locator('.tt-in input').click(); await p.evaluate(() => window.scrollTo(0, 0)); } },
   { ...base, state: 'board-typing', run: async (p, c) => {
     const ctx = await start(p, c.origin);
     await type(p, ctx.pl.wrongPlayers[0]?.slice(0, 3) || 'Mar');
