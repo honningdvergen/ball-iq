@@ -124,7 +124,9 @@ describe('the pre-boot shell is the screen it imitates', () => {
     const shell = shellMarkup();
     expect(shell).toContain(sample.q);
 
-    const opts = [...shell.matchAll(/data-biq-opt="(\d+)"[^>]*>([^<]+)</g)]
+    // 3 Dec 2026: a tile is a key well and then its name (data-biq-name), as in
+    // OnboardingScreen; the name is read from its own span.
+    const opts = [...shell.matchAll(/data-biq-opt="(\d+)"[^>]*>(?:(?!<\/button>)[\s\S])*?data-biq-name[^>]*>([^<]+)</g)]
       .map((m) => ({ i: Number(m[1]), label: m[2].trim() }))
       .sort((a, b) => a.i - b.i);
     expect(opts.map((o) => o.i), 'indices must be 0..3 with no gaps').toEqual([0, 1, 2, 3]);
@@ -181,11 +183,39 @@ describe('the pre-boot shell is the screen it imitates', () => {
     expect(HTML, `the shell button must use the same radius (${radius[1]})`)
       .toMatch(new RegExp('border-radius:' + radius[1].replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
 
-    // The shell cannot use var(--btn-shine): app.css has not loaded yet when it
-    // paints. It carries the resolved values instead, so the two must agree by
-    // VALUE — assert the shell has a shine and a glow at all.
-    expect(HTML, 'the shell button needs the specular highlight').toMatch(/inset 0 1\.5px 0 rgba\(255,255,255,0\.30\)/);
-    expect(HTML, 'the shell button needs the glow').toMatch(/0 8px 22px -8px rgba\(88,204,2,0\.55\)/);
-    expect(HTML, 'and the on-green ink, not a page black').toMatch(/color:#06230C/);
+    // 3 Dec 2026 (the first screen, round 2): "Let's play" lost its shine and
+    // glow on this screen (the brief: no shadow, it is the one loud thing). The
+    // two must still agree: no shadow on the screen's .onboard-btn-inline, none
+    // on the shell's start button (.pb-play in the shell's own style block).
+    const at = css.indexOf('.onboard-wrap.is-sample .onboard-btn-inline{');
+    expect(at, 'the screen\'s "Let\'s play" rule moved').toBeGreaterThan(-1);
+    expect(css.slice(at, css.indexOf('}', at)), '.onboard-btn-inline must drop the shadow').toMatch(/box-shadow:none/);
+    const pb = HTML.indexOf('#preboot-onboard .pb-play{');
+    expect(pb, 'the shell\'s start button rule moved').toBeGreaterThan(-1);
+    const play = HTML.slice(pb, HTML.indexOf('}', pb));
+    expect(play, 'the shell button must have no shadow either').toMatch(/box-shadow:none/);
+    expect(play, 'the shell button must use the same radius').toContain(`border-radius:${radius[1]}`);
+    expect(play, 'and the on-green ink, not a page black').toMatch(/color:#06230C/);
+    expect(HTML).toMatch(/<button class="pb-play" data-biq-act="start"/);
+  });
+
+  it('the shell fits its phone the way the screen does (3 Dec 2026, round 2)', () => {
+    // The first frame and an answered handover only stay still if both halves
+    // run the same fitting: the room under the step from the buttons' height,
+    // the tight rhythm only on overflow, and the clean-edge scroll.
+    expect(APP).toMatch(/export function fitSample\(/);
+    expect(APP).toMatch(/export function settleSample\(/);
+    expect(APP).toMatch(/act\.offsetHeight\) \+ 8/);
+    const shell = HTML.slice(HTML.indexOf('<div id="preboot-onboard"'));
+    expect(shell).toMatch(/row\.offsetHeight\)\+8/);
+    expect(shell).toMatch(/step\.scrollHeight>step\.clientHeight\+1/);
+    expect(shell).toMatch(/var need=R\(fb\)\.bottom-\(R\(row\)\.top-4\)/);
+    // The tight numbers are the same on both sides.
+    const css = readFileSync(fileURLToPath(new URL('../../src/app.css', import.meta.url)), 'utf8');
+    const tight = (src, re) => [...src.matchAll(re)].map((m) => m[1]).join(' | ');
+    const app = tight(css, /\.onboard-wrap\.is-sample \.onboard-step\.is-tight \.onboard-[a-z-]+(?::not\(:empty\))?\{([^}]*)\}/g);
+    const pre = tight(HTML, /#preboot-onboard \.pb-step\.pb-tight \.pb-[a-z]+(?::not\(:empty\))?\{([^}]*)\}/g);
+    expect(app).not.toBe('');
+    expect(pre).toBe(app);
   });
 });

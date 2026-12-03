@@ -179,6 +179,7 @@ describe('the pre-boot onboarding shell (index.html)', () => {
     expect(val('skip')).toBe(es['ob.skip']);
     expect(val('start')).toBe(es['ob.start']);
     expect(val('play')).toBe(es['ob.play']);
+    expect(val('later')).toBe(es['ob.later']);
     expect(val('right')).toBe(es['ob.right']);
     expect(val('wrong')).toBe(es['ob.wrong'].replace('{a}', 'Cristiano Ronaldo'));
   });
@@ -193,7 +194,10 @@ describe('the pre-boot onboarding shell (index.html)', () => {
     expect(HTML).toContain('>Quick one. Give it a go.</div>');
     // 3 Dec 2026: the verdict lost its dash ("Nice, you’re a natural").
     expect(HTML).toContain('var CORRECT="Nice, you’re a natural";');
-    expect(HTML).toContain('start.textContent=ES?ES.play:"Let\'s play";');
+    // 3 Dec 2026 (round 2): "Let’s play" with the curly apostrophe en.js prints, and Skip
+    // becomes "Look around first" on an answer, as on the screen.
+    expect(HTML).toContain('start.textContent=ES?ES.play:"Let’s play";');
+    expect(HTML).toContain('skip.textContent=ES?ES.later:"Look around first";');
   });
 });
 

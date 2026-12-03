@@ -683,41 +683,66 @@
          failsafe removes it even if the app never boots, so an error screen
          can never be buried under it.
 
-         KEEP IN SYNC with OnboardingScreen (App.jsx, ONBOARD_SAMPLE) — same
-         title, question, options, buttons — or the swap stops being seamless.
-         Styles are inlined copies of app.css's onboard rules because app.css
+         KEEP IN SYNC with OnboardingScreen (screens/OnboardingScreen.jsx,
+         ONBOARD_SAMPLE): same mark, title, question, tiles, verdict and
+         buttons, and the same fitting (fitSample: the room under the step,
+         the tight rhythm, the clean-edge scroll), or the swap stops being
+         seamless. The styles below are copies of app.css's
+         .onboard-wrap.is-sample rules (3 Dec 2026, round 2), because app.css
          ships inside the GameRoot chunk and does not exist yet at this paint.
+         Every box says border-box for the same reason: app.css's reset is not
+         there yet either. The pb- class names are the shell's own, so no
+         selector for the real screen can ever find the shell instead.
     -->
-    <div id="preboot-onboard"
-         style="display:none;position:fixed;inset:0;z-index:499;flex-direction:column;padding:24px 0 0;overflow:hidden;background:radial-gradient(ellipse at 50% 0%, #1B1E27 0%, #0B0C10 65%);color:#fff;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif;">
-      <div style="flex:1;display:flex;flex-direction:column;align-items:center;padding:8px 24px 24px;text-align:center;width:100%;">
-        <!-- .onboard-step-top mirror: flex:1 + centered, so the copy floats
-             mid-screen and the actions sit pinned at the bottom, exactly like
-             the real component — otherwise the buttons jump on the swap. -->
-        <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;">
-          <div data-biq-t="title" style="font-size:26px;font-weight:900;letter-spacing:-0.6px;margin-top:16px;margin-bottom:10px;">Quick one. Give it a go.</div>
-          <!-- 16.5px, deliberately ~10% larger than the real .onboard-body's
-               15px. LCP only updates for a STRICTLY larger paint, and
-               display=optional cannot stop React's freshly-mounted nodes from
-               laying out in Inter (optional only pins text that already
-               rendered) — measured: shell fallback paint 11,676px² vs React
-               Inter paint 12,384px², a 6% gap that handed LCP back to the
-               JS-timed element. At 16.5px the shell's paint (~14,100px²)
-               outsizes any font's rendering of the React copy, so the LCP
-               candidate is permanently the static one. The 1.5px shrink at
-               swap is imperceptible inside a full-screen component replace. -->
-          <div data-biq-t="q" style="font-size:16.5px;color:#9BA0B8;line-height:1.6;max-width:320px;margin-bottom:14px;">Who has scored the most goals in men's international football?</div>
-          <div style="display:flex;flex-direction:column;gap:10px;width:100%;max-width:340px;margin:6px 0 2px;">
-            <button data-biq-opt="0" style="width:100%;padding:14px 16px;border-radius:12px;background:#16181F;border:1.5px solid #2F3240;color:#fff;font-family:inherit;font-size:15px;font-weight:600;text-align:left;cursor:pointer;">Lionel Messi</button>
-            <button data-biq-opt="1" style="width:100%;padding:14px 16px;border-radius:12px;background:#16181F;border:1.5px solid #2F3240;color:#fff;font-family:inherit;font-size:15px;font-weight:600;text-align:left;cursor:pointer;">Cristiano Ronaldo</button>
-            <button data-biq-opt="2" style="width:100%;padding:14px 16px;border-radius:12px;background:#16181F;border:1.5px solid #2F3240;color:#fff;font-family:inherit;font-size:15px;font-weight:600;text-align:left;cursor:pointer;">Pelé</button>
-            <button data-biq-opt="3" style="width:100%;padding:14px 16px;border-radius:12px;background:#16181F;border:1.5px solid #2F3240;color:#fff;font-family:inherit;font-size:15px;font-weight:600;text-align:left;cursor:pointer;">Neymar</button>
+    <style id="preboot-onboard-css">
+      #preboot-onboard{display:none;position:fixed;inset:0;z-index:499;flex-direction:column;padding:24px 0 0;overflow:hidden;box-sizing:border-box;background:radial-gradient(ellipse at 50% 0%, #1B1E27 0%, #0B0C10 65%);color:#F0F1F5;font-family:'Inter',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;}
+      #preboot-onboard *{box-sizing:border-box;margin:0;padding:0;}
+      #preboot-onboard .pb-step{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;align-items:center;padding:8px 24px calc(108px + env(safe-area-inset-bottom,0px));overflow-y:auto;-webkit-overflow-scrolling:touch;scroll-behavior:auto;text-align:center;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 6px);mask-image:linear-gradient(to bottom,transparent 0,#000 6px);}
+      #preboot-onboard .pb-mark{flex:0 0 auto;margin-top:calc(env(safe-area-inset-top,0px) + 14px);font-size:26px;font-weight:900;letter-spacing:-0.035em;line-height:1;color:#F0F1F5;}
+      #preboot-onboard .pb-mark em{color:#58CC02;font-style:normal;}
+      #preboot-onboard .pb-top{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;}
+      #preboot-onboard .pb-title{margin:16px 0 10px;font-size:26px;font-weight:900;letter-spacing:-0.6px;color:#F0F1F5;text-wrap:balance;}
+      #preboot-onboard .pb-q{max-width:320px;margin:0 0 14px;font-size:15px;line-height:1.6;color:#9BA0B8;}
+      #preboot-onboard .pb-opts{display:flex;flex-direction:column;gap:8px;width:100%;max-width:340px;margin:6px 0 2px;}
+      #preboot-onboard .pb-opt{display:flex;align-items:center;gap:14px;width:100%;min-height:52px;margin:0;padding:8px 14px;border:0;border-radius:18px;background:#13151C;box-shadow:none;color:#F2F3F6;-webkit-text-fill-color:#F2F3F6;font-family:inherit;font-size:17px;font-weight:600;line-height:1.3;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none;}
+      #preboot-onboard .pb-opt[aria-disabled="true"]{cursor:default;}
+      #preboot-onboard .pb-key{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:10px;background:#1E222C;color:#9BA0B8;-webkit-text-fill-color:currentColor;font-size:13.5px;font-weight:700;line-height:1;}
+      #preboot-onboard .pb-key svg{display:block;}
+      #preboot-onboard .pb-name{min-width:0;overflow-wrap:break-word;}
+      #preboot-onboard .pb-opt.pb-ok{background:#2C7A14;color:#fff;-webkit-text-fill-color:#fff;}
+      #preboot-onboard .pb-opt.pb-ok .pb-key{background:rgba(255,255,255,0.22);color:#fff;}
+      #preboot-onboard .pb-opt.pb-no{box-shadow:inset 0 0 0 2px #FF5A5F;}
+      #preboot-onboard .pb-opt.pb-no .pb-key{background:rgba(255,71,71,0.2);color:#FF8A8A;}
+      #preboot-onboard .pb-opt.pb-dim{color:#8A8E99;-webkit-text-fill-color:#8A8E99;}
+      #preboot-onboard .pb-fb{max-width:340px;margin:16px 0 2px;font-size:16px;font-weight:600;line-height:1.4;color:#fff;-webkit-text-fill-color:#fff;text-align:center;text-wrap:balance;}
+      #preboot-onboard .pb-fb:empty{margin:0;}
+      #preboot-onboard .pb-act{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;justify-content:center;padding:28px max(20px, calc(50vw - 176px)) calc(24px + env(safe-area-inset-bottom,0px));background:linear-gradient(to bottom,rgba(11,12,16,0),#0B0C10 26px);}
+      #preboot-onboard .pb-skip{flex:none;white-space:nowrap;background:none;border:none;color:#9BA0B8;-webkit-text-fill-color:currentColor;font-family:inherit;font-size:14px;font-weight:600;padding:12px 18px;min-height:48px;min-width:88px;border-radius:12px;cursor:pointer;-webkit-appearance:none;appearance:none;}
+      #preboot-onboard .pb-play{display:none;position:relative;flex:1 1 120px;width:100%;max-width:220px;padding:16px;white-space:nowrap;background:#58CC02;border:none;border-radius:999px;box-shadow:none;font-family:inherit;font-size:16px;font-weight:800;color:#06230C;-webkit-text-fill-color:#06230C;letter-spacing:0.01em;cursor:pointer;-webkit-appearance:none;appearance:none;}
+      #preboot-onboard .pb-step.pb-tight .pb-mark{margin-top:calc(env(safe-area-inset-top,0px) + 4px);}
+      #preboot-onboard .pb-step.pb-tight .pb-top{padding-top:12px;}
+      #preboot-onboard .pb-step.pb-tight .pb-title{margin-top:4px;margin-bottom:6px;}
+      #preboot-onboard .pb-step.pb-tight .pb-opts{gap:6px;margin-top:0;}
+      #preboot-onboard .pb-step.pb-tight .pb-opt{min-height:48px;padding:6px 14px;}
+      #preboot-onboard .pb-step.pb-tight .pb-fb:not(:empty){margin-top:12px;}
+    </style>
+    <div id="preboot-onboard">
+      <div class="pb-step" data-biq-step>
+        <div class="pb-mark" aria-hidden="true">Ball <em>IQ</em></div>
+        <div class="pb-top">
+          <div class="pb-title" data-biq-t="title">Quick one. Give it a go.</div>
+          <div class="pb-q" data-biq-t="q">Who has scored the most goals in men's international football?</div>
+          <div class="pb-opts">
+            <button class="pb-opt" data-biq-opt="0"><span class="pb-key" data-biq-key aria-hidden="true">A</span><span class="pb-name" data-biq-name>Lionel Messi</span></button>
+            <button class="pb-opt" data-biq-opt="1"><span class="pb-key" data-biq-key aria-hidden="true">B</span><span class="pb-name" data-biq-name>Cristiano Ronaldo</span></button>
+            <button class="pb-opt" data-biq-opt="2"><span class="pb-key" data-biq-key aria-hidden="true">C</span><span class="pb-name" data-biq-name>Pelé</span></button>
+            <button class="pb-opt" data-biq-opt="3"><span class="pb-key" data-biq-key aria-hidden="true">D</span><span class="pb-name" data-biq-name>Neymar</span></button>
           </div>
-          <div id="preboot-fb" style="margin:14px 0 2px;font-size:15px;font-weight:700;min-height:22px;"></div>
+          <div class="pb-fb" id="preboot-fb" role="status" aria-live="polite"></div>
         </div>
-        <div style="display:flex;gap:10px;align-items:center;justify-content:center;width:100%;max-width:340px;margin-top:14px;padding-bottom:8px;">
-          <button data-biq-act="skip" style="background:none;border:none;color:#9BA0B8;font-size:14px;font-weight:600;font-family:inherit;padding:12px 18px;min-height:48px;min-width:88px;border-radius:12px;cursor:pointer;">Skip</button>
-          <button data-biq-act="start" id="preboot-start" style="display:none;max-width:180px;flex:1;padding:16px;background:#58CC02;border:none;border-radius:999px;box-shadow:inset 0 1.5px 0 rgba(255,255,255,0.30), inset 0 -2px 0 rgba(0,0,0,0.12), 0 8px 22px -8px rgba(88,204,2,0.55);font-family:inherit;font-size:16px;font-weight:800;color:#06230C;letter-spacing:0.01em;cursor:pointer;">Start playing</button>
+        <div class="pb-act" data-biq-act-row>
+          <button class="pb-skip" data-biq-act="skip">Skip</button>
+          <button class="pb-play" data-biq-act="start" id="preboot-start">Start playing</button>
         </div>
       </div>
     </div>
@@ -752,6 +777,7 @@
           skip:"Saltar",
           start:"Empezar a jugar",
           play:"¡A jugar!",
+          later:"Primero echo un vistazo",
           right:"Bien, se te da de maravilla",
           wrong:"Es Cristiano Ronaldo, el máximo goleador de la historia. ¡Las irás pillando!"
         };
@@ -766,6 +792,62 @@
       el.style.display='flex';
       setTimeout(function(){var e=document.getElementById('preboot-onboard');if(e)e.remove();},12000);
 
+      /* THE SAME FITTING AS OnboardingScreen's fitSample and settleSample
+         (3 Dec 2026, round 2), so the first frame and an answered handover do
+         not jump: the room under the step is the buttons' height + 8; the
+         tight rhythm only when the step overflows (decided with it off, never
+         taken off because the tight screen fits); after an answer, a scroll
+         only if the verdict ends under the buttons, from the top every time,
+         to a clean edge 6 below the step's top (the mark's top, a title line,
+         a question line or a tile), the smallest that clears it, never past
+         the right tile. Measured, not computed: large text is CSS zoom. */
+      var step=el.querySelector('[data-biq-step]'),row=el.querySelector('[data-biq-act-row]');
+      var R=function(n){return n.getBoundingClientRect();};
+      var lineTops=function(n){
+        var out=[];if(!n)return out;
+        var r=document.createRange();r.selectNodeContents(n);var q=r.getClientRects();
+        for(var i=0;i<q.length;i++){var seen=false;for(var j=0;j<out.length;j++)if(Math.abs(out[j]-q[i].top)<3)seen=true;if(!seen)out.push(q[i].top);}
+        return out;
+      };
+      var settle=function(){
+        var fb=document.getElementById('preboot-fb'),right=el.querySelector('.pb-ok');
+        if(!fb||!right||!fb.textContent.replace(/\s/g,''))return;
+        step.scrollTop=0;
+        var need=R(fb).bottom-(R(row).top-4);if(need<=0)return;
+        var st=R(step).top,tiles=el.querySelectorAll('[data-biq-opt]'),i;
+        /* A block's first line, the mark and a tile go 6 below the edge; a
+           second line of a block goes to the edge itself (no sliver above). */
+        var lines=function(n){var t=lineTops(n);for(var j=0;j<t.length;j++)if(!j)t[j]-=6;return t;};
+        var c=[R(el.querySelector('.pb-mark')).top-6].concat(lines(el.querySelector('[data-biq-t="title"]')),lines(el.querySelector('[data-biq-t="q"]')));
+        for(i=0;i<tiles.length;i++)c.push(R(tiles[i]).top-6);
+        var offs=[];for(i=0;i<c.length;i++){if(c[i]-st>0)offs.push(c[i]-st);}
+        offs.sort(function(a,b){return a-b;});
+        var max=R(right).top-st,pick=null;
+        for(i=0;i<offs.length;i++)if(offs[i]>=need&&offs[i]<=max){pick=offs[i];break;}
+        if(pick===null){pick=0;for(i=0;i<offs.length;i++)if(offs[i]<=max)pick=offs[i];}
+        if(!(pick>0.5))return;
+        var probe=tiles[0],y0=R(probe).top,k=1,grown=false;
+        for(var n=0;n<5;n++){
+          var moved=y0-R(probe).top,left=pick-moved;if(Math.abs(left)<0.5)break;
+          var before=step.scrollTop;step.scrollTop=before+left/k;var after=step.scrollTop;
+          /* Out of room (small phones): add the shortfall as blank room under
+             the buttons, once, rather than stop half way through a line. */
+          if(after===before){if(grown)break;grown=true;step.style.paddingBottom=(parseFloat(getComputedStyle(step).paddingBottom)+Math.ceil(left/k)+2)+'px';continue;}
+          var got=(y0-R(probe).top)-moved;if(got)k=got/(after-before);
+        }
+      };
+      var fit=function(recheck){
+        try{
+          step.style.paddingBottom=(Math.ceil(row.offsetHeight)+8)+'px';
+          if(recheck)step.className=step.className.replace(/\s*pb-tight/g,'');
+          if(!/\bpb-tight\b/.test(step.className)&&step.scrollHeight>step.clientHeight+1)step.className+=' pb-tight';
+          settle();
+        }catch(e3){}
+      };
+      fit(false);
+      window.addEventListener('resize',function(){fit(true);});
+      try{if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){fit(false);});}catch(e4){}
+
       /* ── THE SHELL MUST ANSWER THE TAP IT INVITED ──────────────────────
          This overlay paints a complete, convincing onboarding question and
          then sits there until the lazy GameRoot chunk downloads AND executes
@@ -776,9 +858,9 @@
          nothing at all. No press state, no answer, no error. The faster the
          shell made the app look, the longer it lied.
 
-         So capture the tap and replay it. Paint the answer here (identical
-         classes' worth of inline style, mirroring app.css .onboard-sample-opt
-         .correct/.wrong) so the tap is acknowledged INSTANTLY, and stash it
+         So capture the tap and replay it. Paint the answer here (the pb-ok,
+         pb-no and pb-dim rules above mirror app.css .onboard-sample-opt
+         .correct/.wrong/.is-dim) so the tap is acknowledged INSTANTLY, and stash it
          on window for OnboardingScreen to adopt on mount. The React screen
          then renders already-answered and the swap stays invisible.
 
@@ -809,16 +891,27 @@
         if(window.__biqPreboot&&window.__biqPreboot.opt!==undefined)return;  /* first answer wins, as in the real screen */
         window.__biqPreboot={opt:idx};
         var opts=el.querySelectorAll('[data-biq-opt]');
+        /* The reveal, as OnboardingScreen draws it (3 Dec 2026): the right tile
+           filled green with a tick in its well, a wrong tap ringed red with a
+           cross, the other two in the quiet grey. The tick and the cross are
+           lucide's Check (18) and X (16) paths, as on the Quiz's tiles.
+           aria-disabled, not disabled, as on the real screen. */
+        var SVG='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" ';
         for(var i=0;i<opts.length;i++){
-          opts[i].disabled=true;
-          if(i===ANSWER){opts[i].style.background='rgba(88,204,2,0.16)';opts[i].style.borderColor='#58CC02';opts[i].style.color='#DFF5C8';opts[i].innerHTML+=' <span aria-hidden="true">✓</span>';}
-          else if(i===idx){opts[i].style.background='rgba(239,68,68,0.14)';opts[i].style.borderColor='#ef4444';opts[i].style.color='#fca5a5';opts[i].innerHTML+=' <span aria-hidden="true">✗</span>';}
+          var o=opts[i],k=o.querySelector('[data-biq-key]');
+          o.setAttribute('aria-disabled','true');
+          if(i===ANSWER){o.className+=' pb-ok';k.innerHTML=SVG+'width="18" height="18"><path d="M20 6 9 17l-5-5"/></svg>';}
+          else if(i===idx){o.className+=' pb-no';k.innerHTML=SVG+'width="16" height="16"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';}
+          else o.className+=' pb-dim';
         }
         var fb=document.getElementById('preboot-fb');
         if(fb)fb.textContent=ES?(idx===ANSWER?ES.right:ES.wrong):(idx===ANSWER?CORRECT:WRONG);
+        var skip=el.querySelector('[data-biq-act="skip"]');
+        if(skip)skip.textContent=ES?ES.later:"Look around first";
         var start=document.getElementById('preboot-start');
         /* The green button arrives with the verdict (11 Nov 2026), as in OnboardingScreen. */
-        if(start){start.textContent=ES?ES.play:"Let's play";start.style.display='';}
+        if(start){start.textContent=ES?ES.play:"Let’s play";start.style.display='block';}
+        fit(false);
       });
     }catch(e){}})();</script>
     <div id="root">
