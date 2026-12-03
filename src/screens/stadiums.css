@@ -1,0 +1,15 @@
+/* ── STADIUMS: THE BOARD'S ROWS (StadiumGame.jsx, round 7, 3 Dec 2026). Were inline styles.
+   Every row is one height. Its text box is two lines of the small size (11 at 1.2), so a
+   name that steps down to two lines fits inside the row instead of making it taller; that
+   box is set in the row's own font size (lh), so it grows with the phone's Larger Text and
+   the rows stay equal there too. At normal size it is under the 28 badge: rows are 50,
+   as a one-line row always was. */
+.sg-row{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:11px;
+  font-size:11px;line-height:1.2;min-height:50px;min-height:max(50px, calc(2lh + 22px));
+  transition:background .25s, border-color .25s;}
+.sg-badge{width:28px;height:28px;flex-shrink:0;border-radius:8px;display:flex;align-items:center;justify-content:center;
+  font-size:10.5px;font-weight:800;letter-spacing:0.02em;}
+.sg-club{flex:0 0 32%;min-width:0;font-size:13.5px;line-height:1.25;font-weight:700;color:var(--t2);}
+.sg-ground{flex:1;min-width:0;font-size:14px;line-height:1.25;font-weight:800;color:var(--t2);letter-spacing:1px;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.sg-ground.is-solved{color:var(--text);letter-spacing:0;text-overflow:clip;white-space:normal;}
