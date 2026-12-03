@@ -400,9 +400,9 @@ function LeagueMissing({ onBack, onRetry, retrying = false }) {
 // resize (fitPitchPage, below): the card's stripes, whether the small line's
 // two facts share a line, the headline's short form, the header line's.
 
-// A rival's name in the headline: each word may shorten on its own ("…") so a
-// very long name never pushes the sentence off the card. The words stay whole
-// in the page, so a screen reader says the name in full.
+// A rival's name in the headline, a span per word. Since 3 Dec 2026 (round 7) no
+// word is shortened: the name wraps with the sentence, and a headline past two
+// lines takes a smaller step (fitPitchPage, league.css .lg-hd[data-step]).
 const headParts = (parts) => parts.map((p, i) => (typeof p === "string" ? p : (
   <span key={i}>{p.name.split(" ").map((w, j) => <React.Fragment key={j}>{j > 0 ? " " : null}<span className="lg-nw">{w}</span></React.Fragment>)}</span>
 )));
@@ -441,9 +441,21 @@ function fitPitchPage(root) {
       delete head.dataset.short;
       if (lines(head.querySelector(".lg-hd-l")) > 2) head.dataset.short = "";
     }
+    // Still past two lines (a long name, large text): the 20 step, never "…" (3 Dec 2026, round 7).
+    if (head) {
+      delete head.dataset.step;
+      const shown = head.dataset.short != null ? head.querySelector(".lg-hd-s") : head.querySelector(".lg-hd-l");
+      if (shown && lines(shown) > 2) head.dataset.step = "";
+    }
   }
   fitScoring(root);
   fitTable(root);
+  // The league's name in the header: one line at 20, or the 16 step and as many lines as it needs.
+  const nm = root.querySelector(".gh.is-wrap .gh-name");
+  if (nm) {
+    delete nm.dataset.step;
+    if (lines(nm) > 1) nm.dataset.step = "";
+  }
   // The line under the name: the long form only if it fits on one line.
   const hl = root.querySelector(".lg-hl");
   if (hl && hl.querySelector(".lg-hl-s")) {

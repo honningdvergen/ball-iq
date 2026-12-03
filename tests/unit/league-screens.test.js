@@ -333,11 +333,15 @@ describe('the league table', () => {
     expect(solids(html) + gos(html)).toBeLessThanOrEqual(1);
   });
 
-  it('only the league page asks for the three-line name; every other header keeps one line', () => {
+  // INTENDED CHANGE, 3 Dec 2026 (round 7: a long league name is never cut). The rule pinned below lost its
+  // three-line clamp (display:-webkit-box, -webkit-box-orient, -webkit-line-clamp:3, line-clamp:3): the clamp
+  // was the bug, it cut the name to "Five-a-…" at large text. A long name now takes a 16 step instead.
+  it('only the league page asks for the wrapping name; every other header keeps one line', () => {
     const SRC = read('../../src/screens/LeagueScreen.jsx');
     expect(SRC.match(/<GameHeader\s+wrapName/g)).toHaveLength(3); // the page, loading, cannot load
     for (const f of ['Ballpark', 'Draft', 'MysteryPlayer', 'QuizEngine', 'TransferTrail', 'Top10']) expect(read(`../../src/screens/${f}.jsx`), f).not.toContain('wrapName');
-    expect(read('../../src/app.css')).toContain('.gh.is-wrap .gh-name{white-space:normal;text-overflow:clip;overflow-wrap:anywhere;text-wrap:balance;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;}');
+    expect(read('../../src/app.css')).toContain('.gh.is-wrap .gh-name{white-space:normal;text-overflow:clip;overflow-wrap:anywhere;text-wrap:balance;}');
+    expect(read('../../src/screens/league.css')).toContain('.lg-pg .gh.is-wrap .gh-name[data-step]{font-size:16px;line-height:20px;}');
   });
 });
 
