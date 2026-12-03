@@ -4395,3 +4395,9 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
    file gives every element a 0.01ms transition of every property, so the size FitName sets to
    measure is still the old one when it reads the width, and it chose wrong. */
 .fit-name{display:block;min-width:0;overflow:hidden;transition-property:none;}
+/* The play-again board (OnlineMultiplayer.jsx), drawn as the friend row above it. Every row is
+   one height: its text box is two lines of 11 at 1.2 (lh, so it grows with Larger Text), which
+   holds a name that FitName stepped down to two lines. At normal size the row is 50. */
+.mp-again-row{display:flex;align-items:center;gap:10px;box-sizing:border-box;padding:10px 12px;border-radius:11px;
+  font-size:11px;line-height:1.2;min-height:50px;min-height:max(50px, calc(2lh + 22px));}
+.mp-again-name{flex:1;font-size:14.5px;line-height:1.25;font-weight:700;color:var(--text);}
