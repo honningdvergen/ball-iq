@@ -186,8 +186,6 @@ function TurnsBoard({ list, data, players, start, onExit, onAnother, onSwap }) {
   // The ten rows are one height whatever the names (lib/fitNames.js, 3 Dec 2026, round 7).
   const tenRef = useRef(null);
   useWidthFit(tenRef, (el) => fitTenRows(el, list.slots), [list, ended]);
-  // A player's name in a chip is never cut: two chips go narrow, then the name steps down (lib/fitNames.js).
-  useWidthFit(chipsRef, (el) => fitChipNames(el, { narrow: players.length <= 2 }), [players, ended]);
 
   // ── The name search: the daily's own ──────────────────────────────────────
   const { pool, ensure: ensurePool } = usePlayerPool({ extras: true });
@@ -431,6 +429,10 @@ function TurnsBoard({ list, data, players, start, onExit, onAnother, onSwap }) {
   // ── The end ───────────────────────────────────────────────────────────────
   const shown = land ? land.before : game; // the chips change when the name lands
   const counts = rowsBy(shown);
+  // A player's name in a chip is never cut: it steps down, then two chips go narrow (lib/fitNames.js).
+  // Fitted again when a count changes: the count shares the name's line, and "10" is wider than "9".
+  const countKey = players.map((p) => counts[p.id] || 0).join(",");
+  useWidthFit(chipsRef, (el) => fitChipNames(el, { narrow: players.length <= 2 }), [players, ended, countKey]);
   const res = useMemo(() => (ended ? turnsResult(game, players) : null), [ended, game, players]);
 
   const chips = (
