@@ -231,13 +231,9 @@
    the keyboard's; the engine says when the last thing pressed was not a key. */
 .modal-box.qq-quiet .modal-btn:focus-visible{outline:none;}
 
-/* The hard-question moment, as before, with lucide's trophy for the emoji. */
-/* The badge for a hard question. It stood on the steps, where the title is now: its middle is in the
-   gap under the header instead, over the steps (30 Nov 2026). At its biggest it is 37.4 tall, 68.3 to
-   105.7, clear of the header's words (they end at 67.4) and of Survival's card line. It stays on that
-   middle: app.css's own animation, the wide window's, also rises, which took it back over the words. */
-@keyframes qqHardBadge{0%{opacity:0;transform:translate(-50%,-50%) scale(0.8);}15%{opacity:1;transform:translate(-50%,-50%) scale(1.1);}30%{transform:translate(-50%,-50%) scale(1);}80%{opacity:1;}100%{opacity:0;transform:translate(-50%,-50%) scale(0.9);}}
-.qq .qq-hard{position:fixed;top:calc(env(safe-area-inset-top, 0px) + 87px);left:50%;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:6px;white-space:nowrap;background:linear-gradient(135deg,#FBBF24 0%,#F59E0B 100%);color:#1a1a1a;padding:10px 22px;border-radius:100px;font:900 13px/1 var(--font);letter-spacing:0.2px;box-shadow:0 8px 32px rgba(251,191,36,0.5),0 2px 8px rgba(0,0,0,0.3);z-index:501;pointer-events:none;animation:qqHardBadge 1.5s cubic-bezier(0.22,1,0.36,1) forwards;}
+/* A hard question got: one amber line under "Correct!" in the verdict panel, flat, for the whole
+   reveal (3 Dec 2026). It replaced the floating "HARD · NAILED IT" badge over the steps. */
+.qq .qq-v-hard{display:block;margin-top:2px;font:600 13.5px/18px var(--font);color:#FFD34D;}
 
 /* The smallest phones (under 360): the card's sides a little narrower. Type keeps its sizes. */
 @media (max-width: 359px){

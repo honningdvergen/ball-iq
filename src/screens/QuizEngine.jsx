@@ -7,7 +7,7 @@ import { useModalA11y } from "../useModalA11y.js";
 import { questionSeconds } from "../lib/quiz.js";
 import { Results } from "../screens/ResultsScreen.jsx";
 import * as Sentry from "@sentry/react";
-import { Lightbulb, Flame, Flag, ArrowRight, Check, X, Trophy, Timer, Heart, CircleHelp } from "lucide-react";
+import { Lightbulb, Flame, Flag, ArrowRight, Check, X, Timer, Heart, CircleHelp } from "lucide-react";
 import ReportButton from "../components/ReportButton.jsx";
 import { QUIZ_LEAGUE_FLAGS, QUIZ_TOPIC_ICONS, LEGENDS_ICON, topicAnswersQuestion } from "../lib/quizTopicMarks.js";
 import { questionCardStyle } from "../lib/questionAccent.js";
@@ -30,74 +30,6 @@ import { CLUB_SHORT_NAMES, clubCardStyle } from "../lib/clubCard.js";
 
 // A category's chip label: App.jsx's catLabel (the cat.* keys, else CAT_LABELS).
 export { catLabel };
-
-// ─── HARD RIGHT BURST ────────────────────────────────────────────────────────
-// Lightweight, quick particle burst used when a user gets a HARD question right.
-// Different from full Confetti — faster, more focused, emanates from center-bottom.
-export function HardRightBurst({ onComplete }) {
-  const canvasRef = useRef(null);
-  useEffect(() => {
-    // Honor prefers-reduced-motion: skip the burst but keep the flow moving.
-    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) { onComplete?.(); return; }
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    const ctx = canvas.getContext("2d");
-    canvas.width = window.visualViewport?.width ?? window.innerWidth;
-    canvas.height = window.visualViewport?.height ?? window.innerHeight;
-    // Origin: center of screen, slightly above middle (where the answer would be)
-    const ox = canvas.width / 2;
-    const oy = canvas.height * 0.55;
-    // 40 particles burst outward and upward
-    const pieces = Array.from({length: 40}, (_, i) => {
-      const angle = (i / 40) * Math.PI * 2 + (Math.random() - 0.5) * 0.3;
-      const speed = 6 + Math.random() * 6;
-      return {
-        x: ox,
-        y: oy,
-        vx: Math.cos(angle) * speed,
-        vy: Math.sin(angle) * speed - 3,  // bias upward
-        w: Math.random() * 8 + 4,
-        h: Math.random() * 4 + 2,
-        r: Math.random() * Math.PI * 2,
-        dr: (Math.random() - 0.5) * 0.3,
-        life: 1,
-        color: ["#58CC02", "#FFC800", "#FBBF24", "#16a34a"][Math.floor(Math.random() * 4)],
-      };
-    });
-    let alive = true;
-    let frame = 0;
-    const draw = () => {
-      if (!alive) return;
-      frame++;
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      let anyAlive = false;
-      pieces.forEach(p => {
-        p.x += p.vx;
-        p.y += p.vy;
-        p.vy += 0.25;  // gravity
-        p.vx *= 0.99;  // air resistance
-        p.r += p.dr;
-        p.life -= 0.015;
-        if (p.life > 0) {
-          anyAlive = true;
-          ctx.save();
-          ctx.translate(p.x, p.y);
-          ctx.rotate(p.r);
-          ctx.fillStyle = p.color;
-          ctx.globalAlpha = Math.max(0, p.life);
-          ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h);
-          ctx.restore();
-        }
-      });
-      if (anyAlive && frame < 90) requestAnimationFrame(draw);
-      else { alive = false; if (onComplete) onComplete(); }
-    };
-    requestAnimationFrame(draw);
-    return () => { alive = false; };
-  }, [onComplete]);
-  return <canvas ref={canvasRef} aria-hidden="true" style={{position:"fixed",top:0,right:0,bottom:0,left:0,inset:0,pointerEvents:"none",zIndex:500}} />;
-}
-
 
 // ─── TYPED INPUT WITH AUTOCOMPLETE ───────────────────────────────────────────
 export function TypedInput({ question, diff, hintsEnabled, onAnswer }) {
@@ -455,11 +387,6 @@ export function QuizEngine({ questions, mode, diff, timerEnabled, timerSecondsOv
     try { Sentry.setTag('question_id', qid || undefined); } catch {}
     return () => { try { Sentry.setTag('question_id', undefined); } catch {} };
   }, [idx, questions]);
-  const [hardRightBurst, setHardRightBurst] = useState(false);
-  const hardRightBurstTimerRef = useRef(null);
-  useEffect(() => () => {
-    if (hardRightBurstTimerRef.current) clearTimeout(hardRightBurstTimerRef.current);
-  }, []);
 
 
   // Android hardware back mid-quiz — AppInner turns Capacitor's backButton
@@ -812,9 +739,6 @@ const CTA_INSET = (() => {
     // Bigger celebration for HARD questions right
     if (correct && q.diff === "hard") {
       haptic("hardCorrect");
-      setHardRightBurst(true);
-      if (hardRightBurstTimerRef.current) clearTimeout(hardRightBurstTimerRef.current);
-      hardRightBurstTimerRef.current = setTimeout(() => setHardRightBurst(false), TIMINGS.ANSWER_REVEAL);
     } else {
       haptic(correct ? "correct" : "wrong");
     }
@@ -1022,31 +946,6 @@ const CTA_INSET = (() => {
     <>
     {wideBanner}
     <div className={`quiz-wrap qd-wrap${q?.cat ? ` cat-${q.cat}` : ""}`}>
-      {hardRightBurst && <HardRightBurst />}
-      {hardRightBurst && (
-        <div style={{
-          position:"fixed",
-          // On the header, not at 28% of the height: there it landed on the
-          // question's own words on a tall phone.
-          top:"calc(env(safe-area-inset-top, 0px) + 46px)",
-          left:"50%",
-          transform:"translate(-50%, -50%)",
-          background:"linear-gradient(135deg, #FBBF24 0%, #F59E0B 100%)",
-          color:"#1a1a1a",
-          padding:"10px 22px",
-          borderRadius:100,
-          fontSize:13,
-          fontWeight:900,
-          letterSpacing:0.2,
-          boxShadow:"0 8px 32px rgba(251, 191, 36, 0.5), 0 2px 8px rgba(0,0,0,0.3)",
-          zIndex:501,
-          pointerEvents:"none",
-          fontFamily:"'Inter',sans-serif",
-          animation:"hardRightBadge 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards",
-        }}>
-          {t("quiz.hardNailed")}
-        </div>
-      )}
       {/* ── desktop-web-refresh (Quiz #02): >=1024 chrome. Render-always,
           CSS-revealed (base display:none). The mobile chrome below (.q-top,
           .streak-bar, .timer-row, .q-tag) is hidden at desktop instead; the
@@ -1249,9 +1148,6 @@ const CTA_INSET = (() => {
           setTypedResult(correct ? "correct" : "wrong");
           if (correct && q.diff === "hard") {
             haptic("hardCorrect");
-            setHardRightBurst(true);
-            if (hardRightBurstTimerRef.current) clearTimeout(hardRightBurstTimerRef.current);
-            hardRightBurstTimerRef.current = setTimeout(() => setHardRightBurst(false), TIMINGS.ANSWER_REVEAL);
           }
           registerAnswer(correct, userText, -1);
         }} />
@@ -1481,9 +1377,6 @@ const CTA_INSET = (() => {
 
   return (
     <div ref={wrapRef} className={`quiz-wrap qq${verdict ? ` is-rev is-${verdict}` : ""}`}>
-      {hardRightBurst && <HardRightBurst />}
-      {/* The trophy is lucide's, not the 🏆 emoji the wide window still prints. */}
-      {hardRightBurst && <div className="qq-hard"><Trophy size={14} strokeWidth={2.6} aria-hidden="true" />{t("quiz.hardNailedTxt")}</div>}
 
       {/* The header, then the steps in a row of their own. A round with a clock
           keeps the ring's place all the way through, so nothing beside it moves. */}
@@ -1579,9 +1472,6 @@ const CTA_INSET = (() => {
           setTypedResult(correct ? "correct" : "wrong");
           if (correct && q.diff === "hard") {
             haptic("hardCorrect");
-            setHardRightBurst(true);
-            if (hardRightBurstTimerRef.current) clearTimeout(hardRightBurstTimerRef.current);
-            hardRightBurstTimerRef.current = setTimeout(() => setHardRightBurst(false), TIMINGS.ANSWER_REVEAL);
           }
           registerAnswer(correct, userText, -1);
         }} />
@@ -1601,6 +1491,10 @@ const CTA_INSET = (() => {
             <span className="qq-v-i"><VerdictIcon size={18} strokeWidth={timedOut ? 2.6 : 3} aria-hidden="true" /></span>
             <span className="qq-v-w">
               <b className="qq-v-t">{t(gotIt ? "quiz.rightWord" : timedOut ? "quiz.timesUp" : "quiz.wrongWord")}</b>
+              {/* A hard one got: said here, in the verdict, for the whole reveal. It replaced a floating
+                  "HARD · NAILED IT" badge over the steps and a confetti burst (3 Dec 2026, Alex: "Yes,
+                  build both"). Part of the status, so a screen reader hears it with the verdict. */}
+              {gotIt && q?.diff === "hard" && <span className="qq-v-hard">{t("quiz.hardNailedLine")}</span>}
               {isTyped && !gotIt && q?.typed_a && <span className="qq-v-a">{rich(t("quiz.theAnswer"), { answer: <strong>{q.typed_a}</strong> })}</span>}
             </span>
           </div>

@@ -1247,4 +1247,5 @@ export const STEP7_EN = {
   'quiz.theAnswer': 'The answer: {answer}',
   'quiz.trueWord': 'True',
   'quiz.falseWord': 'False',
+  'quiz.hardNailedLine': 'Nailed a hard one',
 };

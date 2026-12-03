@@ -74,15 +74,15 @@ describe('the quiz under the shared header', () => {
     expect(app).toContain('animation:streakBeatPop 1.6s cubic-bezier(.2,.9,.3,1) both;');
     expect(read('screens/QuizEngine.jsx').match(/className="streak-beat" role="status"/g)).toHaveLength(2);
   });
-  it('the hard badge stands under the header, not on its words, and its own animation moves neither up nor down', () => {
-    const css = read('screens/quizQuestion.css'), app = read('app.css');
-    expect(css).toMatch(/\.qq \.qq-hard\{position:fixed;top:calc\(env\(safe-area-inset-top, 0px\) \+ 87px\);/);
-    expect(css).toContain('animation:qqHardBadge 1.5s cubic-bezier(0.22,1,0.36,1) forwards;');
-    // The same animation as app.css's (the wide window's), with its rise gone: it stays on its middle.
-    const line = (src, name) => src.split('\n').find((l) => l.startsWith(`@keyframes ${name}{`)).slice(`@keyframes ${name}`.length);
-    expect(line(app, 'hardRightBadge')).toMatch(/translate\(-50%,-30%\)[\s\S]*translate\(-50%,-70%\)/);
-    expect(line(css, 'qqHardBadge')).toBe(line(app, 'hardRightBadge').replace('translate(-50%,-30%)', 'translate(-50%,-50%)').replace('translate(-50%,-70%)', 'translate(-50%,-50%)'));
-    expect(read('screens/QuizEngine.jsx')).toContain('animation:"hardRightBadge 1.5s');
+  // The floating badge and its confetti went on 3 Dec 2026 (Alex: "Yes, build both"): a hard one got
+  // is now one amber line under "Correct!" in the verdict panel, for the whole reveal.
+  it('a hard question got says so in the verdict panel; no floating badge, no confetti', () => {
+    const css = read('screens/quizQuestion.css'), app = read('app.css'), qe = read('screens/QuizEngine.jsx');
+    expect(qe).toContain('{gotIt && q?.diff === "hard" && <span className="qq-v-hard">{t("quiz.hardNailedLine")}</span>}');
+    expect(css).toMatch(/\.qq \.qq-v-hard\{display:block;margin-top:2px;font:600 13\.5px\/18px var\(--font\);color:#FFD34D;\}/);
+    expect(qe).not.toMatch(/HardRightBurst|hardRightBurst|qq-hard|quiz\.hardNailed"/);
+    expect(css).not.toMatch(/qq-hard\{|qqHardBadge/);
+    expect(app).not.toMatch(/@keyframes hardRightBadge/);
   });
   it('the room over the question goes with the line it belonged to, and pass and play keeps both', () => {
     const css = read('screens/quizQuestion.css');

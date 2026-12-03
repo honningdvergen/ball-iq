@@ -260,7 +260,6 @@ export default {
   'quiz.loadFail': 'No se pudieron cargar las preguntas',
   'quiz.tryAgain': 'Vuelve a intentarlo en un momento.',
   'quiz.backHome': 'Volver al inicio',
-  'quiz.hardNailed': '🏆 DIFÍCIL · ¡CLAVADA!',
   // La pregunta y la respuesta en el móvil (26 Nov 2026): las mismas palabras de
   // arriba sin flechas ni marcas (allí son iconos). Nuevas: quiz.nOf y quiz.stepsAria.
   // Not yet read by a native reviewer.
@@ -270,7 +269,6 @@ export default {
   'quiz.resultsGo': 'Resultados',
   'quiz.rightWord': '¡Correcto!',
   'quiz.wrongWord': 'Incorrecto',
-  'quiz.hardNailedTxt': 'DIFÍCIL · ¡CLAVADA!',
   'cat.WorldCup': 'Selecciones',
   'cat.Euros': 'Eurocopa',
   'cat.Managers': 'Entrenadores',
@@ -2454,4 +2452,6 @@ export default {
   // Verdadero o falso en las fichas del móvil (3 Dec 2026). Not yet read by a native reviewer.
   'quiz.trueWord': 'Verdadero',
   'quiz.falseWord': 'Falso',
+  // La línea del veredicto para una difícil acertada (3 Dec 2026). Not yet read by a native reviewer.
+  'quiz.hardNailedLine': '¡Clavaste una difícil!',
 };

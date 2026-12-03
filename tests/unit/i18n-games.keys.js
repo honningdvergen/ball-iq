@@ -111,7 +111,6 @@ export const STEP3_EN = {
   'quiz.loadFail': "Couldn't load questions",
   'quiz.tryAgain': "Please try again in a moment.",
   'quiz.backHome': "Back to Home",
-  'quiz.hardNailed': "🏆 HARD · NAILED IT",
   // The question and the reveal on a phone (26 Nov 2026): new words, no literals on main before.
   'quiz.nOf': "{n} of {total}",
   'quiz.stepsAria': "Question {n} of {total}, {right} right so far",
@@ -119,7 +118,6 @@ export const STEP3_EN = {
   'quiz.resultsGo': "Results",
   'quiz.rightWord': "Correct!",
   'quiz.wrongWord': "Incorrect",
-  'quiz.hardNailedTxt': "HARD · NAILED IT",
   'cat.WorldCup': "International",
   'cat.Euros': "Euros",
   'cat.Managers': "Managers",

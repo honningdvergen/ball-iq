@@ -641,7 +641,6 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
 .dhero-compact:hover{background:var(--s2);border-color:rgba(88,204,2,0.4);}
 .dhero-compact:active{transform:scale(0.99);}
 
-@keyframes hardRightBadge{0%{opacity:0;transform:translate(-50%,-30%) scale(0.8);}15%{opacity:1;transform:translate(-50%,-50%) scale(1.1);}30%{transform:translate(-50%,-50%) scale(1);}80%{opacity:1;}100%{opacity:0;transform:translate(-50%,-70%) scale(0.9);}}
 /* ── Play button: neutral elevated (accent reserved for Daily action) ── */
 .cta-play{background:var(--s1);border:1px solid var(--border);}
 @media (hover: hover) { .cta-play:hover{background:var(--s2);border-color:var(--border2);} }
