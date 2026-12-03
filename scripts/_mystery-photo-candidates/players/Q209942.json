@@ -1721,5 +1721,39 @@
   },
   "added": 0,
   "at": "2026-12-02T22:34:46.028Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "a scene, by its name": 1,
+   "under 400 px, or very wide": 2,
+   "a scene, by its text": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T10:25:33.709Z"
  }
 }
