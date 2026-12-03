@@ -507,12 +507,30 @@ if (PHASE === 'faces') {
   if (open.length) process.exitCode = 8;
 }
 
+// ── The owner's bar (3 Dec 2026) ────────────────────────────────────────────
+// "We can not have blurry photos, especially for current players", and a
+// current player's photo should be recent (Giroud's 2012 frame was "not good
+// enough and it is old"). A frame is good only if it is clean on the cloud's
+// measures and sharp enough; for a player playing now, also dated RECENT_FROM or later.
+const RECENT_FROM = 2022, SHARP_GOOD = 300, SHARP_GOOD_NOW = 600;
+const isNow = (man) => man.era === ERAS[0];
+function shortOf(c, man) {
+  if (!c.cloud?.clean) return c.cloud?.ok ? `flagged: ${c.cloud.flags.join(', ')}` : 'does not pass';
+  const why = [];
+  if (!(c.cloud.measures.sharp >= (isNow(man) ? SHARP_GOOD_NOW : SHARP_GOOD))) why.push(`soft (sharpness ${c.cloud.measures.sharp})`);
+  const y = yearOf(c.date);
+  if (isNow(man) && !(y >= RECENT_FROM)) why.push(y ? `old (${y})` : 'undated');
+  return why.join(', ');
+}
+const isGood = (c, man) => !shortOf(c, man);
+const hasGood = (man) => man.candidates.some((c) => isGood(c, man)) || (man.secondLook?.list || []).some((c) => isGood(c, man));
+
 // ── phase: wider ────────────────────────────────────────────────────────────
 const WIDER_VERSION = 1;
 let widerSearched = false;
 const FOOTBALL = /football|soccer|f[uú]tbol|futebol|calcio|fu(ß|ss)ball|voetbal|fotball|fotboll|piłka|futbol|\bF\.?C\.?\b|\bC\.?F\.?\b|\bU\.?E\.?F\.?A\b|\bFIFA\b|world cup|copa|liga|league|serie a|bundesliga|eredivisie|ligue|premier|national team|seleção|selección|match|stadium|stadion|estadio/i;
 /** Players whose own category gave no clean cloud frame (or nothing at all). */
-const needsWider = (id) => { if (!isDone(id)) return false; const d = read(manifestPath(id)); return !d.wider && (!d.candidates.length || (d.faces && !d.faces.clean)); };
+const needsWider = (id) => { if (!isDone(id)) return false; const d = read(manifestPath(id)); return !d.wider && d.faces && !hasGood(d); };
 async function widerOf(id) {
   const man = read(manifestPath(id)); const player = byId.get(id);
   const names = wholeNames(player, man.category);
@@ -705,7 +723,7 @@ if (PHASE === 'photographers') {
 const SECOND_VERSION = 1;
 const SECOND_SHARP = 300, SECOND_SHARP_NOW = 600; // pass 3's own floor is SHARP_MIN (150)
 const WHOLE = 'his whole name is not in its name or description';
-const needsSecond = (id) => { if (!isDone(id)) return false; const d = read(manifestPath(id)); return !d.secondLook && d.faces && !d.faces.pass && (d.removed?.[WHOLE] || 0) > 0; };
+const needsSecond = (id) => { if (!isDone(id)) return false; const d = read(manifestPath(id)); return !d.secondLook && d.faces && !hasGood(d) && (d.removed?.[WHOLE] || 0) > 0; };
 async function secondOf(id) {
   const man = read(manifestPath(id)); const player = byId.get(id); const category = man.category;
   const names = wholeNames(player, category);
@@ -847,7 +865,7 @@ h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:18px;margin:0 0 2p
 <h1>Second look: pictures in his own category, not named in the file</h1>
 <p>${rows.length} players with at least one picture kept, ${none.length} with none. Each picture is filed in the player's own Commons category or its year folders (where its date must agree with the year) and passes every rule except one: the file's name or description does not spell out his whole name. Kept only with exactly one face, no flags, and sharpness at least ${SECOND_SHARP} (${SECOND_SHARP_NOW} for players playing now). Round crop as pass 3 cuts it; measured with MediaPipe, not Apple Vision. None of these is a candidate yet: nothing here is approved, and the Mac's import does not read this list.</p>
 ${rows.map(({ man, shown }) => `<div class="p"><h2>${esc(man.name)}${man.era === ERAS[0] ? '<span class="tag">playing now</span>' : ''}</h2><small>${esc(man.era)} · rank ${man.rank} · ${man.secondLook.kept} kept of ${man.secondLook.measured} measured</small>
-<div class="g">${shown.map(({ c, src }) => `<figure><a href="${esc(c.page)}" target="_blank" rel="noopener"><img alt="${esc(man.name)}" src="${src}"></a><figcaption>sharp ${c.cloud.measures.sharp} · turn ${c.cloud.measures.yaw}° · tilt ${c.cloud.measures.pitch}°<br>${esc(c.file)}</figcaption></figure>`).join('')}</div></div>`).join('\n')}
+<div class="g">${shown.map(({ c, src }) => `<figure><a href="${esc(c.page)}" target="_blank" rel="noopener"><img alt="${esc(man.name)}" src="${src}"></a><figcaption>${yearOf(c.date) || 'undated'} · sharp ${c.cloud.measures.sharp} · turn ${c.cloud.measures.yaw}° · tilt ${c.cloud.measures.pitch}°${shortOf(c, man) ? `<br><b style="color:var(--brick)">${esc(shortOf(c, man))}</b>` : ''}<br>${esc(c.file)}</figcaption></figure>`).join('')}</div></div>`).join('\n')}
 <h1 style="font-size:22px;margin-top:24px">Nothing kept (${none.length})</h1><p>${none.map((m) => esc(m.name)).join(' · ')}</p></body></html>`;
   writeFileSync(`${WORK}/second-look.html`, html);
   console.log(`${WORK}/second-look.html: ${rows.length} players with a picture, ${none.length} without`);
@@ -857,29 +875,43 @@ ${rows.map(({ man, shown }) => `<div class="p"><h2>${esc(man.name)}${man.era ===
 if (PHASE === 'sheet') {
   const { default: sharp } = await import('sharp');
   const esc = (x) => String(x ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const cards = []; const none = [];
+  const crop = async (id, c, px) => {
+    const path = `${WORK}/thumbs/${id}/${thumbName(c.file)}`; if (!existsSync(path)) return null;
+    const md = await sharp(path).metadata(); const k = c.cloud.crop; const side = Math.round(k.s * md.width);
+    const left = Math.round(k.x * md.width), top = Math.round(k.y * md.height);
+    const buf = await sharp(path).rotate().extract({ left, top, width: Math.min(side, md.width - left), height: Math.min(side, md.height - top) }).resize(px, px).jpeg({ quality: 82 }).toBuffer();
+    return `data:image/jpeg;base64,${buf.toString('base64')}`;
+  };
+  const good = [], short = [], none = [];
   for (const id of targets.filter(facesDone)) {
     const man = read(manifestPath(id));
-    const best = man.candidates.filter((c) => c.cloud?.ok).sort((a, b) => a.cloud.rank - b.cloud.rank)[0];
-    const path = best && `${WORK}/thumbs/${id}/${thumbName(best.file)}`;
-    if (!best || !existsSync(path)) { none.push(man); continue; }
-    const img = sharp(path); const md = await img.metadata();
-    const k = best.cloud.crop; const side = Math.round(k.s * md.width);
-    const buf = await sharp(path).rotate().extract({ left: Math.round(k.x * md.width), top: Math.round(k.y * md.height), width: Math.min(side, md.width - Math.round(k.x * md.width)), height: Math.min(side, md.height - Math.round(k.y * md.height)) }).resize(240, 240).jpeg({ quality: 80 }).toBuffer();
-    cards.push({ man, best, src: `data:image/jpeg;base64,${buf.toString('base64')}` });
+    const ranked = man.candidates.filter((c) => c.cloud?.ok).sort((a, b) => a.cloud.rank - b.cloud.rank);
+    const g = ranked.filter((c) => isGood(c, man)).sort((a, b) => (yearOf(b.date) || 0) * (isNow(man) ? 1 : 0) - (yearOf(a.date) || 0) * (isNow(man) ? 1 : 0) || b.cloud.score - a.cloud.score)[0];
+    if (g) { const src = await crop(id, g, 240); if (src) { good.push({ man, c: g, src }); continue; } }
+    const best = ranked[0];
+    if (best) { const src = await crop(id, best, 240); if (src) { short.push({ man, c: best, src, why: shortOf(best, man) || 'no thumbnail' }); continue; } }
+    none.push(man);
   }
-  const m = (c) => c.best.cloud.measures;
-  const html = `<title>Mystery photo cloud picks</title><meta name="claude:viewport-fit-sides" content="cover">
-<style>:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#121110,#eeeae4);--panel:light-dark(#fff,#221f1c);--mute:light-dark(#5b5650,#a9a39b);--line:light-dark(#d3cec7,#3a3531);--brick:#c8371e}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif;padding:24px max(4vw,16px)}h1{font-size:32px;line-height:1.1;margin:0 0 8px}p{max-width:75ch;color:var(--mute);margin:0 0 16px}
+  const order = (x, y) => ERAS.indexOf(x.man.era) - ERAS.indexOf(y.man.era) || x.man.rank - y.man.rank;
+  good.sort(order); short.sort(order);
+  const m = (c) => c.cloud.measures;
+  const card = (x, warn) => `<div class="c"><a href="${esc(x.c.page)}" target="_blank" rel="noopener"><img alt="${esc(x.man.name)}" src="${x.src}"></a><b>${esc(x.man.name)}${isNow(x.man) ? '<span class="tag">now</span>' : ''}</b><span>${yearOf(x.c.date) || 'undated'} · turn ${m(x.c).yaw}° · tilt ${m(x.c).pitch}° · sharp ${m(x.c).sharp}${warn ? `<br><i class="f">${esc(warn)}</i>` : ''}</span></div>`;
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mystery photo cloud picks</title>
+<style>:root{--bg:#e7e4df;--ink:#121110;--panel:#fff;--mute:#5b5650;--line:#d3cec7;--brick:#c8371e}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171513;--ink:#eeeae4;--panel:#221f1c;--mute:#a9a39b;--line:#3a3531}}
+:root[data-theme=dark]{--bg:#171513;--ink:#eeeae4;--panel:#221f1c;--mute:#a9a39b;--line:#3a3531}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif;padding:24px max(4vw,16px)}
+h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:22px;margin:28px 0 6px}p{max-width:75ch;color:var(--mute);margin:0 0 16px}
 .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.c{background:var(--panel);border:1px solid var(--line);padding:8px}.c img{width:100%;aspect-ratio:1;border-radius:50%;display:block}
-.c b{display:block;font-size:14px;margin-top:6px}.c span{font-size:12px;color:var(--mute)}.f{color:var(--brick)}</style>
-<h1>The cloud's best frame per player</h1><p>${cards.length} players with a frame that passes pass 3's rules on the cloud's measures; ${none.length} without. Round crop as pass 3 cuts it. Measured with MediaPipe, not Apple Vision: the Mac measures again, and Alex reviews every one. Nothing here is approved.</p>
-<div class="g">${cards.map((c) => `<div class="c"><img alt="" src="${c.src}"><b>${esc(c.man.name)}</b><span>turn ${m(c).yaw}° · tilt ${m(c).pitch}° · sharp ${m(c).sharp}${c.best.cloud.flags.length ? ` · <i class="f">${esc(c.best.cloud.flags.join(', '))}</i>` : ''}</span></div>`).join('')}</div>
-<h1 style="margin-top:28px;font-size:24px">No frame passes yet (${none.length})</h1><p>${none.map((x) => esc(x.name)).join(' · ')}</p>`;
+.c b{display:block;font-size:14px;margin-top:6px}.c span{font-size:12px;color:var(--mute)}.f{color:var(--brick)}a{color:inherit}
+.tag{display:inline-block;font-size:10px;padding:0 5px;border:1px solid var(--brick);color:var(--brick);border-radius:8px;margin-left:5px;vertical-align:middle;font-weight:400}</style></head><body>
+<h1>The cloud's best frame per player</h1>
+<p>Good means: one clean, frontal face on the cloud's measures, sharpness at least ${SHARP_GOOD}, and for a player playing now, sharpness at least ${SHARP_GOOD_NOW} and a photo from ${RECENT_FROM} or later. Measured with MediaPipe, not Apple Vision: the Mac measures again, and Alex reviews every one. Nothing here is approved. Tap a face for its Commons page.</p>
+<h2>Good (${good.length})</h2><div class="g">${good.map((x) => card(x)).join('')}</div>
+<h2>Best we have, but not good enough (${short.length})</h2><p>Each player's best frame, and why it falls short. These need a better photo.</p><div class="g">${short.map((x) => card(x, x.why)).join('')}</div>
+<h2>No frame passes at all (${none.length})</h2><p>${none.map((x) => esc(x.name)).join(' · ')}</p></body></html>`;
   writeFileSync(`${WORK}/cloud-picks.html`, html);
-  console.log(`${WORK}/cloud-picks.html: ${cards.length} players with a frame, ${none.length} without`);
+  console.log(`${WORK}/cloud-picks.html: ${good.length} good, ${short.length} short of the bar, ${none.length} with nothing`);
 }
 
 // ── phase: summary ──────────────────────────────────────────────────────────
