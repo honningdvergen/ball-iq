@@ -9,6 +9,7 @@ import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { useQuestionText } from "../i18n/questionText.js";
 import { rich } from "../i18n/rich.jsx";
 import GameHeader from "../components/GameHeader.jsx";
+import ResultFoot from "../components/ResultFoot.jsx";
 
 export function Mini7Strip({ history, today }) {
   const t = useT();
@@ -151,15 +152,21 @@ export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, daily
           </div>
         </>
       ) : (
-        <div style={{
-          fontSize:13.5,
-          color:"var(--t3)",
-          textAlign:"center",
-          padding:"4px 16px",
-          lineHeight:1.5,
-        }}>
-          {t("rw.noRecord")}
-        </div>
+        // Nothing recorded for the day: say so, then the way out the finishes
+        // use, the quiet "Back to Home" pill (round 6, 3 Dec 2026; it was a
+        // dead end with only the arrow at the top). onBack goes Home.
+        <>
+          <div style={{
+            fontSize:13.5,
+            color:"var(--t3)",
+            textAlign:"center",
+            padding:"4px 16px",
+            lineHeight:1.5,
+          }}>
+            {t("rw.noRecord")}
+          </div>
+          <ResultFoot onHome={onBack} pill />
+        </>
       )}
     </div>
   );

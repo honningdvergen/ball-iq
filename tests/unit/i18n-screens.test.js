@@ -423,6 +423,13 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // the "Missed ..." eyebrow div gains style="font-size:12px" (two entries). The 7-day strip's
 // day names move from 10px to 12px in app.css only. The old golden rewritten by it equals the
 // new render byte for byte.
+// INTENDED CHANGE, 3 Dec 2026 (round 6: the Daily review with nothing recorded offers the way
+// out, not a dead end). One entry, "review: daily 7, nothing recorded", and only it. The rule,
+// exact: straight after the "Full review wasn&#x27;t recorded for this day.</div>" comes
+// ResultFoot's pill foot as it renders with onHome and pill: <div style="margin-top:18px;
+// display:flex;justify-content:center"> holding <button type="button" class="rf-pill"> with
+// the PILL style and the text Back to Home. The copy above it is unchanged. The old golden
+// rewritten by it equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
