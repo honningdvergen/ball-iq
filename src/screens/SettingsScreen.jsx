@@ -536,7 +536,7 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
           {user ? (
             <button className="settings-row danger" style={{width:"100%",background:"none",border:"none",textAlign:"left"}} onClick={() => { setDeleteFailed(false); setConfirmDelete(true); }}>
               <div className="sr-left">
-                <div className="sr-label" style={{color:"var(--red, #FF5A5A)"}}>{t("st.delete")}</div>
+                <div className="sr-label" style={{color:"var(--red)"}}>{t("st.delete")}</div>
                 <div className="sr-desc">{t("st.deleteSub")}</div>
               </div>
               <div className="sr-right"><div className="sr-arrow">›</div></div>
