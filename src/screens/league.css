@@ -110,8 +110,8 @@
 .lg-pg .lg-hl[data-short] .lg-hl-s{display:inline;}
 /* The pitch card: the Multiplayer tab's (screens/onlineHub.css .oh-pitch), its two greens, corners and padding.
    --sw is set from the card's width before the first paint (fitPitchPage): an odd number of whole stripes. */
-.lg-pg .lg-pitch{margin-top:8px;padding:20px 20px 18px;border-radius:24px;text-align:center;color:#fff;-webkit-text-fill-color:#fff;background:repeating-linear-gradient(90deg,#092B1B 0 var(--sw,46px),#0B3421 var(--sw,46px) calc(var(--sw,46px) * 2));display:flex;flex-direction:column;align-items:center;box-sizing:border-box;}
-.lg-pg .lg-pitch.is-act{padding-bottom:24px;}
+.lg-pg .lg-pitch{margin-top:8px;padding:16px 20px 16px;border-radius:24px;text-align:center;color:#fff;-webkit-text-fill-color:#fff;background:repeating-linear-gradient(90deg,#092B1B 0 var(--sw,46px),#0B3421 var(--sw,46px) calc(var(--sw,46px) * 2));display:flex;flex-direction:column;align-items:center;box-sizing:border-box;}
+.lg-pg .lg-pitch.is-act{padding-bottom:20px;}
 .lg-pg .lg-hd{margin:0;padding:0 12px;width:100%;box-sizing:border-box;font-size:24px;line-height:28px;font-weight:800;letter-spacing:-0.02em;text-wrap:balance;overflow-wrap:anywhere;color:#fff;-webkit-text-fill-color:#fff;}
 .lg-pg .lg-hd.is-won{color:var(--gold);-webkit-text-fill-color:var(--gold);}
 .lg-pg .lg-hd-s,.lg-pg .lg-hd[data-short] .lg-hd-l{display:none;}
@@ -131,17 +131,26 @@
 /* The quiet button on the pitch: the app's tinted pill (onlineHub.css), one flat colour so no stripe shows through. */
 .lg-pg .lg-pitch .lg-pills{margin-top:16px;justify-content:center;}
 .lg-pg .lg-qt{display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-height:44px;padding:0 20px;box-sizing:border-box;border:0;border-radius:999px;background:#16491A;color:var(--grn-soft);-webkit-text-fill-color:var(--grn-soft);font-family:inherit;font-size:13.5px;line-height:17px;font-weight:700;text-align:center;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
-/* The table card. Places right-aligned 64 from the screen's edge, names at 76 under the league's name. */
-.lg-pg .lg-tb{margin-top:24px;display:flex;flex-direction:column;background:var(--s1);border-radius:20px;overflow:hidden;}
+/* The table card. Places right-aligned 64 from the screen's edge, names at 76 under the league's name.
+   ONE ROW HEIGHT (3 Dec 2026, round 7; Alex: "i hate when lines have different spacing"). A name that does not
+   fit on one line takes the 13.5 step (data-fit="s"); one that still does not fit runs to two lines at 13.5 in
+   the same 44 (data-fit="w", fitTable in LeagueScreen.jsx). Only when a row still comes out taller (very large
+   text) does every row take the tallest row's height (data-tall), so no row is ever taller than another.
+   The card sits 16 under the pitch card and its label row is 32 high (was 24 and 36): the spacing pass. */
+.lg-pg .lg-tb{margin-top:16px;display:flex;flex-direction:column;background:var(--s1);border-radius:20px;overflow:hidden;}
 .lg-pg .lg-lab,.lg-pg .lg-r{display:grid;grid-template-columns:28px minmax(0,1fr) 40px 40px;column-gap:12px;padding:0 16px;}
 .lg-pg .lg-tb.no-today .lg-lab,.lg-pg .lg-tb.no-today .lg-r{grid-template-columns:28px minmax(0,1fr) 40px;}
-.lg-pg .lg-lab{height:36px;align-items:center;font-size:11px;line-height:14px;font-weight:700;letter-spacing:0.02em;color:var(--t3);-webkit-text-fill-color:var(--t3);}
+.lg-pg .lg-lab{height:32px;align-items:center;font-size:11px;line-height:14px;font-weight:700;letter-spacing:0.02em;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 .lg-pg .lg-lab span{justify-self:end;white-space:nowrap;}
 .lg-pg .lg-r{position:relative;min-height:44px;align-items:baseline;font-size:13.5px;line-height:17px;}
 .lg-pg .lg-lab + .lg-r:not(.is-me)::before,.lg-pg .lg-r + .lg-r:not(.is-me)::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:rgba(255,255,255,0.07);}
 .lg-pg .lg-r.is-me + .lg-r::before{display:none;}
 .lg-pg .lg-pl{font-weight:600;color:var(--t2);-webkit-text-fill-color:var(--t2);text-align:right;}
 .lg-pg .lg-nm{min-width:0;padding:12px 0;font-size:16px;line-height:20px;font-weight:600;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow-wrap:anywhere;}
+.lg-pg .lg-r[data-fit] .lg-nm{font-size:13.5px;line-height:20px;}
+.lg-pg .lg-r[data-fit="w"]{align-items:center;}
+.lg-pg .lg-r[data-fit="w"] .lg-nm{padding:6px 0;line-height:16px;}
+.lg-pg .lg-tb[data-tall] .lg-r{min-height:var(--lg-rh);align-items:center;}
 .lg-pg .lg-yo{margin-left:4px;font-size:11px;line-height:14px;font-weight:700;white-space:nowrap;}
 .lg-pg .lg-td{text-align:right;font-weight:500;color:var(--t1);-webkit-text-fill-color:var(--t1);}
 .lg-pg .lg-td.is-z{color:var(--t3);-webkit-text-fill-color:var(--t3);}

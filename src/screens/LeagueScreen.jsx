@@ -443,11 +443,37 @@ function fitPitchPage(root) {
     }
   }
   fitScoring(root);
+  fitTable(root);
   // The line under the name: the long form only if it fits on one line.
   const hl = root.querySelector(".lg-hl");
   if (hl && hl.querySelector(".lg-hl-s")) {
     delete hl.dataset.short;
     if (lines(hl.querySelector(".lg-hl-l")) > 1) hl.dataset.short = "";
+  }
+}
+
+// The table's rows are one height (3 Dec 2026, round 7): a name that runs past one line takes the 13.5
+// step, then two lines at 13.5 in the same 44 (league.css .lg-r[data-fit]). If a row still comes out
+// taller than the others (very large text), every row takes the tallest one's height.
+function fitTable(root) {
+  const tb = root.querySelector(".lg-tb:not(.lg-tb-sk)");
+  if (!tb) return;
+  delete tb.dataset.tall;
+  tb.style.removeProperty("--lg-rh");
+  const rows = [...tb.querySelectorAll(".lg-r")];
+  for (const r of rows) {
+    const nm = r.querySelector(".lg-nm");
+    delete r.dataset.fit;
+    if (!nm || lines(nm) <= 1) continue;
+    r.dataset.fit = "s";
+    if (lines(nm) > 1) r.dataset.fit = "w";
+  }
+  const hs = rows.map((r) => r.getBoundingClientRect().height);
+  const top = Math.max(0, ...hs);
+  if (hs.some((h) => top - h > 0.5)) {
+    const z = tb.getBoundingClientRect().width / (tb.offsetWidth || 1) || 1;
+    tb.style.setProperty("--lg-rh", `${top / z}px`);
+    tb.dataset.tall = "";
   }
 }
 
