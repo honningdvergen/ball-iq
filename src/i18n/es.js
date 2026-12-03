@@ -2073,8 +2073,6 @@ export default {
   'ts.perfect': 'Perfecto: todas bien',
   'ts.firstScore': 'Primera puntuación: ¡{n}/10!',
   'ts.pb': 'Nuevo récord personal: ¡{n}/10!',
-  'ts.hotFirst': 'Récord de Crono: ¡{n}!',
-  'ts.hotBest': 'Nuevo récord de Crono: ¡{n}!',
   'ts.comeback': 'Gran remontada: solo un fallo tras un mal comienzo',
   'ts.mastery': 'Dominas {cat}: {n} seguidas',
   'ts.survivalBest': 'Nuevo récord de A muerte: {n} seguidas',

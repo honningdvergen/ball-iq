@@ -564,8 +564,6 @@ export default {
   'ts.games50': '50 games. Serious {app} energy',
   'ts.gamesN': '{n} games played, keep going',
   'ts.histCleared': 'Question history cleared',
-  'ts.hotBest': 'New Hot Streak best: {n}!',
-  'ts.hotFirst': 'Hot Streak record: {n}!',
   'ts.leagueFail': 'Couldn\'t start league quiz',
   'ts.loadFail': 'Couldn\'t load questions. Check your connection.',
   'ts.mastery': '{cat} mastery: {n} in a row',

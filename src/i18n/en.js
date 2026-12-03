@@ -2110,8 +2110,6 @@ export default registerEnglish({
   'ts.perfect': 'Perfect. Every question right',
   'ts.firstScore': 'First score: {n}/10!',
   'ts.pb': 'New personal best: {n}/10!',
-  'ts.hotFirst': 'Hot Streak record: {n}!',
-  'ts.hotBest': 'New Hot Streak best: {n}!',
   'ts.comeback': 'Great comeback. Only missed one after a slow start',
   'ts.mastery': '{cat} mastery: {n} in a row',
   'ts.survivalBest': 'New Survival best: {n} in a row',

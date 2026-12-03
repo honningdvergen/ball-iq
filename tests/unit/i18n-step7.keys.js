@@ -720,8 +720,7 @@ export const STEP7_EN = {
   'ts.perfect': 'Perfect. Every question right',
   'ts.firstScore': 'First score: {n}/10!',
   'ts.pb': 'New personal best: {n}/10!',
-  'ts.hotFirst': 'Hot Streak record: {n}!',
-  'ts.hotBest': 'New Hot Streak best: {n}!',
+  // ts.hotFirst and ts.hotBest went on 3 Dec 2026 with the Hot Streak best toast (the finish says it).
   'ts.comeback': 'Great comeback. Only missed one after a slow start',
   'ts.mastery': '{cat} mastery: {n} in a row',
   'ts.survivalBest': 'New Survival best: {n} in a row',

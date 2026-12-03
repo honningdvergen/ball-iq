@@ -1173,6 +1173,13 @@ function HotStreakEngine({ questions, onComplete, onBack, onHowToPlay, rulesOpen
   // setIdx fired after unmount (harmless no-op in React 18, but `total: idx`
   // could under-count by one). Mirror TrueFalseEngine's ref+cleanup pattern.
   const advanceTimeoutRef = useRef(null);
+  // The misses, for the finish's list. A ref, written in the same breath as the
+  // answer, so a miss that spends the last seconds is in the list too. The shape
+  // is QuizEngine's ({ id, q, correct, user, cat, hint }, English option texts:
+  // the list shows them in the player's language and a report files the English),
+  // plus `at`, the question's own number in the run. Only `wrongAnswers` goes to
+  // onComplete: allAnswers would feed the rating's category counts.
+  const missedRef = useRef([]);
   const q = questions[idx % questions.length];
 
   useEffect(() => () => clearTimeout(advanceTimeoutRef.current), []);
@@ -1195,7 +1202,7 @@ function HotStreakEngine({ questions, onComplete, onBack, onHowToPlay, rulesOpen
   }, [rulesOpen, done]);
 
   useEffect(() => {
-    if (done) onComplete({ score, total: idx, bestStreak: score });
+    if (done) onComplete({ score, total: idx, bestStreak: score, wrongAnswers: missedRef.current });
   }, [done]);
 
   /**
@@ -1218,6 +1225,7 @@ function HotStreakEngine({ questions, onComplete, onBack, onHowToPlay, rulesOpen
   const answer = (i) => {
     if (done || picked) return;
     const correct = i === q.a;
+    if (!correct) missedRef.current = [...missedRef.current, { id: q.id, q: q.q, correct: q.o[q.a], user: q.o[i], cat: q.cat, hint: q.hint, at: idx + 1 }];
     haptic(correct ? "correct" : "wrong");
     playSound(correct ? "correct" : "wrong");
     if (correct) setScore(s => s + 1);
@@ -6440,10 +6448,9 @@ function AppInner() {
       haptic("hardCorrect");
     }
 
-    // 🔥 HOT STREAK personal best
+    // 🔥 HOT STREAK personal best. No toast since 3 Dec 2026 (design batch 3; Alex:
+    // "Yes, build them"): the finish itself says "New Hot Streak best".
     if (mode === "hotstreak" && res.score > (stats.bestHotStreak || 0) && res.score >= 5) {
-      const isFirst = !stats.bestHotStreak;
-      celebrationTimeoutsRef.current.push(setTimeout(() => showToast(tl(isFirst ? "ts.hotFirst" : "ts.hotBest", { n: res.score })), 1400));
       haptic("hardCorrect");
     }
 
@@ -8668,6 +8675,9 @@ function AppInner() {
           <HotStreakResults
             result={result}
             prevBest={hotstreakPrevBest}
+            // Every miss and its explanation, under the buttons (3 Dec 2026).
+            wrongAnswers={wrongAnswers}
+            onReport={reportQuestion}
             onRetry={() => startMode("hotstreak")}
             onShare={() => shareScore(result.score, result.total, "hotstreak")}
             onHome={goHome}

@@ -9,6 +9,7 @@ import { haptic } from "../lib/feedback.js";
 import { useT } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { rich } from "../i18n/rich.jsx";
+import { WrongAnswersReview } from "../components/WrongAnswersReview.jsx";
 
 // Loop instrumentation (opportunity scan 2026-08-10 P0): a named Clarity event
 // at each share invocation and pending-token conversion, so k-factor per loop
@@ -26,7 +27,17 @@ import { rich } from "../i18n/rich.jsx";
 // measurement idempotent everywhere instead of relying on prod's
 // single-invoke behaviour.
 // ─── HOT STREAK RESULTS ───────────────────────────────────────────────────────
-export function HotStreakResults({ result, onRetry, onHome, onShare, prevBest }) {
+// Hot Streak's misses carry their own question number (`at`, App.jsx): the
+// list numbers each one by it, through the answers-on-hand the Quiz's list
+// already reads (a run's other answers were all right).
+function hotStreakAsked(misses, total) {
+  if (!misses.length || !misses.every((w) => Number.isInteger(w?.at) && w.at > 0)) return undefined;
+  const asked = Array.from({ length: Math.max(total || 0, ...misses.map((w) => w.at)) }, () => ({ isCorrect: true }));
+  for (const w of misses) asked[w.at - 1] = { isCorrect: false, q: w.q };
+  return asked;
+}
+
+export function HotStreakResults({ result, onRetry, onHome, onShare, prevBest, wrongAnswers = [], onReport }) {
   const score = result.score;
   const answered = result.total;
   const isNewBest = prevBest === 0 || score > prevBest;
@@ -76,6 +87,10 @@ export function HotStreakResults({ result, onRetry, onHome, onShare, prevBest })
         </div>
         <button className="results-exit" onClick={onHome}>{t("quiz.backHome")}</button>
       </div>
+      {/* "You missed" (3 Dec 2026, design batch 3; Alex: "Yes, build them"). The
+          Why box left play, so each miss and its explanation is here, in the
+          Quiz's own list. Nothing shows when there was no miss. */}
+      <WrongAnswersReview wrongAnswers={wrongAnswers} allAnswers={hotStreakAsked(wrongAnswers || [], answered)} onReport={onReport} mode="hotstreak" />
     </div>
   );
 }
