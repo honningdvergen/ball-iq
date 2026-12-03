@@ -44,4 +44,11 @@ describe('mpOutcome', () => {
     expect(MP.match(/mpOutcome\(/g)?.length || 0).toBeGreaterThanOrEqual(2);
     expect(MP).toMatch(/const iWon = mpOutcome\(players, myPlayer\.user_id, gameMode\)\.won/);
   });
+  it('the XP the screen shows is the XP the award pays', () => {
+    // The award pays getMpXP(iWon, score); the screen used to show getMpXP(first in the list, score),
+    // so a draw showed +170 for 4,800 points where 120 was paid.
+    const APP = readFileSync(fileURLToPath(new URL('../../src/App.jsx', import.meta.url)), 'utf8');
+    expect(APP).toContain('awardXp(getMpXP(d.won === true, d.score));');
+    expect(MP).toContain("getMpXP(outcome.won, myPlayer.score || 0)");
+  });
 });

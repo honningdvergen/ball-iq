@@ -1858,10 +1858,16 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
               live win visibly counts toward the same level as everything else.
               Recomputed from getMpXP rather than passed down — the award itself
               fires from the once-per-room effect in MultiplayerLobby, and this
-              must never be the thing that pays it. */}
+              must never be the thing that pays it.
+              ⚠️ IT READS THE AWARD'S OWN RULE (round 8, 3 Dec 2026): outcome.won,
+              not "first in the list". A draw and a room the opponent left
+              mid-game are paid the non-winner's rate (the award has always
+              done that), and this line used to show the winner's. The award is
+              computed here on the client and sent as a delta to increment_xp,
+              which adds what it is given; the server knows nothing of the result. */}
           {gamePlayed && myPlayer && (
             <div style={{ marginTop: 10, fontSize: 14, fontWeight: 800, color: 'var(--accent)' }}>
-              {tNow('mp.xp', { n: getMpXP(isWinner, myPlayer.score || 0) })}
+              {tNow('mp.xp', { n: getMpXP(outcome.won, myPlayer.score || 0) })}
             </div>
           )}
         </div>
