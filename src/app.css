@@ -1582,18 +1582,21 @@ html.is-android .tab-bar{ bottom:56px; }
 .journey-row{display:flex;align-items:center;gap:12px;padding:7px 8px;border-radius:10px;position:relative;z-index:1;transition:background 0.15s;}
 .journey-row + .journey-row{margin-top:2px;}
 .journey-dot{width:34px;height:34px;border-radius:50%;background:var(--s2);border:2px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;transition:background 0.2s,border-color 0.2s;}
-.journey-row.current{background:var(--accent-dim);border:1px solid rgba(88,204,2,0.3);padding:7px 9px;}
-.journey-row.current .journey-dot{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 4px rgba(88,204,2,0.18);}
-.journey-row.current .journey-name{color:var(--accent);}
+.journey-row.current{background:var(--gold-l);border:1px solid var(--gold-b);padding:7px 9px;}
+.journey-row.current .journey-dot{background:var(--gold);border-color:var(--gold);color:var(--gold-ink);box-shadow:0 0 0 4px rgba(255,193,7,0.18);}
+.journey-row.current .journey-name{color:var(--gold);}
 .journey-row.done{opacity:0.6;}
-.journey-row.done .journey-dot{background:rgba(88,204,2,0.12);border-color:rgba(88,204,2,0.3);color:var(--accent);font-weight:800;}
+.journey-row.done .journey-dot{background:var(--gold-l);border-color:var(--gold-b);color:var(--gold);font-weight:800;}
 .journey-body{flex:1;min-width:0;}
 .journey-name{font-size:14px;font-weight:700;color:var(--t1);line-height:1.2;}
 .journey-sub{font-size:11px;color:var(--t3);margin-top:2px;font-weight:500;}
-/* .journey-badge reuses the .pill tokens (tone variants map: current=green solid, next=pill--green, goal=pill--amber). */
+/* .journey-badge reuses the .pill tokens (tone variants map: current=gold solid, next=grey, goal=pill--amber).
+   3 Dec 2026 (round 8): the current rung, its dot, name and pill, and the done ticks were green; they
+   are gold, as the ladder behind the Profile's Next up row is. Green is for Play and Challenge. The
+   "XP to go" pill is grey: a figure, not an action. */
 .journey-badge{display:inline-flex;align-items:center;font-family:var(--font);font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px;white-space:nowrap;flex-shrink:0;}
-.journey-badge.current{background:var(--accent);color:var(--grn-ink);} /* white on green was 2.09:1 (2 Dec 2026) */
-.journey-badge.next{background:rgba(88,204,2,0.15);color:var(--green-ink);}
+.journey-badge.current{background:var(--gold);color:var(--gold-ink);} /* white on green was 2.09:1 (2 Dec 2026) */
+.journey-badge.next{background:var(--s3);color:var(--t2);}
 .journey-badge.goal{background:rgba(255,193,7,0.15);color:var(--gold);}
 
 
