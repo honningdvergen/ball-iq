@@ -1819,6 +1819,12 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
 /* ── OFFLINE BANNER ── informational, sits above tab-bar, never blocks UI */
 .offline-banner{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(58px + max(env(safe-area-inset-bottom,34px),34px));width:100%;max-width:420px;padding:10px 16px;background:#F97316;color:#1A0F05;font-size:13px;font-weight:600;text-align:center;z-index:150;box-shadow:0 -4px 16px rgba(0,0,0,0.2);animation:fadeIn 0.18s ease;}
 .offline-banner.reconnected{background:var(--accent);color:#0a1a00;}
+/* The banner covered a row (batch 8, 3 Dec 2026: "Share my card" on Profile at 320). In a browser
+   tab there is no tab bar for it to sit on, yet it floated 92 above the screen's foot over the middle
+   of the page. There it now sits on the foot, as a bar. And while it shows, every page ends with
+   room for it, so the last row can always be scrolled clear of it. Nothing above moves. */
+body.biq-web .offline-banner{bottom:0;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px));}
+body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
 .xp-earned-badge{text-align:center;font-size:13px;font-weight:700;color:var(--accent);background:var(--accent-dim);border:1px solid var(--accent-b);border-radius:8px;padding:8px 14px;margin-bottom:8px;}
 
 /* ── IQ HISTORY ── */
