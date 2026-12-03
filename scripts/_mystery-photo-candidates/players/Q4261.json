@@ -713,5 +713,24 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-03T10:29:31.056Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 69,
+  "removed": {
+   "already in his lists": 27,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+   "art, by its name": 3,
+   "dated outside his playing years ±1": 14,
+   "licence or author": 15,
+   "art, by its text or categories": 3,
+   "under 400 px, or very wide": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T12:02:38.915Z",
+  "sharpFloor": 300
  }
 }
