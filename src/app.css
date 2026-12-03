@@ -2382,6 +2382,46 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
 .mark-well.is-grn{background:rgba(88,204,2,0.12);border-color:rgba(88,204,2,0.28);color:var(--grn-soft);}
 .mark-well.is-red{background:rgba(255,71,71,0.10);border-color:rgba(255,71,71,0.28);color:var(--wrong);}
 .mark-well.is-gold{background:rgba(255,193,7,0.12);border-color:rgba(255,193,7,0.28);color:var(--gold);}
+/* THE STATE CARD (3 Dec 2026, design batch 5p; Alex: "yes, build them"). One look for every
+   "something is not right" moment: a screen or tab that crashed, a loader that waits, a list
+   that did not load. Content centred both ways: a screen card (.is-screen) fills the screen,
+   over whatever was there; a tab card sits in the tab, between its own header row and the tab
+   bar (the height is measured when it mounts, see fitStateArea in App.jsx). The well is
+   .mark-well above with a lucide icon at 24. One lime pill and, on a screen, a plain text
+   button as the second way out. No glow on the pill: the lime is the one loud thing. */
+.state-area{display:flex;align-items:center;justify-content:center;width:100%;min-height:60dvh;padding:24px 24px calc(24px + env(safe-area-inset-bottom,0px));}
+.state-area.is-screen{position:fixed;top:0;right:0;bottom:0;left:0;z-index:900;background:var(--bg);overflow-y:auto;min-height:0;padding-top:calc(24px + env(safe-area-inset-top,0px));}
+/* The web shell keeps its site header and rail: there the card stays in the page, as before. */
+body.biq-web .state-area.is-screen{position:relative;top:auto;right:auto;bottom:auto;left:auto;z-index:auto;background:none;min-height:60dvh;}
+.state-col{width:100%;max-width:340px;margin:auto 0;display:flex;flex-direction:column;align-items:center;text-align:center;}
+.state-title{margin:18px 0 0;font:800 24px/30px var(--font);letter-spacing:-0.02em;color:#fff;text-wrap:balance;}
+.state-body{margin:8px 0 0;font:400 16px/1.5 var(--font);color:var(--t2);max-width:34ch;text-wrap:pretty;}
+.state-note{display:block;margin-top:2px;color:#fff;font-weight:600;}
+.state-pill{margin-top:28px;width:100%;max-width:320px;min-height:52px;padding:0 20px;border:0;border-radius:999px;background:var(--accent);color:var(--grn-ink);font:800 16px/1.2 var(--font);box-shadow:none;cursor:pointer;}
+.state-x{margin-top:8px;min-height:48px;padding:0 16px;border:0;background:none;font:600 16px/1.2 var(--font);color:var(--tx2);cursor:pointer;}
+/* The loader: a 32 ring on the --line track (it falls back to --border2), the arc in --tx2, not
+   lime (the lime is kept for the button), and its label 16 below. */
+.state-spin{width:32px;height:32px;flex:none;border-radius:50%;border:3px solid var(--line, var(--border2));border-top-color:var(--tx2);animation:biqSpin 0.9s linear infinite;}
+.state-label{margin-top:16px;font:600 16px/1.4 var(--font);color:var(--t2);}
+/* THE NOTICE PILL (same pass): the offline line, "Back online" and a failed question load are
+   one dark pill with a drawn icon, 10 above the tab bar where there is one, 24 above the safe
+   area where there is not. Its words wrap "pretty": balance left a dead gap at the right. */
+.notice-pill{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:1300;display:flex;align-items:center;gap:10px;width:max-content;max-width:calc(100% - 32px);min-height:44px;padding:10px 16px 10px 12px;border-radius:22px;background:var(--s2);border:1px solid var(--border2);box-shadow:0 10px 30px rgba(0,0,0,0.5);font:600 13.5px/18px var(--font);color:var(--tx2);text-align:left;text-wrap:pretty;animation:fadeIn 0.18s ease;}
+.notice-pill > svg{flex:none;}
+.notice-pill.is-offline > svg{color:#FFB37A;}
+.notice-pill.is-online > svg{color:var(--grn-soft);}
+.notice-pill.is-fail > svg{color:#FF8A8A;}
+/* Over the tab bar: its bottom (the base .tab-bar rule) + its 60 height + 10. Moves with .tab-bar. */
+.notice-pill.over-tabs{bottom:calc(max(calc(env(safe-area-inset-bottom, 0px) - 12px), 16px) + 70px);}
+html.is-android .notice-pill.over-tabs{bottom:126px;}
+@media (min-width: 1024px){
+  .notice-pill.over-tabs{bottom:calc(max(calc(env(safe-area-inset-bottom, 0px) - 12px), 16px) + 66px);}
+  html.is-android .notice-pill.over-tabs{bottom:122px;}
+}
+/* With the offline pill up, a failed load's pill stands on top of it rather than over it. */
+html.biq-offline .notice-pill.is-fail{transform:translateX(-50%) translateY(-54px);}
+/* ...and the page gets the pill's room at its foot, so the last row can scroll clear of it. */
+html.biq-offline main.app::after{content:"";display:block;height:54px;}
 /* THE BRAND LINE at the top of Help and FAQ, Known issues and Privacy (round 4, 2 Dec 2026): the app's
    own mark (icon-192.png, as Settings' About card and the sign-in screen use it), not a ⚽ emoji, beside
    the name in the accent green. The words and their size are as before. */
