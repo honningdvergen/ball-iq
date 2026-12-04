@@ -2511,5 +2511,20 @@
   "clean": 3,
   "best": "2014-05-30 Austria - Iceland football match, Marcel Sabitzer 0828-crop.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marcel sabitzer\" filetype:bitmap filew:>499"
+  ],
+  "found": 199,
+  "removed": {
+   "already in his list, or already set aside there": 63,
+   "a scene, by its name": 5,
+   "outside his category: his whole name not in its file name or title": 109,
+   "under 400 px, or very wide": 22
+  },
+  "added": 0,
+  "at": "2026-12-04T05:40:22.047Z"
  }
 }
