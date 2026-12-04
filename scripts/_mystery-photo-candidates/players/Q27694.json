@@ -427,5 +427,17 @@
   "list": [],
   "at": "2026-12-03T10:40:30.010Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q27694 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "it depicts another player too": 3,
+   "a scene, by its name": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T20:07:43.098Z"
  }
 }

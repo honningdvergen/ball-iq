@@ -181,6 +181,41 @@
    "FWC 2018 - Round of 16 - COL v ENG - Photo 128.jpg",
    "its text names another player",
    "\"eric dier\""
+  ],
+  [
+   "FWC 2018 - Round of 16 - COL v ENG - Photo 123.jpg",
+   "depicts: its text names another player",
+   "mateus uribe"
+  ],
+  [
+   "Manchester United v Everton, 17 September 2017 (42).jpg",
+   "depicts: also in a category of another player (\"Anthony Martial in 2017\")",
+   ""
+  ],
+  [
+   "FWC 2018 - Round of 16 - COL v ENG - Photo 112.jpg",
+   "depicts: its text names another player",
+   "luis muriel"
+  ],
+  [
+   "FWC 2018 - Round of 16 - COL v ENG - Photo 122.jpg",
+   "depicts: its text names another player",
+   "mateus uribe"
+  ],
+  [
+   "Arsenal v Everton - 52223349030.jpg",
+   "depicts: also in a category of another player (\"Martin Ødegaard\")",
+   ""
+  ],
+  [
+   "FWC 2018 - Round of 16 - COL v ENG - Photo 094.jpg",
+   "depicts: its text names another player",
+   "radamel falcao"
+  ],
+  [
+   "FWC 2018 - Round of 16 - COL v ENG - Photo 093.jpg",
+   "depicts: its text names another player",
+   "radamel falcao"
   ]
  ],
  "candidates": [
@@ -1245,20 +1280,250 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 17,
+   "file": "دیدار تیم‌های فوتبال ایران و انگلیس- جام جهانی ۲۰۲۲ (48).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1_%D8%AA%DB%8C%D9%85%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D9%88_%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3-_%D8%AC%D8%A7%D9%85_%D8%AC%D9%87%D8%A7%D9%86%DB%8C_%DB%B2%DB%B0%DB%B2%DB%B2_(48).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1_%D8%AA%DB%8C%D9%85%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D9%88_%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3-_%D8%AC%D8%A7%D9%85_%D8%AC%D9%87%D8%A7%D9%86%DB%8C_%DB%B2%DB%B0%DB%B2%DB%B2_%2848%29.jpg/500px-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1_%D8%AA%DB%8C%D9%85%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D9%88_%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3-_%D8%AC%D8%A7%D9%85_%D8%AC%D9%87%D8%A7%D9%86%DB%8C_%DB%B2%DB%B0%DB%B2%DB%B2_%2848%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 348,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 557,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1_%D8%AA%DB%8C%D9%85%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D9%88_%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3-_%D8%AC%D8%A7%D9%85_%D8%AC%D9%87%D8%A7%D9%86%DB%8C_%DB%B2%DB%B0%DB%B2%DB%B2_%2848%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "حسین ظهروند",
+   "date": "2022-11-21",
+   "object": "دیدار تیم‌های فوتبال ایران و انگلیس- جام جهانی ۲۰۲۲ (48)",
+   "desc": "دیدار تیم‌های فوتبال ایران و انگلیس- جام جهانی ۲۰۲۲",
+   "cats": [
+    "2022 FIFA World Cup Match 2, England v Iran",
+    "Jordan Pickford"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "48",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "800 x 557: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 043.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_043.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_043.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-03 22:40:23",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 043",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Jordan Pickford"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018roundof16colvengphoto043",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 044.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_044.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_044.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_044.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_044.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-03 22:40:34",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 044",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Jordan Pickford"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018roundof16colvengphoto044",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 045.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_045.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_045.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_045.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_045.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-03 22:40:35",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 045",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Jordan Pickford"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018roundof16colvengphoto045",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 046.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_046.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_046.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_046.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_046.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-03 22:40:36",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 046",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Jordan Pickford"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018roundof16colvengphoto046",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 047.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_047.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_047.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-03 22:40:37",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 047",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Jordan Pickford"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018roundof16colvengphoto047",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 16,
  "at": "2026-12-02T20:09:27.004Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:32:03.854Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 16,
-  "pass": 2,
-  "clean": 2,
-  "best": "Arsenal v Everton - 52223349030 (Jordan Pickford, capitão do Everton).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "photographers": {
   "version": 1,
   "uploaders": [
@@ -1428,5 +1693,19 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-03T12:17:51.497Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q13014035 filetype:bitmap filew:>499",
+  "found": 87,
+  "removed": {
+   "it depicts another player too": 33,
+   "already in his list, or already set aside there": 39,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "its text names another player": 5,
+   "also in another person's category": 2
+  },
+  "added": 6,
+  "at": "2026-12-04T20:07:07.913Z"
  }
 }

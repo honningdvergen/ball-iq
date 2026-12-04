@@ -973,5 +973,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:23:07.146Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q514427 filetype:bitmap filew:>499",
+  "found": 37,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "it depicts another player too": 20,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:07:29.241Z"
  }
 }

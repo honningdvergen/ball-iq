@@ -368,5 +368,17 @@
   "list": [],
   "single": true,
   "at": "2026-12-03T19:44:58.015Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q93563 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "it depicts another player too": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:07:14.973Z"
  }
 }

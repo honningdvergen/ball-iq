@@ -796,20 +796,572 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 11,
+   "file": "Chelsea 3 Arsenal 2 (30294529588) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_3_Arsenal_2_(30294529588)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Chelsea_3_Arsenal_2_%2830294529588%29_%28cropped%29.jpg/500px-Chelsea_3_Arsenal_2_%2830294529588%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 1792,
+    "h": 2393,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Chelsea_3_Arsenal_2_%2830294529588%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2018-08-18 16:48:14",
+   "object": "Chelsea 3 Arsenal 2 (30294529588) (cropped)",
+   "desc": "Chelsea v Arsenal",
+   "cats": [
+    "FA Premier League season 2018-2019",
+    "Kepa Arrizabalaga",
+    "Number 1 on association football goalkeeper kits",
+    "Photographs by Chelsea Debs in August 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea3arsenal230294529588",
+   "photoNumber": "30294529588",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1792 x 2393: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "KEEPEr.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:KEEPEr.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/KEEPEr.jpg/500px-KEEPEr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3404,
+    "h": 2269,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/KEEPEr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Frdinho",
+   "date": "2018-08-08",
+   "object": "KEEPEr",
+   "desc": "kynntur",
+   "cats": [
+    "Kepa Arrizabalaga"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "keeper",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3404 x 2269: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Chelsea 2 Sheffield Utd 2 (48655617957).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Sheffield_Utd_2_(48655617957).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Chelsea_2_Sheffield_Utd_2_%2848655617957%29.jpg/500px-Chelsea_2_Sheffield_Utd_2_%2848655617957%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3726,
+    "h": 3726,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Chelsea_2_Sheffield_Utd_2_%2848655617957%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-31 14:30",
+   "object": "Chelsea 2 Sheffield Utd 2 (48655617957)",
+   "desc": "31.8.19",
+   "cats": [
+    "Chelsea vs. Sheffield United - 31 August 2019",
+    "Kepa Arrizabalaga",
+    "Photographs by Chelsea Debs in August 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2sheffieldutd248655617957",
+   "photoNumber": "48655617957",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3726 x 3726: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "FC RB Salzburg versus Chelsea FC (Testspiel 31. Juli 2019) 16.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_versus_Chelsea_FC_(Testspiel_31._Juli_2019)_16.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/FC_RB_Salzburg_versus_Chelsea_FC_%28Testspiel_31._Juli_2019%29_16.jpg/500px-FC_RB_Salzburg_versus_Chelsea_FC_%28Testspiel_31._Juli_2019%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 840,
+    "original": false
+   },
+   "original": {
+    "w": 1232,
+    "h": 2069,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/FC_RB_Salzburg_versus_Chelsea_FC_%28Testspiel_31._Juli_2019%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-07-31 20:41:57",
+   "object": "FC RB Salzburg versus Chelsea FC (Testspiel 31. Juli 2019) 16",
+   "desc": "Preseason match",
+   "cats": [
+    "FC RB Salzburg gegen Chelsea FC (Testspiel 31. Juli 2019)",
+    "Kepa Arrizabalaga"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburgversuschelseafctestspiel31juli201916",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1232 x 2069: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "FC RB Salzburg versus Chelsea FC (Testspiel 31. Juli 2019) 29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_versus_Chelsea_FC_(Testspiel_31._Juli_2019)_29.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/FC_RB_Salzburg_versus_Chelsea_FC_%28Testspiel_31._Juli_2019%29_29.jpg/500px-FC_RB_Salzburg_versus_Chelsea_FC_%28Testspiel_31._Juli_2019%29_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 554,
+    "original": false
+   },
+   "original": {
+    "w": 775,
+    "h": 859,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/FC_RB_Salzburg_versus_Chelsea_FC_%28Testspiel_31._Juli_2019%29_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-07-31 20:41:57",
+   "object": "FC RB Salzburg versus Chelsea FC (Testspiel 31. Juli 2019) 29",
+   "desc": "Preseason match",
+   "cats": [
+    "FC RB Salzburg gegen Chelsea FC (Testspiel 31. Juli 2019)",
+    "Kepa Arrizabalaga"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburgversuschelseafctestspiel31juli201929",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "775 x 859: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 004.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_004.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_004.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:06:56",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 004",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Kepa Arrizabalaga"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto004",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 005.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_005.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_005.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:07:14",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 005",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Kepa Arrizabalaga"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto005",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_008.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_008.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:10:50",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 008",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Kepa Arrizabalaga"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto008",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_009.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_009.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:10:52",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 009",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Kepa Arrizabalaga"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto009",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_014.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:12:29",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 014",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Kepa Arrizabalaga"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto014",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_015.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:12:32",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 015",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Kepa Arrizabalaga"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto015",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_016.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:12:36",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 016",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Kepa Arrizabalaga"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto016",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_017.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:12:37",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 017",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Kepa Arrizabalaga"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto017",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 073.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_073.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_073.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:26:39",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 073",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Kepa Arrizabalaga"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto073",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 10,
  "at": "2026-12-02T20:12:53.015Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:34:50.079Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 9,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -902,5 +1454,18 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:23:07.148Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q3195361 filetype:bitmap filew:>499",
+  "found": 74,
+  "removed": {
+   "it depicts another player too": 33,
+   "already in his list, or already set aside there": 24,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "the same photograph twice": 1
+  },
+  "added": 14,
+  "at": "2026-12-04T20:07:39.931Z"
  }
 }

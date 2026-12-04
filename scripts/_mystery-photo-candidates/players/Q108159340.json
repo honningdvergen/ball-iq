@@ -115,20 +115,49 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "World Cup 2026 Qualifiers (Morocco v Niger) 33.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:World_Cup_2026_Qualifiers_(Morocco_v_Niger)_33.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/World_Cup_2026_Qualifiers_%28Morocco_v_Niger%29_33.jpg/500px-World_Cup_2026_Qualifiers_%28Morocco_v_Niger%29_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5568,
+    "h": 3712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/World_Cup_2026_Qualifiers_%28Morocco_v_Niger%29_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Reda benkhadra",
+   "date": "2025-09-05",
+   "object": "World Cup 2026 Qualifiers (Morocco v Niger) 33",
+   "desc": "Morocco vs Niger match in the 2026 FIFA World Cup qualifiers at the Moulay Abdellah Stadium in Rabat, September 5, 2025.",
+   "cats": [
+    "Morocco v Niger, 5 September 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "worldcup2026qualifiersmoroccovniger33",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5568 x 3712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-02T20:12:04.538Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:33:25.714Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -194,5 +223,16 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:23:07.145Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q108159340 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T20:07:25.886Z"
  }
 }

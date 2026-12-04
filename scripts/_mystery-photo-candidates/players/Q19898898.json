@@ -39,19 +39,91 @@
    "amiri"
   ]
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 34.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_CF_Barcelona_(Testspiel_4._August_2021)_34.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_34.jpg/500px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 765,
+    "original": false
+   },
+   "original": {
+    "w": 1575,
+    "h": 2409,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-04 17:32:01",
+   "object": "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 34",
+   "desc": "Testspiel gegen den spanischen Spitzenklub CF Barcelona",
+   "cats": [
+    "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021)",
+    "Frenkie de Jong"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegencfbarcelonatestspiel4august202134",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1575 x 2409: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 66.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_CF_Barcelona_(Testspiel_4._August_2021)_66.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_66.jpg/500px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 435,
+    "original": false
+   },
+   "original": {
+    "w": 3075,
+    "h": 2676,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-04 17:32:01",
+   "object": "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 66",
+   "desc": "Testspiel gegen den spanischen Spitzenklub CF Barcelona",
+   "cats": [
+    "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021)",
+    "Frenkie de Jong",
+    "Junior Adamu in 2021"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegencfbarcelonatestspiel4august202166",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3075 x 2676: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
  "measuredOnMac": 0,
  "at": "2026-12-02T20:13:24.748Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:35:15.881Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -133,5 +205,15 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:23:09.130Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q19898898 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "it depicts another player too": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T20:10:17.337Z"
  }
 }
