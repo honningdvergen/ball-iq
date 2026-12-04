@@ -51,5 +51,8 @@ tags: [multiplayer]
 - tapOn: "Tap again to give up.*"
 - extendedWaitUntil: { visible: ".*(Nobody got it|wins).*", timeout: 20000 }
 - takeScreenshot: "race-9-finish"
+# The answer's career list can run past the screen (Mandzukic, ten clubs, iOS
+# 215): Play another sits below it, and iOS only sees what is on screen.
+- scrollUntilVisible: { element: ".*Play another.*", direction: DOWN, timeout: 20000 }
 - assertVisible: ".*Play another.*"
 - runFlow: ../subflows/assert-alive.yaml
