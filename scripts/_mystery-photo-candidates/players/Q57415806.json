@@ -112,5 +112,16 @@
   "list": [],
   "single": true,
   "at": "2026-12-03T20:24:42.375Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q57415806 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "under 400 px, or very wide": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T20:21:13.439Z"
  }
 }

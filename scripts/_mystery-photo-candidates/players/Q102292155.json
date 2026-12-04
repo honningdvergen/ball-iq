@@ -98,5 +98,22 @@
   "list": [],
   "at": "2026-12-04T08:50:35.811Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Матч «Динамо» - «Барселона» 0-4. 24 ноября 2020 года — 1166746.jpg",
+   "depicts: also in a category of another player (\"Philippe Coutinho\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q102292155 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:22:57.418Z"
  }
 }

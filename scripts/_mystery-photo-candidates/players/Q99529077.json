@@ -260,5 +260,28 @@
   "list": [],
   "at": "2026-12-04T08:44:20.586Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Liverpool Players 04012026 (6).jpg",
+   "depicts: also in a category of another player (\"Joe Gomez\")",
+   ""
+  ],
+  [
+   "Liverpool Players 04012026 (5).jpg",
+   "depicts: also in a category of another player (\"Joe Gomez\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q99529077 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:21:19.413Z"
  }
 }

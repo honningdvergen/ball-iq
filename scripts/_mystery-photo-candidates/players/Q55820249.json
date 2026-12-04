@@ -160,6 +160,16 @@
    "Fulham Corner-Kick 09052026 (1).jpg",
    "its text names another player",
    "\"ryan christie\""
+  ],
+  [
+   "Manchester United v Arsenal, 2 December 2021 (18).jpg",
+   "depicts: also in a category of another player (\"Ben White (association football player born 1997)\")",
+   ""
+  ],
+  [
+   "Manchester United v Arsenal, 2 December 2021 (15).jpg",
+   "depicts: also in a category of another player (\"Ben White (association football player born 1997)\")",
+   ""
   ]
  ],
  "candidates": [
@@ -1682,5 +1692,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:26:19.451Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q55820249 filetype:bitmap filew:>499",
+  "found": 29,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "it depicts another player too": 15,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:22:05.416Z"
  }
 }

@@ -116,20 +116,89 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "Khusanov ASSE RCL 2425.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Khusanov_ASSE_RCL_2425.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Khusanov_ASSE_RCL_2425.jpg/500px-Khusanov_ASSE_RCL_2425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 828,
+    "original": false
+   },
+   "original": {
+    "w": 965,
+    "h": 1599,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Khusanov_ASSE_RCL_2425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Paté kroute",
+   "date": "2024-10-19",
+   "object": "Khusanov ASSE RCL 2425",
+   "desc": "Khusanov ASSE RCL 2425",
+   "cats": [
+    "AS Saint-Étienne v RC Lens, 19 October 2024",
+    "Abdukodir Khusanov"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "khusanovassercl2425",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "965 x 1599: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Uzbeks of 20’s century and modern times.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Uzbeks_of_20%E2%80%99s_century_and_modern_times.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Uzbeks_of_20%E2%80%99s_century_and_modern_times.png/500px-Uzbeks_of_20%E2%80%99s_century_and_modern_times.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1350,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Uzbeks_of_20%E2%80%99s_century_and_modern_times.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "1. File:Lens - Torino FC (02-08-2023) 58.jpg Author: LensOuest License: CC BY-SA 4.0 Subject: A modern Uzbek football supporter. 2. File:Types of Nationalities ",
+   "date": "2025-07-09",
+   "object": "Uzbeks of 20’s century and modern times",
+   "desc": "Uzbeks of 20’s century and modern times",
+   "cats": [
+    "Uzbeks"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "uzbeksof20scenturyandmoderntimes",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1080 x 1350: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-03T18:21:48.020Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T03:25:11.616Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -191,5 +260,16 @@
   "list": [],
   "at": "2026-12-04T08:37:08.477Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q111479885 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "it depicts another player too": 4
+  },
+  "added": 2,
+  "at": "2026-12-04T20:19:59.420Z"
  }
 }

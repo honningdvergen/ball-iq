@@ -595,20 +595,52 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 8,
+   "file": "BHA 5 v Espanyol 1 pre season 30 07 2022 167 (Mitoma driblando).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_167_(Mitoma_driblando).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/BHA_5_v_Espanyol_1_pre_season_30_07_2022_167_%28Mitoma_driblando%29.jpg/500px-BHA_5_v_Espanyol_1_pre_season_30_07_2022_167_%28Mitoma_driblando%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 440,
+    "original": false
+   },
+   "original": {
+    "w": 1656,
+    "h": 1456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/BHA_5_v_Espanyol_1_pre_season_30_07_2022_167_%28Mitoma_driblando%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 16:46:17",
+   "object": "BHA 5 v Espanyol 1 pre season 30 07 2022 167 (Mitoma driblando)",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Jofre Carreras",
+    "Kaoru Mitoma",
+    "Óscar Gil Regaño"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bha5vespanyol1preseason30072022167mitomadriblando",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1656 x 1456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 7,
  "at": "2026-12-03T18:18:40.092Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T03:21:59.740Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 7,
-  "pass": 2,
-  "clean": 1,
-  "best": "Kaoru Mitoma (2022).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -671,5 +703,18 @@
   "list": [],
   "at": "2026-12-04T08:33:46.172Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q44395063 filetype:bitmap filew:>499",
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "it depicts another player too": 6,
+   "art, by its name": 1,
+   "under 400 px, or very wide": 4
+  },
+  "added": 1,
+  "at": "2026-12-04T20:19:15.421Z"
  }
 }

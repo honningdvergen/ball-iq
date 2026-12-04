@@ -173,20 +173,291 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_17.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Sweden-Slovenia_Nations_League_2022-09-27_17.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 486,
+    "original": false
+   },
+   "original": {
+    "w": 5700,
+    "h": 5546,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Sweden-Slovenia_Nations_League_2022-09-27_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 20:53:01",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 17",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "Dejan Kulusevski",
+    "Sweden-Slovenia Nations League 2022-09-27"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "swedenslovenianationsleague2022092717",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "5700 x 5546: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 19.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_19.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Sweden-Slovenia_Nations_League_2022-09-27_19.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 539,
+    "original": false
+   },
+   "original": {
+    "w": 5382,
+    "h": 5804,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Sweden-Slovenia_Nations_League_2022-09-27_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 20:50:48",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 19",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "Dejan Kulusevski",
+    "Gregor Sikošek",
+    "Sweden-Slovenia Nations League 2022-09-27"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "swedenslovenianationsleague2022092719",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "5382 x 5804: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 18.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_18.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Sweden-Slovenia_Nations_League_2022-09-27_18.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 417,
+    "original": false
+   },
+   "original": {
+    "w": 3237,
+    "h": 2698,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Sweden-Slovenia_Nations_League_2022-09-27_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 20:52:58",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 18",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "Dejan Kulusevski",
+    "Sweden-Slovenia Nations League 2022-09-27"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "swedenslovenianationsleague2022092718",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3237 x 2698: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 23.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_23.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Sweden-Slovenia_Nations_League_2022-09-27_23.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 338,
+    "original": false
+   },
+   "original": {
+    "w": 5802,
+    "h": 3918,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Sweden-Slovenia_Nations_League_2022-09-27_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 22:08:17",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 23",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "Dejan Kulusevski",
+    "Sweden-Slovenia Nations League 2022-09-27"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "swedenslovenianationsleague2022092723",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "5802 x 3918: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 59.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_59.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sweden-Slovenia_Nations_League_2022-09-27_59.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 424,
+    "original": false
+   },
+   "original": {
+    "w": 7716,
+    "h": 6548,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Sweden-Slovenia_Nations_League_2022-09-27_59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 20:51:10",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 59",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "Dejan Kulusevski",
+    "Sweden-Slovenia Nations League 2022-09-27"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "swedenslovenianationsleague2022092759",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "7716 x 6548: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 8.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_8.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Sweden-Slovenia_Nations_League_2022-09-27_8.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 343,
+    "original": false
+   },
+   "original": {
+    "w": 6140,
+    "h": 4216,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Sweden-Slovenia_Nations_League_2022-09-27_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 21:15:43",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 8",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "Dejan Kulusevski",
+    "Sweden-Slovenia Nations League 2022-09-27"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "swedenslovenianationsleague202209278",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "6140 x 4216: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 82.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_82.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Sweden-Slovenia_Nations_League_2022-09-27_82.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 419,
+    "original": false
+   },
+   "original": {
+    "w": 6158,
+    "h": 5164,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Sweden-Slovenia_Nations_League_2022-09-27_82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 20:53:22",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 82",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "Dejan Kulusevski",
+    "Sweden-Slovenia Nations League 2022-09-27"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "swedenslovenianationsleague2022092782",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "6158 x 5164: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-03T18:21:40.255Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T03:25:09.724Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -269,5 +540,16 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:25:53.551Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q59914139 filetype:bitmap filew:>499",
+  "found": 21,
+  "removed": {
+   "it depicts another player too": 6,
+   "already in his list, or already set aside there": 8
+  },
+  "added": 7,
+  "at": "2026-12-04T20:19:53.422Z"
  }
 }
