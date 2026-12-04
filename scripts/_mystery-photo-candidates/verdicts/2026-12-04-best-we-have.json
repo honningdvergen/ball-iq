@@ -1,0 +1,1081 @@
+{
+ "by": "Alex",
+ "on": "2026-12-04",
+ "page": "https://claude.ai/artifact/CYzkQCkZg6tTEc5biBNZjo (version 1)",
+ "note": "Best-we-have frames: well-known players with nothing at the top-level or near-miss bar, shown with their least-turned usable frame. Alex tapped Approve or Reject; read back from the page database. review-set.json holds the exact file, crop and face box of each circle. decisions/ is in the shape scripts/apply-mystery-photo-approvals.mjs reads. Not yet in src/data.",
+ "approved": 171,
+ "rejected": 149,
+ "undecided": [
+  "Takumi Minamino",
+  "Adam Hložek"
+ ],
+ "approvedList": [
+  "Olivier Giroud",
+  "Ángel Di María",
+  "Juan Mata",
+  "Achraf Hakimi",
+  "Alexis Sánchez",
+  "Bukayo Saka",
+  "Jamie Vardy",
+  "Federico Valverde",
+  "Phil Foden",
+  "Rodrygo",
+  "Masato Morishige",
+  "Raphinha",
+  "Shūichi Gonda",
+  "Lucas Hernandez",
+  "Dušan Vlahović",
+  "Juan Cuadrado",
+  "Mū Kanazaki",
+  "Kieran Trippier",
+  "Éver Banega",
+  "Florian Wirtz",
+  "Andy Robertson",
+  "Nicolò Barella",
+  "Breel Embolo",
+  "Scott McTominay",
+  "Yerry Mina",
+  "Nuno Mendes",
+  "Ayase Ueda",
+  "Corentin Tolisso",
+  "Loris Karius",
+  "Denís Suárez",
+  "Hidemasa Morita",
+  "Thomas Partey",
+  "Aleksandr Golovin",
+  "Anthony Gordon",
+  "Christopher Nkunku",
+  "Diogo Dalot",
+  "Noussair Mazraoui",
+  "Justin Kluivert",
+  "Xavi Simons",
+  "Exequiel Palacios",
+  "Giovanni Di Lorenzo",
+  "Chris Wood",
+  "Gerónimo Rulli",
+  "Martín Zubimendi",
+  "Ron-Robert Zieler",
+  "Malo Gusto",
+  "Jack Butland",
+  "Joel Campbell",
+  "Amad Diallo",
+  "Dean Henderson",
+  "Isaac Cuenca",
+  "Sven Ulreich",
+  "Robert Sánchez",
+  "Harvey Elliott",
+  "Ruben Loftus-Cheek",
+  "Warren Zaïre-Emery",
+  "Ørjan Nyland",
+  "Juan Musso",
+  "Antoine Semenyo",
+  "Dominic Solanke",
+  "Dean Huijsen",
+  "Kevin Volland",
+  "Nikola Milenković",
+  "Pascal Groß",
+  "Daniele Rugani",
+  "Benjamin Henrichs",
+  "Lukas Hradecky",
+  "Yan Diomande",
+  "Aïssa Mandi",
+  "Pervis Estupiñán",
+  "Axel Disasi",
+  "Matvey Safonov",
+  "Trevoh Chalobah",
+  "Amine Gouiri",
+  "Santiago Giménez",
+  "Borja Mayoral",
+  "Brian Brobbey",
+  "Julio César Enciso",
+  "Paddy McNair",
+  "Taiwo Awoniyi",
+  "Matty Cash",
+  "Igor Thiago",
+  "Willian Pacho",
+  "Zdravko Kuzmanović",
+  "Christian Kabasele",
+  "Ricardo Pereira",
+  "Sergi Samper",
+  "Joachim Andersen",
+  "Florian Neuhaus",
+  "Leo Østigård",
+  "Ozan Kabak",
+  "Maximilian Beier",
+  "James Trafford",
+  "Haji Wright",
+  "Borna Sosa",
+  "Nordi Mukiele",
+  "Mert Müldür",
+  "Iliman Ndiaye",
+  "Łukasz Teodorczyk",
+  "Antonio Sanabria",
+  "Marius Wolf",
+  "Facundo Medina",
+  "Víctor Muñoz",
+  "Mattia Destro",
+  "Carlos Zambrano",
+  "Juanmi Jiménez",
+  "Harvey Barnes",
+  "Jaka Bijol",
+  "Maghnes Akliouche",
+  "Robin Knoche",
+  "Matt Targett",
+  "Dávid Hancko",
+  "Joey Veerman",
+  "Tim Matavž",
+  "Rayan",
+  "Adam Wharton",
+  "Alfred Duncan",
+  "Morten Thorsby",
+  "Nicola Sansone",
+  "Neal Maupay",
+  "Verónica Boquete",
+  "Chris Führich",
+  "Allan Nyom",
+  "Loïc Bade",
+  "Robin Risser",
+  "Oliver Burke",
+  "Ismael Díaz",
+  "Alex Teixeira",
+  "Gastón Silva",
+  "Lucas Tousart",
+  "Albert Sambi Lokonga",
+  "Lewis Ferguson",
+  "Nathan Ngoy",
+  "Matias Fernandez-Pardo",
+  "Suat Serdar",
+  "Yann Aurel Bisseck",
+  "Julián Araujo",
+  "Gessime Yassine",
+  "Simon Terodde",
+  "Daniel Schwaab",
+  "Jorge Carrascal",
+  "Montassar Talbi",
+  "Zakaria El Ouahdi",
+  "Ji So-Yun",
+  "Rodrigo Riquelme",
+  "Luc de Fougerolles",
+  "Wayne Rooney",
+  "Riyad Mahrez",
+  "Edwin van der Sar",
+  "Carlos Tevez",
+  "David Silva",
+  "Giorgio Chiellini",
+  "Diego Costa",
+  "Samuel Umtiti",
+  "Darijo Srna",
+  "Tomáš Rosický",
+  "Adriano",
+  "Glen Johnson",
+  "André Ayew",
+  "Marko Marin",
+  "Mike Havenaar",
+  "Ola Aina",
+  "Jaroslav Drobný",
+  "Pajtim Kasami",
+  "Dorian Babunski",
+  "Thierry Henry",
+  "Lev Yashin",
+  "Bobby Charlton",
+  "Gary Neville",
+  "Omar Sívori",
+  "Daniel Passarella"
+ ],
+ "rejectedList": [
+  {
+   "id": "Q368441",
+   "name": "James Rodríguez",
+   "file": "James Rodríguez (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q152377",
+   "name": "Marco Reus",
+   "file": "Marco Reus 2014.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q192671",
+   "name": "Arturo Vidal",
+   "file": "Arturo Vidal 2019 03 17 1.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q165772",
+   "name": "Harry Maguire",
+   "file": "Harry Maguire 17-12-2016 1.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q294951",
+   "name": "Christian Eriksen",
+   "file": "Christian Eriksen v Arsenal 1314.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q3529022",
+   "name": "Timo Werner",
+   "file": "Timo werner.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q29491",
+   "name": "Chris Smalling",
+   "file": "CSKA-MU 2017 (8).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q3195361",
+   "name": "Kepa Arrizabalaga",
+   "file": "Kepa Arrizabalaga 29122024 (1).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q28801927",
+   "name": "Cody Gakpo",
+   "file": "Cody Gakpo Liverpool FC 20261103 (1).JPG",
+   "why": "not top level"
+  },
+  {
+   "id": "Q26704703",
+   "name": "Federico Chiesa",
+   "file": "Federico Chiesa 06042025 (1).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q59490",
+   "name": "Serge Gnabry",
+   "file": "Rusu21vsGeru21 (1).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q558890",
+   "name": "Shusaku Nishikawa",
+   "file": "Shusaku Nishikawa 2026.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q14947422",
+   "name": "Héctor Bellerín",
+   "file": "Hector Bellerin.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q326240",
+   "name": "Ross Barkley",
+   "file": "Ross Barkley6.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q56332606",
+   "name": "Ronald Araújo",
+   "file": "Матч «Динамо» - «Барселона» 0-1. 2 листопада 2021 року — 1289463 (Ronald Araújo).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q16972254",
+   "name": "Dani Ceballos",
+   "file": "Dani Ceballos, Real Madrid, 2022.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q21484766",
+   "name": "Ademola Lookman",
+   "file": "Ademola Lookman (2019).jpg",
+   "why": "looks too old"
+  },
+  {
+   "id": "Q19956709",
+   "name": "Dominic Calvert-Lewin",
+   "file": "Dominic Calvert-Lewin 13092025 (4).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q27476",
+   "name": "Florian Thauvin",
+   "file": "FRA-ARG (6).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q24084301",
+   "name": "Donyell Malen",
+   "file": "Donyell Malen 2021.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q99617367",
+   "name": "Francisco Conceição",
+   "file": "Francisco Conceição.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q80712",
+   "name": "Michael Keane",
+   "file": "Michael Keane 2.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q15999945",
+   "name": "Nick Pope",
+   "file": "Nick Pope 18-01-2014 1.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q27469970",
+   "name": "Robin Le Normand",
+   "file": "Robin Le Normand 2122.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q28561068",
+   "name": "Alessandro Bastoni",
+   "file": "Norway Italy - June 2025 B 35 - Bastoni (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q357912",
+   "name": "Tom Heaton",
+   "file": "Tom Heaton.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q24050378",
+   "name": "Tammy Abraham",
+   "file": "Tammy Abraham 20160511.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q44737408",
+   "name": "Conor Gallagher",
+   "file": "Conor Gallagher 2024 (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q53952196",
+   "name": "Jurriën Timber",
+   "file": "JURRIEN TIMBER.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q97999586",
+   "name": "Riccardo Calafiori",
+   "file": "1 Riccardo Calafiori 2026 (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q66358",
+   "name": "Jannik Vestergaard",
+   "file": "Jannik Vestergaard 24082024.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q6373051",
+   "name": "Karol Linetty",
+   "file": "Karol Linetty 2013.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q21622039",
+   "name": "Alex Meret",
+   "file": "Alex Meret.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q21622362",
+   "name": "Matteo Pessina",
+   "file": "Matteo Pessina.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q28872567",
+   "name": "Nayef Aguerd",
+   "file": "Nayef Aguerd2023 (cropped).jpeg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q44395063",
+   "name": "Kaoru Mitoma",
+   "file": "Kaoru Mitoma (2022).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q348813",
+   "name": "Fraser Forster",
+   "file": "Fraser Forster 09052026 (1).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q36184031",
+   "name": "Gregor Kobel",
+   "file": "Gregor Kobel in October 2026, match against Sabah 05.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q99529077",
+   "name": "Giorgi Mamardashvili",
+   "file": "Giorgi Mamardashvili 04012026 (2).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q822781",
+   "name": "Jonas Hofmann",
+   "file": "Jonas Hofmann 2013 in Wilhelmshaven.jpeg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q4162928",
+   "name": "Marko Dmitrović",
+   "file": "Marko Dmitrovic (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q42328360",
+   "name": "Lutsharel Geertruida",
+   "file": "Go Ahead Eagles - Feyenoord - 53679251479 (Lutsharel Geertruida).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q49561427",
+   "name": "Bryan Mbeumo",
+   "file": "Bryan Mbeumo 2018.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q55820249",
+   "name": "Emile Smith Rowe",
+   "file": "Emile Smith Rowe 04032026 (1).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q18637185",
+   "name": "Sofiane Boufal",
+   "file": "Boufal.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q18224850",
+   "name": "Guido Rodríguez",
+   "file": "Guido Rodríguez Of West Ham United.jpeg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q18614641",
+   "name": "Ainsley Maitland-Niles",
+   "file": "Ainsley Maitland-Niles*.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q69812902",
+   "name": "Micky van de Ven",
+   "file": "Micky van de Ven FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021) 21 (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q16239602",
+   "name": "Lukas Klostermann",
+   "file": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3669 by Stepro.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q21055388",
+   "name": "Stefano Sensi",
+   "file": "St. Sensi.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q27019988",
+   "name": "Axel Tuanzebe",
+   "file": "Axel Tuanzebe 29112025 (1).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q123289726",
+   "name": "Franco Mastantuono",
+   "file": "Franco Mastantuono in 2025.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q17517223",
+   "name": "Vanja Milinković-Savić",
+   "file": "Vanja Milinković-Savić.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q20047360",
+   "name": "Joelinton",
+   "file": "Joelinton (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q20994107",
+   "name": "Maxi Gómez",
+   "file": "Maxi Gomez 2020.png",
+   "why": "not top level"
+  },
+  {
+   "id": "Q276428",
+   "name": "Ralf Fährmann",
+   "file": "Ralf Fährmann 2013-06-29.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q351797",
+   "name": "Emiliano Insúa",
+   "file": "EmilianoInsua.JPG",
+   "why": "not top level"
+  },
+  {
+   "id": "Q56183407",
+   "name": "Loïs Openda",
+   "file": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2703 (Loïs Openda).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q86835512",
+   "name": "Radu Drăgușin",
+   "file": "Radu Drăgușin 25072026 (2).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q2668870",
+   "name": "Christian Günter",
+   "file": "Christian Günter (2025 - 1).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q22001795",
+   "name": "Arnaut Danjuma",
+   "file": "Arnaut danjuma groeneveld-1589618839.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q53996595",
+   "name": "Quinten Timber",
+   "file": "Quinten Timber.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q694852",
+   "name": "Mitchell Weiser",
+   "file": "2014-05-18 Mitchell Weiser.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q2245840",
+   "name": "Yaya Sanogo",
+   "file": "Yaya Sanogo 27-02-2016 1.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q4459692",
+   "name": "Ryan Mason",
+   "file": "Ryan Mason 04102025 (3).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q21584736",
+   "name": "Sadiq Umar",
+   "file": "SD Negreira - Real Sociedad, Copa do Rei 2025-26 06 - Umar Sadiq.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q21620666",
+   "name": "Tosin Adarabioyo",
+   "file": "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 58 (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q47658470",
+   "name": "Joe Rodon",
+   "file": "Joe Rodon 15032025 (5).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q64627435",
+   "name": "Caoimhín Kelleher",
+   "file": "Caoimhín Kelleher 02082025 (4).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q24451748",
+   "name": "Reinildo Mandava",
+   "file": "Reinildo Mandava.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q86312",
+   "name": "Rani Khedira",
+   "file": "Rani Khedira 2023.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q720879",
+   "name": "Ibrahima Traoré",
+   "file": "Ibrahima traore1.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q3335491",
+   "name": "Nampalys Mendy",
+   "file": "Nampalys Mendy 03042026 (4).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q6792066",
+   "name": "Matz Sels",
+   "file": "Matz Sels 22122025 (2).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q16236700",
+   "name": "Ryan Christie",
+   "file": "Ryan Christie Scotland v Bolivia 6 June 2026-112.jpg",
+   "why": "bad crop"
+  },
+  {
+   "id": "Q22910803",
+   "name": "Kōki Machida",
+   "file": "Koki Machida USG 2024.jpg",
+   "why": null
+  },
+  {
+   "id": "Q36318897",
+   "name": "Justin Bijlow",
+   "file": "Go Ahead Eagles - Feyenoord - 53679350950 (Justin Bijlow).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q19594166",
+   "name": "Saša Lukić",
+   "file": "Saša Lukić 20042025 (6).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q867245",
+   "name": "Saphir Taïder",
+   "file": "Saphir Taider Impact de Montréal.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q41800131",
+   "name": "Omar Alderete",
+   "file": "Omar Alderete 05092026 (5).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q50825738",
+   "name": "Rayan Aït-Nouri",
+   "file": "Rayan Aït-Nouri playing for Algeria in 2024 (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q59065",
+   "name": "Adam Smith",
+   "file": "Adam Smith 27122025 (1).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q107031318",
+   "name": "Conor Bradley",
+   "file": "Northern Ireland national football team in 2021 (Conor Bradley).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q14637461",
+   "name": "Enes Ünal",
+   "file": "Enes Ünal 09052026 (3).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q687140",
+   "name": "Leonardo Bittencourt",
+   "file": "LeonardoBittencourt (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q2811689",
+   "name": "Marcos Lopes",
+   "file": "Marcos Lopes (LOSC Lille).JPG",
+   "why": "not top level"
+  },
+  {
+   "id": "Q3177357",
+   "name": "Jeremy Toljan",
+   "file": "Rusu21vsGeru21 (2).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q110458872",
+   "name": "Cristhian Mosquera",
+   "file": "2 Cristhian Mosquera (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q14551682",
+   "name": "Levin Öztunalı",
+   "file": "Levin-Oeztunali.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q357285",
+   "name": "Frederik Sørensen",
+   "file": "Frederik Hillesborg Sørensen.JPG",
+   "why": "not top level"
+  },
+  {
+   "id": "Q531433",
+   "name": "Samir Ujkani",
+   "file": "Samir Ujkani.JPG",
+   "why": "not top level"
+  },
+  {
+   "id": "Q26251403",
+   "name": "James Justin",
+   "file": "James Justin 24082024.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q27881421",
+   "name": "Riccardo Orsolini",
+   "file": "Riccardo Orsolini.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q66738004",
+   "name": "Fábio Silva",
+   "file": "Fabio Silva (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q108000402",
+   "name": "Dango Ouattara",
+   "file": "Dango Ouattara 29122024 (1).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q317347",
+   "name": "Abdul Majeed Waris",
+   "file": "Abdul Majeed Waris 2013.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q91531",
+   "name": "Odysseas Vlachodimos",
+   "file": "Odisseas vlachodimos.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q422012",
+   "name": "Andrea Petagna",
+   "file": "Andrea Petagna 01.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q63228677",
+   "name": "Jacob Ramsey",
+   "file": "Jacob Ramsey 24052026 (2).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q2269948",
+   "name": "Kiko Femenía",
+   "file": "Kiko Femenía.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q96182871",
+   "name": "Christos Tzolis",
+   "file": "Christos Tzolis 2020.png",
+   "why": "not top level"
+  },
+  {
+   "id": "Q98431212",
+   "name": "Đorđe Petrović",
+   "file": "Đorđe Petrović 27122025 (8).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q326387",
+   "name": "Léo Baptistão",
+   "file": "Léo Baptistão - 01.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q177595",
+   "name": "Timothée Kolodziejczak",
+   "file": "Timothée Kolodziejczak asse rcl 20 21.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q16236289",
+   "name": "Tom Lawrence",
+   "file": "Lawrence at Yeovil 2014-05-04 17-44.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q512820",
+   "name": "Artem Kravets",
+   "file": "Матч «Черноморец» - «Динамо». 0-2. 04 апреля 2015 года — 542541.jpg",
+   "why": null
+  },
+  {
+   "id": "Q3496583",
+   "name": "Tomáš Koubek",
+   "file": "Zenit-SpartaPrag (6).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q83632882",
+   "name": "Kiernan Dewsbury-Hall",
+   "file": "Kiernan Dewsbury-Hall 20042025 (2).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q108776426",
+   "name": "Filip Jörgensen",
+   "file": "Filip Jörgensen 20042025 (1).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q122789696",
+   "name": "Robin Roefs",
+   "file": "Robin Roefs 05092026 (12).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q15054978",
+   "name": "Harrison Reed",
+   "file": "Harrison Reed 04012026 (1).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q513874",
+   "name": "José Ángel Crespo",
+   "file": "José Ángel Crespo.JPG",
+   "why": "not top level"
+  },
+  {
+   "id": "Q98102459",
+   "name": "Lucas Chevalier",
+   "file": "Chevalier ASSE losc 2425 (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q114826394",
+   "name": "Archie Gray",
+   "file": "Rangers v Tottenham Hotspur - 54202663229 (Archie Gray).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q6757719",
+   "name": "Marco Sportiello",
+   "file": "Marco Sportiello (cropped).JPG",
+   "why": "not top level"
+  },
+  {
+   "id": "Q16239659",
+   "name": "Oli McBurnie",
+   "file": "Oli McBurnie 17102026 (6).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q15627096",
+   "name": "Tim Kleindienst",
+   "file": "Kleindienst, Tim Heidenheim 16-17 (3) WP (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q20829745",
+   "name": "Ben Godfrey",
+   "file": "Ben Godfrey 15-08-2015 1.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q56292818",
+   "name": "Frank Onyeka",
+   "file": "Frank Onyeka 2025.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q115399505",
+   "name": "Yankuba Minteh",
+   "file": "Yankuba Minteh 24012026 (3).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q27528",
+   "name": "Sambou Yatabaré",
+   "file": "Yatabare.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q18589006",
+   "name": "Kevin Lasagna",
+   "file": "Kevin Lasagna Udinese.JPG",
+   "why": "bad crop"
+  },
+  {
+   "id": "Q19361375",
+   "name": "Almamy Touré",
+   "file": "AlmamyToure (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q19831784",
+   "name": "Luca Waldschmidt",
+   "file": "Luca Waldschmidt.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q26212017",
+   "name": "Vitaly Janelt",
+   "file": "Vitaly Janelt 05092026 (4).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q55865033",
+   "name": "Maxence Caqueret",
+   "file": "Maxence Caqueret (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q20110",
+   "name": "Francesco Totti",
+   "file": "KL-2018 (7).jpg",
+   "why": "bad crop"
+  },
+  {
+   "id": "Q80471",
+   "name": "Miroslav Klose",
+   "file": "Miroslav Klose Portrait.JPG",
+   "why": "not top level"
+  },
+  {
+   "id": "Q43926",
+   "name": "Andrea Pirlo",
+   "file": "Andrea Pirlo Dubai 2012.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q19518278",
+   "name": "Diogo Jota",
+   "file": "Diogo Jota 2018.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q1916",
+   "name": "Patrice Evra",
+   "file": "Patrice Evra 2008.jpeg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q294806",
+   "name": "César Azpilicueta",
+   "file": "CésarAzpilicuetaDecember2016.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q187238",
+   "name": "Tim Cahill",
+   "file": "Tim Cahill.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q174486",
+   "name": "Antonio Valencia",
+   "file": "AntonioValencia2022.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q17493",
+   "name": "Thiago Alcântara",
+   "file": "Thiago Training FC Bayern München-3.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q295797",
+   "name": "Kasper Schmeichel",
+   "file": "Kasper Schmeichel 2021.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q76089",
+   "name": "Diego Milito",
+   "file": "Diego Milito - Inter Mailand (2).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q15199",
+   "name": "Jack Wilshere",
+   "file": "Jack Wilshere 2021 (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q310598",
+   "name": "Marcus Tulio Tanaka",
+   "file": "Flickr - tpower1978 - World Cup Qualifiers (3).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q331957",
+   "name": "Yasuyuki Konno",
+   "file": "Yasuyuki Konno 2017.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q380692",
+   "name": "Ryoichi Maeda",
+   "file": "Ryoichi Maeda.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q208638",
+   "name": "Simon Kjær",
+   "file": "Simon Kjær (LOSC Lille) (cropped).JPG",
+   "why": "not top level"
+  },
+  {
+   "id": "Q192913",
+   "name": "Martin Škrtel",
+   "file": "Škrtel Slovakia.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q327205",
+   "name": "Alexander Merkel",
+   "file": "Alexander Merkel Watford training 06.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q126503",
+   "name": "Filippo Inzaghi",
+   "file": "Filippo Inzaghi.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q164676",
+   "name": "Makoto Hasebe",
+   "file": "MakotoHasebe (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q151853",
+   "name": "Mark van Bommel",
+   "file": "Mark van Bommel.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q331984",
+   "name": "Yuki Abe",
+   "file": "Yuki Abe 7.05.2011.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q354529",
+   "name": "Massimiliano Allegri",
+   "file": "Massimiliano Allegri USA 2012.jpg",
+   "why": "not top level"
+  }
+ ]
+}
