@@ -333,5 +333,18 @@
   "clean": 1,
   "best": "2018-02-22 Entrainement excel-29 Taiwo Awoniyi.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"taiwo awoniyi\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "a scene, by its name": 3,
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T06:03:08.144Z"
  }
 }
