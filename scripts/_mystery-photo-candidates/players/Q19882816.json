@@ -82,5 +82,21 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:28:50.707Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 14,
+  "removed": {
+   "under 400 px, or very wide": 4,
+   "also in another person's category": 8,
+   "face: low face confidence": 1,
+   "face: soft or blurred face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T07:46:01.087Z",
+  "sharpFloor": 600
  }
 }
