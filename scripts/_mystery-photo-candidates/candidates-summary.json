@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:11:50.664Z",
+ "generated": "2026-12-04T07:20:26.873Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -12,7 +12,7 @@
  "done": 1305,
  "notDone": [],
  "candidates": {
-  "total": 6456,
+  "total": 6457,
   "min": 0,
   "median": 3,
   "max": 126
@@ -1664,13 +1664,6 @@
    "why": "no file passes the text rules"
   },
   {
-   "id": "Q18156147",
-   "name": "Pierluigi Gollini",
-   "era": "playing now",
-   "rank": 5558,
-   "why": "no file passes the text rules"
-  },
-  {
    "id": "Q611923",
    "name": "Pizzi",
    "era": "playing now",
@@ -1917,8 +1910,8 @@
   }
  ],
  "requests": {
-  "lines": 21161,
-  "ok": 20894,
+  "lines": 21181,
+  "ok": 20914,
   "s429": 2,
   "s503": 35,
   "noAnswer": 0
@@ -1950,7 +1943,7 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 1305,
+  "measuredPlayers": 1304,
   "withCleanFrame": 427,
   "withPassingFrame": 628,
   "noPassingFrame": [
@@ -5035,11 +5028,6 @@
     "candidates": 1
    },
    {
-    "id": "Q18156147",
-    "name": "Pierluigi Gollini",
-    "candidates": 0
-   },
-   {
     "id": "Q611923",
     "name": "Pizzi",
     "candidates": 0
@@ -5374,9 +5362,9 @@
   ]
  },
  "wider": {
-  "searched": 982,
-  "withNew": 51,
-  "added": 161
+  "searched": 985,
+  "withNew": 52,
+  "added": 162
  },
  "players": [
   {
@@ -19918,10 +19906,8 @@
    "rank": 5558,
    "category": "Pierluigi Gollini",
    "listed": 3,
-   "candidates": 0,
-   "measuredOnMac": 0,
-   "cloudPass": 0,
-   "cloudClean": 0
+   "candidates": 1,
+   "measuredOnMac": 0
   },
   {
    "id": "Q515938",
