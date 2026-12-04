@@ -6248,7 +6248,7 @@ ${rail}
 <p class="cd-note">Coming soon: Segunda, 2. Bundesliga, Serie B, Ligue 2…</p>
 </aside>
 <div class="cd-main">
-<div class="cd-search">${searchIcon}<input id="cdq" type="search" placeholder="Type to filter clubs: name, code or league…" aria-label="Filter clubs" autocomplete="off" /></div>
+<div class="cd-search">${searchIcon}<input id="cdq" type="search" placeholder="Club name, code or league" aria-label="Filter clubs by name, code or league" autocomplete="off" /></div>
 <div class="cd-pop"><span class="cd-pop-t">🔥 Popular</span>
 ${pills}
 </div>
