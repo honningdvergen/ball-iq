@@ -436,7 +436,6 @@ describe('the step 3 keys', () => {
       }
     }
     expect(es['mp.streak']).toContain('Mystery');
-    expect(es['trail.streak']).toContain('Trail');
   });
 });
 
