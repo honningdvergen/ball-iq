@@ -388,5 +388,19 @@
   "clean": 4,
   "best": "Leo Ostigard Morocco v Norway 7 June 2026-42.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"leo ostigard\" filetype:bitmap filew:>499",
+   "\"leo skiri ostigard\" filetype:bitmap filew:>499"
+  ],
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "outside his category: his whole name not in its file name or title": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T06:58:56.409Z"
  }
 }
