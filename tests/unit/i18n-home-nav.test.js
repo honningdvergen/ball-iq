@@ -141,6 +141,11 @@ vi.mock('../../src/lib/mysteryPlayer.js', async (orig) => ({
 vi.mock('../../src/lib/footleNumber.js', async (orig) => ({ ...(await orig()), getFootleNumber: () => 150 }));
 
 const { renderAll, SCENARIOS } = await import('./i18n-home-nav.scenarios.js');
+// INTENDED CHANGE, 4 Dec 2026 (round 11: no long dash in English copy). 13 of 22 entries moved,
+// the Home scenarios that print a done row name or the app banner line, and only those. The rule, exact: each en.js key whose value lost its spaced long dash
+// has its old template (placeholders captured as printed) rewritten to its new one, React-escaped.
+// The golden was proven to re-serialise byte for byte first, and the old golden rewritten by that
+// rule equals the new render byte for byte. Script: r11c/golden.py in the round 11 scratchpad.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-home-nav.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context: a 15 KB "expected"
@@ -216,7 +221,7 @@ const STEP2_EN = {
   'home.row.continue': "Continue",
   'home.row.open': "Open",
   'home.row.doneScore': "Done · {score}",
-  'home.row.ariaReview': "Today's {mode}: done — review",
+  'home.row.ariaReview': "Today's {mode}: done. Review",
   'home.footle.solved': "Solved in {n}",
   'home.footle.lost': "Out of guesses",
   'home.footle.inProgress': "In progress · {n} of 6",
@@ -228,7 +233,7 @@ const STEP2_EN = {
   'home.trail.doneSub': "Done · today's player",
   'home.top10.sub': "Name all ten · 3 lives",
   'home.top10.found': "{n} of 10 found",
-  'home.top10.ariaDone': "Today's Top 10: done, {n} out of 10 — review",
+  'home.top10.ariaDone': "Today's Top 10: done, {n} out of 10. Review",
   'home.mystery.sub': "Guess who from clues",
   'home.mystery.doneSub': "Done · guess who",
   'home.mystery.guessesIn_one': "{count} guess in · keep hunting",
@@ -275,7 +280,7 @@ const STEP2_EN = {
   'home.mode.hotstreakDesc': "60 seconds",
   'home.comingSoon': "Coming soon: {list}",
   'home.appBanner.title': "Take {app} everywhere",
-  'home.appBanner.sub': "Your streak, rating and mates follow your account — on your phone or in any browser.",
+  'home.appBanner.sub': "Your streak, rating and mates follow your account, on your phone or in any browser.",
   'store.appStore.aria': "Download on the App Store",
   'store.appStore.eyebrow': "Download on the",
   'store.play.aria': "Get it on Google Play",

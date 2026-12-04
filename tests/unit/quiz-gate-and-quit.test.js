@@ -25,7 +25,7 @@ describe('timed quiz start + quit (2026-09-06)', () => {
     expect(APP).toMatch(/rich\(lastTwoTied\(t\("quiz\.leaveBody"\)\), \{ score: <strong>\{score\}<\/strong>, n: <strong>\{doneN\}<\/strong> \}\)/);
     // The question on screen counts once answered (2 Dec 2026: three answered read "2 answered").
     expect(APP).toContain('const doneN = idx + (answered ? 1 : 0);');
-    expect(en['quiz.leaveBody']).toBe('{score} right from {n} answered — that\'s lost if you quit.');
+    expect(en['quiz.leaveBody']).toBe('{score} right from {n} answered. That\'s lost if you quit.');
     expect(APP).toMatch(/className="modal-grab"/);
     expect(APP).not.toMatch(/modal-well/);
     expect(CSS).toMatch(/\.modal-overlay\{[^}]*align-items:flex-end/);

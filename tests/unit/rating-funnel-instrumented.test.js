@@ -83,7 +83,7 @@ describe('the rating funnel is measurable end to end', () => {
 
   it('"too easy" does not mute our most engaged players', () => {
     // 16 of 30 reports carrying a pick came from someone who answered
-    // CORRECTLY. "Too easy — gives itself away" is a five-star candidate
+    // CORRECTLY. "Too easy, it gives itself away" is a five-star candidate
     // telling us the bank is beneath them, not a complaint.
     expect(/export function clearBadReviewMoment/.test(REVIEW)).toBe(true);
     expect(/if \(reason === 'too-easy'\) clearBadReviewMoment\(\);/.test(APP)).toBe(true);

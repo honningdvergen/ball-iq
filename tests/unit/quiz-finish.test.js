@@ -132,7 +132,7 @@ describe('under the card: one caption line', () => {
   const css = read('src/app.css');
   it('the rating strip has no outline and no spaced BALL IQ label', async () => {
     const html = await render({ cardDelta: { ratedAfter: true, ratedBefore: false, after: 65, faces: [] } });
-    expect(html).toMatch(/<\/section><section class="dd-one"><div class="results-card-delta" role="status"><span class="rd-body">Rated <span class="rd-num" style="color:var\(--grn-soft\)">65<\/span> — your card is live<\/span><\/div>/);
+    expect(html).toMatch(/<\/section><section class="dd-one"><div class="results-card-delta" role="status"><span class="rd-body">Rated <span class="rd-num" style="color:var\(--grn-soft\)">65<\/span>. Your card is live<\/span><\/div>/);
     expect(html).not.toContain('rd-label');
     const box = rule(css, '.results-card-delta');
     expect(box).not.toMatch(/border|background|padding|max-width/);

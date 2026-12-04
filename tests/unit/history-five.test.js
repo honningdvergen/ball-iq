@@ -188,7 +188,7 @@ describe('past days without a Top 10 list: Mystery Player was already one of the
     expect(row(html, y).marks).toEqual(['tick', 'score', 'tick', 'empty', 'play']);
     // On the phone and in the wide window, and one repair button in each.
     expect(html.match(/<button[^>]*aria-label="Play Yesterday&#x27;s Mystery Player"/g)).toHaveLength(2);
-    expect(html.match(/aria-label="Repair the streak — play yesterday&#x27;s Mystery Player"/g)).toHaveLength(2);
+    expect(html.match(/aria-label="Repair the streak. Play yesterday&#x27;s Mystery Player"/g)).toHaveLength(2);
     // Begun and left, it is the dot and is not offered, as for the other games.
     mystery(y, 'open');
     expect(row(draw(up, repair), y).marks[4]).toBe('dot');

@@ -186,7 +186,7 @@ describe('what the drawing does not show, and still has a place', () => {
     expect(html).toContain('<span class="dd-xpc-n">+50 XP</span>');
     expect(html).not.toContain('dd-list');
     expect(html).not.toContain('<b>Today</b>');
-    expect(html).toContain('<div class="dd-cap"><span class="dd-cap-r">An old puzzle — it doesn’t count toward tomorrow.</span></div>');
+    expect(html).toContain('<div class="dd-cap"><span class="dd-cap-r">This is an old puzzle. It doesn’t count toward tomorrow.</span></div>');
     expect(text(html)).toContain('Share my 5/7');
     // the streak chip is the player's streak as it stands; shields are not shown on an old day
     expect(html).toContain('class="dd-stk');

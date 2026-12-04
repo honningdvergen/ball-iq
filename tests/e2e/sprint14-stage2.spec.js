@@ -107,7 +107,7 @@ test('Daily tab — History renders for a new player (a Today row on a phone, no
     await expect(page.getByText(/Play today, then your recent days show up here/i)
       .filter({ visible: true }).first()).toBeVisible();
     await expect(page.locator('.daily-desktop .hr-streak')).toHaveCount(0);
-    await expect(page.getByRole('group', { name: 'Form — last 14 days' })).toHaveCount(0);
+    await expect(page.getByRole('group', { name: 'Form: last 14 days' })).toHaveCount(0);
   } else {
     // A phone: the streak card is ALWAYS there, at zero too, with its 14
     // squares; under it the Today row offers today's games (two at least:
@@ -116,7 +116,7 @@ test('Daily tab — History renders for a new player (a Today row on a phone, no
     const phone = page.locator('.daily-col-mobile');
     await expect(phone.getByText('0 day streak').first()).toBeVisible();
     await expect(phone.getByText('Play one puzzle to light it', { exact: true })).toBeVisible();
-    const form = page.getByRole('group', { name: 'Form — last 14 days' });
+    const form = page.getByRole('group', { name: 'Form: last 14 days' });
     await expect(form).toHaveCount(1);
     await expect(form.locator('span')).toHaveCount(14);
     await expect(phone.getByText('Each day you play gets a row here', { exact: true })).toBeVisible();
@@ -201,7 +201,7 @@ test('Daily tab — a player WITH history still gets the streak strip', async ({
     await expect(streak).toBeVisible();
     await expect(streak.locator('.hr-form-cell')).toHaveCount(14);
   } else {
-    const form = page.getByRole('group', { name: 'Form — last 14 days' }).filter({ visible: true }).first();
+    const form = page.getByRole('group', { name: 'Form: last 14 days' }).filter({ visible: true }).first();
     await expect(form).toBeVisible();
     await expect(form.locator('span')).toHaveCount(14);
   }

@@ -359,7 +359,7 @@ describe('the finish panel in the "one" layout', () => {
     // the XP card stays, with no figure: the level line takes the left (28 Nov 2026)
     expect(html).toContain('<div class="dd-xpc-top" aria-hidden="true"><span class="dd-xpc-to"><span class="dd-num">70</span> to Non-League</span></div>');
     expect(html).not.toContain('<b>Today</b>');
-    expect(html).toContain('<div class="dd-cap"><span class="dd-cap-r">An old puzzle — it doesn’t count toward tomorrow.</span></div>');
+    expect(html).toContain('<div class="dd-cap"><span class="dd-cap-r">This is an old puzzle. It doesn’t count toward tomorrow.</span></div>');
     // the card of an old puzzle: no XP, the verdict beside the score as it was, the answer under the rows
     expect(html).toContain('<div class="rc-hero"><div class="rc-num"><b>3</b><span>/6</span></div><div class="rc-say"><div class="rc-v">Brilliant</div></div></div>');
     expect(html).toContain('<p class="rc-note">The answer was Joe Bennett</p>');
