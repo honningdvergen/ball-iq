@@ -231,7 +231,11 @@
     "467 x 522: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 2,
@@ -277,7 +281,45 @@
     "758 x 1137: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -10,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.083,
+     "sharp": 1701,
+     "quality": null,
+     "lum": 112,
+     "faceShare": 0.421,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 110
+    },
+    "face": {
+     "x": 0.3917090892791748,
+     "y": 0.08912190049886703,
+     "w": 0.21913141012191772,
+     "h": 0.14606055617332458,
+     "conf": 0.8277438879013062
+    },
+    "crop": {
+     "x": 0.2595,
+     "y": 0,
+     "s": 0.5217,
+     "side": 395,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 65,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -323,7 +365,47 @@
     "1652 x 1101: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -9,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.075,
+     "sharp": 1449,
+     "quality": null,
+     "lum": 123,
+     "faceShare": 0.42,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.413890540599823,
+     "y": 0.22748243808746338,
+     "w": 0.22808271646499634,
+     "h": 0.3424563407897949,
+     "conf": 0.9106699228286743
+    },
+    "crop": {
+     "x": 0.2745,
+     "y": 0,
+     "s": 0.5431,
+     "side": 897,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 73,
+    "rank": 2
+   }
   },
   {
    "order": 4,
@@ -370,9 +452,46 @@
     "714 x 999: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 56,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.447,
+     "sharp": 459,
+     "quality": null,
+     "lum": 142,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.6453147530555725,
+     "y": 0.15736132860183716,
+     "w": 0.14569121599197388,
+     "h": 0.10405194759368896,
+     "conf": 0.9080941677093506
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-03T18:12:21.604Z"
+ "at": "2026-12-03T18:12:21.604Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T02:44:18.042Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 1,
+  "best": "José María Giménez.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
