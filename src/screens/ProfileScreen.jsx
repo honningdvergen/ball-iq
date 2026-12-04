@@ -8,7 +8,7 @@ import { APP_NAME, LEVELS, getLevelInfo, computeBadges, MIN_RATED_ANSWERS } from
 import { isProfaneUsername } from "../lib/profanity.js";
 import { listBlockMaskIds, blockUser, unblockUser, submitReport, REPORT_REASONS } from "../lib/userReports.js";
 import { computeCard, CARD_TIERS, CARD_COMPS, tierPalette, LEAGUE_FACES, pickLeagueFace, rawAnswered } from "../lib/ballIqCard.js";
-import { lift, tint, inkOn } from "../lib/colourMath.js";
+import { lift, tint, inkOn, crestPaint, swatchEdge } from "../lib/colourMath.js";
 import { MODE_ACCENT, MODE_RGB } from "../lib/accents.js";
 import { rowLine } from "../lib/rowLine.jsx";
 import "./guestProfile.css";
@@ -78,7 +78,7 @@ function accuracyLabel(card, stats) {
   const a = stats?.totalAnswered || 0, c = stats?.totalCorrect || 0;
   return (a > 0 && c <= a) ? `${Math.round(100 * c / a)}%` : "—";
 }
-import { Ban, Pencil, Milestone, Medal, CircleCheck, Search, Flag, Flame, CalendarCheck, Zap, Brain, Star, Gem, Heart, GraduationCap, Repeat, Crown, Globe, Trophy, Shirt, Lock, Check, X, ClipboardList, Route, ListOrdered, UserRoundSearch, ChevronRight, ArrowLeft, Plus, Award, Shield, Share, BarChart3, ScrollText } from 'lucide-react';
+import { Ban, Sparkles, Pencil, Milestone, Medal, CircleCheck, Search, Flag, Flame, CalendarCheck, Zap, Brain, Star, Gem, Heart, GraduationCap, Repeat, Crown, Globe, Trophy, Shirt, Lock, Check, X, ClipboardList, Route, ListOrdered, UserRoundSearch, ChevronRight, ArrowLeft, Plus, Award, Shield, Share, BarChart3, ScrollText } from 'lucide-react';
 import { avatarColour } from '../lib/avatarColour.js';
 import { currentAvatarId } from '../lib/currentAvatar.js';
 // lift() exists because a dark brand colour at low alpha on a dark card is
@@ -159,6 +159,11 @@ import { loopEvent } from '../lib/funnel.js';
 const avatarFrame = (accent) => ({ border: "3px solid rgba(6,8,14,0.78)", boxShadow: `0 0 0 1.5px ${accent}, 0 12px 26px -12px ${accent}` });
 import BallIqCardFace from '../components/BallIqCardFace.jsx';
 import BackArrow from "../components/BackArrow.jsx";
+
+// The league picker's mark (round 11): a 32px disc, and the sheet colour its
+// edge is judged against (--bg; swatchEdge needs the hex).
+const PICK_DISC = { width: 32, height: 32, borderRadius: 9, flexShrink: 0, display: "inline-flex", alignItems: "center", justifyContent: "center" };
+const PICK_SHEET_BG = "#0B0C10";
 // NAMES SHOWN WHOLE (round 7, 3 Dec 2026). A mate's name ended in "…": "Jonas Bakke" in an
 // incoming request at 320 (97 in 83) and a long name at the top of a mate's page at both widths.
 // Where the name does not fit on one line at its full size it takes one step down: a row's name
@@ -2502,8 +2507,8 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
             <div className="ds-eyebrow" style={{padding:"2px 6px 10px",color:"var(--t3)"}}>{t("pf.LEAGUE")}</div>
             {(() => {
               const auto = pickLeagueFace(stats?.catStats || {});
-              const rows = [{ cat: null, name: t("pf.auto"), icon: "✨", sub: t("pf.autoSub", { c: auto.abbr }) },
-                ...LEAGUE_FACES.map(l => ({ cat: l.cat, name: l.name, icon: l.icon,
+              const rows = [{ cat: null, name: t("pf.auto"), sub: t("pf.autoSub", { c: auto.abbr }) },
+                ...LEAGUE_FACES.map(l => ({ cat: l.cat, name: l.name, code: l.code, paint: crestPaint(l.color),
                   sub: rawAnswered((stats?.catStats || {})[l.cat]) >= 1
                     ? t("pf.answered", { count: Math.round(rawAnswered((stats?.catStats || {})[l.cat])), n: Math.round(rawAnswered((stats?.catStats || {})[l.cat])) }) : t("pf.notPlayed") }))];
               return rows.map(row => {
@@ -2513,7 +2518,13 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
                     style={{display:"flex",alignItems:"center",gap:12,width:"100%",padding:"13px 12px",marginBottom:4,
                       background: on ? "var(--s2)" : "transparent", border: on ? "1px solid var(--border)" : "1px solid transparent",
                       borderRadius:12, color:"var(--t1)", font:"inherit", textAlign:"left", cursor:"pointer"}}>
-                    <span aria-hidden="true" style={{fontSize:20,flexShrink:0}}>{row.icon}</span>
+                    {/* A league's short code on a disc in its colour, the way the
+                        club rows show a club; Automatic gets a drawn sparkle.
+                        The flags and the sparkle were emoji (round 11). The disc
+                        is shorter than the two lines beside it: rows keep 63px. */}
+                    {row.code
+                      ? <span aria-hidden="true" style={{...PICK_DISC,background:row.paint.bg,color:row.paint.ink,fontSize:11,fontWeight:800,letterSpacing:"0.02em",boxShadow:swatchEdge(row.paint.bg, PICK_SHEET_BG) || undefined}}>{row.code}</span>
+                      : <span aria-hidden="true" style={{...PICK_DISC,background:"var(--s2)",color:"var(--t2)"}}><Sparkles size={18} strokeWidth={2.2} /></span>}
                     <span style={{flex:1,minWidth:0}}>
                       <span style={{display:"block",fontSize:15,fontWeight:700}}>{row.name}</span>
                       <span style={{display:"block",fontSize:12,color:"var(--t3)",marginTop:1}}>{row.sub}</span>

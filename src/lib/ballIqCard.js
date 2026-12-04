@@ -147,14 +147,18 @@ export const FACE_ALIAS = {
 // The two thematic faces and the Clubs pool have names built for the card row
 // ("Legends & History"), which read as nonsense in that sentence — "Legends &
 // History Specialist". Three of six broke the moment the faces were re-cut.
+// `code` is the short mark on a disc in the league's colour, where a list
+// names the leagues (the Profile league picker, the topic picker): up to four
+// letters, so it fits a 32px disc at 11px. `abbr` is the card's own label and
+// stays as it is (round 11, 4 Dec 2026).
 export const LEAGUE_FACES = [
-  { abbr: "EPL",        cat: "PL",         name: "Premier League", icon: "🏴󠁧󠁢󠁥󠁮󠁧󠁿", color: "#3D195B" },
-  { abbr: "LA LIGA",    cat: "LaLiga",     name: "La Liga",        icon: "🇪🇸", color: "#EE8707" },
-  { abbr: "SERIE A",    cat: "SerieA",     name: "Serie A",        icon: "🇮🇹", color: "#0578D3" },
-  { abbr: "BUNDESLIGA", cat: "Bundesliga", name: "Bundesliga",     icon: "🇩🇪", color: "#D20515" },
-  { abbr: "LIGUE 1",    cat: "Ligue1",     name: "Ligue 1",        icon: "🇫🇷", color: "#1B2447" },
-  { abbr: "SÜPER LIG",  cat: "SuperLig",   name: "Süper Lig",      icon: "🇹🇷", color: "#E30A17" },
-  { abbr: "PRIMEIRA",   cat: "Primeira",   name: "Primeira Liga",  icon: "🇵🇹", color: "#046A38" },
+  { abbr: "EPL",        cat: "PL",         name: "Premier League", icon: "🏴󠁧󠁢󠁥󠁮󠁧󠁿", color: "#3D195B", code: "EPL" },
+  { abbr: "LA LIGA",    cat: "LaLiga",     name: "La Liga",        icon: "🇪🇸", color: "#EE8707", code: "LIGA" },
+  { abbr: "SERIE A",    cat: "SerieA",     name: "Serie A",        icon: "🇮🇹", color: "#0578D3", code: "SA" },
+  { abbr: "BUNDESLIGA", cat: "Bundesliga", name: "Bundesliga",     icon: "🇩🇪", color: "#D20515", code: "BL" },
+  { abbr: "LIGUE 1",    cat: "Ligue1",     name: "Ligue 1",        icon: "🇫🇷", color: "#1B2447", code: "L1" },
+  { abbr: "SÜPER LIG",  cat: "SuperLig",   name: "Süper Lig",      icon: "🇹🇷", color: "#E30A17", code: "SL" },
+  { abbr: "PRIMEIRA",   cat: "Primeira",   name: "Primeira Liga",  icon: "🇵🇹", color: "#046A38", code: "PL" },
 ];
 export const LEAGUE_CATS = new Set(LEAGUE_FACES.map(l => l.cat));
 
