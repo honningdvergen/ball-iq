@@ -14,7 +14,7 @@ const ReviewScreen = React.lazy(() => import('./ReviewScreen.jsx'));
 import { BiqNav } from './BiqNav.jsx';
 import { AppBar } from './components/AppBar.jsx';
 import { SiteHeader } from './marketing/SiteHeader.jsx';
-import { loadQuestions, prefetchQuestions, loadQuestionIndex, prefetchQuestionIndex } from './questions-loader.js';
+import { loadQuestions, prefetchQuestions, loadQuestionIndex, prefetchQuestionIndex, restartQuestionLoad } from './questions-loader.js';
 import { appDayEvent, playDays } from './lib/cohort.js';
 // Pure + tested. seededShuffle's integer maths is load-bearing (Math.sin differs
 // between JavaScriptCore and V8); pickDailyQuestions is what keeps every player
@@ -2581,7 +2581,7 @@ function fitStateArea(el) {
   } catch { /* the 60dvh floor in app.css stands */ }
 }
 
-function ScreenLoading({ label = "Loading", inTab = false, onExit }) {
+function ScreenLoading({ label = "Loading", inTab = false, onExit, onRetry }) {
   const t = useT();
   // ⚠️ A SPINNER WITH NO WAY OUT (Alex, 9 Oct 2026: he finished Daily 7 on a
   // flight and the app sat on "Loading results…" for good). When a screen's
@@ -2592,10 +2592,12 @@ function ScreenLoading({ label = "Loading", inTab = false, onExit }) {
   // offers Home. The load itself is left running: if the connection comes
   // back, the screen appears by itself.
   const [slow, setSlow] = useState(false);
+  // `round` counts the tries: Try again starts the wait for the slow note over.
+  const [round, setRound] = useState(0);
   useEffect(() => {
     const t = setTimeout(() => setSlow(true), SCREEN_SLOW_MS);
     return () => clearTimeout(t);
-  }, []);
+  }, [round]);
   // handleComplete stores a finished quiz before it asks for the results
   // screen, so for that screen this can be said, and Home will show the score.
   const savedNote = /results/i.test(label) ? t("ld.saved") : "";
@@ -2604,6 +2606,10 @@ function ScreenLoading({ label = "Loading", inTab = false, onExit }) {
   // (`inTab`), centred in the tab. The saved line is its own line, in white.
   // `onExit`: what "Back to Home" does where Home alone would leave this up
   // (the sign-in overlay, which sits beside the app, not inside it).
+  // `onRetry`: the quiz start's own "Try again", which starts the same load
+  // again (round 11, 4 Dec 2026). With it the slow note ends in the pair the
+  // "hit a snag" card uses: the green Try again over a quiet Back to Home.
+  const goHome = () => { if (onExit) { onExit(); return; } try { window.dispatchEvent(new Event("biq:go-home")); } catch { /* no window */ } };
   return (
     <div className={`state-area${inTab ? "" : " is-screen"}`} ref={inTab ? fitStateArea : undefined}>
       <div className="state-col">
@@ -2616,12 +2622,20 @@ function ScreenLoading({ label = "Loading", inTab = false, onExit }) {
             <p className="state-body">
               {t("ld.slow")}{savedNote ? <>{" "}<span className="state-note">{savedNote}</span></> : null}
             </p>
-            <button
-              type="button"
-              className="state-pill"
-              onClick={() => { if (onExit) { onExit(); return; } try { window.dispatchEvent(new Event("biq:go-home")); } catch { /* no window */ } }}>
-              {t("quiz.backHome")}
-            </button>
+            {onRetry ? (
+              <>
+                <button type="button" className="state-pill" onClick={() => { setSlow(false); setRound((n) => n + 1); onRetry(); }}>
+                  {t("pf.retry")}
+                </button>
+                <button type="button" className="state-x" onClick={goHome}>
+                  {t("quiz.backHome")}
+                </button>
+              </>
+            ) : (
+              <button type="button" className="state-pill" onClick={goHome}>
+                {t("quiz.backHome")}
+              </button>
+            )}
           </div>
         )}
       </div>
@@ -3734,6 +3748,11 @@ function AppInner() {
   // defect the lazy game screens had before ScreenLoading: "reads as a dead
   // button, not as loading", and this is the very first tap of a fresh install.
   const [startingQuiz, setStartingQuiz] = useState(false);
+  // WHICH START IS STILL WANTED (round 11, 4 Dec 2026). `n` counts the starts
+  // that raised the overlay; `again` repeats the latest. Try again and Back to
+  // Home on a slow start move `n` on, so the start they replaced cannot open
+  // its quiz or drop the overlay when its load finally lands.
+  const startTry = useRef({ n: 0, again: null });
   const [result, setResult] = useState(null);
   const [wrongAnswers, setWrongAnswers] = useState([]);
   const [dailyReviewState, setDailyReviewState] = useState(null);
@@ -5158,6 +5177,7 @@ function AppInner() {
   const today = new Date().toLocaleDateString("en-GB", { weekday:"long", day:"numeric", month:"short" });
 
   const startMode = useCallback(async (m) => {
+    let my = 0; // this start's number once it raises the overlay (startTry)
     try {
       haptic("soft");
       // Club/league quizzes bypass startMode entirely (their launchers set
@@ -5195,6 +5215,8 @@ function AppInner() {
         return;
       }
       setStartingQuiz(true);
+      my = ++startTry.current.n;
+      startTry.current.again = () => startModeRef.current?.(m);
       let qs = [];
       // ⚠️ diff:"hard" MEANS THE FULL RANGE, not hard-only (see getQs: it is a
       // ceiling, not a floor). Survival, Legends and Hot Streak used to pass the
@@ -5260,6 +5282,8 @@ function AppInner() {
       // has real hard questions at the end. `diff` here is a ceiling, and the
       // Settings default "medium" would have quietly removed every hard one.
       else { qs = await getQs({ cat, diff: "hard", n: 10, ramp: true }); }
+      // Given up on while it loaded (Try again started another, or Back to Home).
+      if (my !== startTry.current.n) return;
       // Sanity check: filter out undefined/malformed questions (T/F uses `s`, others use `q`)
       qs = (qs || []).filter(item => item && typeof item === "object" && (item.q || item.s));
       if (qs.length === 0) {
@@ -5269,6 +5293,7 @@ function AppInner() {
       setQuestions(qs);
       setScreen("quiz");
     } catch (err) {
+      if (my && my !== startTry.current.n) return; // a start given up on: the newer one speaks
       console.error("[startMode]", err?.message || "Unknown error");
       showToast(tl("ts.modeFail"), undefined, "fail");
       // Sprint #77 SS6: forward to Sentry. This is the entry point for
@@ -5284,7 +5309,8 @@ function AppInner() {
       // finally, not the happy path: every early return above this point
       // happens BEFORE the flag is raised, but a throw after it must not
       // leave the overlay stuck over a Home screen the player can still see.
-      setStartingQuiz(false);
+      // A start given up on leaves the overlay to the one that replaced it.
+      if (!my || my === startTry.current.n) setStartingQuiz(false);
     }
   }, [user, isGuest, showFirstQuizTip, dailyDone, dailyScore, cat, showToast]);
   startModeRef.current = startMode;
@@ -7618,15 +7644,19 @@ function AppInner() {
     // The same "Getting your questions" overlay a Home start shows: a cold
     // question chunk left History's catch-up looking dead (found 2 Dec 2026).
     setStartingQuiz(true);
+    const my = ++startTry.current.n;
+    startTry.current.again = () => playDailyForDate(date);
     try {
       qs = await getDailyQsForDate(date);
     } catch (e) {
+      if (my !== startTry.current.n) return;
       console.warn('[playDailyForDate]', e?.message || e);
       showToast(tl("ts.loadFail"));
       return;
     } finally {
-      setStartingQuiz(false);
+      if (my === startTry.current.n) setStartingQuiz(false);
     }
+    if (my !== startTry.current.n) return; // given up on (Try again, Back to Home)
     if (!qs || qs.length === 0) { showToast(tl("ts.noDay")); return; }
     haptic("soft");
     setActiveDailyDate(date);
@@ -7679,9 +7709,15 @@ function AppInner() {
             chunk. The overlay fades in AFTER 260ms (CSS animation-delay), so a
             warm cache — the overwhelming majority of taps — never flashes it,
             and only a wait long enough to read as broken ever shows anything. */}
+        {/* Try again lets go of the load that hangs and asks for it again
+            (questions-loader.js, restartQuestionLoad); Back to Home gives the
+            start up and takes the overlay down: the overlay is not a screen,
+            so going Home alone left it standing (round 11, 4 Dec 2026). */}
         {startingQuiz && (
           <div className="starting-quiz" role="status" aria-live="polite">
-            <ScreenLoading label="Getting your questions" />
+            <ScreenLoading label="Getting your questions"
+              onRetry={() => { const again = startTry.current.again; restartQuestionLoad(); again?.(); }}
+              onExit={() => { startTry.current.n++; setStartingQuiz(false); try { window.dispatchEvent(new Event("biq:go-home")); } catch { /* no window */ } }} />
           </div>
         )}
 
