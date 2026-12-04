@@ -3178,7 +3178,21 @@ function AppInner() {
     setLeagueSheet({ kind: "create", seed: "manual", vs: "", h2h: null });
   }, [setLeagueSheet]);
   // The gear on a tab that draws its own (the shared strip's does the same inline).
+  // Each tab's own scroll place, the tab and screen last rendered (kept by the
+  // tab-scroll effects further down; declared here because Settings back
+  // reads them). Both start where the tab and screen states start: "home".
+  const tabScrollRef = useRef({});
+  const tabNowRef = useRef("home");
+  const tabScreenRef = useRef("home");
+  const restoreOnHomeRef = useRef(false);
   const openSettings = useCallback(() => setScreen("settings"), []);
+  // Settings back returns to the tab it was opened from (Profile, Home,
+  // History or Multiplayer), at the same place: the tab is never changed on
+  // the way in, so leaving only flips the screen back (4 Dec 2026 ruling).
+  const leaveSettings = useCallback(() => {
+    restoreOnHomeRef.current = true;
+    setScreen("home");
+  }, []);
   // Joining or creating needs a session: a guest gets an anonymous one (the
   // /join/CODE mechanism); if that is switched off, the sign-in sheet opens.
   const ensureLeagueSession = useCallback(async () => {
@@ -3294,7 +3308,22 @@ function AppInner() {
   // scroll-behavior:smooth, which would otherwise animate a long scroll on
   // every navigation ('instant' is a valid ScrollBehavior; the catch covers
   // engines that reject the enum).
+  // The exception: a way BACK to a tab (Settings back, or back from a past
+  // game opened from History) sets restoreOnHomeRef, and the tab comes back
+  // at the place it was left (round 11 rulings, 4 Dec 2026). tabScrollRef and
+  // tabNowRef are declared with openSettings, above.
   useEffect(() => {
+    if (screen === "home" && restoreOnHomeRef.current) {
+      restoreOnHomeRef.current = false;
+      const y = tabScrollRef.current[tabNowRef.current] || 0;
+      const go = () => { try { window.scrollTo({ top: y, left: 0, behavior: 'instant' }); } catch { try { window.scrollTo(0, y); } catch {} } };
+      go();
+      // A tab that is still growing its rows on the first frame clamps the
+      // first try; one more on the next frame lands it.
+      try { requestAnimationFrame(go); } catch {}
+      try { window.dispatchEvent(new Event("biq:tab-restore")); } catch {}
+      return;
+    }
     try { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); }
     catch { try { window.scrollTo(0, 0); } catch {} }
   }, [screen]);
@@ -3630,11 +3659,11 @@ function AppInner() {
   // day before it was one of this phone's daily games. Here, as the app
   // starts, because someone may not open History for weeks.
   useEffect(() => { mysteryPhoneDay(); }, []);
-  const tabScrollRef = useRef({});
-  const tabNowRef = useRef(tab);
-  const tabScreenRef = useRef(screen);
   useEffect(() => {
-    const note = () => { tabScrollRef.current[tabNowRef.current] = window.scrollY; };
+    // Only a tab's own scroll is noted. A full screen over the tabs (a game,
+    // Settings) scrolls too, and noting that against the tab under it lost
+    // the tab's place, so the way back could not return to it.
+    const note = () => { if (tabScreenRef.current === "home") tabScrollRef.current[tabNowRef.current] = window.scrollY; };
     window.addEventListener("scroll", note, { passive: true });
     return () => window.removeEventListener("scroll", note);
   }, []);
@@ -7259,7 +7288,11 @@ function AppInner() {
   // yesterday's board.
   // (The state itself is declared up with the challenge state: the native
   // link handler there resets it too, and must not use it before its const.)
+  // A past day opened from a tab (History, 4 Dec 2026 ruling): goHome sends
+  // the player back to that tab at the same place, not to Home.
+  const archiveFromTabRef = useRef(false);
   const playArchive = useCallback((mode, date) => {
+    archiveFromTabRef.current = tabScreenRef.current === "home";
     setArchiveDate(date);
     setScreen(mode);
   }, []);
@@ -7270,7 +7303,13 @@ function AppInner() {
     // as before — the nudge simply takes the next exit.
     setArchiveDate(null);
     setScreen("home");
-    setTab("home");
+    if (archiveFromTabRef.current) {
+      archiveFromTabRef.current = false;
+      restoreOnHomeRef.current = true;
+      setTab(tabNowRef.current);
+    } else {
+      setTab("home");
+    }
     // Drop in-game state so we don't keep stale 300/999-question arrays in
     // memory and so a future render loop can't accidentally show last game's
     // result data on the home screen.
@@ -7587,6 +7626,7 @@ function AppInner() {
         return;
       }
       if (screen === "blocked-users" || screen === "review") { setScreen("settings"); return; }
+      if (screen === "settings") { leaveSettings(); return; }
       // Review screens keep the current tab (their visible back only flips
       // screen), unlike goHome which would also reset the tab to home.
       if (screen === "daily-review") { setScreen("home"); return; }
@@ -8306,7 +8346,7 @@ function AppInner() {
         )}
 
         {/* ── SETTINGS SCREEN ── */}
-        {!inGame && screen === "settings" && <SettingsScreen settings={settings} onUpdate={updateSettings} onClearStats={clearStats} onClearSeen={clearSeen} onBack={goHome} onShowPrivacy={openPrivacy} onShowHelp={openHelp} onShowKnownIssues={openKnownIssues} onAccountDeleted={onAccountDeleted} onOpenReview={() => setScreen("review")} onShowBlocked={() => setScreen("blocked-users")} notifEnabled={notifEnabled} onToggleNotif={handleToggleNotif} notifSupported={notificationsSupported()} notifBlocked={notifBlocked} webPushOn={webPushOn} onToggleWebPush={handleToggleWebPush} webPushAvailable={webPushSupported()} webPushBlocked={webPushPermission() === "denied"} />}
+        {!inGame && screen === "settings" && <SettingsScreen settings={settings} onUpdate={updateSettings} onClearStats={clearStats} onClearSeen={clearSeen} onBack={leaveSettings} onShowPrivacy={openPrivacy} onShowHelp={openHelp} onShowKnownIssues={openKnownIssues} onAccountDeleted={onAccountDeleted} onOpenReview={() => setScreen("review")} onShowBlocked={() => setScreen("blocked-users")} notifEnabled={notifEnabled} onToggleNotif={handleToggleNotif} notifSupported={notificationsSupported()} notifBlocked={notifBlocked} webPushOn={webPushOn} onToggleWebPush={handleToggleWebPush} webPushAvailable={webPushSupported()} webPushBlocked={webPushPermission() === "denied"} />}
         {!inGame && screen === "blocked-users" && (
           <TabErrorBoundary name="blocked-users" onExit={() => setScreen("settings")}>
           <React.Suspense fallback={<ScreenLoading label="Loading" />}>
