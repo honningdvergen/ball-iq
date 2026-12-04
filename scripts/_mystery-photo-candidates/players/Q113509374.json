@@ -768,7 +768,45 @@
     "642 x 1082: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 13,
+     "roll": 13,
+     "eyes": 2,
+     "noseOffset": 0.101,
+     "sharp": 1813,
+     "quality": null,
+     "lum": 126,
+     "faceShare": 0.564,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 282
+    },
+    "face": {
+     "x": 0.23511996865272522,
+     "y": 0.24818064272403717,
+     "w": 0.5636045932769775,
+     "h": 0.334294855594635,
+     "conf": 0.7339639663696289
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0769,
+     "s": 1,
+     "side": 642,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -812,9 +850,23 @@
     "476 x 729: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-03T23:45:52.709Z"
+ "at": "2026-12-03T23:45:52.709Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:16:08.370Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Rico Lewis 2023.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

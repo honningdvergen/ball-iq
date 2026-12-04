@@ -95,7 +95,34 @@
     "1126 x 2095: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.231,
+     "sharp": 1333,
+     "quality": null,
+     "lum": 130,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 113
+    },
+    "face": {
+     "x": 0.2932193875312805,
+     "y": 0.10541613399982452,
+     "w": 0.22512763738632202,
+     "h": 0.12102171778678894,
+     "conf": 0.745355486869812
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -139,7 +166,19 @@
     "2363 x 2886: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -183,7 +222,47 @@
     "2183 x 3347: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -12,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.079,
+     "sharp": 1856,
+     "quality": null,
+     "lum": 71,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 162
+    },
+    "face": {
+     "x": 0.4554847478866577,
+     "y": 0.1905127763748169,
+     "w": 0.3235103487968445,
+     "h": 0.21086770296096802,
+     "conf": 0.8248941898345947
+    },
+    "crop": {
+     "x": 0.2297,
+     "y": 0.0184,
+     "s": 0.7703,
+     "side": 1681,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 70,
+    "rank": 2
+   }
   },
   {
    "order": 4,
@@ -227,9 +306,59 @@
     "2027 x 3741: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -4,
+     "roll": -21,
+     "eyes": 2,
+     "noseOffset": 0.071,
+     "sharp": 779,
+     "quality": null,
+     "lum": 91,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 186
+    },
+    "face": {
+     "x": 0.1261937916278839,
+     "y": 0.17505425214767456,
+     "w": 0.3719007968902588,
+     "h": 0.201446533203125,
+     "conf": 0.9322252869606018
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0107,
+     "s": 0.8855,
+     "side": 1795,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 82,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-03T23:43:42.666Z"
+ "at": "2026-12-03T23:43:42.666Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:13:14.451Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 0,
+  "best": "Ryan Mason 04102025 (3).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
