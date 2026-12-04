@@ -912,19 +912,132 @@
    ""
   ]
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Emerson 20180216.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emerson_20180216.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Emerson_20180216.jpg/500px-Emerson_20180216.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 657,
+    "original": false
+   },
+   "original": {
+    "w": 1666,
+    "h": 2189,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Emerson_20180216.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2018-02-16 20:56",
+   "object": "Emerson 20180216",
+   "desc": "Emerson on his debut for Chelsea FA Cup 5th round 16.2.18",
+   "cats": [
+    "Chelsea v Hull City, 16 February 2018",
+    "Emerson Palmieri",
+    "Photographs by Chelsea Debs in February 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "emerson20180216",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1666 x 2189: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Chelsea 4 Hull 0 (39439555245).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_4_Hull_0_(39439555245).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Chelsea_4_Hull_0_%2839439555245%29.jpg/500px-Chelsea_4_Hull_0_%2839439555245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 400,
+    "original": false
+   },
+   "original": {
+    "w": 3570,
+    "h": 2856,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Chelsea_4_Hull_0_%2839439555245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2018-02-16 20:56",
+   "object": "Chelsea 4 Hull 0 (39439555245)",
+   "desc": "FA Cup 5th round 16.2.18",
+   "cats": [
+    "Chelsea v Hull City, 16 February 2018",
+    "Emerson Palmieri",
+    "Photographs by Chelsea Debs in February 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea4hull039439555245",
+   "photoNumber": "39439555245",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3570 x 2856: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "FC RB Salzburg gegen Chelsea FC (Testspiel 31. Juli 2019) 48.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_Chelsea_FC_(Testspiel_31._Juli_2019)_48.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/FC_RB_Salzburg_gegen_Chelsea_FC_%28Testspiel_31._Juli_2019%29_48.jpg/500px-FC_RB_Salzburg_gegen_Chelsea_FC_%28Testspiel_31._Juli_2019%29_48.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 734,
+    "original": false
+   },
+   "original": {
+    "w": 1166,
+    "h": 1711,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/FC_RB_Salzburg_gegen_Chelsea_FC_%28Testspiel_31._Juli_2019%29_48.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-07-31 18:33:21",
+   "object": "FC RB Salzburg gegen Chelsea FC (Testspiel 31. Juli 2019) 48",
+   "desc": "preseason match of RB Salzburg",
+   "cats": [
+    "Emerson Palmieri",
+    "FC RB Salzburg gegen Chelsea FC (Testspiel 31. Juli 2019)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenchelseafctestspiel31juli201948",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1166 x 1711: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
  "measuredOnMac": 0,
  "at": "2026-12-03T18:14:02.090Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T05:13:22.025Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -984,5 +1097,29 @@
   "list": [],
   "at": "2026-12-04T11:47:50.194Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "FC RB Salzburg versus Chelsea FC (Testspiel 31. Juli 2019) 02.jpg",
+   "depicts: also in a category of another player (\"Rasmus Kristensen in 2019\")",
+   ""
+  ],
+  [
+   "FC RB Salzburg versus Chelsea FC (Testspiel 31. Juli 2019) 05.jpg",
+   "depicts: also in a category of another player (\"Rasmus Kristensen in 2019\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q5370912 filetype:bitmap filew:>499",
+  "found": 36,
+  "removed": {
+   "it depicts another player too": 24,
+   "already in his list, or already set aside there": 7,
+   "also in another person's category": 2
+  },
+  "added": 3,
+  "at": "2026-12-04T23:04:22.145Z"
  }
 }

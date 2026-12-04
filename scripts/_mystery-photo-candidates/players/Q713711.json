@@ -57,6 +57,21 @@
    "Cardiff warm up v Everton 2014.jpg",
    "its text names another player",
    "\"kenwyne jones\""
+  ],
+  [
+   "2017-12-02 WestBrom23 (38774549002).jpg",
+   "depicts: also in a category of another player (\"James McClean\")",
+   ""
+  ],
+  [
+   "Manchester United v Crystal Palace, 5 December 2021 (15).jpg",
+   "depicts: also in a category of another player (\"Victor Lindelöf in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Crystal Palace, 5 December 2021 (05).jpg",
+   "depicts: also in a category of another player (\"Alex Telles in 2021\")",
+   ""
   ]
  ],
  "candidates": [
@@ -1162,5 +1177,17 @@
   "clean": 3,
   "best": "Wilfried Zaha NYCFC v Charlotte 20 Sep 2025-022.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q713711 filetype:bitmap filew:>499",
+  "found": 23,
+  "removed": {
+   "already in his list, or already set aside there": 19,
+   "it depicts another player too": 1,
+   "also in another person's category": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T23:04:00.103Z"
  }
 }

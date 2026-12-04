@@ -397,18 +397,115 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 6,
+   "file": "Chelsea 1 Southampton 3 (21320596643).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_Southampton_3_(21320596643).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chelsea_1_Southampton_3_%2821320596643%29.jpg/500px-Chelsea_1_Southampton_3_%2821320596643%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4046,
+    "h": 2698,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Chelsea_1_Southampton_3_%2821320596643%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2015-10-03 18:37",
+   "object": "Chelsea 1 Southampton 3 (21320596643)",
+   "desc": "Chelsea 1 Southampton 3",
+   "cats": [
+    "Chelsea v Southampton, 3 October 2015",
+    "Graziano Pellè",
+    "Photographs by Chelsea Debs in October 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1southampton321320596643",
+   "photoNumber": "21320596643",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4046 x 2698: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Chelsea 1 Southampton 3 (21753712180).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_Southampton_3_(21753712180).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Chelsea_1_Southampton_3_%2821753712180%29.jpg/500px-Chelsea_1_Southampton_3_%2821753712180%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 400,
+    "original": false
+   },
+   "original": {
+    "w": 3716,
+    "h": 2973,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Chelsea_1_Southampton_3_%2821753712180%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2015-10-03 17:16",
+   "object": "Chelsea 1 Southampton 3 (21753712180)",
+   "desc": "Chelsea 1 Southampton 3",
+   "cats": [
+    "Chelsea v Southampton, 3 October 2015",
+    "Graziano Pellè",
+    "Photographs by Chelsea Debs in October 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1southampton321753712180",
+   "photoNumber": "21753712180",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3716 x 2973: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 5,
  "at": "2026-12-04T17:01:09.733Z",
- "faces": {
+ "doubts": [
+  [
+   "Audi- quattro-Cup 02.JPG",
+   "depicts: description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Audi- quattro-Cup 10.JPG",
+   "depicts: also in a category of another player (\"Javi Fuego\")",
+   ""
+  ]
+ ],
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:58:08.105Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 5,
-  "pass": 2,
-  "clean": 1,
-  "best": "Graziano Pellè portret.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q218680 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "it depicts another player too": 2,
+   "description: another player's last name": 1,
+   "also in another person's category": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T22:57:36.074Z"
  }
 }

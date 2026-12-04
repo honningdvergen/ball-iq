@@ -419,18 +419,58 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 6,
+   "file": "FC Salzburg gegen Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 06.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Borussia_Dortmund_(EL_Achtelfinale_R%C3%BCckspiel_15._M%C3%A4rz_2018)_06.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/FC_Salzburg_gegen_Borussia_Dortmund_%28EL_Achtelfinale_R%C3%BCckspiel_15._M%C3%A4rz_2018%29_06.jpg/500px-FC_Salzburg_gegen_Borussia_Dortmund_%28EL_Achtelfinale_R%C3%BCckspiel_15._M%C3%A4rz_2018%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 342,
+    "original": false
+   },
+   "original": {
+    "w": 2787,
+    "h": 1909,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/FC_Salzburg_gegen_Borussia_Dortmund_%28EL_Achtelfinale_R%C3%BCckspiel_15._M%C3%A4rz_2018%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-03-15 21:29:35",
+   "object": "FC Salzburg gegen Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 06",
+   "desc": "Europa League Achtelfinale Rückspiel 15. März 2018",
+   "cats": [
+    "FC Salzburg gegen Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018)",
+    "Roman Bürki"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenborussiadortmundelachtelfinaleruckspiel15marz201806",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2787 x 1909: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 5,
  "at": "2026-12-04T17:04:31.730Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T20:03:34.611Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 5,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q524870 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 9
+  },
+  "added": 1,
+  "at": "2026-12-04T23:02:24.081Z"
  }
 }

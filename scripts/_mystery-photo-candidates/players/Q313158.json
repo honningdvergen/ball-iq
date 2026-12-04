@@ -69,6 +69,11 @@
    "Hector-moreno-1305487014.jpg",
    "description: another player's last name",
    "herrera"
+  ],
+  [
+   "Real Sociedad - Red Bull Salzburgo 106 (26433531158).jpg",
+   "depicts: also in a category of another player (\"Xaver Schlager in 2018\")",
+   ""
   ]
  ],
  "candidates": [
@@ -284,18 +289,183 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 4,
+   "file": "JCH 3304 (41846305074) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JCH_3304_(41846305074)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/JCH_3304_%2841846305074%29_%28cropped%29.jpg/500px-JCH_3304_%2841846305074%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 682,
+    "original": false
+   },
+   "original": {
+    "w": 1297,
+    "h": 1769,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/JCH_3304_%2841846305074%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Presidencia de la República Mexicana",
+   "date": "2018-06-04 17:04",
+   "object": "JCH 3304 (41846305074) (cropped)",
+   "desc": "JCH_3304",
+   "cats": [
+    "Héctor Moreno (association football player)",
+    "Photographs by the Presidency of Mexico with bad file names"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "jch330441846305074",
+   "photoNumber": "41846305074",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1297 x 1769: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Real Sociedad - Red Bull Salzburgo 135 (40306051601).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Sociedad_-_Red_Bull_Salzburgo_135_(40306051601).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Real_Sociedad_-_Red_Bull_Salzburgo_135_%2840306051601%29.jpg/500px-Real_Sociedad_-_Red_Bull_Salzburgo_135_%2840306051601%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2250,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Real_Sociedad_-_Red_Bull_Salzburgo_135_%2840306051601%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-02-15 21:11",
+   "object": "Real Sociedad - Red Bull Salzburgo 135 (40306051601)",
+   "desc": "135",
+   "cats": [
+    "Héctor Moreno (association football player)",
+    "Real Sociedad San Sebastian gegen FC Salzburg (15. Februar 2018, EL Sechzehntelfinale)",
+    "Reinhold Yabo in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realsociedadredbullsalzburgo13540306051601",
+   "photoNumber": "40306051601",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2250 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Real Sociedad - Red Bull Salzburgo 36 (40306131081).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Sociedad_-_Red_Bull_Salzburgo_36_(40306131081).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Real_Sociedad_-_Red_Bull_Salzburgo_36_%2840306131081%29.jpg/500px-Real_Sociedad_-_Red_Bull_Salzburgo_36_%2840306131081%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2250,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Real_Sociedad_-_Red_Bull_Salzburgo_36_%2840306131081%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-02-15 19:47",
+   "object": "Real Sociedad - Red Bull Salzburgo 36 (40306131081)",
+   "desc": "36",
+   "cats": [
+    "Héctor Moreno (association football player)",
+    "Real Sociedad San Sebastian gegen FC Salzburg (15. Februar 2018, EL Sechzehntelfinale)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realsociedadredbullsalzburgo3640306131081",
+   "photoNumber": "40306131081",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2250 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Real Sociedad - Red Bull Salzburgo 77 (38496662640).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Sociedad_-_Red_Bull_Salzburgo_77_(38496662640).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Real_Sociedad_-_Red_Bull_Salzburgo_77_%2838496662640%29.jpg/500px-Real_Sociedad_-_Red_Bull_Salzburgo_77_%2838496662640%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2249,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Real_Sociedad_-_Red_Bull_Salzburgo_77_%2838496662640%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-02-15 20:23",
+   "object": "Real Sociedad - Red Bull Salzburgo 77 (38496662640)",
+   "desc": "77",
+   "cats": [
+    "Héctor Moreno (association football player)",
+    "Kévin Rodrigues",
+    "Moanes Dabour in 2018",
+    "Real Sociedad San Sebastian gegen FC Salzburg (15. Februar 2018, EL Sechzehntelfinale)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realsociedadredbullsalzburgo7738496662640",
+   "photoNumber": "38496662640",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2249 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-04T17:02:23.827Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T20:00:08.088Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q313158 filetype:bitmap filew:>499",
+  "found": 30,
+  "removed": {
+   "it depicts another player too": 16,
+   "already in his list, or already set aside there": 9,
+   "also in another person's category": 1
+  },
+  "added": 4,
+  "at": "2026-12-04T22:59:14.082Z"
  }
 }

@@ -774,18 +774,489 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 10,
+   "file": "Iwabuchi-01-INAC-2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iwabuchi-01-INAC-2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Iwabuchi-01-INAC-2018.jpg/500px-Iwabuchi-01-INAC-2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1350,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Iwabuchi-01-INAC-2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "FutbolFoto",
+   "date": "2018-03-21",
+   "object": "Iwabuchi-01-INAC-2018",
+   "desc": "INAC-NTD, 21 Mar 2018. Nadeshiko League match in Noevir Stadium, Kobe, Japan.",
+   "cats": [
+    "Mana Iwabuchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iwabuchi01inac2018",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1080 x 1350: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Iwabuchi-02-INAC-2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iwabuchi-02-INAC-2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Iwabuchi-02-INAC-2018.jpg/500px-Iwabuchi-02-INAC-2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1350,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Iwabuchi-02-INAC-2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "FutbolFoto",
+   "date": "2018-03-21",
+   "object": "Iwabuchi-02-INAC-2018",
+   "desc": "INAC-NTD, 21 Mar 2018. Nadeshiko League match in Noevir Stadium, Kobe, Japan.",
+   "cats": [
+    "Mana Iwabuchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iwabuchi02inac2018",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1080 x 1350: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Iwabuchi-03-JPN-2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iwabuchi-03-JPN-2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Iwabuchi-03-JPN-2019.jpg/500px-Iwabuchi-03-JPN-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 597,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1290,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Iwabuchi-03-JPN-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "FutbolFoto",
+   "date": "2019-10-01",
+   "object": "Iwabuchi-03-JPN-2019",
+   "desc": "JPN CAMP, 2019. Training ground in Shizuoka, Japan.",
+   "cats": [
+    "Mana Iwabuchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iwabuchi03jpn2019",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1080 x 1290: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Iwabuchi-02-JPN-2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iwabuchi-02-JPN-2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Iwabuchi-02-JPN-2019.jpg/500px-Iwabuchi-02-JPN-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Iwabuchi-02-JPN-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "FutbolFoto",
+   "date": "2019-10-01",
+   "object": "Iwabuchi-02-JPN-2019",
+   "desc": "JPN CAMP, 2019. Training ground in Shizuoka, Japan.",
+   "cats": [
+    "Mana Iwabuchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iwabuchi02jpn2019",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1080 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Iwabuchi-03-JPNAUS-2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iwabuchi-03-JPNAUS-2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Iwabuchi-03-JPNAUS-2021.jpg/500px-Iwabuchi-03-JPNAUS-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Iwabuchi-03-JPNAUS-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "FutbolFoto",
+   "date": "2021-07-14",
+   "object": "Iwabuchi-03-JPNAUS-2021",
+   "desc": "JPN-AUS, 14 July 2021. Friendly in Sanga Stadium, Kyoto, Japan.",
+   "cats": [
+    "Mana Iwabuchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iwabuchi03jpnaus2021",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1080 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Iwabuchi-04-JPNAUS-2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iwabuchi-04-JPNAUS-2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Iwabuchi-04-JPNAUS-2021.jpg/500px-Iwabuchi-04-JPNAUS-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Iwabuchi-04-JPNAUS-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "FutbolFoto",
+   "date": "2021-07-14",
+   "object": "Iwabuchi-04-JPNAUS-2021",
+   "desc": "JPN-AUS, 14 July 2021. Friendly in Sanga Stadium, Kyoto, Japan.",
+   "cats": [
+    "Mana Iwabuchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iwabuchi04jpnaus2021",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1080 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Iwabuchi-JPNCAN-2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iwabuchi-JPNCAN-2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Iwabuchi-JPNCAN-2019.jpg/500px-Iwabuchi-JPNCAN-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Iwabuchi-JPNCAN-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "FutbolFoto",
+   "date": "2019-10-06",
+   "object": "Iwabuchi-JPNCAN-2019",
+   "desc": "JPN-CAN, 06 Oct 2019. Friendly in IAI Stadium, Shizuoka, Japan.",
+   "cats": [
+    "Mana Iwabuchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iwabuchijpncan2019",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1080 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Iwabuchi-01-INAC-2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iwabuchi-01-INAC-2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Iwabuchi-01-INAC-2020.jpg/500px-Iwabuchi-01-INAC-2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1079,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Iwabuchi-01-INAC-2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "FutbolFoto",
+   "date": "2020-08-09",
+   "object": "Iwabuchi-01-INAC-2020",
+   "desc": "INAC-SND, 09 Aug 2020. Nadeshiko League match in Noevir Stadium, Kobe, Japan.",
+   "cats": [
+    "Mana Iwabuchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iwabuchi01inac2020",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1080 x 1079: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Iwabuchi-01-JPNAUS-2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iwabuchi-01-JPNAUS-2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Iwabuchi-01-JPNAUS-2021.jpg/500px-Iwabuchi-01-JPNAUS-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 720,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Iwabuchi-01-JPNAUS-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "FutbolFoto",
+   "date": "2021-07-14",
+   "object": "Iwabuchi-01-JPNAUS-2021",
+   "desc": "JPN-AUS, 14 July 2021. Friendly in Sanga Stadium, Kyoto, Japan.",
+   "cats": [
+    "Japan women's national association football team",
+    "Mana Iwabuchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iwabuchi01jpnaus2021",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1080 x 720: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Iwabuchi-02-INAC-2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iwabuchi-02-INAC-2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Iwabuchi-02-INAC-2019.jpg/500px-Iwabuchi-02-INAC-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1079,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Iwabuchi-02-INAC-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "FutbolFoto",
+   "date": "2020-08-09",
+   "object": "Iwabuchi-02-INAC-2019",
+   "desc": "INAC-SND, 09 Aug 2020. Nadeshiko League match in Noevir Stadium, Kobe, Japan.",
+   "cats": [
+    "Mana Iwabuchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iwabuchi02inac2019",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1080 x 1079: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Iwabuchi-02-JPNAUS-2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iwabuchi-02-JPNAUS-2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Iwabuchi-02-JPNAUS-2021.jpg/500px-Iwabuchi-02-JPNAUS-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 720,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Iwabuchi-02-JPNAUS-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "FutbolFoto",
+   "date": "2021-07-14",
+   "object": "Iwabuchi-02-JPNAUS-2021",
+   "desc": "JPN-AUS, 14 July 2021. Friendly in Sanga Stadium, Kyoto, Japan.",
+   "cats": [
+    "Mana Iwabuchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iwabuchi02jpnaus2021",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1080 x 720: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "Iwabuchi-03-INAC-2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iwabuchi-03-INAC-2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Iwabuchi-03-INAC-2019.jpg/500px-Iwabuchi-03-INAC-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1079,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Iwabuchi-03-INAC-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "FutbolFoto",
+   "date": "2020-08-09",
+   "object": "Iwabuchi-03-INAC-2019",
+   "desc": "INAC-SND, 09 Aug 2020. Nadeshiko League match in Noevir Stadium, Kobe, Japan.",
+   "cats": [
+    "Mana Iwabuchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iwabuchi03inac2019",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1080 x 1079: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 9,
  "at": "2026-12-04T17:03:27.820Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T20:02:24.233Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 9,
-  "pass": 3,
-  "clean": 2,
-  "best": "Mana Iwabuchi beim Aufwaermen BL gg. SC Freiburg Muenchen-1.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q270767 filetype:bitmap filew:>499",
+  "found": 31,
+  "removed": {
+   "already in his list, or already set aside there": 17,
+   "art, by its name": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 12,
+  "at": "2026-12-04T23:00:48.286Z"
  }
 }

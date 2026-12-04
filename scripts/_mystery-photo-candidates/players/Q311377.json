@@ -146,5 +146,24 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Leicester 2 Chelsea 1 (23409952749).jpg",
+   "depicts: also in a category of another player (\"Wes Morgan\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q311377 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "it depicts another player too": 2,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:58:46.116Z"
  }
 }

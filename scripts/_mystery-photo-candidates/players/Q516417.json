@@ -50,5 +50,28 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Wereldkampioenschap voetbal 1974 Nederland tegen Uruguay 2-0 elftallen tijdens, Bestanddeelnr 927-2609.jpg",
+   "depicts: also in a category of another player (\"Fernando Morena in 1974\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q516417 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "it depicts another player too": 3,
+   "already in his list, or already set aside there": 1,
+   "art, by its name": 1,
+   "art, by its text or categories": 5,
+   "no date, or a date outside his playing years": 1,
+   "licence or author": 1,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:02:18.099Z"
  }
 }

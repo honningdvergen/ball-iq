@@ -959,18 +959,227 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 15,
+   "file": "Emmanuelebouesamsuncropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuelebouesamsuncropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Emmanuelebouesamsuncropped.jpg/500px-Emmanuelebouesamsuncropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 661,
+    "original": false
+   },
+   "original": {
+    "w": 819,
+    "h": 1082,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Emmanuelebouesamsuncropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2011-09-18",
+   "object": "Emmanuelebouesamsuncropped",
+   "desc": "Cropped photo",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "emmanuelebouesamsuncropped",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "819 x 1082: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "EboueOrdu.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:EboueOrdu.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/EboueOrdu.JPG/500px-EboueOrdu.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 695,
+    "original": false
+   },
+   "original": {
+    "w": 1507,
+    "h": 2095,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/EboueOrdu.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2012-03-31",
+   "object": "EboueOrdu",
+   "desc": "Eboue playin against ordu",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "eboueordu",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1507 x 2095: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Eboue.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eboue.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Eboue.jpg/500px-Eboue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Eboue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "wonker",
+   "date": "2007-04-24 16:03:17",
+   "object": "Eboue",
+   "desc": "Another good game, got caught out a couple of times, but was good going forward. Eboue",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "eboue",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1600 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Emmanuelebouesamsun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuelebouesamsun.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Emmanuelebouesamsun.jpg/500px-Emmanuelebouesamsun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1151,
+    "original": false
+   },
+   "original": {
+    "w": 819,
+    "h": 1886,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Emmanuelebouesamsun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2011-09-18",
+   "object": "Emmanuelebouesamsun",
+   "desc": "eboue played against samsun",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "emmanuelebouesamsun",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "819 x 1886: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Eboue Adores Us.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eboue_Adores_Us.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Eboue_Adores_Us.jpg/500px-Eboue_Adores_Us.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Eboue_Adores_Us.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "wonker",
+   "date": "2006-11-13 16:00:54",
+   "object": "Eboue Adores Us",
+   "desc": "Eboue Adores Us",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "eboueadoresus",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1600 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 14,
  "at": "2026-12-04T17:00:00.576Z",
- "faces": {
+ "doubts": [
+  [
+   "Token Eboue Shot.jpg",
+   "depicts: description: another player's last name",
+   "neville"
+  ],
+  [
+   "EmmanuelEboueMuamba.JPG",
+   "depicts: description: another player's last name",
+   "muamba"
+  ]
+ ],
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:56:25.995Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 13,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q192856 filetype:bitmap filew:>499",
+  "found": 31,
+  "removed": {
+   "already in his list, or already set aside there": 23,
+   "it depicts another player too": 1,
+   "description: another player's last name": 2
+  },
+  "added": 5,
+  "at": "2026-12-04T22:56:18.147Z"
  }
 }

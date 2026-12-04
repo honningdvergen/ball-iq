@@ -227,18 +227,147 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "Southampton FC versus Sevilla (35583205603).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(35583205603).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Southampton_FC_versus_Sevilla_%2835583205603%29.jpg/500px-Southampton_FC_versus_Sevilla_%2835583205603%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2793,
+    "h": 1862,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Southampton_FC_versus_Sevilla_%2835583205603%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 15:48",
+   "object": "Southampton FC versus Sevilla (35583205603)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Shane Long",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla35583205603",
+   "photoNumber": "35583205603",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2793 x 1862: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Southampton FC versus Sevilla (35583206153).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(35583206153).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Southampton_FC_versus_Sevilla_%2835583206153%29.jpg/500px-Southampton_FC_versus_Sevilla_%2835583206153%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1931,
+    "h": 1287,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Southampton_FC_versus_Sevilla_%2835583206153%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 15:48",
+   "object": "Southampton FC versus Sevilla (35583206153)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Shane Long",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla35583206153",
+   "photoNumber": "35583206153",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1931 x 1287: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Southampton FC versus Sevilla (36254353811).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(36254353811).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Southampton_FC_versus_Sevilla_%2836254353811%29.jpg/500px-Southampton_FC_versus_Sevilla_%2836254353811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2962,
+    "h": 1975,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Southampton_FC_versus_Sevilla_%2836254353811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 15:48",
+   "object": "Southampton FC versus Sevilla (36254353811)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Shane Long",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla36254353811",
+   "photoNumber": "36254353811",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2962 x 1975: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-04T17:01:25.682Z",
- "faces": {
+ "doubts": [
+  [
+   "Audi quattro-Cup (11. Juli 2015) 14.JPG",
+   "depicts: description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:58:16.070Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q297964 filetype:bitmap filew:>499",
+  "found": 30,
+  "removed": {
+   "already in his list, or already set aside there": 23,
+   "it depicts another player too": 3,
+   "description: another player's last name": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T22:57:54.075Z"
  }
 }

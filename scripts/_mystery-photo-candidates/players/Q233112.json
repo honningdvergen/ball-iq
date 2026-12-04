@@ -1146,18 +1146,223 @@
     "score": 86,
     "rank": 4
    }
+  },
+  {
+   "order": 14,
+   "file": "Wambach 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wambach_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Wambach_1.jpg/500px-Wambach_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3008,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Wambach_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "thepaigefamily",
+   "date": "2009-08-30",
+   "object": "Wambach 1",
+   "desc": "Wambach during the 2009 WPS All-Stars match vs Umeå IK in Fenton, Missouri",
+   "cats": [
+    "Abby Wambach"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "wambach1",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3008 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Wambach 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wambach_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Wambach_2.jpg/500px-Wambach_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3008,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Wambach_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "thepaigefamily",
+   "date": "2009-08-30",
+   "object": "Wambach 2",
+   "desc": "Wambach during the 2009 WPS All-Stars match vs Umeå IK in Fenton, Missouri",
+   "cats": [
+    "Abby Wambach"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "wambach2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3008 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "USWNT Training 26.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:USWNT_Training_26.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/USWNT_Training_26.jpg/500px-USWNT_Training_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/USWNT_Training_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "[1]",
+   "date": "2012-12-14",
+   "object": "USWNT Training 26",
+   "desc": "The following is the author's description of the photograph quoted directly from the photograph's Flickr page. \"\"",
+   "cats": [
+    "2012 United States women's national association football team",
+    "Abby Wambach",
+    "Lauren Holiday",
+    "United States women's national association football team in training"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "uswnttraining26",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "USWNT Training 42.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:USWNT_Training_42.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/USWNT_Training_42.jpg/500px-USWNT_Training_42.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3531,
+    "h": 2354,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/USWNT_Training_42.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "[1]",
+   "date": "2012-12-14",
+   "object": "USWNT Training 42",
+   "desc": "The following is the author's description of the photograph quoted directly from the photograph's Flickr page. \"\"",
+   "cats": [
+    "2012 United States women's national association football team",
+    "Abby Wambach",
+    "United States women's national association football team in training"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "uswnttraining42",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3531 x 2354: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "The United States Women's Soccer Team Ticker-Tape Parade New York City (19578220182).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_United_States_Women%27s_Soccer_Team_Ticker-Tape_Parade_New_York_City_(19578220182).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/The_United_States_Women%27s_Soccer_Team_Ticker-Tape_Parade_New_York_City_%2819578220182%29.jpg/500px-The_United_States_Women%27s_Soccer_Team_Ticker-Tape_Parade_New_York_City_%2819578220182%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 350,
+    "original": false
+   },
+   "original": {
+    "w": 2834,
+    "h": 1985,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/The_United_States_Women%27s_Soccer_Team_Ticker-Tape_Parade_New_York_City_%2819578220182%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Anthony Quintano from Hillsborough, NJ, United States",
+   "date": "2015-07-10 11:26",
+   "object": "The United States Women's Soccer Team Ticker-Tape Parade New York City (19578220182)",
+   "desc": "The United States Women's Soccer Team Ticker-Tape Parade New York City",
+   "cats": [
+    "2015 United States Women's World Cup victory parade",
+    "Abby Wambach",
+    "Andrew Cuomo in 2015",
+    "Parade floats of the United States"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "theunitedstateswomenssoccerteamtickertapeparadenewyorkcity19578220182",
+   "photoNumber": "19578220182",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2834 x 1985: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 13,
  "at": "2026-12-04T17:03:07.906Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T20:01:38.088Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 13,
-  "pass": 5,
-  "clean": 3,
-  "best": "Abby Wambach Come See Me In The Good Light-08.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q233112 filetype:bitmap filew:>499",
+  "found": 60,
+  "removed": {
+   "already in his list, or already set aside there": 46,
+   "it depicts another player too": 8,
+   "under 400 px, or very wide": 1
+  },
+  "added": 5,
+  "at": "2026-12-04T23:00:20.102Z"
  }
 }

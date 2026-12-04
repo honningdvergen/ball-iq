@@ -316,18 +316,98 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 5,
+   "file": "NzonziSevilla.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NzonziSevilla.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/NzonziSevilla.jpg/500px-NzonziSevilla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 853,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/NzonziSevilla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2016-05-06 02:35",
+   "object": "NzonziSevilla",
+   "desc": "UEFA Europa League 2015/16. Semi-finals. Return leg. May 5, 2016. Spain. Seville. Ramon Sanchez Pizjuan. 17 oC. Att: 41,269.",
+   "cats": [
+    "2016-05-05 Sevilla vs Shakhtar Donetsk",
+    "Steven N'Zonzi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "nzonzisevilla",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1280 x 853: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Southampton FC versus Sevilla (36346395806).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(36346395806).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Southampton_FC_versus_Sevilla_%2836346395806%29.jpg/500px-Southampton_FC_versus_Sevilla_%2836346395806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1642,
+    "h": 1095,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Southampton_FC_versus_Sevilla_%2836346395806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 14:17",
+   "object": "Southampton FC versus Sevilla (36346395806)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Southampton vs Sevilla, 5 August 2017",
+    "Steven N'Zonzi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla36346395806",
+   "photoNumber": "36346395806",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1642 x 1095: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 4,
  "at": "2026-12-04T17:04:21.749Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T20:03:24.172Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 4,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q442492 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 2,
+  "at": "2026-12-04T23:02:10.110Z"
  }
 }

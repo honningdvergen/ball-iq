@@ -371,5 +371,16 @@
   "clean": 0,
   "best": "FilipKostic.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q249198 filetype:bitmap filew:>499",
+  "found": 53,
+  "removed": {
+   "already in his list, or already set aside there": 49,
+   "it depicts another player too": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T23:00:25.189Z"
  }
 }

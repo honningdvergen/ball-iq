@@ -651,5 +651,16 @@
   "clean": 0,
   "best": "Djourou061115.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q215770 filetype:bitmap filew:>499",
+  "found": 40,
+  "removed": {
+   "it depicts another player too": 9,
+   "already in his list, or already set aside there": 31
+  },
+  "added": 0,
+  "at": "2026-12-04T22:57:17.404Z"
  }
 }

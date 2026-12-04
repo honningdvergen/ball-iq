@@ -125,18 +125,1394 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 3,
+   "file": "Огнен Вукойевич (6483669199).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B3%D0%BD%D0%B5%D0%BD_%D0%92%D1%83%D0%BA%D0%BE%D0%B9%D0%B5%D0%B2%D0%B8%D1%87_(6483669199).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%D0%9E%D0%B3%D0%BD%D0%B5%D0%BD_%D0%92%D1%83%D0%BA%D0%BE%D0%B9%D0%B5%D0%B2%D0%B8%D1%87_%286483669199%29.jpg/500px-%D0%9E%D0%B3%D0%BD%D0%B5%D0%BD_%D0%92%D1%83%D0%BA%D0%BE%D0%B9%D0%B5%D0%B2%D0%B8%D1%87_%286483669199%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 683,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/%D0%9E%D0%B3%D0%BD%D0%B5%D0%BD_%D0%92%D1%83%D0%BA%D0%BE%D0%B9%D0%B5%D0%B2%D0%B8%D1%87_%286483669199%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2011-11-06 20:27",
+   "object": "Огнен Вукойевич (6483669199)",
+   "desc": "Огнен Вукойевич",
+   "cats": [
+    "2011-11-06 Metalist Kharkiv vs Dynamo Kyiv",
+    "Ognjen Vukojević",
+    "Sportspeople from Croatia in 2011"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "6483669199",
+   "photoNumber": "6483669199",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "683 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Матч «Арсенал» - «Динамо» 0-1. 22 июля 2012 года — 259028.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%C2%BB_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_0-1._22_%D0%B8%D1%8E%D0%BB%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_259028.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%C2%BB_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_0-1._22_%D0%B8%D1%8E%D0%BB%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_259028.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%C2%BB_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_0-1._22_%D0%B8%D1%8E%D0%BB%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_259028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%C2%BB_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_0-1._22_%D0%B8%D1%8E%D0%BB%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_259028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2012-07-22",
+   "object": "Матч «Арсенал» - «Динамо» 0-1. 22 июля 2012 года — 259028",
+   "desc": "Матч «Арсенал» - «Динамо» 0-1. 22 июля 2012 года",
+   "cats": [
+    "2012-07-22 Arsenal Kyiv vs Dynamo Kyiv",
+    "Association football goal celebrations of FC Dynamo Kyiv",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "01222012259028",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "600 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Открытая тренировка «Динамо». 4 мая 2011 года — 160914.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._4_%D0%BC%D0%B0%D1%8F_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_160914.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._4_%D0%BC%D0%B0%D1%8F_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_160914.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._4_%D0%BC%D0%B0%D1%8F_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_160914.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 602,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 722,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._4_%D0%BC%D0%B0%D1%8F_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_160914.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2011-05-04",
+   "object": "Открытая тренировка «Динамо». 4 мая 2011 года — 160914",
+   "desc": "Открытая тренировка «Динамо». 4 мая 2011 года",
+   "cats": [
+    "2011-05-04 FC Dynamo Kyiv open training",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "42011160914",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "600 x 722: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Презентация новой выездной формы «Динамо» на сезон 2009-10. 28 июля 2009 года — 44725.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%BE%D0%B2%D0%BE%D0%B9_%D0%B2%D1%8B%D0%B5%D0%B7%D0%B4%D0%BD%D0%BE%D0%B9_%D1%84%D0%BE%D1%80%D0%BC%D1%8B_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BD%D0%B0_%D1%81%D0%B5%D0%B7%D0%BE%D0%BD_2009-10._28_%D0%B8%D1%8E%D0%BB%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_44725.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%BE%D0%B2%D0%BE%D0%B9_%D0%B2%D1%8B%D0%B5%D0%B7%D0%B4%D0%BD%D0%BE%D0%B9_%D1%84%D0%BE%D1%80%D0%BC%D1%8B_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BD%D0%B0_%D1%81%D0%B5%D0%B7%D0%BE%D0%BD_2009-10._28_%D0%B8%D1%8E%D0%BB%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_44725.jpg/500px-%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%BE%D0%B2%D0%BE%D0%B9_%D0%B2%D1%8B%D0%B5%D0%B7%D0%B4%D0%BD%D0%BE%D0%B9_%D1%84%D0%BE%D1%80%D0%BC%D1%8B_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BD%D0%B0_%D1%81%D0%B5%D0%B7%D0%BE%D0%BD_2009-10._28_%D0%B8%D1%8E%D0%BB%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_44725.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 722,
+    "original": false
+   },
+   "original": {
+    "w": 554,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%BE%D0%B2%D0%BE%D0%B9_%D0%B2%D1%8B%D0%B5%D0%B7%D0%B4%D0%BD%D0%BE%D0%B9_%D1%84%D0%BE%D1%80%D0%BC%D1%8B_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BD%D0%B0_%D1%81%D0%B5%D0%B7%D0%BE%D0%BD_2009-10._28_%D0%B8%D1%8E%D0%BB%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_44725.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2009-07-28",
+   "object": "Презентация новой выездной формы «Динамо» на сезон 2009-10. 28 июля 2009 года — 44725",
+   "desc": "Презентация новой выездной формы «Динамо» на сезон 2009-10. 28 июля 2009 года",
+   "cats": [
+    "Association football in Ukraine in 2009",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20091028200944725",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "554 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Матч «Динамо» - «Рубин» 3-1. 16 сентября 2009 года — 51099.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%C2%BB_3-1._16_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_51099.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%C2%BB_3-1._16_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_51099.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%C2%BB_3-1._16_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_51099.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 453,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 543,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%C2%BB_3-1._16_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_51099.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2009-09-16",
+   "object": "Матч «Динамо» - «Рубин» 3-1. 16 сентября 2009 года — 51099",
+   "desc": "Матч «Динамо» - «Рубин» 3-1. 16 сентября 2009 года",
+   "cats": [
+    "2009-09-16 Dynamo Kyiv vs Rubin Kazan",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "3116200951099",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "600 x 543: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Открытая тренировка «Динамо» перед матчем с «Аяксом». 27 августа 2018 года — 900081.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%BE%D0%BC%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900081.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%BE%D0%BC%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900081.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%BE%D0%BC%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900081.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%90%D1%8F%D0%BA%D1%81%D0%BE%D0%BC%C2%BB._27_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_900081.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2018-08-27",
+   "object": "Открытая тренировка «Динамо» перед матчем с «Аяксом». 27 августа 2018 года — 900081",
+   "desc": "Открытая тренировка «Динамо» перед матчем с «Аяксом». 27 августа 2018 года",
+   "cats": [
+    "2018-08-27 FC Dynamo Kyiv open training",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "272018900081",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Открытая тренировка «Динамо» перед матчем со «Шкендербеу». 13 сентября 2017 года — 793919.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81%D0%BE_%C2%AB%D0%A8%D0%BA%D0%B5%D0%BD%D0%B4%D0%B5%D1%80%D0%B1%D0%B5%D1%83%C2%BB._13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_793919.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81%D0%BE_%C2%AB%D0%A8%D0%BA%D0%B5%D0%BD%D0%B4%D0%B5%D1%80%D0%B1%D0%B5%D1%83%C2%BB._13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_793919.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81%D0%BE_%C2%AB%D0%A8%D0%BA%D0%B5%D0%BD%D0%B4%D0%B5%D1%80%D0%B1%D0%B5%D1%83%C2%BB._13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_793919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81%D0%BE_%C2%AB%D0%A8%D0%BA%D0%B5%D0%BD%D0%B4%D0%B5%D1%80%D0%B1%D0%B5%D1%83%C2%BB._13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_793919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2017-09-13",
+   "object": "Открытая тренировка «Динамо» перед матчем со «Шкендербеу». 13 сентября 2017 года — 793919",
+   "desc": "Открытая тренировка «Динамо» перед матчем со «Шкендербеу». 13 сентября 2017 года",
+   "cats": [
+    "2017-09-13 FC Dynamo Kyiv open training",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "132017793919",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Открытая тренировка «Динамо» перед матчем со «Шкендербеу». 13 сентября 2017 года — 793959.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81%D0%BE_%C2%AB%D0%A8%D0%BA%D0%B5%D0%BD%D0%B4%D0%B5%D1%80%D0%B1%D0%B5%D1%83%C2%BB._13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_793959.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81%D0%BE_%C2%AB%D0%A8%D0%BA%D0%B5%D0%BD%D0%B4%D0%B5%D1%80%D0%B1%D0%B5%D1%83%C2%BB._13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_793959.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81%D0%BE_%C2%AB%D0%A8%D0%BA%D0%B5%D0%BD%D0%B4%D0%B5%D1%80%D0%B1%D0%B5%D1%83%C2%BB._13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_793959.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81%D0%BE_%C2%AB%D0%A8%D0%BA%D0%B5%D0%BD%D0%B4%D0%B5%D1%80%D0%B1%D0%B5%D1%83%C2%BB._13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_793959.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2017-09-13",
+   "object": "Открытая тренировка «Динамо» перед матчем со «Шкендербеу». 13 сентября 2017 года — 793959",
+   "desc": "Открытая тренировка «Динамо» перед матчем со «Шкендербеу». 13 сентября 2017 года",
+   "cats": [
+    "2017-09-13 FC Dynamo Kyiv open training",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "132017793959",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Огнен Вукойевич (6483668749).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B3%D0%BD%D0%B5%D0%BD_%D0%92%D1%83%D0%BA%D0%BE%D0%B9%D0%B5%D0%B2%D0%B8%D1%87_(6483668749).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/%D0%9E%D0%B3%D0%BD%D0%B5%D0%BD_%D0%92%D1%83%D0%BA%D0%BE%D0%B9%D0%B5%D0%B2%D0%B8%D1%87_%286483668749%29.jpg/500px-%D0%9E%D0%B3%D0%BD%D0%B5%D0%BD_%D0%92%D1%83%D0%BA%D0%BE%D0%B9%D0%B5%D0%B2%D0%B8%D1%87_%286483668749%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/%D0%9E%D0%B3%D0%BD%D0%B5%D0%BD_%D0%92%D1%83%D0%BA%D0%BE%D0%B9%D0%B5%D0%B2%D0%B8%D1%87_%286483668749%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2011-11-06 20:26",
+   "object": "Огнен Вукойевич (6483668749)",
+   "desc": "Огнен Вукойевич",
+   "cats": [
+    "2011-11-06 Metalist Kharkiv vs Dynamo Kyiv",
+    "Ognjen Vukojević",
+    "Sportspeople from Croatia in 2011"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "6483668749",
+   "photoNumber": "6483668749",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Открытая тренировка «Динамо». 22 июля 2009 года — 43410.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._22_%D0%B8%D1%8E%D0%BB%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_43410.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._22_%D0%B8%D1%8E%D0%BB%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_43410.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._22_%D0%B8%D1%8E%D0%BB%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_43410.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 391,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 469,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._22_%D0%B8%D1%8E%D0%BB%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_43410.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2009-07-22",
+   "object": "Открытая тренировка «Динамо». 22 июля 2009 года — 43410",
+   "desc": "Открытая тренировка «Динамо». 22 июля 2009 года",
+   "cats": [
+    "2009-07-22 FC Dynamo Kyiv open training",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "22200943410",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "600 x 469: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Матч «Динамо» - «Порту» 1-2. 5 ноября 2008 года — 14749.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9F%D0%BE%D1%80%D1%82%D1%83%C2%BB_1-2._5_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2008_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_14749.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9F%D0%BE%D1%80%D1%82%D1%83%C2%BB_1-2._5_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2008_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_14749.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9F%D0%BE%D1%80%D1%82%D1%83%C2%BB_1-2._5_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2008_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_14749.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 341,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 409,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9F%D0%BE%D1%80%D1%82%D1%83%C2%BB_1-2._5_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2008_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_14749.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2008-11-05",
+   "object": "Матч «Динамо» - «Порту» 1-2. 5 ноября 2008 года — 14749",
+   "desc": "Матч «Динамо» - «Порту» 1-2. 5 ноября 2008 года",
+   "cats": [
+    "2008-11-05 Dynamo Kyiv vs Porto",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "125200814749",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "600 x 409: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Матч «Боруссия» М - «Динамо». Перед матчем. 20 августа 2012 года — 267186.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%91%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%B8%D1%8F%C2%BB_%D0%9C_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._%D0%9F%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC._20_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_267186.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%91%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%B8%D1%8F%C2%BB_%D0%9C_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._%D0%9F%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC._20_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_267186.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%91%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%B8%D1%8F%C2%BB_%D0%9C_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._%D0%9F%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC._20_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_267186.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%91%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%B8%D1%8F%C2%BB_%D0%9C_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._%D0%9F%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC._20_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_267186.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2012-08-20",
+   "object": "Матч «Боруссия» М - «Динамо». Перед матчем. 20 августа 2012 года — 267186",
+   "desc": "Матч «Боруссия» М - «Динамо». Перед матчем. 20 августа 2012 года",
+   "cats": [
+    "2012-08-21 Borussia Mönchengladbach vs Dynamo Kyiv",
+    "Dudu in 2012",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "202012267186",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Матч «Динамо» - «Арсенал» 3-2. 26 сентября 2010 года — 114712.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%C2%BB_3-2._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_114712.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%C2%BB_3-2._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_114712.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%C2%BB_3-2._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_114712.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%C2%BB_3-2._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_114712.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2010-09-26",
+   "object": "Матч «Динамо» - «Арсенал» 3-2. 26 сентября 2010 года — 114712",
+   "desc": "Матч «Динамо» - «Арсенал» 3-2. 26 сентября 2010 года",
+   "cats": [
+    "2010-09-26 Dynamo Kyiv vs Arsenal Kyiv",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "32262010114712",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Матч «Динамо» - «Арсенал» 3-2. 26 сентября 2010 года — 114752.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%C2%BB_3-2._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_114752.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%C2%BB_3-2._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_114752.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%C2%BB_3-2._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_114752.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%C2%BB_3-2._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_114752.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2010-09-26",
+   "object": "Матч «Динамо» - «Арсенал» 3-2. 26 сентября 2010 года — 114752",
+   "desc": "Матч «Динамо» - «Арсенал» 3-2. 26 сентября 2010 года",
+   "cats": [
+    "2010-09-26 Dynamo Kyiv vs Arsenal Kyiv",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "32262010114752",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Матч «Динамо» - «Волынь» 4-1. 12 августа 2012 года — 265181.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%92%D0%BE%D0%BB%D1%8B%D0%BD%D1%8C%C2%BB_4-1._12_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_265181.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%92%D0%BE%D0%BB%D1%8B%D0%BD%D1%8C%C2%BB_4-1._12_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_265181.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%92%D0%BE%D0%BB%D1%8B%D0%BD%D1%8C%C2%BB_4-1._12_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_265181.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%92%D0%BE%D0%BB%D1%8B%D0%BD%D1%8C%C2%BB_4-1._12_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_265181.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2012-08-12",
+   "object": "Матч «Динамо» - «Волынь» 4-1. 12 августа 2012 года — 265181",
+   "desc": "Матч «Динамо» - «Волынь» 4-1. 12 августа 2012 года",
+   "cats": [
+    "2012-08-12 Dynamo Kyiv vs Volyn Lutsk",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "41122012265181",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Матч «Динамо» - «Интер» 1-2. 4 ноября 2009 года — 60993.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%98%D0%BD%D1%82%D0%B5%D1%80%C2%BB_1-2._4_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_60993.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%98%D0%BD%D1%82%D0%B5%D1%80%C2%BB_1-2._4_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_60993.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%98%D0%BD%D1%82%D0%B5%D1%80%C2%BB_1-2._4_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_60993.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%98%D0%BD%D1%82%D0%B5%D1%80%C2%BB_1-2._4_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_60993.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2009-11-04",
+   "object": "Матч «Динамо» - «Интер» 1-2. 4 ноября 2009 года — 60993",
+   "desc": "Матч «Динамо» - «Интер» 1-2. 4 ноября 2009 года",
+   "cats": [
+    "2009-11-04 Dynamo Kyiv vs Inter Milan",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "124200960993",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Матч «Динамо» - «Карпаты» 1-0. 16 октября 2010 года — 120091.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%8B%C2%BB_1-0._16_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_120091.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%8B%C2%BB_1-0._16_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_120091.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%8B%C2%BB_1-0._16_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_120091.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%8B%C2%BB_1-0._16_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_120091.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2010-10-16",
+   "object": "Матч «Динамо» - «Карпаты» 1-0. 16 октября 2010 года — 120091",
+   "desc": "Матч «Динамо» - «Карпаты» 1-0. 16 октября 2010 года",
+   "cats": [
+    "2010-10-16 Dynamo Kyiv vs Karpaty Lviv",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "10162010120091",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Матч «Динамо» - «Сток Сити» 1-1. 15 сентября 2011 года — 187800.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A1%D1%82%D0%BE%D0%BA_%D0%A1%D0%B8%D1%82%D0%B8%C2%BB_1-1._15_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_187800.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A1%D1%82%D0%BE%D0%BA_%D0%A1%D0%B8%D1%82%D0%B8%C2%BB_1-1._15_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_187800.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A1%D1%82%D0%BE%D0%BA_%D0%A1%D0%B8%D1%82%D0%B8%C2%BB_1-1._15_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_187800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A1%D1%82%D0%BE%D0%BA_%D0%A1%D0%B8%D1%82%D0%B8%C2%BB_1-1._15_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_187800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2011-09-15",
+   "object": "Матч «Динамо» - «Сток Сити» 1-1. 15 сентября 2011 года — 187800",
+   "desc": "Матч «Динамо» - «Сток Сити» 1-1. 15 сентября 2011 года",
+   "cats": [
+    "2011-09-15 Dynamo Kyiv vs Stoke City",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "11152011187800",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "Матч «Динамо» - «Таврия» 2-0. 3 ноября 2012 года — 282953.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A2%D0%B0%D0%B2%D1%80%D0%B8%D1%8F%C2%BB_2-0._3_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_282953.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A2%D0%B0%D0%B2%D1%80%D0%B8%D1%8F%C2%BB_2-0._3_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_282953.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A2%D0%B0%D0%B2%D1%80%D0%B8%D1%8F%C2%BB_2-0._3_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_282953.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A2%D0%B0%D0%B2%D1%80%D0%B8%D1%8F%C2%BB_2-0._3_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_282953.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2012-11-03",
+   "object": "Матч «Динамо» - «Таврия» 2-0. 3 ноября 2012 года — 282953",
+   "desc": "Матч «Динамо» - «Таврия» 2-0. 3 ноября 2012 года",
+   "cats": [
+    "2012-11-03 Dynamo Kyiv vs Tavriya Simferopol",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2032012282953",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "Матч «Динамо» - АЗ 2-0. 4 ноября 2010 года — 123611.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%D0%90%D0%97_2-0._4_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_123611.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%D0%90%D0%97_2-0._4_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_123611.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%D0%90%D0%97_2-0._4_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_123611.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%D0%90%D0%97_2-0._4_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_123611.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2010-11-04",
+   "object": "Матч «Динамо» - АЗ 2-0. 4 ноября 2010 года — 123611",
+   "desc": "Матч «Динамо» - АЗ 2-0. 4 ноября 2010 года",
+   "cats": [
+    "2010-11-04 Dynamo Kyiv vs AZ Alkmaar",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2042010123611",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "Матч «Динамо» - АЗ 2-0. 4 ноября 2010 года — 123619.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%D0%90%D0%97_2-0._4_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_123619.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%D0%90%D0%97_2-0._4_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_123619.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%D0%90%D0%97_2-0._4_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_123619.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%D0%90%D0%97_2-0._4_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_123619.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2010-11-04",
+   "object": "Матч «Динамо» - АЗ 2-0. 4 ноября 2010 года — 123619",
+   "desc": "Матч «Динамо» - АЗ 2-0. 4 ноября 2010 года",
+   "cats": [
+    "2010-11-04 Dynamo Kyiv vs AZ Alkmaar",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2042010123619",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "Матч «Рубин» - «Динамо» 2-1. 3 августа 2011 года — 177591.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%C2%BB_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-1._3_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_177591.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%C2%BB_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-1._3_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_177591.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%C2%BB_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-1._3_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_177591.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%C2%BB_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-1._3_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_177591.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2011-08-03",
+   "object": "Матч «Рубин» - «Динамо» 2-1. 3 августа 2011 года — 177591",
+   "desc": "Матч «Рубин» - «Динамо» 2-1. 3 августа 2011 года",
+   "cats": [
+    "2011-08-03 Rubin Kazan vs Dynamo Kyiv",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2132011177591",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "Открытая тренировка «Динамо» 30 марта 2012 года — 228741.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_30_%D0%BC%D0%B0%D1%80%D1%82%D0%B0_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_228741.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_30_%D0%BC%D0%B0%D1%80%D1%82%D0%B0_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_228741.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_30_%D0%BC%D0%B0%D1%80%D1%82%D0%B0_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_228741.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_30_%D0%BC%D0%B0%D1%80%D1%82%D0%B0_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_228741.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2012-03-30",
+   "object": "Открытая тренировка «Динамо» 30 марта 2012 года — 228741",
+   "desc": "Открытая тренировка «Динамо» 30 марта 2012 года",
+   "cats": [
+    "2012-03-30 FC Dynamo Kyiv open training",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "302012228741",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 26,
+   "file": "Открытая тренировка «Динамо» 6 августа 2011 года — 178225.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_6_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_178225.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_6_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_178225.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_6_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_178225.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_6_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_178225.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2011-08-06",
+   "object": "Открытая тренировка «Динамо» 6 августа 2011 года — 178225",
+   "desc": "Открытая тренировка «Динамо» 6 августа 2011 года",
+   "cats": [
+    "2011-08-06 FC Dynamo Kyiv open training",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "62011178225",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 27,
+   "file": "Открытая тренировка «Динамо». 16 августа 2010 года — 105335.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._16_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_105335.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._16_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_105335.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._16_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_105335.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._16_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_105335.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2010-08-16",
+   "object": "Открытая тренировка «Динамо». 16 августа 2010 года — 105335",
+   "desc": "Открытая тренировка «Динамо». 16 августа 2010 года",
+   "cats": [
+    "2010-08-16 FC Dynamo Kyiv open training",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "162010105335",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 28,
+   "file": "Тренировка «Динамо» перед матчем с «Бешикташем» 16 февраля 2011 года — 142049.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%91%D0%B5%D1%88%D0%B8%D0%BA%D1%82%D0%B0%D1%88%D0%B5%D0%BC%C2%BB_16_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_142049.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%D0%A2%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%91%D0%B5%D1%88%D0%B8%D0%BA%D1%82%D0%B0%D1%88%D0%B5%D0%BC%C2%BB_16_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_142049.jpg/500px-%D0%A2%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%91%D0%B5%D1%88%D0%B8%D0%BA%D1%82%D0%B0%D1%88%D0%B5%D0%BC%C2%BB_16_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_142049.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/%D0%A2%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%91%D0%B5%D1%88%D0%B8%D0%BA%D1%82%D0%B0%D1%88%D0%B5%D0%BC%C2%BB_16_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F_2011_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_142049.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2011-02-16",
+   "object": "Тренировка «Динамо» перед матчем с «Бешикташем» 16 февраля 2011 года — 142049",
+   "desc": "Тренировка «Динамо» перед матчем с «Бешикташем» 16 февраля 2011 года",
+   "cats": [
+    "2011-02-16 FC Dynamo Kyiv open training",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "162011142049",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 29,
+   "file": "Матч «Динамо» - «Ильичёвец» 9-0. 31 октября 2010 года. Часть I — 122449.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%98%D0%BB%D1%8C%D0%B8%D1%87%D1%91%D0%B2%D0%B5%D1%86%C2%BB_9-0._31_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_I_%E2%80%94_122449.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%98%D0%BB%D1%8C%D0%B8%D1%87%D1%91%D0%B2%D0%B5%D1%86%C2%BB_9-0._31_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_I_%E2%80%94_122449.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%98%D0%BB%D1%8C%D0%B8%D1%87%D1%91%D0%B2%D0%B5%D1%86%C2%BB_9-0._31_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_I_%E2%80%94_122449.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%98%D0%BB%D1%8C%D0%B8%D1%87%D1%91%D0%B2%D0%B5%D1%86%C2%BB_9-0._31_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_I_%E2%80%94_122449.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2010-10-31",
+   "object": "Матч «Динамо» - «Ильичёвец» 9-0. 31 октября 2010 года. Часть I — 122449",
+   "desc": "Матч «Динамо» - «Ильичёвец» 9-0. 31 октября 2010 года. Часть I",
+   "cats": [
+    "2010-10-31 Dynamo Kyiv vs Illichivets Mariupol",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "90312010i122449",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 30,
+   "file": "Матч «Динамо» - «Манчестер Сити» 2-0. 10 марта 2011 года. Часть II — 147155.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9C%D0%B0%D0%BD%D1%87%D0%B5%D1%81%D1%82%D0%B5%D1%80_%D0%A1%D0%B8%D1%82%D0%B8%C2%BB_2-0._10_%D0%BC%D0%B0%D1%80%D1%82%D0%B0_2011_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_147155.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9C%D0%B0%D0%BD%D1%87%D0%B5%D1%81%D1%82%D0%B5%D1%80_%D0%A1%D0%B8%D1%82%D0%B8%C2%BB_2-0._10_%D0%BC%D0%B0%D1%80%D1%82%D0%B0_2011_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_147155.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9C%D0%B0%D0%BD%D1%87%D0%B5%D1%81%D1%82%D0%B5%D1%80_%D0%A1%D0%B8%D1%82%D0%B8%C2%BB_2-0._10_%D0%BC%D0%B0%D1%80%D1%82%D0%B0_2011_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_147155.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9C%D0%B0%D0%BD%D1%87%D0%B5%D1%81%D1%82%D0%B5%D1%80_%D0%A1%D0%B8%D1%82%D0%B8%C2%BB_2-0._10_%D0%BC%D0%B0%D1%80%D1%82%D0%B0_2011_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_147155.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2011-03-10",
+   "object": "Матч «Динамо» - «Манчестер Сити» 2-0. 10 марта 2011 года. Часть II — 147155",
+   "desc": "Матч «Динамо» - «Манчестер Сити» 2-0. 10 марта 2011 года. Часть II",
+   "cats": [
+    "2011-03-10 Dynamo Kyiv vs Manchester City",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20102011ii147155",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 31,
+   "file": "Матч «Динамо» - «Шахтёр» 3-0. 1 мая 2011 года. Часть II — 160656.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A8%D0%B0%D1%85%D1%82%D1%91%D1%80%C2%BB_3-0._1_%D0%BC%D0%B0%D1%8F_2011_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_160656.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A8%D0%B0%D1%85%D1%82%D1%91%D1%80%C2%BB_3-0._1_%D0%BC%D0%B0%D1%8F_2011_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_160656.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A8%D0%B0%D1%85%D1%82%D1%91%D1%80%C2%BB_3-0._1_%D0%BC%D0%B0%D1%8F_2011_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_160656.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A8%D0%B0%D1%85%D1%82%D1%91%D1%80%C2%BB_3-0._1_%D0%BC%D0%B0%D1%8F_2011_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_160656.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2011-05-01",
+   "object": "Матч «Динамо» - «Шахтёр» 3-0. 1 мая 2011 года. Часть II — 160656",
+   "desc": "Матч «Динамо» - «Шахтёр» 3-0. 1 мая 2011 года. Часть II",
+   "cats": [
+    "2011-05-01 Dynamo Kyiv vs Shakhtar Donetsk",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "3012011ii160656",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 32,
+   "file": "Матч «Динамо» - ПФК «Севастополь» 2-0. 27 ноября 2010 года. Часть II — 128513.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%D0%9F%D0%A4%D0%9A_%C2%AB%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%C2%BB_2-0._27_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_128513.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%D0%9F%D0%A4%D0%9A_%C2%AB%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%C2%BB_2-0._27_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_128513.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%D0%9F%D0%A4%D0%9A_%C2%AB%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%C2%BB_2-0._27_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_128513.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%D0%9F%D0%A4%D0%9A_%C2%AB%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%C2%BB_2-0._27_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_128513.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2010-11-27",
+   "object": "Матч «Динамо» - ПФК «Севастополь» 2-0. 27 ноября 2010 года. Часть II — 128513",
+   "desc": "Матч «Динамо» - ПФК «Севастополь» 2-0. 27 ноября 2010 года. Часть II",
+   "cats": [
+    "2010-11-27 Dynamo Kyiv vs Sevastopol",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20272010ii128513",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 33,
+   "file": "Матч «Динамо» - ПФК «Севастополь» 2-0. 27 ноября 2010 года. Часть II — 128529.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%D0%9F%D0%A4%D0%9A_%C2%AB%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%C2%BB_2-0._27_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_128529.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%D0%9F%D0%A4%D0%9A_%C2%AB%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%C2%BB_2-0._27_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_128529.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%D0%9F%D0%A4%D0%9A_%C2%AB%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%C2%BB_2-0._27_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_128529.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%D0%9F%D0%A4%D0%9A_%C2%AB%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%C2%BB_2-0._27_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_128529.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2010-11-27",
+   "object": "Матч «Динамо» - ПФК «Севастополь» 2-0. 27 ноября 2010 года. Часть II — 128529",
+   "desc": "Матч «Динамо» - ПФК «Севастополь» 2-0. 27 ноября 2010 года. Часть II",
+   "cats": [
+    "2010-11-27 Dynamo Kyiv vs Sevastopol",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20272010ii128529",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 34,
+   "file": "Открытая тренировка «Динамо» перед матчем с «Шерифом». 29 сентября 2010 года. Часть II — 115678.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%A8%D0%B5%D1%80%D0%B8%D1%84%D0%BE%D0%BC%C2%BB._29_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_115678.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%A8%D0%B5%D1%80%D0%B8%D1%84%D0%BE%D0%BC%C2%BB._29_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_115678.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%C2%AB%D0%A8%D0%B5%D1%80%D0%B8%D1%84%D0%BE%D0%BC%C2%BB._29_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_115678.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2010-09-29",
+   "object": "Открытая тренировка «Динамо» перед матчем с «Шерифом». 29 сентября 2010 года. Часть II — 115678",
+   "desc": "Открытая тренировка «Динамо» перед матчем с «Шерифом». 29 сентября 2010 года. Часть II",
+   "cats": [
+    "2010-09-29 FC Dynamo Kyiv open training",
+    "Ognjen Vukojević",
+    "Valeriy Gazzaev"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "292010ii115678",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 35,
+   "file": "Огнен Вукойевич (6483687231).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B3%D0%BD%D0%B5%D0%BD_%D0%92%D1%83%D0%BA%D0%BE%D0%B9%D0%B5%D0%B2%D0%B8%D1%87_(6483687231).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/%D0%9E%D0%B3%D0%BD%D0%B5%D0%BD_%D0%92%D1%83%D0%BA%D0%BE%D0%B9%D0%B5%D0%B2%D0%B8%D1%87_%286483687231%29.jpg/500px-%D0%9E%D0%B3%D0%BD%D0%B5%D0%BD_%D0%92%D1%83%D0%BA%D0%BE%D0%B9%D0%B5%D0%B2%D0%B8%D1%87_%286483687231%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%D0%9E%D0%B3%D0%BD%D0%B5%D0%BD_%D0%92%D1%83%D0%BA%D0%BE%D0%B9%D0%B5%D0%B2%D0%B8%D1%87_%286483687231%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2011-11-06 22:21",
+   "object": "Огнен Вукойевич (6483687231)",
+   "desc": "Огнен Вукойевич",
+   "cats": [
+    "2011-11-06 Metalist Kharkiv vs Dynamo Kyiv",
+    "Ognjen Vukojević",
+    "Sportspeople from Croatia in 2011"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "6483687231",
+   "photoNumber": "6483687231",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 36,
+   "file": "Матч «Динамо» - «Арсенал» 3-2. 26 сентября 2010 года — 114896.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%C2%BB_3-2._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_114896.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%C2%BB_3-2._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_114896.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%C2%BB_3-2._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_114896.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%C2%BB_3-2._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2010_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_114896.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2010-09-26",
+   "object": "Матч «Динамо» - «Арсенал» 3-2. 26 сентября 2010 года — 114896",
+   "desc": "Матч «Динамо» - «Арсенал» 3-2. 26 сентября 2010 года",
+   "cats": [
+    "2010-09-26 Dynamo Kyiv vs Arsenal Kyiv",
+    "Ognjen Vukojević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "32262010114896",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 2,
  "at": "2026-12-04T17:04:02.153Z",
- "faces": {
+ "doubts": [
+  [
+   "Матч «Динамо» - «Манчестер Сити» 2-0. 10 марта 2011 года. Часть I — 146923.jpg",
+   "depicts: also in a category of another player (\"Carlos Tévez\")",
+   ""
+  ]
+ ],
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T20:02:34.034Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q294996 filetype:bitmap filew:>499",
+  "found": 157,
+  "removed": {
+   "it depicts another player too": 29,
+   "no date, or a date outside his playing years": 81,
+   "under 400 px, or very wide": 12,
+   "also in another person's category": 1
+  },
+  "added": 34,
+  "at": "2026-12-04T23:01:46.303Z"
  }
 }
