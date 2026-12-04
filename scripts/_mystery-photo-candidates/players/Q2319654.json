@@ -84,7 +84,7 @@
      "noseOffset": 0.223,
      "sharp": 267,
      "quality": null,
-     "lum": 164,
+     "lum": 117,
      "pitch": 4,
      "faces": 1,
      "facePx": 90
@@ -387,7 +387,19 @@
     "1295 x 1946: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 7,
@@ -427,7 +439,19 @@
     "1011 x 1519: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 5,
@@ -505,5 +529,15 @@
   },
   "added": 2,
   "at": "2026-12-04T20:59:07.215Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:39:19.348Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Rostov-DM18 (15).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

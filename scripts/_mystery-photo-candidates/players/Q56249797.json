@@ -84,7 +84,47 @@
     "776 x 988: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -5,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.058,
+     "sharp": 509,
+     "quality": null,
+     "lum": 141,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.529619574546814,
+     "y": 0.0924687385559082,
+     "w": 0.1121283769607544,
+     "h": 0.08801113069057465,
+     "conf": 0.8805460333824158
+    },
+    "crop": {
+     "x": 0.4575,
+     "y": 0.0206,
+     "s": 0.267,
+     "side": 207,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 43,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 0,
@@ -157,5 +197,15 @@
   },
   "added": 1,
   "at": "2026-12-04T20:51:11.143Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:38:24.764Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Schaferirl.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
