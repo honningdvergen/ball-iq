@@ -1070,5 +1070,370 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:35:57.825Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 822,
+  "removed": {
+   "already in his lists": 165,
+   "a scene, by its name": 5,
+   "also in another person's category": 221,
+   "under 400 px, or very wide": 146,
+   "a scene, by its text": 3,
+   "its text names another player": 7,
+   "face: more than one face": 63,
+   "face: wide": 2,
+   "face: profile: not facing the camera": 112,
+   "face: no face": 46,
+   "face: low face confidence": 11,
+   "not sharp enough (under 600)": 11,
+   "face: lookingDown": 5,
+   "face: soft or blurred face": 16,
+   "face: dark": 1,
+   "face: crop: tight": 1,
+   "face: offCentre": 1,
+   "face: a scene, not a portrait (\"Supporters\")": 1,
+   "face: smallFace": 1
+  },
+  "measured": 275,
+  "kept": 4,
+  "list": [
+   {
+    "order": 219,
+    "file": "Testspiel Rasenballsport Leipzig gegen FC Liefering (9.August 2016) 07.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Testspiel_Rasenballsport_Leipzig_gegen_FC_Liefering_(9.August_2016)_07.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Testspiel_Rasenballsport_Leipzig_gegen_FC_Liefering_%289.August_2016%29_07.jpg/500px-Testspiel_Rasenballsport_Leipzig_gegen_FC_Liefering_%289.August_2016%29_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 413,
+     "original": false
+    },
+    "original": {
+     "w": 3021,
+     "h": 2494,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Testspiel_Rasenballsport_Leipzig_gegen_FC_Liefering_%289.August_2016%29_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2016-08-09 11:10:19",
+    "object": "Testspiel Rasenballsport Leipzig gegen FC Liefering (9.August 2016) 07",
+    "desc": "friendly match",
+    "cats": [
+     "RB Leipzig gegen FC Liefering (Testspiel 9. August 2016)",
+     "Xaver Schlager in 2016"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Xaver Schlager",
+      "Xaver Schlager by year",
+      "Xaver Schlager in 2016"
+     ]
+    ],
+    "photoKey": "testspielrasenballsportleipziggegenfcliefering9august201607",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Xaver Schlager in 2016\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2016, after he was 15",
+     "3021 x 2494: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 2,
+      "roll": -3,
+      "eyes": 2,
+      "noseOffset": 0.005,
+      "sharp": 934,
+      "quality": null,
+      "lum": 83,
+      "faceShare": 0.42,
+      "pitch": 0,
+      "faces": 1,
+      "facePx": 126
+     },
+     "face": {
+      "x": 0.3127034604549408,
+      "y": 0.19263681769371033,
+      "w": 0.25118157267570496,
+      "h": 0.30408915877342224,
+      "conf": 0.9054734706878662
+     },
+     "crop": {
+      "x": 0.1358,
+      "y": 0,
+      "s": 0.5981,
+      "side": 1807,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 91,
+     "rank": 1
+    }
+   },
+   {
+    "order": 208,
+    "file": "FC Liefering versus SK Austria Klagenfurt April 2016 19.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_SK_Austria_Klagenfurt_April_2016_19.JPG",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/FC_Liefering_versus_SK_Austria_Klagenfurt_April_2016_19.JPG/500px-FC_Liefering_versus_SK_Austria_Klagenfurt_April_2016_19.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 412,
+     "original": false
+    },
+    "original": {
+     "w": 2877,
+     "h": 2372,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/FC_Liefering_versus_SK_Austria_Klagenfurt_April_2016_19.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2016-04-15 19:04:52",
+    "object": "FC Liefering versus SK Austria Klagenfurt April 2016 19",
+    "desc": "league match Austria 2nd league",
+    "cats": [
+     "FC Liefering gegen SK Austria Klagenfurt (15. April 2016)",
+     "Xaver Schlager in 2016"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Xaver Schlager",
+      "Xaver Schlager by year",
+      "Xaver Schlager in 2016"
+     ]
+    ],
+    "photoKey": "fclieferingversusskaustriaklagenfurtapril201619",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Xaver Schlager in 2016\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2016, after he was 15",
+     "2877 x 2372: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -10,
+      "roll": 0,
+      "eyes": 2,
+      "noseOffset": 0.078,
+      "sharp": 2340,
+      "quality": null,
+      "lum": 119,
+      "faceShare": 0.439,
+      "pitch": 12,
+      "faces": 1,
+      "facePx": 181
+     },
+     "face": {
+      "x": 0.248423770070076,
+      "y": 0.2856798768043518,
+      "w": 0.36158549785614014,
+      "h": 0.4387194514274597,
+      "conf": 0.6953216791152954
+     },
+     "crop": {
+      "x": 0.0484,
+      "y": 0,
+      "s": 0.8245,
+      "side": 2372,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 77,
+     "rank": 2
+    }
+   },
+   {
+    "order": 121,
+    "file": "FC Salzburg ve FK Roter Stern Belgrad 27.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_ve_FK_Roter_Stern_Belgrad_27.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/FC_Salzburg_ve_FK_Roter_Stern_Belgrad_27.jpg/500px-FC_Salzburg_ve_FK_Roter_Stern_Belgrad_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 758,
+     "original": false
+    },
+    "original": {
+     "w": 1325,
+     "h": 2008,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/FC_Salzburg_ve_FK_Roter_Stern_Belgrad_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2018-08-29 20:34:06",
+    "object": "FC Salzburg ve FK Roter Stern Belgrad 27",
+    "desc": "CL play off 2nd leg",
+    "cats": [
+     "FC Salzburg gegen FK Roter Stern Belgrad (CL PLay off 29. August 2018)",
+     "Xaver Schlager in 2018"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Xaver Schlager",
+      "Xaver Schlager by year",
+      "Xaver Schlager in 2018"
+     ]
+    ],
+    "photoKey": "fcsalzburgvefkrotersternbelgrad27",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Xaver Schlager in 2018\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2018, after he was 15",
+     "1325 x 2008: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -7,
+      "roll": -5,
+      "eyes": 2,
+      "noseOffset": 0.062,
+      "sharp": 811,
+      "quality": null,
+      "lum": 158,
+      "faceShare": 0.42,
+      "pitch": 3,
+      "faces": 1,
+      "facePx": 142
+     },
+     "face": {
+      "x": 0.35309159755706787,
+      "y": 0.1307447850704193,
+      "w": 0.2840198278427124,
+      "h": 0.18735352158546448,
+      "conf": 0.8729926943778992
+     },
+     "crop": {
+      "x": 0.1745,
+      "y": 0,
+      "s": 0.6762,
+      "side": 896,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 69,
+     "rank": 3
+    }
+   },
+   {
+    "order": 98,
+    "file": "FC Red Bull Salzburg versus Stade Rennes (Testspiel, 14. Juli2018) 12.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_versus_Stade_Rennes_(Testspiel,_14._Juli2018)_12.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/FC_Red_Bull_Salzburg_versus_Stade_Rennes_%28Testspiel%2C_14._Juli2018%29_12.jpg/500px-FC_Red_Bull_Salzburg_versus_Stade_Rennes_%28Testspiel%2C_14._Juli2018%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 478,
+     "original": false
+    },
+    "original": {
+     "w": 2409,
+     "h": 2305,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/FC_Red_Bull_Salzburg_versus_Stade_Rennes_%28Testspiel%2C_14._Juli2018%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2018-07-14 12:22:09",
+    "object": "FC Red Bull Salzburg versus Stade Rennes (Testspiel, 14. Juli2018) 12",
+    "desc": "preseason match",
+    "cats": [
+     "Christopher Jäger in 2018",
+     "FC Red Bull Salzburg gegen Stade Rennes (Testspiel, 14. Juli2018)",
+     "Xaver Schlager in 2018"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Xaver Schlager",
+      "Xaver Schlager by year",
+      "Xaver Schlager in 2018"
+     ]
+    ],
+    "photoKey": "fcredbullsalzburgversusstaderennestestspiel14juli201812",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Xaver Schlager in 2018\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2018, after he was 15",
+     "2409 x 2305: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -9,
+      "roll": -1,
+      "eyes": 2,
+      "noseOffset": 0.091,
+      "sharp": 657,
+      "quality": null,
+      "lum": 137,
+      "faceShare": 0.42,
+      "pitch": 1,
+      "faces": 1,
+      "facePx": 90
+     },
+     "face": {
+      "x": 0.3472164273262024,
+      "y": 0.11588312685489655,
+      "w": 0.18068695068359375,
+      "h": 0.18899895250797272,
+      "conf": 0.7979101538658142
+     },
+     "crop": {
+      "x": 0.237,
+      "y": 0,
+      "s": 0.4302,
+      "side": 1036,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 64,
+     "rank": 4
+    }
+   }
+  ],
+  "at": "2026-12-04T09:06:02.139Z",
+  "sharpFloor": 600
  }
 }
