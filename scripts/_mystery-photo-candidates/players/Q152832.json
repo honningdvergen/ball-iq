@@ -394,23 +394,105 @@
   "sharpFloor": 300
  },
  "thirdLook": {
-  "version": 1,
+  "version": 2,
   "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
   "top": {
-   "yaw": 18,
-   "pitch": 10,
-   "sharp": 1000,
-   "faceOrigPx": 600,
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
    "recentFrom": 2022
   },
   "looked": 2,
   "removed": {
-   "the same photograph twice": 1,
-   "below the top level (turn, tilt, sharpness or face size)": 1
+   "the same photograph twice": 1
   },
   "measured": 1,
-  "kept": 0,
-  "list": [],
-  "at": "2026-12-03T12:26:33.490Z"
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "FC Zürich against Liverpool - Kevin Keegan (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Z%C3%BCrich_against_Liverpool_-_Kevin_Keegan_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/FC_Z%C3%BCrich_against_Liverpool_-_Kevin_Keegan_%28cropped%29.jpg/500px-FC_Z%C3%BCrich_against_Liverpool_-_Kevin_Keegan_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 639,
+     "original": false
+    },
+    "original": {
+     "w": 1169,
+     "h": 1495,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/FC_Z%C3%BCrich_against_Liverpool_-_Kevin_Keegan_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 4.0",
+    "author": "ETH-Bibliothek Zürich, Bildarchiv / Fotograf: Comet Photo AG (Zürich) / Com_LC1432-000-012 / CC BY-SA 4.0",
+    "date": "1977-04-06",
+    "object": "FC Zürich against Liverpool - Kevin Keegan (cropped)",
+    "desc": "Kevin Keegan",
+    "cats": [
+     "Joey Jones",
+     "Kevin Keegan"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "fczurichagainstliverpoolkevinkeegan",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: also in another person's category (also in a category of another player (\"Joey Jones\")); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 1977, after he was 15",
+     "1169 x 1495: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 19,
+      "roll": -3,
+      "eyes": 2,
+      "noseOffset": 0.143,
+      "sharp": 1224,
+      "quality": null,
+      "lum": 149,
+      "faceShare": 0.42,
+      "pitch": 9,
+      "faces": 1,
+      "facePx": 122
+     },
+     "face": {
+      "x": 0.5674809813499451,
+      "y": 0.158321350812912,
+      "w": 0.24442905187606812,
+      "h": 0.19125688076019287,
+      "conf": 0.8385937809944153
+     },
+     "crop": {
+      "x": 0.3588,
+      "y": 0.0025,
+      "s": 0.582,
+      "side": 680,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 55,
+     "rank": 1
+    },
+    "setAside": "also in another person's category (also in a category of another player (\"Joey Jones\"))"
+   }
+  ],
+  "at": "2026-12-04T11:33:40.629Z"
  }
 }
