@@ -472,7 +472,7 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
 /* Four chips on a 360-375pt phone leave ~65px each: the labels alone, then
    (review, 14 Oct 2026: the icons pushed "Footle" and "Daily 7" over the gap). */
 @media (max-width:389px){ .dds-chip-icon{display:none;} .dds-chip{padding:0 4px;} }
-.dds-f{display:inline-grid;place-items:center;width:15px;height:15px;border-radius:4px;background:var(--mode);color:#0B1A00;font-size:10px;font-weight:900;line-height:1;}
+.dds-f{display:inline-grid;place-items:center;width:15px;height:15px;border-radius:4px;background:var(--mode);color:#0B1A00;font-size:10px;font-weight:800;line-height:1;}
 .daily-zone-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:-2px 0 12px;padding:0;}
 /* 19px, up from 15px: with the date demoted to a tracked dateline above it
    (HomeScreen.jsx, 2026-09-07) this is the only heading in the strip, so it
@@ -2577,7 +2577,7 @@ html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-
 .t7s-icon .t7s-f{--fh-tile:30px;border-radius:8px;}
 .t7s-no{margin-left:6px;font-size:12px;font-weight:700;color:var(--t3);-webkit-text-fill-color:var(--t3);font-variant-numeric:tabular-nums;}
 .t7s-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px;}
-.t7s-title{font-size:14px;font-weight:900;line-height:1.1;letter-spacing:-0.2px;color:var(--t1);-webkit-text-fill-color:var(--t1);}
+.t7s-title{font-size:14px;font-weight:800;line-height:1.1;letter-spacing:-0.2px;color:var(--t1);-webkit-text-fill-color:var(--t1);}
 /* ⚠️ -webkit-text-fill-color INHERITS. The row sets it to --t1 for the title, and
    without its own value the subline painted white too (measured 15.4:1 against
    a specified 6.4:1) — two lines of equal weight and no hierarchy. */
@@ -3277,7 +3277,7 @@ html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-
   .hr-rating-num { font-family:var(--font); font-size: 52px; font-weight: 800; line-height: 0.9; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: #fff; }
   .hr-rating-scap { padding-bottom: 5px; }
   .hr-rating-overall { font-size: 10.5px; font-weight: 800; letter-spacing: 0.14em; color: var(--t3); }
-  .hr-rating-tier { font-size: 19px; font-weight: 900; letter-spacing: -0.01em; color: #8AE042; text-transform: uppercase; }
+  .hr-rating-tier { font-size: 19px; font-weight: 800; letter-spacing: -0.01em; color: #8AE042; text-transform: uppercase; }
   .hr-rating-view { display: block; width: 100%; text-align: center; margin-top: 16px; padding: 11px; border-radius: 12px; border: 1px solid var(--border2); background: transparent; color: #E8EAF0; font-family: inherit; font-weight: 700; font-size: 13.5px; cursor: pointer; transition: background 0.12s; }
   .hr-rating-view:hover { background: var(--s2); }
 
@@ -3315,7 +3315,7 @@ html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-
     overflow: hidden;
   }
   .hab-copy { min-width: 0; }
-  .hab-title { font-size: 20px; font-weight: 900; letter-spacing: -0.02em; color: var(--t1); }
+  .hab-title { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: var(--t1); }
   .hab-sub { font-size: 13.5px; color: var(--t2); margin-top: 5px; max-width: 52ch; line-height: 1.5; }
   .hab-actions { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
   .hab-store { display: inline-flex; align-items: center; gap: 10px; padding: 11px 18px; border-radius: 12px; background: #000; border: 1px solid var(--border2); color: #fff; text-decoration: none; transition: border-color 0.15s, transform 0.15s; }
@@ -4038,7 +4038,7 @@ html.biq-cb .fh-tile-yellow{background:#85C0F9;color:#04203A;-webkit-text-fill-c
   .home-mates .lg-home-ic{width:46px;height:46px;border-radius:13px;box-sizing:border-box;background:rgba(255,170,0,0.10);border:1px solid rgba(255,170,0,0.32);}
   .home-mates .lg-home-ic svg{width:21px;height:21px;}
   .home-mates .lg-home-body{gap:1px;}
-  .home-mates .lg-home-name{font-size:14px;font-weight:900;letter-spacing:-0.2px;line-height:1.1;height:1.1em;height:1lh;}
+  .home-mates .lg-home-name{font-size:14px;font-weight:800;letter-spacing:-0.2px;line-height:1.1;height:1.1em;height:1lh;}
   .home-mates .lg-home-line{font-weight:500;}
   /* Quiet, as drawn: no outline, a softer green and a lighter weight than a Play. Alex on the old
      one in the simulator: "is the invite a mate button a bit big or a bit too loud on the home
