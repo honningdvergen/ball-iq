@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:28:04.802Z",
+ "generated": "2026-12-04T07:28:23.171Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -1896,8 +1896,8 @@
   }
  ],
  "requests": {
-  "lines": 21399,
-  "ok": 21132,
+  "lines": 21406,
+  "ok": 21139,
   "s429": 2,
   "s503": 35,
   "noAnswer": 0
@@ -1929,9 +1929,9 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 1301,
-  "withCleanFrame": 427,
-  "withPassingFrame": 628,
+  "measuredPlayers": 1305,
+  "withCleanFrame": 428,
+  "withPassingFrame": 630,
   "noPassingFrame": [
    {
     "id": "Q133903",
@@ -5014,6 +5014,11 @@
     "candidates": 1
    },
    {
+    "id": "Q611923",
+    "name": "Pizzi",
+    "candidates": 1
+   },
+   {
     "id": "Q27881421",
     "name": "Riccardo Orsolini",
     "candidates": 2
@@ -5102,6 +5107,11 @@
     "id": "Q44663",
     "name": "Rodney Strasser",
     "candidates": 0
+   },
+   {
+    "id": "Q107094087",
+    "name": "Nathan Ngoy",
+    "candidates": 2
    },
    {
     "id": "Q19871936",
@@ -19914,7 +19924,9 @@
    "category": "Luís Miguel Afonso Fernandes",
    "listed": 5,
    "candidates": 1,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q27881421",
@@ -20272,7 +20284,9 @@
    "category": null,
    "listed": 1,
    "candidates": 2,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q108200391",
@@ -20378,7 +20392,9 @@
    "category": "Yann Aurel Bisseck",
    "listed": 6,
    "candidates": 4,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 4,
+   "cloudClean": 0
   },
   {
    "id": "Q56810114",
@@ -20388,7 +20404,9 @@
    "category": null,
    "listed": 1,
    "candidates": 4,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 1,
+   "cloudClean": 1
   },
   {
    "id": "Q60676459",

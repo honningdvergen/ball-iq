@@ -109,7 +109,34 @@
     "1781 x 1786: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 30,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.226,
+     "sharp": 272,
+     "quality": null,
+     "lum": 72,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 111
+    },
+    "face": {
+     "x": 0.2619854807853699,
+     "y": 0.2096993774175644,
+     "w": 0.22285544872283936,
+     "h": 0.22239436209201813,
+     "conf": 0.9288312792778015
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -150,7 +177,45 @@
     "3181 x 3396: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -19,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.158,
+     "sharp": 188,
+     "quality": null,
+     "lum": 123,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 195
+    },
+    "face": {
+     "x": 0.3203687071800232,
+     "y": 0.22860842943191528,
+     "w": 0.3896849751472473,
+     "h": 0.36492735147476196,
+     "conf": 0.7184857726097107
+    },
+    "crop": {
+     "x": 0.0722,
+     "y": 0,
+     "s": 0.9278,
+     "side": 2951,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 1
+   }
   },
   {
    "order": 4,
@@ -191,7 +256,34 @@
     "600 x 900: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.078,
+     "sharp": 51,
+     "quality": null,
+     "lum": 119,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 48
+    },
+    "face": {
+     "x": 0.441436231136322,
+     "y": 0.15829378366470337,
+     "w": 0.09644782543182373,
+     "h": 0.06430616974830627,
+     "conf": 0.8809146285057068
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 1,
@@ -208,5 +300,15 @@
   },
   "added": 3,
   "at": "2026-12-04T07:23:41.141Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:28:22.955Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 1,
+  "best": "Nicolò Fagioli 25072026 (2).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
