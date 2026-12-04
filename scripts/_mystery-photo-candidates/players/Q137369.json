@@ -333,5 +333,23 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:42:20.751Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 34,
+  "removed": {
+   "already in his lists": 13,
+   "also in another person's category": 13,
+   "under 400 px, or very wide": 4,
+   "face: profile: not facing the camera": 2,
+   "face: a scene, not a portrait (\"Supporters\")": 1,
+   "face: no face": 1
+  },
+  "measured": 4,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:13:10.893Z",
+  "sharpFloor": 600
  }
 }
