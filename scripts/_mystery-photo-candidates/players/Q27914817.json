@@ -69,7 +69,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -21,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.151,
+     "sharp": 952,
+     "quality": null,
+     "lum": 96,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 152
+    },
+    "face": {
+     "x": 0.30760443210601807,
+     "y": 0.19469313323497772,
+     "w": 0.30439871549606323,
+     "h": 0.20291166007518768,
+     "conf": 0.8698331117630005
+    },
+    "crop": {
+     "x": 0.1509,
+     "y": 0.0292,
+     "s": 0.7248,
+     "side": 2416,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 2
+   }
   },
   {
    "order": 2,
@@ -113,7 +151,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 5,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.047,
+     "sharp": 1228,
+     "quality": null,
+     "lum": 113,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 158
+    },
+    "face": {
+     "x": 0.39814287424087524,
+     "y": 0.1880446970462799,
+     "w": 0.3151271343231201,
+     "h": 0.21003854274749756,
+     "conf": 0.8416882157325745
+    },
+    "crop": {
+     "x": 0.1661,
+     "y": 0.0167,
+     "s": 0.7503,
+     "side": 2501,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 81,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -156,9 +232,46 @@
     "505 x 815: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.047,
+     "sharp": 124,
+     "quality": null,
+     "lum": 104,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 74
+    },
+    "face": {
+     "x": 0.3632272183895111,
+     "y": 0.11146610975265503,
+     "w": 0.1473241150379181,
+     "h": 0.09127475321292877,
+     "conf": 0.8655868172645569
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T02:30:54.557Z"
+ "at": "2026-12-04T02:30:54.557Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:28:21.524Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 2,
+  "best": "Nikola Moro Croatia v Portugal 2 July 2026-035.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
