@@ -1161,5 +1161,189 @@
   },
   "added": 0,
   "at": "2026-12-04T07:41:45.166Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "the same photograph twice": 1
+  },
+  "measured": 2,
+  "kept": 2,
+  "list": [
+   {
+    "order": 2,
+    "file": "Gonçalo Ramos USMNT v Portugal Mar 31 2026-13.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gon%C3%A7alo_Ramos_USMNT_v_Portugal_Mar_31_2026-13.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Gon%C3%A7alo_Ramos_USMNT_v_Portugal_Mar_31_2026-13.jpg/500px-Gon%C3%A7alo_Ramos_USMNT_v_Portugal_Mar_31_2026-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 750,
+     "original": false
+    },
+    "original": {
+     "w": 3333,
+     "h": 5000,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Gon%C3%A7alo_Ramos_USMNT_v_Portugal_Mar_31_2026-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "date": "2026-03-31 18:32:08",
+    "object": "Gonçalo Ramos USMNT v Portugal Mar 31 2026-13",
+    "desc": "Gonçalo Ramos during USMNT v Portugal 31 March 2026",
+    "cats": [
+     "Gonçalo Ramos",
+     "United States v Portugal, 31 March 2026"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "goncaloramosusmntvportugalmar31202613",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: description: another player's last name (march); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2026, after he was 15",
+     "3333 x 5000: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 7,
+      "roll": -4,
+      "eyes": 2,
+      "noseOffset": 0.058,
+      "sharp": 1671,
+      "quality": null,
+      "lum": 109,
+      "faceShare": 0.42,
+      "pitch": -3,
+      "faces": 1,
+      "facePx": 137
+     },
+     "face": {
+      "x": 0.358132004737854,
+      "y": 0.1945144087076187,
+      "w": 0.2742080092430115,
+      "h": 0.1828082650899887,
+      "conf": 0.7262331247329712
+     },
+     "crop": {
+      "x": 0.1512,
+      "y": 0.0455,
+      "s": 0.6529,
+      "side": 2176,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 87,
+     "rank": 1
+    },
+    "setAside": "description: another player's last name (march)"
+   },
+   {
+    "order": 1,
+    "file": "Gonçalo Ramos USMNT v Portugal Mar 31 2026-32 (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gon%C3%A7alo_Ramos_USMNT_v_Portugal_Mar_31_2026-32_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Gon%C3%A7alo_Ramos_USMNT_v_Portugal_Mar_31_2026-32_%28cropped%29.jpg/500px-Gon%C3%A7alo_Ramos_USMNT_v_Portugal_Mar_31_2026-32_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 750,
+     "original": false
+    },
+    "original": {
+     "w": 2764,
+     "h": 4145,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Gon%C3%A7alo_Ramos_USMNT_v_Portugal_Mar_31_2026-32_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "date": "2026-03-31 18:59:28",
+    "object": "Gonçalo Ramos USMNT v Portugal Mar 31 2026-32 (cropped)",
+    "desc": "Gonçalo Ramos during USMNT v Portugal 31 March 2026",
+    "cats": [
+     "Gonçalo Ramos",
+     "United States v Portugal, 31 March 2026"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "goncaloramosusmntvportugalmar31202632",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: description: another player's last name (march); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2026, after he was 15",
+     "2764 x 4145: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -17,
+      "roll": -1,
+      "eyes": 2,
+      "noseOffset": 0.14,
+      "sharp": 1288,
+      "quality": null,
+      "lum": 136,
+      "faceShare": 0.439,
+      "pitch": 5,
+      "faces": 1,
+      "facePx": 220
+     },
+     "face": {
+      "x": 0.226065993309021,
+      "y": 0.2178785502910614,
+      "w": 0.4392053484916687,
+      "h": 0.2928140461444855,
+      "conf": 0.9496118426322937
+     },
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "s": 1,
+      "side": 2764,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 76,
+     "rank": 2
+    },
+    "setAside": "description: another player's last name (march)"
+   }
+  ],
+  "at": "2026-12-04T11:36:56.588Z"
  }
 }

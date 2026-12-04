@@ -852,5 +852,107 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:42:58.635Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "the same photograph twice": 1
+  },
+  "measured": 1,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Leonardo Balerdi OM (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Leonardo_Balerdi_OM_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Leonardo_Balerdi_OM_%28cropped%29.jpg/500px-Leonardo_Balerdi_OM_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 641,
+     "original": false
+    },
+    "original": {
+     "w": 874,
+     "h": 1120,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Leonardo_Balerdi_OM_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Bigmatbasket",
+    "date": "2021-09-26 22:18:11",
+    "object": "Leonardo Balerdi OM (cropped)",
+    "desc": "Leonardo Balerdi à la 74e minute du match contre le RC Lens, le 24 octobre 2021 au stade Vélodrome de Marseille",
+    "cats": [
+     "Leonardo Balerdi",
+     "Olympique de Marseille - RC Lens, 26 septembre 2021"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "leonardobalerdiom",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: description: another player's last name (lens); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2021, after he was 15",
+     "874 x 1120: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 11,
+      "roll": -3,
+      "eyes": 2,
+      "noseOffset": 0.083,
+      "sharp": 912,
+      "quality": null,
+      "lum": 115,
+      "faceShare": 0.42,
+      "pitch": 5,
+      "faces": 1,
+      "facePx": 142
+     },
+     "face": {
+      "x": 0.38429442048072815,
+      "y": 0.16133475303649902,
+      "w": 0.28485795855522156,
+      "h": 0.22217610478401184,
+      "conf": 0.9130373001098633
+     },
+     "crop": {
+      "x": 0.1594,
+      "y": 0,
+      "s": 0.6782,
+      "side": 593,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 63,
+     "rank": 1
+    },
+    "setAside": "description: another player's last name (lens)"
+   }
+  ],
+  "at": "2026-12-04T11:39:30.373Z"
  }
 }

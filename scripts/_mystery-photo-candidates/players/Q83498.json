@@ -331,23 +331,105 @@
   "sharpFloor": 300
  },
  "thirdLook": {
-  "version": 1,
+  "version": 2,
   "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
   "top": {
-   "yaw": 18,
-   "pitch": 10,
-   "sharp": 1000,
-   "faceOrigPx": 600,
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
    "recentFrom": 2022
   },
   "looked": 2,
   "removed": {
-   "face: low face confidence": 1,
-   "below the top level (turn, tilt, sharpness or face size)": 1
+   "face: low face confidence": 1
   },
   "measured": 2,
-  "kept": 0,
-  "list": [],
-  "at": "2026-12-03T12:25:13.566Z"
+  "kept": 1,
+  "list": [
+   {
+    "order": 2,
+    "file": "Danny Rose 15-11-2014 2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Danny_Rose_15-11-2014_2.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Danny_Rose_15-11-2014_2.jpg/500px-Danny_Rose_15-11-2014_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 1134,
+     "original": false
+    },
+    "original": {
+     "w": 609,
+     "h": 1381,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Danny_Rose_15-11-2014_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Mattythewhite",
+    "date": "2014-11-15",
+    "object": "Danny Rose 15-11-2014 2",
+    "desc": "Danny Rose playing for Oxford United against York City at Bootham Crescent , York on 15 November 2014",
+    "cats": [
+     "Danny Rose (footballer born 1988)",
+     "York City v Oxford United, 15 November 2014"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "dannyrose151120142",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: also in another person's category (also in a namesake's category (\"Danny Rose (footballer born 1988)\")); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2014, after he was 15",
+     "609 x 1381: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 8,
+      "roll": 3,
+      "eyes": 2,
+      "noseOffset": 0.066,
+      "sharp": 914,
+      "quality": null,
+      "lum": 104,
+      "faceShare": 0.42,
+      "pitch": -4,
+      "faces": 1,
+      "facePx": 162
+     },
+     "face": {
+      "x": 0.1767687201499939,
+      "y": 0.10894514620304108,
+      "w": 0.32408344745635986,
+      "h": 0.14289747178554535,
+      "conf": 0.7319870591163635
+     },
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "s": 0.7716,
+      "side": 470,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 65,
+     "rank": 1
+    },
+    "setAside": "also in another person's category (also in a namesake's category (\"Danny Rose (footballer born 1988)\"))"
+   }
+  ],
+  "at": "2026-12-04T11:35:52.560Z"
  }
 }
