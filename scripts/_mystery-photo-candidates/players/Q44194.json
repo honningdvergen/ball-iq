@@ -1,0 +1,612 @@
+{
+ "id": "Q44194",
+ "name": "Sepp Maier",
+ "era": "everyone else",
+ "rank": 931,
+ "category": "Sepp Maier",
+ "categoriesOnRecord": [
+  "Sepp Maier"
+ ],
+ "p18": [
+  "Sepp Maier, 1978.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 13,
+  "file name: a joining word": 1,
+  "art, by its name": 1,
+  "its text names another player": 1,
+  "art, by its text or categories": 2,
+  "his whole name is not in its name or description": 8,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sepp Maier"
+   ],
+   "files": 38,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 38,
+ "someoneElse": [
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3074.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3079.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3082.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3084.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3085.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3097 (cropped).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3097.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3098.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3101 (cropped).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3101.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3105.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3107.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Freiburg im Breisgau- Sepp Maier bei Götz & Moriz - LABW - Staatsarchiv Freiburg W 140 Nr. 15899.jpeg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Kwartfinale Europacup, Ajax tegen Bayern Munchen , Haan scoort, Bestanddeelnr 926-2672.jpg",
+   "another player's last name",
+   "haan"
+  ]
+ ],
+ "doubts": [
+  [
+   "Afscheidswedstrijd Johan Cruijff , Ajax tegen Bayern Munchen 0-8 Sepp Maier (l), Bestanddeelnr 929-9831.jpg",
+   "its text names another player",
+   "\"gerd muller\""
+  ],
+  [
+   "Bundesarchiv Bild 183-N0716-0315, Fußball-WM, BRD - Niederlande 2-1.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Johan Neeskens\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sepp Maier, 1978.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sepp_Maier,_1978.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Sepp_Maier%2C_1978.jpg/500px-Sepp_Maier%2C_1978.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 707,
+    "original": false
+   },
+   "original": {
+    "w": 580,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sepp_Maier%2C_1978.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Original: Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - negatiefstroken zwart/wit, nummer",
+   "date": "Taken on 7 November 1978",
+   "object": "Sepp Maier, 1978",
+   "desc": "Sepp Maier bij de afscheidswedstrijd van Johan Cruijff.",
+   "cats": [
+    "1978 black and white portrait photographs of men",
+    "1978 in association football",
+    "Ajax v FC Bayern München, 7 November 1978 (Cruijff Testimonial)",
+    "Black and white photographs of association football",
+    "Black and white photographs of the Netherlands",
+    "Football photography by Koen Suyk",
+    "People of West Germany in 1978",
+    "Sepp Maier"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sepp Maier"
+    ]
+   ],
+   "photoKey": "seppmaier1978",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15",
+    "580 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Sepp Maier, 1977.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Sepp_Maier,_1977.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Sepp_Maier%2C_1977.png/500px-Sepp_Maier%2C_1977.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 676,
+    "original": false
+   },
+   "original": {
+    "w": 751,
+    "h": 1016,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Sepp_Maier%2C_1977.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chivista",
+   "date": "1977-08-14",
+   "object": "Sepp Maier, 1977",
+   "desc": "Sepp Maier on a private tennis tournament, organized by a newspaper called Blitz Tip on Sunday, August 14, 1977.",
+   "cats": [
+    "Sepp Maier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sepp Maier"
+    ]
+   ],
+   "photoKey": "seppmaier1977",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sepp Maier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1977, after he was 15",
+    "751 x 1016: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Sepp Maier-cropped.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Sepp_Maier-cropped.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Sepp_Maier-cropped.JPG/500px-Sepp_Maier-cropped.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 401,
+    "original": false
+   },
+   "original": {
+    "w": 1453,
+    "h": 1165,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Sepp_Maier-cropped.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.5",
+   "author": "Rami Tarawneh",
+   "date": "2007-02-12",
+   "object": "Sepp Maier-cropped",
+   "desc": "The cat from Anzing Sepp Maier at a promotional show in karstadt Bremen , Feb. 2007",
+   "cats": [
+    "Sepp Maier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sepp Maier"
+    ]
+   ],
+   "photoKey": "seppmaier",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sepp Maier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1453 x 1165: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Sepp Maier 1972.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sepp_Maier_1972.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Sepp_Maier_1972.jpg/500px-Sepp_Maier_1972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 438,
+    "original": false
+   },
+   "original": {
+    "w": 997,
+    "h": 874,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Sepp_Maier_1972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "S. Bakcsy",
+   "date": "1972-03-08",
+   "object": "Sepp Maier 1972",
+   "desc": "Steaua București - Bayern München 1-1 pe stadionul \"23 August\". Sepp Maier după meci",
+   "cats": [
+    "Sepp Maier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sepp Maier"
+    ]
+   ],
+   "photoKey": "seppmaier1972",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sepp Maier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1972, after he was 15",
+    "997 x 874: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Sepp Maier 1.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Sepp_Maier_1.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sepp_Maier_1.JPG/500px-Sepp_Maier_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2816,
+    "h": 2112,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Sepp_Maier_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.5",
+   "author": "Rami Tarawneh",
+   "date": "2007-02-12",
+   "object": "Sepp Maier 1",
+   "desc": "The cat from Anzing Sepp Maier at a promotional show in karstadt Bremen , Feb. 2007",
+   "cats": [
+    "Sepp Maier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sepp Maier"
+    ]
+   ],
+   "photoKey": "seppmaier1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sepp Maier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "2816 x 2112: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "6137Sepp Maier Torwart-Legende.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:6137Sepp_Maier_Torwart-Legende.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/6137Sepp_Maier_Torwart-Legende.JPG/500px-6137Sepp_Maier_Torwart-Legende.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 731,
+    "original": false
+   },
+   "original": {
+    "w": 3282,
+    "h": 4799,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/6137Sepp_Maier_Torwart-Legende.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Udo Grimberg",
+   "date": "2012-06-20 00:51:31",
+   "object": "6137Sepp Maier Torwart-Legende",
+   "desc": "Sepp Maier (eigentlich Josef Dieter Maier; * 28. Februar 1944 in Metten, Niederbayern) ist ein ehemaliger deutscher Fußballtorhüter und mit 95 Einsätzen Rekord-Torhüter der deutschen Nationalmannschaft. In seiner aktiven Zeit galt er als einer der besten Torhüter der Welt und trug den Spitznamen „Die Katze von Anzing“",
+   "cats": [
+    "Sepp Maier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sepp Maier"
+    ]
+   ],
+   "photoKey": "6137seppmaiertorwartlegende",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sepp Maier\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3282 x 4799: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Afscheidswedstrijd Johan Cruijff , Ajax tegen Bayern Munchen 0-8 Sepp Maier met, Bestanddeelnr 929-9826.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Afscheidswedstrijd_Johan_Cruijff_,_Ajax_tegen_Bayern_Munchen_0-8_Sepp_Maier_met,_Bestanddeelnr_929-9826.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Afscheidswedstrijd_Johan_Cruijff_%2C_Ajax_tegen_Bayern_Munchen_0-8_Sepp_Maier_met%2C_Bestanddeelnr_929-9826.jpg/500px-Afscheidswedstrijd_Johan_Cruijff_%2C_Ajax_tegen_Bayern_Munchen_0-8_Sepp_Maier_met%2C_Bestanddeelnr_929-9826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 327,
+    "original": false
+   },
+   "original": {
+    "w": 3703,
+    "h": 2424,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Afscheidswedstrijd_Johan_Cruijff_%2C_Ajax_tegen_Bayern_Munchen_0-8_Sepp_Maier_met%2C_Bestanddeelnr_929-9826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Koen Suyk / Anefo",
+   "date": "1978-11-07",
+   "object": "Afscheidswedstrijd Johan Cruijff , Ajax tegen Bayern Munchen 0-8 Sepp Maier met, Bestanddeelnr 929-9826",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Afscheidswedstrijd Johan Cruijff , Ajax tegen Bayern Munchen 0-8; Sepp Maier met Cruijff, die Beiers hoedje op heeft Datum : 7 november 1978 Trefwoorden : afscheid, sport, voetbal Persoonsnaam : Bayern Munchen, Cruijff, Johan, Maier, Sepp Fotograaf : Suyk, Koen / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 929-9826",
+   "cats": [
+    "Ajax v FC Bayern München, 7 November 1978 (Cruijff Testimonial)",
+    "Football photography by Koen Suyk",
+    "Johan Cruijff in 1978",
+    "Photographs by Koen Suyk in Amsterdam (1978)",
+    "Sepp Maier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sepp Maier"
+    ]
+   ],
+   "photoKey": "afscheidswedstrijdjohancruijffajaxtegenbayernmunchen08seppmaiermetbestanddeelnr9299826",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sepp Maier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15",
+    "3703 x 2424: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Freiburg im Breisgau- Sepp Maier beim Freiburger FC - LABW - Staatsarchiv Freiburg W 140 Nr. 01189.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Sepp_Maier_beim_Freiburger_FC_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01189.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Freiburg_im_Breisgau-_Sepp_Maier_beim_Freiburger_FC_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01189.jpeg/500px-Freiburg_im_Breisgau-_Sepp_Maier_beim_Freiburger_FC_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01189.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 1029,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Freiburg_im_Breisgau-_Sepp_Maier_beim_Freiburger_FC_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01189.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "19 September 1992 date QS:P571,+1992-09-",
+   "object": "Freiburg im Breisgau- Sepp Maier beim Freiburger FC - LABW - Staatsarchiv Freiburg W 140 Nr. 01189",
+   "desc": "Freiburg im Breisgau: Sepp Maier beim Freiburger FC",
+   "cats": [
+    "Sepp Maier",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sepp Maier"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgauseppmaierbeimfreiburgerfclabwstaatsarchivfreiburgw140nr01189",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sepp Maier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1992, after he was 15",
+    "1029 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Freiburg im Breisgau- Sepp Maier bei Firma Götz u. Moriz - LABW - Staatsarchiv Freiburg W 140 Nr. 01184.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Sepp_Maier_bei_Firma_G%C3%B6tz_u._Moriz_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01184.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Freiburg_im_Breisgau-_Sepp_Maier_bei_Firma_G%C3%B6tz_u._Moriz_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01184.jpeg/500px-Freiburg_im_Breisgau-_Sepp_Maier_bei_Firma_G%C3%B6tz_u._Moriz_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01184.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1020,
+    "h": 682,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Freiburg_im_Breisgau-_Sepp_Maier_bei_Firma_G%C3%B6tz_u._Moriz_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._01184.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Marlis Decker",
+   "date": "19 September 1992 date QS:P571,+1992-09-",
+   "object": "Freiburg im Breisgau- Sepp Maier bei Firma Götz u. Moriz - LABW - Staatsarchiv Freiburg W 140 Nr. 01184",
+   "desc": "Freiburg im Breisgau: Sepp Maier bei Firma Götz u. Moriz",
+   "cats": [
+    "Sepp Maier",
+    "Staatsarchiv Freiburg Findbuch W 140"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sepp Maier"
+    ]
+   ],
+   "photoKey": "freiburgimbreisgauseppmaierbeifirmagotzumorizlabwstaatsarchivfreiburgw140nr01184",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sepp Maier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1992, after he was 15",
+    "1020 x 682: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Sepp Maier 2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Sepp_Maier_2.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Sepp_Maier_2.JPG/500px-Sepp_Maier_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2816,
+    "h": 2112,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Sepp_Maier_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.5",
+   "author": "Rami Tarawneh",
+   "date": "2007-02-12",
+   "object": "Sepp Maier 2",
+   "desc": "The cat from Anzing Sepp Maier at a promotional show in karstadt Bremen , Feb. 2007",
+   "cats": [
+    "People writing",
+    "Sepp Maier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sepp Maier"
+    ]
+   ],
+   "photoKey": "seppmaier2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sepp Maier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "2816 x 2112: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Sepp Maier.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Sepp_Maier.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Sepp_Maier.JPG/500px-Sepp_Maier.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2816,
+    "h": 2112,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Sepp_Maier.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.5",
+   "author": "Rami Tarawneh",
+   "date": "2007-02-12",
+   "object": "Sepp Maier",
+   "desc": "The cat from Anzing Sepp Maier at a promotional show in karstadt Bremen , Feb. 2007",
+   "cats": [
+    "Sepp Maier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sepp Maier"
+    ]
+   ],
+   "photoKey": "seppmaier",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sepp Maier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "2816 x 2112: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 11,
+ "at": "2026-12-04T16:04:58.256Z"
+}

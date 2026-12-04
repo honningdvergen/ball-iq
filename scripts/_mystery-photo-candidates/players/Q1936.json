@@ -1,0 +1,273 @@
+{
+ "id": "Q1936",
+ "name": "Djibril Cissé",
+ "era": "stopped in 2015 or later",
+ "rank": 807,
+ "category": "Djibril Cissé",
+ "categoriesOnRecord": [
+  "Djibril Cissé"
+ ],
+ "p18": [
+  "Djibril Cissé 1.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "not a picture": 2,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 7,
+  "his whole name is not in its name or description": 38
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Djibril Cissé"
+   ],
+   "files": 55,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 55,
+ "someoneElse": [
+  [
+   "ACBB v. CO Cachan (Séniors Régional 3 Fémnines, Groupe A - Ligue Paris-Ile-de-France) - (Saison 2024-2025) - 13ème journée - Stade Alphonse Le Gallo (Boulogne-Billancourt, FR92) - 08-03-2025 3.jpg",
+   "another player's last name",
+   "gallo"
+  ],
+  [
+   "ACBB v. CO Cachan (Séniors Régional 3 Fémnines, Groupe A - Ligue Paris-Ile-de-France) - (Saison 2024-2025) - 13ème journée - Stade Alphonse Le Gallo (Boulogne-Billancourt, FR92) - 08-03-2025 4.jpg",
+   "another player's last name",
+   "gallo"
+  ],
+  [
+   "Gabriel Shaie & Djibril Cissé.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Djibril Cissé 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Djibril_Ciss%C3%A9_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Djibril_Ciss%C3%A9_1.jpg/500px-Djibril_Ciss%C3%A9_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1174,
+    "h": 1174,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Djibril_Ciss%C3%A9_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Zack",
+   "date": "2024-12-02",
+   "object": "Djibril Cissé 1",
+   "desc": "Djibril Cissé",
+   "cats": [
+    "Djibril Cissé"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Djibril Cissé"
+    ]
+   ],
+   "photoKey": "djibrilcisse1",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1174 x 1174: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Djibril Cissé.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Djibril_Ciss%C3%A9.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Djibril_Ciss%C3%A9.jpg/500px-Djibril_Ciss%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 783,
+    "original": false
+   },
+   "original": {
+    "w": 511,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Djibril_Ciss%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Якушкин Иван",
+   "date": "2008-02-21",
+   "object": "Djibril Cissé",
+   "desc": "Djibril Cissé",
+   "cats": [
+    "Blond hair",
+    "Djibril Cissé"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Djibril Cissé"
+    ]
+   ],
+   "photoKey": "djibrilcisse",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Djibril Cissé\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "511 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Djibril Cissé pose pour Airness.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Djibril_Ciss%C3%A9_pose_pour_Airness.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Djibril_Ciss%C3%A9_pose_pour_Airness.jpg/500px-Djibril_Ciss%C3%A9_pose_pour_Airness.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 707,
+    "original": false
+   },
+   "original": {
+    "w": 2480,
+    "h": 3508,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Djibril_Ciss%C3%A9_pose_pour_Airness.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Cdk92",
+   "date": "2009-11-19 20:12:11",
+   "object": "Djibril Cissé pose pour Airness",
+   "desc": "Djibril Cissé, égérie d'Airness",
+   "cats": [
+    "Djibril Cissé"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Djibril Cissé"
+    ]
+   ],
+   "photoKey": "djibrilcisseposepourairness",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Djibril Cissé\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2480 x 3508: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Djibril Cissé égérie d'Airness.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Djibril_Ciss%C3%A9_%C3%A9g%C3%A9rie_d%27Airness.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Djibril_Ciss%C3%A9_%C3%A9g%C3%A9rie_d%27Airness.jpg/500px-Djibril_Ciss%C3%A9_%C3%A9g%C3%A9rie_d%27Airness.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 494,
+    "original": false
+   },
+   "original": {
+    "w": 1522,
+    "h": 1504,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Djibril_Ciss%C3%A9_%C3%A9g%C3%A9rie_d%27Airness.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Cdk92",
+   "date": "2009-11-19 20:12:11",
+   "object": "Djibril Cissé égérie d'Airness",
+   "desc": "Cissé, égérie d'Airness",
+   "cats": [
+    "Djibril Cissé"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Djibril Cissé"
+    ]
+   ],
+   "photoKey": "djibrilcisseegeriedairness",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Djibril Cissé\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1522 x 1504: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Djibril Cissé in Moscow.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Djibril_Ciss%C3%A9_in_Moscow.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Djibril_Ciss%C3%A9_in_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 419,
+    "h": 654,
+    "original": true
+   },
+   "original": {
+    "w": 419,
+    "h": 654,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Djibril_Ciss%C3%A9_in_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Якушкин Иван",
+   "date": "2008-02-21",
+   "object": "Djibril Cissé in Moscow",
+   "desc": "Djibril Cissé",
+   "cats": [
+    "Blond hair",
+    "Djibril Cissé"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Djibril Cissé"
+    ]
+   ],
+   "photoKey": "djibrilcisseinmoscow",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Djibril Cissé\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "419 x 654: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T15:57:37.214Z"
+}

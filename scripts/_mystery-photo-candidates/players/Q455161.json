@@ -1,0 +1,351 @@
+{
+ "id": "Q455161",
+ "name": "Uwe Bein",
+ "era": "everyone else",
+ "rank": 855,
+ "category": "Uwe Bein",
+ "categoriesOnRecord": [
+  "Uwe Bein"
+ ],
+ "p18": [
+  "2018-09-17 Eintracht Frankfurt Golf Open Uwe Bein-8883 (cropped).jpg"
+ ],
+ "removed": {
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Uwe Bein"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "doubts": [
+  [
+   "2018-09-17 Eintracht Frankfurt Golf Open Uwe Bein-8882.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Andreas Möller (footballer)\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2018-09-17 Eintracht Frankfurt Golf Open Uwe Bein-8883 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8883_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8883_%28cropped%29.jpg/500px-2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8883_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 726,
+    "original": false
+   },
+   "original": {
+    "w": 2234,
+    "h": 3243,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8883_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2018-09-17 10:18:26",
+   "object": "2018-09-17 Eintracht Frankfurt Golf Open Uwe Bein-8883 (cropped)",
+   "desc": "13. Eintracht Frankfurt Golf Open\" für guten Zweck auf dem Gelände des Golf Clubs Hanau-Wilhelmsbad.",
+   "cats": [
+    "Eintracht Frankfurt Golf Open 2018",
+    "Uwe Bein"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Uwe Bein"
+    ]
+   ],
+   "photoKey": "20180917eintrachtfrankfurtgolfopenuwebein8883",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2234 x 3243: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Uwe Bein.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Uwe_Bein.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Uwe_Bein.jpg/500px-Uwe_Bein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 715,
+    "original": false
+   },
+   "original": {
+    "w": 718,
+    "h": 1027,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Uwe_Bein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Smalltown Boy at German Wikipedia ( Original text: de:Benutzer:Smalltown Boy )",
+   "date": "2005-07-01",
+   "object": "Uwe Bein",
+   "desc": "Uwe Bein bei einem Benefiz-Fußballspiel in de:Obersülzen",
+   "cats": [
+    "Products of Puma AG",
+    "Uwe Bein"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uwe Bein"
+    ]
+   ],
+   "photoKey": "uwebein",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uwe Bein\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2005, after he was 15",
+    "718 x 1027: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "2018-09-17 Eintracht Frankfurt Golf Open Uwe Bein-8821.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8821.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8821.jpg/500px-2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8821.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 455,
+    "original": false
+   },
+   "original": {
+    "w": 3796,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8821.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2018-09-17 09:52:45",
+   "object": "2018-09-17 Eintracht Frankfurt Golf Open Uwe Bein-8821",
+   "desc": "13. Eintracht Frankfurt Golf Open\" für guten Zweck auf dem Gelände des Golf Clubs Hanau-Wilhelmsbad.",
+   "cats": [
+    "Eintracht Frankfurt Golf Open 2018",
+    "Uwe Bein"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uwe Bein"
+    ]
+   ],
+   "photoKey": "20180917eintrachtfrankfurtgolfopenuwebein8821",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uwe Bein\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3796 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "2018-09-17 Eintracht Frankfurt Golf Open Uwe Bein-8889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8889.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8889.jpg/500px-2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 577,
+    "original": false
+   },
+   "original": {
+    "w": 2819,
+    "h": 3255,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2018-09-17 10:23:56",
+   "object": "2018-09-17 Eintracht Frankfurt Golf Open Uwe Bein-8889",
+   "desc": "13. Eintracht Frankfurt Golf Open\" für guten Zweck auf dem Gelände des Golf Clubs Hanau-Wilhelmsbad.",
+   "cats": [
+    "Eintracht Frankfurt Golf Open 2018",
+    "Uwe Bein"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uwe Bein"
+    ]
+   ],
+   "photoKey": "20180917eintrachtfrankfurtgolfopenuwebein8889",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uwe Bein\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2819 x 3255: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "2018-09-17 Eintracht Frankfurt Golf Open Uwe Bein-8880.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8880.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8880.jpg/500px-2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2018-09-17 10:17:56",
+   "object": "2018-09-17 Eintracht Frankfurt Golf Open Uwe Bein-8880",
+   "desc": "13. Eintracht Frankfurt Golf Open\" für guten Zweck auf dem Gelände des Golf Clubs Hanau-Wilhelmsbad.",
+   "cats": [
+    "Eintracht Frankfurt Golf Open 2018",
+    "Uwe Bein"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uwe Bein"
+    ]
+   ],
+   "photoKey": "20180917eintrachtfrankfurtgolfopenuwebein8880",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uwe Bein\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "2018-09-17 Eintracht Frankfurt Golf Open Uwe Bein-8883.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8883.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8883.jpg/500px-2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8883.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8883.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2018-09-17 10:18:26",
+   "object": "2018-09-17 Eintracht Frankfurt Golf Open Uwe Bein-8883",
+   "desc": "13. Eintracht Frankfurt Golf Open\" für guten Zweck auf dem Gelände des Golf Clubs Hanau-Wilhelmsbad.",
+   "cats": [
+    "Eintracht Frankfurt Golf Open 2018",
+    "Uwe Bein"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uwe Bein"
+    ]
+   ],
+   "photoKey": "20180917eintrachtfrankfurtgolfopenuwebein8883",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uwe Bein\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "2018-09-17 Eintracht Frankfurt Golf Open Uwe Bein-8888.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8888.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8888.jpg/500px-2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/2018-09-17_Eintracht_Frankfurt_Golf_Open_Uwe_Bein-8888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2018-09-17 10:23:54",
+   "object": "2018-09-17 Eintracht Frankfurt Golf Open Uwe Bein-8888",
+   "desc": "13. Eintracht Frankfurt Golf Open\" für guten Zweck auf dem Gelände des Golf Clubs Hanau-Wilhelmsbad.",
+   "cats": [
+    "Eintracht Frankfurt Golf Open 2018",
+    "Uwe Bein"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uwe Bein"
+    ]
+   ],
+   "photoKey": "20180917eintrachtfrankfurtgolfopenuwebein8888",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uwe Bein\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:02:48.607Z"
+}

@@ -1,0 +1,166 @@
+{
+ "id": "Q1378371",
+ "name": "Alessandro Florenzi",
+ "era": "stopped in 2015 or later",
+ "rank": 773,
+ "category": "Alessandro Florenzi",
+ "categoriesOnRecord": [
+  "Alessandro Florenzi"
+ ],
+ "p18": [
+  "Florenzi, Roma-Udinese 17 marzo 2014.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's last name": 2,
+  "file name: another player's whole name": 2,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alessandro Florenzi"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Florenzi vs Liverpool Fenway Park.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Florenzi, Roma-Udinese 17 marzo 2014.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Francesco Totti Alessandro Florenzi.jpg",
+   "another player's whole name",
+   "francesco totti"
+  ],
+  [
+   "Martin Skrtel, Daniel Agger, Alessandro Florenzi, Osvaldo.jpg",
+   "another player's whole name",
+   "martin skrtel"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 21.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Totti rests on ball, Roma players stand behind him.jpg",
+   "another player's last name",
+   "totti"
+  ]
+ ],
+ "doubts": [
+  [
+   "Alessandro Florenzi training.jpg",
+   "its text names another player",
+   "\"francesco totti\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Florenzi 1 Milan 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Florenzi_1_Milan_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Florenzi_1_Milan_2022.jpg/500px-Florenzi_1_Milan_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 908,
+    "original": false
+   },
+   "original": {
+    "w": 1161,
+    "h": 2109,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Florenzi_1_Milan_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2022-02-13 13:49:04",
+   "object": "Florenzi 1 Milan 2022",
+   "desc": "Alessandro Florenzi in Milan-Sampdoria 2021-2022",
+   "cats": [
+    "Alessandro Florenzi",
+    "Fly Emirates"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alessandro Florenzi"
+    ]
+   ],
+   "photoKey": "florenzi1milan2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alessandro Florenzi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1161 x 2109: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Florenzi 2 Milan 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Florenzi_2_Milan_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Florenzi_2_Milan_2022.jpg/500px-Florenzi_2_Milan_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 478,
+    "original": false
+   },
+   "original": {
+    "w": 2220,
+    "h": 2121,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Florenzi_2_Milan_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2022-02-13 13:44:36",
+   "object": "Florenzi 2 Milan 2022",
+   "desc": "Alessandro Florenzi in Milan-Sampdoria 2021-2022.",
+   "cats": [
+    "Alessandro Florenzi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alessandro Florenzi"
+    ]
+   ],
+   "photoKey": "florenzi2milan2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alessandro Florenzi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2220 x 2121: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T15:55:43.136Z"
+}

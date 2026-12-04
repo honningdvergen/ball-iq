@@ -1,0 +1,48 @@
+{
+ "id": "Q269883",
+ "name": "Emmanuel Petit",
+ "era": "everyone else",
+ "rank": 753,
+ "category": "Emmanuel Petit",
+ "categoriesOnRecord": [
+  "Emmanuel Petit"
+ ],
+ "p18": [
+  "Emmanuel Petit.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emmanuel Petit"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Emmanuel Laurent Petit.jpg",
+   "another player's last name",
+   "laurent"
+  ],
+  [
+   "Murray playing against french world cup winner and former arsenal player Emmanuel Petit.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T15:54:33.069Z"
+}

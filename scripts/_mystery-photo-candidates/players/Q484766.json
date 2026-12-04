@@ -1,0 +1,389 @@
+{
+ "id": "Q484766",
+ "name": "Tomasz Kuszczak",
+ "era": "stopped in 2015 or later",
+ "rank": 894,
+ "category": "Tomasz Kuszczak",
+ "categoriesOnRecord": [
+  "Tomasz Kuszczak"
+ ],
+ "p18": [
+  "Tomasz Kuszczak 2016.jpg"
+ ],
+ "removed": {
+  "not a picture": 2,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tomasz Kuszczak"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "doubts": [
+  [
+   "Birmingham City FC 2017 pre-season.jpg",
+   "its text names another player",
+   "\"craig gardner\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tomasz Kuszczak 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomasz_Kuszczak_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Tomasz_Kuszczak_2016.jpg/500px-Tomasz_Kuszczak_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 2400,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Tomasz_Kuszczak_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Birmingham City F.C.",
+   "date": "2016-08-03 13:47:33",
+   "object": "Tomasz Kuszczak 2016",
+   "desc": "Tomasz Kuszczak in Birmingham City F.C. keeper kit, 2016",
+   "cats": [
+    "Tomasz Kuszczak"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tomasz Kuszczak"
+    ]
+   ],
+   "photoKey": "tomaszkuszczak2016",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "2400 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Tomasz Kuszczak 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomasz_Kuszczak_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Tomasz_Kuszczak_2011.jpg/500px-Tomasz_Kuszczak_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 696,
+    "original": false
+   },
+   "original": {
+    "w": 1277,
+    "h": 1777,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Tomasz_Kuszczak_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Ja Fryta from Strzegom",
+   "date": "2011-06-18 14:25",
+   "object": "Tomasz Kuszczak 2011",
+   "desc": "Tomasz Kuszczak",
+   "cats": [
+    "Tomasz Kuszczak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tomasz Kuszczak"
+    ]
+   ],
+   "photoKey": "tomaszkuszczak2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tomasz Kuszczak\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1277 x 1777: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Kuszczak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kuszczak.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Kuszczak.jpg/500px-Kuszczak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3075,
+    "h": 2043,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Kuszczak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Paolo Camera",
+   "date": "2009-02-21",
+   "object": "Kuszczak",
+   "desc": "Tomasz Kuszczak against Blackburn, punching the ball.",
+   "cats": [
+    "Tomasz Kuszczak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tomasz Kuszczak"
+    ]
+   ],
+   "photoKey": "kuszczak",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tomasz Kuszczak\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3075 x 2043: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Tomasz Kuszczak Brighton (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomasz_Kuszczak_Brighton_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Tomasz_Kuszczak_Brighton_%282%29.jpg/500px-Tomasz_Kuszczak_Brighton_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1944,
+    "h": 1296,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Tomasz_Kuszczak_Brighton_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes",
+   "date": "2012-07-17 20:01:16",
+   "object": "Tomasz Kuszczak Brighton (2)",
+   "desc": "Tomasz Kuszczak playing for Brighton Hove Albion",
+   "cats": [
+    "Tomasz Kuszczak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tomasz Kuszczak"
+    ]
+   ],
+   "photoKey": "tomaszkuszczakbrighton2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tomasz Kuszczak\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1944 x 1296: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Tomasz Kuszczak Brighton (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomasz_Kuszczak_Brighton_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Tomasz_Kuszczak_Brighton_%283%29.jpg/500px-Tomasz_Kuszczak_Brighton_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1944,
+    "h": 1296,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Tomasz_Kuszczak_Brighton_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes",
+   "date": "2012-07-17 20:01:17",
+   "object": "Tomasz Kuszczak Brighton (3)",
+   "desc": "Tomasz Kuszczak playing for Brighton Hove Albion",
+   "cats": [
+    "Tomasz Kuszczak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tomasz Kuszczak"
+    ]
+   ],
+   "photoKey": "tomaszkuszczakbrighton3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tomasz Kuszczak\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1944 x 1296: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Tomasz Kuszczak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomasz_Kuszczak.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tomasz_Kuszczak.jpg/500px-Tomasz_Kuszczak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 739,
+    "original": false
+   },
+   "original": {
+    "w": 670,
+    "h": 990,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Tomasz_Kuszczak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "John Dobson",
+   "date": "2008-04-26 11:16",
+   "object": "Tomasz Kuszczak",
+   "desc": "Tomasz Kuszczak",
+   "cats": [
+    "Chelsea v Manchester United, 26 April 2008",
+    "Tomasz Kuszczak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tomasz Kuszczak"
+    ]
+   ],
+   "photoKey": "tomaszkuszczak",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tomasz Kuszczak\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "670 x 990: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Tomasz Kuszczak Brighton (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomasz_Kuszczak_Brighton_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Tomasz_Kuszczak_Brighton_%284%29.jpg/500px-Tomasz_Kuszczak_Brighton_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1944,
+    "h": 1296,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Tomasz_Kuszczak_Brighton_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes",
+   "date": "2012-07-17 20:02:22",
+   "object": "Tomasz Kuszczak Brighton (4)",
+   "desc": "Tomasz Kuszczak playing for Brighton Hove Albion",
+   "cats": [
+    "Tomasz Kuszczak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tomasz Kuszczak"
+    ]
+   ],
+   "photoKey": "tomaszkuszczakbrighton4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tomasz Kuszczak\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1944 x 1296: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Tomasz Kuszczak Brighton.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomasz_Kuszczak_Brighton.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Tomasz_Kuszczak_Brighton.jpg/500px-Tomasz_Kuszczak_Brighton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1944,
+    "h": 1296,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Tomasz_Kuszczak_Brighton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes",
+   "date": "2012-07-17 19:47:33",
+   "object": "Tomasz Kuszczak Brighton",
+   "desc": "Tomasz Kuszczak playing for Brighton Hove Albion",
+   "cats": [
+    "Tomasz Kuszczak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tomasz Kuszczak"
+    ]
+   ],
+   "photoKey": "tomaszkuszczakbrighton",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tomasz Kuszczak\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1944 x 1296: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-04T16:03:47.892Z"
+}

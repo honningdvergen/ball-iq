@@ -1,0 +1,64 @@
+{
+ "id": "Q21913126",
+ "name": "Junya Itō",
+ "era": "playing now",
+ "rank": 923,
+ "category": "Junya Ito",
+ "categoriesOnRecord": [
+  "Junya Ito"
+ ],
+ "p18": [
+  "FC Salzburg gegen KRC Genk (UEFA Championsleague 17. September 2019) 12.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 2,
+  "his whole name is not in its name or description": 13,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Junya Ito"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "2022 FIFA World Cup Germany 1–2 Japan - Müller and Gonda.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (4).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (6).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Lens - Reims (12-05-2023) 24.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Reims (12-05-2023) 26.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:04:29.931Z"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "Q189535",
+ "name": "Roberto Ayala",
+ "era": "everyone else",
+ "rank": 821,
+ "category": "Roberto Ayala",
+ "categoriesOnRecord": [
+  "Roberto Ayala"
+ ],
+ "p18": [
+  "018 Summer Youth Olympics (30382602628) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 35,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Roberto Ayala"
+   ],
+   "files": 11,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Roberto Ayala",
+    "Roberto Ayala in 2007"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Roberto Ayala",
+    "Roberto Ayala in 2018"
+   ],
+   "files": 25,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Roberto Ayala",
+    "Roberto Ayala in 2022"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 38,
+ "someoneElse": [
+  [
+   "Roberto Ayala y Javier Zanetti - 07FEB2007 - Francia - presidencia-govar.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Roberto Ayala with the Telstar 18 Futsal (44201074712).jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "2018 Summer Youth Olympics Futsal Draw (42441444260).jpg",
+   "description: another player's last name",
+   "gonzalez"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T15:58:53.554Z"
+}

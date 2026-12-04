@@ -1,0 +1,241 @@
+{
+ "id": "Q3810078",
+ "name": "Jorginho",
+ "era": "playing now",
+ "rank": 795,
+ "category": "Jorge Luiz Frello Filho",
+ "categoriesOnRecord": [
+  "Jorge Luiz Frello Filho"
+ ],
+ "p18": [
+  "2021 FIFA Club World Cup Final - 01 (Jorginho com a medalha do Mundial de Clubes).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "file name: a joining word": 15,
+  "file name: its name is about a club or a place, not him": 1,
+  "under 400 px, or very wide": 17,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 32
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jorge Luiz Frello Filho"
+   ],
+   "files": 73,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 73,
+ "someoneElse": [
+  [
+   "Barça - Napoli - 20140806 - 03.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Champions Napoli.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Chelsea 0 Valencia 1 (48768868096).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 01.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 02.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 04.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 06.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 09.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 32.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 22.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 23.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 24 (cropped).JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 24.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Group photographs of Chelsea, Al Hilal SFC vs Chelsea F.C., 9 February 2022.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Liverpool vs. Chelsea, 14 August 2019 07.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 28.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Malcom and Jorginho.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Open Training at Stamford Bridge (48593212677).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 12.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 14.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 20.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Jorginho 2023.jpg",
+   "description: another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jorginho, 2021 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jorginho,_2021_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Jorginho%2C_2021_%28cropped%29.jpg/500px-Jorginho%2C_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 866,
+    "original": false
+   },
+   "original": {
+    "w": 583,
+    "h": 1010,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Jorginho%2C_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Vyacheslav Yevdokimov",
+   "date": "2021-09-14 23:55:40",
+   "object": "Jorginho, 2021 (cropped)",
+   "desc": "14.09.2021.Великобритания, Лондон, «Стэмфорд Бридж». Лига чемпионов УЕФА 2021/22, группа H, «Челси» — «Зенит»",
+   "cats": [
+    "Jorge Luiz Frello Filho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jorge Luiz Frello Filho"
+    ]
+   ],
+   "photoKey": "jorginho2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jorge Luiz Frello Filho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "583 x 1010: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jorginho Nazionale 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jorginho_Nazionale_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Jorginho_Nazionale_2021.jpg/500px-Jorginho_Nazionale_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 512,
+    "original": false
+   },
+   "original": {
+    "w": 2736,
+    "h": 2804,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Jorginho_Nazionale_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-06 22:10:11",
+   "object": "Jorginho Nazionale 2021",
+   "desc": "Giocatore Jorginho alla semifinale di UEFA Nations League 2021 Italia-Spagna.",
+   "cats": [
+    "Italy - Spain, 6 October 2021 (Italy national association football team)",
+    "Jorge Luiz Frello Filho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jorge Luiz Frello Filho"
+    ]
+   ],
+   "photoKey": "jorginhonazionale2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jorge Luiz Frello Filho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2736 x 2804: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T15:57:01.290Z"
+}

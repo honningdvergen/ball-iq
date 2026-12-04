@@ -1,0 +1,283 @@
+{
+ "id": "Q187450",
+ "name": "Philippe Senderos",
+ "era": "stopped in 2015 or later",
+ "rank": 936,
+ "category": "Philippe Senderos",
+ "categoriesOnRecord": [
+  "Philippe Senderos"
+ ],
+ "p18": [
+  "Senderos061115-02.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 2,
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Philippe Senderos"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Chelsea 3 Aston Villa 0 (15372406005).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea 3 Aston Villa 0 (15372411955).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Philippe Senderos - Switzerland vs. Argentina, 29th February 2012.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Suisse vs Argentine - Philippe Senderos.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Suisse vs Argentine - équipe de Suisse.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Senderos061115-02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Senderos061115-02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Senderos061115-02.jpg/500px-Senderos061115-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Senderos061115-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Reto Stauffer, www.hopp-schwiiz.ch",
+   "date": "2006-11-15",
+   "object": "Senderos061115-02",
+   "desc": "Philippe Senderos, St. Jakob Stadion, Basel (Switzerland), Switzerland - Brasil 1:2",
+   "cats": [
+    "Philippe Senderos",
+    "Switzerland - Brazil, 15 Nov 2006"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Philippe Senderos"
+    ]
+   ],
+   "photoKey": "senderos06111502",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "600 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Philippe Senderos*.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Philippe_Senderos*.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Philippe_Senderos%2A.jpg/500px-Philippe_Senderos%2A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 748,
+    "original": false
+   },
+   "original": {
+    "w": 1924,
+    "h": 2880,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Philippe_Senderos%2A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Rory",
+   "date": "2013-02-23 14:09:44",
+   "object": "Philippe Senderos*",
+   "desc": "Philippe Senderos",
+   "cats": [
+    "Philippe Senderos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Philippe Senderos"
+    ]
+   ],
+   "photoKey": "philippesenderos",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Philippe Senderos\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1924 x 2880: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "PhilippeSenderos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PhilippeSenderos.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/PhilippeSenderos.jpg/500px-PhilippeSenderos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1050,
+    "h": 1400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/PhilippeSenderos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "R. Niemeyer",
+   "date": "3 June 2006, 16:14:04 (according to Exif",
+   "object": "PhilippeSenderos",
+   "desc": "Philippe Senderos",
+   "cats": [
+    "Philippe Senderos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Philippe Senderos"
+    ]
+   ],
+   "photoKey": "philippesenderos",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Philippe Senderos\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1050 x 1400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "080603 senderos01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:080603_senderos01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/080603_senderos01.jpg/500px-080603_senderos01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/080603_senderos01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Reto Stauffer, www.sportreporter.ch",
+   "date": "03.06.2008",
+   "object": "080603 senderos01",
+   "desc": "Philippe Senderos im Trainingslager der Schweizer Fussballnationalmannschaft vor der Euro 2008",
+   "cats": [
+    "Philippe Senderos",
+    "Schweizer Nationalmannschaft (Training, 3 Jun 2008)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Philippe Senderos"
+    ]
+   ],
+   "photoKey": "080603senderos01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Philippe Senderos\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "600 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "080603 senderos03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:080603_senderos03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/080603_senderos03.jpg/500px-080603_senderos03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/080603_senderos03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Reto Stauffer, www.sportreporter.ch",
+   "date": "03.06.2008",
+   "object": "080603 senderos03",
+   "desc": "Philippe Senderos im Trainingslager der Schweizer Fußballnationalmannschaft vor der Euro 2008",
+   "cats": [
+    "Philippe Senderos",
+    "Schweizer Nationalmannschaft (Training, 3 Jun 2008)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Philippe Senderos"
+    ]
+   ],
+   "photoKey": "080603senderos03",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Philippe Senderos\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "600 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:05:05.925Z"
+}

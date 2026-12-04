@@ -1,0 +1,58 @@
+{
+ "id": "Q16979983",
+ "name": "Luka Jović",
+ "era": "playing now",
+ "rank": 800,
+ "category": "Luka Jović",
+ "categoriesOnRecord": [
+  "Luka Jović"
+ ],
+ "p18": [
+  "FWC 2018 - Group E - SRB v BRA - Photo 113 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luka Jović"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 112.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 113 (cropped).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 113.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 117.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T15:57:17.129Z"
+}

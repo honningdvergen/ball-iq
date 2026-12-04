@@ -1,0 +1,180 @@
+{
+ "id": "Q213085",
+ "name": "Milivoje Novaković",
+ "era": "stopped in 2015 or later",
+ "rank": 945,
+ "category": "Milivoje Novaković",
+ "categoriesOnRecord": [
+  "Milivoje Novaković"
+ ],
+ "p18": [
+  "MilivojeNovakovic.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 11,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Milivoje Novaković"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Novakovic and Keigo Higashi celebrates thier fourth goal.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (01).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (02).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (09).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (19).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (22).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (24).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (31).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (32).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (48).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (53).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "MilivojeNovakovic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MilivojeNovakovic.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/MilivojeNovakovic.jpg/500px-MilivojeNovakovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/MilivojeNovakovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Tomas Caspers",
+   "date": "2009-02-24",
+   "object": "MilivojeNovakovic",
+   "desc": "Soccer player Milivoje Novakovic.",
+   "cats": [
+    "Milivoje Novaković"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Milivoje Novaković"
+    ]
+   ],
+   "photoKey": "milivojenovakovic",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "600 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "080407-P-SP27 FC- Milivoje Novakovic-068.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:080407-P-SP27_FC-_Milivoje_Novakovic-068.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/080407-P-SP27_FC-_Milivoje_Novakovic-068.jpg/500px-080407-P-SP27_FC-_Milivoje_Novakovic-068.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 438,
+    "original": false
+   },
+   "original": {
+    "w": 628,
+    "h": 550,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/080407-P-SP27_FC-_Milivoje_Novakovic-068.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kozany",
+   "date": "2008-04-07",
+   "object": "080407-P-SP27 FC- Milivoje Novakovic-068",
+   "desc": "Schussbereit - Milivoje Novakovič beim Derby gegen Borussia Mönchengladbach",
+   "cats": [
+    "2. Fußball-Bundesliga 2007/2008",
+    "Milivoje Novaković"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Milivoje Novaković"
+    ]
+   ],
+   "photoKey": "080407psp27fcmilivojenovakovic068",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Milivoje Novaković\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "628 x 550: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:05:41.876Z"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "Q216928",
+ "name": "Andy Cole",
+ "era": "everyone else",
+ "rank": 950,
+ "category": "Andy Cole",
+ "categoriesOnRecord": [
+  "Andy Cole"
+ ],
+ "p18": [
+  "Aeroflot Manchester United Trophy Tour in Tokyo (13047502155).jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 38,
+  "a scene, by its text": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Andy Cole"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Andy Cole",
+    "Andy Cole by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Andy Cole",
+    "Andy Cole by year",
+    "Andy Cole in 2005"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Andy Cole",
+    "Andy Cole by year",
+    "Andy Cole in 2014"
+   ],
+   "files": 42,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 43,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:06:03.998Z"
+}

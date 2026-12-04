@@ -1,0 +1,296 @@
+{
+ "id": "Q189184",
+ "name": "Rafael Pereira da Silva",
+ "era": "stopped in 2015 or later",
+ "rank": 820,
+ "category": "Rafael da Silva",
+ "categoriesOnRecord": [
+  "Rafael da Silva"
+ ],
+ "p18": [
+  "Rafael Man Utd 2011.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 2,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rafael da Silva"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "20100131 Arsenal vs Manchester United.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Craig McAllister vs Manchester Utd.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 22.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 23.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 32.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 46.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Rafael ~ Man U.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Morten Gamst Pedersen\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rafael da Silva 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_da_Silva_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rafael_da_Silva_2011.jpg/500px-Rafael_da_Silva_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 488,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Rafael_da_Silva_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Andrea Sartorati",
+   "date": "2011-02-19 19:40",
+   "object": "Rafael da Silva 2011",
+   "desc": "Rafael Da Silva",
+   "cats": [
+    "Manchester United v Crawley Town, 19 February 2011",
+    "Rafael da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael da Silva"
+    ]
+   ],
+   "photoKey": "rafaeldasilva2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael da Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Rafael da Silva.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_da_Silva.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rafael_da_Silva.jpg/500px-Rafael_da_Silva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 705,
+    "original": false
+   },
+   "original": {
+    "w": 909,
+    "h": 1281,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Rafael_da_Silva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Adams",
+   "date": "2008-08-06",
+   "object": "Rafael da Silva",
+   "desc": "Rafael da Silva",
+   "cats": [
+    "Manchester United v Juventus, 6 August 2008",
+    "Rafael da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael da Silva"
+    ]
+   ],
+   "photoKey": "rafaeldasilva",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael da Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "909 x 1281: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Zenit-Lion15 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Lion15_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Zenit-Lion15_%288%29.jpg/500px-Zenit-Lion15_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 726,
+    "original": false
+   },
+   "original": {
+    "w": 679,
+    "h": 986,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Zenit-Lion15_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-10-20 23:17:56",
+   "object": "Zenit-Lion15 (8)",
+   "desc": "Rafael da Silva",
+   "cats": [
+    "Rafael da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael da Silva"
+    ]
+   ],
+   "photoKey": "zenitlion158",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael da Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "679 x 986: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Zenit-Lion15 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Lion15_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Zenit-Lion15_%282%29.jpg/500px-Zenit-Lion15_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 865,
+    "original": false
+   },
+   "original": {
+    "w": 525,
+    "h": 908,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Zenit-Lion15_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-10-20 22:06:38",
+   "object": "Zenit-Lion15 (2)",
+   "desc": "Rafael da Silva",
+   "cats": [
+    "Rafael da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael da Silva"
+    ]
+   ],
+   "photoKey": "zenitlion152",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael da Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "525 x 908: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Rafael da Silva (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_da_Silva_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Rafael_da_Silva_%281%29.jpg/500px-Rafael_da_Silva_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 562,
+    "original": false
+   },
+   "original": {
+    "w": 911,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Rafael_da_Silva_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Andrea Sartorati",
+   "date": "2011-02-19 19:40",
+   "object": "Rafael da Silva (1)",
+   "desc": "Rafael Da Silva",
+   "cats": [
+    "Manchester United v Crawley Town, 19 February 2011",
+    "Rafael da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael da Silva"
+    ]
+   ],
+   "photoKey": "rafaeldasilva1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael da Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "911 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T15:58:43.179Z"
+}

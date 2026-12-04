@@ -1,0 +1,133 @@
+{
+ "id": "Q219390",
+ "name": "Giacinto Facchetti",
+ "era": "everyone else",
+ "rank": 834,
+ "category": "Giacinto Facchetti",
+ "categoriesOnRecord": [
+  "Giacinto Facchetti"
+ ],
+ "p18": [
+  "1966–67 Inter Milan - Giacinto Facchetti.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "a scene, by its name": 2,
+  "file name: another player's last name": 6,
+  "file name: a joining word": 3,
+  "not a picture": 1,
+  "art, by its name": 1,
+  "licence or author": 16,
+  "art, by its text or categories": 2,
+  "description: another player's last name": 1,
+  "its text names another player": 4,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Giacinto Facchetti"
+   ],
+   "files": 41,
+   "skipped": [
+    [
+     "Gianfelice Facchetti",
+     "its title does not name him"
+    ],
+    [
+     "Things named after Giacinto Facchetti",
+     "not photographs of him (\"named after\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 41,
+ "someoneElse": [
+  [
+   "1964–65 Inter Milan - Giacinto Facchetti, Helenio Herrera.jpg",
+   "another player's whole name",
+   "helenio herrera"
+  ],
+  [
+   "Italy v Soviet Union (Milan, 1966) - Mazzola, Facchetti, Juliano.jpg",
+   "another player's last name",
+   "mazzola"
+  ],
+  [
+   "1966–67 Serie A - AC Mantova v Inter Milan - Facchetti consoles Sarti.jpg",
+   "another player's last name",
+   "sarti"
+  ],
+  [
+   "UEFA Euro 1968 Final - Italy v Yugoslavia - Ilija Petković and Giacinto Facchetti.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Giacinto Facchetti during Roma-Inter (1968–69 Serie A).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "1970–71 Inter Milan - Heriberto Herrera and Facchetti.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "1971–72 Serie A - Juventus v Inter Milan - Causio's hat-trick.jpg",
+   "another player's last name",
+   "causio"
+  ],
+  [
+   "Italy v Switzerland 1973-10-20 Odermatt - Camacho Jiménez - Facchetti.jpg",
+   "another player's last name",
+   "camacho"
+  ],
+  [
+   "ITA v USA 1975 Roma.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Jerseys of Facchetti & Mazzola.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Op de voorgrond voetballer Giacinto Facchetti, Bestanddeelnr 925-6248.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Football Club Internazionale 1963-64.jpg",
+   "its text names another player",
+   "\"jair da costa\""
+  ],
+  [
+   "Italy Team - Rome, 1965.jpg",
+   "its text names another player",
+   "\"sandro salvadore\""
+  ],
+  [
+   "Italy Team at Coverciano, 1969.jpg",
+   "its text names another player",
+   "\"ernesto castano\""
+  ],
+  [
+   "1975-09-10 Italy v FC Basel.jpg",
+   "its text names another player",
+   "\"dino zoff\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T15:59:41.295Z"
+}

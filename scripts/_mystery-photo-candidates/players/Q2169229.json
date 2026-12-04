@@ -1,0 +1,137 @@
+{
+ "id": "Q2169229",
+ "name": "Norihiro Nishi",
+ "era": "stopped in 2015 or later",
+ "rank": 880,
+ "category": "Norihiro Nishi",
+ "categoriesOnRecord": [
+  "Norihiro Nishi"
+ ],
+ "p18": [
+  "Norihiro Nishi.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Norihiro Nishi"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Júbilo Iwata vs Sanfrecce Hiroshima- huddle.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Norihiro Nishi - Kosuke Yamamoto -Satoru Yamagishi.jpg",
+   "another player's whole name",
+   "kosuke yamamoto"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Norihiro Nishi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norihiro_Nishi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Norihiro_Nishi.jpg/500px-Norihiro_Nishi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 907,
+    "original": false
+   },
+   "original": {
+    "w": 1219,
+    "h": 2211,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Norihiro_Nishi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-11-03 15:31",
+   "object": "Norihiro Nishi",
+   "desc": "Norihiro Nishi cropped from DSC_7717",
+   "cats": [
+    "Júbilo Iwata vs Sanfrecce Hiroshima 3 November 2010 - J League Cup Final",
+    "Norihiro Nishi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Norihiro Nishi"
+    ]
+   ],
+   "photoKey": "norihironishi",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1219 x 2211: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Norihiro Nishi2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norihiro_Nishi2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Norihiro_Nishi2.jpg/500px-Norihiro_Nishi2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 955,
+    "original": false
+   },
+   "original": {
+    "w": 501,
+    "h": 957,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Norihiro_Nishi2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-11-03 16:21",
+   "object": "Norihiro Nishi2",
+   "desc": "Norihiro Nishi cropped from DSC_7742",
+   "cats": [
+    "Júbilo Iwata vs Sanfrecce Hiroshima 3 November 2010 - J League Cup Final",
+    "Norihiro Nishi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Norihiro Nishi"
+    ]
+   ],
+   "photoKey": "norihironishi2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Norihiro Nishi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "501 x 957: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:03:29.823Z"
+}

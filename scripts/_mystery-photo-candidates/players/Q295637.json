@@ -1,0 +1,500 @@
+{
+ "id": "Q295637",
+ "name": "Victor Moses",
+ "era": "playing now",
+ "rank": 755,
+ "category": "Victor Moses",
+ "categoriesOnRecord": [
+  "Victor Moses"
+ ],
+ "p18": [
+  "Victor Moses in 2022.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: another player's whole name": 5,
+  "file name: a joining word": 4,
+  "under 400 px, or very wide": 14,
+  "his whole name is not in its name or description": 34,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Victor Moses"
+   ],
+   "files": 69,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 69,
+ "someoneElse": [
+  [
+   "Emerson falls 2012 FIFA Club World Cup.jpg",
+   "another player's last name",
+   "emerson"
+  ],
+  [
+   "Emerson Sheik 2012 FIFA Club World Cup.jpg",
+   "another player's whole name",
+   "emerson sheik"
+  ],
+  [
+   "Iran and Nigeria match at the FIFA World Cup 2014-06-12 14.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Iran and Nigeria match at the FIFA World Cup 2014-06-12 15.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Juan Mata 2012 FIFA Club World Cup.jpg",
+   "another player's whole name",
+   "juan mata"
+  ],
+  [
+   "Matt Doherty (cropped).jpg",
+   "another player's whole name",
+   "matt doherty"
+  ],
+  [
+   "Matt Doherty.jpg",
+   "another player's whole name",
+   "matt doherty"
+  ],
+  [
+   "Victor Moses 2012 FIFA Club World Cup vs Monterrey.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Victor Moses Fabio Santos 2012 FIFA Club World Cup.jpg",
+   "another player's whole name",
+   "fabio santos"
+  ],
+  [
+   "Viktor Moses 2020.jpg",
+   "another player's last name",
+   "viktor"
+  ],
+  [
+   "West Ham United Vs Manchester City (24366292089).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Chelsea FC 2012 Club World Cup Final starting XI.jpg",
+   "its text names another player",
+   "\"juan mata\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Victor Moses in 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Victor_Moses_in_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Victor_Moses_in_2022.jpg/500px-Victor_Moses_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 598,
+    "original": false
+   },
+   "original": {
+    "w": 625,
+    "h": 748,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Victor_Moses_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Пукалик",
+   "date": "2022-07-23",
+   "object": "Victor Moses in 2022",
+   "desc": "Денисов лежал под стенкой, Селихов праздновал гол. «Спартак» разгромил «Краснодар»",
+   "cats": [
+    "FC Krasnodar vs. FC Spartak Moscow, 23 July 2022",
+    "Victor Moses"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Victor Moses"
+    ]
+   ],
+   "photoKey": "victormosesin2022",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "625 x 748: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Victor Moses 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Victor_Moses_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Victor_Moses_2021.jpg/500px-Victor_Moses_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 537,
+    "original": false
+   },
+   "original": {
+    "w": 1117,
+    "h": 1199,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Victor_Moses_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Артем Гусев",
+   "date": "2021-04-04",
+   "object": "Victor Moses 2021",
+   "desc": "Victor Moses with FC Spartak Moscow in a game against FC Rostov.",
+   "cats": [
+    "FC Rostov vs. FC Spartak Moscow, 4 April 2021",
+    "Victor Moses"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Victor Moses"
+    ]
+   ],
+   "photoKey": "victormoses2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Victor Moses\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1117 x 1199: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Victor Moses 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Victor_Moses_2017.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Victor_Moses_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 475,
+    "h": 1069,
+    "original": true
+   },
+   "original": {
+    "w": 475,
+    "h": 1069,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Victor_Moses_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Egghead06",
+   "date": "2017-03-06 19:29:48",
+   "object": "Victor Moses 2017",
+   "desc": "Chelsea footballer, Victor Moses warming-up before their Premier League game against West Ham United at the London Stadium.",
+   "cats": [
+    "2017 in the London Borough of Newham",
+    "Association football matches at the London Stadium",
+    "Victor Moses"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Victor Moses"
+    ]
+   ],
+   "photoKey": "victormoses2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Victor Moses\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "475 x 1069: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Victor Moses (20.10.2021).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Victor_Moses_(20.10.2021).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Victor_Moses_%2820.10.2021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 453,
+    "h": 902,
+    "original": true
+   },
+   "original": {
+    "w": 453,
+    "h": 902,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Victor_Moses_%2820.10.2021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2021-10-20",
+   "object": "Victor Moses (20.10.2021)",
+   "desc": "Виктор Мозес ( «Спартак» ) в матче против « Лестер Сити ».",
+   "cats": [
+    "Spartak Moscow vs. Leicester City, 20 October 2021",
+    "Throw-in",
+    "Victor Moses"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Victor Moses"
+    ]
+   ],
+   "photoKey": "victormoses20102021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Victor Moses\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "453 x 902: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Victor Moses (SPA-AKH).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Victor_Moses_(SPA-AKH).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Victor_Moses_%28SPA-AKH%29.jpg/500px-Victor_Moses_%28SPA-AKH%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 620,
+    "original": false
+   },
+   "original": {
+    "w": 857,
+    "h": 1062,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Victor_Moses_%28SPA-AKH%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2021-12-04",
+   "object": "Victor Moses (SPA-AKH)",
+   "desc": "Уход фанатов с трибун, удаление Соболева и голы ветеранов. «Спартак» дома обыграл «Ахмат» (фото)",
+   "cats": [
+    "FC Spartak Moscow vs. RFC Akhmat, 4 December 2021",
+    "Victor Moses"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Victor Moses"
+    ]
+   ],
+   "photoKey": "victormosesspaakh",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Victor Moses\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "857 x 1062: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Victor Moses in 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Victor_Moses_in_2021.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Victor_Moses_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 476,
+    "h": 709,
+    "original": true
+   },
+   "original": {
+    "w": 476,
+    "h": 709,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Victor_Moses_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2021-08-26 00:25:08",
+   "object": "Victor Moses in 2021",
+   "desc": "Футболки в поддержку Маслова и слёзы Жиго. «Спартак» дома уступил «Сочи»",
+   "cats": [
+    "FC Spartak Moscow vs. PFC Sochi, 26 August 2021",
+    "Victor Moses"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Victor Moses"
+    ]
+   ],
+   "photoKey": "victormosesin2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Victor Moses\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "476 x 709: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "20091227103935!Victor Moses.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20091227103935!Victor_Moses.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/20091227103935%21Victor_Moses.jpg/500px-20091227103935%21Victor_Moses.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 480,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/20091227103935%21Victor_Moses.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Prylon",
+   "date": "2009-08-20",
+   "object": "20091227103935!Victor Moses",
+   "desc": "Crystal Palace F.C. attacking midfielder Victor Moses . Taken on 20 September 2008.",
+   "cats": [
+    "Victor Moses"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Victor Moses"
+    ]
+   ],
+   "photoKey": "20091227103935victormoses",
+   "photoNumber": "20091227103935",
+   "passed": [
+    "in his own category \"Victor Moses\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "640 x 480: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Victor Moses 2021 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Victor_Moses_2021_(1).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Victor_Moses_2021_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 489,
+    "h": 888,
+    "original": true
+   },
+   "original": {
+    "w": 489,
+    "h": 888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Victor_Moses_2021_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2021-04-18",
+   "object": "Victor Moses 2021 (1)",
+   "desc": "Victor Moses with FC Spartak Moscow in a game against FC Ufa",
+   "cats": [
+    "Victor Moses"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Victor Moses"
+    ]
+   ],
+   "photoKey": "victormoses20211",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Victor Moses\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "489 x 888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Victor Moses 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Victor_Moses_2022.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Victor_Moses_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 421,
+    "h": 596,
+    "original": true
+   },
+   "original": {
+    "w": 421,
+    "h": 596,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Victor_Moses_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2022-05-29",
+   "object": "Victor Moses 2022",
+   "desc": "Николсон открывал шампанское, Жиго кричал в микрофон, Ваноли поднимал кубок. «Спартак» добыл трофей в «Лужниках»",
+   "cats": [
+    "FC Spartak Moscow vs. FC Dynamo Moscow, 29 May 2022",
+    "Victor Moses"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Victor Moses"
+    ]
+   ],
+   "photoKey": "victormoses2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Victor Moses\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "421 x 596: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-04T15:54:43.226Z"
+}

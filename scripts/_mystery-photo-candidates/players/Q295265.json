@@ -1,0 +1,169 @@
+{
+ "id": "Q295265",
+ "name": "Sándor Kocsis",
+ "era": "everyone else",
+ "rank": 851,
+ "category": "Sándor Kocsis",
+ "categoriesOnRecord": [
+  "Sándor Kocsis"
+ ],
+ "p18": [
+  "Kocsis Sándor Fortepan 261526.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "under 400 px, or very wide": 2,
+  "art, by its text or categories": 1,
+  "his whole name is not in its name or description": 4,
+  "licence or author": 10,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sándor Kocsis"
+   ],
+   "files": 23,
+   "skipped": [
+    [
+     "Grave of Sándor Kocsis",
+     "art or objects (\"grave\")"
+    ],
+    [
+     "Kocsis Sándor Sportközpont Ihász utcai sporttelep",
+     "its title does not name him"
+    ],
+    [
+     "Relief of Sándor Kocsis (Kálvária Square, Budapest)",
+     "its title could be a namesake"
+    ],
+    [
+     "Statue of Sándor Kocsis (Budapest)",
+     "its title could be a namesake"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Az Aranycsapat. Lóránt Gyula, Buzánszky Jenő, Hidegkúti Nándor, Kocsis Sándor, Zakariás József, Czibor Zoltán, Bozsik József, Budai II László, guggol- Lantos Mihály, Puskás Ferenc, Grosics Gyula. Fortepan 6671.jpg",
+   "another player's last name",
+   "lorant"
+  ],
+  [
+   "Az Aranycsapat. Lóránt Gyula, Buzánszky Jenő, Hidegkúti Nándor, Kocsis Sándor, Zakariás József, Czibor Zoltán, Bozsik József, Budai II László, guggol- Lantos Mihály, Puskás Ferenc, Grosics Gyula. Fortepan 6671 (cropped).jpg",
+   "another player's last name",
+   "lorant"
+  ],
+  [
+   "Stadio dei Centomila, December 12, 1956 AS Roma - Honvéd 3-2.jpg",
+   "another player's last name",
+   "roma"
+  ]
+ ],
+ "doubts": [
+  [
+   "Golden Team 1953.jpg",
+   "its text names another player",
+   "\"mihaly lantos\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sándor Kocsis ai.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A1ndor_Kocsis_ai.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/S%C3%A1ndor_Kocsis_ai.jpg/500px-S%C3%A1ndor_Kocsis_ai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 717,
+    "original": false
+   },
+   "original": {
+    "w": 548,
+    "h": 786,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/S%C3%A1ndor_Kocsis_ai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "ANEFO",
+   "date": "1960-08-23",
+   "object": "Sándor Kocsis ai",
+   "desc": "Sándor Kocsis",
+   "cats": [
+    "Sándor Kocsis"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sándor Kocsis"
+    ]
+   ],
+   "photoKey": "sandorkocsisai",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sándor Kocsis\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1960, after he was 15",
+    "548 x 786: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Aankomst elftal van Barcelona op Schiphol, De ex-Hongaar Sándor Kocsis, Bestanddeelnr 911-5238.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aankomst_elftal_van_Barcelona_op_Schiphol,_De_ex-Hongaar_S%C3%A1ndor_Kocsis,_Bestanddeelnr_911-5238.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Aankomst_elftal_van_Barcelona_op_Schiphol%2C_De_ex-Hongaar_S%C3%A1ndor_Kocsis%2C_Bestanddeelnr_911-5238.jpg/500px-Aankomst_elftal_van_Barcelona_op_Schiphol%2C_De_ex-Hongaar_S%C3%A1ndor_Kocsis%2C_Bestanddeelnr_911-5238.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 622,
+    "original": false
+   },
+   "original": {
+    "w": 2654,
+    "h": 3304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Aankomst_elftal_van_Barcelona_op_Schiphol%2C_De_ex-Hongaar_S%C3%A1ndor_Kocsis%2C_Bestanddeelnr_911-5238.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Joop van Bilsen for Anefo",
+   "date": "1960-08-23",
+   "object": "Aankomst elftal van Barcelona op Schiphol, De ex-Hongaar Sándor Kocsis, Bestanddeelnr 911-5238",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Aankomst elftal van Barcelona op Schiphol, De ex-Hongaar Sándor Kocsis Annotatie : Bijnaam: \"Het Gouden Hoofd\" Datum : 23 augustus 1960 Locatie : Schiphol Trefwoorden : vliegvelden, voetballers Persoonsnaam : Kocsis, Sándor Instellingsnaam : Schiphol Fotograaf : Bilsen, Joop van / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.04 Bestanddeelnummer : 911-5238",
+   "cats": [
+    "Photographs by Joop van Bilsen at Schiphol Airport (1960)",
+    "Sándor Kocsis",
+    "Vickers Viscount of KLM"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sándor Kocsis"
+    ]
+   ],
+   "photoKey": "aankomstelftalvanbarcelonaopschipholdeexhongaarsandorkocsisbestanddeelnr9115238",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sándor Kocsis\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1960, after he was 15",
+    "2654 x 3304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:02:37.948Z"
+}

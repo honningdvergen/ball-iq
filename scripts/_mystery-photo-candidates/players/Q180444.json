@@ -1,0 +1,262 @@
+{
+ "id": "Q180444",
+ "name": "Eduardo da Silva",
+ "era": "stopped in 2015 or later",
+ "rank": 817,
+ "category": "Eduardo da Silva",
+ "categoriesOnRecord": [
+  "Eduardo da Silva"
+ ],
+ "p18": [
+  "Eduardo da Silva2.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 7,
+  "also in another person's category": 1,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Eduardo da Silva"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "doubts": [
+  [
+   "Eduardo da Silva*.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Vedran Ćorluka\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Eduardo da Silva@.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eduardo_da_Silva@.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Eduardo_da_Silva%40.jpg/500px-Eduardo_da_Silva%40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 693,
+    "original": false
+   },
+   "original": {
+    "w": 1305,
+    "h": 1809,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Eduardo_da_Silva%40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker",
+   "date": "2010-03-06 17:50:50",
+   "object": "Eduardo da Silva@",
+   "desc": "Eduardo da Silva in 2010",
+   "cats": [
+    "Eduardo da Silva",
+    "Sportspeople from Croatia in 2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eduardo da Silva"
+    ]
+   ],
+   "photoKey": "eduardodasilva",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eduardo da Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1305 x 1809: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Eduardo da Silva().jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eduardo_da_Silva().jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Eduardo_da_Silva%28%29.jpg/500px-Eduardo_da_Silva%28%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 366,
+    "original": false
+   },
+   "original": {
+    "w": 2833,
+    "h": 2073,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Eduardo_da_Silva%28%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker",
+   "date": "2010-01-03 18:29:14",
+   "object": "Eduardo da Silva()",
+   "desc": "Eduardo playing for Arsenal vs West Ham United in 2010.",
+   "cats": [
+    "Eduardo da Silva",
+    "Sportspeople from Croatia in 2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eduardo da Silva"
+    ]
+   ],
+   "photoKey": "eduardodasilva",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eduardo da Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "2833 x 2073: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Zdenko.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zdenko.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Zdenko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 454,
+    "h": 658,
+    "original": true
+   },
+   "original": {
+    "w": 454,
+    "h": 658,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Zdenko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Spilja",
+   "date": "2007-04-07",
+   "object": "Zdenko",
+   "desc": "Eduardo da Silva taking a free kick for Dinamo against Osijek.",
+   "cats": [
+    "Eduardo da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eduardo da Silva"
+    ]
+   ],
+   "photoKey": "zdenko",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eduardo da Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "454 x 658: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Eduardo da Silva5.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eduardo_da_Silva5.jpeg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Eduardo_da_Silva5.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 430,
+    "h": 673,
+    "original": true
+   },
+   "original": {
+    "w": 430,
+    "h": 673,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Eduardo_da_Silva5.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Александр Худотеплый",
+   "date": "2010-07-23",
+   "object": "Eduardo da Silva5",
+   "desc": "Eduardo da Silva",
+   "cats": [
+    "Eduardo da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eduardo da Silva"
+    ]
+   ],
+   "photoKey": "eduardodasilva5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eduardo da Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "430 x 673: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Eduardo da Silva4.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eduardo_da_Silva4.jpeg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Eduardo_da_Silva4.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 467,
+    "h": 526,
+    "original": true
+   },
+   "original": {
+    "w": 467,
+    "h": 526,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Eduardo_da_Silva4.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Александр Худотеплый",
+   "date": "2010-07-23",
+   "object": "Eduardo da Silva4",
+   "desc": "Eduardo da Silva",
+   "cats": [
+    "Eduardo da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eduardo da Silva"
+    ]
+   ],
+   "photoKey": "eduardodasilva4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eduardo da Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "467 x 526: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T15:58:31.227Z"
+}

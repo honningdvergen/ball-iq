@@ -1,0 +1,138 @@
+{
+ "id": "Q1917",
+ "name": "Philippe Mexès",
+ "era": "stopped in 2015 or later",
+ "rank": 806,
+ "category": "Philippe Mexès",
+ "categoriesOnRecord": [
+  "Philippe Mexès"
+ ],
+ "p18": [
+  "Philippe Mexès 2012-06-11.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 6,
+  "file name: another player's last name": 2,
+  "also in another person's category": 2,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Philippe Mexès"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "Kim Källström and Philippe Mexès Sweden-France Euro 2012.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mexès and Zapata Inter-Milan february 2013.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mexès Ibrahimović and Isaksson Sweden-France Euro 2012.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Philippe Mexes for Roma (crop).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Philippe Mexes for Roma.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Philippe Mexès and Ola Toivonen Sweden-France Euro 2012.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Philippe Mexès Euro 2012 vs Sweden 2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Philippe Mexès Euro 2012 vs Sweden.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Philippe Mexès 2010.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Yann M'Vila\")"
+  ],
+  [
+   "Mexès yellow card Inter-Milan february 2013.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Sulley Muntari\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Philippe Mexès AC Milan 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Philippe_Mex%C3%A8s_AC_Milan_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Philippe_Mex%C3%A8s_AC_Milan_2013.jpg/500px-Philippe_Mex%C3%A8s_AC_Milan_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 815,
+    "original": false
+   },
+   "original": {
+    "w": 932,
+    "h": 1520,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Philippe_Mex%C3%A8s_AC_Milan_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Originally posted to Flickr by danheap77 , cropped by User:Simo82",
+   "date": "2013-02-24 19:55:09",
+   "object": "Philippe Mexès AC Milan 2013",
+   "desc": "Philippe Mexès , during FC Internazionale Milano-AC Milan, february 2013",
+   "cats": [
+    "FC Internazionale Milano vs AC Milan, February 24, 2013",
+    "Philippe Mexès"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Philippe Mexès"
+    ]
+   ],
+   "photoKey": "philippemexesacmilan2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Philippe Mexès\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "932 x 1520: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T15:57:31.208Z"
+}

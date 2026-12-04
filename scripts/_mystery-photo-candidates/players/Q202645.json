@@ -1,0 +1,134 @@
+{
+ "id": "Q202645",
+ "name": "Adrian Mutu",
+ "era": "stopped in 2015 or later",
+ "rank": 832,
+ "category": "Adrian Mutu",
+ "categoriesOnRecord": [
+  "Adrian Mutu"
+ ],
+ "p18": [
+  "Adrian Mutu at Sports Festival 2025 (2).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "shown for another player": 1,
+  "art, by its name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Adrian Mutu"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Adrian Mutu Roberto Vicario.jpg",
+   "another player's last name",
+   "roberto"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Adrian Mutu 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adrian_Mutu_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Adrian_Mutu_2.jpg/500px-Adrian_Mutu_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 545,
+    "original": false
+   },
+   "original": {
+    "w": 619,
+    "h": 675,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Adrian_Mutu_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto Vicario",
+   "date": "2007-09-16",
+   "object": "Adrian Mutu 2",
+   "desc": "Adrian Mutu",
+   "cats": [
+    "ACF Fiorentina team jerseys (Lotto)",
+    "Adrian Mutu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adrian Mutu"
+    ]
+   ],
+   "photoKey": "adrianmutu2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adrian Mutu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "619 x 675: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Adrian Mutu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adrian_Mutu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Adrian_Mutu.jpg/500px-Adrian_Mutu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 675,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Adrian_Mutu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto Vicario",
+   "date": "2007-09-16",
+   "object": "Adrian Mutu",
+   "desc": "Adrian Mutu",
+   "cats": [
+    "ACF Fiorentina team jerseys (Lotto)",
+    "Adrian Mutu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adrian Mutu"
+    ]
+   ],
+   "photoKey": "adrianmutu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adrian Mutu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "900 x 675: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T15:59:33.193Z"
+}

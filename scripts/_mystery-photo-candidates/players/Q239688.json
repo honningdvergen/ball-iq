@@ -1,0 +1,103 @@
+{
+ "id": "Q239688",
+ "name": "Gianluca Vialli",
+ "era": "everyone else",
+ "rank": 751,
+ "category": "Gianluca Vialli",
+ "categoriesOnRecord": [
+  "Gianluca Vialli"
+ ],
+ "p18": [
+  "Gianluca Vialli.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 1,
+  "art, by its text or categories": 5,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gianluca Vialli"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Chelsea 3 West Brom 0 (40261746821).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Gianluca Vialli - Web Summit 2016 (30261563074).jpg",
+   "description: another player's last name",
+   "press"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tributo a Luca Vialli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tributo_a_Luca_Vialli.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Tributo_a_Luca_Vialli.jpg/500px-Tributo_a_Luca_Vialli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Tributo_a_Luca_Vialli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Paolo Bubici",
+   "date": "2023-01-22",
+   "object": "Tributo a Luca Vialli",
+   "desc": "Tribute to Gianluca Vialli on the occasion of Sampdoria – Udinese on 22 January 2023.",
+   "cats": [
+    "Association football matches at Stadio Luigi Ferraris",
+    "Gianluca Vialli",
+    "Matches of U.C. Sampdoria",
+    "Serie A 2022-2023",
+    "Serie A matches in 2023",
+    "Stadium choreographies in Italy",
+    "Supporters of U.C. Sampdoria",
+    "Udinese Calcio"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gianluca Vialli"
+    ]
+   ],
+   "photoKey": "tributoalucavialli",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gianluca Vialli\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T15:54:25.143Z"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "Q926833",
+ "name": "Daigo Nishi",
+ "era": "playing now",
+ "rank": 770,
+ "category": "Daigo Nishi",
+ "categoriesOnRecord": [
+  "Daigo Nishi"
+ ],
+ "p18": [
+  "Daigo Nishi (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "a scene, by its name": 1,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daigo Nishi"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "FC Tokyo vs Albirex Niigata.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Persepolis FC vs Kashima Antlers 10 November 2018 15.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T15:55:31.112Z"
+}

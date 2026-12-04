@@ -1,0 +1,93 @@
+{
+ "id": "Q484772",
+ "name": "Anderson",
+ "era": "playing now",
+ "rank": 895,
+ "category": "Anderson (footballer born 1988)",
+ "categoriesOnRecord": [
+  "Anderson (footballer born 1988)"
+ ],
+ "p18": [
+  "Anderson 2013.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 2,
+  "under 400 px, or very wide": 3,
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Anderson (footballer born 1988)"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Anderson Luís de Abreu Oliveira.jpg",
+   "another player's last name",
+   "luis"
+  ],
+  [
+   "Anderson, Berbatov and Valencia.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Cesc Fàbregas Anderson.jpg",
+   "another player's whole name",
+   "cesc fabregas"
+  ],
+  [
+   "Cristiano Tevez Anderson.jpg",
+   "another player's last name",
+   "tevez"
+  ],
+  [
+   "Messi olympics-soccer-7(Cropped) (0-00-00-00).jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "Messi olympics-soccer-7.jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "Sagna throw in.jpg",
+   "another player's last name",
+   "sagna"
+  ],
+  [
+   "Wayne Rooney Anderson.jpg",
+   "another player's whole name",
+   "wayne rooney"
+  ]
+ ],
+ "doubts": [
+  [
+   "035 men at work UEFA 2009, Rome.jpg",
+   "its text names another player",
+   "\"andres iniesta\""
+  ],
+  [
+   "Manchester United training 2012, Cape Town.jpg",
+   "its text names another player",
+   "\"shinji kagawa\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:03:51.868Z"
+}

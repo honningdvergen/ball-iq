@@ -1,0 +1,76 @@
+{
+ "id": "Q467219",
+ "name": "Koki Mizuno",
+ "era": "playing now",
+ "rank": 857,
+ "category": "Koki Mizuno",
+ "categoriesOnRecord": [
+  "Koki Mizuno"
+ ],
+ "p18": [
+  "Koki Mizuno.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Koki Mizuno"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Koki Mizuno.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Koki_Mizuno.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Koki_Mizuno.jpg/500px-Koki_Mizuno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 526,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 562,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Koki_Mizuno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alfonso Jimenez",
+   "date": "2009-08-08 15:05:18",
+   "object": "Koki Mizuno",
+   "desc": "en:Koki Mizuno of en:Celtic F.C.",
+   "cats": [
+    "Koki Mizuno"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Koki Mizuno"
+    ]
+   ],
+   "photoKey": "kokimizuno",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "534 x 562: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:02:57.809Z"
+}

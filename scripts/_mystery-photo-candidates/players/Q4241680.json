@@ -1,0 +1,229 @@
+{
+ "id": "Q4241680",
+ "name": "Raphaël Guerreiro",
+ "era": "stopped in 2015 or later",
+ "rank": 911,
+ "category": "Raphaël Guerreiro",
+ "categoriesOnRecord": [
+  "Raphaël Guerreiro"
+ ],
+ "p18": [
+  "Raphaël Guerreiro (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 1,
+  "not a picture": 2,
+  "under 400 px, or very wide": 10,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Raphaël Guerreiro"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 35.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Giorgian de Arrascaeta WC2022.jpg",
+   "another player's whole name",
+   "giorgian de arrascaeta"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Raphaël Guerreiro (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rapha%C3%ABl_Guerreiro_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Rapha%C3%ABl_Guerreiro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 402,
+    "h": 645,
+    "original": true
+   },
+   "original": {
+    "w": 402,
+    "h": 645,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Rapha%C3%ABl_Guerreiro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-06-15 22:09:53",
+   "object": "Raphaël Guerreiro (cropped)",
+   "desc": "Хет-трик Роналду приносит Португалии ничью в пиренейском дерби",
+   "cats": [
+    "2018 FIFA World Cup Match 4, Portugal v Spain",
+    "Raphaël Guerreiro"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Raphaël Guerreiro"
+    ]
+   ],
+   "photoKey": "raphaelguerreiro",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "402 x 645: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Raphaël Guerreiro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rapha%C3%ABl_Guerreiro.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Rapha%C3%ABl_Guerreiro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 436,
+    "h": 1148,
+    "original": true
+   },
+   "original": {
+    "w": 436,
+    "h": 1148,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Rapha%C3%ABl_Guerreiro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-06-15 22:09:53",
+   "object": "Raphaël Guerreiro",
+   "desc": "Хет-трик Роналду приносит Португалии ничью в пиренейском дерби",
+   "cats": [
+    "2018 FIFA World Cup Match 4, Portugal v Spain",
+    "Raphaël Guerreiro"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Raphaël Guerreiro"
+    ]
+   ],
+   "photoKey": "raphaelguerreiro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Raphaël Guerreiro\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "436 x 1148: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "URU-POR (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:URU-POR_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/URU-POR_%2810%29.jpg/500px-URU-POR_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 381,
+    "original": false
+   },
+   "original": {
+    "w": 1576,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/URU-POR_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-07-02 23:02:36",
+   "object": "URU-POR (10)",
+   "desc": "Raphaël Guerreiro",
+   "cats": [
+    "2018 FIFA World Cup Match 49, Uruguay v Portugal",
+    "People with Adidas Telstar Mechta",
+    "Raphaël Guerreiro"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Raphaël Guerreiro"
+    ]
+   ],
+   "photoKey": "urupor10",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Raphaël Guerreiro\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1576 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "FC Lorient - June 27th 2013 training - Raphaël Guerreiro crop.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Lorient_-_June_27th_2013_training_-_Rapha%C3%ABl_Guerreiro_crop.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/FC_Lorient_-_June_27th_2013_training_-_Rapha%C3%ABl_Guerreiro_crop.JPG/500px-FC_Lorient_-_June_27th_2013_training_-_Rapha%C3%ABl_Guerreiro_crop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 689,
+    "original": false
+   },
+   "original": {
+    "w": 1470,
+    "h": 2026,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/FC_Lorient_-_June_27th_2013_training_-_Rapha%C3%ABl_Guerreiro_crop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "XIIIfromTOKYO",
+   "date": "2013-06-28 00:30:03",
+   "object": "FC Lorient - June 27th 2013 training - Raphaël Guerreiro crop",
+   "desc": "Raphaël Guerreiro lors de la reprise de l'entrainement du FC Lorient le 27 juin 2013",
+   "cats": [
+    "2013-2014 season of FC Lorient",
+    "2013 in Lorient",
+    "Raphaël Guerreiro"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Raphaël Guerreiro"
+    ]
+   ],
+   "photoKey": "fclorientjune27th2013trainingraphaelguerreiro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Raphaël Guerreiro\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1470 x 2026: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:04:15.965Z"
+}

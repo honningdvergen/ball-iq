@@ -1,0 +1,733 @@
+{
+ "id": "Q60545",
+ "name": "Moussa Sissoko",
+ "era": "playing now",
+ "rank": 814,
+ "category": "Moussa Sissoko",
+ "categoriesOnRecord": [
+  "Moussa Sissoko"
+ ],
+ "p18": [
+  "Moussa Sissoko cropped.JPG"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 5,
+  "file name: another player's last name": 12,
+  "file name: a joining word": 23,
+  "file name: another player's whole name": 2,
+  "his whole name is not in its name or description": 7,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Moussa Sissoko"
+   ],
+   "files": 61,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 61,
+ "someoneElse": [
+  [
+   "Charlton Athletic pre-match 09082025 (1).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Charlton Athletic's moment of silence 09082025 (4).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Charlton Athletic's moment of silence 09082025 (5).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Charlton Athletic's moment of silence 09082025 (6).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Charlton Athletic's moment of silence 09082025 (7).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Charlton v Watford 09082025 (1).jpg",
+   "another player's last name",
+   "charlton"
+  ],
+  [
+   "Charlton v Watford 09082025 (10).jpg",
+   "another player's last name",
+   "charlton"
+  ],
+  [
+   "Charlton v Watford 09082025 (12).jpg",
+   "another player's last name",
+   "charlton"
+  ],
+  [
+   "Charlton v Watford 09082025 (14).jpg",
+   "another player's last name",
+   "charlton"
+  ],
+  [
+   "Charlton v Watford 09082025 (15).jpg",
+   "another player's last name",
+   "charlton"
+  ],
+  [
+   "Charlton v Watford 09082025 (16).jpg",
+   "another player's last name",
+   "charlton"
+  ],
+  [
+   "Charlton v Watford 09082025 (17).jpg",
+   "another player's last name",
+   "charlton"
+  ],
+  [
+   "Charlton v Watford 09082025 (2).jpg",
+   "another player's last name",
+   "charlton"
+  ],
+  [
+   "Charlton v Watford 09082025 (27).jpg",
+   "another player's last name",
+   "charlton"
+  ],
+  [
+   "Charlton v Watford 09082025 (8).jpg",
+   "another player's last name",
+   "charlton"
+  ],
+  [
+   "Charlton v Watford 09082025 (9).jpg",
+   "another player's last name",
+   "charlton"
+  ],
+  [
+   "Kévin Keben and Moussa Sissoko 12072025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Max Alleyne 09082025 (1).jpg",
+   "another player's whole name",
+   "max alleyne"
+  ],
+  [
+   "Max Alleyne 09082025 (2).jpg",
+   "another player's whole name",
+   "max alleyne"
+  ],
+  [
+   "Moussa Sissoko and Imran Louza 12072025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Moussa Sissoko and Paulo Pezzolano 09082025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Moussa Sissoko and Paulo Pezzolano 09082025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (05).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (10).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (14).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (16).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (18).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (19).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (22).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (30).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (11).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (16).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Sheffield Wednesday, 23 September 2015 (04).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Sheffield Wednesday, 23 September 2015 (05).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Sheffield Wednesday, 23 September 2015 (08).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (10).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (12).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Watford, 19 September 2015 (07).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Watford, 19 September 2015 (09).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "RC Lens - FC Nantes (28-10-2023) 37.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Sissoko and Hutton (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sissoko and Hutton.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Moussa Sissoko cropped.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Moussa_Sissoko_cropped.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Moussa_Sissoko_cropped.JPG/500px-Moussa_Sissoko_cropped.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 654,
+    "original": false
+   },
+   "original": {
+    "w": 2503,
+    "h": 3272,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Moussa_Sissoko_cropped.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "GuillaumeG",
+   "date": "2012-08-15 11:57:06",
+   "object": "Moussa Sissoko cropped",
+   "desc": "Moussa Sissoko à la sortie de l'entraînement du Toulouse Football Club. Version recadrée de File:Moussa Sissoko.JPG .",
+   "cats": [
+    "August 15, 2012 Toulouse Football Club training",
+    "Moussa Sissoko"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Moussa Sissoko"
+    ]
+   ],
+   "photoKey": "moussasissoko",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2503 x 3272: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Moussa Sissoko 12072025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moussa_Sissoko_12072025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Moussa_Sissoko_12072025_%281%29.jpg/500px-Moussa_Sissoko_12072025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 673,
+    "original": false
+   },
+   "original": {
+    "w": 1596,
+    "h": 2149,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Moussa_Sissoko_12072025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-07-12 13:31:43",
+   "object": "Moussa Sissoko 12072025 (1)",
+   "desc": "Moussa Sissoko arriving at Grosvenor Vale prior to the AFC Wimbledon and Watford match on 12 July 2025",
+   "cats": [
+    "AFC Wimbledon v Watford, 12 July 2025",
+    "Moussa Sissoko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moussa Sissoko"
+    ]
+   ],
+   "photoKey": "moussasissoko120720251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moussa Sissoko\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1596 x 2149: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Moussa Sissoko 12072025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moussa_Sissoko_12072025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Moussa_Sissoko_12072025_%282%29.jpg/500px-Moussa_Sissoko_12072025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 624,
+    "original": false
+   },
+   "original": {
+    "w": 1690,
+    "h": 2108,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Moussa_Sissoko_12072025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-07-12 13:31:44",
+   "object": "Moussa Sissoko 12072025 (2)",
+   "desc": "Moussa Sissoko arriving at Grosvenor Vale prior to the AFC Wimbledon and Watford match on 12 July 2025",
+   "cats": [
+    "AFC Wimbledon v Watford, 12 July 2025",
+    "Moussa Sissoko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moussa Sissoko"
+    ]
+   ],
+   "photoKey": "moussasissoko120720252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moussa Sissoko\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1690 x 2108: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Moussa Sissoko Paraguay 2 juin 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moussa_Sissoko_Paraguay_2_juin_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Moussa_Sissoko_Paraguay_2_juin_2017.jpg/500px-Moussa_Sissoko_Paraguay_2_juin_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2437,
+    "h": 3250,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Moussa_Sissoko_Paraguay_2_juin_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "ArtyElAnanas",
+   "date": "2017-06-02 21:38:57",
+   "object": "Moussa Sissoko Paraguay 2 juin 2017",
+   "desc": "Moussa Sissoko à l'échauffement avant son entrée en jeu contre le Paraguay (match amical, 2 juin 2017) au Roazhon Park",
+   "cats": [
+    "Moussa Sissoko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moussa Sissoko"
+    ]
+   ],
+   "photoKey": "moussasissokoparaguay2juin2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moussa Sissoko\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2437 x 3250: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Moussa Sissoko équipe de France.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Moussa_Sissoko_%C3%A9quipe_de_France.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Moussa_Sissoko_%C3%A9quipe_de_France.JPG/500px-Moussa_Sissoko_%C3%A9quipe_de_France.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 760,
+    "original": false
+   },
+   "original": {
+    "w": 654,
+    "h": 994,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Moussa_Sissoko_%C3%A9quipe_de_France.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Shory",
+   "date": "2013-03-22",
+   "object": "Moussa Sissoko équipe de France",
+   "desc": "Sissoko en équipe de France, le 22 mars 2013",
+   "cats": [
+    "Moussa Sissoko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moussa Sissoko"
+    ]
+   ],
+   "photoKey": "moussasissokoequipedefrance",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moussa Sissoko\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "654 x 994: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Moussa Sissoko 12072025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moussa_Sissoko_12072025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Moussa_Sissoko_12072025_%284%29.jpg/500px-Moussa_Sissoko_12072025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 528,
+    "original": false
+   },
+   "original": {
+    "w": 2410,
+    "h": 2547,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Moussa_Sissoko_12072025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-07-12 17:02:27",
+   "object": "Moussa Sissoko 12072025 (4)",
+   "desc": "Moussa Sissoko pictured at Grosvenor Vale after the AFC Wimbledon and Watford match on 12 July 2025",
+   "cats": [
+    "AFC Wimbledon v Watford, 12 July 2025",
+    "Moussa Sissoko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moussa Sissoko"
+    ]
+   ],
+   "photoKey": "moussasissoko120720254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moussa Sissoko\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2410 x 2547: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Moussa Sissoko 26072025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moussa_Sissoko_26072025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Moussa_Sissoko_26072025_%282%29.jpg/500px-Moussa_Sissoko_26072025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 616,
+    "original": false
+   },
+   "original": {
+    "w": 1903,
+    "h": 2346,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Moussa_Sissoko_26072025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-07-26 13:37:08",
+   "object": "Moussa Sissoko 26072025 (2)",
+   "desc": "Moussa Sissoko arriving at Brisbane Road prior to the Leyton Orient and Watford match on 26 July 2025",
+   "cats": [
+    "Leyton Orient v Watford, 26 July 2025",
+    "Moussa Sissoko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moussa Sissoko"
+    ]
+   ],
+   "photoKey": "moussasissoko260720252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moussa Sissoko\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1903 x 2346: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Moussa Sissoko 2008-10-04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moussa_Sissoko_2008-10-04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Moussa_Sissoko_2008-10-04.jpg/500px-Moussa_Sissoko_2008-10-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 750,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Moussa_Sissoko_2008-10-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Lucio fr – Luc-Éric Manneville",
+   "date": "2008-10-04",
+   "object": "Moussa Sissoko 2008-10-04",
+   "desc": "French soccer player",
+   "cats": [
+    "Moussa Sissoko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moussa Sissoko"
+    ]
+   ],
+   "photoKey": "moussasissoko20081004",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moussa Sissoko\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "750 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Moussa Sissoko 12072025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moussa_Sissoko_12072025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Moussa_Sissoko_12072025_%283%29.jpg/500px-Moussa_Sissoko_12072025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Moussa_Sissoko_12072025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-07-12 13:31:54",
+   "object": "Moussa Sissoko 12072025 (3)",
+   "desc": "Moussa Sissoko arriving at Grosvenor Vale prior to the AFC Wimbledon and Watford match on 12 July 2025",
+   "cats": [
+    "AFC Wimbledon v Watford, 12 July 2025",
+    "Moussa Sissoko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moussa Sissoko"
+    ]
+   ],
+   "photoKey": "moussasissoko120720253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moussa Sissoko\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Moussa Sissoko 26072025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moussa_Sissoko_26072025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Moussa_Sissoko_26072025_%281%29.jpg/500px-Moussa_Sissoko_26072025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Moussa_Sissoko_26072025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-07-26 13:37:07",
+   "object": "Moussa Sissoko 26072025 (1)",
+   "desc": "Moussa Sissoko arriving at Brisbane Road prior to the Leyton Orient and Watford match on 26 July 2025",
+   "cats": [
+    "Leyton Orient v Watford, 26 July 2025",
+    "Moussa Sissoko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moussa Sissoko"
+    ]
+   ],
+   "photoKey": "moussasissoko260720251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moussa Sissoko\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Moussa Sissoko.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Moussa_Sissoko.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Moussa_Sissoko.JPG/500px-Moussa_Sissoko.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Moussa_Sissoko.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "GuillaumeG",
+   "date": "2012-08-15 11:57:06",
+   "object": "Moussa Sissoko",
+   "desc": "Moussa Sissoko, à la sortie de l'entraînement du Toulouse Football Club, le 15 août 2012.",
+   "cats": [
+    "August 15, 2012 Toulouse Football Club training",
+    "Moussa Sissoko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moussa Sissoko"
+    ]
+   ],
+   "photoKey": "moussasissoko",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moussa Sissoko\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 11,
+ "at": "2026-12-04T15:58:23.330Z"
+}

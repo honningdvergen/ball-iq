@@ -1,0 +1,34 @@
+{
+ "id": "Q558804",
+ "name": "Keisuke Tsuboi",
+ "era": "stopped in 2015 or later",
+ "rank": 766,
+ "category": "Keisuke Tsuboi",
+ "categoriesOnRecord": [
+  "Keisuke Tsuboi"
+ ],
+ "p18": [
+  "Keisuke Tsuboi.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Keisuke Tsuboi"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T15:55:19.092Z"
+}

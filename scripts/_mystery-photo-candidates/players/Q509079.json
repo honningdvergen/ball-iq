@@ -1,0 +1,173 @@
+{
+ "id": "Q509079",
+ "name": "Yuki Otsu",
+ "era": "playing now",
+ "rank": 784,
+ "category": "Yuki Otsu",
+ "categoriesOnRecord": [
+  "Yuki Otsu"
+ ],
+ "p18": [
+  "Yuki Otsu 2012 Borussia Mönchengladbach (cropped).jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 2,
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yuki Otsu"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "doubts": [
+  [
+   "Yuki Otsu.jpg",
+   "description: another player's last name",
+   "ishikawa"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yuki Otsu 2012 Borussia Mönchengladbach (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuki_Otsu_2012_Borussia_M%C3%B6nchengladbach_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Yuki_Otsu_2012_Borussia_M%C3%B6nchengladbach_%28cropped%29.jpg/500px-Yuki_Otsu_2012_Borussia_M%C3%B6nchengladbach_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 609,
+    "original": false
+   },
+   "original": {
+    "w": 761,
+    "h": 927,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Yuki_Otsu_2012_Borussia_M%C3%B6nchengladbach_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Franconia",
+   "date": "2012-03-04",
+   "object": "Yuki Otsu 2012 Borussia Mönchengladbach (cropped)",
+   "desc": "Yūki Ōtsu, Japanese football player for German side Borussia Mönchengladbach, 2011/12 season",
+   "cats": [
+    "Yuki Otsu"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yuki Otsu"
+    ]
+   ],
+   "photoKey": "yukiotsu2012borussiamonchengladbach",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "761 x 927: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Yuki Otsu 2012 Borussia Mönchengladbach.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuki_Otsu_2012_Borussia_M%C3%B6nchengladbach.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Yuki_Otsu_2012_Borussia_M%C3%B6nchengladbach.jpg/500px-Yuki_Otsu_2012_Borussia_M%C3%B6nchengladbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 685,
+    "original": false
+   },
+   "original": {
+    "w": 820,
+    "h": 1124,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Yuki_Otsu_2012_Borussia_M%C3%B6nchengladbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Franconia",
+   "date": "2012-03-04",
+   "object": "Yuki Otsu 2012 Borussia Mönchengladbach",
+   "desc": "Yūki Ōtsu, Japanese football player for German side Borussia Mönchengladbach, 2011/12 season",
+   "cats": [
+    "Yuki Otsu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yuki Otsu"
+    ]
+   ],
+   "photoKey": "yukiotsu2012borussiamonchengladbach",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yuki Otsu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "820 x 1124: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Yuki Otsu 2012 Borussia Mönchengladbach-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuki_Otsu_2012_Borussia_M%C3%B6nchengladbach-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Yuki_Otsu_2012_Borussia_M%C3%B6nchengladbach-2.jpg/500px-Yuki_Otsu_2012_Borussia_M%C3%B6nchengladbach-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 701,
+    "original": false
+   },
+   "original": {
+    "w": 730,
+    "h": 1023,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Yuki_Otsu_2012_Borussia_M%C3%B6nchengladbach-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Franconia",
+   "date": "2012-03-04",
+   "object": "Yuki Otsu 2012 Borussia Mönchengladbach-2",
+   "desc": "Yūki Ōtsu, Japanese football player for German side Borussia Mönchengladbach, 2011/12 season",
+   "cats": [
+    "Yuki Otsu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yuki Otsu"
+    ]
+   ],
+   "photoKey": "yukiotsu2012borussiamonchengladbach2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yuki Otsu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "730 x 1023: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T15:56:21.169Z"
+}

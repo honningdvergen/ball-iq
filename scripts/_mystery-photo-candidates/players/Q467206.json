@@ -1,0 +1,79 @@
+{
+ "id": "Q467206",
+ "name": "Yōichi Doi",
+ "era": "everyone else",
+ "rank": 762,
+ "category": "Yoichi Doi",
+ "categoriesOnRecord": [
+  "Yoichi Doi"
+ ],
+ "p18": [
+  "Yoichi Doi.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yoichi Doi"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yoichi Doi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yoichi_Doi.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Yoichi_Doi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 454,
+    "h": 567,
+    "original": true
+   },
+   "original": {
+    "w": 454,
+    "h": 567,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Yoichi_Doi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2011-05-04 15:11",
+   "object": "Yoichi Doi",
+   "desc": "Yoichi Doi playing for Tokyo Verdy in the 2011 Tokyo derby.",
+   "cats": [
+    "Tokyo Verdy vs FC Tokyo, 4 May 2011",
+    "Yoichi Doi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yoichi Doi"
+    ]
+   ],
+   "photoKey": "yoichidoi",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "454 x 567: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T15:55:03.061Z"
+}

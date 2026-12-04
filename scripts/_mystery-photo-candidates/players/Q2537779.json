@@ -1,0 +1,34 @@
+{
+ "id": "Q2537779",
+ "name": "Naoto Otake",
+ "era": "everyone else",
+ "rank": 792,
+ "category": "Naoto Ōtake",
+ "categoriesOnRecord": [
+  "Naoto Ōtake"
+ ],
+ "p18": [
+  "Naoto Ohtake 2025-02 (cropped).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Naoto Ōtake"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T15:56:41.136Z"
+}

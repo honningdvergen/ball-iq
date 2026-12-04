@@ -1,0 +1,80 @@
+{
+ "id": "Q296822",
+ "name": "Vinnie Jones",
+ "era": "everyone else",
+ "rank": 953,
+ "category": "Vinnie Jones",
+ "categoriesOnRecord": [
+  "Vinnie Jones"
+ ],
+ "p18": [
+  "Vinnie Jones circa 2013.jpg",
+  "Vinnie Jones ComicCon (cropped2).jpg"
+ ],
+ "removed": {
+  "art, by its name": 3,
+  "art, by its text or categories": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Vinnie Jones"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Vinnie Jones circa 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vinnie_Jones_circa_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Vinnie_Jones_circa_2013.jpg/500px-Vinnie_Jones_circa_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 678,
+    "original": false
+   },
+   "original": {
+    "w": 586,
+    "h": 795,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Vinnie_Jones_circa_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "5 CREATIVE",
+   "date": "2013-05-14",
+   "object": "Vinnie Jones circa 2013",
+   "desc": "Vinnie Jones screenshot from Vinny Jones x Star Bingo. uploaded to Youtube by 5 CREATIVE under CC-BY-3.0 Unported license on May 14, 2013.",
+   "cats": [
+    "Vinnie Jones"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Vinnie Jones"
+    ]
+   ],
+   "photoKey": "vinniejonescirca2013",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "586 x 795: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:06:11.901Z"
+}

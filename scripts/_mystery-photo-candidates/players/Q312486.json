@@ -1,0 +1,150 @@
+{
+ "id": "Q312486",
+ "name": "Didi",
+ "era": "everyone else",
+ "rank": 960,
+ "category": "Waldir Pereira",
+ "categoriesOnRecord": [
+  "Waldir Pereira"
+ ],
+ "p18": [
+  "Waldir Pereira 1958.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "file name: a joining word": 5,
+  "art, by its text or categories": 1,
+  "licence or author": 3,
+  "description: another player's last name": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Waldir Pereira"
+   ],
+   "files": 16,
+   "skipped": [
+    [
+     "Didi Trone",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Didi (Valdir Pereira).JPG",
+   "another player's last name",
+   "pereira"
+  ],
+  [
+   "Didi (Waldir Pereira).jpg",
+   "another player's last name",
+   "pereira"
+  ],
+  [
+   "Didí, Laraignee, Onega y Más - El Gráfico 2655.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Djalma Santos, Cortés y Didi, Estadio, 1954-03-06 (564).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Garrincha, Válter Marciano, Evaristo, Didi y Escurinho, Estadio, 1955-09-24 (645).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Pele y Didí (Selecionado de Brasil) - El Gráfico 2065.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Pelé e Didi jogando damas na concentração da seleção brasileira, Serra Negra, São Paulo, abril de 1962.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Valdir Pereira Peru Coach in 1970.png",
+   "another player's last name",
+   "pereira"
+  ],
+  [
+   "Waldir Pereira 1958.jpg",
+   "another player's last name",
+   "pereira"
+  ]
+ ],
+ "doubts": [
+  [
+   "1958 VM-final Sverige-Brasilien.jpg",
+   "description: another player's last name",
+   "pele"
+  ],
+  [
+   "Brasil - 1958.jpg",
+   "its text names another player",
+   "\"vicente feola\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Didí (DT de River) - El Gráfico 2686.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Did%C3%AD_(DT_de_River)_-_El_Gr%C3%A1fico_2686.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Did%C3%AD_%28DT_de_River%29_-_El_Gr%C3%A1fico_2686.jpg/500px-Did%C3%AD_%28DT_de_River%29_-_El_Gr%C3%A1fico_2686.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 690,
+    "original": false
+   },
+   "original": {
+    "w": 1450,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Did%C3%AD_%28DT_de_River%29_-_El_Gr%C3%A1fico_2686.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "El Gráfico",
+   "date": null,
+   "object": "Didí (DT de River) - El Gráfico 2686",
+   "desc": "El Grafico del 30 de Marzo de 1971. Edicion 2686",
+   "cats": [
+    "1971 covers of El Gráfico",
+    "1971 in association football",
+    "Players of River Plate",
+    "Waldir Pereira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Waldir Pereira"
+    ]
+   ],
+   "photoKey": "dididtderiverelgrafico2686",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Waldir Pereira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "1450 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:07:17.944Z"
+}

@@ -1,0 +1,229 @@
+{
+ "id": "Q276434",
+ "name": "Javier Pastore",
+ "era": "stopped in 2015 or later",
+ "rank": 754,
+ "category": "Javier Pastore",
+ "categoriesOnRecord": [
+  "Javier Pastore"
+ ],
+ "p18": [
+  "PSG-Shakhter15 (12).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 10,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Javier Pastore"
+   ],
+   "files": 29,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 29,
+ "someoneElse": [
+  [
+   "But de Marquinhos contre Lille.jpg",
+   "another player's last name",
+   "marquinhos"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25037438514).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25549234012).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25575300751).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Javier Pastore (L), Carlos Martins (R), Portugal vs. Argentina, 9th February 2011.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Javier Pastore, Portugal vs. Argentina, 9th February 2011.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Javier Pastore, Thiago Silva, Zlatan Ibrahimovic et Blaise Matuidi.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Javier Pastore, Thiago Silva, Zlatan Ibrahimovic, Blaise Matuidi with Emirates flight attendants.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Marcos Ceará (captain) and Javier Pastore.png",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Pastore, Obi Mikel, Gameiro, Chantome.jpg",
+   "another player's last name",
+   "gameiro"
+  ],
+  [
+   "Verratti & Pastore.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "World Football Challenge - Chelsea FC vs Paris Saint-Germain FC.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Javier Pastore.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Javier_Pastore.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Javier_Pastore.jpg/500px-Javier_Pastore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 348,
+    "original": false
+   },
+   "original": {
+    "w": 2358,
+    "h": 1643,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Javier_Pastore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Clément Bardot",
+   "date": "2015-01-25 23:01:30",
+   "object": "Javier Pastore",
+   "desc": "Javier Pastore au stade Geoffroy Guichard durant le match Saint Etienne - Paris SG le 25 janvier 2015.",
+   "cats": [
+    "Javier Pastore"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Javier Pastore"
+    ]
+   ],
+   "photoKey": "javierpastore",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Javier Pastore\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2358 x 1643: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Javier Pastore.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Javier_Pastore.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Javier_Pastore.png/500px-Javier_Pastore.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 650,
+    "h": 488,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Javier_Pastore.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Antoine Kornprobst",
+   "date": "2012-11-18 18:49:03",
+   "object": "Javier Pastore",
+   "desc": "Javier Pastore au Camp des Loges en novembre 2012",
+   "cats": [
+    "Javier Pastore"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Javier Pastore"
+    ]
+   ],
+   "photoKey": "javierpastore",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Javier Pastore\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "650 x 488: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Javierpastore.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Javierpastore.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Javierpastore.JPG/500px-Javierpastore.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 423,
+    "original": false
+   },
+   "original": {
+    "w": 638,
+    "h": 540,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Javierpastore.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Rosanero95. Original uploader was Rosanero95 at it.wikipedia",
+   "date": "28 June 2010 (28 June 2010 (original upl",
+   "object": "Javierpastore",
+   "desc": "Foto Javier Pastore.",
+   "cats": [
+    "Javier Pastore"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Javier Pastore"
+    ]
+   ],
+   "photoKey": "javierpastore",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Javier Pastore\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "638 x 540: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T15:54:37.166Z"
+}

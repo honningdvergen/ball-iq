@@ -1,0 +1,283 @@
+{
+ "id": "Q202404",
+ "name": "Giorgos Samaras",
+ "era": "stopped in 2015 or later",
+ "rank": 830,
+ "category": "Georgios Samaras",
+ "categoriesOnRecord": [
+  "Georgios Samaras"
+ ],
+ "p18": [
+  "Georgios Samaras (cropped2).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 4,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Georgios Samaras"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Gdansk PGE Arena GER-GRE Euro 2012 10 Samaras.jpg",
+   "another player's last name",
+   "arena"
+  ],
+  [
+   "Innes and Samaras.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Samaras and Blaszczykowski (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Samaras and Blaszczykowski.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Georgios Samaras.jpg",
+   "description: another player's last name",
+   "hadary"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "PA110119Samaras.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PA110119Samaras.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/PA110119Samaras.jpg/500px-PA110119Samaras.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 831,
+    "original": false
+   },
+   "original": {
+    "w": 864,
+    "h": 1436,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/PA110119Samaras.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Sportingn",
+   "date": "2008-10-11",
+   "object": "PA110119Samaras",
+   "desc": "Georgios Samaras Greece vs Moldova",
+   "cats": [
+    "Georgios Samaras"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Georgios Samaras"
+    ]
+   ],
+   "photoKey": "pa110119samaras",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Georgios Samaras\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "864 x 1436: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "PA110116SamarasBest.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PA110116SamarasBest.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/PA110116SamarasBest.jpg/500px-PA110116SamarasBest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 875,
+    "original": false
+   },
+   "original": {
+    "w": 752,
+    "h": 1316,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/PA110116SamarasBest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Sportingn",
+   "date": "2008-10-11",
+   "object": "PA110116SamarasBest",
+   "desc": "Georgios Samaras Greece vs Moldova",
+   "cats": [
+    "Georgios Samaras"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Georgios Samaras"
+    ]
+   ],
+   "photoKey": "pa110116samarasbest",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Georgios Samaras\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "752 x 1316: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Georgios Samaras Greece 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Georgios_Samaras_Greece_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Georgios_Samaras_Greece_2010.jpg/500px-Georgios_Samaras_Greece_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 503,
+    "original": false
+   },
+   "original": {
+    "w": 693,
+    "h": 697,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Georgios_Samaras_Greece_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 00:01, 18 November 2010 (UTC)",
+   "date": "2010-11-17",
+   "object": "Georgios Samaras Greece 2010",
+   "desc": "Greece national football team against the Austrian national football team (2:1)",
+   "cats": [
+    "Georgios Samaras"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Georgios Samaras"
+    ]
+   ],
+   "photoKey": "georgiossamarasgreece2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Georgios Samaras\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "693 x 697: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Georgio Samaras Celtic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Georgio_Samaras_Celtic.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Georgio_Samaras_Celtic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 447,
+    "h": 624,
+    "original": true
+   },
+   "original": {
+    "w": 447,
+    "h": 624,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Georgio_Samaras_Celtic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alfonso Jimenez",
+   "date": "2009-08-08 15:19:16",
+   "object": "Georgio Samaras Celtic",
+   "desc": "en:Georgios Samaras of en:Celtic FC",
+   "cats": [
+    "Georgios Samaras"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Georgios Samaras"
+    ]
+   ],
+   "photoKey": "georgiosamarasceltic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Georgios Samaras\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "447 x 624: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Dinamo-Celtic (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-Celtic_(8).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Dinamo-Celtic_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 460,
+    "h": 533,
+    "original": true
+   },
+   "original": {
+    "w": 460,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Dinamo-Celtic_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Новикова Юлия",
+   "date": "2015-02-04 21:03:00",
+   "object": "Dinamo-Celtic (8)",
+   "desc": "Georgios Samaras",
+   "cats": [
+    "Georgios Samaras"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Georgios Samaras"
+    ]
+   ],
+   "photoKey": "dinamoceltic8",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Georgios Samaras\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "460 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T15:59:25.166Z"
+}

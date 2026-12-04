@@ -1,0 +1,35 @@
+{
+ "id": "Q981355",
+ "name": "Patrick Mboma",
+ "era": "everyone else",
+ "rank": 871,
+ "category": "Patrick M'Boma",
+ "categoriesOnRecord": [
+  "Patrick M'Boma"
+ ],
+ "p18": [
+  "Ancien du PSG Patrick Mboma.jpg"
+ ],
+ "removed": {
+  "a scene, by its text": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Patrick M'Boma"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:03:17.815Z"
+}

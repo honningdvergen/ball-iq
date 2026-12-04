@@ -1,0 +1,267 @@
+{
+ "id": "Q210916",
+ "name": "Álvaro Negredo",
+ "era": "stopped in 2015 or later",
+ "rank": 826,
+ "category": "Álvaro Negredo",
+ "categoriesOnRecord": [
+  "Álvaro Negredo"
+ ],
+ "p18": [
+  "Álvaro Negredo VCF.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 8,
+  "a scene, by its name": 1,
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Álvaro Negredo"
+   ],
+   "files": 27,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Alvaro Negredo, David Villa and José Reina.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Andres Iniesta, Nacho, Koke, Alvaro Negredo, david Villa and José Reina.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Jordi Alba, Andrès Iniesta, Nacho, Koke, Alvaro Negredo, David Villa and José Reina.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Koke, Alvaro Negredo and David Villa.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Mario Suarez, Iker Casillas, Jesus Navas, Jordi Alba, Andres Iniesta, Nacho, Koke and Alvaro Negredo.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Mario Suarez, Iker Casillas, Jesus Navas, Jordi Alba, Andrès Iniesta, Nacho, Koke and Alvaro Negredo.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Mauricio Isla and Pedro Rodriguez in mid air.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Nacho, Koke and Alvaro Negredo.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Zabaleta Negredo league cup.JPG",
+   "another player's last name",
+   "zabaleta"
+  ],
+  [
+   "Álvaro Negredo Sánchez (2017).jpg",
+   "another player's last name",
+   "sanchez"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Álvaro Negredo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%81lvaro_Negredo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/%C3%81lvaro_Negredo.jpg/500px-%C3%81lvaro_Negredo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 538,
+    "original": false
+   },
+   "original": {
+    "w": 1786,
+    "h": 1920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%C3%81lvaro_Negredo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Antonio M. Mora García from España",
+   "date": "2009-09-29 21:13",
+   "object": "Álvaro Negredo",
+   "desc": "Glasgow Rangers vs Sevilla FC (Champions 29/09/2009) - Negredo",
+   "cats": [
+    "Álvaro Negredo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Álvaro Negredo"
+    ]
+   ],
+   "photoKey": "alvaronegredo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Álvaro Negredo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1786 x 1920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Negredo 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Negredo_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Negredo_2013.jpg/500px-Negredo_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 875,
+    "original": false
+   },
+   "original": {
+    "w": 774,
+    "h": 1355,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Negredo_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2013-09-10 18:56:26",
+   "object": "Negredo 2013",
+   "desc": "Álvaro Negredo Spain - Chile - 10-09-2013",
+   "cats": [
+    "Association football players in 2013",
+    "Álvaro Negredo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Álvaro Negredo"
+    ]
+   ],
+   "photoKey": "negredo2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Álvaro Negredo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "774 x 1355: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Alvaro Negredo MCFC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alvaro_Negredo_MCFC.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Alvaro_Negredo_MCFC.jpg/500px-Alvaro_Negredo_MCFC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 709,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 993,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Alvaro_Negredo_MCFC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Leon Queeley",
+   "date": "2013-08-19 21:41",
+   "object": "Alvaro Negredo MCFC",
+   "desc": "Álvaro Negredo making his debut for Manchester City FC in first game of the 2013/14 season against Newcastle United on 19 August 2013.",
+   "cats": [
+    "Manchester City v Newcastle United, 19 August 2013",
+    "Number 9 on association football kits",
+    "Álvaro Negredo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Álvaro Negredo"
+    ]
+   ],
+   "photoKey": "alvaronegredomcfc",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Álvaro Negredo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "700 x 993: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Spain - Chile - 10-09-2013 - Geneva - Alvaro Negredo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spain_-_Chile_-_10-09-2013_-_Geneva_-_Alvaro_Negredo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Spain_-_Chile_-_10-09-2013_-_Geneva_-_Alvaro_Negredo.jpg/500px-Spain_-_Chile_-_10-09-2013_-_Geneva_-_Alvaro_Negredo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 2936,
+    "h": 1944,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Spain_-_Chile_-_10-09-2013_-_Geneva_-_Alvaro_Negredo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2013-09-10 20:28:40",
+   "object": "Spain - Chile - 10-09-2013 - Geneva - Alvaro Negredo",
+   "desc": "Spain - Chile - 10-09-2013 - Geneva - Alvaro Negredo",
+   "cats": [
+    "Spain - Chile, 10 Sep 2013 - Geneva",
+    "Álvaro Negredo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Álvaro Negredo"
+    ]
+   ],
+   "photoKey": "spainchile10092013genevaalvaronegredo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Álvaro Negredo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2936 x 1944: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T15:59:09.221Z"
+}

@@ -1,0 +1,86 @@
+{
+ "id": "Q204555",
+ "name": "Zinho",
+ "era": "everyone else",
+ "rank": 822,
+ "category": "Zinho",
+ "categoriesOnRecord": [
+  "Zinho"
+ ],
+ "p18": [
+  "Zinho-(footballer).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "a relative": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Zinho"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "doubts": [
+  [
+   "Zinho-(footballer).jpg",
+   "a relative",
+   "\"filho\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zinho.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Zinho.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Zinho.JPG/500px-Zinho.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Zinho.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Junius",
+   "date": "2010-10-16",
+   "object": "Zinho",
+   "desc": "Zinho, ex-jogador da Seleção Brasileira, do Flamengo e do Palmeiras.",
+   "cats": [
+    "Zinho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zinho"
+    ]
+   ],
+   "photoKey": "zinho",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zinho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1200 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T15:58:57.135Z"
+}

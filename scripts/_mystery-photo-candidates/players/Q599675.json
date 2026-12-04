@@ -1,0 +1,180 @@
+{
+ "id": "Q599675",
+ "name": "Nwankwo Kanu",
+ "era": "everyone else",
+ "rank": 864,
+ "category": "Nwankwo Kanu",
+ "categoriesOnRecord": [
+  "Nwankwo Kanu"
+ ],
+ "p18": [
+  "1 nwankwo kanu 2017 (edited).jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nwankwo Kanu"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Portsmouth kickoff vs AC Milan.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Kanu.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "1 nwankwo kanu 2017 (edited).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_nwankwo_kanu_2017_(edited).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/1_nwankwo_kanu_2017_%28edited%29.jpg/500px-1_nwankwo_kanu_2017_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 606,
+    "original": false
+   },
+   "original": {
+    "w": 2145,
+    "h": 2600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/1_nwankwo_kanu_2017_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Original: Chensiyuan / Derivative work: Danyele",
+   "date": "2017-11-11 21:16:04",
+   "object": "1 nwankwo kanu 2017 (edited)",
+   "desc": "Singapore, National Stadium, November 11, 2017. Retired Nigerian footballer Nwankwo Kanu in a friendly match with Arsenal Masters.",
+   "cats": [
+    "Nwankwo Kanu"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nwankwo Kanu"
+    ]
+   ],
+   "photoKey": "1nwankwokanu2017",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2145 x 2600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "1 nwankwo kanu 2017 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_nwankwo_kanu_2017_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/1_nwankwo_kanu_2017_%28cropped%29.jpg/500px-1_nwankwo_kanu_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 759,
+    "original": false
+   },
+   "original": {
+    "w": 2900,
+    "h": 4400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/1_nwankwo_kanu_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Original: Chensiyuan / Derivative work: Danyele",
+   "date": "2017-11-11 21:16:04",
+   "object": "1 nwankwo kanu 2017 (cropped)",
+   "desc": "Singapore, National Stadium, November 11, 2017. Retired Nigerian footballer Nwankwo Kanu in a friendly match with Arsenal Masters.",
+   "cats": [
+    "Nwankwo Kanu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nwankwo Kanu"
+    ]
+   ],
+   "photoKey": "1nwankwokanu2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nwankwo Kanu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2900 x 4400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "1 nwankwo kanu 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_nwankwo_kanu_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/1_nwankwo_kanu_2017.jpg/500px-1_nwankwo_kanu_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 8256,
+    "h": 5504,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/1_nwankwo_kanu_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2017-11-11 21:16:04",
+   "object": "1 nwankwo kanu 2017",
+   "desc": "Singapore, National Stadium, November 11, 2017. Retired Nigerian footballer Nwankwo Kanu (center) in a friendly match with Arsenal Masters.",
+   "cats": [
+    "Nwankwo Kanu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nwankwo Kanu"
+    ]
+   ],
+   "photoKey": "1nwankwokanu2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nwankwo Kanu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "8256 x 5504: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:03:09.815Z"
+}

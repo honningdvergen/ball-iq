@@ -1,0 +1,298 @@
+{
+ "id": "Q214734",
+ "name": "Sol Campbell",
+ "era": "everyone else",
+ "rank": 948,
+ "category": "Sol Campbell",
+ "categoriesOnRecord": [
+  "Sol Campbell"
+ ],
+ "p18": [
+  "Sol Campbell2014.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's whole name": 3,
+  "description: another player's last name": 11,
+  "its text names another player": 6,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sol Campbell"
+   ],
+   "files": 29,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 29,
+ "someoneElse": [
+  [
+   "Newcastle United FC vs Chelsea FC, 28 November 2010 (1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United FC vs Chelsea FC, 28 November 2010 (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle vs Chelsea 28 Nov 2010 - 1.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle vs Chesea 28 Nov 2010 - 2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ryan Shawcross Stoke City FC V Arsenal 38.jpg",
+   "another player's whole name",
+   "ryan shawcross"
+  ],
+  [
+   "Sol Campbell Carlos Tevez Arsenal vs. Man City @ Emirates.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Sol Campbell Ricardo Fuller (cropped).jpg",
+   "another player's whole name",
+   "ricardo fuller"
+  ],
+  [
+   "Sol Campbell Ricardo Fuller.jpg",
+   "another player's whole name",
+   "ricardo fuller"
+  ]
+ ],
+ "doubts": [
+  [
+   "Sol Campbell (53332507700).jpg",
+   "description: another player's last name",
+   "press"
+  ],
+  [
+   "Sol Campbell (54921202604) (cropped).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Sol Campbell (54921202604).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - Behind the scenes EN6 3297 (51648285612).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - Behind the scenes ENX 8385 (51649752974).jpg",
+   "description: another player's last name",
+   "meijer"
+  ],
+  [
+   "2021 - Behind the scenes ENX 8435 (51649105351).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - SportsTrade EN6 3402 (51649923500).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - SportsTrade EN6 3414 (51649067916).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - SportsTrade EN6 3419 (51649730289).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - SportsTrade EN6 3425 (51648236572).jpg",
+   "its text names another player",
+   "\"louis saha\""
+  ],
+  [
+   "2021 - SportsTrade EN6 3432 (51649295203).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - SportsTrade EN6 3436 (51649924055).jpg",
+   "its text names another player",
+   "\"louis saha\""
+  ],
+  [
+   "2021 - SportsTrade ENX 8450 (51649075096).jpg",
+   "its text names another player",
+   "\"louis saha\""
+  ],
+  [
+   "2021 - SportsTrade ENX 8452 (51648243022).jpg",
+   "its text names another player",
+   "\"louis saha\""
+  ],
+  [
+   "2021 - SportsTrade ENX 8454 (51649075021).jpg",
+   "its text names another player",
+   "\"louis saha\""
+  ],
+  [
+   "2021 - SportsTrade ENX 8459 (51649736849).jpg",
+   "its text names another player",
+   "\"louis saha\""
+  ],
+  [
+   "Sol Campbell2014.jpg",
+   "description: another player's last name",
+   "young"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sol-Campbell.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sol-Campbell.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sol-Campbell.jpg/500px-Sol-Campbell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 697,
+    "original": false
+   },
+   "original": {
+    "w": 1188,
+    "h": 1655,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Sol-Campbell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Original by Thom32 at English Wikipedia , modifications only by Yottanesia",
+   "date": "Original 2007-05-27 , Modified 2008-10-0",
+   "object": "Sol-Campbell",
+   "desc": "Sol Campbell, English footballer",
+   "cats": [
+    "Sol Campbell"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sol Campbell"
+    ]
+   ],
+   "photoKey": "solcampbell",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sol Campbell\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1188 x 1655: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Sol Campbell - newcastle.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sol_Campbell_-_newcastle.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Sol_Campbell_-_newcastle.jpg/500px-Sol_Campbell_-_newcastle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 694,
+    "original": false
+   },
+   "original": {
+    "w": 785,
+    "h": 1090,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Sol_Campbell_-_newcastle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Axel Steenberg from Ripon, United Kingdom",
+   "date": "2010-11-28 14:58",
+   "object": "Sol Campbell - newcastle",
+   "desc": "Sol Campbell - newcastle, cropped. et al prepare for incoming football",
+   "cats": [
+    "Newcastle United FC vs Chelsea FC, 28 November, 2010",
+    "Sol Campbell"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sol Campbell"
+    ]
+   ],
+   "photoKey": "solcampbellnewcastle",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sol Campbell\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "785 x 1090: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Sol Campbell.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sol_Campbell.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sol_Campbell.jpg/500px-Sol_Campbell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 800,
+    "original": false
+   },
+   "original": {
+    "w": 503,
+    "h": 805,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Sol_Campbell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "chelmsfordblue",
+   "date": "2008-01-05",
+   "object": "Sol Campbell",
+   "desc": "English footballer Sol Campbell",
+   "cats": [
+    "Sol Campbell"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sol Campbell"
+    ]
+   ],
+   "photoKey": "solcampbell",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sol Campbell\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "503 x 805: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:05:53.958Z"
+}

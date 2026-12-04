@@ -1,0 +1,75 @@
+{
+ "id": "Q1365274",
+ "name": "Tetsuji Hashiratani",
+ "era": "everyone else",
+ "rank": 901,
+ "category": "Tetsuji Hashiratani",
+ "categoriesOnRecord": [
+  "Tetsuji Hashiratani"
+ ],
+ "p18": [],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tetsuji Hashiratani"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tetsuji Hashiratani Autograph.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tetsuji_Hashiratani_Autograph.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tetsuji_Hashiratani_Autograph.jpg/500px-Tetsuji_Hashiratani_Autograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 727,
+    "original": false
+   },
+   "original": {
+    "w": 620,
+    "h": 902,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Tetsuji_Hashiratani_Autograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Tetsuji Hashiratani",
+   "date": "2023-07-21",
+   "object": "Tetsuji Hashiratani Autograph",
+   "desc": "Tetsuji Hashiratani Autograph",
+   "cats": [
+    "Signatures of people from Japan",
+    "Tetsuji Hashiratani"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tetsuji Hashiratani"
+    ]
+   ],
+   "photoKey": "tetsujihashirataniautograph",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tetsuji Hashiratani\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "620 x 902: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:04:01.851Z"
+}

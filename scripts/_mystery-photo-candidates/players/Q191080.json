@@ -1,0 +1,60 @@
+{
+ "id": "Q191080",
+ "name": "Seydou Keita",
+ "era": "stopped in 2015 or later",
+ "rank": 940,
+ "category": "Seydou Keita",
+ "categoriesOnRecord": [
+  "Seydou Keita"
+ ],
+ "p18": [
+  "Keita August 2008 Joan Gamper Trophy.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "a scene, by its name": 1,
+  "file name: another player's last name": 3,
+  "his whole name is not in its name or description": 6,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Seydou Keita"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Emre Can and Seydou Keita.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Messi v AS Roma 2015 (cropped).jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "Messi v AS Roma 2015.jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "RC Lens - Clermont Foot 63 (04-05-2019) 61.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:05:21.939Z"
+}

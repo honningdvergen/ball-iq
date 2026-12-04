@@ -1,0 +1,225 @@
+{
+ "id": "Q110111",
+ "name": "Gunnar Nordahl",
+ "era": "everyone else",
+ "rank": 843,
+ "category": "Gunnar Nordahl",
+ "categoriesOnRecord": [
+  "Gunnar Nordahl"
+ ],
+ "p18": [
+  "Gunnar Nordahl - AC Milan.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 2,
+  "not a picture": 1,
+  "art, by its text or categories": 2,
+  "licence or author": 6,
+  "under 400 px, or very wide": 3,
+  "also in another person's category": 1,
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 2,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gunnar Nordahl"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "1950s AC Milan's Swedish trio of Gre-No-Li (Gren, Nordahl and Liedholm).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "AC Milan v Juventus (friendly match) - San Siro, 1950 - Carlo Parola and Gunnar Nordahl.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "1951–52 AC Milan - Gunnar Nordahl, Nils Liedholm and Gunnar Gren.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "1956–57 Serie A - AS Roma v Fiorentina - Gunnar Nordahl.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "AC Milan - Gre-No-Li (cropped Liedholm).jpg",
+   "another player's last name",
+   "liedholm"
+  ]
+ ],
+ "doubts": [
+  [
+   "1950–51 Serie A - Inter Milan v AC Milan - Nordahl scores.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Association football matches at Stadio Giuseppe Meazza\")"
+  ],
+  [
+   "FIFA elftal, Bestanddeelnr 906-0013.jpg",
+   "its text names another player",
+   "\"josef posipal\""
+  ],
+  [
+   "Karlstad BK 1960.jpg",
+   "description: another player's last name",
+   "nilsson"
+  ],
+  [
+   "Swedish players at radio.jpg",
+   "its text names another player",
+   "\"gunnar gren\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gunnar Nordahl (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gunnar_Nordahl_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Gunnar_Nordahl_%281%29.jpg/500px-Gunnar_Nordahl_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 323,
+    "original": false
+   },
+   "original": {
+    "w": 3543,
+    "h": 2291,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Gunnar_Nordahl_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SAS Scandinavian Airlines",
+   "date": "1957-08-03",
+   "object": "Gunnar Nordahl (1)",
+   "desc": "Gunnar Nordahl, football player, Sweden and Sven Davidsson, tennis player at Kastrup Airport CPH, Copenhagen 1957-08-03",
+   "cats": [
+    "Gunnar Nordahl",
+    "Sven Davidson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gunnar Nordahl"
+    ]
+   ],
+   "photoKey": "gunnarnordahl1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gunnar Nordahl\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1957, after he was 15",
+    "3543 x 2291: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "GunnarNordahlDfors.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:GunnarNordahlDfors.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/GunnarNordahlDfors.JPG/500px-GunnarNordahlDfors.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 818,
+    "original": false
+   },
+   "original": {
+    "w": 771,
+    "h": 1261,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/GunnarNordahlDfors.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Janee",
+   "date": "2015-04-12",
+   "object": "GunnarNordahlDfors",
+   "desc": "Fotbollsspelare av Göran Persson 2000 utförd i Rostfritt stål och konstgräs placerad på fasaden till Stora Valla. Den avbildade spelaren är Gunnar Nordahl 1921-1995, Spelare i DIF 1940-1944 77 seriematcher 33 landskamper",
+   "cats": [
+    "Fotbollsspelare by Göran Persson",
+    "Gunnar Nordahl",
+    "Players of Degerfors IF"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gunnar Nordahl"
+    ]
+   ],
+   "photoKey": "gunnarnordahldfors",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gunnar Nordahl\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "771 x 1261: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Gunnar Nordahl, legendarisk fotbollsspelare.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gunnar_Nordahl,_legendarisk_fotbollsspelare.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Gunnar_Nordahl%2C_legendarisk_fotbollsspelare.jpg/500px-Gunnar_Nordahl%2C_legendarisk_fotbollsspelare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3096,
+    "h": 4128,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Gunnar_Nordahl%2C_legendarisk_fotbollsspelare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Theodor Quensel",
+   "date": "2017-09-08 18:42:55",
+   "object": "Gunnar Nordahl, legendarisk fotbollsspelare",
+   "desc": "Gunnar Nordahl står staty i Hörnefors, Västerbotten, sin födelsestad",
+   "cats": [
+    "Gunnar Nordahl"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gunnar Nordahl"
+    ]
+   ],
+   "photoKey": "gunnarnordahllegendariskfotbollsspelare",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gunnar Nordahl\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3096 x 4128: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:01:58.513Z"
+}

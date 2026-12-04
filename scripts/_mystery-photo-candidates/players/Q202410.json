@@ -1,0 +1,224 @@
+{
+ "id": "Q202410",
+ "name": "Yakubu",
+ "era": "stopped in 2015 or later",
+ "rank": 831,
+ "category": "Yakubu Aiyegbeni",
+ "categoriesOnRecord": [
+  "Yakubu Aiyegbeni"
+ ],
+ "p18": [
+  "Yakubu in 2013 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yakubu Aiyegbeni"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Middlesbrough West Ham FA Cup semi-final 2006.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Ricardo Leicester.jpg",
+   "another player's last name",
+   "ricardo"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yakubu in 2013 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yakubu_in_2013_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Yakubu_in_2013_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 447,
+    "h": 566,
+    "original": true
+   },
+   "original": {
+    "w": 447,
+    "h": 566,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Yakubu_in_2013_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "No machine-readable author provided. Alexchen4836 assumed (based on copyright claims).",
+   "date": "21 October 2010 (according to Exif data)",
+   "object": "Yakubu in 2013 (cropped)",
+   "desc": "Nigerian footballer Yakubu played for Guangzhou R F in 2013.",
+   "cats": [
+    "Yakubu Aiyegbeni"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yakubu Aiyegbeni"
+    ]
+   ],
+   "photoKey": "yakubuin2013",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "447 x 566: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Yakubu in 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yakubu_in_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Yakubu_in_2013.jpg/500px-Yakubu_in_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Yakubu_in_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "No machine-readable author provided. Alexchen4836 assumed (based on copyright claims).",
+   "date": "21 October 2010 (according to Exif data)",
+   "object": "Yakubu in 2013",
+   "desc": "Nigerian footballer Yakubu played for Guangzhou R F in 2013.",
+   "cats": [
+    "Men with both hands on hips",
+    "Number 25 on association football kits",
+    "Sportspeople with both hands on hips",
+    "Yakubu Aiyegbeni"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yakubu Aiyegbeni"
+    ]
+   ],
+   "photoKey": "yakubuin2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yakubu Aiyegbeni\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "768 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Yakubu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yakubu.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Yakubu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 420,
+    "h": 830,
+    "original": true
+   },
+   "original": {
+    "w": 420,
+    "h": 830,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Yakubu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2011-02-22 21:07",
+   "object": "Yakubu",
+   "desc": "22/02/11 Cardiff V Leicester, Championship, Cardiff City Stadium, Cardiff, Wales",
+   "cats": [
+    "Cardiff City v Leicester City, 22 February 2011",
+    "Yakubu Aiyegbeni"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yakubu Aiyegbeni"
+    ]
+   ],
+   "photoKey": "yakubu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yakubu Aiyegbeni\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "420 x 830: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "YakubuNigeria 1182582.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:YakubuNigeria_1182582.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/YakubuNigeria_1182582.jpg/500px-YakubuNigeria_1182582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/YakubuNigeria_1182582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Bobono",
+   "date": "2029",
+   "object": "YakubuNigeria 1182582",
+   "desc": "Yakubu captains Nigeria against S.Africa",
+   "cats": [
+    "Yakubu Aiyegbeni"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yakubu Aiyegbeni"
+    ]
+   ],
+   "photoKey": "yakubunigeria1182582",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yakubu Aiyegbeni\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2029, after he was 15",
+    "800 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T15:59:29.158Z"
+}

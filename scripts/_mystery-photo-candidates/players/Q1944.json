@@ -1,0 +1,173 @@
+{
+ "id": "Q1944",
+ "name": "Jérémy Toulalan",
+ "era": "stopped in 2015 or later",
+ "rank": 929,
+ "category": "Jérémy Toulalan",
+ "categoriesOnRecord": [
+  "Jérémy Toulalan"
+ ],
+ "p18": [
+  "Toulalan3.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jérémy Toulalan"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Toulalan Ronaldo Cissokho Madrid-Lyon 20100310 231217.jpg",
+   "another player's last name",
+   "ronaldo"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Toulalan3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toulalan3.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Toulalan3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 414,
+    "h": 459,
+    "original": true
+   },
+   "original": {
+    "w": 414,
+    "h": 459,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Toulalan3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jarl93",
+   "date": "2012-07-25",
+   "object": "Toulalan3",
+   "desc": "Jeremy Toulalan con el Málaga.",
+   "cats": [
+    "Jérémy Toulalan"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jérémy Toulalan"
+    ]
+   ],
+   "photoKey": "toulalan3",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "414 x 459: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jérémy TOulalan 00567.png",
+   "page": "https://commons.wikimedia.org/wiki/File:J%C3%A9r%C3%A9my_TOulalan_00567.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/J%C3%A9r%C3%A9my_TOulalan_00567.png/500px-J%C3%A9r%C3%A9my_TOulalan_00567.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 813,
+    "original": false
+   },
+   "original": {
+    "w": 741,
+    "h": 1205,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/J%C3%A9r%C3%A9my_TOulalan_00567.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "G.Garitan",
+   "date": "2013-10-31 10:30:53",
+   "object": "Jérémy TOulalan 00567",
+   "desc": "Joueur de foot en pleine action.",
+   "cats": [
+    "Jérémy Toulalan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jérémy Toulalan"
+    ]
+   ],
+   "photoKey": "jeremytoulalan00567",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jérémy Toulalan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "741 x 1205: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Jérémy Toulalan 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:J%C3%A9r%C3%A9my_Toulalan_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/J%C3%A9r%C3%A9my_Toulalan_2010.jpg/500px-J%C3%A9r%C3%A9my_Toulalan_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 974,
+    "h": 1297,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/J%C3%A9r%C3%A9my_Toulalan_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jejecam",
+   "date": null,
+   "object": "Jérémy Toulalan 2010",
+   "desc": "Jérémy Toulalan à la fin d'un entrainement avec l'Olympique lyonnais",
+   "cats": [
+    "Jérémy Toulalan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jérémy Toulalan"
+    ]
+   ],
+   "photoKey": "jeremytoulalan2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jérémy Toulalan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "974 x 1297: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:04:49.886Z"
+}

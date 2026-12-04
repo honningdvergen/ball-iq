@@ -1,0 +1,346 @@
+{
+ "id": "Q219354",
+ "name": "Ian Rush",
+ "era": "everyone else",
+ "rank": 833,
+ "category": "Ian Rush",
+ "categoriesOnRecord": [
+  "Ian Rush"
+ ],
+ "p18": [
+  "Ian Rush in Singapore.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 2,
+  "file name: another player's whole name": 3,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ian Rush"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Ian Rush en Terry Yorath.jpg",
+   "another player's last name",
+   "terry"
+  ],
+  [
+   "Keith and Rushie.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Natasha Dowie Ian Rush Phil Thompson Robbie Fowler John Oliver 2.jpg",
+   "another player's whole name",
+   "phil thompson"
+  ],
+  [
+   "Natasha Dowie Ian Rush Phil Thompson Robbie Fowler John Oliver 3.jpg",
+   "another player's whole name",
+   "phil thompson"
+  ],
+  [
+   "Natasha Dowie Ian Rush Phil Thompson Robbie Fowler John Oliver.jpg",
+   "another player's whole name",
+   "phil thompson"
+  ],
+  [
+   "Trossero vs rush copa intercontinental.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Gwen FAW.jpg",
+   "description: another player's last name",
+   "davies"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ian Rush, Wales Team, 1988 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ian_Rush,_Wales_Team,_1988_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ian_Rush%2C_Wales_Team%2C_1988_%282%29.jpg/500px-Ian_Rush%2C_Wales_Team%2C_1988_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 681,
+    "original": false
+   },
+   "original": {
+    "w": 1160,
+    "h": 1580,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Ian_Rush%2C_Wales_Team%2C_1988_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Original: Rob Croes for Anefo / Derivative work: Danyele",
+   "date": "Taken on 12 September 1988",
+   "object": "Ian Rush, Wales Team, 1988 (2)",
+   "desc": "Aankomst elftal Wales; Ian Rush.",
+   "cats": [
+    "1988 black and white photographs of people",
+    "Black and white photographs of association football",
+    "Black and white photographs of sportspeople in the Netherlands",
+    "Black and white photographs of the Netherlands in the 1980s",
+    "Head shots of men",
+    "Ian Rush"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ian Rush"
+    ]
+   ],
+   "photoKey": "ianrushwalesteam19882",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ian Rush\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1988, after he was 15",
+    "1160 x 1580: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ian Rush, Wales Team, 1988 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ian_Rush,_Wales_Team,_1988_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ian_Rush%2C_Wales_Team%2C_1988_%281%29.jpg/500px-Ian_Rush%2C_Wales_Team%2C_1988_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 601,
+    "original": false
+   },
+   "original": {
+    "w": 1805,
+    "h": 2170,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Ian_Rush%2C_Wales_Team%2C_1988_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Original: Rob Croes for Anefo / Derivative work: Danyele",
+   "date": "Taken on 12 September 1988",
+   "object": "Ian Rush, Wales Team, 1988 (1)",
+   "desc": "Aankomst elftal Wales; Ian Rush.",
+   "cats": [
+    "1988 black and white photographs of people",
+    "Black and white photographs of association football",
+    "Black and white photographs of sportspeople in the Netherlands",
+    "Black and white photographs of the Netherlands in the 1980s",
+    "Ian Rush"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ian Rush"
+    ]
+   ],
+   "photoKey": "ianrushwalesteam19881",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ian Rush\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1988, after he was 15",
+    "1805 x 2170: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ian Rush (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ian_Rush_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Ian_Rush_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 411,
+    "h": 427,
+    "original": true
+   },
+   "original": {
+    "w": 411,
+    "h": 427,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Ian_Rush_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jarvin",
+   "date": "2008-07-11",
+   "object": "Ian Rush (cropped)",
+   "desc": "Ian Rush under kampen til Viking All Stars mot Liverpool Legends på Viking stadion 10 juli 2008.",
+   "cats": [
+    "Ian Rush"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ian Rush"
+    ]
+   ],
+   "photoKey": "ianrush",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ian Rush\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "411 x 427: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Ian Rush 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ian_Rush_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Ian_Rush_2012.jpg/500px-Ian_Rush_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 853,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Ian_Rush_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Bernard Chan",
+   "date": "2012-07-21 06:15:00",
+   "object": "Ian Rush 2012",
+   "desc": "Ian Rush during Liverpool training session in Toronto, 21-07-2012.",
+   "cats": [
+    "Ian Rush",
+    "LFC Tour 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ian Rush"
+    ]
+   ],
+   "photoKey": "ianrush2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ian Rush\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1280 x 853: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Ian Rush.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ian_Rush.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ian_Rush.jpg/500px-Ian_Rush.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 427,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ian_Rush.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jarvin",
+   "date": "2008-07-11",
+   "object": "Ian Rush",
+   "desc": "Ian Rush during the Viking All Stars match against the Liverpool Legends at the Viking Stadium 10 July 2008.",
+   "cats": [
+    "Ian Rush"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ian Rush"
+    ]
+   ],
+   "photoKey": "ianrush",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ian Rush\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "640 x 427: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Ian Rush in Singapore .jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ian_Rush_in_Singapore_.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Ian_Rush_in_Singapore_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 400,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 400,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Ian_Rush_in_Singapore_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "AceKindred",
+   "date": "2010-07-03 16:13",
+   "object": "Ian Rush in Singapore",
+   "desc": "Ian Rush in Singapore",
+   "cats": [
+    "Ian Rush"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ian Rush"
+    ]
+   ],
+   "photoKey": "ianrushinsingapore",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ian Rush\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "400 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T15:59:37.177Z"
+}

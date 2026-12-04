@@ -1,0 +1,80 @@
+{
+ "id": "Q982159",
+ "name": "Kosuke Ota",
+ "era": "stopped in 2015 or later",
+ "rank": 771,
+ "category": "Kōsuke Ōta",
+ "categoriesOnRecord": [
+  "Kōsuke Ōta"
+ ],
+ "p18": [
+  "Kosuke Ota 2011.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kōsuke Ōta"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kosuke Ota 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kosuke_Ota_2011.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Kosuke_Ota_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 407,
+    "h": 596,
+    "original": true
+   },
+   "original": {
+    "w": 407,
+    "h": 596,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Kosuke_Ota_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.1 jp",
+   "author": "tontonme2010",
+   "date": "2011-04-10",
+   "object": "Kosuke Ota 2011",
+   "desc": "Kosuke Ota from Shimizu S-Pulse",
+   "cats": [
+    "Kōsuke Ōta"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kōsuke Ōta"
+    ]
+   ],
+   "photoKey": "kosukeota2011",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "407 x 596: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T15:55:35.135Z"
+}

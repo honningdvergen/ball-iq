@@ -1,0 +1,119 @@
+{
+ "id": "Q317201",
+ "name": "Txiki Begiristain",
+ "era": "everyone else",
+ "rank": 890,
+ "category": "Txiki Begiristain",
+ "categoriesOnRecord": [
+  "Txiki Begiristain"
+ ],
+ "p18": [
+  "Txiki Begiristain 2016 (cropped).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Txiki Begiristain"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Txiki Begiristain 2016 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Txiki_Begiristain_2016_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Txiki_Begiristain_2016_%28cropped%29.jpg/500px-Txiki_Begiristain_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 737,
+    "original": false
+   },
+   "original": {
+    "w": 1060,
+    "h": 1563,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Txiki_Begiristain_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Biser Todorov",
+   "date": "2016-05-20 20:35:45",
+   "object": "Txiki Begiristain 2016 (cropped)",
+   "desc": "Aitor \"Txiki\" Begiristain Mujika (born 12 August 1964) is a retired Spanish footballer who played mainly a left winger but also as a forward, and is the director of football of English club Manchester City.",
+   "cats": [
+    "Txiki Begiristain"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Txiki Begiristain"
+    ]
+   ],
+   "photoKey": "txikibegiristain2016",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1060 x 1563: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Txiki Begiristain 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Txiki_Begiristain_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Txiki_Begiristain_2016.jpg/500px-Txiki_Begiristain_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 691,
+    "original": false
+   },
+   "original": {
+    "w": 1359,
+    "h": 1879,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Txiki_Begiristain_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Biser Todorov",
+   "date": "2016-05-20 20:35:45",
+   "object": "Txiki Begiristain 2016",
+   "desc": "Aitor \"Txiki\" Begiristain Mujika (born 12 August 1964) is a retired Spanish footballer who played mainly a left winger but also as a forward, and is the director of football of English club Manchester City.",
+   "cats": [
+    "Txiki Begiristain"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Txiki Begiristain"
+    ]
+   ],
+   "photoKey": "txikibegiristain2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Txiki Begiristain\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1359 x 1879: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:03:37.831Z"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "Q363829",
+ "name": "Paulo Futre",
+ "era": "everyone else",
+ "rank": 758,
+ "category": "Paulo Futre",
+ "categoriesOnRecord": [
+  "Paulo Futre"
+ ],
+ "p18": [
+  "Paulo Futre holding the Copa del Rey trophy.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "a scene, by its text": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Paulo Futre"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T15:54:51.076Z"
+}

@@ -1,0 +1,291 @@
+{
+ "id": "Q19636859",
+ "name": "Oleksandr Zinchenko",
+ "era": "stopped in 2015 or later",
+ "rank": 916,
+ "category": "Oleksandr Zinchenko (footballer)",
+ "categoriesOnRecord": [
+  "Oleksandr Zinchenko (footballer)"
+ ],
+ "p18": [
+  "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2777 by Stepro.jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 1,
+  "licence or author": 1,
+  "its text names another player": 5,
+  "his whole name is not in its name or description": 48,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Oleksandr Zinchenko (footballer)"
+   ],
+   "files": 63,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 63,
+ "doubts": [
+  [
+   "Oleksandr Zinchenko (footballer) 2023 (cropped).jpg",
+   "description: another player's last name",
+   "lens"
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2574 by Stepro.jpg",
+   "its text names another player",
+   "\"dominik szoboszlai\""
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2598 by Stepro.jpg",
+   "its text names another player",
+   "\"christopher nkunku\""
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2709 by Stepro.jpg",
+   "its text names another player",
+   "\"emil forsberg\""
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2715 by Stepro.jpg",
+   "its text names another player",
+   "\"emil forsberg\""
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2716 by Stepro.jpg",
+   "its text names another player",
+   "\"emil forsberg\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2777 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-07_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2777_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2777_by_Stepro.jpg/500px-2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2777_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3353,
+    "h": 2235,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2777_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-12-07",
+   "object": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2777 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: Oleksandr Zinchenko (Manchester City, 11); Porträt, Einzelbild",
+   "cats": [
+    "2021-22 CL Match RB Leipzig - Manchester City FC",
+    "Oleksandr Zinchenko (footballer)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Oleksandr Zinchenko (footballer)"
+    ]
+   ],
+   "photoKey": "20211207fussballmanneruefachampionsleaguerbleipzigmanchestercityfc1dx2777bystepro",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3353 x 2235: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Oleksandr Zinchenko 2021 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oleksandr_Zinchenko_2021_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Oleksandr_Zinchenko_2021_%28cropped%29.jpg/500px-Oleksandr_Zinchenko_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 664,
+    "original": false
+   },
+   "original": {
+    "w": 1609,
+    "h": 2138,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Oleksandr_Zinchenko_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-12-07",
+   "object": "Oleksandr Zinchenko 2021 (cropped)",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: Oleksandr Zinchenko (Manchester City, 11); Porträt, Einzelbild",
+   "cats": [
+    "2021-22 CL Match RB Leipzig - Manchester City FC",
+    "Oleksandr Zinchenko (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oleksandr Zinchenko (footballer)"
+    ]
+   ],
+   "photoKey": "oleksandrzinchenko2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oleksandr Zinchenko (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1609 x 2138: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Oleksandr Zinchenko 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oleksandr_Zinchenko_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Oleksandr_Zinchenko_2021.jpg/500px-Oleksandr_Zinchenko_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 399,
+    "original": false
+   },
+   "original": {
+    "w": 2682,
+    "h": 2138,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Oleksandr_Zinchenko_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-12-07",
+   "object": "Oleksandr Zinchenko 2021",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: Oleksandr Zinchenko (Manchester City, 11); Porträt, Einzelbild",
+   "cats": [
+    "2021-22 CL Match RB Leipzig - Manchester City FC",
+    "Oleksandr Zinchenko (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oleksandr Zinchenko (footballer)"
+    ]
+   ],
+   "photoKey": "oleksandrzinchenko2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oleksandr Zinchenko (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2682 x 2138: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2689 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-07_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2689_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2689_by_Stepro.jpg/500px-2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2689_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2236,
+    "h": 3354,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2689_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-12-07",
+   "object": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2689 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: Oleksandr Zinchenko (Manchester City, 11); Porträt, Einzelbild",
+   "cats": [
+    "2021-22 CL Match RB Leipzig - Manchester City FC",
+    "Oleksandr Zinchenko (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oleksandr Zinchenko (footballer)"
+    ]
+   ],
+   "photoKey": "20211207fussballmanneruefachampionsleaguerbleipzigmanchestercityfc1dx2689bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oleksandr Zinchenko (footballer)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2236 x 3354: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2846 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-07_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2846_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2846_by_Stepro.jpg/500px-2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2846_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3353,
+    "h": 2235,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2846_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-12-07",
+   "object": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2846 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: nach dem Spiel, in der Mitte: Oleksandr Zinchenko (Manchester City, 11) mit einem Trikot von RB Leipzig",
+   "cats": [
+    "2021-22 CL Match RB Leipzig - Manchester City FC",
+    "Oleksandr Zinchenko (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oleksandr Zinchenko (footballer)"
+    ]
+   ],
+   "photoKey": "20211207fussballmanneruefachampionsleaguerbleipzigmanchestercityfc1dx2846bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oleksandr Zinchenko (footballer)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3353 x 2235: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:04:25.934Z"
+}

@@ -1,0 +1,289 @@
+{
+ "id": "Q3845710",
+ "name": "Marcelo Brozović",
+ "era": "playing now",
+ "rank": 796,
+ "category": "Marcelo Brozović",
+ "categoriesOnRecord": [
+  "Marcelo Brozović"
+ ],
+ "p18": [
+  "Marcelo Brozović 2021 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 11,
+  "file name: another player's whole name": 1,
+  "not a picture": 5,
+  "file name: another player's last name": 11,
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 5,
+  "a scene, by its text": 14
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marcelo Brozović"
+   ],
+   "files": 56,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 56,
+ "someoneElse": [
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (36).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Cristiano Ronaldo playing for Al Nassr FC against Persepolis, September 2023 02.jpg",
+   "another player's whole name",
+   "cristiano ronaldo"
+  ],
+  [
+   "Cristiano Ronaldo with Al Nassr, 19 September 2023 - 07.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Cristiano Ronaldo with Al Nassr, 19 September 2023 - 26.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Cristiano Ronaldo with Al Nassr, 19 September 2023 - 29.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Cristiano Ronaldo with Al Nassr, 19 September 2023 - 47.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Cristiano Ronaldo with Al Nassr, 19 September 2023 - 56.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Cristiano Ronaldo with Al Nassr, 19 September 2023 - 59.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Cristiano Ronaldo with Al Nassr, 19 September 2023 - 60.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Cristiano Ronaldo with Al Nassr, 19 September 2023 - 68.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Cristiano Ronaldo with Al Nassr, 19 September 2023 - 69.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Cristiano Ronaldo with Al Nassr, 19 September 2023 - 75.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Esteghlal 0 - 0 Al Nassr, round of 16 of the AFC Elite League, Azadi Stadium, 3 March 2025 0.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal 0 - 0 Al Nassr, round of 16 of the AFC Elite League, Azadi Stadium, 3 March 2025 14.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal 0 - 0 Al Nassr, round of 16 of the AFC Elite League, Azadi Stadium, 3 March 2025 2.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal 0 - 0 Al Nassr, round of 16 of the AFC Elite League, Azadi Stadium, 3 March 2025 22.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 10.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 32.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 37.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 39.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 40.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 44.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 64.jpg",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marcelo Brozović 2021 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcelo_Brozovi%C4%87_2021_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Marcelo_Brozovi%C4%87_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 480,
+    "h": 623,
+    "original": true
+   },
+   "original": {
+    "w": 480,
+    "h": 623,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Marcelo_Brozovi%C4%87_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2021-09-02 02:36:47",
+   "object": "Marcelo Brozović 2021 (cropped)",
+   "desc": "Баринов бросает бутылку, Чорлука руководит на бровке. Россия сыграла вничью с Хорватией в дебютном матче Карпина",
+   "cats": [
+    "Marcelo Brozović"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marcelo Brozović"
+    ]
+   ],
+   "photoKey": "marcelobrozovic2021",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "480 x 623: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Marcelo Brozović 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcelo_Brozovi%C4%87_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Marcelo_Brozovi%C4%87_2021.jpg/500px-Marcelo_Brozovi%C4%87_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 841,
+    "original": false
+   },
+   "original": {
+    "w": 580,
+    "h": 976,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Marcelo_Brozovi%C4%87_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2021-09-02 02:36:47",
+   "object": "Marcelo Brozović 2021",
+   "desc": "Баринов бросает бутылку, Чорлука руководит на бровке. Россия сыграла вничью с Хорватией в дебютном матче Карпина",
+   "cats": [
+    "Marcelo Brozović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcelo Brozović"
+    ]
+   ],
+   "photoKey": "marcelobrozovic2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcelo Brozović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "580 x 976: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "CRO-ENG (26).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CRO-ENG_(26).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/CRO-ENG_%2826%29.jpg/500px-CRO-ENG_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 713,
+    "original": false
+   },
+   "original": {
+    "w": 701,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/CRO-ENG_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-15 13:15:14",
+   "object": "CRO-ENG (26)",
+   "desc": "Marcelo Brozović",
+   "cats": [
+    "2018 FIFA World Cup Match 62, Croatia v England",
+    "Marcelo Brozović",
+    "Sportspeople from Croatia in 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcelo Brozović"
+    ]
+   ],
+   "photoKey": "croeng26",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcelo Brozović\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "701 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T15:57:05.286Z"
+}

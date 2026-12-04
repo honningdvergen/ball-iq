@@ -1,0 +1,88 @@
+{
+ "id": "Q1867444",
+ "name": "Teruyoshi Itō",
+ "era": "stopped in 2015 or later",
+ "rank": 775,
+ "category": "Teruyoshi Ito",
+ "categoriesOnRecord": [
+  "Teruyoshi Ito"
+ ],
+ "p18": [
+  "Teruyoshi Ito.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Teruyoshi Ito"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Ventforet Kofu vs Shonan Bellmare - 2011 - 2.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Teruyoshi Ito Autograph.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Teruyoshi_Ito_Autograph.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Teruyoshi_Ito_Autograph.jpg/500px-Teruyoshi_Ito_Autograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 559,
+    "original": false
+   },
+   "original": {
+    "w": 683,
+    "h": 764,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Teruyoshi_Ito_Autograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Teruyoshi Ito",
+   "date": "2019-10-02",
+   "object": "Teruyoshi Ito Autograph",
+   "desc": "Teruyoshi Ito Autograph",
+   "cats": [
+    "Signatures of people from Japan",
+    "Teruyoshi Ito"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Teruyoshi Ito"
+    ]
+   ],
+   "photoKey": "teruyoshiitoautograph",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Teruyoshi Ito\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "683 x 764: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T15:56:09.153Z"
+}

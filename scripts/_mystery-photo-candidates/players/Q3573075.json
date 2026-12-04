@@ -1,0 +1,124 @@
+{
+ "id": "Q3573075",
+ "name": "Yu Kobayashi",
+ "era": "playing now",
+ "rank": 794,
+ "category": "Yu Kobayashi (footballer)",
+ "categoriesOnRecord": [
+  "Yu Kobayashi (footballer)"
+ ],
+ "p18": [
+  "Yu Kobayashi (footballer).jpg"
+ ],
+ "removed": {
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 48
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yu Kobayashi (footballer)"
+   ],
+   "files": 51,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 51,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yu Kobayashi 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yu_Kobayashi_2023.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Yu_Kobayashi_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 430,
+    "h": 573,
+    "original": true
+   },
+   "original": {
+    "w": 430,
+    "h": 573,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Yu_Kobayashi_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "RuinDig/Yuki Uchida",
+   "date": "2023-12-09 17:36:47",
+   "object": "Yu Kobayashi 2023",
+   "desc": "2023年12月9日、東京都新宿区の国立競技場で行われた、天皇杯 JFA 第103回全日本サッカー選手権大会の決勝戦、 川崎フロンターレ 対 柏レイソル の試合。表彰式を終えてグラウンドを1周しようと陸上トラックを歩く川崎フロンターレの選手の面々。",
+   "cats": [
+    "Kawasaki Frontale v Kashiwa Reysol, 9 December 2023",
+    "Yu Kobayashi (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yu Kobayashi (footballer)"
+    ]
+   ],
+   "photoKey": "yukobayashi2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yu Kobayashi (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "430 x 573: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kobayashi Yu Kawasaki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kobayashi_Yu_Kawasaki.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kobayashi_Yu_Kawasaki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 449,
+    "h": 717,
+    "original": true
+   },
+   "original": {
+    "w": 449,
+    "h": 717,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kobayashi_Yu_Kawasaki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Whispered11",
+   "date": "Taken on 16 April 2016 08:06:28",
+   "object": "Kobayashi Yu Kawasaki",
+   "desc": "Yu Kobayashi before the Tamagawa Clasico - the match between FC Tokyo and Kawasaki Frontale - played at Ajinomoto Stadium 16th April 2016.",
+   "cats": [
+    "FC Tokyo vs Kawasaki Frontale, 16 April 2016",
+    "Yu Kobayashi (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yu Kobayashi (footballer)"
+    ]
+   ],
+   "photoKey": "kobayashiyukawasaki",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yu Kobayashi (footballer)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "449 x 717: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T15:56:55.205Z"
+}

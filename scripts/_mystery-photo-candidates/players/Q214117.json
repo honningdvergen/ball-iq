@@ -1,0 +1,152 @@
+{
+ "id": "Q214117",
+ "name": "Hélder Postiga",
+ "era": "stopped in 2015 or later",
+ "rank": 828,
+ "category": "Hélder Postiga",
+ "categoriesOnRecord": [
+  "Hélder Postiga"
+ ],
+ "p18": [
+  "Helder Postiga (2007).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hélder Postiga"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Gabriel Milito (L), Helder Postiga (R) – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Helder Postiga (L), Javier Mascherano (R) – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Helder Postiga – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Manuel Neuer Euro 2012 vs Portugal (2).JPG",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Helder Postiga.JPG",
+   "description: another player's last name",
+   "marques"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Helder Postiga (2007).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Helder_Postiga_(2007).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Helder_Postiga_%282007%29.jpg/500px-Helder_Postiga_%282007%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 918,
+    "h": 1224,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Helder_Postiga_%282007%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Danny Lechanteur",
+   "date": "2007-07-11 19:03:01",
+   "object": "Helder Postiga (2007)",
+   "desc": "Helder Postiga (2007)",
+   "cats": [
+    "Hélder Postiga"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Hélder Postiga"
+    ]
+   ],
+   "photoKey": "helderpostiga2007",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "918 x 1224: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "DEP-GET 072 1200 (15516752520).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DEP-GET_072_1200_(15516752520).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/DEP-GET_072_1200_%2815516752520%29.jpg/500px-DEP-GET_072_1200_%2815516752520%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 613,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 1104,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/DEP-GET_072_1200_%2815516752520%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alberto Segade",
+   "date": "2014-10-31 22:21",
+   "object": "DEP-GET 072 1200 (15516752520)",
+   "desc": "Hélder Postiga playing for Deportivo la Coruna",
+   "cats": [
+    "Hélder Postiga"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hélder Postiga"
+    ]
+   ],
+   "photoKey": "depget072120015516752520",
+   "photoNumber": "15516752520",
+   "passed": [
+    "in his own category \"Hélder Postiga\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "900 x 1104: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T15:59:17.180Z"
+}

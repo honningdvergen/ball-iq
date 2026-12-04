@@ -1,0 +1,277 @@
+{
+ "id": "Q207548",
+ "name": "Obafemi Martins",
+ "era": "stopped in 2015 or later",
+ "rank": 823,
+ "category": "Obafemi Martins",
+ "categoriesOnRecord": [
+  "Obafemi Martins"
+ ],
+ "p18": [
+  "Obafemi Martins.png"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "file name: a joining word": 5,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Obafemi Martins"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "17 aprile al meazza (9689231) (cropped).jpg",
+   "another player's last name",
+   "meazza"
+  ],
+  [
+   "17 aprile al meazza (9689231).jpg",
+   "another player's last name",
+   "meazza"
+  ],
+  [
+   "Butt and Martins.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jean-Baptiste Pierazzi Obafemi Martins(14823265706).jpg",
+   "another player's last name",
+   "jean"
+  ],
+  [
+   "Martins Llevant UD - Valencia CF.jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Obafemi Martins vs LA Galaxy 2 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Obafemi Martins vs LA Galaxy 2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Obafemi Martins vs LA Galaxy 2014.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Obafemi Martins, guarded by Klute and Mari (14047482083).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Obafemi Martins at SeaTac Airport.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Obafemi Martins.jpg",
+   "description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Martinsbirmingham2011.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Martinsbirmingham2011.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Martinsbirmingham2011.png/500px-Martinsbirmingham2011.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 891,
+    "original": false
+   },
+   "original": {
+    "w": 742,
+    "h": 1322,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Martinsbirmingham2011.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kidstylez",
+   "date": "2011-02-27",
+   "object": "Martinsbirmingham2011",
+   "desc": "Image of Obafemi Martins after the 2011 Football League Cup Final",
+   "cats": [
+    "Obafemi Martins"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Obafemi Martins"
+    ]
+   ],
+   "photoKey": "martinsbirmingham2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Obafemi Martins\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "742 x 1322: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Obafemi Martins training.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obafemi_Martins_training.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Obafemi_Martins_training.jpg/500px-Obafemi_Martins_training.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Obafemi_Martins_training.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "thetelf",
+   "date": "2007-12-16",
+   "object": "Obafemi Martins training",
+   "desc": "Nigerian football (soccer) player Obafemi Martins",
+   "cats": [
+    "Fulham FC v Newcastle United FC, 15 December 2007",
+    "Obafemi Martins"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Obafemi Martins"
+    ]
+   ],
+   "photoKey": "obafemimartinstraining",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Obafemi Martins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Obafemi Martins Llevant.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obafemi_Martins_Llevant.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Obafemi_Martins_Llevant.jpg/500px-Obafemi_Martins_Llevant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 678,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Obafemi_Martins_Llevant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlos RM",
+   "date": "2012-12-09 13:42:50",
+   "object": "Obafemi Martins Llevant",
+   "desc": "Martins celebra un gol en el partit contra el RCD Mallorca, desembre 2012.",
+   "cats": [
+    "9 December",
+    "December 2012 in the Land of Valencia",
+    "Levante UD matches",
+    "Obafemi Martins"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Obafemi Martins"
+    ]
+   ],
+   "photoKey": "obafemimartinsllevant",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Obafemi Martins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1024 x 678: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Obafemi Martins defended by LA Galaxy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obafemi_Martins_defended_by_LA_Galaxy.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Obafemi_Martins_defended_by_LA_Galaxy.jpg/500px-Obafemi_Martins_defended_by_LA_Galaxy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 960,
+    "h": 720,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Obafemi_Martins_defended_by_LA_Galaxy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Paul Bailey from los angeles, usa",
+   "date": "2014-11-23 14:10",
+   "object": "Obafemi Martins defended by LA Galaxy",
+   "desc": "Olympus digital camera",
+   "cats": [
+    "Los Angeles Galaxy vs Seattle Sounders, 23 November 2014",
+    "Marcelo Sarvas",
+    "Obafemi Martins",
+    "Tommy Meyer",
+    "Vitor Gomes Pereira Junior (Juninho)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Obafemi Martins"
+    ]
+   ],
+   "photoKey": "obafemimartinsdefendedbylagalaxy",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Obafemi Martins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "960 x 720: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T15:59:01.180Z"
+}

@@ -1,0 +1,121 @@
+{
+ "id": "Q733535",
+ "name": "Sōta Hirayama",
+ "era": "playing now",
+ "rank": 785,
+ "category": "Sota Hirayama",
+ "categoriesOnRecord": [
+  "Sota Hirayama"
+ ],
+ "p18": [
+  "Sota Hirayama - top.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's last name": 1,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sota Hirayama"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "FC Tokyo vs Albirex Niigata - 2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Tokyo vs Albirex Niigata.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Tokyo vs Kawasaki - corner.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Kawasaki Frontale vs FC Tokyo.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lucas Severino and Sota Hirayama of FC Tokyo (2007).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sota Hiroyama cropped.jpg",
+   "another player's last name",
+   "hiroyama"
+  ]
+ ],
+ "doubts": [
+  [
+   "Sota Hirayama - top.jpg",
+   "its text names another player",
+   "\"naotake hanyu\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sōta Hirayama 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C5%8Dta_Hirayama_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/S%C5%8Dta_Hirayama_3.jpg/500px-S%C5%8Dta_Hirayama_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1050,
+    "original": false
+   },
+   "original": {
+    "w": 544,
+    "h": 1142,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/S%C5%8Dta_Hirayama_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-09-12 18:47",
+   "object": "Sōta Hirayama 3",
+   "desc": "Sōta Hirayama 3 cropped from 前田選手、プロフィール写真よりぽっちゃりしてなくてよかった。",
+   "cats": [
+    "Sota Hirayama"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sota Hirayama"
+    ]
+   ],
+   "photoKey": "sotahirayama3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sota Hirayama\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "544 x 1142: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T15:56:25.156Z"
+}

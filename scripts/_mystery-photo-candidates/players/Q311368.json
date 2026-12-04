@@ -1,0 +1,138 @@
+{
+ "id": "Q311368",
+ "name": "Nikola Kalinić",
+ "era": "stopped in 2015 or later",
+ "rank": 959,
+ "category": "Nikola Kalinić",
+ "categoriesOnRecord": [
+  "Nikola Kalinić"
+ ],
+ "p18": [
+  "Nikola Kalinic 2.jpeg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nikola Kalinić"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Nikola Kalinic - Croatia vs. Portugal, 10th June 2013 (crop).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Nikola Kalinic - Croatia vs. Portugal, 10th June 2013.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nikola Kalinic 2.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikola_Kalinic_2.jpeg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Nikola_Kalinic_2.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 439,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 439,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Nikola_Kalinic_2.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Станислав Ведмидь",
+   "date": "2011-12-10",
+   "object": "Nikola Kalinic 2",
+   "desc": "Перед матчем с ФК \"Черноморец\"",
+   "cats": [
+    "2011-12-10 Dnipro Dnipropetrovsk vs Chornomorets Odesa",
+    "Nikola Kalinić"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nikola Kalinić"
+    ]
+   ],
+   "photoKey": "nikolakalinic2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "439 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kalinich.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kalinich.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Kalinich.jpg/500px-Kalinich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 741,
+    "original": false
+   },
+   "original": {
+    "w": 675,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kalinich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Denos07",
+   "date": "2011-09-24",
+   "object": "Kalinich",
+   "desc": "Nikola kalinic",
+   "cats": [
+    "2011-09-24 Metalist Kharkiv vs Dnipro Dnipropetrovsk",
+    "Nikola Kalinić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nikola Kalinić"
+    ]
+   ],
+   "photoKey": "kalinich",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nikola Kalinić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "675 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:07:13.913Z"
+}

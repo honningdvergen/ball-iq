@@ -1,0 +1,259 @@
+{
+ "id": "Q208087",
+ "name": "Jonás Gutiérrez",
+ "era": "stopped in 2015 or later",
+ "rank": 824,
+ "category": "Jonás Gutiérrez",
+ "categoriesOnRecord": [
+  "Jonás Gutiérrez"
+ ],
+ "p18": [
+  "Jonás Gutiérrez.jpg",
+  "Jonasgutierrezthumbsup.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "a scene, by its text": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jonás Gutiérrez"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Newcastle vs Chesea 28 Nov 2010 - 2.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jonás Gutiérrez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jon%C3%A1s_Guti%C3%A9rrez.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Jon%C3%A1s_Guti%C3%A9rrez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 446,
+    "h": 408,
+    "original": true
+   },
+   "original": {
+    "w": 446,
+    "h": 408,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Jon%C3%A1s_Guti%C3%A9rrez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Мысякин Александр",
+   "date": "2009",
+   "object": "Jonás Gutiérrez",
+   "desc": "Jonás Gutiérrez",
+   "cats": [
+    "Jonás Gutiérrez"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jonás Gutiérrez"
+    ]
+   ],
+   "photoKey": "jonasgutierrez",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "446 x 408: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jonas2vcardiff.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonas2vcardiff.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Jonas2vcardiff.jpg/500px-Jonas2vcardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 981,
+    "original": false
+   },
+   "original": {
+    "w": 828,
+    "h": 1624,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Jonas2vcardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2012-08-11",
+   "object": "Jonas2vcardiff",
+   "desc": "Jonas Gutiérrez",
+   "cats": [
+    "Jonás Gutiérrez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonás Gutiérrez"
+    ]
+   ],
+   "photoKey": "jonas2vcardiff",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jonás Gutiérrez\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "828 x 1624: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Jonasvcardiff.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonasvcardiff.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Jonasvcardiff.jpg/500px-Jonasvcardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 726,
+    "original": false
+   },
+   "original": {
+    "w": 606,
+    "h": 880,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Jonasvcardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2012-08-11",
+   "object": "Jonasvcardiff",
+   "desc": "Jonás Gutiérrez playing for Newcastle United in a pre-season friendly against Cardiff City",
+   "cats": [
+    "Jonás Gutiérrez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonás Gutiérrez"
+    ]
+   ],
+   "photoKey": "jonasvcardiff",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jonás Gutiérrez\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "606 x 880: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Jonas v Ipswich.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonas_v_Ipswich.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Jonas_v_Ipswich.jpg/500px-Jonas_v_Ipswich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 830,
+    "original": false
+   },
+   "original": {
+    "w": 916,
+    "h": 1520,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Jonas_v_Ipswich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "https://www.flickr.com/photos/mickyb59/ mikebrown59",
+   "date": "2010-04-24",
+   "object": "Jonas v Ipswich",
+   "desc": "Jonas Gutierrez playing Ipswich.",
+   "cats": [
+    "Jonás Gutiérrez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonás Gutiérrez"
+    ]
+   ],
+   "photoKey": "jonasvipswich",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jonás Gutiérrez\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "916 x 1520: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Jonas3vcardiff.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonas3vcardiff.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Jonas3vcardiff.jpg/500px-Jonas3vcardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 339,
+    "original": false
+   },
+   "original": {
+    "w": 772,
+    "h": 524,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Jonas3vcardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2012-08-11",
+   "object": "Jonas3vcardiff",
+   "desc": "Jonás Gutiérrez",
+   "cats": [
+    "Jonás Gutiérrez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonás Gutiérrez"
+    ]
+   ],
+   "photoKey": "jonas3vcardiff",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jonás Gutiérrez\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "772 x 524: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T15:59:05.248Z"
+}

@@ -1,0 +1,224 @@
+{
+ "id": "Q189008",
+ "name": "Konstantin Zyryanov",
+ "era": "stopped in 2015 or later",
+ "rank": 937,
+ "category": "Konstantin Zyryanov",
+ "categoriesOnRecord": [
+  "Konstantin Zyryanov"
+ ],
+ "p18": [
+  "Konstantin Zyryanov 2022.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "licence or author": 2,
+  "his whole name is not in its name or description": 5,
+  "under 400 px, or very wide": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Konstantin Zyryanov"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "FC Zenit Saint Petersburg vs. FC Lokomotiv Moscow 12.09.2026 7.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. FC Lokomotiv Moscow 12.09.2026 8.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Konstantin Zyryanov 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Konstantin_Zyryanov_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Konstantin_Zyryanov_2022.jpg/500px-Konstantin_Zyryanov_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 548,
+    "original": false
+   },
+   "original": {
+    "w": 554,
+    "h": 607,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Konstantin_Zyryanov_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2022-07-08",
+   "object": "Konstantin Zyryanov 2022",
+   "desc": "Связка Кержаков — Аршавин, тактичный Романцев и не только. Фоторепортаж с матча легенд «Зенита» и «Спартака»",
+   "cats": [
+    "Konstantin Zyryanov",
+    "Match of legends FC Zenit vs. FC Spartak, 8 July 2022"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Konstantin Zyryanov"
+    ]
+   ],
+   "photoKey": "konstantinzyryanov2022",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "554 x 607: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "ZyryanovK.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:ZyryanovK.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/ZyryanovK.JPG/500px-ZyryanovK.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 881,
+    "original": false
+   },
+   "original": {
+    "w": 645,
+    "h": 1137,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/ZyryanovK.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "15 August 2009",
+   "object": "ZyryanovK",
+   "desc": "Konstantin Zyryanov as a player of FC Zenit St. Petersburg",
+   "cats": [
+    "Konstantin Zyryanov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Konstantin Zyryanov"
+    ]
+   ],
+   "photoKey": "zyryanovk",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Konstantin Zyryanov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "645 x 1137: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Zyryanov.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Zyryanov.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Zyryanov.JPG/500px-Zyryanov.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 730,
+    "original": false
+   },
+   "original": {
+    "w": 528,
+    "h": 771,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Zyryanov.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "15 August 2009",
+   "object": "Zyryanov",
+   "desc": "Konstantin Zyryanov in action for FC Zenit St. Petersburg",
+   "cats": [
+    "Konstantin Zyryanov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Konstantin Zyryanov"
+    ]
+   ],
+   "photoKey": "zyryanov",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Konstantin Zyryanov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "528 x 771: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Konstantin Zyryanov in 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Konstantin_Zyryanov_in_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Konstantin_Zyryanov_in_2022.jpg/500px-Konstantin_Zyryanov_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 550,
+    "original": false
+   },
+   "original": {
+    "w": 570,
+    "h": 627,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Konstantin_Zyryanov_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2022-09-02",
+   "object": "Konstantin Zyryanov in 2022",
+   "desc": "Радость Филимонова, приз для Онопко, Романцев и Тихонов с кубком. «Спартак» победил «Зенит» в Матче легенд",
+   "cats": [
+    "Konstantin Zyryanov",
+    "Match of legends FC Spartak vs. FC Zenit, 2 September 2022"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Konstantin Zyryanov"
+    ]
+   ],
+   "photoKey": "konstantinzyryanovin2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Konstantin Zyryanov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "570 x 627: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:05:10.078Z"
+}

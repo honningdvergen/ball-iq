@@ -1,0 +1,32 @@
+{
+ "id": "Q530844",
+ "name": "Atsuhiro Miura",
+ "era": "everyone else",
+ "rank": 764,
+ "category": "Atsuhiro Miura",
+ "categoriesOnRecord": [
+  "Atsuhiro Miura"
+ ],
+ "p18": [],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Atsuhiro Miura"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T15:55:11.082Z"
+}

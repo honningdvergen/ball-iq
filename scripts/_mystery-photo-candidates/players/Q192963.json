@@ -1,0 +1,59 @@
+{
+ "id": "Q192963",
+ "name": "Luís Fabiano",
+ "era": "stopped in 2015 or later",
+ "rank": 943,
+ "category": "Luís Fabiano",
+ "categoriesOnRecord": [
+  "Luís Fabiano"
+ ],
+ "p18": [
+  "JSP 0799 (cropped).JPG"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 2,
+  "file name: another player's last name": 2,
+  "his whole name is not in its name or description": 1,
+  "a scene, by its text": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luís Fabiano"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "FIFA World Cup 2010 Brazil North Korea 5.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FIFA World Cup 2010 Brazil North Korea 8.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Luis Fabiano i Marchena.jpg",
+   "another player's last name",
+   "marchena"
+  ],
+  [
+   "Luís Fabiano Clemente.jpg",
+   "another player's last name",
+   "clemente"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:05:33.867Z"
+}

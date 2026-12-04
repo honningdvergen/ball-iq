@@ -1,0 +1,343 @@
+{
+ "id": "Q29495",
+ "name": "Jonny Evans",
+ "era": "stopped in 2015 or later",
+ "rank": 808,
+ "category": "Jonny Evans",
+ "categoriesOnRecord": [
+  "Jonny Evans"
+ ],
+ "p18": [
+  "Jonny Evans, CZE-NIR 2019-10-14 (3) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's last name": 2,
+  "a scene, by its name": 1,
+  "file name: another player's whole name": 4,
+  "file name: its name is about a club or a place, not him": 4,
+  "licence or author": 1,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jonny Evans"
+   ],
+   "files": 30,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "20100131 Arsenal vs Manchester United.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Diouf + evans.jpg",
+   "another player's last name",
+   "diouf"
+  ],
+  [
+   "Fulham vs Sunderland.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Jonny Evans & Jan Kopic, CZE-NIR 2019-10-14 (1).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Jonny Evans & Jan Kopic, CZE-NIR 2019-10-14 (2).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Jonny Evans, Ivan Kružliak, Michael McGovern, CZE-NIR 2019-10-14.jpg",
+   "another player's whole name",
+   "michael mcgovern"
+  ],
+  [
+   "Liam Boyce, CZE-NIR 2019-10-14 (7).jpg",
+   "another player's last name",
+   "boyce"
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (07).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (13).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (14).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (16).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Rasmus Højlund comemorando com seus companheiros.jpg",
+   "another player's whole name",
+   "rasmus hojlund"
+  ],
+  [
+   "SAFC v MUFC Wayne Rooney free kick.jpg",
+   "another player's whole name",
+   "wayne rooney"
+  ],
+  [
+   "SAFC vs MUFC.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Steven Davis, CZE-NIR 2019-10-14 (3).jpg",
+   "another player's whole name",
+   "steven davis"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jonny Evans, CZE-NIR 2019-10-14 (3) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonny_Evans,_CZE-NIR_2019-10-14_(3)_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Jonny_Evans%2C_CZE-NIR_2019-10-14_%283%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 459,
+    "h": 612,
+    "original": true
+   },
+   "original": {
+    "w": 459,
+    "h": 612,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Jonny_Evans%2C_CZE-NIR_2019-10-14_%283%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 19:24",
+   "object": "Jonny Evans, CZE-NIR 2019-10-14 (3) (cropped)",
+   "desc": "Jonny Evans in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Jonny Evans",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jonny Evans"
+    ]
+   ],
+   "photoKey": "jonnyevansczenir201910143",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "459 x 612: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jonny Evans, CZE-NIR 2019-10-14 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonny_Evans,_CZE-NIR_2019-10-14_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Jonny_Evans%2C_CZE-NIR_2019-10-14_%281%29.jpg/500px-Jonny_Evans%2C_CZE-NIR_2019-10-14_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1860,
+    "h": 2790,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Jonny_Evans%2C_CZE-NIR_2019-10-14_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 19:05",
+   "object": "Jonny Evans, CZE-NIR 2019-10-14 (1)",
+   "desc": "Jonny Evans in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Jonny Evans",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonny Evans"
+    ]
+   ],
+   "photoKey": "jonnyevansczenir201910141",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jonny Evans\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1860 x 2790: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Jonny Evans, CZE-NIR 2019-10-14 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonny_Evans,_CZE-NIR_2019-10-14_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Jonny_Evans%2C_CZE-NIR_2019-10-14_%282%29.jpg/500px-Jonny_Evans%2C_CZE-NIR_2019-10-14_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1335,
+    "h": 2002,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Jonny_Evans%2C_CZE-NIR_2019-10-14_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 19:14",
+   "object": "Jonny Evans, CZE-NIR 2019-10-14 (2)",
+   "desc": "Jonny Evans in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Jonny Evans",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonny Evans"
+    ]
+   ],
+   "photoKey": "jonnyevansczenir201910142",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jonny Evans\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1335 x 2002: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Jonny Evans, CZE-NIR 2019-10-14 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonny_Evans,_CZE-NIR_2019-10-14_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Jonny_Evans%2C_CZE-NIR_2019-10-14_%283%29.jpg/500px-Jonny_Evans%2C_CZE-NIR_2019-10-14_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1417,
+    "h": 2125,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Jonny_Evans%2C_CZE-NIR_2019-10-14_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 19:24",
+   "object": "Jonny Evans, CZE-NIR 2019-10-14 (3)",
+   "desc": "Jonny Evans in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Jonny Evans",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonny Evans"
+    ]
+   ],
+   "photoKey": "jonnyevansczenir201910143",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jonny Evans\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1417 x 2125: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Jonny Evans, CZE-NIR 2019-10-14 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonny_Evans,_CZE-NIR_2019-10-14_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Jonny_Evans%2C_CZE-NIR_2019-10-14_%284%29.jpg/500px-Jonny_Evans%2C_CZE-NIR_2019-10-14_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1769,
+    "h": 2653,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Jonny_Evans%2C_CZE-NIR_2019-10-14_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 20:27",
+   "object": "Jonny Evans, CZE-NIR 2019-10-14 (4)",
+   "desc": "Jonny Evans in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Jonny Evans",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonny Evans"
+    ]
+   ],
+   "photoKey": "jonnyevansczenir201910144",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jonny Evans\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1769 x 2653: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T15:57:41.218Z"
+}

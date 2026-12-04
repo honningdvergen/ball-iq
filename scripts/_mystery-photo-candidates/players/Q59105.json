@@ -1,0 +1,425 @@
+{
+ "id": "Q59105",
+ "name": "Gylfi Sigurðsson",
+ "era": "playing now",
+ "rank": 812,
+ "category": "Gylfi Sigurðsson",
+ "categoriesOnRecord": [
+  "Gylfi Sigurðsson"
+ ],
+ "p18": [
+  "ISL-HRV (21) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 3,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 28
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gylfi Sigurðsson"
+   ],
+   "files": 41,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 41,
+ "someoneElse": [
+  [
+   "1 Zoltán Stieber.jpg",
+   "another player's whole name",
+   "zoltan stieber"
+  ],
+  [
+   "Gylfi Sigurdsson vs. Liverpool in Baltimore.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Iceland vs Denmark 4.6.2011 (5800485330).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Iceland vs Denmark 4.6.2011 (5800536928).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "1 Gylfi Sigurðsson 2017.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jóhann Berg Guðmundsson\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "ISL-HRV (21) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ISL-HRV_(21)_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/ISL-HRV_%2821%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 487,
+    "h": 665,
+    "original": true
+   },
+   "original": {
+    "w": 487,
+    "h": 665,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/ISL-HRV_%2821%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-27 19:49:31",
+   "object": "ISL-HRV (21) (cropped)",
+   "desc": "Gylfi Sigurðsson",
+   "cats": [
+    "2018 FIFA World Cup Match 40, Iceland v Croatia",
+    "Gylfi Sigurðsson",
+    "Number 10 on association football kits"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gylfi Sigurðsson"
+    ]
+   ],
+   "photoKey": "islhrv21",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "487 x 665: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Gylfi Sigurdsson 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gylfi_Sigurdsson_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Gylfi_Sigurdsson_2015.jpg/500px-Gylfi_Sigurdsson_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 924,
+    "original": false
+   },
+   "original": {
+    "w": 1290,
+    "h": 2384,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Gylfi_Sigurdsson_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFCUnofficial (Chelsea Debs)",
+   "date": "2015-01-17 16:01",
+   "object": "Gylfi Sigurdsson 2015",
+   "desc": "Sigurdsson",
+   "cats": [
+    "Gylfi Sigurðsson",
+    "Photographs by Chelsea Debs in January 2015",
+    "Swansea City v Chelsea, 17 January 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gylfi Sigurðsson"
+    ]
+   ],
+   "photoKey": "gylfisigurdsson2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gylfi Sigurðsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1290 x 2384: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Gylfi Sigurðsson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gylfi_Sigur%C3%B0sson.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Gylfi_Sigur%C3%B0sson.jpg/500px-Gylfi_Sigur%C3%B0sson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 681,
+    "original": false
+   },
+   "original": {
+    "w": 784,
+    "h": 1068,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Gylfi_Sigur%C3%B0sson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-26 20:02:30",
+   "object": "Gylfi Sigurðsson",
+   "desc": "Сборная Исландии уступает Хорватии и покидает ЧМ-2018",
+   "cats": [
+    "2018 FIFA World Cup Match 40, Iceland v Croatia",
+    "Gylfi Sigurðsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gylfi Sigurðsson"
+    ]
+   ],
+   "photoKey": "gylfisigurdsson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gylfi Sigurðsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "784 x 1068: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Gylfi Sigurdsson v Cardiff 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gylfi_Sigurdsson_v_Cardiff_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Gylfi_Sigurdsson_v_Cardiff_2014.jpg/500px-Gylfi_Sigurdsson_v_Cardiff_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 626,
+    "original": false
+   },
+   "original": {
+    "w": 1224,
+    "h": 1532,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Gylfi_Sigurdsson_v_Cardiff_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2013-09-22 16:07:02",
+   "object": "Gylfi Sigurdsson v Cardiff 2014",
+   "desc": "Icelandic football player of Tottenham Hotspur Gylfi Sigurðsson.",
+   "cats": [
+    "Cardiff City v Tottenham Hotspur, 22 September 2013",
+    "Gylfi Sigurðsson",
+    "People of Iceland in 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gylfi Sigurðsson"
+    ]
+   ],
+   "photoKey": "gylfisigurdssonvcardiff2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gylfi Sigurðsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1224 x 1532: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "ISL-HRV (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ISL-HRV_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/ISL-HRV_%2811%29.jpg/500px-ISL-HRV_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 480,
+    "original": false
+   },
+   "original": {
+    "w": 1249,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/ISL-HRV_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-27 19:48:33",
+   "object": "ISL-HRV (11)",
+   "desc": "Gylfi Sigurðsson",
+   "cats": [
+    "2018 FIFA World Cup Match 40, Iceland v Croatia",
+    "Gylfi Sigurðsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gylfi Sigurðsson"
+    ]
+   ],
+   "photoKey": "islhrv11",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gylfi Sigurðsson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1249 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "ISL-HRV (18).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ISL-HRV_(18).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/ISL-HRV_%2818%29.jpg/500px-ISL-HRV_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 549,
+    "original": false
+   },
+   "original": {
+    "w": 1092,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/ISL-HRV_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-27 19:48:54",
+   "object": "ISL-HRV (18)",
+   "desc": "Gylfi Sigurðsson",
+   "cats": [
+    "2018 FIFA World Cup Match 40, Iceland v Croatia",
+    "Gylfi Sigurðsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gylfi Sigurðsson"
+    ]
+   ],
+   "photoKey": "islhrv18",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gylfi Sigurðsson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1092 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Goteborg Gamla Ullevi SWE-ICE 26 Gylfi Sigurdsson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Goteborg_Gamla_Ullevi_SWE-ICE_26_Gylfi_Sigurdsson.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Goteborg_Gamla_Ullevi_SWE-ICE_26_Gylfi_Sigurdsson.jpg/500px-Goteborg_Gamla_Ullevi_SWE-ICE_26_Gylfi_Sigurdsson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 985,
+    "original": false
+   },
+   "original": {
+    "w": 925,
+    "h": 1822,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Goteborg_Gamla_Ullevi_SWE-ICE_26_Gylfi_Sigurdsson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Andrzej Otrębski",
+   "date": "Taken on 30 May 2012",
+   "object": "Goteborg Gamla Ullevi SWE-ICE 26 Gylfi Sigurdsson",
+   "desc": "Gothenburg - Gamla Ullevi - Sweden-Iceland - Gylfi Sigurðsson",
+   "cats": [
+    "Association football players in 2012",
+    "Gylfi Sigurðsson",
+    "Number 10 on association football kits",
+    "Sweden–Iceland, 2012-05-30"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gylfi Sigurðsson"
+    ]
+   ],
+   "photoKey": "goteborggamlaullevisweice26gylfisigurdsson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gylfi Sigurðsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "925 x 1822: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "ISL-HRV (21).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ISL-HRV_(21).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/ISL-HRV_%2821%29.jpg/500px-ISL-HRV_%2821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 680,
+    "original": false
+   },
+   "original": {
+    "w": 883,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/ISL-HRV_%2821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-27 19:49:31",
+   "object": "ISL-HRV (21)",
+   "desc": "Gylfi Sigurðsson",
+   "cats": [
+    "2018 FIFA World Cup Match 40, Iceland v Croatia",
+    "Gylfi Sigurðsson",
+    "Number 10 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gylfi Sigurðsson"
+    ]
+   ],
+   "photoKey": "islhrv21",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gylfi Sigurðsson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "883 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-04T15:57:53.312Z"
+}

@@ -1,0 +1,202 @@
+{
+ "id": "Q314099",
+ "name": "Jô",
+ "era": "stopped in 2015 or later",
+ "rank": 962,
+ "category": "Jô",
+ "categoriesOnRecord": [
+  "Jô"
+ ],
+ "p18": [
+  "Alves Jô.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 3,
+  "his whole name is not in its name or description": 4,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jô"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Alves Jô.jpg",
+   "another player's last name",
+   "alves"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (42).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (56).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "João Alves de Assis Silva.jpg",
+   "another player's last name",
+   "alves"
+  ]
+ ],
+ "doubts": [
+  [
+   "City v Chelsea 130908 warmup1.jpg",
+   "its text names another player",
+   "\"shaun wright phillips\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jô.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:J%C3%B4.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/J%C3%B4.jpg/500px-J%C3%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1221,
+    "original": false
+   },
+   "original": {
+    "w": 519,
+    "h": 1267,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/J%C3%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "George Groutas",
+   "date": "2008-09-18 19:59:27",
+   "object": "Jô",
+   "desc": "Jô",
+   "cats": [
+    "Jô"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jô"
+    ]
+   ],
+   "photoKey": "jo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jô\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "519 x 1267: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jô 2007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:J%C3%B4_2007.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/J%C3%B4_2007.jpg/500px-J%C3%B4_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 349,
+    "original": false
+   },
+   "original": {
+    "w": 676,
+    "h": 472,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/J%C3%B4_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Мельников Александр",
+   "date": "2007",
+   "object": "Jô 2007",
+   "desc": "Jô",
+   "cats": [
+    "Jô"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jô"
+    ]
+   ],
+   "photoKey": "jo2007",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jô\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "676 x 472: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Brazil-Japan, Confederations Cup 2013 (3) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brazil-Japan,_Confederations_Cup_2013_(3)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Brazil-Japan%2C_Confederations_Cup_2013_%283%29_%28cropped%29.jpg/500px-Brazil-Japan%2C_Confederations_Cup_2013_%283%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 336,
+    "original": false
+   },
+   "original": {
+    "w": 1596,
+    "h": 1071,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Brazil-Japan%2C_Confederations_Cup_2013_%283%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Fabio Rodrigues Pozzebom/ABr",
+   "date": "2014-02-22 19:12:16",
+   "object": "Brazil-Japan, Confederations Cup 2013 (3) (cropped)",
+   "desc": "Jogador Jô, em jogo entre Brasil e Japão que abriu a Copa das Confederações de 2013",
+   "cats": [
+    "Brazil - Japan, 15 Jun 2013",
+    "Jô"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jô"
+    ]
+   ],
+   "photoKey": "braziljapanconfederationscup20133",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jô\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1596 x 1071: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:07:25.924Z"
+}

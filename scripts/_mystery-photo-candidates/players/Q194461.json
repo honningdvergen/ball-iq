@@ -1,0 +1,175 @@
+{
+ "id": "Q194461",
+ "name": "Guti",
+ "era": "everyone else",
+ "rank": 944,
+ "category": "José María Gutiérrez",
+ "categoriesOnRecord": [
+  "José María Gutiérrez"
+ ],
+ "p18": [
+  "JM Guti.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "file name: a joining word": 3,
+  "description: another player's last name": 2,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José María Gutiérrez"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Guti por Kaká (3869052664).jpg",
+   "another player's last name",
+   "kaka"
+  ],
+  [
+   "Guti vs Athletic Bilbao.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Guti vs Valencia 2008 Supercopa.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "José María Gutiérrez.png",
+   "another player's last name",
+   "jose"
+  ],
+  [
+   "Pase Guti Granero.jpg",
+   "another player's last name",
+   "granero"
+  ],
+  [
+   "World Stars Football team vs Iranian Stars football team in a charity match in Tehran.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "JM Guti (cropped).jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "Beşiktaş J.K.JPG",
+   "its text names another player",
+   "\"mehmet aurelio\""
+  ],
+  [
+   "Gutti.jpg",
+   "description: another player's last name",
+   "jose"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "JM Guti.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JM_Guti.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/JM_Guti.jpg/500px-JM_Guti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 939,
+    "original": false
+   },
+   "original": {
+    "w": 828,
+    "h": 1555,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/JM_Guti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Juan Fernández",
+   "date": "2008-08-24 21:30:27",
+   "object": "JM Guti",
+   "desc": "This image has been extracted from another file",
+   "cats": [
+    "August 2008 in Madrid",
+    "José María Gutiérrez"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "José María Gutiérrez"
+    ]
+   ],
+   "photoKey": "jmguti",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "828 x 1555: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Guti (4535227060).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Guti_(4535227060).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Guti_%284535227060%29.jpg/500px-Guti_%284535227060%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 338,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 676,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Guti_%284535227060%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jan S0L0",
+   "date": "2010-04-19 17:59",
+   "object": "Guti (4535227060)",
+   "desc": "guti",
+   "cats": [
+    "José María Gutiérrez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "José María Gutiérrez"
+    ]
+   ],
+   "photoKey": "guti4535227060",
+   "photoNumber": "4535227060",
+   "passed": [
+    "in his own category \"José María Gutiérrez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1000 x 676: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:05:37.894Z"
+}

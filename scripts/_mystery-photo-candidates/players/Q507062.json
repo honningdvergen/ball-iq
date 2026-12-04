@@ -1,0 +1,32 @@
+{
+ "id": "Q507062",
+ "name": "Yuichiro Nagai",
+ "era": "stopped in 2015 or later",
+ "rank": 893,
+ "category": "Yuichiro Nagai",
+ "categoriesOnRecord": [
+  "Yuichiro Nagai"
+ ],
+ "p18": [],
+ "removed": {
+  "under 400 px, or very wide": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yuichiro Nagai"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:03:43.848Z"
+}

@@ -1,0 +1,329 @@
+{
+ "id": "Q1929",
+ "name": "Gaël Clichy",
+ "era": "stopped in 2015 or later",
+ "rank": 928,
+ "category": "Gaël Clichy",
+ "categoriesOnRecord": [
+  "Gaël Clichy"
+ ],
+ "p18": [
+  "Gael Clichy, Premier League parade 11-12 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 16,
+  "file name: another player's last name": 4,
+  "not a picture": 1,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 5,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gaël Clichy"
+   ],
+   "files": 36,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 36,
+ "someoneElse": [
+  [
+   "Alexander Hleb, Gaël Clichy and Abou Diaby (5092850178).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Antonio Valencia vs Gael Clichy.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal vs Stoke.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal vs Sunderland.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Celebrating Chamakh’s goal! (1) (5092765540).jpg",
+   "another player's last name",
+   "chamakh"
+  ],
+  [
+   "Celebrating Chamakh’s goal! (2) (5092762132).jpg",
+   "another player's last name",
+   "chamakh"
+  ],
+  [
+   "Celebrating Chamakh’s goal! (3) (5092758458).jpg",
+   "another player's last name",
+   "chamakh"
+  ],
+  [
+   "Gael Clichy Arsenal vs Birmingham 2010-11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Gael Clichy vs Arsenal 2012.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Gaël Clichy and Zlatan Ibrahimović Sweden-France Euro 2012.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gaël Clichy, Sebastian Larsson and Alexander Hleb (5092178075).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Hugo Lloris and Cesc Fàbregas Spain-France Euro 2012.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mancini, Kompany, Clichy - Premier League 11-12 parade.jpg",
+   "another player's last name",
+   "mancini"
+  ],
+  [
+   "Roger Johnson, Tomas Rosicky and Sebastian Larsson.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Stephen Carr, Sebastian Larsson and Gael Clichy (5092899930).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tomáš Rosický, Stephen Carr and Gaël Clichy (5092897108).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "West Ham United Vs Manchester City (24366253689).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "West Ham United Vs Manchester City (24366292089).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "West Ham United Vs Manchester City (24642305591).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Xabi Alonso goal celebration Euro 2012 vs France.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Community Shield 20 - Gael Clichy throw in (14881951701).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Manuel Pellegrini\")"
+  ],
+  [
+   "Token Clichy Shot.jpg",
+   "description: another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gael Clichy, Premier League parade 11-12 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gael_Clichy,_Premier_League_parade_11-12_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Gael_Clichy%2C_Premier_League_parade_11-12_%28cropped%29.jpg/500px-Gael_Clichy%2C_Premier_League_parade_11-12_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 689,
+    "original": false
+   },
+   "original": {
+    "w": 1008,
+    "h": 1389,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Gael_Clichy%2C_Premier_League_parade_11-12_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Stuart Grout from Manchester, UK",
+   "date": "2012-05-14",
+   "object": "Gael Clichy, Premier League parade 11-12 (cropped)",
+   "desc": "Gael Clichy in May 2012 following Manchester City's victorious Premier League season",
+   "cats": [
+    "2012 Manchester City F.C. Premier League title victory parade",
+    "Gaël Clichy"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gaël Clichy"
+    ]
+   ],
+   "photoKey": "gaelclichypremierleagueparade1112",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1008 x 1389: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Gaël Clichy (5092272683).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ga%C3%ABl_Clichy_(5092272683).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Ga%C3%ABl_Clichy_%285092272683%29.jpg/500px-Ga%C3%ABl_Clichy_%285092272683%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Ga%C3%ABl_Clichy_%285092272683%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2010-10-16 16:42",
+   "object": "Gaël Clichy (5092272683)",
+   "desc": "Arsenal v Birmingham City The Emirates 16 October 2010 (2-1)",
+   "cats": [
+    "Gaël Clichy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gaël Clichy"
+    ]
+   ],
+   "photoKey": "gaelclichy5092272683",
+   "photoNumber": "5092272683",
+   "passed": [
+    "in his own category \"Gaël Clichy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Gael Clichy, Premier League parade 11-12.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gael_Clichy,_Premier_League_parade_11-12.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Gael_Clichy%2C_Premier_League_parade_11-12.jpg/500px-Gael_Clichy%2C_Premier_League_parade_11-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 422,
+    "original": false
+   },
+   "original": {
+    "w": 1872,
+    "h": 1581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Gael_Clichy%2C_Premier_League_parade_11-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Stuart Grout from Manchester, UK",
+   "date": "2012-05-14",
+   "object": "Gael Clichy, Premier League parade 11-12",
+   "desc": "Gael Clichy in May 2012 following Manchester City's victorious Premier League season",
+   "cats": [
+    "2012 Manchester City F.C. Premier League title victory parade",
+    "Gaël Clichy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gaël Clichy"
+    ]
+   ],
+   "photoKey": "gaelclichypremierleagueparade1112",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gaël Clichy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1872 x 1581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Portrait extrait de la vidéo Gaël Clichy, Le Frenchie devenu ROI d'Angleterre - Zack en Roue Libre.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_extrait_de_la_vid%C3%A9o_Ga%C3%ABl_Clichy,_Le_Frenchie_devenu_ROI_d%27Angleterre_-_Zack_en_Roue_Libre.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Portrait_extrait_de_la_vid%C3%A9o_Ga%C3%ABl_Clichy%2C_Le_Frenchie_devenu_ROI_d%27Angleterre_-_Zack_en_Roue_Libre.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 488,
+    "h": 747,
+    "original": true
+   },
+   "original": {
+    "w": 488,
+    "h": 747,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Portrait_extrait_de_la_vid%C3%A9o_Ga%C3%ABl_Clichy%2C_Le_Frenchie_devenu_ROI_d%27Angleterre_-_Zack_en_Roue_Libre.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "ZackNani",
+   "date": "2024-03-14",
+   "object": "Portrait extrait de la vidéo Gaël Clichy, Le Frenchie devenu ROI d'Angleterre - Zack en Roue Libre",
+   "desc": "Portrait de Gaël Clichy en 2024",
+   "cats": [
+    "Gaël Clichy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gaël Clichy"
+    ]
+   ],
+   "photoKey": "portraitextraitdelavideogaelclichylefrenchiedevenuroidangleterrezackenrouelibre",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gaël Clichy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "488 x 747: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:04:45.918Z"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "Q235159",
+ "name": "Giuseppe Bergomi",
+ "era": "everyone else",
+ "rank": 848,
+ "category": "Giuseppe Bergomi",
+ "categoriesOnRecord": [
+  "Giuseppe Bergomi"
+ ],
+ "p18": [
+  "Giuseppe Bergomi.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Giuseppe Bergomi"
+   ],
+   "files": 7,
+   "skipped": [
+    [
+     "Monument to Cristina Trivulzio di Belgiojoso (Milan)",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:02:09.822Z"
+}

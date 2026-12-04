@@ -1,0 +1,66 @@
+{
+ "id": "Q310635",
+ "name": "Rodrigo Palacio",
+ "era": "stopped in 2015 or later",
+ "rank": 958,
+ "category": "Rodrigo Palacio",
+ "categoriesOnRecord": [
+  "Rodrigo Palacio"
+ ],
+ "p18": [
+  "Palacio in the final of the World Cup 2014 -2014-07-13 (40).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 1,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rodrigo Palacio"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Abate and Palacio Inter-Milan february 2013.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (40).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Rodrigo Palacio - Uruguay vs Argentina.png",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Schelotto goal celebration Inter-Milan february 2013 01.jpg",
+   "another player's last name",
+   "schelotto"
+  ]
+ ],
+ "doubts": [
+  [
+   "Argentina NT team line-up against Uruguay.jpg",
+   "its text names another player",
+   "\"jose maria basanta\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:07:09.921Z"
+}

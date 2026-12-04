@@ -1,0 +1,43 @@
+{
+ "id": "Q543488",
+ "name": "Ryuichi Sugiyama",
+ "era": "everyone else",
+ "rank": 765,
+ "category": "Ryuichi Sugiyama",
+ "categoriesOnRecord": [
+  "Ryuichi Sugiyama"
+ ],
+ "p18": [
+  "Ryuichi Sugiyama 1964 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "shown for another player": 1,
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ryuichi Sugiyama"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Ryuichi Sugiyama and Dettmar Cramer 1964.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T15:55:15.075Z"
+}
