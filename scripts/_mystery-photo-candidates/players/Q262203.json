@@ -471,5 +471,16 @@
   "clean": 1,
   "best": "Fatih Terim 2018.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q262203 filetype:bitmap filew:>499",
+  "found": 18,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:52:41.717Z"
  }
 }

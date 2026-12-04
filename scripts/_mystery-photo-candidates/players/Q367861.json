@@ -1739,5 +1739,16 @@
   "clean": 1,
   "best": "Jordan Ayew England v Ghana 23 June 2026-247.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q367861 filetype:bitmap filew:>499",
+  "found": 41,
+  "removed": {
+   "already in his list, or already set aside there": 38,
+   "it depicts another player too": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T21:53:09.148Z"
  }
 }

@@ -372,18 +372,58 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 4,
+   "file": "Solman.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Solman.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Solman.JPG/500px-Solman.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 647,
+    "original": false
+   },
+   "original": {
+    "w": 1406,
+    "h": 1819,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Solman.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Thom32 at English Wikipedia",
+   "date": "27 May 2007 (original upload date)",
+   "object": "Solman",
+   "desc": "I took this photo",
+   "cats": [
+    "Sol Campbell"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "solman",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1406 x 1819: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-04T16:05:53.958Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:49:56.996Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q214734 filetype:bitmap filew:>499",
+  "found": 29,
+  "removed": {
+   "already in his list, or already set aside there": 27,
+   "art, by its name": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:50:13.755Z"
  }
 }

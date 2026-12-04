@@ -128,6 +128,16 @@
    "Argentina NT team line-up against Uruguay.jpg",
    "its text names another player",
    "\"jose maria basanta\""
+  ],
+  [
+   "Jakob Jantscher64.JPG",
+   "depicts: also in a category of another player (\"Jakob Jantscher in 2012\")",
+   ""
+  ],
+  [
+   "Testspiel24.JPG",
+   "depicts: also in a category of another player (\"Andreas Ulmer in 2012\")",
+   ""
   ]
  ],
  "candidates": [
@@ -214,5 +224,18 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q436230 filetype:bitmap filew:>499",
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "it depicts another player too": 7,
+   "also in another person's category": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:53:29.717Z"
  }
 }
