@@ -1006,5 +1006,37 @@
   "clean": 3,
   "best": "Unai Simon France v Spain 7.24.26-066.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 18,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "file name: another player's whole name": 1,
+   "a scene, by its text": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:28:34.542Z"
  }
 }
