@@ -1146,7 +1146,7 @@ if (PHASE === 'sheet') {
     if (pick) picks.push({ id, man, c: pick.c, how: pick.how, top: !!t, good: !!g }); else none.push(man);
   }
   // REVIEW=1: only the top-level frames, as Alex's approve/reject page.
-  if (process.env.REVIEW) { const kept = picks.filter((x) => x.top); none.length = 0; picks.length = 0; picks.push(...kept); }
+  if (process.env.REVIEW) { const kept = picks.filter((x) => (process.env.REVIEW === 'good' ? !x.top && x.good : x.top)); none.length = 0; picks.length = 0; picks.push(...kept); }
   measureHeads(picks.map((x) => thumbPath(x.id, x.c)));
   const tops = [], good = [], short = [];
   for (const x of picks) {
@@ -1174,12 +1174,13 @@ h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:22px;margin:28px 0
 <h2>Best we have, but not good enough (${short.length})</h2><p>Each player's best frame, and why it falls short. These need a better photo.</p><div class="g">${short.map((x) => card(x, x.why)).join('')}</div>
 <h2>No frame passes at all (${none.length})</h2><p>${none.map((x) => esc(x.name)).join(' · ')}</p></body></html>`;
   const sheetOut = `${WORK}/${process.env.SHEET_OUT || 'cloud-picks.html'}`;
-  writeFileSync(sheetOut, process.env.REVIEW ? reviewPage(tops, { esc, m, card }) : html);
+  const shown = process.env.REVIEW === 'good' ? good : tops;
+  writeFileSync(sheetOut, process.env.REVIEW ? reviewPage(shown, { esc, m, card, near: process.env.REVIEW === 'good' }) : html);
   // With REVIEW, the review set beside it: per player the exact picture and
   // crop the page shows, in the shape apply-mystery-photo-approvals.mjs reads.
   if (process.env.REVIEW) {
     const r4 = (v) => Math.round(v * 1e4) / 1e4;
-    const set = tops.map((x) => { const y = yearOf(x.c.date), born = byId.get(x.id)?.born; return { id: x.id, name: x.man.name, file: x.c.file, page: x.c.page, crop: { x: r4(x.k.x), y: r4(x.k.y), s: r4(x.k.s) }, face: { x: x.face.x, y: x.face.y, w: x.face.w, h: x.face.h }, how: x.c.how, names: !x.how, look: x.how || null, date: x.c.date || null, dateFits: y == null || !born ? null : y >= born + 15 && y <= 2026, wholeHead: x.whole }; });
+    const set = shown.map((x) => { const y = yearOf(x.c.date), born = byId.get(x.id)?.born; return { id: x.id, name: x.man.name, file: x.c.file, page: x.c.page, crop: { x: r4(x.k.x), y: r4(x.k.y), s: r4(x.k.s) }, face: { x: x.face.x, y: x.face.y, w: x.face.w, h: x.face.h }, how: x.c.how, names: !x.how, look: x.how || null, date: x.c.date || null, dateFits: y == null || !born ? null : y >= born + 15 && y <= 2026, wholeHead: x.whole }; });
     writeFileSync(sheetOut.replace(/\.html$/, '-set.json'), JSON.stringify(set, null, 1) + '\n');
   }
   console.log(`${sheetOut}: ${tops.length} at the top level, ${good.length} good, ${short.length} short of the bar, ${none.length} with nothing`);
@@ -1421,13 +1422,13 @@ if (PHASE === 'summary') {
 // Alex's verdicts are kept in the published page's shared store (collection
 // "verdicts", one document per player id: { v: 'yes' | 'no', file, why, at }),
 // which the session reads back; nothing here goes live by itself.
-function reviewPage(tops, { esc, m }) {
+function reviewPage(tops, { esc, m, near = false }) {
   const groups = ERAS.map((e) => ({ e, xs: tops.filter((x) => x.man.era === e) })).filter((g) => g.xs.length);
   const card = (x) => {
-    const notes = [x.how, topOld(x.c, x.man) ? `from ${yearOf(x.c.date) || 'no date'}: does he still look like this?` : ''].filter(Boolean);
+    const notes = [near ? x.why : '', x.how, topOld(x.c, x.man) ? `from ${yearOf(x.c.date) || 'no date'}: does he still look like this?` : ''].filter(Boolean);
     return `<article class="c${x.how ? ' look' : ''}" data-id="${esc(x.id)}" data-file="${esc(x.c.file)}" data-name="${esc(x.man.name)}"><a href="${esc(x.c.page)}" target="_blank" rel="noopener" title="Open on Commons"><img loading="lazy" alt="${esc(x.man.name)}" src="${x.src}"></a><h3>${esc(x.man.name)}${isNow(x.man) ? '<span class="tag">now</span>' : ''}</h3><p class="meta">${yearOf(x.c.date) || 'undated'} · circle ${x.px} px · turn ${m(x.c).yaw}° · tilt ${m(x.c).pitch}° · sharp ${m(x.c).sharp} · face ${Math.round(facePxOrig(x.c))} px</p>${notes.map((n) => `<p class="f">${esc(n)}</p>`).join('')}<div class="b"><button class="yes" data-v="yes" type="button">Approve</button><button class="no" data-v="no" type="button">Reject</button></div><div class="why" hidden>${['not him', 'bad crop', 'looks too old', 'not top level', 'other'].map((w) => `<button type="button" data-why="${w}">${w}</button>`).join('')}</div></article>`;
   };
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mystery photo review</title>
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${near ? 'Mystery photo near-misses' : 'Mystery photo review'}</title>
 <style>:root{--bg:#e7e4df;--ink:#121110;--panel:#fff;--mute:#5b5650;--line:#d3cec7;--brick:#c8371e;--ok:#1f7a3f;--okbg:#e3f1e7;--nobg:#f6e3df}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171513;--ink:#eeeae4;--panel:#221f1c;--mute:#a9a39b;--line:#3a3531;--ok:#5cc985;--okbg:#18301f;--nobg:#3a1d17;--brick:#ee6a50}}
 :root[data-theme=dark]{--bg:#171513;--ink:#eeeae4;--panel:#221f1c;--mute:#a9a39b;--line:#3a3531;--ok:#5cc985;--okbg:#18301f;--nobg:#3a1d17;--brick:#ee6a50}
@@ -1446,8 +1447,8 @@ h1{font-size:28px;line-height:1.1;margin:24px 0 8px}h2{font-size:20px;margin:28p
 .why{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.why button{font-size:11.5px;padding:2px 8px}.why button[aria-pressed=true]{background:var(--brick);color:#fff;border-color:var(--brick)}
 .tag{display:inline-block;font-size:10px;padding:0 5px;border:1px solid var(--brick);color:var(--brick);border-radius:8px;margin-left:5px;vertical-align:middle;font-weight:400}
 .warn{color:var(--brick);font-weight:600}a{color:inherit}.hide{display:none}[hidden]{display:none!important}</style></head><body>
-<h1>Mystery photo review</h1>
-<p class="lead">${tops.length} players have a photo at your top level. Approve or reject each one; your choices save as you tap, and I read them back from here. Tap a face to open it on Commons. A dashed red border means the photo came from a second look (its file name does not spell out his name), so check it is him. A red year line on a current player means an older photo: does he still look like this? Nothing goes live until you approve it, and approved photos still go to the Mac's import with the exact crop you see.</p>
+<h1>${near ? 'Mystery photo near-misses' : 'Mystery photo review'}</h1>
+<p class="lead">${near ? `${tops.length} players whose best photo narrowly misses your top-level numbers (the red line says which check it misses). Your verdicts showed the numbers do not decide it: your eye does.` : `${tops.length} players have a photo at your top level.`} Approve or reject each one; your choices save as you tap, and I read them back from here. Tap a face to open it on Commons. A dashed red border means the photo came from a second look (its file name does not spell out his name), so check it is him. A red year line on a current player means an older photo: does he still look like this? Nothing goes live until you approve it, and approved photos still go to the Mac's import with the exact crop you see.</p>
 <div class="bar"><span class="n" id="count">0 of ${tops.length} decided</span><span class="s" id="split"></span><span class="s" id="state">Connecting…</span><div class="flt" role="group" aria-label="Show"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="open" aria-pressed="false">Undecided</button><button type="button" data-f="yes" aria-pressed="false">Approved</button><button type="button" data-f="no" aria-pressed="false">Rejected</button></div></div>
 ${groups.map((g) => `<section><h2>${esc(g.e)} (${g.xs.length})</h2><div class="g">${g.xs.map(card).join('')}</div></section>`).join('')}
 <script>
