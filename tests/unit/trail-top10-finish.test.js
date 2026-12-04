@@ -242,7 +242,7 @@ describe('Top 10: the ten are on the card, in one column', () => {
     const html = top10();
     expect(html).not.toMatch(/t10-board|t10-cell|t10-q"|t10-q-title|t10-wrong/);
     expect((html.match(/<section class="rc/g) || []).length).toBe(1);
-    expect(html).toContain('<section class="rc is-bare" aria-label="Top 10: 7 out of 10">');
+    expect(html).toContain('<section class="rc is-bare is-top10" aria-label="Top 10: 7 out of 10">');
     expect(html).toContain('<div class="rc-hero is-foot"><div class="rc-num"><b>7</b><span>/10</span></div>');
     expect(html).toContain('<div class="rc-v">Past halfway</div>');
     // the XP is the card under the list since 28 Nov 2026, not a line on the result card
@@ -301,7 +301,7 @@ describe('Top 10: the ten are on the card, in one column', () => {
     t10Day({ picks: [...FIRST(2), ...picks(['z1', 'n1', 'z2', 'z3'])], score: 2 });
     const html = top10();
     expect(html).toContain('<div class="rc-v">Out of lives</div>');
-    expect(html).toMatch(/<\/ol><div class="rc-tried" aria-label="Not in the ten"><span><s>z1<\/s><\/span><span><s>z2<\/s><\/span><span><s>z3<\/s><\/span><span class="is-close">n1<em> 11th<\/em><\/span><\/div><\/div>/);
+    expect(html).toMatch(/<\/ol><div class="rc-tried" role="group" aria-label="Not in the ten"><span><s>z1<\/s><\/span><span><s>z2<\/s><\/span><span><s>z3<\/s><\/span><span class="is-close">n1<em> 11th<\/em><\/span><\/div><\/div>/);
   });
   it('the header: the game named once, "The list, in full", the streak chip where the lives were', () => {
     t10Day({ picks: FIRST(7), gaveUp: true, score: 7 });

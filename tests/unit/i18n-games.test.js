@@ -389,6 +389,13 @@ const { formatAsOf } = await import('../../src/lib/top10.js');
 // The Trail row number gains font-variant-numeric:tabular-nums after flex-shrink:0. Its width
 // stays 12px for careers of nine clubs or fewer, which is every career these entries render, so
 // that one substitution (18 spans) is the whole change.
+// INTENDED CHANGE, 4 Dec 2026 (Top 10's finish card: the names not in the ten are a named group).
+// The card's .rc-tried gains role="group" before its aria-label, because an aria-label on a plain
+// div is not announced. That one substitution on the three finished "top10: ..." entries that
+// have misses is the whole change; every other entry is byte-identical. No printed words move.
+// INTENDED CHANGE, 4 Dec 2026 (Top 10's score is smaller, its card only; Alex, with HQ's 56px).
+// The Top 10 card passes kind "top10", so its section's class is "rc is-bare is-top10". That one
+// substitution on the five finished "top10: ..." entries is the whole change; the size is CSS.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-games.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 const html2 = (node) => renderToStaticMarkup(React.createElement(React.Fragment, null, node));
