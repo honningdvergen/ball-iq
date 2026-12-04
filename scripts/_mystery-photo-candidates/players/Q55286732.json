@@ -834,5 +834,275 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:35:12.562Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 302,
+  "removed": {
+   "already in his lists": 78,
+   "also in another person's category": 79,
+   "under 400 px, or very wide": 55,
+   "face: profile: not facing the camera": 38,
+   "not sharp enough (under 600)": 4,
+   "face: low face confidence": 2,
+   "face: no face": 10,
+   "face: more than one face": 24,
+   "face: lookingDown": 6,
+   "face: soft or blurred face": 2,
+   "face: a scene, not a portrait (\"Supporters\")": 1
+  },
+  "measured": 90,
+  "kept": 3,
+  "list": [
+   {
+    "order": 64,
+    "file": "FC RB Salzburg gegen LASK (14. Februar 2020) 82.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_LASK_(14._Februar_2020)_82.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/FC_RB_Salzburg_gegen_LASK_%2814._Februar_2020%29_82.jpg/500px-FC_RB_Salzburg_gegen_LASK_%2814._Februar_2020%29_82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 600,
+     "original": false
+    },
+    "original": {
+     "w": 2907,
+     "h": 3486,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/FC_RB_Salzburg_gegen_LASK_%2814._Februar_2020%29_82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2020-02-14 18:55:39",
+    "object": "FC RB Salzburg gegen LASK (14. Februar 2020) 82",
+    "desc": "Österreichische Bundesliga 19. Runde",
+    "cats": [
+     "FC RB Salzburg gegen LASK (14. Februar 2020)",
+     "Noah Okafor in 2020"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Noah Okafor",
+      "Noah Okafor in 2020"
+     ]
+    ],
+    "photoKey": "fcrbsalzburggegenlask14februar202082",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Noah Okafor in 2020\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2020, after he was 15",
+     "2907 x 3486: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 0,
+      "roll": 1,
+      "eyes": 2,
+      "noseOffset": 0.001,
+      "sharp": 806,
+      "quality": null,
+      "lum": 157,
+      "faceShare": 0.529,
+      "pitch": 2,
+      "faces": 1,
+      "facePx": 265
+     },
+     "face": {
+      "x": 0.23200178146362305,
+      "y": 0.22947661578655243,
+      "w": 0.5293471813201904,
+      "h": 0.4411485195159912,
+      "conf": 0.8433092832565308
+     },
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "s": 1,
+      "side": 2907,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 89,
+     "rank": 1
+    }
+   },
+   {
+    "order": 49,
+    "file": "FC RB Salzburg gegen LASK (14. Februar 2020) 81.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_LASK_(14._Februar_2020)_81.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/FC_RB_Salzburg_gegen_LASK_%2814._Februar_2020%29_81.jpg/500px-FC_RB_Salzburg_gegen_LASK_%2814._Februar_2020%29_81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 683,
+     "original": false
+    },
+    "original": {
+     "w": 2843,
+     "h": 3884,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/FC_RB_Salzburg_gegen_LASK_%2814._Februar_2020%29_81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2020-02-14 18:55:39",
+    "object": "FC RB Salzburg gegen LASK (14. Februar 2020) 81",
+    "desc": "Österreichische Bundesliga 19. Runde",
+    "cats": [
+     "FC RB Salzburg gegen LASK (14. Februar 2020)",
+     "Noah Okafor in 2020"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Noah Okafor",
+      "Noah Okafor in 2020"
+     ]
+    ],
+    "photoKey": "fcrbsalzburggegenlask14februar202081",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Noah Okafor in 2020\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2020, after he was 15",
+     "2843 x 3884: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 2,
+      "roll": 2,
+      "eyes": 2,
+      "noseOffset": 0.019,
+      "sharp": 862,
+      "quality": null,
+      "lum": 164,
+      "faceShare": 0.492,
+      "pitch": 2,
+      "faces": 1,
+      "facePx": 246
+     },
+     "face": {
+      "x": 0.24000467360019684,
+      "y": 0.19850116968154907,
+      "w": 0.491660475730896,
+      "h": 0.3598668575286865,
+      "conf": 0.8551049828529358
+     },
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "s": 1,
+      "side": 2843,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 88,
+     "rank": 2
+    }
+   },
+   {
+    "order": 56,
+    "file": "FC Red Bull Salzburg gegen LASK (3.10.2021) 84.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_LASK_(3.10.2021)_84.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/FC_Red_Bull_Salzburg_gegen_LASK_%283.10.2021%29_84.jpg/500px-FC_Red_Bull_Salzburg_gegen_LASK_%283.10.2021%29_84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 779,
+     "original": false
+    },
+    "original": {
+     "w": 1956,
+     "h": 3048,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/FC_Red_Bull_Salzburg_gegen_LASK_%283.10.2021%29_84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2021-10-03 16:38:38",
+    "object": "FC Red Bull Salzburg gegen LASK (3.10.2021) 84",
+    "desc": "Österreichische Bundesliga 10. Runde",
+    "cats": [
+     "FC Red Bull Salzburg gegen LASK (3.10.2021)",
+     "Noah Okafor in 2021"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Noah Okafor",
+      "Noah Okafor in 2021"
+     ]
+    ],
+    "photoKey": "fcredbullsalzburggegenlask310202184",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Noah Okafor in 2021\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2021, after he was 15",
+     "1956 x 3048: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -8,
+      "roll": -4,
+      "eyes": 2,
+      "noseOffset": 0.042,
+      "sharp": 918,
+      "quality": null,
+      "lum": 165,
+      "faceShare": 0.42,
+      "pitch": 7,
+      "faces": 1,
+      "facePx": 102
+     },
+     "face": {
+      "x": 0.26956525444984436,
+      "y": 0.09501929581165314,
+      "w": 0.20423227548599243,
+      "h": 0.13108259439468384,
+      "conf": 0.8307196497917175
+     },
+     "crop": {
+      "x": 0.1433,
+      "y": 0,
+      "s": 0.4863,
+      "side": 951,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 71,
+     "rank": 3
+    }
+   }
+  ],
+  "at": "2026-12-04T08:44:15.314Z",
+  "sharpFloor": 600
  }
 }
