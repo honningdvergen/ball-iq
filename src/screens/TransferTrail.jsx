@@ -682,7 +682,7 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
       {done && stitch && (
         <div style={{ marginTop: 18, textAlign: "center" }}>
           <div style={{ fontSize: 13, color: "var(--t2)" }}>{t("trail.itWas")}</div>
-          <div style={{ fontSize: 26, fontWeight: 900, color: "var(--t1)", marginTop: 2 }}>
+          <div style={{ fontSize: 26, fontWeight: 800, color: "var(--t1)", marginTop: 2 }}>
             {(player.display || []).join(" ")}
           </div>
           <stitch.Done won={won} clubsUsed={clubsUsed} />

@@ -494,7 +494,7 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
             {/* brand hero */}
             <div className="biql-hero" style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', textAlign: 'center', padding: '10px 0' }}>
               <img src="/icon-192.png" alt="Ball IQ" className="biql-ball" width="104" height="104" style={{ width: 104, height: 104, borderRadius: 26 }} />
-              <div className="biql-wm" style={{ fontSize: 34, fontWeight: 900, letterSpacing: '-0.025em', color: '#fff', marginTop: 22 }}>Ball&nbsp;<span style={{ color: C.green }}>IQ</span></div>
+              <div className="biql-wm" style={{ fontSize: 34, fontWeight: 800, letterSpacing: '-0.025em', color: '#fff', marginTop: 22 }}>Ball&nbsp;<span style={{ color: C.green }}>IQ</span></div>
               <h1 style={{ margin: '14px 0 0', maxWidth: '15ch', fontSize: 26, fontWeight: 800, lineHeight: 1.12, letterSpacing: '-0.02em', color: '#fff' }}>{heroTitle}</h1>
               <p style={{ margin: '12px 0 0', maxWidth: '30ch', fontSize: 14.5, lineHeight: 1.5, color: C.t2 }}>{heroSub}</p>
             </div>

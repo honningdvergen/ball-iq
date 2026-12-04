@@ -17,7 +17,7 @@
 .rc-site{flex:none;font-weight:800;color:rgba(255,255,255,0.92);-webkit-text-fill-color:rgba(255,255,255,0.92);}
 .rc-hero{display:flex;align-items:center;gap:16px;margin-top:20px;min-height:72px;}
 .rc-num{flex:none;display:flex;align-items:baseline;font-variant-numeric:tabular-nums;}
-.rc-num b{font-size:72px;line-height:0.86;font-weight:900;letter-spacing:-0.05em;}
+.rc-num b{font-size:72px;line-height:0.86;font-weight:800;letter-spacing:-0.05em;}
 .rc-num > span{margin-left:2px;font-size:27px;font-weight:800;letter-spacing:-0.03em;color:rgba(255,255,255,0.5);-webkit-text-fill-color:rgba(255,255,255,0.5);}
 /* A lost guess game: no score, so the answer's name carries the size the number would have. */
 .rc-hero.is-name{min-height:0;margin-top:18px;}
@@ -98,7 +98,7 @@
 .rc-kicks.is-many{gap:4px;}
 .rc-kicks.is-many .rc-k{flex:1 1 0;width:auto;max-width:24px;}
 .rc-kicks.is-many .rc-k i{width:100%;height:auto;aspect-ratio:1;}
-.rc-badge{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:18px;margin-right:7px;padding:0 4px;box-sizing:border-box;border-radius:5px;font-size:12px;line-height:1;font-weight:900;letter-spacing:0.02em;vertical-align:1px;height:20px;}/* 12, not 9: nothing under 12 (design batch 3, 2 Dec 2026) */
+.rc-badge{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:18px;margin-right:7px;padding:0 4px;box-sizing:border-box;border-radius:5px;font-size:12px;line-height:1;font-weight:800;letter-spacing:0.02em;vertical-align:1px;height:20px;}/* 12, not 9: nothing under 12 (design batch 3, 2 Dec 2026) */
 /* TWO MORE PICTURES FOR THE CARD (25 Nov 2026): Transfer Trail's clubs and Top
    10's ten. Alex, shown both finishes in the layout Footle has: "Yes, both".
    They live here and not in a game's own stylesheet because Transfer Trail has
