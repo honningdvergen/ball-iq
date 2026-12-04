@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T08:28:24.613Z",
+ "generated": "2026-12-04T08:40:00.744Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -1896,8 +1896,8 @@
   }
  ],
  "requests": {
-  "lines": 22652,
-  "ok": 22385,
+  "lines": 22961,
+  "ok": 22694,
   "s429": 2,
   "s503": 35,
   "noAnswer": 0
@@ -5312,9 +5312,9 @@
  },
  "secondLook": {
   "note": "a separate list the Mac import does not read; for the owner to judge by eye",
-  "looked": 277,
-  "withKept": 8,
-  "kept": 10
+  "looked": 323,
+  "withKept": 10,
+  "kept": 12
  },
  "photographers": {
   "looked": 1305,
