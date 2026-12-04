@@ -417,6 +417,131 @@
    "Harry Maguire Manchester United 16 April 2022.jpg",
    "description: another player's last name",
    "trafford"
+  ],
+  [
+   "Manchester United v Leicester City, 2 April 2022 (48).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Norwich City, 16 April 2022 (21).jpg",
+   "depicts: also in a category of another player (\"Teemu Pukki\")",
+   ""
+  ],
+  [
+   "Manchester United v Liverpool, 24 October 2021 (15).jpg",
+   "depicts: also in a category of another player (\"Luke Shaw in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Leeds United, 14 August 2021 (29).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Everton, 7 August 2021 (37).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Middlesbrough, 4 February 2022 (08).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "2022 FIFA World Cup England 6–2 Iran - (22).jpg",
+   "depicts: also in a category of another player (\"Ali Karimi (1994) in 2022\")",
+   ""
+  ],
+  [
+   "Manchester United v Wolverhampton Wanderers, 3 January 2022 (07).jpg",
+   "depicts: also in a category of another player (\"Conor Coady\")",
+   ""
+  ],
+  [
+   "Manchester United v Liverpool, 24 October 2021 (23).jpg",
+   "depicts: also in a category of another player (\"Diogo Jota\")",
+   ""
+  ],
+  [
+   "Manchester United v Arsenal, 2 December 2021 (01).jpg",
+   "depicts: also in a category of another player (\"David de Gea in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Atalanta BC, 20 October 2021 (33).jpg",
+   "depicts: also in a category of another player (\"Aaron Wan-Bissaka in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Norwich City, 16 April 2022 (26).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Manchester City, 6 November 2021 (08) (cropped).jpg",
+   "depicts: also in a category of another player (\"İlkay Gündoğan in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Arsenal, 2 December 2021 (08).jpg",
+   "depicts: also in a category of another player (\"Pierre-Emerick Aubameyang\")",
+   ""
+  ],
+  [
+   "Manchester United v Norwich City, 16 April 2022 (38).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Manchester City, 6 November 2021 (03).jpg",
+   "depicts: also in a category of another player (\"David de Gea in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Arsenal, 2 December 2021 (05).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Liverpool, 24 October 2021 (01).jpg",
+   "depicts: also in a category of another player (\"David de Gea in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Newcastle United, 11 September 2021 (02).jpg",
+   "depicts: also in a category of another player (\"Nemanja Matić in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Atalanta BC, 20 October 2021 (02).jpg",
+   "depicts: also in a category of another player (\"David de Gea in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Leicester City, 2 April 2022 (39).jpg",
+   "depicts: also in a category of another player (\"Nemanja Matić in 2022\")",
+   ""
+  ],
+  [
+   "Manchester United v Newcastle United, 11 September 2021 (47).jpg",
+   "depicts: also in a category of another player (\"Donny van de Beek in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Newcastle United, 11 September 2021 (06).jpg",
+   "depicts: also in a category of another player (\"David de Gea in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Newcastle United, 11 September 2021 (12).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "دیدار تیم‌های فوتبال ایران و انگلیس- جام جهانی ۲۰۲۲ (28).jpg",
+   "depicts: also in a category of another player (\"Ali Karimi (1994) in 2022\")",
+   ""
   ]
  ],
  "candidates": [
@@ -876,20 +1001,62 @@
     "score": 38,
     "rank": 1
    }
+  },
+  {
+   "order": 8,
+   "file": "Bc9i8882.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bc9i8882.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Bc9i8882.jpg/500px-Bc9i8882.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Bc9i8882.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-11",
+   "object": "Bc9i8882",
+   "desc": "Croatia v England at the 2018 FIFA World Cup",
+   "cats": [
+    "2018 FIFA World Cup Match 62, Croatia v England",
+    "Harry Maguire in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bc9i8882",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 7,
  "at": "2026-12-02T20:08:27.329Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:30:36.059Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 6,
-  "pass": 1,
-  "clean": 0,
-  "best": "Harry Maguire.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -1006,5 +1173,29 @@
   "list": [],
   "single": false,
   "at": "2026-12-03T19:43:46.716Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q165772 filetype:bitmap filew:>499",
+  "found": 172,
+  "removed": {
+   "it depicts another player too": 81,
+   "already in his list, or already set aside there": 64,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "description: another player's last name": 8,
+   "also in another person's category": 17
+  },
+  "added": 1,
+  "at": "2026-12-04T17:47:41.294Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:48:40.925Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 1,
+  "clean": 0,
+  "best": "Harry Maguire.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

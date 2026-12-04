@@ -124,7 +124,45 @@
     "828 x 1555: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -7,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.021,
+     "sharp": 197,
+     "quality": null,
+     "lum": 120,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.47001874446868896,
+     "y": 0.09673532098531723,
+     "w": 0.15934550762176514,
+     "h": 0.08484069257974625,
+     "conf": 0.8174079060554504
+    },
+    "crop": {
+     "x": 0.3692,
+     "y": 0.0275,
+     "s": 0.3794,
+     "side": 314,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 38,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -167,9 +205,31 @@
     "1000 x 676: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-04T16:05:37.894Z"
+ "at": "2026-12-04T16:05:37.894Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:48:27.203Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "JM Guti.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

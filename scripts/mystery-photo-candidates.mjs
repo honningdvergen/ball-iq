@@ -70,8 +70,8 @@ import { join, resolve } from 'path';
 import { withCareerFixes } from '../src/lib/mysteryCareer.js';
 import { normaliseName } from '../src/lib/mysteryPlayer.js';
 import { photoPass, API, ART, SCENE, FREE, NOTFREE, title, yearOf } from './lib/mystery-photo-rules.mjs';
-import { wholeNames, nameIndex, subcategorySkip, identityDoubt, namesWhole, oneWordNameAlone, sameAsAny, careerYears, eraOf, ERAS, photoKey, photoNumber, otherPlayerIn } from './lib/mystery-photo-identity.mjs';
-import { peopleIndex, knownNames, nameSources, fileNameDoubt, otherInDescription } from './lib/mystery-photo-people.mjs';
+import { wholeNames, nameIndex, subcategorySkip, identityDoubt, namesWhole, oneWordNameAlone, sameAsAny, careerYears, eraOf, ERAS, photoKey, photoNumber, otherPlayerIn, nameCarriedOn, relativeIn, otherCategory } from './lib/mystery-photo-identity.mjs';
+import { peopleIndex, knownNames, nameSources, fileNameDoubt, otherInDescription, otherInFileName } from './lib/mystery-photo-people.mjs';
 import { politeWiki } from './lib/polite-wiki.mjs';
 import { STADIUM_LEAGUES } from '../src/data/stadiums.js';
 import { CLUB_NICKNAMES } from '../src/lib/clubSearch.js';
@@ -79,7 +79,7 @@ import { headCrop } from '../src/lib/photoCrop.js';
 import { SHIRT, YAW_MAX, SHARP_MIN } from './lib/mystery-photo-rules.mjs';
 
 const [OUT, PHASE, ...ARGS] = process.argv.slice(2);
-if (!OUT || !['plan', 'candidates', 'summary', 'faces', 'sheet', 'wider', 'photographers', 'second', 'secondsheet', 'third', 'onename', 'facelook'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-candidates.mjs <outdir> plan | candidates [all|now|recent|older|ids…] [--check] [--fetch-thumbs] | summary | faces [ids…] | sheet | wider [ids…] [--check] | photographers [ids…] [--check] | second [ids…] [--check] | secondsheet | third [ids…] [--check] | onename [--check] | facelook [ids…] [--check]'); process.exit(1); }
+if (!OUT || !['plan', 'candidates', 'summary', 'faces', 'sheet', 'wider', 'photographers', 'second', 'secondsheet', 'third', 'onename', 'facelook', 'depicts'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-candidates.mjs <outdir> plan | candidates [all|now|recent|older|ids…] [--check] [--fetch-thumbs] | summary | faces [ids…] | sheet | wider [ids…] [--check] | photographers [ids…] [--check] | second [ids…] [--check] | secondsheet | third [ids…] [--check] | onename [--check] | facelook [ids…] [--check] | depicts [ids…] [--check]'); process.exit(1); }
 const WORK = process.env.WORK || join(OUT, 'work');
 const DATA_REF = process.env.DATA_REF || null;
 const CHECK = ARGS.includes('--check');
@@ -440,8 +440,8 @@ function candidate(m, i, player, names) {
     licence: m.licence, author: m.author, date: m.date || null, object: m.object || '', desc: m.desc || '', cats: m.cats,
     how, paths: m.paths, photoKey: photoKey(m.file), photoNumber: photoNumber(m.file), ...(m.query && { query: m.query }), ...(m.uploader && { uploader: m.uploader }),
     passed: [
-      how === 'photographer' ? `found among the uploads of Commons user "${m.uploader}", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text` : how === 'commons search' ? `found by a search of all of Commons for "${m.query}", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text` : how === 'P18' ? 'his own Wikidata image (P18)' : how === 'category' ? `in his own category "${m.paths.find((p) => p.length === 1)?.[0]}"` : `in "${m.paths[0].join(' > ')}", a subcategory whose title names him`,
-      `his whole name in its ${where}`,
+      how === 'commons depicts' ? 'tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches' : how === 'photographer' ? `found among the uploads of Commons user "${m.uploader}", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text` : how === 'commons search' ? `found by a search of all of Commons for "${m.query}", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text` : how === 'P18' ? 'his own Wikidata image (P18)' : how === 'category' ? `in his own category "${m.paths.find((p) => p.length === 1)?.[0]}"` : `in "${m.paths[0].join(' > ')}", a subcategory whose title names him`,
+      how === 'commons depicts' ? 'identity from the tag, not from a name' : `his whole name in its ${where}`,
       'free licence and a named author',
       'no art or scene word in its name, text or categories',
       y ? `dated ${y}, after he was 15${how === 'subcategory' ? ", agreeing with its subcategory's year" : ''}` : 'undated',
@@ -749,6 +749,124 @@ if (PHASE === 'photographers') {
   saveStats();
   writeSummary();
   console.log(`${stamp()} photographers: ${list.length} players looked for, ${withNew} with new candidates, ${added} added`);
+}
+
+// ── phase: depicts ──────────────────────────────────────────────────────────
+// Alex, 4 Dec 2026: "let us find the photos without asking anyone". Commons'
+// structured data says who a file shows ("depicts", P180, by Wikidata id). A
+// test on 30 famous players with no photo found hundreds of files tagged with
+// them whose names carry no player name at all (match series: "Manchester
+// United v Southampton, 12 February 2022 (22).jpg"), so neither his category
+// nor the wider search saw them. Identity here is the tag, by his own id, not
+// his name; so the file-name rules about names step back, and these hold:
+//   · it depicts him (P180 = his Wikidata id) and no other player of the pool
+//   · no other player's name in its file name, title or description, and it is
+//     in no other player's category; no relative ("Jr", "Filho")
+//   · pass 3's licence, art, scene and size rules, and a date inside his
+//     playing years (one either side)
+// "faces" then measures them; a frame with more than one face is never clean.
+// Players who already have a good frame, or an approved photo, are skipped.
+const DEPICTS_VERSION = 1;
+const DEPICTS_PAGES = 5; // 100 a page
+const approvedIds = (() => {
+  const s = new Set(Object.keys(reviewed));
+  const V = `${OUT}/verdicts`;
+  if (existsSync(V)) for (const d of readdirSync(V)) {
+    const dd = `${V}/${d}/decisions`;
+    if (existsSync(dd)) for (const f of readdirSync(dd)) { try { if (read(`${dd}/${f}`).s === 'approve') s.add(f.replace(/\.json$/, '')); } catch {} }
+  }
+  return s;
+})();
+const needsDepicts = (id) => { if (!isDone(id) || approvedIds.has(id)) return false; const d = read(manifestPath(id)); return !d.depicts && d.faces; };
+async function depictsOf(id) {
+  const man = read(manifestPath(id)); const player = byId.get(id);
+  const names = wholeNames(player, man.category);
+  const cache = existsSync(cachePath(id)) ? read(cachePath(id)) : {};
+  current = { id, cache }; S.meta = cache.meta || {}; cache.meta = S.meta;
+  const w = { version: DEPICTS_VERSION, query: `haswbstatement:P180=${id} filetype:bitmap filew:>499`, found: 0, removed: {}, added: 0 };
+  const bump = (k, n = 1) => { if (n) w.removed[k] = (w.removed[k] || 0) + n; };
+  // 1. Every file tagged as showing him, with its page id.
+  if (!cache.depicted) {
+    const hits = []; let offset = 0;
+    for (let page = 0; page < DEPICTS_PAGES; page++) {
+      const j = await get(`${API}?action=query&format=json&list=search&srnamespace=6&srlimit=100&srinfo=&srprop=&sroffset=${offset}&srsearch=${encodeURIComponent(w.query)}`, `depicts ${id}`);
+      if (!j) { console.log(`  ! ${id}: the search did not answer, left for the next run`); saveCache(); current = null; return; }
+      for (const r of j.query?.search || []) hits.push([r.title.replace(/^File:/, ''), r.pageid]);
+      if (!j.continue) break;
+      offset = j.continue.sroffset;
+    }
+    // 2. Whom else each file shows: its structured data, fifty at a time.
+    const others = {};
+    for (let i = 0; i < hits.length; i += 50) {
+      const batch = hits.slice(i, i + 50);
+      const j = await get(`${API}?action=wbgetentities&format=json&props=claims&ids=${batch.map(([, pid]) => 'M' + pid).join('|')}`, `depicts-claims ${id} ${i}`);
+      if (!j) { console.log(`  ! ${id}: the tags could not be read, left for the next run`); saveCache(); current = null; return; }
+      for (const [f, pid] of batch) {
+        const claims = j.entities?.['M' + pid]?.statements || j.entities?.['M' + pid]?.claims || {};
+        others[f] = (claims.P180 || []).map((c) => c.mainsnak?.datavalue?.value?.id).filter((q) => q && q !== id);
+      }
+    }
+    cache.depicted = hits.map(([f]) => [f, others[f] || []]); saveCache();
+  }
+  w.found = cache.depicted.length;
+  // 3. Nothing he already has; no other player of the pool tagged; no other player named in the file name.
+  const seen = new Set([...man.candidates.map((c) => c.file), ...(man.secondLook?.list || []).map((c) => c.file), ...(man.someoneElse || []).map((x) => x[0]), ...(man.doubts || []).map((x) => x[0])]);
+  const own = new Set(man.candidates.map((c) => photoKey(c.file)));
+  const no = rejectedFiles(id), theirs = othersFiles(id);
+  const files = [];
+  for (const [f, also] of cache.depicted) {
+    if (seen.has(f) || own.has(photoKey(f))) bump('already in his list, or already set aside there');
+    else if (!isPicture(f)) bump('not a picture');
+    else if (also.some((q) => byId.has(q))) bump('it depicts another player too');
+    else if (sameAsAny(f, no)) bump('the owner rejected this photograph (an earlier pick of his, not approved)');
+    else if (sameAsAny(f, theirs)) bump('shown for another player');
+    else if (ART.test(f)) bump('art, by its name');
+    else if (SCENE.test(f)) bump('a scene, by its name');
+    else { const x = otherInFileName(f, player, people, known); if (x && x.how !== 'a joining word') bump(`file name: ${x.how}`); else files.push(f); }
+  }
+  for (let i = 0; i < files.length; i += 8) await metaFor(files.slice(i, i + 8));
+  saveCache();
+  if (files.some((f) => !(title(f) in S.meta))) { console.log(`  ! ${id}: some file records could not be read, left for the next run`); current = null; return; }
+  // 4. Its record: pass 3's rules, his playing years, nobody else named or categorised.
+  const years = careerYears(player, careers);
+  const metas = [];
+  for (const f of files) {
+    const m = S.meta[title(f)];
+    if (!m) { bump('no record on Commons'); continue; }
+    if (sameAsAny(m.file, no)) { bump('the owner rejected this photograph (an earlier pick of his, not approved)'); continue; }
+    if (sameAsAny(m.file, theirs)) { bump('shown for another player'); continue; }
+    const y = yearOf(m.date);
+    if (!/jpe?g|png|tiff?/i.test(m.mime || '') || !FREE.test(m.licence) || NOTFREE.test(m.licence) || !m.author || /unknown/i.test(m.author)) { bump('licence or author'); continue; }
+    if (ART.test(`${m.file} ${m.desc} ${m.object} ${m.author} ${(m.cats || []).join(' ')}`)) { bump('art, by its text or categories'); continue; }
+    if (SCENE.test(`${m.file} ${m.desc} ${m.object}`)) { bump('a scene, by its text'); continue; }
+    if (!(m.w >= 400 && m.h >= 400 && m.w / m.h <= 1.6)) { bump('under 400 px, or very wide'); continue; }
+    if (!y || !years || y < years.from - 1 || y > years.to + 1) { bump('no date, or a date outside his playing years'); continue; }
+    const text = `${title(m.file).replace(/\.[a-z]+$/i, '')} | ${m.object || ''} | ${m.desc || ''}`;
+    if (nameCarriedOn(text, names) || relativeIn(text, names)) { bump('a relative'); continue; }
+    const other = otherPlayerIn(text, player, names, index);
+    if (other) { bump('its text names another player'); (man.doubts ||= []).push([m.file, 'depicts: its text names another player', other]); continue; }
+    const oc = otherCategory(m.cats, player, man.category, names, index);
+    if (oc) { bump("also in another person's category"); (man.doubts ||= []).push([m.file, 'depicts: ' + oc, '']); continue; }
+    const x = otherInDescription(`${m.object || ''}. ${m.desc || ''}`, player, people, known);
+    if (x) { bump(`description: ${x.how}`); (man.doubts ||= []).push([m.file, `depicts: description: ${x.how}`, x.word]); continue; }
+    if (metas.some((x2) => photoKey(x2.file) === photoKey(m.file))) { bump('the same photograph twice'); continue; }
+    metas.push({ ...m, paths: [], direct: false, isP18: false, how: 'commons depicts' });
+  }
+  const start = man.candidates.length;
+  for (const [i, m] of measureOrder(metas, player).entries()) man.candidates.push(candidate(m, start + i, player, names));
+  w.added = metas.length; w.at = new Date().toISOString();
+  man.depicts = w;
+  finishAdd(id, man, w);
+  console.log(`${stamp()} ${man.era}, ${String(man.rank).padStart(4)} ${id} ${man.name}: ${w.found} tagged as him, ${w.added} new candidates · ${net.stats.s429} 429s so far`);
+}
+if (PHASE === 'depicts') {
+  const ids = ARGS.filter((a) => !a.startsWith('--'));
+  const list = (ids.length ? targets.filter((i) => ids.includes(i)) : targets).filter(needsDepicts);
+  if (CHECK) { console.log(`${list.length} players to look for by their "depicts" tags: ${list.slice(0, 40).map((i) => byId.get(i).name).join(', ')}${list.length > 40 ? ' …' : ''}`); process.exit(0); }
+  console.log(`${stamp()} ${list.length} players with no good frame and no approved photo; their "depicts" tags, one request at a time`);
+  for (const id of list) await depictsOf(id);
+  saveStats();
+  writeSummary();
 }
 
 // ── phase: second ───────────────────────────────────────────────────────────

@@ -460,6 +460,36 @@
    "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3282 by Stepro.jpg",
    "its text names another player",
    "\"benjamin henrichs\""
+  ],
+  [
+   "Матч «Динамо» - «Баварія» 1-2. 23 листопада 2021 року — 1296949.jpg",
+   "depicts: also in a category of another player (\"Benjamin Pavard\")",
+   ""
+  ],
+  [
+   "FC Salzburg gegen FC Bayern München (Championsleague Achtelfinale Hinspiel 16. Februar 2022) 42.jpg",
+   "depicts: also in a category of another player (\"Karim Adeyemi in 2022\")",
+   ""
+  ],
+  [
+   "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3258 by Stepro.jpg",
+   "depicts: its text names another player",
+   "sadio mane"
+  ],
+  [
+   "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3259 by Stepro.jpg",
+   "depicts: its text names another player",
+   "sadio mane"
+  ],
+  [
+   "FC Red Bull Salzburg gegen Bayern München (2025-01-06 Testspiel) 18.jpg",
+   "depicts: also in a category of another player (\"Alphonso Davies in 2025\")",
+   ""
+  ],
+  [
+   "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3260 by Stepro.jpg",
+   "depicts: its text names another player",
+   "sadio mane"
   ]
  ],
  "candidates": [
@@ -3006,20 +3036,371 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 37,
+   "file": "20190428 DFL 1. Bundesliga FCN - FCB 850 0473.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20190428_DFL_1._Bundesliga_FCN_-_FCB_850_0473.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/20190428_DFL_1._Bundesliga_FCN_-_FCB_850_0473.jpg/500px-20190428_DFL_1._Bundesliga_FCN_-_FCB_850_0473.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3754,
+    "h": 2503,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/20190428_DFL_1._Bundesliga_FCN_-_FCB_850_0473.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Granada",
+   "date": "2019-04-28",
+   "object": "20190428 DFL 1. Bundesliga FCN - FCB 850 0473",
+   "desc": "German Soccer League Season 2018/19, 31st match day 1. FC Nürnberg vs. 1. FC Bayern München. Picture shows: Thomas Mueller of Munich takes a volley shot.",
+   "cats": [
+    "20190427 DFL Bundesliga Saison 2018/19 31.Spieltag 1. FC Nürnberg gegen FC Bayern München",
+    "Sebastian Kerk",
+    "Thomas Müller in 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20190428dfl1bundesligafcnfcb8500473",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3754 x 2503: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 38,
+   "file": "20190428 DFL 1. Bundesliga FCN - FCB 850 0474.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20190428_DFL_1._Bundesliga_FCN_-_FCB_850_0474.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/20190428_DFL_1._Bundesliga_FCN_-_FCB_850_0474.jpg/500px-20190428_DFL_1._Bundesliga_FCN_-_FCB_850_0474.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4959,
+    "h": 3306,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/20190428_DFL_1._Bundesliga_FCN_-_FCB_850_0474.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Granada",
+   "date": "2019-04-28",
+   "object": "20190428 DFL 1. Bundesliga FCN - FCB 850 0474",
+   "desc": "German Soccer League Season 2018/19, 31st match day 1. FC Nürnberg vs. 1. FC Bayern München. Picture shows: Thomas Mueller of Munich takes a volley shot.",
+   "cats": [
+    "20190427 DFL Bundesliga Saison 2018/19 31.Spieltag 1. FC Nürnberg gegen FC Bayern München",
+    "Thomas Müller in 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20190428dfl1bundesligafcnfcb8500474",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "4959 x 3306: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 39,
+   "file": "20190428 DFL 1. Bundesliga FCN - FCB DSC 7346.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20190428_DFL_1._Bundesliga_FCN_-_FCB_DSC_7346.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/20190428_DFL_1._Bundesliga_FCN_-_FCB_DSC_7346.jpg/500px-20190428_DFL_1._Bundesliga_FCN_-_FCB_DSC_7346.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5482,
+    "h": 3655,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/20190428_DFL_1._Bundesliga_FCN_-_FCB_DSC_7346.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Granada",
+   "date": "2019-04-28",
+   "object": "20190428 DFL 1. Bundesliga FCN - FCB DSC 7346",
+   "desc": "German Soccer League Season 2018/19, 31st match day 1. FC Nürnberg vs. 1. FC Bayern München. Picture shows: Thomas Mueller of Munich throws the ball.",
+   "cats": [
+    "20190427 DFL Bundesliga Saison 2018/19 31.Spieltag 1. FC Nürnberg gegen FC Bayern München",
+    "Thomas Müller in 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20190428dfl1bundesligafcnfcbdsc7346",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "5482 x 3655: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 40,
+   "file": "Ingo Rohrbach als englischsprachiger Interviewer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ingo_Rohrbach_als_englischsprachiger_Interviewer.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Ingo_Rohrbach_als_englischsprachiger_Interviewer.jpg/500px-Ingo_Rohrbach_als_englischsprachiger_Interviewer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Ingo_Rohrbach_als_englischsprachiger_Interviewer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "LifeInfo",
+   "date": "2023-03-07",
+   "object": "Ingo Rohrbach als englischsprachiger Interviewer",
+   "desc": "Ingo Rohrbach als englischsprachiger Interviewer",
+   "cats": [
+    "Thomas Müller in 2022"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ingorohrbachalsenglischsprachigerinterviewer",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "768 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 41,
+   "file": "FC Red Bull Salzburg gegen Bayern München (2025-01-06 Testspiel) 19.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_19.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_19.jpg/500px-FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 524,
+    "original": false
+   },
+   "original": {
+    "w": 2758,
+    "h": 2892,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2025-01-06 18:25:25",
+   "object": "FC Red Bull Salzburg gegen Bayern München (2025-01-06 Testspiel) 19",
+   "desc": "Testspiel 0-6",
+   "cats": [
+    "FC Red Bull Salzburg gegen Bayern München (2025-01-06)",
+    "Thomas Müller in 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegenbayernmunchen20250106testspiel19",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2758 x 2892: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 42,
+   "file": "FC Red Bull Salzburg gegen Bayern München (2025-01-06 Testspiel) 20.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_20.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_20.jpg/500px-FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 557,
+    "original": false
+   },
+   "original": {
+    "w": 3308,
+    "h": 3688,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2025-01-06 18:25:25",
+   "object": "FC Red Bull Salzburg gegen Bayern München (2025-01-06 Testspiel) 20",
+   "desc": "Testspiel 0-6",
+   "cats": [
+    "FC Red Bull Salzburg gegen Bayern München (2025-01-06)",
+    "Thomas Müller in 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegenbayernmunchen20250106testspiel20",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3308 x 3688: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 43,
+   "file": "FC Salzburg gegen FC Bayern München (Championsleague Achtelfinale Hinspiel 16. Februar 2022) 33.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_(Championsleague_Achtelfinale_Hinspiel_16._Februar_2022)_33.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/FC_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%28Championsleague_Achtelfinale_Hinspiel_16._Februar_2022%29_33.jpg/500px-FC_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%28Championsleague_Achtelfinale_Hinspiel_16._Februar_2022%29_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 942,
+    "original": false
+   },
+   "original": {
+    "w": 1462,
+    "h": 2754,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/FC_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%28Championsleague_Achtelfinale_Hinspiel_16._Februar_2022%29_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2022-02-16 20:27:14",
+   "object": "FC Salzburg gegen FC Bayern München (Championsleague Achtelfinale Hinspiel 16. Februar 2022) 33",
+   "desc": "Achtelfinalhinspiel Uefa Championsleague 2021-22",
+   "cats": [
+    "FC Salzburg gegen FC Bayern München (Championsleague Achtelfinale Hinspiel 16. Februar 2022)",
+    "Thomas Müller in 2022"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenfcbayernmunchenchampionsleagueachtelfinalehinspiel16februar202233",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1462 x 2754: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 44,
+   "file": "FC Salzburg gegen FC Bayern München (Championsleague Achtelfinale Hinspiel 16. Februar 2022) 39.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_(Championsleague_Achtelfinale_Hinspiel_16._Februar_2022)_39.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/FC_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%28Championsleague_Achtelfinale_Hinspiel_16._Februar_2022%29_39.jpg/500px-FC_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%28Championsleague_Achtelfinale_Hinspiel_16._Februar_2022%29_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 928,
+    "original": false
+   },
+   "original": {
+    "w": 1574,
+    "h": 2920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/FC_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%28Championsleague_Achtelfinale_Hinspiel_16._Februar_2022%29_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2022-02-16 20:27:14",
+   "object": "FC Salzburg gegen FC Bayern München (Championsleague Achtelfinale Hinspiel 16. Februar 2022) 39",
+   "desc": "Achtelfinalhinspiel Uefa Championsleague 2021-22",
+   "cats": [
+    "FC Salzburg gegen FC Bayern München (Championsleague Achtelfinale Hinspiel 16. Februar 2022)",
+    "Thomas Müller in 2022"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenfcbayernmunchenchampionsleagueachtelfinalehinspiel16februar202239",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1574 x 2920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 45,
+   "file": "20190428 DFL 1. Bundesliga FCN - FCB 850 0486.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20190428_DFL_1._Bundesliga_FCN_-_FCB_850_0486.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/20190428_DFL_1._Bundesliga_FCN_-_FCB_850_0486.jpg/500px-20190428_DFL_1._Bundesliga_FCN_-_FCB_850_0486.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 6937,
+    "h": 4625,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/20190428_DFL_1._Bundesliga_FCN_-_FCB_850_0486.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Granada",
+   "date": "2019-04-28",
+   "object": "20190428 DFL 1. Bundesliga FCN - FCB 850 0486",
+   "desc": "German Soccer League Season 2018/19, 31st match day 1. FC Nürnberg vs. 1. FC Bayern München. Picture shows: Thomas Mueller of Munich.",
+   "cats": [
+    "20190427 DFL Bundesliga Saison 2018/19 31.Spieltag 1. FC Nürnberg gegen FC Bayern München",
+    "Sebastian Kerk",
+    "Thomas Müller in 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20190428dfl1bundesligafcnfcb8500486",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "6937 x 4625: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 36,
  "at": "2026-12-02T20:02:17.717Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:22:47.791Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 35,
-  "pass": 4,
-  "clean": 1,
-  "best": "Thomas Mueller Training 2017-03 FC Bayern Muenchen-1.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "photographers": {
   "version": 1,
   "uploaders": [
@@ -3109,5 +3490,22 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:32:30.967Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q43666 filetype:bitmap filew:>499",
+  "found": 129,
+  "removed": {
+   "already in his list, or already set aside there": 92,
+   "it depicts another player too": 18,
+   "not a picture": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "also in another person's category": 3,
+   "no date, or a date outside his playing years": 1,
+   "its text names another player": 3,
+   "under 400 px, or very wide": 1
+  },
+  "added": 9,
+  "at": "2026-12-04T17:47:56.567Z"
  }
 }

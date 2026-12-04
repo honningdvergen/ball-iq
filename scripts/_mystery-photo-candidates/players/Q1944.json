@@ -79,7 +79,11 @@
     "414 x 459: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 2,
@@ -122,7 +126,34 @@
     "741 x 1205: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 51,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.422,
+     "sharp": 26,
+     "quality": null,
+     "lum": 147,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 70
+    },
+    "face": {
+     "x": 0.4470542073249817,
+     "y": 0.10737258195877075,
+     "w": 0.1404464840888977,
+     "h": 0.08633537590503693,
+     "conf": 0.8930498361587524
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -165,9 +196,59 @@
     "974 x 1297: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.09,
+     "sharp": 2983,
+     "quality": null,
+     "lum": 93,
+     "faceShare": 0.42,
+     "pitch": 35,
+     "faces": 1,
+     "facePx": 166
+    },
+    "face": {
+     "x": 0.28175050020217896,
+     "y": 0.17112231254577637,
+     "w": 0.3310527205467224,
+     "h": 0.24844145774841309,
+     "conf": 0.7277866005897522
+    },
+    "crop": {
+     "x": 0.1232,
+     "y": 0,
+     "s": 0.7882,
+     "side": 768,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 34,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T16:04:49.886Z"
+ "at": "2026-12-04T16:04:49.886Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:46:07.891Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Jérémy Toulalan 2010.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

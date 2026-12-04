@@ -87,7 +87,48 @@
     "700 x 466: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.097,
+     "sharp": 781,
+     "quality": null,
+     "lum": 70,
+     "faceShare": 0.491,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 163
+    },
+    "face": {
+     "x": 0.33425477147102356,
+     "y": 0.21546584367752075,
+     "w": 0.32673802971839905,
+     "h": 0.4906161427497864,
+     "conf": 0.8738142251968384
+    },
+    "crop": {
+     "x": 0.197,
+     "y": 0,
+     "s": 0.6657,
+     "side": 466,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -130,7 +171,47 @@
     "2469 x 1723: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -19,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.163,
+     "sharp": 522,
+     "quality": null,
+     "lum": 166,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 101
+    },
+    "face": {
+     "x": 0.41514062881469727,
+     "y": 0.22354523837566376,
+     "w": 0.20114630460739136,
+     "h": 0.28817808628082275,
+     "conf": 0.7959383726119995
+    },
+    "crop": {
+     "x": 0.3097,
+     "y": 0,
+     "s": 0.4789,
+     "side": 1182,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 2
+   }
   },
   {
    "order": 3,
@@ -174,9 +255,23 @@
     "468 x 441: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T16:05:29.905Z"
+ "at": "2026-12-04T16:05:29.905Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:48:23.212Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 2,
+  "clean": 0,
+  "best": "Sami Hyypia 2012.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
