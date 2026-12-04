@@ -12,7 +12,7 @@
 // .fd root). When one changes, change the other.
 import { CLUB_INDEX } from '../../src/marketing/clubIndex.js';
 import { LISTS_INDEX } from '../../src/marketing/listsIndex.js';
-import { GAMES_NAV, DISCOVER, MORE } from '../../src/marketing/siteNav.js';
+import { GAMES_NAV, DISCOVER, MORE, FOOT_QUIZ_LINKS } from '../../src/marketing/siteNav.js';
 
 import { shellStrings } from './shell-i18n.mjs';
 
@@ -243,10 +243,13 @@ export function shellFooter(site, lang = 'en') {
   const badge = (store) => `<a class="fd-foot-badge" href="${store === 'ios' ? site.appStore : site.playStore}" rel="noopener" target="_blank" data-store="${store}">${store === 'ios'
     ? '<img src="/badges/app-store.svg" alt="Download on the App Store" width="120" height="40" loading="lazy">'
     : '<img src="/badges/google-play.png" alt="Get it on Google Play" width="134" height="40" loading="lazy">'}</a>`;
+  // The Quizzes column carries "Football quiz" and "Clubs by league", and
+  // "All lists" closes Discover, so Discover leaves those three out. Both
+  // labels used to appear twice on every page (4 Dec 2026).
   return `<footer class="fd-foot"><div class="fd-w fd-foot-in">
 ${col(t.colGames, GAMES.map(([n, h]) => [n, b + h]))}
 ${col(t.navQuizzes, [...LEAGUES.map(([slug, name]) => [name, `${b}/quiz/${slug}/`]), ['Clubs by league', `${b}/quiz/clubs/`], ['Football quiz', `${b}/football-quiz/`]])}
-${col(t.colDiscover, [...DISCOVER.filter(([, h]) => h !== '/lists/').map(([n, h]) => [n, b + h]), ...LISTS_INDEX.slice(0, 4).map((l) => [l.h.replace(/^Every /, ''), `${b}/lists/${l.s}/`]), ['All lists', `${b}/lists/`]])}
+${col(t.colDiscover, [...DISCOVER.filter(([, h]) => !FOOT_QUIZ_LINKS.has(h)).map(([n, h]) => [n, b + h]), ...LISTS_INDEX.slice(0, 4).map((l) => [l.h.replace(/^Every /, ''), `${b}/lists/${l.s}/`]), ['All lists', `${b}/lists/`]])}
 <div class="fd-foot-col"><h3>Ball IQ</h3><a href="${b}/about/">${esc(t.about)}</a><a href="${b}/contact/">${esc(t.contact)}</a>${MORE.map(([n, h]) => `<a href="${b + h}">${esc(n)}</a>`).join('')}<a href="${b}/privacy.html">${esc(t.privacy)}</a><a href="${b}/terms/">${esc(t.terms)}</a><span class="fd-foot-app">${badge('ios')}${badge('android')}</span></div>
 </div>
 <div class="fd-w fd-foot-line">${esc(t.disclaimer)}</div>
