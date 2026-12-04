@@ -68,9 +68,59 @@
     "514 x 642: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.105,
+     "sharp": 623,
+     "quality": null,
+     "lum": 212,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 201
+    },
+    "face": {
+     "x": 0.2921375036239624,
+     "y": 0.1608971506357193,
+     "w": 0.40184056758880615,
+     "h": 0.32147908210754395,
+     "conf": 0.8567734360694885
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.9568,
+     "side": 492,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 43,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-04T16:08:59.938Z"
+ "at": "2026-12-04T16:08:59.938Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:55:33.700Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Daisuke Sakata 2011.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
