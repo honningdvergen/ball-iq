@@ -103,7 +103,7 @@
      "noseOffset": 0.14,
      "sharp": 1627,
      "quality": null,
-     "lum": 123,
+     "lum": 116,
      "faceShare": 0.449,
      "pitch": 3,
      "faces": 1,
@@ -578,7 +578,34 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 39,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.295,
+     "sharp": 1508,
+     "quality": null,
+     "lum": 96,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 161
+    },
+    "face": {
+     "x": 0.38862866163253784,
+     "y": 0.18650245666503906,
+     "w": 0.3212091326713562,
+     "h": 0.21411588788032532,
+     "conf": 0.8265155553817749
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 7,
@@ -612,5 +639,15 @@
   },
   "added": 1,
   "at": "2026-12-04T07:29:08.047Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:34:13.630Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 2,
+  "clean": 2,
+  "best": "Rayan Cherki France v Norway 26 June 26-114.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

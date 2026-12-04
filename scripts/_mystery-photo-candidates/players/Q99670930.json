@@ -2884,7 +2884,7 @@
      }
     },
     "score": 76,
-    "rank": 1
+    "rank": 2
    }
   },
   {
@@ -3084,7 +3084,7 @@
      }
     },
     "score": 52,
-    "rank": 2
+    "rank": 3
    }
   },
   {
@@ -3604,7 +3604,19 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 18,
@@ -3644,7 +3656,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -15,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.153,
+     "sharp": 4308,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.42,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 133
+    },
+    "face": {
+     "x": 0.3400387167930603,
+     "y": 0.12414513528347015,
+     "w": 0.26691585779190063,
+     "h": 0.17798377573490143,
+     "conf": 0.915203332901001
+    },
+    "crop": {
+     "x": 0.1897,
+     "y": 0,
+     "s": 0.6355,
+     "side": 2118,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 77,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 16,
@@ -3692,5 +3742,15 @@
   },
   "added": 2,
   "at": "2026-12-04T07:29:15.768Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:34:24.436Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 18,
+  "pass": 3,
+  "clean": 1,
+  "best": "Bradley Barcola France v Paraguay 4 July 2026-127.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:33:21.609Z",
+ "generated": "2026-12-04T07:34:24.672Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -1896,8 +1896,8 @@
   }
  ],
  "requests": {
-  "lines": 21432,
-  "ok": 21165,
+  "lines": 21447,
+  "ok": 21180,
   "s429": 2,
   "s503": 35,
   "noAnswer": 0
@@ -1929,9 +1929,9 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 1298,
-  "withCleanFrame": 422,
-  "withPassingFrame": 623,
+  "measuredPlayers": 1305,
+  "withCleanFrame": 429,
+  "withPassingFrame": 630,
   "noPassingFrame": [
    {
     "id": "Q133903",
@@ -5872,7 +5872,9 @@
    "category": "David Raya",
    "listed": 23,
    "candidates": 8,
-   "measuredOnMac": 7
+   "measuredOnMac": 7,
+   "cloudPass": 2,
+   "cloudClean": 2
   },
   {
    "id": "Q19948076",
@@ -6074,7 +6076,9 @@
    "category": "Victor Lindelöf",
    "listed": 194,
    "candidates": 8,
-   "measuredOnMac": 6
+   "measuredOnMac": 6,
+   "cloudPass": 3,
+   "cloudClean": 2
   },
   {
    "id": "Q6752290",
@@ -6096,7 +6100,9 @@
    "category": "Jonathan Tah",
    "listed": 39,
    "candidates": 12,
-   "measuredOnMac": 9
+   "measuredOnMac": 9,
+   "cloudPass": 7,
+   "cloudClean": 4
   },
   {
    "id": "Q16910257",
@@ -6142,7 +6148,9 @@
    "category": "Dayot Upamecano",
    "listed": 238,
    "candidates": 18,
-   "measuredOnMac": 17
+   "measuredOnMac": 17,
+   "cloudPass": 6,
+   "cloudClean": 4
   },
   {
    "id": "Q27990906",
@@ -6164,7 +6172,9 @@
    "category": "William Saliba",
    "listed": 44,
    "candidates": 17,
-   "measuredOnMac": 12
+   "measuredOnMac": 12,
+   "cloudPass": 8,
+   "cloudClean": 7
   },
   {
    "id": "Q339252",
@@ -6546,7 +6556,9 @@
    "category": "Rayan Cherki",
    "listed": 16,
    "candidates": 8,
-   "measuredOnMac": 7
+   "measuredOnMac": 7,
+   "cloudPass": 2,
+   "cloudClean": 2
   },
   {
    "id": "Q74548",
@@ -6712,7 +6724,9 @@
    "category": "Bradley Barcola",
    "listed": 502,
    "candidates": 18,
-   "measuredOnMac": 16
+   "measuredOnMac": 16,
+   "cloudPass": 3,
+   "cloudClean": 1
   },
   {
    "id": "Q110644260",
