@@ -1,0 +1,12 @@
+# Profile and Settings as a guest, and the proof that this run is marked as a
+# test device (Settings shows "test device" beside the version).
+appId: app.balliq
+tags: [shell]
+---
+- runFlow: ../subflows/fresh-guest.yaml
+- tapOn: "Profile"
+- runFlow: ../subflows/assert-alive.yaml
+- tapOn: "Home"
+- tapOn: "Settings"
+- scrollUntilVisible: { element: "v.* · test device", direction: DOWN }
+- runFlow: ../subflows/assert-alive.yaml

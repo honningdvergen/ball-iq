@@ -4,8 +4,9 @@
 import Login from "../Login.jsx";
 import { InstallCard } from "../components/InstallCard.jsx";
 import { APP_VERSION, REVIEWER_EMAIL, ABOUT_ACTION_STYLE } from "../lib/appMeta.js";
+import { isTestDevice } from "../lib/testDevice.js";
 import { useInstallPrompt } from "../installPrompt.js";
-import { openStoreRating, ratingStore } from "../lib/review.js";
+import { canRateInStore, openStoreRating, ratingStore } from "../lib/review.js";
 import { APP_NAME } from "../lib/scoring.js";
 import { supabase } from "../supabase.js";
 import { clearAllUserLocalStorage, useAuth } from "../useAuth.jsx";
@@ -462,16 +463,22 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
               <div className="about-card-name" style={{fontSize:24,fontWeight:800,color:"var(--t1)",letterSpacing:"-0.4px"}}>Ball <em style={{color:"var(--accent)",fontStyle:"normal"}}>IQ</em></div>
               <div style={{fontSize:13,color:"var(--t2)",marginTop:4}}>{t("st.tagline")}</div>
               {/* 1.1: real installed build version (no more stale "1.0.0 BETA"). */}
-              <div style={{fontSize:12,color:"var(--t3)",marginTop:3}}>v{appVer}</div>
+              {/* "test device": the Maestro suite reads this to prove its mark took (lib/testDevice.js). Players never see it. */}
+              <div style={{fontSize:12,color:"var(--t3)",marginTop:3}}>v{appVer}{isTestDevice() ? " · test device" : ""}</div>
             </div>
           </div>
           {/* 1.1: three high-value actions — Rate (reviews drive ranking),
               Share (referral growth), Feedback. Equal ghost buttons. */}
           <div style={{display:"flex",gap:8,marginTop:18}}>
-            <button onClick={rateApp} style={ABOUT_ACTION_STYLE} aria-label={t(ratingStore() === "play" ? "st.rateGp" : "st.rateAs")}>
-              <Star size={17} strokeWidth={2.25} aria-hidden="true" />
-              <span>{t("st.rate")}</span>
-            </button>
+            {/* Only the installed app can be rated (canRateInStore): on the web
+                Rate sent players to a store page for an app they do not have,
+                so it shows in the app only, as on Profile (found 3 Dec 2026). */}
+            {canRateInStore() && (
+              <button onClick={rateApp} style={ABOUT_ACTION_STYLE} aria-label={t(ratingStore() === "play" ? "st.rateGp" : "st.rateAs")}>
+                <Star size={17} strokeWidth={2.25} aria-hidden="true" />
+                <span>{t("st.rate")}</span>
+              </button>
+            )}
             <button onClick={shareApp} style={ABOUT_ACTION_STYLE} aria-label={t("st.shareAria")}>
               <ArrowUpRight size={17} strokeWidth={2.25} aria-hidden="true" />
               <span>{t("rs.share")}</span>

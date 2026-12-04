@@ -24,6 +24,8 @@
 // SQL: supabase/migrations/v3_3_challenge_replies.sql. Until that migration is
 // applied both calls fail quietly and nothing shows: the feature is inert.
 
+import { isTestDevice } from './testDevice.js';
+
 const URL_ = 'https://blcisypmngimqkwxrrdm.supabase.co';
 const KEY_ = (import.meta.env?.VITE_SUPABASE_KEY || '').trim();
 const SENT_KEY = 'biq_sent_challenges';
@@ -56,6 +58,8 @@ function isNative() {
 }
 function synthetic() {
   try {
+    // A phone or simulator a test suite drives (testDevice.js).
+    if (isTestDevice()) return true;
     if (typeof navigator !== 'undefined' && navigator.webdriver === true) return true;
     if (isNative()) return false;
     const h = typeof location !== 'undefined' ? location.hostname : '';
