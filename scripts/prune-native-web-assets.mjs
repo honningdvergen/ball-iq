@@ -63,6 +63,11 @@ const KEEP_EXACT = new Set([
   // Lig"). tests/unit/native-assets-kept.test.js now fails the build when the
   // app draws from a public folder that is not on this list.
   'flags',
+  // Mystery Player's own copies of the approved photos (lib/photoCrop.js
+  // HOSTED_DIR, scripts/host-mystery-photos.mjs), about 8.5 MB. In the app they
+  // load from the bundle, offline too; without this entry every face would
+  // fall back to Wikimedia. tests/unit/native-assets-kept.test.js checks it.
+  'mystery-faces',
 ])
 
 // Inside marketing/: delete everything EXCEPT these (BiqNav.jsx nav logo).

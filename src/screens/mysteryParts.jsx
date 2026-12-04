@@ -79,45 +79,59 @@ export const PHOTO_RETRY_MS = [1500, 6000, 20000];
 export function Face({ entry, px, ring = false }) {
   const v = photoView(entry, px);
   const size = { width: px, height: px };
-  // A photo that does not arrive (no signal, Commons slow or the file gone)
-  // must not leave an empty dark circle: the shirt takes its place, as for a
-  // player with no photo. Keyed on the picture, so a new one gets its own try.
-  const [failedSrc, setFailedSrc] = useState(null);
-  const src = v?.src;
+  // Where the picture can come from, in order: our own copy (public/mystery-
+  // faces, inside the app too), then the Commons thumbnail (4 Dec 2026).
+  const tries = v ? [v, v.fallback].filter(Boolean) : [];
+  const srcs = tries.map((x) => x.src).join('\n');
+  // `at` is the source on screen; past the last one, every source failed and
+  // the shirt takes their place, as for a player with no photo (a photo that
+  // does not arrive must not leave an empty dark circle). Keyed on the
+  // sources, so a new player gets his own tries.
+  const [state, setState] = useState({ key: null, at: 0 });
+  const at = state.key === srcs ? state.at : 0;
+  const failed = !!v && at >= tries.length;
   // ONE FAILED LOAD WAS FINAL (30 Nov 2026): Alex's phone showed the shirt for
-  // Van Basten, whose photo is in the app. So it is fetched again a few times,
-  // and whenever the phone is back online. Off the page, so the shirt stays
-  // until the photo is here and nothing flickers.
+  // Van Basten, whose photo is in the app. So when every source has failed,
+  // they are fetched again a few times, in order, and whenever the phone is
+  // back online. Off the page, so the shirt stays until a photo is here and
+  // nothing flickers.
   useEffect(() => {
-    if (!src || failedSrc !== src) return undefined;
+    if (!failed) return undefined;
+    const list = srcs.split('\n');
     const waits = [...PHOTO_RETRY_MS];
     let timer = 0; let busy = false; let gone = false;
     const wait = () => { if (waits.length) timer = setTimeout(fetchAgain, waits.shift()); };
     function fetchAgain() {
       if (busy || gone) return;
       busy = true; clearTimeout(timer);
-      const img = new Image();
-      img.referrerPolicy = 'no-referrer';
-      img.onload = () => { if (!gone) setFailedSrc(null); };
-      img.onerror = () => { busy = false; if (!gone) wait(); };
-      img.src = src;
+      const next = (i) => {
+        if (gone) return;
+        if (i >= list.length) { busy = false; wait(); return; }
+        const img = new Image();
+        img.referrerPolicy = 'no-referrer';
+        img.onload = () => { if (!gone) setState({ key: srcs, at: i }); };
+        img.onerror = () => next(i + 1);
+        img.src = list[i];
+      };
+      next(0);
     }
     wait();
     window.addEventListener('online', fetchAgain);
     return () => { gone = true; clearTimeout(timer); window.removeEventListener('online', fetchAgain); };
-  }, [src, failedSrc]);
-  if (!v || failedSrc === v.src) {
+  }, [srcs, failed]);
+  if (!v || failed) {
     return (
       <span className={`mq-face is-none${ring ? ' is-ring' : ''}`} style={size} aria-hidden="true">
         <Shirt size={Math.round(px * 0.42)} strokeWidth={1.9} />
       </span>
     );
   }
+  const shown = tries[at];
   return (
     <span className={`mq-face${ring ? ' is-ring' : ''}`} style={size} aria-hidden="true">
-      <img src={v.src} alt="" decoding="async" referrerPolicy="no-referrer"
-        style={{ width: v.box.width, height: v.box.height, left: v.box.left, top: v.box.top }}
-        onError={() => setFailedSrc(v.src)} />
+      <img key={shown.src} src={shown.src} alt="" decoding="async" referrerPolicy="no-referrer"
+        style={{ width: shown.box.width, height: shown.box.height, left: shown.box.left, top: shown.box.top }}
+        onError={() => setState({ key: srcs, at: at + 1 })} />
     </span>
   );
 }
