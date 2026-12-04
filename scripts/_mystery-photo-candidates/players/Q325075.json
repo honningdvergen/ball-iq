@@ -550,5 +550,18 @@
   "clean": 3,
   "best": "Simon Terodde 1. FC Köln (33947800528).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"simon terodde\" filetype:bitmap filew:>499"
+  ],
+  "found": 35,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "a scene, by its name": 27
+  },
+  "added": 0,
+  "at": "2026-12-04T06:36:42.342Z"
  }
 }

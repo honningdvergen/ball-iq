@@ -26,5 +26,26 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"miguel gutierrez\" filetype:bitmap filew:>499"
+  ],
+  "found": 123,
+  "removed": {
+   "file name: another player's last name": 10,
+   "file name: a joining word": 12,
+   "not a picture": 1,
+   "art, by its name": 1,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 79,
+   "outside his category: no football word in its categories or text": 3,
+   "under 400 px, or very wide": 6,
+   "licence or author": 5,
+   "art, by its text or categories": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T06:36:33.194Z"
  }
 }
