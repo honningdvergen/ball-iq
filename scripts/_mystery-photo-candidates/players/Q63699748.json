@@ -1,0 +1,46 @@
+{
+ "id": "Q63699748",
+ "name": "Sacha Boey",
+ "era": "playing now",
+ "rank": 8889,
+ "category": "Sacha Boey",
+ "categoriesOnRecord": [
+  "Sacha Boey"
+ ],
+ "p18": [
+  "Lens - Dijon (21-02-2021) 28.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sacha Boey"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "someoneElse": [
+  [
+   "Lens - Dijon (21-02-2021) 28.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Dijon (21-02-2021) 36.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:11:20.133Z"
+}

@@ -1,0 +1,70 @@
+{
+ "id": "Q509809",
+ "name": "Jason Steele",
+ "era": "playing now",
+ "rank": 8553,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Jason Steele.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jason Steele.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jason_Steele.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Jason_Steele.jpg/500px-Jason_Steele.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 785,
+    "original": false
+   },
+   "original": {
+    "w": 1334,
+    "h": 2095,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Jason_Steele.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2016-08-17 20:20:45",
+   "object": "Jason Steele",
+   "desc": "Footballer Jason Steele playing for Blackburn Rovers.",
+   "cats": [
+    "2012 Summer Olympics association football players from Great Britain",
+    "England men's youth international footballers",
+    "Men's association football goalkeepers from England",
+    "Players of Blackburn Rovers FC",
+    "Players of Brighton & Hove Albion FC",
+    "Players of Great Britain men's national association football team",
+    "Players of Middlesbrough FC",
+    "Players of Northampton Town FC",
+    "Players of Sunderland AFC"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "jasonsteele",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1334 x 2095: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:10:32.618Z"
+}

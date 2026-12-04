@@ -1,0 +1,62 @@
+{
+ "id": "Q96464733",
+ "name": "Nathan Tella",
+ "era": "stopped in 2015 or later",
+ "rank": 8127,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Nathan-Tella-2025.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nathan-Tella-2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan-Tella-2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Nathan-Tella-2025.jpg/500px-Nathan-Tella-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 825,
+    "h": 1100,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Nathan-Tella-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fuguito",
+   "date": "2025-09-03 12:17:00",
+   "object": "Nathan-Tella-2025",
+   "desc": "Nathan Tella, nigerianisch-englischer Fußballspieler",
+   "cats": [
+    "Nathan Tella"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "nathantella2025",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "825 x 1100: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:08:41.208Z"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "Q16235035",
+ "name": "Rubén Sobrino",
+ "era": "playing now",
+ "rank": 8462,
+ "category": "Rubén Sobrino",
+ "categoriesOnRecord": [
+  "Rubén Sobrino"
+ ],
+ "p18": [
+  "Valencia CF squad - Europa League 2019 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rubén Sobrino"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Valencia CF squad - Europa League 2019 (cropped).jpg",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:10:18.650Z"
+}

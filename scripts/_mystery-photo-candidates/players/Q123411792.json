@@ -1,0 +1,39 @@
+{
+ "id": "Q123411792",
+ "name": "Josh Acheampong",
+ "era": "playing now",
+ "rank": 9017,
+ "category": "Josh Acheampong",
+ "categoriesOnRecord": [
+  "Josh Acheampong"
+ ],
+ "p18": [],
+ "removed": {
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Josh Acheampong"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "someoneElse": [
+  [
+   "AH100487 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:11:39.184Z"
+}

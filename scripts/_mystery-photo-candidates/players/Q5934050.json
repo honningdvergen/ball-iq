@@ -1,0 +1,49 @@
+{
+ "id": "Q5934050",
+ "name": "Jonathan Rodríguez",
+ "era": "playing now",
+ "rank": 8811,
+ "category": "Jonathan Rodríguez (footballer, born 1993)",
+ "categoriesOnRecord": [
+  "Jonathan Rodríguez (footballer, born 1993)"
+ ],
+ "p18": [
+  "Jonathan Rodriguez penarol 2014.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jonathan Rodríguez (footballer, born 1993)"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "someoneElse": [
+  [
+   "Antonio Pacheco Jonathan Rodriguez.jpg",
+   "another player's last name",
+   "antonio"
+  ]
+ ],
+ "doubts": [
+  [
+   "Jonathan Rodriguez penarol 2014.jpg",
+   "its text names another player",
+   "\"dario rodriguez\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:11:11.026Z"
+}

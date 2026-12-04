@@ -1,0 +1,78 @@
+{
+ "id": "Q98092491",
+ "name": "Álvaro Fidalgo",
+ "era": "stopped in 2015 or later",
+ "rank": 8128,
+ "category": "Álvaro Fidalgo",
+ "categoriesOnRecord": [
+  "Álvaro Fidalgo"
+ ],
+ "p18": [
+  "Alvaro Fidalgo.png"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Álvaro Fidalgo"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alvaro Fidalgo.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Alvaro_Fidalgo.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Alvaro_Fidalgo.png/500px-Alvaro_Fidalgo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 590,
+    "original": false
+   },
+   "original": {
+    "w": 868,
+    "h": 1024,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Alvaro_Fidalgo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Real Madrid C.F",
+   "date": "2018-10-21",
+   "object": "Alvaro Fidalgo",
+   "desc": "Álvaro Fidalgo en 2018.",
+   "cats": [
+    "Álvaro Fidalgo"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Álvaro Fidalgo"
+    ]
+   ],
+   "photoKey": "alvarofidalgo",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "868 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:08:45.219Z"
+}

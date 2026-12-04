@@ -1,0 +1,119 @@
+{
+ "id": "Q19831784",
+ "name": "Luca Waldschmidt",
+ "era": "playing now",
+ "rank": 8727,
+ "category": "Luca Waldschmidt",
+ "categoriesOnRecord": [
+  "Luca Waldschmidt"
+ ],
+ "p18": [
+  "WaldschmidtSLB2021.png"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luca Waldschmidt"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "WaldschmidtSLB2021.png",
+   "page": "https://commons.wikimedia.org/wiki/File:WaldschmidtSLB2021.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/WaldschmidtSLB2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 477,
+    "h": 559,
+    "original": true
+   },
+   "original": {
+    "w": 477,
+    "h": 559,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/WaldschmidtSLB2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Sport Lisboa e Benfica",
+   "date": "2021-08-14",
+   "object": "WaldschmidtSLB2021",
+   "desc": "Luca Waldschmidt, jogador do Sport Lisboa e Benfica",
+   "cats": [
+    "Luca Waldschmidt"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Luca Waldschmidt"
+    ]
+   ],
+   "photoKey": "waldschmidtslb2021",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "477 x 559: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Luca Waldschmidt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luca_Waldschmidt.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Luca_Waldschmidt.jpg/500px-Luca_Waldschmidt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 551,
+    "original": false
+   },
+   "original": {
+    "w": 736,
+    "h": 811,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Luca_Waldschmidt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "James Steakley",
+   "date": "2019-01-04 15:33:06",
+   "object": "Luca Waldschmidt",
+   "desc": "Luca Waldschmidt nach dem SC Freiburg-Training am 4. Januar 2019",
+   "cats": [
+    "Luca Waldschmidt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luca Waldschmidt"
+    ]
+   ],
+   "photoKey": "lucawaldschmidt",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luca Waldschmidt\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "736 x 811: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T00:10:38.611Z"
+}

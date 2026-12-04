@@ -1,0 +1,66 @@
+{
+ "id": "Q552097",
+ "name": "Ola John",
+ "era": "playing now",
+ "rank": 8777,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Ola John.JPG"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ola John.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Ola_John.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Ola_John.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 430,
+    "h": 526,
+    "original": true
+   },
+   "original": {
+    "w": 430,
+    "h": 526,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Ola_John.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 1.0",
+   "author": "Vladimir Maiorov",
+   "date": "17 February 2011",
+   "object": "Ola John",
+   "desc": "Ola John as a player of FC Twente",
+   "cats": [
+    "Men's association football players from the Netherlands",
+    "Men's association football players of Hamburger SV",
+    "Players of FC Twente",
+    "Players of SL Benfica",
+    "Rubin Kazan v FC Twente, 17 February 2011"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "olajohn",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "430 x 526: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:11:03.048Z"
+}

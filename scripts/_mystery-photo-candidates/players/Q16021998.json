@@ -1,0 +1,34 @@
+{
+ "id": "Q16021998",
+ "name": "Carlos Fernández Luna",
+ "era": "playing now",
+ "rank": 8459,
+ "category": "Carlos Fernández Luna",
+ "categoriesOnRecord": [
+  "Carlos Fernández Luna"
+ ],
+ "p18": [
+  "Carlos fernandez.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Carlos Fernández Luna"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:10:14.675Z"
+}

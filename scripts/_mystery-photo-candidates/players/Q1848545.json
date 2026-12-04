@@ -1,0 +1,34 @@
+{
+ "id": "Q1848545",
+ "name": "Nicklas Helenius",
+ "era": "playing now",
+ "rank": 8508,
+ "category": "Nicklas Helenius",
+ "categoriesOnRecord": [
+  "Nicklas Helenius"
+ ],
+ "p18": [
+  "Nicklas Helenius 20110831.jpg"
+ ],
+ "removed": {
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nicklas Helenius"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:10:22.610Z"
+}

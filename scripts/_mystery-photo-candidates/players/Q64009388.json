@@ -1,0 +1,141 @@
+{
+ "id": "Q64009388",
+ "name": "Odilon Kossounou",
+ "era": "playing now",
+ "rank": 3540,
+ "category": "Odilon Kossounou",
+ "categoriesOnRecord": [
+  "Odilon Kossounou"
+ ],
+ "p18": [
+  "Odilon Kossounou Cote D'Ivoire v Ecuador 14 June 2026-57.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 3,
+  "his whole name is not in its name or description": 22
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Odilon Kossounou"
+   ],
+   "files": 27,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "Christ Inao Oulai Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-263.jpg",
+   "another player's whole name",
+   "christ inao oulai"
+  ],
+  [
+   "Kevin Rodriguez Cote D'Ivoire v Ecuador 14 June 2026-242.jpg",
+   "another player's whole name",
+   "kevin rodriguez"
+  ],
+  [
+   "Odilon Kossounou Kevin Rodriguez Cote D'Ivoire v Ecuador 14 June 2026-254.jpg",
+   "another player's whole name",
+   "kevin rodriguez"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Odilon Kossounou Cote D'Ivoire v Ecuador 14 June 2026-57.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Odilon_Kossounou_Cote_D%27Ivoire_v_Ecuador_14_June_2026-57.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Odilon_Kossounou_Cote_D%27Ivoire_v_Ecuador_14_June_2026-57.jpg/500px-Odilon_Kossounou_Cote_D%27Ivoire_v_Ecuador_14_June_2026-57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Odilon_Kossounou_Cote_D%27Ivoire_v_Ecuador_14_June_2026-57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 18:39:57",
+   "object": "Odilon Kossounou Cote D'Ivoire v Ecuador 14 June 2026-57",
+   "desc": "Odilon Kossounou during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Odilon Kossounou",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Odilon Kossounou"
+    ]
+   ],
+   "photoKey": "odilonkossounoucotedivoirevecuador14june202657",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Odilon Kossounou, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Odilon_Kossounou,_2022-07-31,_Saisoner%C3%B6ffnung_Bayer_04,_Leverkusen_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Odilon_Kossounou%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg/500px-Odilon_Kossounou%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3168,
+    "h": 4752,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Odilon_Kossounou%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pyaet",
+   "date": "2022-07-31 13:26:05",
+   "object": "Odilon Kossounou, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1)",
+   "desc": "Odilon Kossounou auf der Saisoneröffnung 2022/23 von Bayer 04 Leverkusen",
+   "cats": [
+    "Odilon Kossounou"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Odilon Kossounou"
+    ]
+   ],
+   "photoKey": "odilonkossounou20220731saisoneroffnungbayer04leverkusen1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Odilon Kossounou\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3168 x 4752: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T00:11:48.313Z"
+}

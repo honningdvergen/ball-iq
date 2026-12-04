@@ -1,0 +1,88 @@
+{
+ "id": "Q67085348",
+ "name": "Rodrigo Riquelme",
+ "era": "playing now",
+ "rank": 8897,
+ "category": "Rodrigo Riquelme Reche",
+ "categoriesOnRecord": [
+  "Rodrigo Riquelme Reche"
+ ],
+ "p18": [
+  "Rodrigo Riquelme 2020.png"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rodrigo Riquelme Reche"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "FC Salzburg vs. Atletico Madrid (2025-01-29 UEFA Championsleague) 83.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rodrigo Riquelme 2020.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Rodrigo_Riquelme_2020.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Rodrigo_Riquelme_2020.png/500px-Rodrigo_Riquelme_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 692,
+    "original": false
+   },
+   "original": {
+    "w": 764,
+    "h": 1058,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Rodrigo_Riquelme_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2020-10-01",
+   "object": "Rodrigo Riquelme 2020",
+   "desc": "Rodrigo in interview with AFC Bournemouth TV",
+   "cats": [
+    "Players of AFC Bournemouth",
+    "Rodrigo Riquelme Reche"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Rodrigo Riquelme Reche"
+    ]
+   ],
+   "photoKey": "rodrigoriquelme2020",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "764 x 1058: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:11:25.094Z"
+}

@@ -1,0 +1,83 @@
+{
+ "id": "Q67070943",
+ "name": "Tanguy Nianzou",
+ "era": "playing now",
+ "rank": 3542,
+ "category": "Tanguy Nianzou",
+ "categoriesOnRecord": [
+  "Tanguy Nianzou"
+ ],
+ "p18": [
+  "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–020.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 9,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tanguy Nianzou"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–019.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–020.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–534.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–645.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–646.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–687.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–688.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–704.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–742.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:11:52.251Z"
+}

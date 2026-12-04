@@ -1,0 +1,129 @@
+{
+ "id": "Q56071338",
+ "name": "Rabbi Matondo",
+ "era": "playing now",
+ "rank": 8879,
+ "category": "Rabbi Matondo",
+ "categoriesOnRecord": [
+  "Rabbi Matondo"
+ ],
+ "p18": [
+  "Matondo 050719.jpg"
+ ],
+ "removed": {
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rabbi Matondo"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "doubts": [
+  [
+   "Matondo 050719.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Ozan Kabak\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Matondo 050719 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matondo_050719_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Matondo_050719_%28cropped%29.jpg/500px-Matondo_050719_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 543,
+    "h": 814,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Matondo_050719_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Tobias Nüssel at German Wikipedia",
+   "date": "2019-07-05",
+   "object": "Matondo 050719 (cropped)",
+   "desc": "Rabbi Matondo",
+   "cats": [
+    "Rabbi Matondo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rabbi Matondo"
+    ]
+   ],
+   "photoKey": "matondo050719",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rabbi Matondo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "543 x 814: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Rangers v Livingston 12 August 2023 (Rabbi Matondo).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rangers_v_Livingston_12_August_2023_(Rabbi_Matondo).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Rangers_v_Livingston_12_August_2023_%28Rabbi_Matondo%29.jpg/500px-Rangers_v_Livingston_12_August_2023_%28Rabbi_Matondo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 869,
+    "original": false
+   },
+   "original": {
+    "w": 1465,
+    "h": 2545,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Rangers_v_Livingston_12_August_2023_%28Rabbi_Matondo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jim Easton",
+   "date": "2023-08-12 16:41:32",
+   "object": "Rangers v Livingston 12 August 2023 (Rabbi Matondo)",
+   "desc": "Rangers 4 Livi 0",
+   "cats": [
+    "Rabbi Matondo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rabbi Matondo"
+    ]
+   ],
+   "photoKey": "rangersvlivingston12august2023rabbimatondo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rabbi Matondo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1465 x 2545: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T00:11:19.132Z"
+}

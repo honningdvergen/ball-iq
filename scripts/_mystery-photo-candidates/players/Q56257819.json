@@ -1,0 +1,99 @@
+{
+ "id": "Q56257819",
+ "name": "Zakaria Aboukhlal",
+ "era": "playing now",
+ "rank": 3537,
+ "category": "Zakaria Aboukhlal",
+ "categoriesOnRecord": [
+  "Zakaria Aboukhlal"
+ ],
+ "p18": [
+  "Aboukhlal asse tfc 2425.png"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Zakaria Aboukhlal"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Zakaria Aboukhlal et Logan Costa - 2023-02-01.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Zakaria Aboukhlal et ses coéquipiers - 2023-02-01.jpg",
+   "a joining word",
+   "et"
+  ]
+ ],
+ "doubts": [
+  [
+   "Aboukhlal.jpg",
+   "description: another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zakaria Aboukhlal - 2023-02-01 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zakaria_Aboukhlal_-_2023-02-01_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Zakaria_Aboukhlal_-_2023-02-01_%28cropped%29.jpg/500px-Zakaria_Aboukhlal_-_2023-02-01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1025,
+    "original": false
+   },
+   "original": {
+    "w": 999,
+    "h": 2047,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Zakaria_Aboukhlal_-_2023-02-01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gaillac",
+   "date": "2023-02-01 18:44:11",
+   "object": "Zakaria Aboukhlal - 2023-02-01 (cropped)",
+   "desc": "Zakaria Aboukhlal de face, en tenue d'échauffement sur la pelouse du Stadium de Toulouse.",
+   "cats": [
+    "Zakaria Aboukhlal"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zakaria Aboukhlal"
+    ]
+   ],
+   "photoKey": "zakariaaboukhlal20230201",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zakaria Aboukhlal\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "999 x 2047: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:11:44.111Z"
+}

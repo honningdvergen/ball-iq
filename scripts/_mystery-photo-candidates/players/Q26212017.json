@@ -1,0 +1,415 @@
+{
+ "id": "Q26212017",
+ "name": "Vitaly Janelt",
+ "era": "playing now",
+ "rank": 8750,
+ "category": "Vitaly Janelt",
+ "categoriesOnRecord": [
+  "Vitaly Janelt"
+ ],
+ "p18": [
+  "Vitaly Janelt 29112025 (2).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 11,
+  "a scene, by its text": 2,
+  "description: another player's whole name": 1,
+  "his whole name is not in its name or description": 8,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Vitaly Janelt"
+   ],
+   "files": 30,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "Kevin Schade and Vitaly Janelt 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mathias Jensen and Vitaly Janelt 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mathias Jensen and Vitaly Janelt 27122025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mathias Jensen and Vitaly Janelt 27122025 (3).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mathias Jensen and Vitaly Janelt 27122025 (4).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nilson Angulo, Vitaly Janelt and Kevin Schade 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Reinildo Mandava, Vitaly Janelt and Robin Roefs 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Vitaly Janelt and Aaron Hickey 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Vitaly Janelt and Eli Junior Kroupi 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Vitaly Janelt and Rico Henry 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Vitaly Janelt, Yehor Yarmolyuk and Nathan Collins 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Vitaly Janelt.jpg",
+   "description: another player's whole name",
+   "eli junior kroupi"
+  ],
+  [
+   "Brentford v Sunderland 05092026 (04).jpg",
+   "its text names another player",
+   "\"mikkel damsgaard\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Vitaly Janelt 05092026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitaly_Janelt_05092026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Vitaly_Janelt_05092026_%281%29.jpg/500px-Vitaly_Janelt_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 2232,
+    "h": 3362,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Vitaly_Janelt_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 15:00:53",
+   "object": "Vitaly Janelt 05092026 (1)",
+   "desc": "Vitaly Janelt during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Vitaly Janelt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vitaly Janelt"
+    ]
+   ],
+   "photoKey": "vitalyjanelt050920261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vitaly Janelt\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2232 x 3362: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Vitaly Janelt 05092026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitaly_Janelt_05092026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Vitaly_Janelt_05092026_%282%29.jpg/500px-Vitaly_Janelt_05092026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 802,
+    "original": false
+   },
+   "original": {
+    "w": 2229,
+    "h": 3574,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Vitaly_Janelt_05092026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 15:38:18",
+   "object": "Vitaly Janelt 05092026 (2)",
+   "desc": "Vitaly Janelt during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Vitaly Janelt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vitaly Janelt"
+    ]
+   ],
+   "photoKey": "vitalyjanelt050920262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vitaly Janelt\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2229 x 3574: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "VitalyJanelt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:VitalyJanelt.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/VitalyJanelt.jpg/500px-VitalyJanelt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 909,
+    "original": false
+   },
+   "original": {
+    "w": 1030,
+    "h": 1872,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/VitalyJanelt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-09-02 21:19:18",
+   "object": "VitalyJanelt",
+   "desc": "Der Fussballprofi Vitaly Janelt im Trikot vom VfL Bochum beim Auswärtsspiel gegen den VfB Stuttgart am 02.09.2019.",
+   "cats": [
+    "Vitaly Janelt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vitaly Janelt"
+    ]
+   ],
+   "photoKey": "vitalyjanelt",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vitaly Janelt\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1030 x 1872: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Vitaly Janelt, Brentford F.C. footballer, July 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitaly_Janelt,_Brentford_F.C._footballer,_July_2021.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Vitaly_Janelt%2C_Brentford_F.C._footballer%2C_July_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 470,
+    "h": 855,
+    "original": true
+   },
+   "original": {
+    "w": 470,
+    "h": 855,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Vitaly_Janelt%2C_Brentford_F.C._footballer%2C_July_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ardfern",
+   "date": "2021-07-28",
+   "object": "Vitaly Janelt, Brentford F.C. footballer, July 2021",
+   "desc": "Brentford F.C. footballer Vitaly Janelt.",
+   "cats": [
+    "Manchester United v Brentford, 28 July 2021",
+    "Vitaly Janelt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vitaly Janelt"
+    ]
+   ],
+   "photoKey": "vitalyjaneltbrentfordfcfootballerjuly2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vitaly Janelt\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "470 x 855: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Vitaly Janelt 05092026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitaly_Janelt_05092026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Vitaly_Janelt_05092026_%284%29.jpg/500px-Vitaly_Janelt_05092026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 739,
+    "original": false
+   },
+   "original": {
+    "w": 2274,
+    "h": 3359,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Vitaly_Janelt_05092026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 18:30:06",
+   "object": "Vitaly Janelt 05092026 (4)",
+   "desc": "Vitaly Janelt after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Vitaly Janelt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vitaly Janelt"
+    ]
+   ],
+   "photoKey": "vitalyjanelt050920264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vitaly Janelt\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2274 x 3359: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Vitaly Janelt 05092026 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitaly_Janelt_05092026_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Vitaly_Janelt_05092026_%285%29.jpg/500px-Vitaly_Janelt_05092026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 628,
+    "original": false
+   },
+   "original": {
+    "w": 2604,
+    "h": 3273,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Vitaly_Janelt_05092026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 18:30:12",
+   "object": "Vitaly Janelt 05092026 (5)",
+   "desc": "Vitaly Janelt after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Vitaly Janelt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vitaly Janelt"
+    ]
+   ],
+   "photoKey": "vitalyjanelt050920265",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vitaly Janelt\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2604 x 3273: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Vitaly Janelt 05092026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitaly_Janelt_05092026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Vitaly_Janelt_05092026_%283%29.jpg/500px-Vitaly_Janelt_05092026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Vitaly_Janelt_05092026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 16:22:46",
+   "object": "Vitaly Janelt 05092026 (3)",
+   "desc": "Vitaly Janelt celebrating after scoring the first goal of the game during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Vitaly Janelt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vitaly Janelt"
+    ]
+   ],
+   "photoKey": "vitalyjanelt050920263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vitaly Janelt\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T00:11:01.232Z"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "Q88130791",
+ "name": "Carlos Alcaraz",
+ "era": "playing now",
+ "rank": 8116,
+ "category": "Carlos Alcaraz (footballer)",
+ "categoriesOnRecord": [
+  "Carlos Alcaraz (footballer)"
+ ],
+ "p18": [
+  "Charly Alcaraz (cropped).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 7,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Carlos Alcaraz (footballer)"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:08:39.252Z"
+}
