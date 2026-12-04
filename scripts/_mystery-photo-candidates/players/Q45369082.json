@@ -372,5 +372,17 @@
   "clean": 0,
   "best": "Chris Führich 1. FC Köln (48569396262).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"chris fuhrich\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T06:25:10.244Z"
  }
 }

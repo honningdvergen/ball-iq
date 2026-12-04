@@ -466,5 +466,30 @@
   "clean": 0,
   "best": "Rayan 09052026 (2).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"rayan\" filetype:bitmap filew:>499",
+   "\"rayan vitor simplicio rocha\" filetype:bitmap filew:>499"
+  ],
+  "found": 208,
+  "removed": {
+   "file name: another player's whole name": 11,
+   "file name: another player's last name": 57,
+   "file name: a joining word": 15,
+   "already in his list, or already set aside there": 13,
+   "art, by its name": 4,
+   "shown for another player": 7,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 48,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 21,
+   "under 400 px, or very wide": 26,
+   "outside his category: no football word in its categories or text": 1,
+   "art, by its text or categories": 2,
+   "outside his category: no date, or a date outside his playing years": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:24:11.334Z"
  }
 }
