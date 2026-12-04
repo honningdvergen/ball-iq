@@ -369,6 +369,11 @@ const { formatAsOf } = await import('../../src/lib/top10.js');
 // has its old template (placeholders captured as printed) rewritten to its new one, React-escaped.
 // The golden was proven to re-serialise byte for byte first, and the old golden rewritten by that
 // rule equals the new render byte for byte. Script: r11c/golden.py in the round 11 scratchpad.
+// INTENDED CHANGE, 4 Dec 2026 (round 11, type group 2: 12 is the type floor). Five Trail entries,
+// and only they: the row number, the return and loan tags go from font-size:11px to 12px, and the
+// "N left" line from 'font-size:11.5px;' to 'font-size:12px;line-height:1.16;' (its line box held
+// at the 14 it had). Those four exact substitutions on the old golden equal the new render byte for
+// byte; the other 67 entries are byte-identical.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-games.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 const html2 = (node) => renderToStaticMarkup(React.createElement(React.Fragment, null, node));

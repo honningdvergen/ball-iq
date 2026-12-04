@@ -146,7 +146,7 @@
 .rc-tried em{font-style:normal;font-weight:700;color:#FFD34D;-webkit-text-fill-color:#FFD34D;}
 /* The smallest phones (320 wide): a step down, so "Got him here" and a
    three-figure number still sit beside most names on one line. */
-@media (max-width: 359px){.rc-clubs li{gap:9px;padding-right:10px;}.rc-clubs li b{font-size:15px;}.rc-clubs li em{font-size:11.5px;}.rc-ten li b{font-size:13.5px;}.rc-ten li em{font-size:12px;}.rc-q{font-size:14px;}}
+@media (max-width: 359px){.rc-clubs li{gap:9px;padding-right:10px;}.rc-clubs li b{font-size:15px;}.rc-clubs li em{font-size:12px;}.rc-ten li b{font-size:13.5px;}.rc-ten li em{font-size:12px;}.rc-q{font-size:14px;}}
 
 /* ── THE WON FINISHES, 2 DEC 2026 (design session batch 2; Alex: "yes build them all").
    The answer gets its moment on Footle and Transfer Trail: a small label over the
