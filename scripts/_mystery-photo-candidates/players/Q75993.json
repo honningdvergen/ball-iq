@@ -271,5 +271,19 @@
   "clean": 1,
   "best": "Bičakčić, Ermin BS 12-13 WP (cropped).JPG",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ermin bicakcic\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 4,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:12:02.925Z"
  }
 }
