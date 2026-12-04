@@ -48,7 +48,15 @@ const jsq = (s) => esc(s).replace(/\\/g, '\\\\').replace(/'/g, "\\'");
 // holds the two together). The full sentence stays in the markup and stays the
 // field's accessible name. A language with no such string in the app keeps its
 // full prompt: no copy was written for this.
-export const FIND_SHORT = { en: 'Find your club', es: 'Busca tu club' };
+// The other seven (4 Dec 2026): five of them were cut at 375 (fr, it, pt, nl,
+// tr), and de and id within 1-7px of it. Their short prompt is their own full
+// prompt with "or league" taken out, word for word, so still no new copy. A
+// test holds each one to its full prompt.
+export const FIND_SHORT = {
+  en: 'Find your club', es: 'Busca tu club',
+  de: 'Verein suchen', fr: 'Trouve ton club', it: 'Cerca squadra', pt: 'Encontre o seu clube',
+  nl: 'Zoek je club', tr: 'Kulübünü bul', id: 'Cari klub',
+};
 
 const finderScript = (base, t, short = '') => {
   const data = JSON.stringify([

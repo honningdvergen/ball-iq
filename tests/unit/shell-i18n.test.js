@@ -128,8 +128,21 @@ describe('the search prompt fits a phone header (24 Nov 2026)', () => {
     const { FIND_SHORT } = await import('../../scripts/seo/shell.mjs');
     const enHome = (await import('../../src/i18n/en.home.js')).default;
     const es = (await import('../../src/i18n/es.js')).default;
-    expect(FIND_SHORT).toEqual({ en: enHome['home.finder.label'], es: es['home.finder.label'] });
+    expect({ en: FIND_SHORT.en, es: FIND_SHORT.es }).toEqual({ en: enHome['home.finder.label'], es: es['home.finder.label'] });
     expect(FIND_SHORT.en).toBe('Find your club');
+  });
+  // INTENDED CHANGE (4 Dec 2026, round 14 website crawl): the seven languages
+  // the app has no short prompt for were cut at 375 (fr, it, pt, nl, tr) or
+  // within a few px of it (de, id). Their short prompt is their full prompt with
+  // "or league" removed: every word of it appears in the full prompt, in order.
+  it('every other language\'s short prompt is its own full prompt with words taken out, not new copy', async () => {
+    const { FIND_SHORT } = await import('../../scripts/seo/shell.mjs');
+    const inOrder = (short, full) => { let at = 0; for (const w of short.split(' ')) { const i = full.split(' ').indexOf(w, at); if (i < 0) return false; at = i + 1; } return true; };
+    for (const lang of PAGE_LANGS.filter((l) => l !== 'en' && l !== 'es')) {
+      expect(FIND_SHORT[lang], lang).toBeTruthy();
+      expect(inOrder(FIND_SHORT[lang], SHELL_STRINGS[lang].findPlaceholder), lang).toBe(true);
+      expect(FIND_SHORT[lang].length, lang).toBeLessThan(SHELL_STRINGS[lang].findPlaceholder.length);
+    }
   });
   it('English and Spanish pages swap it in under 721px and keep the full sentence as the field\'s name', async () => {
     const { FIND_SHORT } = await import('../../scripts/seo/shell.mjs');
@@ -141,8 +154,8 @@ describe('the search prompt fits a phone header (24 Nov 2026)', () => {
       expect(h).toContain('function pF(){i.placeholder=pM.matches?pS:pL}');
     }
   });
-  it('a language the app has no short prompt for keeps its full one, and an unknown language gets the English pair', () => {
-    for (const lang of PAGE_LANGS.filter((l) => l !== 'es')) expect(shellHeader(SITE, '', lang), lang).not.toContain('var pS=');
+  it('every page language swaps in its short prompt, and an unknown language gets the English pair', () => {
+    for (const lang of PAGE_LANGS) expect(shellHeader(SITE, '', lang), lang).toContain('var pS=');
     expect(shellHeader(SITE, '', 'xx')).toContain("var pS='Find your club'");
   });
   it('the React header does the same at the same width', () => {
