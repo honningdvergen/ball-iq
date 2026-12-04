@@ -79,7 +79,7 @@ import { headCrop } from '../src/lib/photoCrop.js';
 import { SHIRT, YAW_MAX, SHARP_MIN } from './lib/mystery-photo-rules.mjs';
 
 const [OUT, PHASE, ...ARGS] = process.argv.slice(2);
-if (!OUT || !['plan', 'candidates', 'summary', 'faces', 'sheet', 'wider', 'photographers', 'second', 'secondsheet', 'third', 'onename', 'facelook', 'depicts'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-candidates.mjs <outdir> plan | candidates [all|now|recent|older|ids…] [--check] [--fetch-thumbs] | summary | faces [ids…] | sheet | wider [ids…] [--check] | photographers [ids…] [--check] | second [ids…] [--check] | secondsheet | third [ids…] [--check] | onename [--check] | facelook [ids…] [--check] | depicts [ids…] [--check]'); process.exit(1); }
+if (!OUT || !['plan', 'candidates', 'summary', 'faces', 'sheet', 'wider', 'photographers', 'second', 'secondsheet', 'third', 'onename', 'facelook', 'depicts', 'matchlook'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-candidates.mjs <outdir> plan | candidates [all|now|recent|older|ids…] [--check] [--fetch-thumbs] | summary | faces [ids…] | sheet | wider [ids…] [--check] | photographers [ids…] [--check] | second [ids…] [--check] | secondsheet | third [ids…] [--check] | onename [--check] | facelook [ids…] [--check] | depicts [ids…] [--check] | matchlook [ids…] [--check]'); process.exit(1); }
 const WORK = process.env.WORK || join(OUT, 'work');
 const DATA_REF = process.env.DATA_REF || null;
 const CHECK = ARGS.includes('--check');
@@ -209,7 +209,7 @@ function saveStats() {
 const S = { meta: {}, m: {} };
 // "faces": the cloud stand-in for the Mac's portrait tool, behind a small wrapper.
 let PORTRAIT = '/nonexistent/portrait-is-mac-only';
-if (['faces', 'second', 'third', 'facelook'].includes(PHASE)) {
+if (['faces', 'second', 'third', 'facelook', 'matchlook'].includes(PHASE)) {
   const py = process.env.MP_PYTHON;
   if (!py || !existsSync(py)) { console.error('faces: set MP_PYTHON to a python with mediapipe 0.10.21 (e.g. uv venv -p 3.12; uv pip install mediapipe==0.10.21 opencv-python-headless)'); process.exit(1); }
   PORTRAIT = resolve(WORK, 'portrait-mp.sh');
@@ -1309,7 +1309,7 @@ async function referencesOf(id, embed) {
   write(keep, { version: FACE_VERSION, files: files.length, oneFace: ds.length, single, refs }, 0);
   return refs;
 }
-async function faceLookOf(id, refs, embed) {
+async function faceLookOf(id, refs, embed, mode = 'tree') {
   const man = read(manifestPath(id)); const player = byId.get(id); const category = man.category;
   const names = wholeNames(player, category);
   if (!refs.has(id)) refs.set(id, await referencesOf(id, embed));
@@ -1323,8 +1323,9 @@ async function faceLookOf(id, refs, embed) {
   current = { id, cache };
   S.meta = cache.meta || {}; cache.meta = S.meta;
   if (!cache.walk) {
-    const w = await walk(player, category, names);
+    const w = category ? await walk(player, category, names) : { categories: [], files: {}, capped: false, broken: null };
     if (w.broken) { console.log(`  ! ${id}: could not finish reading "${w.broken}", left for the next run`); saveCache(); current = null; return; }
+    if (mode === 'match') { const mf = await matchFolders(man, player, names, w); if (mf === null) { saveCache(); current = null; return; } }
     cache.walk = w; saveCache();
   }
   const all = Object.keys(cache.walk.files); out.listed = all.length;
@@ -1339,7 +1340,12 @@ async function faceLookOf(id, refs, embed) {
     else if (sameAsAny(f, theirs)) bump('shown for another player');
     else if (ART.test(f)) bump('art, by its name');
     else if (SCENE.test(f)) bump('a scene, by its name');
-    else { const x = nameDoubt(f, player); if (x) bump(`file name: ${x.how}`); else files.push(f); }
+    else {
+      // In a match folder the face decides: a match title ("X v Y") or a club in the file name is expected there.
+      const inMatch = mode === 'match' && (cache.walk.files[f] || []).some((p) => (cache.walk.matchFolders || []).includes(p[p.length - 1]));
+      const x = nameDoubt(f, player);
+      if (x && !(inMatch && (x.how === 'a joining word' || /club or a place/.test(x.how)))) bump(`file name: ${x.how}`); else files.push(f);
+    }
   }
   for (let i = 0; i < files.length; i += 8) await metaFor(files.slice(i, i + 8));
   saveCache();
@@ -1435,7 +1441,9 @@ async function faceLookOf(id, refs, embed) {
     if (close < Math.min(2, mine.length) || close === 0) { bump(`face match: not his face (nearest of his references ${his[0].toFixed(2)})`); continue; }
     if (!(other.d - his[0] >= FACE_MARGIN)) { bump(`face match: too close to ${byId.get(other.id)?.name || other.id} (${other.d.toFixed(2)} against his ${his[0].toFixed(2)})`); continue; }
     c.faceMatch = { his: his.slice(0, 3).map((x) => Number(x.toFixed(3))), close, of: mine.length, nearestOther: { id: other.id, name: byId.get(other.id)?.name || null, d: Number(other.d.toFixed(3)) }, ...(theirs.length ? { alsoFiledUnder: theirs.map((t) => ({ id: t.id, name: t.name, d: Number(t.d.toFixed(3)) })) } : {}), ...(descNames.has(c.file) ? { descriptionNames: descNames.get(c.file) } : {}) };
-    c.passed[0] = theirs.length ? `in his own category tree, but ALSO filed under ${theirs.map((t) => t.name).join(', ')}; its one face is his, not theirs (${theirs.map((t) => `${t.name} ${t.d.toFixed(2)}`).join(', ')} against his ${his[0].toFixed(2)}):` : `in his own category tree; his whole name is NOT in its file name or description, but its face is his: within ${FACE_SAME} of ${close} of his ${mine.length} reference photos, nearest other player ${c.faceMatch.nearestOther.name} at ${c.faceMatch.nearestOther.d}`;
+    const folder = (cache.walk.files[c.file] || []).map((p) => p[p.length - 1]).find((x) => (cache.walk.matchFolders || []).includes(x));
+    if (folder) c.matchFolder = folder;
+    c.passed[0] = folder && !theirs.length ? `in the match folder "${folder}" (where other photos of his are filed); his name is NOT in its file name or description, but its face is his: within ${FACE_SAME} of ${close} of his ${mine.length} reference photos, nearest other player ${c.faceMatch.nearestOther.name} at ${c.faceMatch.nearestOther.d}` : theirs.length ? `in his own category tree, but ALSO filed under ${theirs.map((t) => t.name).join(', ')}; its one face is his, not theirs (${theirs.map((t) => `${t.name} ${t.d.toFixed(2)}`).join(', ')} against his ${his[0].toFixed(2)}):` : `in his own category tree; his whole name is NOT in its file name or description, but its face is his: within ${FACE_SAME} of ${close} of his ${mine.length} reference photos, nearest other player ${c.faceMatch.nearestOther.name} at ${c.faceMatch.nearestOther.d}`;
     out.list.push(c);
   }
   // One reference only: a frame also needs another kept frame that agrees with it.
@@ -1448,7 +1456,7 @@ async function faceLookOf(id, refs, embed) {
   out.list.sort((a, b) => facePxOrig(b) * b.cloud.measures.sharp - facePxOrig(a) * a.cloud.measures.sharp);
   out.list.forEach((c, i) => { c.cloud.rank = i + 1; });
   out.kept = out.list.length; out.at = new Date().toISOString();
-  man.faceLook = out;
+  if (mode === 'match') { out.version = MATCH_VERSION; out.rule = `his own category tree AND the match folders his photos are filed in (${(cache.walk.matchFolders || []).length}); ` + out.rule; out.matchFolders = cache.walk.matchFolders || []; man.matchLook = out; } else man.faceLook = out;
   write(manifestPath(id), man, 1);
   rmSync(cachePath(id), { force: true });
   current = null;
@@ -1471,6 +1479,66 @@ if (PHASE === 'facelook') {
 }
 
 // ── phase: summary ──────────────────────────────────────────────────────────
+// ── phase: matchlook ────────────────────────────────────────────────────────
+// Alex, 4 Dec 2026: "yes go ahead with the face matching" (face matching on
+// Commons match folders). The face look above, widened: besides his own
+// category tree, the MATCH folders his photos are already filed in ("Manchester
+// United v Southampton, 12 February 2022"), one level, where most frames carry
+// no name. The same rules and the same two-way face match decide; Alex
+// reviews every frame. Kept modest for Wikimedia: at most MATCH_FOLDERS
+// folders a player, dated inside his playing years (from the recent bar on for
+// current players), none over MATCH_MAX_FILES files; most famous players first.
+const MATCH_VERSION = 1;
+const MATCH_FOLDERS = 20, MATCH_MAX_FILES = 300;
+const EVENT = /\s(v|vs|versus|gegen|contre|contra|x|-|–)\.?\s|\bmatch\b|\bspiel\b|\bpartido\b|\bjogo\b|\bfriendly\b|\bfinal\b|\bderby\b/i;
+async function matchFolders(man, player, names, w) {
+  const mineCats = new Set((man.categoriesRead || []).flatMap((r) => r.path || []));
+  for (const e of w.categories || []) for (const c of e.path || []) mineCats.add(c);
+  // Every file filed under him (his tree), read for its other categories, and his listed frames.
+  const treeFiles = Object.keys(w.files).filter(isPicture);
+  for (let i = 0; i < treeFiles.length; i += 40) await metaFor(treeFiles.slice(i, i + 40));
+  if (treeFiles.some((f) => !(title(f) in S.meta))) { console.log(`  ! ${man.id}: some file records could not be read, left for the next run`); return null; }
+  const known = [...man.candidates, ...(man.secondLook?.list || []), ...(man.thirdLook?.list || []), ...treeFiles.map((f) => S.meta[title(f)]).filter(Boolean)];
+  const years = careerYears(player, careers);
+  const from = isNow(man) ? recentFrom(man) : (years?.from ?? 0) - 1;
+  const to = (years?.to ?? SEASON_YEAR) + 1;
+  const count = new Map();
+  for (const c of known) for (const cat of c.cats || []) {
+    if (mineCats.has(cat) || !EVENT.test(cat)) continue;
+    if (otherPlayerIn(cat.replace(/\([^)]*\)/g, ' '), player, names, index)) continue; // another player's own folder
+    const y = yearOf(cat);
+    if (!y || y < from || y > to) continue;
+    count.set(cat, (count.get(cat) || 0) + 1);
+  }
+  const cats = [...count].sort((a, b) => b[1] - a[1] || yearOf(b[0]) - yearOf(a[0])).slice(0, MATCH_FOLDERS * 2).map(([c]) => c);
+  w.matchFolders = []; w.matchSkipped = [];
+  for (const cat of cats) {
+    if (w.matchFolders.length >= MATCH_FOLDERS) break;
+    const j = await get(`${API}?action=query&format=json&list=categorymembers&cmtype=file&cmlimit=${MATCH_MAX_FILES}&cmtitle=${encodeURIComponent('Category:' + cat)}`, `match folder ${cat}`);
+    if (!j) { console.log(`  ! ${man.id}: could not read "${cat}", left for the next run`); return null; }
+    if (j.continue) { w.matchSkipped.push([cat, `over ${MATCH_MAX_FILES} files`]); continue; }
+    w.matchFolders.push(cat);
+    for (const mem of j.query?.categorymembers || []) { const f = mem.title.replace(/^File:/, ''); (w.files[f] ||= []).push([cat]); }
+  }
+  return w;
+}
+if (PHASE === 'matchlook') {
+  const ids = ARGS.filter((a) => !a.startsWith('--'));
+  const approvedNow = new Set(Object.keys(reviewed));
+  const V = `${OUT}/verdicts`;
+  if (existsSync(V)) for (const d of readdirSync(V)) { const dd = `${V}/${d}/decisions`; if (existsSync(dd)) for (const f of readdirSync(dd)) { try { if (read(`${dd}/${f}`).s === 'approve') approvedNow.add(f.replace(/\.json$/, '')); } catch {} } }
+  const list = (ids.length ? targets.filter((i) => ids.includes(i)) : targets).filter((id) => facesDone(id) && !approvedNow.has(id) && (read(manifestPath(id)).matchLook?.version || 0) < MATCH_VERSION && !hasTop(read(manifestPath(id))));
+  const pool2 = [...new Set([...ids, ...(process.env.FACE_ALSO || '').split(/[\s,]+/).filter(Boolean)])].filter((i) => byId.has(i));
+  if (CHECK) { console.log(`${list.length} players for the match look: ${list.slice(0, 40).map((i) => byId.get(i).name).join(', ')}${list.length > 40 ? ' …' : ''}; nothing was sent`); process.exit(0); }
+  const embed = faceTool();
+  const refs = new Map();
+  for (const i of pool2) refs.set(i, await referencesOf(i, embed));
+  console.log(`${stamp()} ${list.length} players without an approved or top-level photo; their category trees and match folders, one request at a time`);
+  for (const id of list) await faceLookOf(id, refs, embed, 'match');
+  saveStats();
+  writeSummary();
+}
+
 function writeSummary() {
   const done = targets.filter(isDone).map((id) => read(manifestPath(id)));
   const counts = done.map((d) => d.candidates.length).sort((a, b) => a - b);
