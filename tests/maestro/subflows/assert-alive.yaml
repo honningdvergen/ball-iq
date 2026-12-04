@@ -1,0 +1,5 @@
+# The app is on screen and not on its error screen.
+appId: app.balliq
+---
+- assertNotVisible: "Something went wrong.*"
+- assertNotVisible: ".*isn.t responding.*"

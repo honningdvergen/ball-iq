@@ -1,0 +1,11 @@
+# Daily 7 from Home to its finish, answering A every time.
+appId: app.balliq
+tags: [daily]
+---
+- runFlow: ../subflows/fresh-guest.yaml
+- tapOn: "Daily 7.*"
+- runFlow: ../subflows/answer-ten.yaml
+- extendedWaitUntil:
+    visible: ".*of 7.*"
+    timeout: 20000
+- runFlow: ../subflows/assert-alive.yaml

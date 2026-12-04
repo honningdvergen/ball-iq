@@ -1,0 +1,18 @@
+# Survival: answer A until the run ends (one miss ends it).
+appId: app.balliq
+tags: [modes]
+---
+- runFlow: ../subflows/fresh-guest.yaml
+- scrollUntilVisible: { element: "Survival.*", direction: DOWN }
+- tapOn: "Survival.*"
+- extendedWaitUntil: { visible: "A .*", timeout: 20000 }
+- repeat:
+    while:
+      visible: "A .*"
+    times: 40
+    commands:
+      - tapOn: { text: "A .*", index: 0 }
+      - runFlow:
+          when: { visible: "(Next|Results).*" }
+          commands: [ { tapOn: "(Next|Results).*" } ]
+- runFlow: ../subflows/assert-alive.yaml

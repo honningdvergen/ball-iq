@@ -1,0 +1,19 @@
+# Transfer Trail to its finish: skip every guess until it is out.
+appId: app.balliq
+tags: [daily]
+---
+- runFlow: ../subflows/fresh-guest.yaml
+- tapOn: "Transfer Trail.*"
+- extendedWaitUntil:
+    visible: "Skip a guess.*"
+    timeout: 20000
+- repeat:
+    while:
+      visible: "Skip a guess.*"
+    times: 8
+    commands:
+      - tapOn: "Skip a guess.*"
+- extendedWaitUntil:
+    visible: ".*(It was|Out of guesses).*"
+    timeout: 20000
+- runFlow: ../subflows/assert-alive.yaml

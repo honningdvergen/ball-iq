@@ -1,0 +1,26 @@
+# Answer A until the quiz hands over its results (ten questions, or a typed one
+# answered with "x").
+appId: app.balliq
+---
+- extendedWaitUntil:
+    visible: "(A .*|Type your answer.*)"
+    timeout: 20000
+- repeat:
+    while:
+      notVisible: ".*(Play again|out of 10|/10).*"
+    times: 12
+    commands:
+      - runFlow:
+          when: { visible: "Type your answer.*" }
+          commands:
+            - tapOn: "Type your answer.*"
+            - inputText: "x"
+            - tapOn: "Submit.*"
+      - runFlow:
+          when: { visible: "A .*" }
+          commands:
+            - tapOn: { text: "A .*", index: 0 }
+      - runFlow:
+          when: { visible: "(Next|Results).*" }
+          commands:
+            - tapOn: "(Next|Results).*"

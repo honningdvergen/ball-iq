@@ -1,0 +1,24 @@
+# Mystery Player to its finish: five real guesses (give-up appears after five),
+# then give up (one tap arms it, the second confirms).
+appId: app.balliq
+tags: [daily]
+---
+- runFlow: ../subflows/fresh-guest.yaml
+- tapOn: "Mystery Player.*"
+- extendedWaitUntil:
+    visible: "Type a player.*"
+    timeout: 20000
+- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Kan" } }
+- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Mod" } }
+- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Leva" } }
+- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Rona" } }
+- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Haal" } }
+- scrollUntilVisible:
+    element: "Give up and reveal"
+    direction: DOWN
+- tapOn: "Give up and reveal"
+- tapOn: "Tap again to give up.*"
+- extendedWaitUntil:
+    visible: ".*Revealed after.*"
+    timeout: 20000
+- runFlow: ../subflows/assert-alive.yaml

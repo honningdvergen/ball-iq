@@ -1,0 +1,16 @@
+# Android only: start a quiz with no network. The app must show its own offline
+# or loading screen and recover when the network returns, never a dead end.
+appId: app.balliq
+tags: [android-only]
+---
+- runFlow: ../subflows/fresh-guest.yaml
+- setAirplaneMode: enabled
+- tapOn: "Quiz.*"
+- tapOn: "Start quiz"
+- runFlow: ../subflows/assert-alive.yaml
+- takeScreenshot: offline-quiz
+- setAirplaneMode: disabled
+- runFlow:
+    when: { visible: "(Back to Home|Try again).*" }
+    commands: [ { tapOn: "(Back to Home|Try again).*" } ]
+- runFlow: ../subflows/assert-alive.yaml

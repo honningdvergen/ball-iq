@@ -1,0 +1,12 @@
+# 1v1 online as a guest: the Multiplayer tab opens and asks the guest to sign in
+# or shows the lobby; no crash, and Back returns Home.
+appId: app.balliq
+tags: [social]
+---
+- runFlow: ../subflows/fresh-guest.yaml
+- scrollUntilVisible: { element: "Play online.*", direction: DOWN }
+- tapOn: "Play online.*"
+- extendedWaitUntil: { visible: "Multiplayer.*", timeout: 15000 }
+- runFlow: ../subflows/assert-alive.yaml
+- tapOn: "Home"
+- assertVisible: "Today.s puzzles.*"

@@ -1,0 +1,17 @@
+# Ballpark (preview) to its score: three numbers, each "5", locked in.
+appId: app.balliq
+tags: [modes]
+---
+- runFlow: ../subflows/fresh-guest.yaml
+- scrollUntilVisible: { element: "Ballpark.*", direction: DOWN }
+- tapOn: "Ballpark.*"
+- repeat:
+    times: 3
+    commands:
+      - tapOn: "5"
+      - tapOn: "Lock it in"
+      - runFlow:
+          when: { visible: "Next number" }
+          commands: [ { tapOn: "Next number" } ]
+- tapOn: "See your score"
+- runFlow: ../subflows/assert-alive.yaml

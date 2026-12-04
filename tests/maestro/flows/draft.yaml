@@ -1,0 +1,25 @@
+# Draft from More modes to its finished season: today's board, eleven spins,
+# the first player each time, kick-off, skip to the end.
+appId: app.balliq
+tags: [modes]
+---
+- runFlow: ../subflows/fresh-guest.yaml
+- scrollUntilVisible: { element: "Draft.*", direction: DOWN }
+- tapOn: "Draft.*"
+- tapOn: "Today.s board.*"
+- repeat:
+    while:
+      notVisible: "Kick-off.*"
+    times: 12
+    commands:
+      - tapOn: "Spin"
+      - tapOn: { text: "Take .*", index: 0 }
+- tapOn: "Kick-off.*"
+- runFlow:
+    when: { visible: "Skip to the end.*" }
+    commands:
+      - tapOn: "Skip to the end.*"
+- extendedWaitUntil:
+    visible: "(Share the season|Play another board).*"
+    timeout: 60000
+- runFlow: ../subflows/assert-alive.yaml

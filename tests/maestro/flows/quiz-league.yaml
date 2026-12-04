@@ -1,0 +1,13 @@
+# A league quiz from the Quiz picker, played to Results.
+appId: app.balliq
+tags: [quiz]
+---
+- runFlow: ../subflows/fresh-guest.yaml
+- tapOn: "Quiz.*"
+- scrollUntilVisible:
+    element: "Premier League.*"
+    direction: DOWN
+- tapOn: "Premier League.*"
+- tapOn: "Start quiz"
+- runFlow: ../subflows/answer-ten.yaml
+- runFlow: ../subflows/assert-alive.yaml

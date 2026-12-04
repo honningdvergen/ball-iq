@@ -1,0 +1,25 @@
+# Top 10 to its finish by the losing path: take the first suggestion for a few
+# letters until the three lives are gone (a lucky hit only costs a turn).
+appId: app.balliq
+tags: [daily]
+---
+- runFlow: ../subflows/fresh-guest.yaml
+- tapOn: "Top 10.*"
+- extendedWaitUntil:
+    visible: "Type a .*"
+    timeout: 20000
+- repeat:
+    while:
+      notVisible: ".*Out of lives.*"
+    times: 14
+    commands:
+      - tapOn: "Type a .*"
+      - inputText: "Ma"
+      - tapOn:
+          text: ".*"
+          below: "Type a .*"
+          index: 0
+- extendedWaitUntil:
+    visible: ".*Out of lives.*"
+    timeout: 20000
+- runFlow: ../subflows/assert-alive.yaml
