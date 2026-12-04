@@ -79,8 +79,14 @@ function SpinTitle({ club, season, onLand }) {
     return () => clearInterval(id);
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+  // ⚠️ THE ROLL IS HIDDEN FROM SCREEN READERS (4 Dec 2026, crash hunter on
+  // Android 78): ten text changes in half a second flooded Android's WebView
+  // accessibility bridge, and the player rows that arrive with the landing were
+  // dropped from TalkBack's tree (0 rows; 25 with the roll hidden). Readers get
+  // the club and season once, when it has landed (the heading is hidden
+  // only while it rolls, which is what was proved on 78).
   return (
-    <h2 className="dr-spin-club">
+    <h2 className="dr-spin-club" aria-hidden={landed ? undefined : "true"}>
       <span className={landed ? "dr-club-in" : "dr-club-wait"}>{club}</span>{" "}
       <span className={`dr-spin-season${landed ? " is-landed" : " is-rolling"}`}>{shown}</span>
     </h2>
