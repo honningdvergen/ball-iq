@@ -500,18 +500,69 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 7,
+   "file": "Daniel James Itodo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_James_Itodo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Daniel_James_Itodo.jpg/500px-Daniel_James_Itodo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1068,
+    "h": 712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Daniel_James_Itodo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Nauteeq",
+   "date": "2018-07-16",
+   "object": "Daniel James Itodo",
+   "desc": "Daniel Itodo on the sidelines during a Plateau United F.C. training in Jos.",
+   "cats": [
+    "Men's association football players from Nigeria"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "danieljamesitodo",
+   "photoNumber": null,
+   "query": "daniel james",
+   "passed": [
+    "found by a search of all of Commons for \"daniel james\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1068 x 712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 6,
  "at": "2026-12-03T18:42:08.592Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-04T03:46:12.931Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 6,
-  "pass": 2,
-  "clean": 0,
-  "best": "Daniel James 13092025 (5).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"daniel james\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "a scene, by its name": 2,
+   "file name: another player's last name": 22,
+   "file name: a joining word": 36,
+   "not a picture": 1,
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 119,
+   "art, by its text or categories": 6,
+   "outside his category: no date, or a date outside his playing years": 10,
+   "under 400 px, or very wide": 1,
+   "licence or author": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T06:00:27.090Z"
  }
 }

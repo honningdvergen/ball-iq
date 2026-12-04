@@ -74,5 +74,46 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "João Pedro 11 PFC Cherno More 20250731 (2).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"João Pedro (footballer, born April 2000)\")"
+  ],
+  [
+   "João Pedro 11 PFC Cherno More 20250731 (3).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"João Pedro (footballer, born April 2000)\")"
+  ],
+  [
+   "João Pedro 11 PFC Cherno More 20250731 (1).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"João Pedro (footballer, born April 2000)\")"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"joao pedro\" filetype:bitmap filew:>499",
+   "\"joao pedro junqueira de jesus\" filetype:bitmap filew:>499"
+  ],
+  "found": 204,
+  "removed": {
+   "file name: another player's last name": 57,
+   "file name: a joining word": 22,
+   "file name: another player's whole name": 2,
+   "a scene, by its name": 2,
+   "art, by its name": 1,
+   "already in his list, or already set aside there": 6,
+   "outside his category: his whole name not in its file name or title": 95,
+   "outside his category: no date, or a date outside his playing years": 3,
+   "art, by its text or categories": 8,
+   "under 400 px, or very wide": 4,
+   "a scene, by its text": 1,
+   "also in another person's category": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T05:59:08.898Z"
  }
 }
