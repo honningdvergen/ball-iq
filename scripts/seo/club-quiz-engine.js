@@ -648,7 +648,10 @@ res.innerHTML=(badge?'<div class="bq-crest">'+esc(badge)+'</div>':'')+'<div clas
    measurement); share is the authority lever and gets full width and the club's
    colour, but it does not outrank staying. */
 +'<button class="'+(hero?'bq-app bq-link':'bq-share')+'" data-share="1">'+esc(fmt(T('share','Share your {name} IQ'),{name:name}))+'</button>'
-+(!hasMore?'<p class="bq-note">'+esc(fmt(T('allDone','That is every {name} question we have here \u2014 a fresh order tomorrow.'),{name:name}))+'</p>':'')
+/* "That is every X question we have here" is only true where the widget holds
+   the whole pool: a club, player, nation or category page. A hub or list
+   taster is a sample (5 or 10 of thousands), so it says nothing (4 Dec 2026). */
++(!hasMore&&/^(club|player|nation|category)$/.test(root.getAttribute('data-kind')||'')?'<p class="bq-note">'+esc(fmt(T('allDone','That is every {name} question we have here \u2014 a fresh order tomorrow.'),{name:name}))+'</p>':'')
 +openToday(hero?oskip.concat([hero[0]]):oskip,hero?1:2)
 +remindLine()+appLine;wireOpen();
 /* Remember today's result so a reload does not erase it. The critique's
