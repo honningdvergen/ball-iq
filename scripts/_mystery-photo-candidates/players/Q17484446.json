@@ -237,20 +237,99 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "Algérie-Sierraleone (12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alg%C3%A9rie-Sierraleone_(12).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Alg%C3%A9rie-Sierraleone_%2812%29.jpg/500px-Alg%C3%A9rie-Sierraleone_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3720,
+    "h": 2480,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Alg%C3%A9rie-Sierraleone_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Jeanpierrekepseu",
+   "date": "2022-01-11 14:12:50",
+   "object": "Algérie-Sierraleone (12)",
+   "desc": "Cette photo montre une phase du match Alégérie contre la Siérraleone au stade de Japoma ,Douala",
+   "cats": [
+    "Abdelkader Bedrane",
+    "Algeria vs. Sierra Leone, 11 January 2022",
+    "Alhaji Kamara",
+    "John Kamara",
+    "Mustapha Bundu",
+    "Osman Kakay",
+    "Ramy Bensebaïni"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "algeriesierraleone12",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3720 x 2480: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Stade rennais vs SM Caen, July 22nd 2017 - bradon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stade_rennais_vs_SM_Caen,_July_22nd_2017_-_bradon.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Stade_rennais_vs_SM_Caen%2C_July_22nd_2017_-_bradon.jpg/500px-Stade_rennais_vs_SM_Caen%2C_July_22nd_2017_-_bradon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 839,
+    "original": false
+   },
+   "original": {
+    "w": 681,
+    "h": 1143,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Stade_rennais_vs_SM_Caen%2C_July_22nd_2017_-_bradon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2017-07-22 19:21:20",
+   "object": "Stade rennais vs SM Caen, July 22nd 2017 - bradon",
+   "desc": "Photographie prise lors du match opposant le Stade rennais au SM Caen en match amical au stade Pierre-Compte de Vire le 22 juillet 2017. Ici, les joueurs pendant la rencontre.",
+   "cats": [
+    "Benjamin André",
+    "Benjamin Bourigeaud",
+    "Brandon Thomas Llamas",
+    "Jonathan Delaplace",
+    "Joris Gnagnon",
+    "Stade rennais vs SM Caen, 22nd July 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "staderennaisvssmcaenjuly22nd2017bradon",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "681 x 1143: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-03T18:41:18.499Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T03:45:06.207Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -309,5 +388,17 @@
   "list": [],
   "at": "2026-12-04T08:50:59.898Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q17484446 filetype:bitmap filew:>499",
+  "found": 45,
+  "removed": {
+   "already in his list, or already set aside there": 28,
+   "a scene, by its name": 10,
+   "it depicts another player too": 5
+  },
+  "added": 2,
+  "at": "2026-12-04T20:23:23.454Z"
  }
 }

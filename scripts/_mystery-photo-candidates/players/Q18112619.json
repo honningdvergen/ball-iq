@@ -35,6 +35,11 @@
    "Las Palmas 2025 04 23 Athletic Club.jpg",
    "its text names another player",
    "\"stefan bajcetic\""
+  ],
+  [
+   "CSC 0028 (45822083794).jpg",
+   "depicts: also in a category of another player (\"Mikel Oyarzabal\")",
+   ""
   ]
  ],
  "candidates": [
@@ -191,20 +196,49 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 3,
+   "file": "Everton 0 Chelsea 0 (38539751574) (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Everton_0_Chelsea_0_(38539751574)_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Everton_0_Chelsea_0_%2838539751574%29_%282%29.jpg/500px-Everton_0_Chelsea_0_%2838539751574%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Everton_0_Chelsea_0_%2838539751574%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2017-12-23 13:42",
+   "object": "Everton 0 Chelsea 0 (38539751574) (2)",
+   "desc": "23.12.17",
+   "cats": [
+    "Sandro Ramírez"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "everton0chelsea0385397515742",
+   "photoNumber": "38539751574",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1000 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 2,
  "at": "2026-12-03T18:41:22.559Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T03:45:10.269Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 1,
-  "clean": 0,
-  "best": "Sandro Ramirez v Eibar 2014.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -284,5 +318,16 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:26:41.199Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q18112619 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "also in another person's category": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T20:23:29.427Z"
  }
 }

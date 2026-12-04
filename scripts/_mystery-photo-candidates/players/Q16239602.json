@@ -89,6 +89,11 @@
    "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3255 by Stepro.jpg",
    "its text names another player",
    "\"alphonso davies\""
+  ],
+  [
+   "Portugal x Alemanha - Futebol masculino - Olimpíadas Rio 2016 (28342821623).jpg",
+   "depicts: description: another player's last name",
+   "mane"
   ]
  ],
  "candidates": [
@@ -361,20 +366,50 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 5,
+   "file": "2019-06-11 Fußball, Männer, Länderspiel, Deutschland-Estland StP 2110 LR10 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-06-11_Fu%C3%9Fball,_M%C3%A4nner,_L%C3%A4nderspiel,_Deutschland-Estland_StP_2110_LR10_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2110_LR10_by_Stepro.jpg/500px-2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2110_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3162,
+    "h": 3162,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2110_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-06-11",
+   "object": "2019-06-11 Fußball, Männer, Länderspiel, Deutschland-Estland StP 2110 LR10 by Stepro",
+   "desc": "UEFA Euro 2020 qualifier Germany-Estonia",
+   "cats": [
+    "Lukas Klostermann",
+    "UEFA Euro 2020 qualifier Germany-Estonia"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20190611fussballmannerlanderspieldeutschlandestlandstp2110lr10bystepro",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3162 x 3162: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 4,
  "at": "2026-12-03T18:41:14.736Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T03:45:04.340Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 4,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -454,5 +489,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:26:41.197Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q16239602 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "it depicts another player too": 1,
+   "description: another player's last name": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T20:23:17.430Z"
  }
 }
