@@ -1,0 +1,35 @@
+{
+ "id": "Q3973800",
+ "name": "Stole Dimitrievski",
+ "era": "playing now",
+ "rank": 6738,
+ "category": "Stole Dimitrievski",
+ "categoriesOnRecord": [
+  "Stole Dimitrievski"
+ ],
+ "p18": [
+  "Real Valladolid - Rayo Vallecano 2019-01-05 51 (cropped).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stole Dimitrievski"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:03:38.846Z"
+}

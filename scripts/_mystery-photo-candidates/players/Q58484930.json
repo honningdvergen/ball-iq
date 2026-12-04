@@ -1,0 +1,404 @@
+{
+ "id": "Q58484930",
+ "name": "Wilson Isidor",
+ "era": "playing now",
+ "rank": 6806,
+ "category": "Wilson Isidor",
+ "categoriesOnRecord": [
+  "Wilson Isidor"
+ ],
+ "p18": [
+  "Wilson Isidor in 2022.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Wilson Isidor"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "Equality Cup 2024, Zenit - Santos 07.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Equality Cup 2024, Zenit - Santos 10.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Wilson Isidor and Rico Henry 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Wilson Isidor in 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilson_Isidor_in_2022.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Wilson_Isidor_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 431,
+    "h": 788,
+    "original": true
+   },
+   "original": {
+    "w": 431,
+    "h": 788,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Wilson_Isidor_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2022-09-18",
+   "object": "Wilson Isidor in 2022",
+   "desc": "Обескураженный Педринью и эмоциональный Абаскаль. Фоторепортаж с матча 10-го тура РПЛ «Спартак» — «Локомотив»",
+   "cats": [
+    "FC Spartak Moscow vs. FC Lokomotiv Moscow, 18 September 2022",
+    "Wilson Isidor"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Wilson Isidor"
+    ]
+   ],
+   "photoKey": "wilsonisidorin2022",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "431 x 788: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Wilson Isidor 05092026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilson_Isidor_05092026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Wilson_Isidor_05092026_%281%29.jpg/500px-Wilson_Isidor_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 506,
+    "original": false
+   },
+   "original": {
+    "w": 3051,
+    "h": 3088,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Wilson_Isidor_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 16:03:48",
+   "object": "Wilson Isidor 05092026 (1)",
+   "desc": "Wilson Isidor warming up at half-time during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Wilson Isidor"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilson Isidor"
+    ]
+   ],
+   "photoKey": "wilsonisidor050920261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilson Isidor\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3051 x 3088: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Wilson Isidor 05092026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilson_Isidor_05092026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Wilson_Isidor_05092026_%282%29.jpg/500px-Wilson_Isidor_05092026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 941,
+    "original": false
+   },
+   "original": {
+    "w": 1822,
+    "h": 3429,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Wilson_Isidor_05092026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 16:04:50",
+   "object": "Wilson Isidor 05092026 (2)",
+   "desc": "Wilson Isidor warming up at half-time during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Wilson Isidor"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilson Isidor"
+    ]
+   ],
+   "photoKey": "wilsonisidor050920262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilson Isidor\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1822 x 3429: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Wilson Isidor Lokomotiv.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilson_Isidor_Lokomotiv.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Wilson_Isidor_Lokomotiv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 496,
+    "h": 691,
+    "original": true
+   },
+   "original": {
+    "w": 496,
+    "h": 691,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Wilson_Isidor_Lokomotiv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2022-09-18",
+   "object": "Wilson Isidor Lokomotiv",
+   "desc": "Обескураженный Педринью и эмоциональный Абаскаль. Фоторепортаж с матча 10-го тура РПЛ «Спартак» — «Локомотив»",
+   "cats": [
+    "FC Spartak Moscow vs. FC Lokomotiv Moscow, 18 September 2022",
+    "Wilson Isidor"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilson Isidor"
+    ]
+   ],
+   "photoKey": "wilsonisidorlokomotiv",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilson Isidor\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "496 x 691: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Wilson Isidor 05092026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilson_Isidor_05092026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Wilson_Isidor_05092026_%283%29.jpg/500px-Wilson_Isidor_05092026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 544,
+    "original": false
+   },
+   "original": {
+    "w": 3573,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Wilson_Isidor_05092026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 17:59:48",
+   "object": "Wilson Isidor 05092026 (3)",
+   "desc": "Wilson Isidor after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Wilson Isidor"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilson Isidor"
+    ]
+   ],
+   "photoKey": "wilsonisidor050920263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilson Isidor\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3573 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Wilson Isidor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilson_Isidor.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Wilson_Isidor.jpg/500px-Wilson_Isidor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 783,
+    "original": false
+   },
+   "original": {
+    "w": 718,
+    "h": 1125,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Wilson_Isidor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2022-04-23 22:26:41",
+   "object": "Wilson Isidor",
+   "desc": "Стыки на поле, эмоции Хапова и задумчивый Кержаков. Фоторепортаж с матча «Локомотив» — «Нижний Новгород»",
+   "cats": [
+    "Wilson Isidor"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilson Isidor"
+    ]
+   ],
+   "photoKey": "wilsonisidor",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilson Isidor\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "718 x 1125: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Wilson Isidor 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilson_Isidor_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Wilson_Isidor_2024.jpg/500px-Wilson_Isidor_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 634,
+    "h": 951,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Wilson_Isidor_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Мейер",
+   "date": "2024-02-13 17:29:38",
+   "object": "Wilson Isidor 2024",
+   "desc": "13.02.2024.Катар, Доха, стадион имени шейха Джассима бин Хамада. Зимние «Газпром» — тренировочные сборы в Катаре. Кубок равноправия 2024, «Зенит» — «Сантос».",
+   "cats": [
+    "FC Zenit Saint Petersburg v Santos FC, 13 February 2024",
+    "Wilson Isidor"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilson Isidor"
+    ]
+   ],
+   "photoKey": "wilsonisidor2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilson Isidor\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "634 x 951: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Wilson Isidor 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilson_Isidor_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Wilson_Isidor_2022.jpg/500px-Wilson_Isidor_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 914,
+    "original": false
+   },
+   "original": {
+    "w": 515,
+    "h": 941,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Wilson_Isidor_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2022-03-03",
+   "object": "Wilson Isidor 2022",
+   "desc": "Wilson Isidor with FC Lokomotiv Moscow in a Russian Cup game against FC Yenisey Krasnoyarsk.",
+   "cats": [
+    "Wilson Isidor"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilson Isidor"
+    ]
+   ],
+   "photoKey": "wilsonisidor2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilson Isidor\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "515 x 941: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-04T00:04:06.921Z"
+}

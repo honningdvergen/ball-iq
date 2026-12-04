@@ -1,0 +1,124 @@
+{
+ "id": "Q24084219",
+ "name": "Uroš Račić",
+ "era": "playing now",
+ "rank": 7278,
+ "category": "Uroš Račić",
+ "categoriesOnRecord": [
+  "Uroš Račić"
+ ],
+ "p18": [
+  "Zen-CZ (10).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Uroš Račić"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Uroš Račić na utakmici protiv Crne Gore.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Uro%C5%A1_Ra%C4%8Di%C4%87_na_utakmici_protiv_Crne_Gore.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Uro%C5%A1_Ra%C4%8Di%C4%87_na_utakmici_protiv_Crne_Gore.jpg/500px-Uro%C5%A1_Ra%C4%8Di%C4%87_na_utakmici_protiv_Crne_Gore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Uro%C5%A1_Ra%C4%8Di%C4%87_na_utakmici_protiv_Crne_Gore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Vux33",
+   "date": "2023-03-27 20:27:47",
+   "object": "Uroš Račić na utakmici protiv Crne Gore",
+   "desc": "Uroš Račić (in red) at the game against Montenegro in Podgorica, 27. march 2023.",
+   "cats": [
+    "UEFA Euro 2024 qualifier Montenegro v Serbia",
+    "Uroš Račić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uroš Račić"
+    ]
+   ],
+   "photoKey": "urosracicnautakmiciprotivcrnegore",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uroš Račić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Uroš Račić na utakmici protiv Crne Gore (croped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Uro%C5%A1_Ra%C4%8Di%C4%87_na_utakmici_protiv_Crne_Gore_(croped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Uro%C5%A1_Ra%C4%8Di%C4%87_na_utakmici_protiv_Crne_Gore_%28croped%29.jpg/500px-Uro%C5%A1_Ra%C4%8Di%C4%87_na_utakmici_protiv_Crne_Gore_%28croped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 538,
+    "original": false
+   },
+   "original": {
+    "w": 2260,
+    "h": 2433,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Uro%C5%A1_Ra%C4%8Di%C4%87_na_utakmici_protiv_Crne_Gore_%28croped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Vux33",
+   "date": "2023-03-27 20:27:47",
+   "object": "Uroš Račić na utakmici protiv Crne Gore (croped)",
+   "desc": "Uroš Račić (in red) at the game against Montenegro in Podgorica, 27. march 2023.",
+   "cats": [
+    "UEFA Euro 2024 qualifier Montenegro v Serbia",
+    "Uroš Račić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uroš Račić"
+    ]
+   ],
+   "photoKey": "urosracicnautakmiciprotivcrnegore",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uroš Račić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2260 x 2433: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T00:06:16.965Z"
+}

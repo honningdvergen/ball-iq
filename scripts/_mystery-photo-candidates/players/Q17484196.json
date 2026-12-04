@@ -1,0 +1,373 @@
+{
+ "id": "Q17484196",
+ "name": "Jordan Larsson",
+ "era": "playing now",
+ "rank": 6622,
+ "category": "Jordan Larsson",
+ "categoriesOnRecord": [
+  "Jordan Larsson"
+ ],
+ "p18": [
+  "Jordan Larsson (SPA-KHI21).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "not a picture": 1,
+  "description: another player's last name": 3,
+  "his whole name is not in its name or description": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jordan Larsson"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "FC Spartak Moscow vs. FC Krasnodar, 9 March 2020 (24).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Jordan Larsson 2019 (1) (cropped).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Jordan Larsson 2019 (1).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Jordan Larsson 2019 (2).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Vejle Boldklub - FC København, 29. July 2023 - opvarmning.jpg",
+   "its text names another player",
+   "\"roony bardghji\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jordan Larsson (SPA-KHI21).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jordan_Larsson_(SPA-KHI21).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Jordan_Larsson_%28SPA-KHI21%29.jpg/500px-Jordan_Larsson_%28SPA-KHI21%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 626,
+    "original": false
+   },
+   "original": {
+    "w": 808,
+    "h": 1012,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Jordan_Larsson_%28SPA-KHI21%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2021-09-11",
+   "object": "Jordan Larsson (SPA-KHI21)",
+   "desc": "Фанат Лионеля Месси, эмоции Промеса после гола и радостный Витория. «Спартак» нашёл свою игру и одолел «Химки»",
+   "cats": [
+    "FC Spartak Moscow vs. FC Khimki, 11 September 2021",
+    "Jordan Larsson"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jordan Larsson"
+    ]
+   ],
+   "photoKey": "jordanlarssonspakhi21",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "808 x 1012: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jordan Larsson (14.08.2021).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jordan_Larsson_(14.08.2021).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Jordan_Larsson_%2814.08.2021%29.jpg/500px-Jordan_Larsson_%2814.08.2021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 701,
+    "h": 937,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Jordan_Larsson_%2814.08.2021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2021-08-14",
+   "object": "Jordan Larsson (14.08.2021)",
+   "desc": "Баннер для Соболева, дебют Шалимова и общение Джикии с фанатами. Лучшие фото с матча «Спартак» — «Урал»",
+   "cats": [
+    "FC Spartak Moscow vs. FC Ural, 14 August 2021",
+    "Jordan Larsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jordan Larsson"
+    ]
+   ],
+   "photoKey": "jordanlarsson14082021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jordan Larsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "701 x 937: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Jordan Larsson Spartak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jordan_Larsson_Spartak.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Jordan_Larsson_Spartak.jpg/500px-Jordan_Larsson_Spartak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 709,
+    "original": false
+   },
+   "original": {
+    "w": 784,
+    "h": 1112,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Jordan_Larsson_Spartak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2019-11-04 01:48:43",
+   "object": "Jordan Larsson Spartak",
+   "desc": "«Спартак» потерпел первое поражение при Тедеско",
+   "cats": [
+    "Jordan Larsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jordan Larsson"
+    ]
+   ],
+   "photoKey": "jordanlarssonspartak",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jordan Larsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "784 x 1112: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Jordan Larsson (04.08.2021).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jordan_Larsson_(04.08.2021).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Jordan_Larsson_%2804.08.2021%29.jpg/500px-Jordan_Larsson_%2804.08.2021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 893,
+    "original": false
+   },
+   "original": {
+    "w": 550,
+    "h": 982,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Jordan_Larsson_%2804.08.2021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2021-08-05",
+   "object": "Jordan Larsson (04.08.2021)",
+   "desc": "Jordan Larsson with FC Spartak Moscow in a game against SL Benfica",
+   "cats": [
+    "FC Spartak Moscow vs. SL Benfica, 4 August 2021",
+    "Jordan Larsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jordan Larsson"
+    ]
+   ],
+   "photoKey": "jordanlarsson04082021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jordan Larsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "550 x 982: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Jordan Larsson 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jordan_Larsson_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Jordan_Larsson_2019.jpg/500px-Jordan_Larsson_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 823,
+    "original": false
+   },
+   "original": {
+    "w": 535,
+    "h": 881,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Jordan_Larsson_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2019-08-11",
+   "object": "Jordan Larsson 2019",
+   "desc": "Jordan Larsson with FC Spartak Moscow in a game against FC Akhmat Grozny.",
+   "cats": [
+    "Jordan Larsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jordan Larsson"
+    ]
+   ],
+   "photoKey": "jordanlarsson2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jordan Larsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "535 x 881: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "SPA - CSKA 03.20 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SPA_-_CSKA_03.20_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/SPA_-_CSKA_03.20_%284%29.jpg/500px-SPA_-_CSKA_03.20_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 689,
+    "original": false
+   },
+   "original": {
+    "w": 812,
+    "h": 1119,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/SPA_-_CSKA_03.20_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2020-03-04",
+   "object": "SPA - CSKA 03.20 (4)",
+   "desc": "Jordan Larsson with FC Spartak Moscow in a game against PFC CSKA Moscow",
+   "cats": [
+    "Jordan Larsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jordan Larsson"
+    ]
+   ],
+   "photoKey": "spacska03204",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jordan Larsson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "812 x 1119: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Jordan Larsson (SPA-CSKA21).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jordan_Larsson_(SPA-CSKA21).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Jordan_Larsson_%28SPA-CSKA21%29.jpg/500px-Jordan_Larsson_%28SPA-CSKA21%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 801,
+    "original": false
+   },
+   "original": {
+    "w": 609,
+    "h": 976,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Jordan_Larsson_%28SPA-CSKA21%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2021-09-20",
+   "object": "Jordan Larsson (SPA-CSKA21)",
+   "desc": "Победный гол Заболотного и недоумевающий Витория. ЦСКА одолел «Спартак» в дерби (фото)",
+   "cats": [
+    "Jordan Larsson",
+    "PFC CSKA Moscow vs. FC Spartak Moscow, 20 September 2021"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jordan Larsson"
+    ]
+   ],
+   "photoKey": "jordanlarssonspacska21",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jordan Larsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "609 x 976: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T00:02:48.927Z"
+}

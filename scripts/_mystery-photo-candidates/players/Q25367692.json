@@ -1,0 +1,31 @@
+{
+ "id": "Q25367692",
+ "name": "Santiago Bueno",
+ "era": "everyone else",
+ "rank": 7279,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Santiago Bueno.png"
+ ],
+ "removed": {
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "doubts": [
+  [
+   "Santiago Bueno.png",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:06:18.867Z"
+}

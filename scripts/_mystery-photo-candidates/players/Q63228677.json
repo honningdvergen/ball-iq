@@ -1,0 +1,261 @@
+{
+ "id": "Q63228677",
+ "name": "Jacob Ramsey",
+ "era": "playing now",
+ "rank": 6223,
+ "category": "Jacob Ramsey",
+ "categoriesOnRecord": [
+  "Jacob Ramsey"
+ ],
+ "p18": [
+  "Jacob Ramsey 24052026 (2).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 5,
+  "file name: a joining word": 13,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jacob Ramsey"
+   ],
+   "files": 22,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 22,
+ "someoneElse": [
+  [
+   "-2021-12-14 Norwich City V Aston Villa, (0-2) (9).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Bruno Guimarães and Jacob Ramsey 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Bruno Guimarães and Jacob Ramsey 24052026 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Dan Burn and Jacob Ramsey 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Harvey Barnes and Jacob Ramsey 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jacob Ramsey and Lewis Hall 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jacob Ramsey, Calvin Bassey and William Osula 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jacob Ramsey, Josh King and Lewis Hall 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jacob Ramsey, Nick Pope and Dan Burn 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (13).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (15).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (22).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (45).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (11).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (13).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (15).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs West Bromwich Albion, 26 August 2026 (07).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs West Bromwich Albion, 26 August 2026 (08).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jacob Ramsey 24052026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jacob_Ramsey_24052026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Jacob_Ramsey_24052026_%282%29.jpg/500px-Jacob_Ramsey_24052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 818,
+    "original": false
+   },
+   "original": {
+    "w": 1981,
+    "h": 3239,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Jacob_Ramsey_24052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 17:09:32",
+   "object": "Jacob Ramsey 24052026 (2)",
+   "desc": "Jacob Ramsey looking on during the match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 24 May 2026",
+    "Jacob Ramsey"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jacob Ramsey"
+    ]
+   ],
+   "photoKey": "jacobramsey240520262",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1981 x 3239: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jacob Ramsey 24052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jacob_Ramsey_24052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Jacob_Ramsey_24052026_%281%29.jpg/500px-Jacob_Ramsey_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 780,
+    "original": false
+   },
+   "original": {
+    "w": 2299,
+    "h": 3586,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Jacob_Ramsey_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 16:07:53",
+   "object": "Jacob Ramsey 24052026 (1)",
+   "desc": "Jacob Ramsey looking on during the match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 24 May 2026",
+    "Jacob Ramsey"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jacob Ramsey"
+    ]
+   ],
+   "photoKey": "jacobramsey240520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jacob Ramsey\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2299 x 3586: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Jacob Ramsey 24052026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jacob_Ramsey_24052026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Jacob_Ramsey_24052026_%283%29.jpg/500px-Jacob_Ramsey_24052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 937,
+    "original": false
+   },
+   "original": {
+    "w": 1863,
+    "h": 3490,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Jacob_Ramsey_24052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 17:57:25",
+   "object": "Jacob Ramsey 24052026 (3)",
+   "desc": "Jacob Ramsey looking on during the match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 24 May 2026",
+    "Jacob Ramsey"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jacob Ramsey"
+    ]
+   ],
+   "photoKey": "jacobramsey240520263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jacob Ramsey\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1863 x 3490: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T00:00:36.793Z"
+}

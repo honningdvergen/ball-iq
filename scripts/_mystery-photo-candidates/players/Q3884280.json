@@ -1,0 +1,79 @@
+{
+ "id": "Q3884280",
+ "name": "Moi Gómez",
+ "era": "playing now",
+ "rank": 7953,
+ "category": "Moi Gómez",
+ "categoriesOnRecord": [
+  "Moi Gómez"
+ ],
+ "p18": [
+  "Moigomez.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 6,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Moi Gómez"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Moi Gómez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moi_G%C3%B3mez.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Moi_G%C3%B3mez.jpg/500px-Moi_G%C3%B3mez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 682,
+    "original": false
+   },
+   "original": {
+    "w": 781,
+    "h": 1065,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Moi_G%C3%B3mez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Asturkian",
+   "date": "2017-12-03",
+   "object": "Moi Gómez",
+   "desc": "Moi Gómez, Spanish footballer",
+   "cats": [
+    "Moi Gómez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moi Gómez"
+    ]
+   ],
+   "photoKey": "moigomez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moi Gómez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "781 x 1065: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:08:03.254Z"
+}

@@ -1,0 +1,208 @@
+{
+ "id": "Q512820",
+ "name": "Artem Kravets",
+ "era": "playing now",
+ "rank": 6668,
+ "category": "Artem Kravets",
+ "categoriesOnRecord": [
+  "Artem Kravets"
+ ],
+ "p18": [
+  "Artem kravets.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "shown for another player": 1,
+  "its text names another player": 2,
+  "under 400 px, or very wide": 12,
+  "his whole name is not in its name or description": 53
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Artem Kravets"
+   ],
+   "files": 76,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 76,
+ "someoneElse": [
+  [
+   "Artem Kravets and Ramires - Артем Кравец и Рамирес (21729454014).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gary Cahill and Artem Kravets - Гэри Кэхилл и Артем Кравец (22164498138).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "John Terry and Artem Kravets - Джон Терри и Артем Кравец (22164206750).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ukraine vs Luxembourg 14062015 UEFA EURO 2016 Qualifying round - Group C (3).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ukraine vs Luxembourg 14062015 UEFA EURO 2016 Qualifying round - Group C (6).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Artem Kravets - Артем Кравец (21729444254).jpg",
+   "its text names another player",
+   "\"diego costa\""
+  ],
+  [
+   "Artem Kravets - Артем Кравец (21731116023).jpg",
+   "its text names another player",
+   "\"diego costa\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Artem kravets.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Artem_kravets.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Artem_kravets.jpg/500px-Artem_kravets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 594,
+    "original": false
+   },
+   "original": {
+    "w": 505,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Artem_kravets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jeollo von http://www.vfb-exklusiv.de",
+   "date": "2016-01-16",
+   "object": "Artem kravets",
+   "desc": "Artem Kravets beim ersten Training in Stuttgart. Bild von http://www.vfb-exklusiv.de",
+   "cats": [
+    "Artem Kravets"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Artem Kravets"
+    ]
+   ],
+   "photoKey": "artemkravets",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "505 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Artem Kravets.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Artem_Kravets.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Artem_Kravets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 423,
+    "h": 703,
+    "original": true
+   },
+   "original": {
+    "w": 423,
+    "h": 703,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Artem_Kravets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Смирнов Влад",
+   "date": "2008",
+   "object": "Artem Kravets",
+   "desc": "Артём Анатольевич Кравец — украинский футболист",
+   "cats": [
+    "Artem Kravets"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Artem Kravets"
+    ]
+   ],
+   "photoKey": "artemkravets",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Artem Kravets\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "423 x 703: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Artem Kravets2011.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Artem_Kravets2011.jpeg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Artem_Kravets2011.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 467,
+    "h": 643,
+    "original": true
+   },
+   "original": {
+    "w": 467,
+    "h": 643,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Artem_Kravets2011.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2011-03-13",
+   "object": "Artem Kravets2011",
+   "desc": "Artem Kravets",
+   "cats": [
+    "2011-03-13 Dynamo Kyiv vs Vorskla Poltava",
+    "Artem Kravets"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Artem Kravets"
+    ]
+   ],
+   "photoKey": "artemkravets2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Artem Kravets\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "467 x 643: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T00:03:13.212Z"
+}

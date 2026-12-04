@@ -1,0 +1,42 @@
+{
+ "id": "Q73825355",
+ "name": "Destiny Udogie",
+ "era": "playing now",
+ "rank": 7416,
+ "category": "Destiny Udogie",
+ "categoriesOnRecord": [
+  "Destiny Udogie"
+ ],
+ "p18": [
+  "Norway Italy - June 2025 A 37 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 21
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Destiny Udogie"
+   ],
+   "files": 22,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 22,
+ "someoneElse": [
+  [
+   "Norway Italy - June 2025 D 04 (Sandro Tonali).jpg",
+   "another player's whole name",
+   "sandro tonali"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:06:38.955Z"
+}

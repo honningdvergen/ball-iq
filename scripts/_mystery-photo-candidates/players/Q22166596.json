@@ -1,0 +1,78 @@
+{
+ "id": "Q22166596",
+ "name": "David Soria",
+ "era": "playing now",
+ "rank": 7927,
+ "category": "David Soria",
+ "categoriesOnRecord": [
+  "David Soria"
+ ],
+ "p18": [
+  "David Soria.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "David Soria"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "David Soria.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Soria.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/David_Soria.jpg/500px-David_Soria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 436,
+    "original": false
+   },
+   "original": {
+    "w": 542,
+    "h": 473,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/David_Soria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Soccer.ru",
+   "date": "2020-01-05",
+   "object": "David Soria",
+   "desc": "David Soria with Getafe FC in 2019",
+   "cats": [
+    "David Soria"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "David Soria"
+    ]
+   ],
+   "photoKey": "davidsoria",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "542 x 473: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:07:57.200Z"
+}

@@ -1,0 +1,228 @@
+{
+ "id": "Q2269948",
+ "name": "Kiko Femenía",
+ "era": "playing now",
+ "rank": 6246,
+ "category": "Kiko Femenia",
+ "categoriesOnRecord": [
+  "Kiko Femenia"
+ ],
+ "p18": [
+  "Kiko Femenia.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kiko Femenia"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Kiko Femenia del Hércules y Javi Martínez del Athletic.jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Kiko Femenia Hércules-Athletic jornada1 2010-11 (cropped).jpg",
+   "its text names another player",
+   "\"jon aurtenetxe\""
+  ],
+  [
+   "Kiko Femenia Hércules-Athletic jornada1 2010-11.jpg",
+   "its text names another player",
+   "\"jon aurtenetxe\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kiko Femenia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kiko_Femenia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Kiko_Femenia.jpg/500px-Kiko_Femenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 652,
+    "original": false
+   },
+   "original": {
+    "w": 578,
+    "h": 754,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Kiko_Femenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlos RM",
+   "date": "2011-04-17",
+   "object": "Kiko Femenia",
+   "desc": "El jugador herculà Kiko Femenia",
+   "cats": [
+    "Kiko Femenia"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kiko Femenia"
+    ]
+   ],
+   "photoKey": "kikofemenia",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "578 x 754: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kiko Femenía.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kiko_Femen%C3%ADa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Kiko_Femen%C3%ADa.jpg/500px-Kiko_Femen%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 613,
+    "original": false
+   },
+   "original": {
+    "w": 680,
+    "h": 834,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Kiko_Femen%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlos RM",
+   "date": "2011-04-17",
+   "object": "Kiko Femenía",
+   "desc": "El jugador herculà Kiko Femenía",
+   "cats": [
+    "Kiko Femenia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kiko Femenia"
+    ]
+   ],
+   "photoKey": "kikofemenia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kiko Femenia\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "680 x 834: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Kiko Femenía at FC Barcelona B.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kiko_Femen%C3%ADa_at_FC_Barcelona_B.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Kiko_Femen%C3%ADa_at_FC_Barcelona_B.jpg/500px-Kiko_Femen%C3%ADa_at_FC_Barcelona_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Kiko_Femen%C3%ADa_at_FC_Barcelona_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Castroquini-FCB",
+   "date": "2012-09-15 18:37:08",
+   "object": "Kiko Femenía at FC Barcelona B",
+   "desc": "Francisco 'Kiko' Femenía Far in a 2012-13 FC Barcelona B home kit. Foto realizada por Javier Segura (@castroquini)",
+   "cats": [
+    "Kiko Femenia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kiko Femenia"
+    ]
+   ],
+   "photoKey": "kikofemeniaatfcbarcelonab",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kiko Femenia\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Kiko en el Ayuntamiento de Alicante en 2010.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kiko_en_el_Ayuntamiento_de_Alicante_en_2010.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Kiko_en_el_Ayuntamiento_de_Alicante_en_2010.JPG/500px-Kiko_en_el_Ayuntamiento_de_Alicante_en_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2816,
+    "h": 2112,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kiko_en_el_Ayuntamiento_de_Alicante_en_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Dilema",
+   "date": "2010-06-20",
+   "object": "Kiko en el Ayuntamiento de Alicante en 2010",
+   "desc": "Kiko Femenía (with microphone in hand) on the balcony of the City of Alicante during the celebrations for the rise of Hércules First Division in the 2009/10 season.",
+   "cats": [
+    "Kiko Femenia",
+    "Town hall of Alicante"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kiko Femenia"
+    ]
+   ],
+   "photoKey": "kikoenelayuntamientodealicanteen2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kiko Femenia\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "2816 x 2112: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T00:00:50.843Z"
+}

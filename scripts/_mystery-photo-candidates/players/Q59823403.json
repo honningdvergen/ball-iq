@@ -1,0 +1,35 @@
+{
+ "id": "Q59823403",
+ "name": "Ander Barrenetxea Muguruza",
+ "era": "playing now",
+ "rank": 6807,
+ "category": "Ander Barrenetxea Muguruza",
+ "categoriesOnRecord": [
+  "Ander Barrenetxea Muguruza"
+ ],
+ "p18": [
+  "Ander Barrenetxea 2018.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ander Barrenetxea Muguruza"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:04:10.910Z"
+}

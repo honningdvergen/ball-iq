@@ -1,0 +1,79 @@
+{
+ "id": "Q16297897",
+ "name": "Lucas Boyé",
+ "era": "playing now",
+ "rank": 6614,
+ "category": "Lucas Boyé",
+ "categoriesOnRecord": [
+  "Lucas Boyé"
+ ],
+ "p18": [
+  "Lucas boye celtic aek.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lucas Boyé"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lucas boye celtic aek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_boye_celtic_aek.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lucas_boye_celtic_aek.jpg/500px-Lucas_boye_celtic_aek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 762,
+    "original": false
+   },
+   "original": {
+    "w": 2085,
+    "h": 3178,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Lucas_boye_celtic_aek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Savvasg21",
+   "date": "2018-08-08",
+   "object": "Lucas boye celtic aek",
+   "desc": "lucas boye celtic aek",
+   "cats": [
+    "Lucas Boyé"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Lucas Boyé"
+    ]
+   ],
+   "photoKey": "lucasboyecelticaek",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2085 x 3178: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:02:44.827Z"
+}

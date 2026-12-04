@@ -1,0 +1,121 @@
+{
+ "id": "Q56292818",
+ "name": "Frank Onyeka",
+ "era": "playing now",
+ "rank": 8040,
+ "category": "Frank Onyeka",
+ "categoriesOnRecord": [
+  "Frank Onyeka"
+ ],
+ "p18": [
+  "Frank Onyeka 2025.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Frank Onyeka"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Frank Onyeka 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frank_Onyeka_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Frank_Onyeka_2025.jpg/500px-Frank_Onyeka_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 745,
+    "original": false
+   },
+   "original": {
+    "w": 646,
+    "h": 962,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Frank_Onyeka_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 13:30:51",
+   "object": "Frank Onyeka 2025",
+   "desc": "Frank Onyeka arriving at Brentford Community Stadium prior to the match between Brentford and Burnley.",
+   "cats": [
+    "Brentford v Burnley, 29 November 2025",
+    "Frank Onyeka"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Frank Onyeka"
+    ]
+   ],
+   "photoKey": "frankonyeka2025",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "646 x 962: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Frank Onyeka 29112025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frank_Onyeka_29112025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Frank_Onyeka_29112025_%281%29.jpg/500px-Frank_Onyeka_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 1423,
+    "h": 1779,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Frank_Onyeka_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 13:30:51",
+   "object": "Frank Onyeka 29112025 (1)",
+   "desc": "Frank Onyeka arriving at Brentford Community Stadium prior to the match between Brentford and Burnley.",
+   "cats": [
+    "Brentford v Burnley, 29 November 2025",
+    "Frank Onyeka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Frank Onyeka"
+    ]
+   ],
+   "photoKey": "frankonyeka291120251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Frank Onyeka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1423 x 1779: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T00:08:15.199Z"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "Q513874",
+ "name": "José Ángel Crespo",
+ "era": "playing now",
+ "rank": 7207,
+ "category": "José Ángel Crespo",
+ "categoriesOnRecord": [
+  "José Ángel Crespo"
+ ],
+ "p18": [
+  "Crespo2018.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José Ángel Crespo"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "José Ángel Crespo.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_%C3%81ngel_Crespo.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Jos%C3%A9_%C3%81ngel_Crespo.JPG/500px-Jos%C3%A9_%C3%81ngel_Crespo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 507,
+    "original": false
+   },
+   "original": {
+    "w": 1423,
+    "h": 1443,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Jos%C3%A9_%C3%81ngel_Crespo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Roi González Villa (Vivaelcelta)",
+   "date": "2015-02-01 00:27:51",
+   "object": "José Ángel Crespo",
+   "desc": "O futbolista José Ángel Crespo",
+   "cats": [
+    "José Ángel Crespo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "José Ángel Crespo"
+    ]
+   ],
+   "photoKey": "joseangelcrespo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"José Ángel Crespo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1423 x 1443: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:06:00.879Z"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "Q114826394",
+ "name": "Archie Gray",
+ "era": "playing now",
+ "rank": 7432,
+ "category": "Archie Gray",
+ "categoriesOnRecord": [
+  "Archie Gray"
+ ],
+ "p18": [
+  "Rangers v Tottenham Hotspur - 54202663229 (Archie Gray).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Archie Gray"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rangers v Tottenham Hotspur - 54202663229 (Archie Gray).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rangers_v_Tottenham_Hotspur_-_54202663229_(Archie_Gray).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Rangers_v_Tottenham_Hotspur_-_54202663229_%28Archie_Gray%29.jpg/500px-Rangers_v_Tottenham_Hotspur_-_54202663229_%28Archie_Gray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 869,
+    "original": false
+   },
+   "original": {
+    "w": 1102,
+    "h": 1915,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Rangers_v_Tottenham_Hotspur_-_54202663229_%28Archie_Gray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Jim Easton",
+   "date": "2024-12-12 22:53:10",
+   "object": "Rangers v Tottenham Hotspur - 54202663229 (Archie Gray)",
+   "desc": "Rangers v Tottenham Hotspur",
+   "cats": [
+    "Archie Gray",
+    "Rangers vs Tottenham Hotspur, 12 December 2024"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Archie Gray"
+    ]
+   ],
+   "photoKey": "rangersvtottenhamhotspur54202663229archiegray",
+   "photoNumber": "54202663229",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1102 x 1915: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:06:48.853Z"
+}

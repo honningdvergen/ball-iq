@@ -1,0 +1,79 @@
+{
+ "id": "Q3362956",
+ "name": "Papy Djilobodji",
+ "era": "playing now",
+ "rank": 6297,
+ "category": "Papy Djilobodji",
+ "categoriesOnRecord": [
+  "Papy Djilobodji"
+ ],
+ "p18": [
+  "Papy Djilobodji 2014.png"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Papy Djilobodji"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Papy Djilobodji 2014.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Papy_Djilobodji_2014.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Papy_Djilobodji_2014.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 454,
+    "h": 609,
+    "original": true
+   },
+   "original": {
+    "w": 454,
+    "h": 609,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Papy_Djilobodji_2014.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "PAD666",
+   "date": "2014-07-23 21:17:44",
+   "object": "Papy Djilobodji 2014",
+   "desc": "2014: joueur du FC Nantes.",
+   "cats": [
+    "FC Nantes v SCO Angers, 16 July 2014",
+    "Papy Djilobodji"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Papy Djilobodji"
+    ]
+   ],
+   "photoKey": "papydjilobodji2014",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "454 x 609: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:01:12.789Z"
+}

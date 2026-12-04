@@ -1,0 +1,123 @@
+{
+ "id": "Q15627096",
+ "name": "Tim Kleindienst",
+ "era": "playing now",
+ "rank": 7804,
+ "category": "Tim Kleindienst",
+ "categoriesOnRecord": [
+  "Tim Kleindienst"
+ ],
+ "p18": [
+  "Kleindienst, Tim Heidenheim 16-17 (3) WP.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tim Kleindienst"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kleindienst, Tim Heidenheim 16-17 (3) WP.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kleindienst,_Tim_Heidenheim_16-17_(3)_WP.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Kleindienst%2C_Tim_Heidenheim_16-17_%283%29_WP.jpg/500px-Kleindienst%2C_Tim_Heidenheim_16-17_%283%29_WP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 2142,
+    "h": 2855,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Kleindienst%2C_Tim_Heidenheim_16-17_%283%29_WP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2017-04-27 19:14:17",
+   "object": "Kleindienst, Tim Heidenheim 16-17 (3) WP",
+   "desc": "Tim Kleindienst im Trikot vom 1.FC Heidenheim",
+   "cats": [
+    "Men's association football players of 1. FC Heidenheim 1846",
+    "Tim Kleindienst"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tim Kleindienst"
+    ]
+   ],
+   "photoKey": "kleindiensttimheidenheim16173wp",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2142 x 2855: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kleindienst, Tim Heidenheim 16-17 (3) WP (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kleindienst,_Tim_Heidenheim_16-17_(3)_WP_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Kleindienst%2C_Tim_Heidenheim_16-17_%283%29_WP_%28cropped%29.jpg/500px-Kleindienst%2C_Tim_Heidenheim_16-17_%283%29_WP_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 712,
+    "original": false
+   },
+   "original": {
+    "w": 668,
+    "h": 951,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Kleindienst%2C_Tim_Heidenheim_16-17_%283%29_WP_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2017-04-27 19:14:17",
+   "object": "Kleindienst, Tim Heidenheim 16-17 (3) WP (cropped)",
+   "desc": "Tim Kleindienst im Trikot vom 1.FC Heidenheim",
+   "cats": [
+    "Men's association football players of 1. FC Heidenheim 1846",
+    "Tim Kleindienst"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tim Kleindienst"
+    ]
+   ],
+   "photoKey": "kleindiensttimheidenheim16173wp",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tim Kleindienst\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "668 x 951: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T00:07:28.881Z"
+}

@@ -1,0 +1,243 @@
+{
+ "id": "Q54861644",
+ "name": "Joe Scally",
+ "era": "playing now",
+ "rank": 6212,
+ "category": "Joe Scally",
+ "categoriesOnRecord": [
+  "Joe Scally"
+ ],
+ "p18": [
+  "Joe Scally Australia v USA 19 June 2026-68 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's whole name": 5,
+  "also in another person's category": 2,
+  "description: another player's last name": 4,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joe Scally"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "2022128172107 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 2165 - B70I8276.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128172112 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 2171 - B70I8282.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brenden Aaronson Australia v USA 19 June 2026-69.jpg",
+   "another player's whole name",
+   "brenden aaronson"
+  ],
+  [
+   "Christian Pulisic Australia v USA 19 June 2026-186.jpg",
+   "another player's whole name",
+   "christian pulisic"
+  ],
+  [
+   "Joe Scally Alex Freeman Australia v USA 19 June 2026-238.jpg",
+   "another player's whole name",
+   "alex freeman"
+  ],
+  [
+   "Mateus Fernandes Brenden Aaronson USMNT v Portugal Mar 31 2026-252.jpg",
+   "another player's whole name",
+   "mateus fernandes"
+  ],
+  [
+   "Mateus Fernandes USMNT v Portugal Mar 31 2026-253.jpg",
+   "another player's whole name",
+   "mateus fernandes"
+  ]
+ ],
+ "doubts": [
+  [
+   "Joe Scally USMNT v Belgium Mar 28 2026-192 (cropped).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Cristian Roldan\")"
+  ],
+  [
+   "Joe Scally USMNT v Belgium Mar 28 2026-192.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Cristian Roldan\")"
+  ],
+  [
+   "Joe Scally USMNT v Belgium Mar 28 2026-51 (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Joe Scally USMNT v Belgium Mar 28 2026-51.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Joe Scally USMNT v Portugal Mar 31 2026-233.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Joe Scally USMNT v Portugal Mar 31 2026-246.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Joe Scally Australia v USA 19 June 2026-68 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Scally_Australia_v_USA_19_June_2026-68_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Joe_Scally_Australia_v_USA_19_June_2026-68_%28cropped%29.jpg/500px-Joe_Scally_Australia_v_USA_19_June_2026-68_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2082,
+    "h": 3122,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Joe_Scally_Australia_v_USA_19_June_2026-68_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 14:32:45",
+   "object": "Joe Scally Australia v USA 19 June 2026-68 (cropped)",
+   "desc": "Joe Scally during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Joe Scally",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Joe Scally"
+    ]
+   ],
+   "photoKey": "joescallyaustraliavusa19june202668",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2082 x 3122: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Joe Scally Australia v USA 19 June 2026-220.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Scally_Australia_v_USA_19_June_2026-220.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Joe_Scally_Australia_v_USA_19_June_2026-220.jpg/500px-Joe_Scally_Australia_v_USA_19_June_2026-220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Joe_Scally_Australia_v_USA_19_June_2026-220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 16:45:35",
+   "object": "Joe Scally Australia v USA 19 June 2026-220",
+   "desc": "Joe Scally during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Joe Scally",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Scally"
+    ]
+   ],
+   "photoKey": "joescallyaustraliavusa19june2026220",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Scally\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Joe Scally Australia v USA 19 June 2026-68.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Scally_Australia_v_USA_19_June_2026-68.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Joe_Scally_Australia_v_USA_19_June_2026-68.jpg/500px-Joe_Scally_Australia_v_USA_19_June_2026-68.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Joe_Scally_Australia_v_USA_19_June_2026-68.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 14:32:45",
+   "object": "Joe Scally Australia v USA 19 June 2026-68",
+   "desc": "Joe Scally during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Joe Scally",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Scally"
+    ]
+   ],
+   "photoKey": "joescallyaustraliavusa19june202668",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Scally\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T00:00:22.866Z"
+}

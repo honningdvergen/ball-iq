@@ -1,0 +1,207 @@
+{
+ "id": "Q55806994",
+ "name": "Sebastiaan Bornauw",
+ "era": "playing now",
+ "rank": 7360,
+ "category": "Sebastiaan Bornauw",
+ "categoriesOnRecord": [
+  "Sebastiaan Bornauw"
+ ],
+ "p18": [
+  "Sebastiaan Bornauw 01- VfL Wolfsburg (2024) (cropped).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sebastiaan Bornauw"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sebastiaan Bornauw 01- VfL Wolfsburg (2024) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastiaan_Bornauw_01-_VfL_Wolfsburg_(2024)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Sebastiaan_Bornauw_01-_VfL_Wolfsburg_%282024%29_%28cropped%29.jpg/500px-Sebastiaan_Bornauw_01-_VfL_Wolfsburg_%282024%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 787,
+    "original": false
+   },
+   "original": {
+    "w": 524,
+    "h": 825,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Sebastiaan_Bornauw_01-_VfL_Wolfsburg_%282024%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "anderlecht-online.be",
+   "date": "2024-07-20",
+   "object": "Sebastiaan Bornauw 01- VfL Wolfsburg (2024) (cropped)",
+   "desc": "The Belgian football player Sebastiaan Bornauw with the German club VfL Wolfsburg in 2024 Season 2024-2025 friendly match: RSCA-VfL Wolfsburg",
+   "cats": [
+    "Sebastiaan Bornauw"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sebastiaan Bornauw"
+    ]
+   ],
+   "photoKey": "sebastiaanbornauw01vflwolfsburg2024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "524 x 825: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Sebastiaan Bornauw 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastiaan_Bornauw_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Sebastiaan_Bornauw_2021.jpg/500px-Sebastiaan_Bornauw_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 780,
+    "original": false
+   },
+   "original": {
+    "w": 751,
+    "h": 1171,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Sebastiaan_Bornauw_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2022-07-30",
+   "object": "Sebastiaan Bornauw 2021",
+   "desc": "3. Runde Gruppenphase 2021/22",
+   "cats": [
+    "Sebastiaan Bornauw"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastiaan Bornauw"
+    ]
+   ],
+   "photoKey": "sebastiaanbornauw2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastiaan Bornauw\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "751 x 1171: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Sebastiaan Bornauw 01- VfL Wolfsburg (2024).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastiaan_Bornauw_01-_VfL_Wolfsburg_(2024).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Sebastiaan_Bornauw_01-_VfL_Wolfsburg_%282024%29.jpg/500px-Sebastiaan_Bornauw_01-_VfL_Wolfsburg_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 1201,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Sebastiaan_Bornauw_01-_VfL_Wolfsburg_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "anderlecht-online.be",
+   "date": "2024-07-20",
+   "object": "Sebastiaan Bornauw 01- VfL Wolfsburg (2024)",
+   "desc": "The Belgian football player Sebastiaan Bornauw with the German club VfL Wolfsburg in 2024 Season 2024-2025 friendly match: RSCA-VfL Wolfsburg",
+   "cats": [
+    "Sebastiaan Bornauw"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastiaan Bornauw"
+    ]
+   ],
+   "photoKey": "sebastiaanbornauw01vflwolfsburg2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastiaan Bornauw\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1201 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Sebastiaan Bornauw 02- VfL Wolfsburg (2024).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastiaan_Bornauw_02-_VfL_Wolfsburg_(2024).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Sebastiaan_Bornauw_02-_VfL_Wolfsburg_%282024%29.jpg/500px-Sebastiaan_Bornauw_02-_VfL_Wolfsburg_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 1201,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Sebastiaan_Bornauw_02-_VfL_Wolfsburg_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "anderlecht-online.be",
+   "date": "2024-07-20",
+   "object": "Sebastiaan Bornauw 02- VfL Wolfsburg (2024)",
+   "desc": "The Belgian football player Sebastiaan Bornauw with the German club VfL Wolfsburg in 2024 Season 2024-2025 friendly match: RSCA-VfL Wolfsburg",
+   "cats": [
+    "Sebastiaan Bornauw"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastiaan Bornauw"
+    ]
+   ],
+   "photoKey": "sebastiaanbornauw02vflwolfsburg2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastiaan Bornauw\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1201 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T00:06:26.927Z"
+}

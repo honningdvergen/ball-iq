@@ -1,0 +1,103 @@
+{
+ "id": "Q117041294",
+ "name": "Matias Fernandez-Pardo",
+ "era": "playing now",
+ "rank": 6356,
+ "category": "Matias Fernandez-Pardo",
+ "categoriesOnRecord": [
+  "Matias Fernandez-Pardo"
+ ],
+ "p18": [
+  "Matias Fernandez-Pardo Belgium v USA 6 July 2026-248.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Matias Fernandez-Pardo"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (11).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (12).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (16).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (18).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Matias Fernandez-Pardo Belgium v USA 6 July 2026-248.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matias_Fernandez-Pardo_Belgium_v_USA_6_July_2026-248.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Matias_Fernandez-Pardo_Belgium_v_USA_6_July_2026-248.jpg/500px-Matias_Fernandez-Pardo_Belgium_v_USA_6_July_2026-248.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Matias_Fernandez-Pardo_Belgium_v_USA_6_July_2026-248.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-06 22:04:51",
+   "object": "Matias Fernandez-Pardo Belgium v USA 6 July 2026-248",
+   "desc": "Matias Fernandez-Pardo during Belgium v United States at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 94, United States v Belgium",
+    "Matias Fernandez-Pardo",
+    "WikiPortraits at 2026 FIFA World Cup (Belgium v United States, 6 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Matias Fernandez-Pardo"
+    ]
+   ],
+   "photoKey": "matiasfernandezpardobelgiumvusa6july2026248",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:01:42.837Z"
+}

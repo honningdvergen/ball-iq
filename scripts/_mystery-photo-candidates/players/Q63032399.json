@@ -1,0 +1,56 @@
+{
+ "id": "Q63032399",
+ "name": "Fábio Vieira",
+ "era": "playing now",
+ "rank": 6222,
+ "category": "Fábio Vieira (footballer, born 2000)",
+ "categoriesOnRecord": [
+  "Fábio Vieira (footballer, born 2000)"
+ ],
+ "p18": [
+  "2023 MLS All Star Game 2023-07-19 Fabio Vieira John Tolkin.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fábio Vieira (footballer, born 2000)"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "2023 MLS All Star Game 2023-07-19 Fabio Vieira John Tolkin.jpg",
+   "another player's last name",
+   "john"
+  ],
+  [
+   "2023 MLS All Star Game 2023-07-19 Tim Parker Fabio Vieira.jpg",
+   "another player's last name",
+   "parker"
+  ],
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 18 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 18.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:00:31.870Z"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "Q20436216",
+ "name": "Grischa Prömel",
+ "era": "playing now",
+ "rank": 7262,
+ "category": "Grischa Prömel",
+ "categoriesOnRecord": [
+  "Grischa Prömel"
+ ],
+ "p18": [
+  "Grischa Prömel - Rio 2016.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 6,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Grischa Prömel"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "doubts": [
+  [
+   "Grischa Prömel.jpg",
+   "description: another player's last name",
+   "mane"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:06:12.894Z"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "Q3080534",
+ "name": "Kostas Stafylidis",
+ "era": "playing now",
+ "rank": 7248,
+ "category": "Kostas Stafylidis",
+ "categoriesOnRecord": [
+  "Kostas Stafylidis"
+ ],
+ "p18": [
+  "Kóstas Stafylídis.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kostas Stafylidis"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kóstas Stafylídis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C3%B3stas_Stafyl%C3%ADdis.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/K%C3%B3stas_Stafyl%C3%ADdis.jpg/500px-K%C3%B3stas_Stafyl%C3%ADdis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 792,
+    "original": false
+   },
+   "original": {
+    "w": 571,
+    "h": 905,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/K%C3%B3stas_Stafyl%C3%ADdis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik",
+   "date": "2012-11-22",
+   "object": "Kóstas Stafylídis",
+   "desc": "Catherine Kõrtsmik",
+   "cats": [
+    "Kostas Stafylidis"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kostas Stafylidis"
+    ]
+   ],
+   "photoKey": "kostasstafylidis",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "571 x 905: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:06:08.905Z"
+}

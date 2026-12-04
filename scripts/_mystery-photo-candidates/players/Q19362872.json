@@ -1,0 +1,166 @@
+{
+ "id": "Q19362872",
+ "name": "Jorge Carrascal",
+ "era": "playing now",
+ "rank": 7177,
+ "category": "Jorge Carrascal",
+ "categoriesOnRecord": [
+  "Jorge Carrascal"
+ ],
+ "p18": [
+  "Jorge Carrascal in 2022.jpg"
+ ],
+ "removed": {
+  "shown for another player": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jorge Carrascal"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jorge Carrascal in 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jorge_Carrascal_in_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Jorge_Carrascal_in_2022.jpg/500px-Jorge_Carrascal_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 780,
+    "original": false
+   },
+   "original": {
+    "w": 624,
+    "h": 974,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Jorge_Carrascal_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2022-04-20",
+   "object": "Jorge Carrascal in 2022",
+   "desc": "Карраскаль левитировал, Николсон пытался поговорить с арбитром. «Спартак» одолел ЦСКА в Кубке",
+   "cats": [
+    "Jorge Carrascal",
+    "PFC CSKA Moscow vs. FC Spartak Moscow, 20 April 2022"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jorge Carrascal"
+    ]
+   ],
+   "photoKey": "jorgecarrascalin2022",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "624 x 974: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jorge Carrascal 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jorge_Carrascal_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Jorge_Carrascal_2022.jpg/500px-Jorge_Carrascal_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 553,
+    "h": 835,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Jorge_Carrascal_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2022-02-26",
+   "object": "Jorge Carrascal 2022",
+   "desc": "Jorge Carrascal with PFC CSKA Moscow in a game against FC Spartak Moscow.",
+   "cats": [
+    "Jorge Carrascal"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jorge Carrascal"
+    ]
+   ],
+   "photoKey": "jorgecarrascal2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jorge Carrascal\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "553 x 835: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Jorge Carrascal 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jorge_Carrascal_2025.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Jorge_Carrascal_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 487,
+    "h": 863,
+    "original": true
+   },
+   "original": {
+    "w": 487,
+    "h": 863,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Jorge_Carrascal_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов / ФК «Зенит»",
+   "date": "2025-04-26",
+   "object": "Jorge Carrascal 2025",
+   "desc": "Jorge Carrascal with FC Dynamo Moscow in a game against FC Zenit Saint Petersburg.",
+   "cats": [
+    "Jorge Carrascal"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jorge Carrascal"
+    ]
+   ],
+   "photoKey": "jorgecarrascal2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jorge Carrascal\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "487 x 863: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T00:05:56.854Z"
+}

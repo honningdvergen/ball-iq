@@ -1,0 +1,659 @@
+{
+ "id": "Q122789696",
+ "name": "Robin Roefs",
+ "era": "playing now",
+ "rank": 6874,
+ "category": "Robin Roefs",
+ "categoriesOnRecord": [
+  "Robin Roefs"
+ ],
+ "p18": [
+  "Robin Roefs 05092026 (1).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 8,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Robin Roefs"
+   ],
+   "files": 27,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "Brentford and Sunderland Players waiting 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brentford and Sunderland Players waiting 05092026 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Daniel Ballard and Robin Roefs 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Igor Thiago, Reinildo Mandava and Robin Roefs 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Kevin Danso and Robin Roefs 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Reinildo Mandava, Vitaly Janelt and Robin Roefs 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Robin Roefs and Mikkel Damsgaard 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Thomas Bramall, Kevin Danso and Robin Roefs 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Brentford v Sunderland 05092026 (02).jpg",
+   "its text names another player",
+   "\"igor thiago\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Robin Roefs 05092026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Roefs_05092026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Robin_Roefs_05092026_%281%29.jpg/500px-Robin_Roefs_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 480,
+    "original": false
+   },
+   "original": {
+    "w": 3714,
+    "h": 3564,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Robin_Roefs_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 13:19:50",
+   "object": "Robin Roefs 05092026 (1)",
+   "desc": "Robin Roefs arriving at Brentford Community Stadium prior to the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Robin Roefs"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Robin Roefs"
+    ]
+   ],
+   "photoKey": "robinroefs050920261",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3714 x 3564: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Robin Roefs 05092026 (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Roefs_05092026_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Robin_Roefs_05092026_%2810%29.jpg/500px-Robin_Roefs_05092026_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 768,
+    "original": false
+   },
+   "original": {
+    "w": 2532,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Robin_Roefs_05092026_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 17:54:09",
+   "object": "Robin Roefs 05092026 (10)",
+   "desc": "Robin Roefs after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Robin Roefs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Roefs"
+    ]
+   ],
+   "photoKey": "robinroefs0509202610",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Roefs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2532 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Robin Roefs 05092026 (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Roefs_05092026_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Robin_Roefs_05092026_%2811%29.jpg/500px-Robin_Roefs_05092026_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 477,
+    "original": false
+   },
+   "original": {
+    "w": 3623,
+    "h": 3457,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Robin_Roefs_05092026_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 17:54:20",
+   "object": "Robin Roefs 05092026 (11)",
+   "desc": "Robin Roefs signing autographs after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Robin Roefs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Roefs"
+    ]
+   ],
+   "photoKey": "robinroefs0509202611",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Roefs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3623 x 3457: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Robin Roefs 05092026 (12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Roefs_05092026_(12).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Robin_Roefs_05092026_%2812%29.jpg/500px-Robin_Roefs_05092026_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 530,
+    "original": false
+   },
+   "original": {
+    "w": 3097,
+    "h": 3284,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Robin_Roefs_05092026_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 17:54:25",
+   "object": "Robin Roefs 05092026 (12)",
+   "desc": "Robin Roefs after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Robin Roefs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Roefs"
+    ]
+   ],
+   "photoKey": "robinroefs0509202612",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Roefs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3097 x 3284: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Robin Roefs 05092026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Roefs_05092026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Robin_Roefs_05092026_%282%29.jpg/500px-Robin_Roefs_05092026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 691,
+    "original": false
+   },
+   "original": {
+    "w": 2431,
+    "h": 3362,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Robin_Roefs_05092026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 16:10:02",
+   "object": "Robin Roefs 05092026 (2)",
+   "desc": "Robin Roefs during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Robin Roefs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Roefs"
+    ]
+   ],
+   "photoKey": "robinroefs050920262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Roefs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2431 x 3362: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Robin Roefs 05092026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Roefs_05092026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Robin_Roefs_05092026_%283%29.jpg/500px-Robin_Roefs_05092026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 775,
+    "original": false
+   },
+   "original": {
+    "w": 2161,
+    "h": 3351,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Robin_Roefs_05092026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 16:10:04",
+   "object": "Robin Roefs 05092026 (3)",
+   "desc": "Robin Roefs during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Robin Roefs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Roefs"
+    ]
+   ],
+   "photoKey": "robinroefs050920263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Roefs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2161 x 3351: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Robin Roefs 05092026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Roefs_05092026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Robin_Roefs_05092026_%284%29.jpg/500px-Robin_Roefs_05092026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 792,
+    "original": false
+   },
+   "original": {
+    "w": 2197,
+    "h": 3480,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Robin_Roefs_05092026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 16:10:06",
+   "object": "Robin Roefs 05092026 (4)",
+   "desc": "Robin Roefs during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Robin Roefs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Roefs"
+    ]
+   ],
+   "photoKey": "robinroefs050920264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Roefs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2197 x 3480: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Robin Roefs 05092026 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Roefs_05092026_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Robin_Roefs_05092026_%285%29.jpg/500px-Robin_Roefs_05092026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 894,
+    "original": false
+   },
+   "original": {
+    "w": 2044,
+    "h": 3653,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Robin_Roefs_05092026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 16:14:14",
+   "object": "Robin Roefs 05092026 (5)",
+   "desc": "Robin Roefs during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Robin Roefs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Roefs"
+    ]
+   ],
+   "photoKey": "robinroefs050920265",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Roefs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2044 x 3653: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Robin Roefs 05092026 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Roefs_05092026_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Robin_Roefs_05092026_%286%29.jpg/500px-Robin_Roefs_05092026_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 2296,
+    "h": 2870,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Robin_Roefs_05092026_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 16:15:31",
+   "object": "Robin Roefs 05092026 (6)",
+   "desc": "Robin Roefs during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Robin Roefs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Roefs"
+    ]
+   ],
+   "photoKey": "robinroefs050920266",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Roefs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2296 x 2870: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Robin Roefs 05092026 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Roefs_05092026_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Robin_Roefs_05092026_%287%29.jpg/500px-Robin_Roefs_05092026_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 742,
+    "original": false
+   },
+   "original": {
+    "w": 2440,
+    "h": 3619,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Robin_Roefs_05092026_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 16:15:38",
+   "object": "Robin Roefs 05092026 (7)",
+   "desc": "Robin Roefs during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Robin Roefs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Roefs"
+    ]
+   ],
+   "photoKey": "robinroefs050920267",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Roefs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2440 x 3619: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Robin Roefs 05092026 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Roefs_05092026_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Robin_Roefs_05092026_%288%29.jpg/500px-Robin_Roefs_05092026_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 964,
+    "original": false
+   },
+   "original": {
+    "w": 2017,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Robin_Roefs_05092026_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 16:19:08",
+   "object": "Robin Roefs 05092026 (8)",
+   "desc": "Robin Roefs during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Robin Roefs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Roefs"
+    ]
+   ],
+   "photoKey": "robinroefs050920268",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Roefs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2017 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Robin Roefs 05092026 (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Roefs_05092026_(9).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Robin_Roefs_05092026_%289%29.jpg/500px-Robin_Roefs_05092026_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 528,
+    "original": false
+   },
+   "original": {
+    "w": 2947,
+    "h": 3110,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Robin_Roefs_05092026_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 16:55:53",
+   "object": "Robin Roefs 05092026 (9)",
+   "desc": "Robin Roefs during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Robin Roefs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Roefs"
+    ]
+   ],
+   "photoKey": "robinroefs050920269",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Roefs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2947 x 3110: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Robin Roefs 05092026 (13).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Roefs_05092026_(13).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Robin_Roefs_05092026_%2813%29.jpg/500px-Robin_Roefs_05092026_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 438,
+    "original": false
+   },
+   "original": {
+    "w": 4434,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Robin_Roefs_05092026_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 17:54:29",
+   "object": "Robin Roefs 05092026 (13)",
+   "desc": "Robin Roefs after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Robin Roefs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Roefs"
+    ]
+   ],
+   "photoKey": "robinroefs0509202613",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Roefs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4434 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 13,
+ "at": "2026-12-04T00:05:08.937Z"
+}

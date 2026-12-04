@@ -1,0 +1,239 @@
+{
+ "id": "Q3496583",
+ "name": "Tomáš Koubek",
+ "era": "playing now",
+ "rank": 6737,
+ "category": "Tomáš Koubek",
+ "categoriesOnRecord": [
+  "Tomáš Koubek"
+ ],
+ "p18": [
+  "Koubek, Tomáš HKR CZE 10-11 WP-en.JPG"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 9,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tomáš Koubek"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Tomáš Koubek",
+    "Tomáš Koubek in 2010"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Tomáš Koubek",
+    "Tomáš Koubek in 2017"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Tomáš Koubek",
+    "Tomáš Koubek in 2018"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Koubek, Tomáš HKR CZE 10-11 WP-en.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Koubek,_Tom%C3%A1%C5%A1_HKR_CZE_10-11_WP-en.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Koubek%2C_Tom%C3%A1%C5%A1_HKR_CZE_10-11_WP-en.JPG/500px-Koubek%2C_Tom%C3%A1%C5%A1_HKR_CZE_10-11_WP-en.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2448,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Koubek%2C_Tom%C3%A1%C5%A1_HKR_CZE_10-11_WP-en.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2010-12-30",
+   "object": "Koubek, Tomáš HKR CZE 10-11 WP-en",
+   "desc": "Tomáš Koubek as Goalkeeper von FC Hradec Králové",
+   "cats": [
+    "Sports in Hradec Králové",
+    "Tomáš Koubek in 2010"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tomáš Koubek",
+     "Tomáš Koubek in 2010"
+    ]
+   ],
+   "photoKey": "koubektomashkrcze1011wpen",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "2448 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Tomáš Koubek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom%C3%A1%C5%A1_Koubek.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Tom%C3%A1%C5%A1_Koubek.jpg/500px-Tom%C3%A1%C5%A1_Koubek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 472,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1132,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Tom%C3%A1%C5%A1_Koubek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Артем Гусев",
+   "date": "2018-09-11 21:21:41",
+   "object": "Tomáš Koubek",
+   "desc": "Сборная России в Ростове не оставила и следа от команды Чехии",
+   "cats": [
+    "Russia vs. Czech Republic, 10 September 2018",
+    "Tomáš Koubek in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Tomáš Koubek",
+     "Tomáš Koubek in 2018"
+    ]
+   ],
+   "photoKey": "tomaskoubek",
+   "photoNumber": null,
+   "passed": [
+    "in \"Tomáš Koubek > Tomáš Koubek in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "1200 x 1132: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Tomáš Koubek 20180601 AUSCZE 3910 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom%C3%A1%C5%A1_Koubek_20180601_AUSCZE_3910_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Tom%C3%A1%C5%A1_Koubek_20180601_AUSCZE_3910_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 429,
+    "h": 468,
+    "original": true
+   },
+   "original": {
+    "w": 429,
+    "h": 468,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Tom%C3%A1%C5%A1_Koubek_20180601_AUSCZE_3910_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2018-06-01 13:00:14",
+   "object": "Tomáš Koubek 20180601 AUSCZE 3910 (cropped)",
+   "desc": "1/6/18St. Poelten, Austria, sports, football, International friendly - Australia vs Czech Republic. Image shows the team of Czech Republic.",
+   "cats": [
+    "FIFA Friendly Match Czech Republic vs. Australia 2018-06-01",
+    "Tomáš Koubek in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Tomáš Koubek",
+     "Tomáš Koubek in 2018"
+    ]
+   ],
+   "photoKey": "tomaskoubek20180601auscze3910",
+   "photoNumber": null,
+   "passed": [
+    "in \"Tomáš Koubek > Tomáš Koubek in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "429 x 468: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Zenit-SpartaPrag (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-SpartaPrag_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Zenit-SpartaPrag_%286%29.jpg/500px-Zenit-SpartaPrag_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 337,
+    "original": false
+   },
+   "original": {
+    "w": 1220,
+    "h": 823,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Zenit-SpartaPrag_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2017-02-03 21:04:36",
+   "object": "Zenit-SpartaPrag (6)",
+   "desc": "Tomáš Koubek",
+   "cats": [
+    "Tomáš Koubek in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Tomáš Koubek",
+     "Tomáš Koubek in 2017"
+    ]
+   ],
+   "photoKey": "zenitspartaprag6",
+   "photoNumber": null,
+   "passed": [
+    "in \"Tomáš Koubek > Tomáš Koubek in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1220 x 823: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T00:03:35.327Z"
+}

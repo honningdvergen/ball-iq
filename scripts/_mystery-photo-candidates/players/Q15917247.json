@@ -1,0 +1,34 @@
+{
+ "id": "Q15917247",
+ "name": "Cristian Portugués",
+ "era": "playing now",
+ "rank": 7751,
+ "category": "Portu",
+ "categoriesOnRecord": [
+  "Portu"
+ ],
+ "p18": [
+  "Portu RSO.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Portu"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:07:10.941Z"
+}

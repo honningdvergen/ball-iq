@@ -1,0 +1,48 @@
+{
+ "id": "Q28131394",
+ "name": "Luiz Felipe Ramos Marchi",
+ "era": "playing now",
+ "rank": 7994,
+ "category": "Luiz Felipe Ramos Marchi",
+ "categoriesOnRecord": [
+  "Luiz Felipe Ramos Marchi"
+ ],
+ "p18": [
+  "DK-Lazio (12).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luiz Felipe Ramos Marchi"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 048.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 049.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:08:07.287Z"
+}

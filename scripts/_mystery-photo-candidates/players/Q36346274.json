@@ -1,0 +1,37 @@
+{
+ "id": "Q36346274",
+ "name": "Jeong Woo-yeong",
+ "era": "playing now",
+ "rank": 8003,
+ "category": "Jeong Woo-yeong",
+ "categoriesOnRecord": [
+  "Jeong Woo-yeong"
+ ],
+ "p18": [
+  "인가 헷갈리는 정우영이 밝히는 이강인과의 호흡.jpg"
+ ],
+ "removed": {
+  "not a picture": 2,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jeong Woo-yeong"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:08:11.206Z"
+}

@@ -1,0 +1,818 @@
+{
+ "id": "Q63067287",
+ "name": "Nathan Collins",
+ "era": "playing now",
+ "rank": 7367,
+ "category": "Nathan Collins",
+ "categoriesOnRecord": [
+  "Nathan Collins"
+ ],
+ "p18": [
+  "Nathan Collins (cropped) WWFC training before a West Ham match.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "file name: another player's last name": 2,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 27,
+  "under 400 px, or very wide": 2,
+  "description: another player's whole name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nathan Collins"
+   ],
+   "files": 59,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 59,
+ "someoneElse": [
+  [
+   "Brentford and Sunderland Players waiting 05092026 (5).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mathias Jensen and Nathan Collins 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nathan Collins (cropped) WWFC training before a West Ham match.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Nathan Collins and Adam Smith 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nathan Collins and Adam Smith 27122025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nathan Collins and Adam Smith 27122025 (3).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nathan Collins and Mathias Jensen 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sepp van den Berg and Nathan Collins 29112025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sepp van den Berg and Nathan Collins 29112025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Vitaly Janelt, Yehor Yarmolyuk and Nathan Collins 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "WWFC training before a West Ham match.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Yehor Yarmolyuk, Nathan Collins, Marcos Senesi and Kristoffer Ajer 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "AFC Bournemouth Players 27122025 (5).jpg",
+   "its text names another player",
+   "\"mathias jensen\""
+  ],
+  [
+   "Brentford v Sunderland 05092026 (01).jpg",
+   "description: another player's whole name",
+   "keane lewis potter"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nathan Collins 02082025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Collins_02082025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Nathan_Collins_02082025_%281%29.jpg/500px-Nathan_Collins_02082025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 634,
+    "original": false
+   },
+   "original": {
+    "w": 1473,
+    "h": 1867,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Nathan_Collins_02082025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02 17:38:20",
+   "object": "Nathan Collins 02082025 (1)",
+   "desc": "Nathan Collins pictured after the match between Queens Park Rangers and Brentford on 2 August 2025.",
+   "cats": [
+    "Nathan Collins",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Collins"
+    ]
+   ],
+   "photoKey": "nathancollins020820251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Collins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1473 x 1867: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Nathan Collins 02082025 (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Collins_02082025_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Nathan_Collins_02082025_%2811%29.jpg/500px-Nathan_Collins_02082025_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 458,
+    "original": false
+   },
+   "original": {
+    "w": 2827,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Nathan_Collins_02082025_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02 17:39:32",
+   "object": "Nathan Collins 02082025 (11)",
+   "desc": "Nathan Collins pictured after the match between Queens Park Rangers and Brentford on 2 August 2025.",
+   "cats": [
+    "Nathan Collins",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Collins"
+    ]
+   ],
+   "photoKey": "nathancollins0208202511",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Collins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2827 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Nathan Collins, Brentford F.C. footballer, August 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Collins,_Brentford_F.C._footballer,_August_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Nathan_Collins%2C_Brentford_F.C._footballer%2C_August_2025.jpg/500px-Nathan_Collins%2C_Brentford_F.C._footballer%2C_August_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 665,
+    "original": false
+   },
+   "original": {
+    "w": 1614,
+    "h": 2146,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Nathan_Collins%2C_Brentford_F.C._footballer%2C_August_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02",
+   "object": "Nathan Collins, Brentford F.C. footballer, August 2025",
+   "desc": "Brentford F.C. footballer Nathan Collins outside a Brentford match.",
+   "cats": [
+    "Nathan Collins",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Collins"
+    ]
+   ],
+   "photoKey": "nathancollinsbrentfordfcfootballeraugust2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Collins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1614 x 2146: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Nathan Collins 02082025 (12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Collins_02082025_(12).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Nathan_Collins_02082025_%2812%29.jpg/500px-Nathan_Collins_02082025_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 616,
+    "original": false
+   },
+   "original": {
+    "w": 1193,
+    "h": 1469,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Nathan_Collins_02082025_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02 17:39:59",
+   "object": "Nathan Collins 02082025 (12)",
+   "desc": "Nathan Collins pictured after the match between Queens Park Rangers and Brentford on 2 August 2025.",
+   "cats": [
+    "Nathan Collins",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Collins"
+    ]
+   ],
+   "photoKey": "nathancollins0208202512",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Collins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1193 x 1469: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Nathan Collins 02082025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Collins_02082025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nathan_Collins_02082025_%282%29.jpg/500px-Nathan_Collins_02082025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 525,
+    "original": false
+   },
+   "original": {
+    "w": 2192,
+    "h": 2302,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Nathan_Collins_02082025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02 17:39:05",
+   "object": "Nathan Collins 02082025 (2)",
+   "desc": "Nathan Collins pictured after the match between Queens Park Rangers and Brentford on 2 August 2025.",
+   "cats": [
+    "Nathan Collins",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Collins"
+    ]
+   ],
+   "photoKey": "nathancollins020820252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Collins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2192 x 2302: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Nathan Collins 02082025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Collins_02082025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Nathan_Collins_02082025_%284%29.jpg/500px-Nathan_Collins_02082025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 471,
+    "original": false
+   },
+   "original": {
+    "w": 2751,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Nathan_Collins_02082025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02 17:39:17",
+   "object": "Nathan Collins 02082025 (4)",
+   "desc": "Nathan Collins pictured after the match between Queens Park Rangers and Brentford on 2 August 2025.",
+   "cats": [
+    "Nathan Collins",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Collins"
+    ]
+   ],
+   "photoKey": "nathancollins020820254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Collins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2751 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Nathan Collins 05092026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Collins_05092026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Nathan_Collins_05092026_%281%29.jpg/500px-Nathan_Collins_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 529,
+    "original": false
+   },
+   "original": {
+    "w": 3304,
+    "h": 3496,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Nathan_Collins_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 15:01:03",
+   "object": "Nathan Collins 05092026 (1)",
+   "desc": "Nathan Collins during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Nathan Collins"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Collins"
+    ]
+   ],
+   "photoKey": "nathancollins050920261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Collins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3304 x 3496: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Nathan Collins 29112025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Collins_29112025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Nathan_Collins_29112025_%281%29.jpg/500px-Nathan_Collins_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 651,
+    "original": false
+   },
+   "original": {
+    "w": 1512,
+    "h": 1970,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Nathan_Collins_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 13:30:06",
+   "object": "Nathan Collins 29112025 (1)",
+   "desc": "Nathan Collins arriving at Brentford Community Stadium prior to the match between Brentford and Burnley.",
+   "cats": [
+    "Brentford v Burnley, 29 November 2025",
+    "Nathan Collins"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Collins"
+    ]
+   ],
+   "photoKey": "nathancollins291120251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Collins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1512 x 1970: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Nathan Collins 29112025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Collins_29112025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Nathan_Collins_29112025_%282%29.jpg/500px-Nathan_Collins_29112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 820,
+    "original": false
+   },
+   "original": {
+    "w": 1194,
+    "h": 1958,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Nathan_Collins_29112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 13:30:06",
+   "object": "Nathan Collins 29112025 (2)",
+   "desc": "Nathan Collins arriving at Brentford Community Stadium prior to the match between Brentford and Burnley.",
+   "cats": [
+    "Brentford v Burnley, 29 November 2025",
+    "Nathan Collins"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Collins"
+    ]
+   ],
+   "photoKey": "nathancollins291120252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Collins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1194 x 1958: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Nathan Collins 02082025 (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Collins_02082025_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Nathan_Collins_02082025_%2810%29.jpg/500px-Nathan_Collins_02082025_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Nathan_Collins_02082025_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02 17:39:31",
+   "object": "Nathan Collins 02082025 (10)",
+   "desc": "Nathan Collins pictured after the match between Queens Park Rangers and Brentford on 2 August 2025.",
+   "cats": [
+    "Nathan Collins",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Collins"
+    ]
+   ],
+   "photoKey": "nathancollins0208202510",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Collins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Nathan Collins 02082025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Collins_02082025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Nathan_Collins_02082025_%283%29.jpg/500px-Nathan_Collins_02082025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 388,
+    "original": false
+   },
+   "original": {
+    "w": 3342,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Nathan_Collins_02082025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02 17:39:06",
+   "object": "Nathan Collins 02082025 (3)",
+   "desc": "Nathan Collins pictured after the match between Queens Park Rangers and Brentford on 2 August 2025.",
+   "cats": [
+    "Nathan Collins",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Collins"
+    ]
+   ],
+   "photoKey": "nathancollins020820253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Collins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3342 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Nathan Collins 02082025 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Collins_02082025_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Nathan_Collins_02082025_%285%29.jpg/500px-Nathan_Collins_02082025_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 421,
+    "original": false
+   },
+   "original": {
+    "w": 3075,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nathan_Collins_02082025_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02 17:39:18",
+   "object": "Nathan Collins 02082025 (5)",
+   "desc": "Nathan Collins pictured after the match between Queens Park Rangers and Brentford on 2 August 2025.",
+   "cats": [
+    "Nathan Collins",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Collins"
+    ]
+   ],
+   "photoKey": "nathancollins020820255",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Collins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3075 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Nathan Collins 02082025 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Collins_02082025_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Nathan_Collins_02082025_%286%29.jpg/500px-Nathan_Collins_02082025_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Nathan_Collins_02082025_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02 17:39:27",
+   "object": "Nathan Collins 02082025 (6)",
+   "desc": "Nathan Collins pictured after the match between Queens Park Rangers and Brentford on 2 August 2025.",
+   "cats": [
+    "Nathan Collins",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Collins"
+    ]
+   ],
+   "photoKey": "nathancollins020820256",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Collins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Nathan Collins 02082025 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Collins_02082025_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Nathan_Collins_02082025_%287%29.jpg/500px-Nathan_Collins_02082025_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Nathan_Collins_02082025_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02 17:39:29",
+   "object": "Nathan Collins 02082025 (7)",
+   "desc": "Nathan Collins pictured after the match between Queens Park Rangers and Brentford on 2 August 2025.",
+   "cats": [
+    "Nathan Collins",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Collins"
+    ]
+   ],
+   "photoKey": "nathancollins020820257",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Collins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Nathan Collins 02082025 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Collins_02082025_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Nathan_Collins_02082025_%288%29.jpg/500px-Nathan_Collins_02082025_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Nathan_Collins_02082025_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02 17:39:29",
+   "object": "Nathan Collins 02082025 (8)",
+   "desc": "Nathan Collins pictured after the match between Queens Park Rangers and Brentford on 2 August 2025.",
+   "cats": [
+    "Nathan Collins",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Collins"
+    ]
+   ],
+   "photoKey": "nathancollins020820258",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Collins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Nathan Collins 02082025 (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Collins_02082025_(9).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Nathan_Collins_02082025_%289%29.jpg/500px-Nathan_Collins_02082025_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Nathan_Collins_02082025_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-02 17:39:30",
+   "object": "Nathan Collins 02082025 (9)",
+   "desc": "Nathan Collins pictured after the match between Queens Park Rangers and Brentford on 2 August 2025.",
+   "cats": [
+    "Nathan Collins",
+    "Queens Park Rangers v Brentford, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Collins"
+    ]
+   ],
+   "photoKey": "nathancollins020820259",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Collins\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 16,
+ "at": "2026-12-04T00:06:32.984Z"
+}

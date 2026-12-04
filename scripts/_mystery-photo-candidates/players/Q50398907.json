@@ -1,0 +1,241 @@
+{
+ "id": "Q50398907",
+ "name": "Sepp van den Berg",
+ "era": "playing now",
+ "rank": 6211,
+ "category": "Sepp van den Berg",
+ "categoriesOnRecord": [
+  "Sepp van den Berg"
+ ],
+ "p18": [
+  "Sepp van den berg-1545340900 (cropped).jpeg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 7,
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 25
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sepp van den Berg"
+   ],
+   "files": 41,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 41,
+ "someoneElse": [
+  [
+   "Sepp van den Berg and Nathan Collins 29112025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sepp van den Berg and Nathan Collins 29112025 (2) (Sepp van den Berg).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sepp van den Berg and Nathan Collins 29112025 (2).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Sepp van den Berg LFC U19 2019.jpg",
+   "its text names another player",
+   "\"neco williams\""
+  ],
+  [
+   "FC Salzburg U19 gegen Liverpool FC U19(UEFA Youth League 10.Dezember 2019) 29.jpg",
+   "its text names another player",
+   "\"neco williams\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sepp van den berg-1545340900 (cropped).jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sepp_van_den_berg-1545340900_(cropped).jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sepp_van_den_berg-1545340900_%28cropped%29.jpeg/500px-Sepp_van_den_berg-1545340900_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 617,
+    "original": false
+   },
+   "original": {
+    "w": 725,
+    "h": 894,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Sepp_van_den_berg-1545340900_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ruud Goettsch",
+   "date": "2018-08-25",
+   "object": "Sepp van den berg-1545340900 (cropped)",
+   "desc": "Sepp van den Berg",
+   "cats": [
+    "Sepp van den Berg"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sepp van den Berg"
+    ]
+   ],
+   "photoKey": "seppvandenberg1545340900",
+   "photoNumber": "1545340900",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "725 x 894: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Sepp van den Berg 29112025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sepp_van_den_Berg_29112025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Sepp_van_den_Berg_29112025_%281%29.jpg/500px-Sepp_van_den_Berg_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 547,
+    "original": false
+   },
+   "original": {
+    "w": 1520,
+    "h": 1663,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Sepp_van_den_Berg_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 13:30:04",
+   "object": "Sepp van den Berg 29112025 (1)",
+   "desc": "Sepp van den Berg arriving at Brentford Community Stadium prior to the match between Brentford and Burnley.",
+   "cats": [
+    "Brentford v Burnley, 29 November 2025",
+    "Sepp van den Berg"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sepp van den Berg"
+    ]
+   ],
+   "photoKey": "seppvandenberg291120251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sepp van den Berg\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1520 x 1663: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Sepp van den Berg 29112025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sepp_van_den_Berg_29112025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Sepp_van_den_Berg_29112025_%282%29.jpg/500px-Sepp_van_den_Berg_29112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 737,
+    "original": false
+   },
+   "original": {
+    "w": 1263,
+    "h": 1861,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Sepp_van_den_Berg_29112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 13:30:05",
+   "object": "Sepp van den Berg 29112025 (2)",
+   "desc": "Sepp van den Berg arriving at Brentford Community Stadium prior to the match between Brentford and Burnley.",
+   "cats": [
+    "Brentford v Burnley, 29 November 2025",
+    "Sepp van den Berg"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sepp van den Berg"
+    ]
+   ],
+   "photoKey": "seppvandenberg291120252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sepp van den Berg\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1263 x 1861: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Sepp van den berg-1545340900.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sepp_van_den_berg-1545340900.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Sepp_van_den_berg-1545340900.jpeg/500px-Sepp_van_den_berg-1545340900.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sepp_van_den_berg-1545340900.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ruud Goettsch",
+   "date": "2018-08-25",
+   "object": "Sepp van den berg-1545340900",
+   "desc": "Sepp van den Berg",
+   "cats": [
+    "Sepp van den Berg"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sepp van den Berg"
+    ]
+   ],
+   "photoKey": "seppvandenberg1545340900",
+   "photoNumber": "1545340900",
+   "passed": [
+    "in his own category \"Sepp van den Berg\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T00:00:18.975Z"
+}

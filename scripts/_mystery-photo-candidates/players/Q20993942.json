@@ -1,0 +1,174 @@
+{
+ "id": "Q20993942",
+ "name": "Dorian Babunski",
+ "era": "stopped in 2015 or later",
+ "rank": 7924,
+ "category": "Dorian Babunski",
+ "categoriesOnRecord": [
+  "Dorian Babunski"
+ ],
+ "p18": [
+  "20180327 UEFA Euro 2019 Qualifiers AUT-MKD 850 4972.jpg"
+ ],
+ "removed": {
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dorian Babunski"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "doubts": [
+  [
+   "20180327 Macedonian U21 Lineup 850 4984.jpg",
+   "its text names another player",
+   "\"tihomir kostadinov\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20180327 UEFA Euro 2019 Qualifiers AUT-MKD 850 4972.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20180327_UEFA_Euro_2019_Qualifiers_AUT-MKD_850_4972.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/20180327_UEFA_Euro_2019_Qualifiers_AUT-MKD_850_4972.jpg/500px-20180327_UEFA_Euro_2019_Qualifiers_AUT-MKD_850_4972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 593,
+    "h": 889,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/20180327_UEFA_Euro_2019_Qualifiers_AUT-MKD_850_4972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Granada",
+   "date": "2018-03-27",
+   "object": "20180327 UEFA Euro 2019 Qualifiers AUT-MKD 850 4972",
+   "desc": "UEFA U21 EM-2019 Qualifiers Austria vs. FYR Macedonia 2018/03/27. Picture shows Dorian Babunski (MKD)",
+   "cats": [
+    "Dorian Babunski",
+    "UEFA Euro 2019 Qualifiers Austria vs. North Macedonia 2018-03-27"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Dorian Babunski"
+    ]
+   ],
+   "photoKey": "20180327uefaeuro2019qualifiersautmkd8504972",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "593 x 889: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "20180327 UEFA Euro 2019 Qualifiers AUT-MKD 850 4972 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20180327_UEFA_Euro_2019_Qualifiers_AUT-MKD_850_4972_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/20180327_UEFA_Euro_2019_Qualifiers_AUT-MKD_850_4972_%28cropped%29.jpg/500px-20180327_UEFA_Euro_2019_Qualifiers_AUT-MKD_850_4972_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 575,
+    "original": false
+   },
+   "original": {
+    "w": 569,
+    "h": 654,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/20180327_UEFA_Euro_2019_Qualifiers_AUT-MKD_850_4972_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Granada",
+   "date": "2018-03-27",
+   "object": "20180327 UEFA Euro 2019 Qualifiers AUT-MKD 850 4972 (cropped)",
+   "desc": "UEFA U21 EM-2019 Qualifiers Austria vs. FYR Macedonia 2018/03/27. Picture shows Dorian Babunski (MKD)",
+   "cats": [
+    "Dorian Babunski",
+    "UEFA Euro 2019 Qualifiers Austria vs. North Macedonia 2018-03-27"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dorian Babunski"
+    ]
+   ],
+   "photoKey": "20180327uefaeuro2019qualifiersautmkd8504972",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dorian Babunski\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "569 x 654: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "20180327 UEFA Euro 2019 Qualifiers AUT-MKD Dorian Babunski 850 5100.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20180327_UEFA_Euro_2019_Qualifiers_AUT-MKD_Dorian_Babunski_850_5100.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/20180327_UEFA_Euro_2019_Qualifiers_AUT-MKD_Dorian_Babunski_850_5100.jpg/500px-20180327_UEFA_Euro_2019_Qualifiers_AUT-MKD_Dorian_Babunski_850_5100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 6169,
+    "h": 4113,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/20180327_UEFA_Euro_2019_Qualifiers_AUT-MKD_Dorian_Babunski_850_5100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Granada",
+   "date": "2018-03-27",
+   "object": "20180327 UEFA Euro 2019 Qualifiers AUT-MKD Dorian Babunski 850 5100",
+   "desc": "UEFA U21 EM-2019 Qualifiers Austria vs. FYR Macedonia 2018/03/27. Picture shows Dorian Babunski (MKD)",
+   "cats": [
+    "Dorian Babunski",
+    "UEFA Euro 2019 Qualifiers Austria vs. North Macedonia 2018-03-27"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dorian Babunski"
+    ]
+   ],
+   "photoKey": "20180327uefaeuro2019qualifiersautmkddorianbabunski8505100",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dorian Babunski\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "6169 x 4113: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T00:07:53.261Z"
+}

@@ -1,0 +1,305 @@
+{
+ "id": "Q27978968",
+ "name": "Martin Terrier",
+ "era": "playing now",
+ "rank": 6763,
+ "category": "Martin Terrier",
+ "categoriesOnRecord": [
+  "Martin Terrier"
+ ],
+ "p18": [
+  "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0291.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 6,
+  "a scene, by its text": 2,
+  "its text names another player": 16,
+  "under 400 px, or very wide": 1,
+  "also in another person's category": 8,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Martin Terrier"
+   ],
+   "files": 38,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 38,
+ "someoneElse": [
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 47.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0087.jpg",
+   "its text names another player",
+   "\"willi orban\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0174.jpg",
+   "its text names another player",
+   "\"nordi mukiele\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0181.jpg",
+   "its text names another player",
+   "\"nordi mukiele\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0182.jpg",
+   "its text names another player",
+   "\"nordi mukiele\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0187.jpg",
+   "its text names another player",
+   "\"nordi mukiele\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0188.jpg",
+   "its text names another player",
+   "\"nordi mukiele\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0189.jpg",
+   "its text names another player",
+   "\"nordi mukiele\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0190.jpg",
+   "its text names another player",
+   "\"nordi mukiele\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0191.jpg",
+   "its text names another player",
+   "\"nordi mukiele\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0212.jpg",
+   "its text names another player",
+   "\"dayot upamecano\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0219.jpg",
+   "its text names another player",
+   "\"marcel halstenberg\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0220.jpg",
+   "its text names another player",
+   "\"marcel halstenberg\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0266.jpg",
+   "its text names another player",
+   "\"peter gulacsi\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0267.jpg",
+   "its text names another player",
+   "\"peter gulacsi\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0275.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Lucas Tousart\")"
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0276.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Lucas Tousart\")"
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0278.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Houssem Aouar\")"
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0281.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Houssem Aouar\")"
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0297.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Houssem Aouar\")"
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0215.jpg",
+   "its text names another player",
+   "\"willi orban\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0268.jpg",
+   "its text names another player",
+   "\"peter gulacsi\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0285.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Thiago Mendes\")"
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0286.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Thiago Mendes\")"
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0287.jpg",
+   "description: another player's last name",
+   "fernando"
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0288.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Joachim Andersen (footballer)\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0291.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20191002_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0291.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0291.jpg/500px-20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0291.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2738,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0291.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-10-02",
+   "object": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0291",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais; Martin Terrier (Olympique Lyonnais, 7) jubelt über sein Tor zum 0:2 Endstand; Jubel, celebration",
+   "cats": [
+    "2019/20 CL Match RB Leipzig - Olympique Lyonnais",
+    "Martin Terrier"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Martin Terrier"
+    ]
+   ],
+   "photoKey": "20191002fussballmanneruefachampionsleaguerbleipzigolympiquelyonnaisbysteprostp0291",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2738 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "2026-07-21 Martin Terrier.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Martin_Terrier.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2026-07-21_Martin_Terrier.jpg/500px-2026-07-21_Martin_Terrier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 846,
+    "original": false
+   },
+   "original": {
+    "w": 709,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/2026-07-21_Martin_Terrier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Fuguito",
+   "date": "2026-07-21 12:02:20",
+   "object": "2026-07-21 Martin Terrier",
+   "desc": "Martin Terrier, französischer Fußballspieler (2026)",
+   "cats": [
+    "Martin Terrier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Martin Terrier"
+    ]
+   ],
+   "photoKey": "20260721martinterrier",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Martin Terrier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "709 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Martin Terrier Bayer Leverkusen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Martin_Terrier_Bayer_Leverkusen.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Martin_Terrier_Bayer_Leverkusen.jpg/500px-Martin_Terrier_Bayer_Leverkusen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 884,
+    "original": false
+   },
+   "original": {
+    "w": 1753,
+    "h": 3100,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Martin_Terrier_Bayer_Leverkusen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Liondartois",
+   "date": "2024-08-03 16:25:17",
+   "object": "Martin Terrier Bayer Leverkusen",
+   "desc": "Martin Terrier Bayer Leverkusen",
+   "cats": [
+    "Martin Terrier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Martin Terrier"
+    ]
+   ],
+   "photoKey": "martinterrierbayerleverkusen",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Martin Terrier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1753 x 3100: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T00:03:43.024Z"
+}

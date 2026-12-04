@@ -1,0 +1,1413 @@
+{
+ "id": "Q1061904",
+ "name": "Tom Cairney",
+ "era": "playing now",
+ "rank": 6860,
+ "category": "Tom Cairney",
+ "categoriesOnRecord": [
+  "Tom Cairney"
+ ],
+ "p18": [
+  "Tom Cairney 2016.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 25,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "a scene, by its text": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 14
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tom Cairney"
+   ],
+   "files": 73,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 73,
+ "someoneElse": [
+  [
+   "Bernd Leno 22122025 (1).jpg",
+   "another player's whole name",
+   "bernd leno"
+  ],
+  [
+   "Borto and Cairney 29122024.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Fulham and Rotherham United Moment Silence.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Fulham vs Birmingham City on 7 November 2015.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham vs Burnley on 23 December 2023 (1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham vs Burnley on 23 December 2023 (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Joachim Andersen, Tom Cairney and Harry Wilson 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joe Willock, Tom Cairney and Josh King 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Josh King and Tom Cairney 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Josh King and Tom Cairney 22122025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Marcos Senesi and Tom Cairney 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Raúl Jiménez and Tom Cairney 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Raúl Jiménez and Tom Cairney 21032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Reshmin Chowdhury, Jean-Clair Todibo, Chris Coleman and Tom Cairney 04032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Reshmin Chowdhury, Paco Jemez, Crysencio Summerville, Chris Coleman and Tom Cairney 04032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Robinson and Cairney 20042025.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Rodrigo Muniz and Tom Cairney 21032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Timothy Castagne and Tom Cairney 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tom Cairney and Goncalo Pedro 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tom Cairney and Joachim Andersen 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tom Cairney and Jorge Cuenca 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tom Cairney and Raúl Jiménez 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tom Cairney and Raúl Jiménez 21032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tom Cairney and Robert Jones 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tom Cairney and Timothy Castagne 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tom Cairney and Tomáš Souček 04032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Willian 2023.jpg",
+   "another player's last name",
+   "willian"
+  ]
+ ],
+ "doubts": [
+  [
+   "Tom Cairney 2023.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Emiliano Buendía\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tom Cairney 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Tom_Cairney_2016.jpg/500px-Tom_Cairney_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 782,
+    "original": false
+   },
+   "original": {
+    "w": 1751,
+    "h": 2739,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Tom_Cairney_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick from Bristol, UK",
+   "date": "2016-09-10 15:12",
+   "object": "Tom Cairney 2016",
+   "desc": "Tom Cairney (Fulham FC)",
+   "cats": [
+    "Tom Cairney"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney2016",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1751 x 2739: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Tom Cairney 01112025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_01112025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Tom_Cairney_01112025_%281%29.jpg/500px-Tom_Cairney_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 540,
+    "original": false
+   },
+   "original": {
+    "w": 1830,
+    "h": 1978,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Tom_Cairney_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 13:30:05",
+   "object": "Tom Cairney 01112025 (1)",
+   "desc": "Tom Cairney arriving at Craven Cottage prior to the match between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Fulham v Wolverhampton Wanderers, 1 November 2025",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney011120251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1830 x 1978: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Tom Cairney 01112025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_01112025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Tom_Cairney_01112025_%282%29.jpg/500px-Tom_Cairney_01112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 759,
+    "original": false
+   },
+   "original": {
+    "w": 1494,
+    "h": 2268,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Tom_Cairney_01112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 13:30:06",
+   "object": "Tom Cairney 01112025 (2)",
+   "desc": "Tom Cairney arriving at Craven Cottage prior to the match between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Fulham v Wolverhampton Wanderers, 1 November 2025",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney011120252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1494 x 2268: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Tom Cairney 01112025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_01112025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Tom_Cairney_01112025_%283%29.jpg/500px-Tom_Cairney_01112025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 593,
+    "original": false
+   },
+   "original": {
+    "w": 1675,
+    "h": 1988,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Tom_Cairney_01112025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 14:48:32",
+   "object": "Tom Cairney 01112025 (3)",
+   "desc": "Tom Cairney training prior to the match between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Fulham v Wolverhampton Wanderers, 1 November 2025",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney011120253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1675 x 1988: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Tom Cairney 04012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_04012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Tom_Cairney_04012026_%281%29.jpg/500px-Tom_Cairney_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 794,
+    "original": false
+   },
+   "original": {
+    "w": 1632,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Tom_Cairney_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:33:25",
+   "object": "Tom Cairney 04012026 (1)",
+   "desc": "Tom Cairney arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney040120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1632 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Tom Cairney 04012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_04012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Tom_Cairney_04012026_%282%29.jpg/500px-Tom_Cairney_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 735,
+    "original": false
+   },
+   "original": {
+    "w": 1561,
+    "h": 2294,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Tom_Cairney_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:33:26",
+   "object": "Tom Cairney 04012026 (2)",
+   "desc": "Tom Cairney arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney040120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1561 x 2294: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Tom Cairney 04012026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_04012026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Tom_Cairney_04012026_%283%29.jpg/500px-Tom_Cairney_04012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 773,
+    "original": false
+   },
+   "original": {
+    "w": 1431,
+    "h": 2211,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tom_Cairney_04012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:33:27",
+   "object": "Tom Cairney 04012026 (3)",
+   "desc": "Tom Cairney arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney040120263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1431 x 2211: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Tom Cairney 04012026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_04012026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tom_Cairney_04012026_%284%29.jpg/500px-Tom_Cairney_04012026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 877,
+    "original": false
+   },
+   "original": {
+    "w": 1952,
+    "h": 3422,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Tom_Cairney_04012026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 14:22:38",
+   "object": "Tom Cairney 04012026 (4)",
+   "desc": "Tom Cairney training prior to the match between Fulham and Liverpool.",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney040120264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1952 x 3422: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Tom Cairney 04032026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_04032026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tom_Cairney_04032026_%281%29.jpg/500px-Tom_Cairney_04032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 773,
+    "original": false
+   },
+   "original": {
+    "w": 2515,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Tom_Cairney_04032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-04 20:28:11",
+   "object": "Tom Cairney 04032026 (1)",
+   "desc": "Tom Cairney walking to the pitch, as the second-half match between Fulham and West Ham United about to start",
+   "cats": [
+    "Fulham v West Ham United, 4 March 2026",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney040320261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2515 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Tom Cairney 06042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_06042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Tom_Cairney_06042025_%281%29.jpg/500px-Tom_Cairney_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 783,
+    "original": false
+   },
+   "original": {
+    "w": 1213,
+    "h": 1900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Tom_Cairney_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:37:19",
+   "object": "Tom Cairney 06042025 (1)",
+   "desc": "Tom Cairney arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025.",
+   "cats": [
+    "Fulham v Liverpool, 6 April 2025",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney060420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1213 x 1900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Tom Cairney 06042025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_06042025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Tom_Cairney_06042025_%282%29.jpg/500px-Tom_Cairney_06042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 725,
+    "original": false
+   },
+   "original": {
+    "w": 1165,
+    "h": 1690,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Tom_Cairney_06042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:37:20",
+   "object": "Tom Cairney 06042025 (2)",
+   "desc": "Tom Cairney arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025.",
+   "cats": [
+    "Fulham v Liverpool, 6 April 2025",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney060420252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1165 x 1690: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Tom Cairney 13092025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_13092025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Tom_Cairney_13092025_%281%29.jpg/500px-Tom_Cairney_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1944,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Tom_Cairney_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:30:51",
+   "object": "Tom Cairney 13092025 (1)",
+   "desc": "Tom Cairney arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney130920251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1944 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Tom Cairney 13092025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_13092025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Tom_Cairney_13092025_%284%29.jpg/500px-Tom_Cairney_13092025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 845,
+    "original": false
+   },
+   "original": {
+    "w": 1340,
+    "h": 2264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Tom_Cairney_13092025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:48:46",
+   "object": "Tom Cairney 13092025 (4)",
+   "desc": "Tom Cairney training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney130920254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1340 x 2264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Tom Cairney 17102026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_17102026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Tom_Cairney_17102026_%281%29.jpg/500px-Tom_Cairney_17102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 517,
+    "original": false
+   },
+   "original": {
+    "w": 3763,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Tom_Cairney_17102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 14:32:49",
+   "object": "Tom Cairney 17102026 (1)",
+   "desc": "Tom Cairney warming up prior to the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney171020261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3763 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Tom Cairney 20042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_20042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Tom_Cairney_20042025_%281%29.jpg/500px-Tom_Cairney_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 455,
+    "original": false
+   },
+   "original": {
+    "w": 1496,
+    "h": 1360,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Tom_Cairney_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:29:12",
+   "object": "Tom Cairney 20042025 (1)",
+   "desc": "Tom Cairney arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney200420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1496 x 1360: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Tom Cairney 20042025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_20042025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Tom_Cairney_20042025_%282%29.jpg/500px-Tom_Cairney_20042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 593,
+    "original": false
+   },
+   "original": {
+    "w": 2112,
+    "h": 2504,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Tom_Cairney_20042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 17:07:42",
+   "object": "Tom Cairney 20042025 (2)",
+   "desc": "Tom Cairney pictured after the Fulham and Chelsea match",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney200420252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2112 x 2504: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Tom Cairney 20042025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_20042025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Tom_Cairney_20042025_%283%29.jpg/500px-Tom_Cairney_20042025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 926,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Tom_Cairney_20042025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 17:08:01",
+   "object": "Tom Cairney 20042025 (3)",
+   "desc": "Tom Cairney pictured after the Fulham and Chelsea match",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney200420253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1800 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Tom Cairney 20042025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_20042025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Tom_Cairney_20042025_%284%29.jpg/500px-Tom_Cairney_20042025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 456,
+    "original": false
+   },
+   "original": {
+    "w": 2117,
+    "h": 1932,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Tom_Cairney_20042025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 17:08:05",
+   "object": "Tom Cairney 20042025 (4)",
+   "desc": "Tom Cairney pictured after the Fulham and Chelsea match",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney200420254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2117 x 1932: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Tom Cairney 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Tom_Cairney_2025.jpg/500px-Tom_Cairney_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 624,
+    "original": false
+   },
+   "original": {
+    "w": 2487,
+    "h": 3106,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Tom_Cairney_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Allan warren",
+   "date": "2025",
+   "object": "Tom Cairney 2025",
+   "desc": "Tom Cairney",
+   "cats": [
+    "Photographs by Allan Warren",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2487 x 3106: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Tom Cairney 21032026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_21032026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Tom_Cairney_21032026_%281%29.jpg/500px-Tom_Cairney_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Tom_Cairney_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-21 13:27:03",
+   "object": "Tom Cairney 21032026 (1)",
+   "desc": "Tom Cairney arriving at Craven Cottage prior to the match between Fulham and Burnley.",
+   "cats": [
+    "Fulham v Burnley, 21 March 2026",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney210320261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3888 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "Tom Cairney 24012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_24012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Tom_Cairney_24012026_%281%29.jpg/500px-Tom_Cairney_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 549,
+    "original": false
+   },
+   "original": {
+    "w": 2694,
+    "h": 2959,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Tom_Cairney_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 13:25:48",
+   "object": "Tom Cairney 24012026 (1)",
+   "desc": "Tom Cairney arriving at Craven Cottage prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney240120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2694 x 2959: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "Tom Cairney 24012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_24012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Tom_Cairney_24012026_%282%29.jpg/500px-Tom_Cairney_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 909,
+    "original": false
+   },
+   "original": {
+    "w": 1666,
+    "h": 3028,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Tom_Cairney_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 15:54:28",
+   "object": "Tom Cairney 24012026 (2)",
+   "desc": "Tom Cairney walking to his way to the dugout, as the second-half match between Fulham and Brighton and Hove Albion about to begin.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney240120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1666 x 3028: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "Tom Cairney 13092025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_13092025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tom_Cairney_13092025_%282%29.jpg/500px-Tom_Cairney_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 449,
+    "original": false
+   },
+   "original": {
+    "w": 2889,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Tom_Cairney_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:30:51",
+   "object": "Tom Cairney 13092025 (2)",
+   "desc": "Tom Cairney arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney130920252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2889 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "Tom Cairney 13092025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_13092025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tom_Cairney_13092025_%283%29.jpg/500px-Tom_Cairney_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 406,
+    "original": false
+   },
+   "original": {
+    "w": 3191,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Tom_Cairney_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:48:44",
+   "object": "Tom Cairney 13092025 (3)",
+   "desc": "Tom Cairney training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney130920253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3191 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "Tom Cairney 21032026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_21032026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Tom_Cairney_21032026_%282%29.jpg/500px-Tom_Cairney_21032026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Tom_Cairney_21032026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-21 15:46:13",
+   "object": "Tom Cairney 21032026 (2)",
+   "desc": "Tom Cairney leaving the pitch at a half-time match between Fulham and Burnley.",
+   "cats": [
+    "Fulham v Burnley, 21 March 2026",
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney210320262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 26,
+   "file": "Tom Cairney 23-07-11 1.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_23-07-11_1.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Tom_Cairney_23-07-11_1.png/500px-Tom_Cairney_23-07-11_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1125,
+    "original": false
+   },
+   "original": {
+    "w": 568,
+    "h": 1278,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Tom_Cairney_23-07-11_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mattythewhite",
+   "date": "2011-07-23",
+   "object": "Tom Cairney 23-07-11 1",
+   "desc": "Tom Cairney",
+   "cats": [
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney2307111",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "568 x 1278: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 27,
+   "file": "Tom Cairney 1.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney_1.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tom_Cairney_1.png/500px-Tom_Cairney_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 819,
+    "original": false
+   },
+   "original": {
+    "w": 565,
+    "h": 925,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Tom_Cairney_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "https://www.flickr.com/photos/domfell/",
+   "date": "2011-07-23",
+   "object": "Tom Cairney 1",
+   "desc": "Tom Cairney . Image cropped from original at flickr.",
+   "cats": [
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "565 x 925: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 28,
+   "file": "Tom Cairney.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cairney.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Tom_Cairney.jpg/500px-Tom_Cairney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 750,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Tom_Cairney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Clare Nolan from Coppull",
+   "date": "2014-01-04 19:46",
+   "object": "Tom Cairney",
+   "desc": "Tom Cairney playing for Blackburn Rovers",
+   "cats": [
+    "Tom Cairney"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cairney"
+    ]
+   ],
+   "photoKey": "tomcairney",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cairney\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1000 x 750: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 28,
+ "at": "2026-12-04T00:04:53.031Z"
+}

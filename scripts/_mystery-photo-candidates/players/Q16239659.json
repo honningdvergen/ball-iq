@@ -1,0 +1,424 @@
+{
+ "id": "Q16239659",
+ "name": "Oli McBurnie",
+ "era": "playing now",
+ "rank": 7753,
+ "category": "Oliver McBurnie",
+ "categoriesOnRecord": [
+  "Oliver McBurnie"
+ ],
+ "p18": [
+  "McBurnie and PSG superstar (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 13,
+  "description: another player's whole name": 1,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 7,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Oliver McBurnie"
+   ],
+   "files": 30,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "David Affengruber, Konstantinos Tzolakis, Oli McBurnie and Sander Berge 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "David Affengruber, Regan Slater, Oli McBurnie and Semi Ajayi 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Hidemasa Morita and Oli McBurnie 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Hidemasa Morita, Oli McBurnie and Timothy Castagne 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mcburnie and lover.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "McBurnie and PSG superstar (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "McBurnie and PSG superstar.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Oli McBurnie and Lewie Coyle 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Oli McBurnie and Lewie Coyle 17102026 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Oli McBurnie and Robinio Vaz 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Oli McBurnie, Semi Ajayi and Regan Slater 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Oli McBurnie, Shea Charles and Timothy Castagne 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Oli McBurnie, Tim Iroegbunam and Gonzalo García 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Oli McBurnie 2026 (2).jpg",
+   "description: another player's whole name",
+   "semi ajayi"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Oli McBurnie 17102026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oli_McBurnie_17102026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Oli_McBurnie_17102026_%281%29.jpg/500px-Oli_McBurnie_17102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 705,
+    "original": false
+   },
+   "original": {
+    "w": 2403,
+    "h": 3390,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Oli_McBurnie_17102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 14:29:05",
+   "object": "Oli McBurnie 17102026 (1)",
+   "desc": "Oli McBurnie warming up prior to the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Oliver McBurnie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver McBurnie"
+    ]
+   ],
+   "photoKey": "olimcburnie171020261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver McBurnie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2403 x 3390: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Oli McBurnie 17102026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oli_McBurnie_17102026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Oli_McBurnie_17102026_%282%29.jpg/500px-Oli_McBurnie_17102026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 817,
+    "original": false
+   },
+   "original": {
+    "w": 1968,
+    "h": 3215,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Oli_McBurnie_17102026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 14:40:47",
+   "object": "Oli McBurnie 17102026 (2)",
+   "desc": "Oli McBurnie warming up prior to the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Oliver McBurnie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver McBurnie"
+    ]
+   ],
+   "photoKey": "olimcburnie171020262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver McBurnie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1968 x 3215: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Fulham v Hull City 17102026 17102026 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fulham_v_Hull_City_17102026_17102026_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Fulham_v_Hull_City_17102026_17102026_%285%29.jpg/500px-Fulham_v_Hull_City_17102026_17102026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Fulham_v_Hull_City_17102026_17102026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 15:04:54",
+   "object": "Fulham v Hull City 17102026 17102026 (5)",
+   "desc": "Oli McBurnie and Chris Kavanagh looking on during the match between Fulham and Hull City.",
+   "cats": [
+    "Chris Kavanagh (referee)",
+    "Fulham v Hull City, 17 October 2026",
+    "Josh King (footballer, born 2007)",
+    "Konstantinos Tzolakis",
+    "Oliver McBurnie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver McBurnie"
+    ]
+   ],
+   "photoKey": "fulhamvhullcity17102026171020265",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver McBurnie\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Oli McBurnie 17102026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oli_McBurnie_17102026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Oli_McBurnie_17102026_%283%29.jpg/500px-Oli_McBurnie_17102026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 782,
+    "original": false
+   },
+   "original": {
+    "w": 2059,
+    "h": 3222,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Oli_McBurnie_17102026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 14:40:50",
+   "object": "Oli McBurnie 17102026 (3)",
+   "desc": "Oli McBurnie warming up prior to the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Oliver McBurnie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver McBurnie"
+    ]
+   ],
+   "photoKey": "olimcburnie171020263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver McBurnie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2059 x 3222: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Oli McBurnie 17102026 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oli_McBurnie_17102026_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Oli_McBurnie_17102026_%285%29.jpg/500px-Oli_McBurnie_17102026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 677,
+    "original": false
+   },
+   "original": {
+    "w": 2682,
+    "h": 3631,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Oli_McBurnie_17102026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 15:05:53",
+   "object": "Oli McBurnie 17102026 (5)",
+   "desc": "Oli McBurnie during the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Oliver McBurnie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver McBurnie"
+    ]
+   ],
+   "photoKey": "olimcburnie171020265",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver McBurnie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2682 x 3631: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Oli McBurnie 17102026 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oli_McBurnie_17102026_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Oli_McBurnie_17102026_%286%29.jpg/500px-Oli_McBurnie_17102026_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 558,
+    "original": false
+   },
+   "original": {
+    "w": 3432,
+    "h": 3832,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Oli_McBurnie_17102026_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 15:47:43",
+   "object": "Oli McBurnie 17102026 (6)",
+   "desc": "Oli McBurnie during the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Oliver McBurnie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver McBurnie"
+    ]
+   ],
+   "photoKey": "olimcburnie171020266",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver McBurnie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3432 x 3832: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Oli McBurnie 17102026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oli_McBurnie_17102026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Oli_McBurnie_17102026_%284%29.jpg/500px-Oli_McBurnie_17102026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Oli_McBurnie_17102026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 14:55:50",
+   "object": "Oli McBurnie 17102026 (4)",
+   "desc": "Oli McBurnie warming up prior to the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Oliver McBurnie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver McBurnie"
+    ]
+   ],
+   "photoKey": "olimcburnie171020264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver McBurnie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T00:07:14.968Z"
+}

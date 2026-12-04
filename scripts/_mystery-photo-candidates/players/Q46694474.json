@@ -1,0 +1,79 @@
+{
+ "id": "Q46694474",
+ "name": "Albert Sambi Lokonga",
+ "era": "playing now",
+ "rank": 6207,
+ "category": "Albert Sambi Lokonga",
+ "categoriesOnRecord": [
+  "Albert Sambi Lokonga"
+ ],
+ "p18": [
+  "Albert Sambi Lokonga Arsenal v Everton - 52222904853 (cropped).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Albert Sambi Lokonga"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Albert Sambi Lokonga Arsenal v Everton - 52222904853 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Albert_Sambi_Lokonga_Arsenal_v_Everton_-_52222904853_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Albert_Sambi_Lokonga_Arsenal_v_Everton_-_52222904853_%28cropped%29.jpg/500px-Albert_Sambi_Lokonga_Arsenal_v_Everton_-_52222904853_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 864,
+    "h": 1153,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Albert_Sambi_Lokonga_Arsenal_v_Everton_-_52222904853_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Maryland GovPics",
+   "date": "2022-07-16 19:07:05",
+   "object": "Albert Sambi Lokonga Arsenal v Everton - 52222904853 (cropped)",
+   "desc": "Lt. Governor Rutherford Attends the Arsenal v Everton Friendly at M T Bank Stadium by Patrick Siebert at 1101 Russell St, Baltimore, MD 21230",
+   "cats": [
+    "Albert Sambi Lokonga",
+    "Everton v Arsenal, Baltimore, 16 July 2022"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Albert Sambi Lokonga"
+    ]
+   ],
+   "photoKey": "albertsambilokongaarsenalveverton52222904853",
+   "photoNumber": "52222904853",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "864 x 1153: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:00:14.778Z"
+}

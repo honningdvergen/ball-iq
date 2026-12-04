@@ -1,0 +1,78 @@
+{
+ "id": "Q1748315",
+ "name": "Enrique García Martínez",
+ "era": "playing now",
+ "rank": 7776,
+ "category": "Kike García",
+ "categoriesOnRecord": [
+  "Kike García"
+ ],
+ "p18": [
+  "Club Atlético Osasuna (temp 22-23) Kike García, foto 2.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kike García"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Club Atlético Osasuna (temp 22-23) Kike García, foto 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Club_Atl%C3%A9tico_Osasuna_(temp_22-23)_Kike_Garc%C3%ADa,_foto_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Club_Atl%C3%A9tico_Osasuna_%28temp_22-23%29_Kike_Garc%C3%ADa%2C_foto_2.jpg/500px-Club_Atl%C3%A9tico_Osasuna_%28temp_22-23%29_Kike_Garc%C3%ADa%2C_foto_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3607,
+    "h": 5410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Club_Atl%C3%A9tico_Osasuna_%28temp_22-23%29_Kike_Garc%C3%ADa%2C_foto_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "CAOsasuna",
+   "date": "2022-08-04 12:33:05",
+   "object": "Club Atlético Osasuna (temp 22-23) Kike García, foto 2",
+   "desc": "Kike García.",
+   "cats": [
+    "Kike García"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kike García"
+    ]
+   ],
+   "photoKey": "clubatleticoosasunatemp2223kikegarciafoto2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3607 x 5410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:07:18.876Z"
+}

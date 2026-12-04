@@ -1,0 +1,145 @@
+{
+ "id": "Q131466230",
+ "name": "Rio Ngumoha",
+ "era": "playing now",
+ "rank": 7451,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Rio Ngumoha 04012026 (6).jpg",
+  "Rio Ngumoha 04012026 (4).jpg",
+  "Rio Ngumoha 04012026 (5).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rio Ngumoha 04012026 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rio_Ngumoha_04012026_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Rio_Ngumoha_04012026_%286%29.jpg/500px-Rio_Ngumoha_04012026_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 629,
+    "original": false
+   },
+   "original": {
+    "w": 2311,
+    "h": 2909,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Rio_Ngumoha_04012026_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 16:24:35",
+   "object": "Rio Ngumoha 04012026 (6)",
+   "desc": "Rio Ngumoha warming up during the ongoing match between Fulham and Liverpool.",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Rio Ngumoha"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "riongumoha040120266",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2311 x 2909: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Rio Ngumoha 04012026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rio_Ngumoha_04012026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Rio_Ngumoha_04012026_%284%29.jpg/500px-Rio_Ngumoha_04012026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Rio_Ngumoha_04012026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 15:42:23",
+   "object": "Rio Ngumoha 04012026 (4)",
+   "desc": "Rio Ngumoha warming up during the ongoing match between Fulham and Liverpool.",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Rio Ngumoha"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "riongumoha040120264",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Rio Ngumoha 04012026 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rio_Ngumoha_04012026_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Rio_Ngumoha_04012026_%285%29.jpg/500px-Rio_Ngumoha_04012026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Rio_Ngumoha_04012026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 15:43:17",
+   "object": "Rio Ngumoha 04012026 (5)",
+   "desc": "Rio Ngumoha warming up during the ongoing match between Fulham and Liverpool.",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Rio Ngumoha"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "riongumoha040120265",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T00:06:54.869Z"
+}

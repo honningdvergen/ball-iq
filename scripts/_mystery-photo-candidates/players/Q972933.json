@@ -1,0 +1,195 @@
+{
+ "id": "Q972933",
+ "name": "Iván Balliu",
+ "era": "playing now",
+ "rank": 6188,
+ "category": "Ivan Balliu",
+ "categoriesOnRecord": [
+  "Ivan Balliu"
+ ],
+ "p18": [
+  "Ivan Balliu (crop).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ivan Balliu"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "RC Lens - FC Metz (09-02-2019) 13.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - FC Metz (09-02-2019) 15.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - FC Metz (09-02-2019) 27.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - FC Metz (09-02-2019) 77 (Balliu).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - FC Metz (09-02-2019) 77.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ivan Balliu (crop).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Balliu_(crop).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Ivan_Balliu_%28crop%29.jpg/500px-Ivan_Balliu_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 517,
+    "original": false
+   },
+   "original": {
+    "w": 1100,
+    "h": 1137,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Ivan_Balliu_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ivan_Balliu.jpg : Foto realizada por Javier Segura (@castroquini) Castroquini-FCB derivative work: Sven Manguard",
+   "date": "2012-09-16 17:07",
+   "object": "Ivan Balliu (crop)",
+   "desc": "FC Barcelona B player Ivan Balliu in a 2012-13 home kit. Foto realizada por Javier Segura (@castroquini)",
+   "cats": [
+    "Ivan Balliu"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ivan Balliu"
+    ]
+   ],
+   "photoKey": "ivanballiu",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1100 x 1137: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "2012 2013 - Ivan Balliu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_Ivan_Balliu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2012_2013_-_Ivan_Balliu.jpg/500px-2012_2013_-_Ivan_Balliu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 4320,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/2012_2013_-_Ivan_Balliu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Castroquini",
+   "date": "2012-08-17 19:05:20",
+   "object": "2012 2013 - Ivan Balliu",
+   "desc": "Foto realizada por Javier Segura (@castroquini en Twitter)",
+   "cats": [
+    "Ivan Balliu",
+    "Male humans walking",
+    "Men in 1992",
+    "Men wearing shorts",
+    "Number 2 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivan Balliu"
+    ]
+   ],
+   "photoKey": "20122013ivanballiu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivan Balliu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3240 x 4320: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ivan Balliu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Balliu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Ivan_Balliu.jpg/500px-Ivan_Balliu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Ivan_Balliu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Foto realizada por Javier Segura (@castroquini) Castroquini-FCB",
+   "date": "2012-08-17 19:05:20",
+   "object": "Ivan Balliu",
+   "desc": "FC Barcelona B player Ivan Balliu in a 2012-13 home kit.",
+   "cats": [
+    "Ivan Balliu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivan Balliu"
+    ]
+   ],
+   "photoKey": "ivanballiu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivan Balliu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T00:00:10.787Z"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "Q66466886",
+ "name": "Oihan Sancet",
+ "era": "playing now",
+ "rank": 6225,
+ "category": "Oihan Sancet",
+ "categoriesOnRecord": [
+  "Oihan Sancet"
+ ],
+ "p18": [
+  "ATHLETIC - OSASUNA (2).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Oihan Sancet"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "ATHLETIC-OSASUNA SEMIFINAL. MAIDER GOIKOETXEA (180).jpg",
+   "another player's last name",
+   "goikoetxea"
+  ],
+  [
+   "OSASUNA-ATHLETIC SEMIFINALES. MAIDER GOIKOETXEA H (36) (1).jpg",
+   "another player's last name",
+   "goikoetxea"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:00:42.772Z"
+}

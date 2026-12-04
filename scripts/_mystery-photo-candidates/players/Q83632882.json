@@ -1,0 +1,191 @@
+{
+ "id": "Q83632882",
+ "name": "Kiernan Dewsbury-Hall",
+ "era": "playing now",
+ "rank": 6851,
+ "category": "Kiernan Dewsbury-Hall",
+ "categoriesOnRecord": [
+  "Kiernan Dewsbury-Hall"
+ ],
+ "p18": [
+  "Kiernan Dewsbury-Hall FIFA Club World Cup final extraction.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "file name: another player's whole name": 4,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kiernan Dewsbury-Hall"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Chelsea and Wolves teams line up 20 January 2025.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea FC with Donald Trump at the 2025 FIFA Club World Cup final.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "F20250713AH-3842 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Luis Diaz 2022 (2) (cropped).jpg",
+   "another player's whole name",
+   "luis diaz"
+  ],
+  [
+   "Luis Diaz 2022 (2).jpg",
+   "another player's whole name",
+   "luis diaz"
+  ],
+  [
+   "Luis Diaz 2022 (3).jpg",
+   "another player's whole name",
+   "luis diaz"
+  ],
+  [
+   "Luis Diaz 2022.jpg",
+   "another player's whole name",
+   "luis diaz"
+  ],
+  [
+   "P20250713DT-1183 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1199 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1204 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1236 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Dewsburyhall.jpg",
+   "its text names another player",
+   "\"luis diaz\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kiernan Dewsbury-Hall 20042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kiernan_Dewsbury-Hall_20042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Kiernan_Dewsbury-Hall_20042025_%281%29.jpg/500px-Kiernan_Dewsbury-Hall_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 702,
+    "original": false
+   },
+   "original": {
+    "w": 1194,
+    "h": 1677,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Kiernan_Dewsbury-Hall_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:33:48",
+   "object": "Kiernan Dewsbury-Hall 20042025 (1)",
+   "desc": "Kiernan Dewsbury-Hall arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Kiernan Dewsbury-Hall"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kiernan Dewsbury-Hall"
+    ]
+   ],
+   "photoKey": "kiernandewsburyhall200420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kiernan Dewsbury-Hall\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1194 x 1677: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kiernan Dewsbury-Hall 20042025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kiernan_Dewsbury-Hall_20042025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Kiernan_Dewsbury-Hall_20042025_%282%29.jpg/500px-Kiernan_Dewsbury-Hall_20042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 798,
+    "original": false
+   },
+   "original": {
+    "w": 1218,
+    "h": 1944,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Kiernan_Dewsbury-Hall_20042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:33:49",
+   "object": "Kiernan Dewsbury-Hall 20042025 (2)",
+   "desc": "Kiernan Dewsbury-Hall arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Kiernan Dewsbury-Hall"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kiernan Dewsbury-Hall"
+    ]
+   ],
+   "photoKey": "kiernandewsburyhall200420252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kiernan Dewsbury-Hall\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1218 x 1944: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T00:04:46.891Z"
+}

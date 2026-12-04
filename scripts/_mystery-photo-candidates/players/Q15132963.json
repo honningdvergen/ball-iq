@@ -1,0 +1,80 @@
+{
+ "id": "Q15132963",
+ "name": "Rúben Vezo",
+ "era": "playing now",
+ "rank": 7117,
+ "category": "Ruben Vezo",
+ "categoriesOnRecord": [
+  "Ruben Vezo"
+ ],
+ "p18": [
+  "Rubén Vezo.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 5,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ruben Vezo"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rubén Vezo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rub%C3%A9n_Vezo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Rub%C3%A9n_Vezo.jpg/500px-Rub%C3%A9n_Vezo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 824,
+    "original": false
+   },
+   "original": {
+    "w": 1207,
+    "h": 1989,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Rub%C3%A9n_Vezo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "DSanchez17 from St Albans, England",
+   "date": "2014-08-03 15:16",
+   "object": "Rubén Vezo",
+   "desc": "Emirates Cup, 3 d'agost de 2014.",
+   "cats": [
+    "Benfica - Valencia, 3-VIII-2014",
+    "Ruben Vezo"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ruben Vezo"
+    ]
+   ],
+   "photoKey": "rubenvezo",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1207 x 1989: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:05:28.929Z"
+}

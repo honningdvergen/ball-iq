@@ -1,0 +1,501 @@
+{
+ "id": "Q15054978",
+ "name": "Harrison Reed",
+ "era": "playing now",
+ "rank": 7115,
+ "category": "Harrison Reed",
+ "categoriesOnRecord": [
+  "Harrison Reed"
+ ],
+ "p18": [
+  "Harrison Reed 23122023 (1).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "file name: a joining word": 6,
+  "a scene, by its text": 2,
+  "description: another player's last name": 4,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Harrison Reed"
+   ],
+   "files": 27,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "Bernd Leno 22122025 (1).jpg",
+   "another player's whole name",
+   "bernd leno"
+  ],
+  [
+   "Fulham v West Ham 0423.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Harrison Reed and Armando Broja 21032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Harrison Reed and Goncalo Pedro 06042025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Harrison Reed and Goncalo Pedro 06042025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Harrison Reed and Youri Tielemans (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Harrison Reed and Youri Tielemans.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (01).JPG",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Harrison Reed signing autograph 02032024 (1).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Harrison Reed signing autograph 02032024 (2).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Harrison Reed signing autograph 02032024 (3).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Harrison Reed signing autograph 02032024 (4).jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Harrison Reed 04012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harrison_Reed_04012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Harrison_Reed_04012026_%281%29.jpg/500px-Harrison_Reed_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 807,
+    "original": false
+   },
+   "original": {
+    "w": 1461,
+    "h": 2357,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Harrison_Reed_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:33:34",
+   "object": "Harrison Reed 04012026 (1)",
+   "desc": "Harrison Reed arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Harrison Reed"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harrison Reed"
+    ]
+   ],
+   "photoKey": "harrisonreed040120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harrison Reed\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1461 x 2357: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Harrison Reed 04012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harrison_Reed_04012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Harrison_Reed_04012026_%282%29.jpg/500px-Harrison_Reed_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 629,
+    "original": false
+   },
+   "original": {
+    "w": 2526,
+    "h": 3176,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Harrison_Reed_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 14:31:25",
+   "object": "Harrison Reed 04012026 (2)",
+   "desc": "Harrison Reed training prior to the match between Fulham and Liverpool.",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Harrison Reed"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harrison Reed"
+    ]
+   ],
+   "photoKey": "harrisonreed040120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harrison Reed\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2526 x 3176: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Harrison Reed 06042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harrison_Reed_06042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Harrison_Reed_06042025_%281%29.jpg/500px-Harrison_Reed_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 631,
+    "original": false
+   },
+   "original": {
+    "w": 2498,
+    "h": 3150,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Harrison_Reed_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:37:00",
+   "object": "Harrison Reed 06042025 (1)",
+   "desc": "Harrison Reed arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025.",
+   "cats": [
+    "Fulham v Liverpool, 6 April 2025",
+    "Harrison Reed"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harrison Reed"
+    ]
+   ],
+   "photoKey": "harrisonreed060420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harrison Reed\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2498 x 3150: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Harrison Reed 06042025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harrison_Reed_06042025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Harrison_Reed_06042025_%282%29.jpg/500px-Harrison_Reed_06042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Harrison_Reed_06042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:37:02",
+   "object": "Harrison Reed 06042025 (2)",
+   "desc": "Harrison Reed arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025.",
+   "cats": [
+    "Fulham v Liverpool, 6 April 2025",
+    "Harrison Reed"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harrison Reed"
+    ]
+   ],
+   "photoKey": "harrisonreed060420252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harrison Reed\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Harrison Reed 20042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harrison_Reed_20042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Harrison_Reed_20042025_%281%29.jpg/500px-Harrison_Reed_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 506,
+    "original": false
+   },
+   "original": {
+    "w": 1493,
+    "h": 1512,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Harrison_Reed_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:29:15",
+   "object": "Harrison Reed 20042025 (1)",
+   "desc": "Harrison Reed arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Harrison Reed"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harrison Reed"
+    ]
+   ],
+   "photoKey": "harrisonreed200420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harrison Reed\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1493 x 1512: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Harrison Reed 20042025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harrison_Reed_20042025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Harrison_Reed_20042025_%282%29.jpg/500px-Harrison_Reed_20042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 717,
+    "original": false
+   },
+   "original": {
+    "w": 1303,
+    "h": 1869,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Harrison_Reed_20042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 17:03:55",
+   "object": "Harrison Reed 20042025 (2)",
+   "desc": "Harrison Reed pictured after the Fulham and Chelsea match",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Harrison Reed"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harrison Reed"
+    ]
+   ],
+   "photoKey": "harrisonreed200420252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harrison Reed\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1303 x 1869: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Harrison Reed 04012026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harrison_Reed_04012026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Harrison_Reed_04012026_%283%29.jpg/500px-Harrison_Reed_04012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Harrison_Reed_04012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 14:36:34",
+   "object": "Harrison Reed 04012026 (3)",
+   "desc": "Harrison Reed training prior to the match between Fulham and Liverpool.",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Harrison Reed"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harrison Reed"
+    ]
+   ],
+   "photoKey": "harrisonreed040120263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harrison Reed\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Harrison Reed 21032026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harrison_Reed_21032026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Harrison_Reed_21032026_%281%29.jpg/500px-Harrison_Reed_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Harrison_Reed_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-21 13:46:50",
+   "object": "Harrison Reed 21032026 (1)",
+   "desc": "Harrison Reed at Craven Cottage prior to the match between Fulham and Burnley.",
+   "cats": [
+    "Fulham v Burnley, 21 March 2026",
+    "Harrison Reed"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harrison Reed"
+    ]
+   ],
+   "photoKey": "harrisonreed210320261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harrison Reed\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Harrison Reed 21032026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harrison_Reed_21032026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Harrison_Reed_21032026_%282%29.jpg/500px-Harrison_Reed_21032026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Harrison_Reed_21032026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-21 13:47:50",
+   "object": "Harrison Reed 21032026 (2)",
+   "desc": "Harrison Reed arriving at Craven Cottage prior to the match between Fulham and Burnley.",
+   "cats": [
+    "Fulham v Burnley, 21 March 2026",
+    "Harrison Reed"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harrison Reed"
+    ]
+   ],
+   "photoKey": "harrisonreed210320262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harrison Reed\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-04T00:05:25.047Z"
+}

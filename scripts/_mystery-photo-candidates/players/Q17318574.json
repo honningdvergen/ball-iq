@@ -1,0 +1,45 @@
+{
+ "id": "Q17318574",
+ "name": "Marlon",
+ "era": "playing now",
+ "rank": 7140,
+ "category": "Marlon Santos da Silva Barbosa",
+ "categoriesOnRecord": [
+  "Marlon Santos da Silva Barbosa"
+ ],
+ "p18": [],
+ "removed": {
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marlon Santos da Silva Barbosa"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Houston Dynamo vs LAFC (Apr 2025) 02.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Houston Dynamo vs LAFC (Apr 2025) 22.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:05:45.006Z"
+}

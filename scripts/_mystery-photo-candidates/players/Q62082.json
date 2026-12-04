@@ -1,0 +1,34 @@
+{
+ "id": "Q62082",
+ "name": "Änis Ben-Hatira",
+ "era": "playing now",
+ "rank": 7449,
+ "category": "Änis Ben-Hatira",
+ "categoriesOnRecord": [
+  "Änis Ben-Hatira"
+ ],
+ "p18": [
+  "ÄNISBEN HATIRA.JPG"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Änis Ben-Hatira"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:06:52.880Z"
+}

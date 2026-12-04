@@ -1,0 +1,109 @@
+{
+ "id": "Q56678276",
+ "name": "Silas Katompa Mvumpa",
+ "era": "playing now",
+ "rank": 8041,
+ "category": "Silas Katompa Mvumpa",
+ "categoriesOnRecord": [
+  "Silas Katompa Mvumpa"
+ ],
+ "p18": [
+  "Silas Katompa Mvumpa.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Silas Katompa Mvumpa"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "RC Lens - Paris FC (28-09-2018) 1.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Paris FC (28-09-2018) 13.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Paris FC (28-09-2018) 24 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Paris FC (28-09-2018) 24.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "doubts": [
+  [
+   "2018-09-28 Silas Katompa Mvumpa.jpg",
+   "description: another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Silas Katompa Mvumpa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Silas_Katompa_Mvumpa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Silas_Katompa_Mvumpa.jpg/500px-Silas_Katompa_Mvumpa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 694,
+    "original": false
+   },
+   "original": {
+    "w": 576,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Silas_Katompa_Mvumpa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Jeollo von VfB-exklusiv.de",
+   "date": "2019-08-24",
+   "object": "Silas Katompa Mvumpa",
+   "desc": "Silas Katompa Mvumpa beim VfB-Training. Aufgenommen von https://www.vfb-exklusiv.de",
+   "cats": [
+    "Silas Katompa Mvumpa"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Silas Katompa Mvumpa"
+    ]
+   ],
+   "photoKey": "silaskatompamvumpa",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "576 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:08:19.247Z"
+}

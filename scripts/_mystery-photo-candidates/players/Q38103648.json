@@ -1,0 +1,176 @@
+{
+ "id": "Q38103648",
+ "name": "Abel Ruiz",
+ "era": "everyone else",
+ "rank": 6775,
+ "category": "Abel Ruiz",
+ "categoriesOnRecord": [
+  "Abel Ruiz"
+ ],
+ "p18": [
+  "Abel Ruiz 2019 (cropped).jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Abel Ruiz"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Spanish pre-match preparations - Japan vs. Spain, 2024 Summer Olympic men's association football, 2024-08-02.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Abel Ruiz 2019 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abel_Ruiz_2019_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Abel_Ruiz_2019_%28cropped%29.jpg/500px-Abel_Ruiz_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 651,
+    "original": false
+   },
+   "original": {
+    "w": 693,
+    "h": 902,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Abel_Ruiz_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Pedro Semitiel from Cehegín, España",
+   "date": "2019-02-14 12:03",
+   "object": "Abel Ruiz 2019 (cropped)",
+   "desc": "espana-escocia-sub19-9",
+   "cats": [
+    "Abel Ruiz",
+    "Spain U19 v Scotland U19, 14 February 2019"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Abel Ruiz"
+    ]
+   ],
+   "photoKey": "abelruiz2019",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "693 x 902: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Abel Ruiz 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abel_Ruiz_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Abel_Ruiz_2019.jpg/500px-Abel_Ruiz_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 446,
+    "original": false
+   },
+   "original": {
+    "w": 1104,
+    "h": 985,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Abel_Ruiz_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Pedro Semitiel from Cehegín, España",
+   "date": "2019-02-14 12:03",
+   "object": "Abel Ruiz 2019",
+   "desc": "espana-escocia-sub19-9",
+   "cats": [
+    "Abel Ruiz",
+    "Spain U19 v Scotland U19, 14 February 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abel Ruiz"
+    ]
+   ],
+   "photoKey": "abelruiz2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abel Ruiz\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1104 x 985: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Abel Ruiz at Future Cup 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abel_Ruiz_at_Future_Cup_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Abel_Ruiz_at_Future_Cup_2016.jpg/500px-Abel_Ruiz_at_Future_Cup_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1257,
+    "original": false
+   },
+   "original": {
+    "w": 1060,
+    "h": 2664,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Abel_Ruiz_at_Future_Cup_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Xisco",
+   "date": "2016-03-26",
+   "object": "Abel Ruiz at Future Cup 2016",
+   "desc": "Abel Ruiz, playing for FC Barcelona Juvenil B at the Future Cup 2016 at De Toekomst, Amsterdam",
+   "cats": [
+    "Abel Ruiz"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abel Ruiz"
+    ]
+   ],
+   "photoKey": "abelruizatfuturecup2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abel Ruiz\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1060 x 2664: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T00:03:47.053Z"
+}

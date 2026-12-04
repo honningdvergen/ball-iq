@@ -1,0 +1,123 @@
+{
+ "id": "Q16200385",
+ "name": "Marcus Bettinelli",
+ "era": "playing now",
+ "rank": 6609,
+ "category": "Marcus Bettinelli",
+ "categoriesOnRecord": [
+  "Marcus Bettinelli"
+ ],
+ "p18": [
+  "Marcus Bettinelli 12-04-2014 1.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marcus Bettinelli"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marcus Bettinelli 12-04-2014 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Bettinelli_12-04-2014_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Marcus_Bettinelli_12-04-2014_1.jpg/500px-Marcus_Bettinelli_12-04-2014_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 692,
+    "original": false
+   },
+   "original": {
+    "w": 906,
+    "h": 1253,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Marcus_Bettinelli_12-04-2014_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mattythewhite",
+   "date": "2014-04-12",
+   "object": "Marcus Bettinelli 12-04-2014 1",
+   "desc": "Marcus Bettinelli .",
+   "cats": [
+    "Marcus Bettinelli",
+    "Number 26 on association football goalkeeper kits"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marcus Bettinelli"
+    ]
+   ],
+   "photoKey": "marcusbettinelli120420141",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "906 x 1253: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Marcus Bettinelli 20042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Bettinelli_20042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Marcus_Bettinelli_20042025_%281%29.jpg/500px-Marcus_Bettinelli_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 1313,
+    "h": 1836,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Marcus_Bettinelli_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:33:34",
+   "object": "Marcus Bettinelli 20042025 (1)",
+   "desc": "Marcus Bettinelli arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Marcus Bettinelli"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcus Bettinelli"
+    ]
+   ],
+   "photoKey": "marcusbettinelli200420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcus Bettinelli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1313 x 1836: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T00:02:36.913Z"
+}

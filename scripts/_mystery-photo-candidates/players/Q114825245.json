@@ -1,0 +1,64 @@
+{
+ "id": "Q114825245",
+ "name": "Assan Ouédraogo",
+ "era": "playing now",
+ "rank": 7431,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Assan Ouedraogo Ecuador v Germany 25 June 2026-155 (cropped).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Assan Ouedraogo Ecuador v Germany 25 June 2026-155 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Assan_Ouedraogo_Ecuador_v_Germany_25_June_2026-155_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Assan_Ouedraogo_Ecuador_v_Germany_25_June_2026-155_%28cropped%29.jpg/500px-Assan_Ouedraogo_Ecuador_v_Germany_25_June_2026-155_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2570,
+    "h": 3854,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Assan_Ouedraogo_Ecuador_v_Germany_25_June_2026-155_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-25 16:49:57",
+   "object": "Assan Ouedraogo Ecuador v Germany 25 June 2026-155 (cropped)",
+   "desc": "Assan Ouedraogo during Ecuador v Germany on 25 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 56, Ecuador v Germany",
+    "Assan Ouédraogo",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "assanouedraogoecuadorvgermany25june2026155",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2570 x 3854: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:06:44.877Z"
+}

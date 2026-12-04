@@ -1,0 +1,34 @@
+{
+ "id": "Q285986",
+ "name": "Iván Marcano",
+ "era": "playing now",
+ "rank": 6360,
+ "category": "Ivan Marcano",
+ "categoriesOnRecord": [
+  "Ivan Marcano"
+ ],
+ "p18": [
+  "Iván Marcano 2012.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ivan Marcano"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:01:50.863Z"
+}

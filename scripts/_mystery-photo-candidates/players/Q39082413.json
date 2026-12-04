@@ -1,0 +1,274 @@
+{
+ "id": "Q39082413",
+ "name": "Lukas Nmecha",
+ "era": "playing now",
+ "rank": 6266,
+ "category": "Lukas Nmecha",
+ "categoriesOnRecord": [
+  "Lukas Nmecha"
+ ],
+ "p18": [
+  "Youth League FC Salzburg gegen Manchester City FC (8. Februar 2017) 01.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "his whole name is not in its name or description": 10,
+  "under 400 px, or very wide": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lukas Nmecha"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "Daniel James, Lukas Nmecha, Brenden Aaronson and Anton Stach 13092025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gabriel Gudmundsson and Lukas Nmecha 13092025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gabriel Gudmundsson and Lukas Nmecha 13092025 (2).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Youth League FC Salzburg gegen Manchester City FC (8. Februar 2017) 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Youth_League_FC_Salzburg_gegen_Manchester_City_FC_(8._Februar_2017)_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%288._Februar_2017%29_01.jpg/500px-Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%288._Februar_2017%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 662,
+    "original": false
+   },
+   "original": {
+    "w": 1523,
+    "h": 2017,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%288._Februar_2017%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-02-08 21:10:59",
+   "object": "Youth League FC Salzburg gegen Manchester City FC (8. Februar 2017) 01",
+   "desc": "UEFA Youth League Play off match. Lukas Nmecha",
+   "cats": [
+    "FC Salzburg gegen Manchester City FC (UEFA Youth League U19)",
+    "Lukas Nmecha"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Lukas Nmecha"
+    ]
+   ],
+   "photoKey": "youthleaguefcsalzburggegenmanchestercityfc8februar201701",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1523 x 2017: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Lukas Nmecha 13092025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Nmecha_13092025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lukas_Nmecha_13092025_%281%29.jpg/500px-Lukas_Nmecha_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 870,
+    "original": false
+   },
+   "original": {
+    "w": 1489,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Lukas_Nmecha_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:50:18",
+   "object": "Lukas Nmecha 13092025 (1)",
+   "desc": "Lukas Nmecha arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Lukas Nmecha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lukas Nmecha"
+    ]
+   ],
+   "photoKey": "lukasnmecha130920251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lukas Nmecha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1489 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Lukas Nmecha 13092025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Nmecha_13092025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Lukas_Nmecha_13092025_%282%29.jpg/500px-Lukas_Nmecha_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 535,
+    "original": false
+   },
+   "original": {
+    "w": 1688,
+    "h": 1805,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Lukas_Nmecha_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:48:01",
+   "object": "Lukas Nmecha 13092025 (2)",
+   "desc": "Lukas Nmecha training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Lukas Nmecha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lukas Nmecha"
+    ]
+   ],
+   "photoKey": "lukasnmecha130920252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lukas Nmecha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1688 x 1805: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Lukas Nmecha 13092025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Nmecha_13092025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Lukas_Nmecha_13092025_%283%29.jpg/500px-Lukas_Nmecha_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 360,
+    "original": false
+   },
+   "original": {
+    "w": 3597,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Lukas_Nmecha_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 18:01:36",
+   "object": "Lukas Nmecha 13092025 (3)",
+   "desc": "Lukas Nmecha signing autographs after the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Lukas Nmecha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lukas Nmecha"
+    ]
+   ],
+   "photoKey": "lukasnmecha130920253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lukas Nmecha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3597 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Lukas Nmecha 13092025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Nmecha_13092025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Lukas_Nmecha_13092025_%284%29.jpg/500px-Lukas_Nmecha_13092025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 444,
+    "original": false
+   },
+   "original": {
+    "w": 2918,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Lukas_Nmecha_13092025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 18:01:37",
+   "object": "Lukas Nmecha 13092025 (4)",
+   "desc": "Lukas Nmecha signing autographs after the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Lukas Nmecha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lukas Nmecha"
+    ]
+   ],
+   "photoKey": "lukasnmecha130920254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lukas Nmecha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2918 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T00:00:54.907Z"
+}

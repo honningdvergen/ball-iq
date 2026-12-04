@@ -1,0 +1,43 @@
+{
+ "id": "Q6844832",
+ "name": "Miguel Trauco",
+ "era": "playing now",
+ "rank": 6317,
+ "category": "Miguel Trauco",
+ "categoriesOnRecord": [
+  "Miguel Trauco"
+ ],
+ "p18": [
+  "Miguel Trauco.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Miguel Trauco"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "ECUADOR VS PERÚ - RUSIA 2018 (36656786480).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:01:16.811Z"
+}

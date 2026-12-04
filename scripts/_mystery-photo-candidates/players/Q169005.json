@@ -1,0 +1,140 @@
+{
+ "id": "Q169005",
+ "name": "Daniel Schwaab",
+ "era": "playing now",
+ "rank": 6985,
+ "category": "Daniel Schwaab",
+ "categoriesOnRecord": [
+  "Daniel Schwaab"
+ ],
+ "p18": [
+  "Daniel Schwaab.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daniel Schwaab"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Fortuna Köln vs. Bayer Leverkusen Ecke Fortuna.JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "SK Rapid - Bayer Leverkusen, 25 October 2012 - 17.jpg",
+   "description: another player's last name",
+   "thomas"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Daniel schwaab.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_schwaab.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Daniel_schwaab.jpg/500px-Daniel_schwaab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 603,
+    "original": false
+   },
+   "original": {
+    "w": 663,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Daniel_schwaab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "jeollo von http://www.vfb-exklusiv.de",
+   "date": null,
+   "object": "Daniel schwaab",
+   "desc": "Daniel Schwaab beim VfB-Training. Aufgenommen von http://www.vfb-exklusiv.de",
+   "cats": [
+    "Daniel Schwaab"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniel Schwaab"
+    ]
+   ],
+   "photoKey": "danielschwaab",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniel Schwaab\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "663 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Daniel Schwaab 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_Schwaab_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Daniel_Schwaab_2012.jpg/500px-Daniel_Schwaab_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Daniel_Schwaab_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Johann Schwarz",
+   "date": "2012-10-25",
+   "object": "Daniel Schwaab 2012",
+   "desc": "Schwaab playing for Bayer Leverkusen",
+   "cats": [
+    "Christopher Drazan",
+    "Daniel Schwaab",
+    "SK Rapid - Bayer Leverkusen, 25 October 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniel Schwaab"
+    ]
+   ],
+   "photoKey": "danielschwaab2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniel Schwaab\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "800 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T00:05:20.908Z"
+}

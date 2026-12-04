@@ -1,0 +1,53 @@
+{
+ "id": "Q328731",
+ "name": "Maksym Koval",
+ "era": "stopped in 2015 or later",
+ "rank": 6397,
+ "category": "Maksym Koval",
+ "categoriesOnRecord": [
+  "Maksym Koval"
+ ],
+ "p18": [
+  "Матч «Динамо» - «Металлург» З 2-0. 11 сентября 2010 года. Часть I — 112152.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 90,
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Maksym Koval"
+   ],
+   "files": 90,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Maksym Koval",
+    "Maksym Koval in 2016"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 96,
+ "someoneElse": [
+  [
+   "Suarez Ajax captain.jpg",
+   "another player's last name",
+   "suarez"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:02:25.291Z"
+}

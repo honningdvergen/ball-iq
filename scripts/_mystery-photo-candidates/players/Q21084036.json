@@ -1,0 +1,79 @@
+{
+ "id": "Q21084036",
+ "name": "Suat Serdar",
+ "era": "playing now",
+ "rank": 6727,
+ "category": "Suat Serdar",
+ "categoriesOnRecord": [
+  "Suat Serdar"
+ ],
+ "p18": [
+  "Serdar, Suat Mainz 16-17 WP.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Suat Serdar"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Suat Serdar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Suat_Serdar.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Suat_Serdar.jpg/500px-Suat_Serdar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 893,
+    "original": false
+   },
+   "original": {
+    "w": 560,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Suat_Serdar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2018-10-01 19:56:10",
+   "object": "Suat Serdar",
+   "desc": "«Шальке» провел тренировку перед матчем с «Локомотивом»",
+   "cats": [
+    "FC Lokomotiv Moscow vs. FC Schalke 04, 3 October 2018",
+    "Suat Serdar"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Suat Serdar"
+    ]
+   ],
+   "photoKey": "suatserdar",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Suat Serdar\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "560 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:03:20.817Z"
+}

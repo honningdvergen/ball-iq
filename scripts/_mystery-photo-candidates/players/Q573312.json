@@ -1,0 +1,162 @@
+{
+ "id": "Q573312",
+ "name": "Kevin Vogt",
+ "era": "playing now",
+ "rank": 7232,
+ "category": "Kevin Vogt",
+ "categoriesOnRecord": [
+  "Kevin Vogt"
+ ],
+ "p18": [
+  "KevinVogt (cropped).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kevin Vogt"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "KevinVogt (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:KevinVogt_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/KevinVogt_%28cropped%29.jpg/500px-KevinVogt_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 707,
+    "original": false
+   },
+   "original": {
+    "w": 806,
+    "h": 1140,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/KevinVogt_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-05-11 16:09:14",
+   "object": "KevinVogt (cropped)",
+   "desc": "Der Fussballprofi Kevin Vogt im Trikot der TSG 1899 Hoffenheim beim Heimspiel gegen den SV Werder Bremen am 11.05.2019.",
+   "cats": [
+    "Kevin Vogt"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kevin Vogt"
+    ]
+   ],
+   "photoKey": "kevinvogt",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "806 x 1140: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kevin Vogt 20140804.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Vogt_20140804.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kevin_Vogt_20140804.jpg/500px-Kevin_Vogt_20140804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 890,
+    "original": false
+   },
+   "original": {
+    "w": 1337,
+    "h": 2379,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Kevin_Vogt_20140804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "schemen",
+   "date": "2014-08-04 15:54",
+   "object": "Kevin Vogt 20140804",
+   "desc": "Kevin Vogt in training with 1. FC Koln",
+   "cats": [
+    "Kevin Vogt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Vogt"
+    ]
+   ],
+   "photoKey": "kevinvogt20140804",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Vogt\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1337 x 2379: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "KevinVogt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:KevinVogt.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/KevinVogt.jpg/500px-KevinVogt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1001,
+    "original": false
+   },
+   "original": {
+    "w": 1289,
+    "h": 2581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/KevinVogt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-05-11 16:09:14",
+   "object": "KevinVogt",
+   "desc": "Der Fussballprofi Kevin Vogt im Trikot der TSG 1899 Hoffenheim beim Heimspiel gegen den SV Werder Bremen am 11.05.2019.",
+   "cats": [
+    "Kevin Vogt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Vogt"
+    ]
+   ],
+   "photoKey": "kevinvogt",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Vogt\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1289 x 2581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T00:06:04.890Z"
+}

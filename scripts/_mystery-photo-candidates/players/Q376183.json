@@ -1,0 +1,79 @@
+{
+ "id": "Q376183",
+ "name": "Ikechukwu Uche",
+ "era": "stopped in 2015 or later",
+ "rank": 6544,
+ "category": "Ikechukwu Uche",
+ "categoriesOnRecord": [
+  "Ikechukwu Uche"
+ ],
+ "p18": [
+  "Ikechukwu Uche.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ikechukwu Uche"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ikechukwu Uche.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ikechukwu_Uche.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Ikechukwu_Uche.jpg/500px-Ikechukwu_Uche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 743,
+    "original": false
+   },
+   "original": {
+    "w": 598,
+    "h": 889,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Ikechukwu_Uche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Madeones",
+   "date": null,
+   "object": "Ikechukwu Uche",
+   "desc": "Ikechukwu Uche. Futbolista de Nigeria.",
+   "cats": [
+    "Ikechukwu Uche"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ikechukwu Uche"
+    ]
+   ],
+   "photoKey": "ikechukwuuche",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "598 x 889: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:02:32.872Z"
+}
