@@ -293,5 +293,21 @@
   },
   "added": 0,
   "at": "2026-12-04T07:36:53.659Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 14,
+  "removed": {
+   "already in his lists": 7,
+   "art, by its text or categories": 1,
+   "under 400 px, or very wide": 5,
+   "its text names another player": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:18:26.706Z",
+  "sharpFloor": 600
  }
 }

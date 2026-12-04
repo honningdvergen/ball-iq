@@ -1423,5 +1423,282 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:36:45.582Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 494,
+  "removed": {
+   "a scene, by its name": 13,
+   "already in his lists": 151,
+   "under 400 px, or very wide": 78,
+   "also in another person's category": 88,
+   "the same photograph twice": 1,
+   "face: soft or blurred face": 14,
+   "face: profile: not facing the camera": 63,
+   "face: no face": 23,
+   "face: more than one face": 38,
+   "not sharp enough (under 600)": 6,
+   "face: low face confidence": 6,
+   "face: lookingDown": 8,
+   "face: offCentre": 1,
+   "face: a scene, not a portrait (\"Supporters\")": 1
+  },
+  "measured": 163,
+  "kept": 3,
+  "list": [
+   {
+    "order": 3,
+    "file": "(2024-09-10 ) FC RB Salzburg gegen SCR Altach 24.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:(2024-09-10_)_FC_RB_Salzburg_gegen_SCR_Altach_24.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%282024-09-10_%29_FC_RB_Salzburg_gegen_SCR_Altach_24.jpg/500px-%282024-09-10_%29_FC_RB_Salzburg_gegen_SCR_Altach_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 485,
+     "original": false
+    },
+    "original": {
+     "w": 4123,
+     "h": 4000,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/%282024-09-10_%29_FC_RB_Salzburg_gegen_SCR_Altach_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2024-10-19 17:20:38",
+    "object": "(2024-09-10 ) FC RB Salzburg gegen SCR Altach 24",
+    "desc": "Bundesliga",
+    "cats": [
+     "Amar Dedic in 2024",
+     "FC RB Salzburg gegen SCR Altach (2024-09-10 )"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Amar Dedic",
+      "Amar Dedic by year",
+      "Amar Dedic in 2024"
+     ]
+    ],
+    "photoKey": "20240910fcrbsalzburggegenscraltach24",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Amar Dedic in 2024\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2024, after he was 15",
+     "4123 x 4000: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 14,
+      "roll": 2,
+      "eyes": 2,
+      "noseOffset": 0.131,
+      "sharp": 1192,
+      "quality": null,
+      "lum": 109,
+      "faceShare": 0.42,
+      "pitch": 12,
+      "faces": 1,
+      "facePx": 143
+     },
+     "face": {
+      "x": 0.3915223777294159,
+      "y": 0.185769721865654,
+      "w": 0.2858230769634247,
+      "h": 0.294617235660553,
+      "conf": 0.837815523147583
+     },
+     "crop": {
+      "x": 0.1589,
+      "y": 0,
+      "s": 0.6805,
+      "side": 2806,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 71,
+     "rank": 1
+    }
+   },
+   {
+    "order": 35,
+    "file": "FC Red Bull Salzburg gegen Linzer ASK (2022-10-01) 09.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Linzer_ASK_(2022-10-01)_09.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/FC_Red_Bull_Salzburg_gegen_Linzer_ASK_%282022-10-01%29_09.jpg/500px-FC_Red_Bull_Salzburg_gegen_Linzer_ASK_%282022-10-01%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 842,
+     "original": false
+    },
+    "original": {
+     "w": 2344,
+     "h": 3946,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/FC_Red_Bull_Salzburg_gegen_Linzer_ASK_%282022-10-01%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2022-10-01 16:43:35",
+    "object": "FC Red Bull Salzburg gegen Linzer ASK (2022-10-01) 09",
+    "desc": "Bundesliga Österreich 2022/23 10. Runde",
+    "cats": [
+     "Amar Dedic in 2022",
+     "FC Red Bull Salzburg gegen Linzer ASK (2022-10-01)"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Amar Dedic",
+      "Amar Dedic by year",
+      "Amar Dedic in 2022"
+     ]
+    ],
+    "photoKey": "fcredbullsalzburggegenlinzerask2022100109",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Amar Dedic in 2022\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2022, after he was 15",
+     "2344 x 3946: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -11,
+      "roll": -1,
+      "eyes": 2,
+      "noseOffset": 0.07,
+      "sharp": 899,
+      "quality": null,
+      "lum": 134,
+      "faceShare": 0.42,
+      "pitch": 11,
+      "faces": 1,
+      "facePx": 128
+     },
+     "face": {
+      "x": 0.3312719464302063,
+      "y": 0.10119901597499847,
+      "w": 0.2563322186470032,
+      "h": 0.1522185057401657,
+      "conf": 0.8927294611930847
+     },
+     "crop": {
+      "x": 0.1789,
+      "y": 0,
+      "s": 0.6103,
+      "side": 1431,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 71,
+     "rank": 2
+    }
+   },
+   {
+    "order": 150,
+    "file": "FC RB Salzburg gegen SK Austria Klagenfurt (2023-05-28) 69.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_(2023-05-28)_69.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%282023-05-28%29_69.jpg/500px-FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%282023-05-28%29_69.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 386,
+     "original": false
+    },
+    "original": {
+     "w": 4510,
+     "h": 3484,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%282023-05-28%29_69.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2023-05-28 16:32:08",
+    "object": "FC RB Salzburg gegen SK Austria Klagenfurt (2023-05-28) 69",
+    "desc": "Spiel der 31. Runde",
+    "cats": [
+     "Amar Dedic in 2023",
+     "FC RB Salzburg gegen SK Austria Klagenfurt (2023-05-28)",
+     "Junior Adamu in 2023"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Amar Dedic",
+      "Amar Dedic by year",
+      "Amar Dedic in 2023"
+     ]
+    ],
+    "photoKey": "fcrbsalzburggegenskaustriaklagenfurt2023052869",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Amar Dedic in 2023\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2023, after he was 15",
+     "4510 x 3484: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -17,
+      "roll": 8,
+      "eyes": 2,
+      "noseOffset": 0.151,
+      "sharp": 864,
+      "quality": null,
+      "lum": 150,
+      "faceShare": 0.42,
+      "pitch": -2,
+      "faces": 1,
+      "facePx": 108
+     },
+     "face": {
+      "x": 0.4578379690647125,
+      "y": 0.2027992606163025,
+      "w": 0.2157393991947174,
+      "h": 0.2794298827648163,
+      "conf": 0.9000752568244934
+     },
+     "crop": {
+      "x": 0.3411,
+      "y": 0,
+      "s": 0.5137,
+      "side": 2317,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 71,
+     "rank": 3
+    }
+   }
+  ],
+  "at": "2026-12-04T10:17:31.662Z",
+  "sharpFloor": 600
  }
 }
