@@ -84,7 +84,34 @@
     "988 x 1499: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 218,
+     "quality": null,
+     "lum": 101,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 131
+    },
+    "face": {
+     "x": 0.5799763202667236,
+     "y": 0.197755366563797,
+     "w": 0.2619425654411316,
+     "h": 0.17257395386695862,
+     "conf": 0.7579959034919739
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -128,9 +155,60 @@
     "816 x 1250: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 3,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.003,
+     "sharp": 432,
+     "quality": null,
+     "lum": 39,
+     "faceShare": 0.42,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 119
+    },
+    "face": {
+     "x": 0.4214875400066376,
+     "y": 0.12755857408046722,
+     "w": 0.23701396584510803,
+     "h": 0.1546991914510727,
+     "conf": 0.8456066846847534
+    },
+    "crop": {
+     "x": 0.2512,
+     "y": 0.0014,
+     "s": 0.5643,
+     "side": 460,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 18,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-03T18:37:19.583Z"
+ "at": "2026-12-03T18:37:19.583Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:35:28.119Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Go Ahead Eagles - Feyenoord - 53679251479 (Lutsharel Geertruida).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

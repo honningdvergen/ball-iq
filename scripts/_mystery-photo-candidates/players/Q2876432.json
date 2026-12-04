@@ -85,7 +85,45 @@
     "1471 x 2222: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 19,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.151,
+     "sharp": 676,
+     "quality": null,
+     "lum": 98,
+     "faceShare": 0.435,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 217
+    },
+    "face": {
+     "x": 0.28675612807273865,
+     "y": 0.2680187225341797,
+     "w": 0.4347067177295685,
+     "h": 0.28789305686950684,
+     "conf": 0.8423916101455688
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.045,
+     "s": 1,
+     "side": 1471,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -128,9 +166,46 @@
     "1080 x 1381: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 14,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.113,
+     "sharp": 66,
+     "quality": null,
+     "lum": 119,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 214
+    },
+    "face": {
+     "x": 0.32793647050857544,
+     "y": 0.31735658645629883,
+     "w": 0.4284238815307617,
+     "h": 0.3352641463279724,
+     "conf": 0.927832841873169
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-03T18:38:13.752Z"
+ "at": "2026-12-03T18:38:13.752Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:36:32.129Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Algérie - Arménie - 20140531 - Aissa Mandi.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

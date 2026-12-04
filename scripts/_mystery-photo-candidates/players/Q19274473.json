@@ -181,7 +181,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 14,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.106,
+     "sharp": 960,
+     "quality": null,
+     "lum": 154,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 187
+    },
+    "face": {
+     "x": 0.35502761602401733,
+     "y": 0.19037026166915894,
+     "w": 0.3748284578323364,
+     "h": 0.2498684525489807,
+     "conf": 0.9382112622261047
+    },
+    "crop": {
+     "x": 0.0523,
+     "y": 0,
+     "s": 0.8924,
+     "side": 2975,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 73,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -224,9 +262,46 @@
     "1324 x 2549: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 26,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.191,
+     "sharp": 94,
+     "quality": null,
+     "lum": 85,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 78
+    },
+    "face": {
+     "x": 0.5484721660614014,
+     "y": 0.09113834798336029,
+     "w": 0.15626871585845947,
+     "h": 0.08112159371376038,
+     "conf": 0.8993859887123108
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-03T18:27:28.875Z"
+ "at": "2026-12-03T18:27:28.875Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:34:22.264Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Nadiem Amiri Ecuador v Germany 25 June 2026-158.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
