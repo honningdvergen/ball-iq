@@ -62,9 +62,57 @@
     "1334 x 2095: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -7,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.048,
+     "sharp": 218,
+     "quality": null,
+     "lum": 108,
+     "faceShare": 0.421,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 54
+    },
+    "face": {
+     "x": 0.4701172113418579,
+     "y": 0.2590448558330536,
+     "w": 0.10813361406326294,
+     "h": 0.0688910186290741,
+     "conf": 0.8531888127326965
+    },
+    "crop": {
+     "x": 0.4022,
+     "y": 0.2029,
+     "s": 0.2575,
+     "side": 343,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 36,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-04T00:10:32.618Z"
+ "at": "2026-12-04T00:10:32.618Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:02:56.797Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Jason Steele.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
