@@ -98,7 +98,47 @@
     "683 x 1077: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -19,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.171,
+     "sharp": 350,
+     "quality": null,
+     "lum": 82,
+     "faceShare": 0.6,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 300
+    },
+    "face": {
+     "x": 0.13424664735794067,
+     "y": 0.258498877286911,
+     "w": 0.6004013419151306,
+     "h": 0.3809746205806732,
+     "conf": 0.7015904188156128
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0843,
+     "s": 1,
+     "side": 683,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 31,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -141,7 +181,47 @@
     "732 x 896: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -15,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.148,
+     "sharp": 285,
+     "quality": null,
+     "lum": 31,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 175
+    },
+    "face": {
+     "x": 0.2800767421722412,
+     "y": 0.24727220833301544,
+     "w": 0.3494798541069031,
+     "h": 0.28551536798477173,
+     "conf": 0.8619274497032166
+    },
+    "crop": {
+     "x": 0.0855,
+     "y": 0.0144,
+     "s": 0.8321,
+     "side": 609,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 19,
+    "rank": 2
+   }
   },
   {
    "order": 3,
@@ -186,9 +266,46 @@
     "1666 x 2585: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 49,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.472,
+     "sharp": 47,
+     "quality": null,
+     "lum": 108,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.6813951730728149,
+     "y": 0.0651446282863617,
+     "w": 0.12740349769592285,
+     "h": 0.08209843933582306,
+     "conf": 0.8864554166793823
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-03T18:21:32.096Z"
+ "at": "2026-12-03T18:21:32.096Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:25:07.793Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 0,
+  "best": "Dominic Solanke YouTube 2024.png",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

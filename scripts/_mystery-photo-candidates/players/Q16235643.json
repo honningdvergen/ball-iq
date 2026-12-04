@@ -174,7 +174,45 @@
     "4299 x 5732: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -14,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.173,
+     "sharp": 1719,
+     "quality": null,
+     "lum": 136,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 165
+    },
+    "face": {
+     "x": 0.3405296206474304,
+     "y": 0.24854806065559387,
+     "w": 0.33068346977233887,
+     "h": 0.24786999821662903,
+     "conf": 0.874288022518158
+    },
+    "crop": {
+     "x": 0.1532,
+     "y": 0.0462,
+     "s": 0.7873,
+     "side": 3385,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 76,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -217,7 +255,45 @@
     "812 x 1188: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 14,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.119,
+     "sharp": 1331,
+     "quality": null,
+     "lum": 80,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 94
+    },
+    "face": {
+     "x": 0.39117807149887085,
+     "y": 0.10925667732954025,
+     "w": 0.18768829107284546,
+     "h": 0.12820658087730408,
+     "conf": 0.9025631546974182
+    },
+    "crop": {
+     "x": 0.2387,
+     "y": 0.0046,
+     "s": 0.4469,
+     "side": 363,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 59,
+    "rank": 2
+   }
   },
   {
    "order": 3,
@@ -261,7 +337,34 @@
     "6960 x 4640: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -39,
+     "roll": -15,
+     "eyes": 2,
+     "noseOffset": 0.461,
+     "sharp": 814,
+     "quality": null,
+     "lum": 113,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 82
+    },
+    "face": {
+     "x": 0.3589858412742615,
+     "y": 0.14817732572555542,
+     "w": 0.16307538747787476,
+     "h": 0.24485263228416443,
+     "conf": 0.801134467124939
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -305,9 +408,46 @@
     "3000 x 3000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.335,
+     "sharp": 1424,
+     "quality": null,
+     "lum": 104,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 108
+    },
+    "face": {
+     "x": 0.3341793119907379,
+     "y": 0.18587669730186462,
+     "w": 0.2165222465991974,
+     "h": 0.21650826930999756,
+     "conf": 0.9183763265609741
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-03T18:22:48.144Z"
+ "at": "2026-12-03T18:22:48.144Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:26:41.854Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 2,
+  "best": "Tyrone Mings at 2026 SXSW London.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

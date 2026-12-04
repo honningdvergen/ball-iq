@@ -83,7 +83,45 @@
     "900 x 1200: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -23,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.187,
+     "sharp": 747,
+     "quality": null,
+     "lum": 115,
+     "faceShare": 0.538,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 269
+    },
+    "face": {
+     "x": 0.22834651172161102,
+     "y": 0.23845945298671722,
+     "w": 0.5377136468887329,
+     "h": 0.40321552753448486,
+     "conf": 0.8218584656715393
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0147,
+     "s": 1,
+     "side": 900,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 52,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -126,7 +164,19 @@
     "1222 x 1273: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -169,7 +219,34 @@
     "648 x 1563: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 48,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.393,
+     "sharp": 377,
+     "quality": null,
+     "lum": 87,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 109
+    },
+    "face": {
+     "x": 0.5030737519264221,
+     "y": 0.06415896117687225,
+     "w": 0.21830737590789795,
+     "h": 0.090517058968544,
+     "conf": 0.7537167072296143
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -212,9 +289,46 @@
     "646 x 826: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -50,
+     "roll": -18,
+     "eyes": 2,
+     "noseOffset": 0.583,
+     "sharp": 454,
+     "quality": null,
+     "lum": 66,
+     "pitch": -13,
+     "faces": 1,
+     "facePx": 165
+    },
+    "face": {
+     "x": 0.026389464735984802,
+     "y": 0.15753400325775146,
+     "w": 0.33016467094421387,
+     "h": 0.25835171341896057,
+     "conf": 0.7585532069206238
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-03T18:22:10.102Z"
+ "at": "2026-12-03T18:22:10.102Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:25:41.704Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 1,
+  "best": "Kevin-Volland-August2018.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

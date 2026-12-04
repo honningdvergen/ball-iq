@@ -124,7 +124,34 @@
     "2026 x 3209: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.239,
+     "sharp": 83,
+     "quality": null,
+     "lum": 105,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.4890868365764618,
+     "y": 0.07263697683811188,
+     "w": 0.12291005253791809,
+     "h": 0.07759889960289001,
+     "conf": 0.8524454832077026
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -168,7 +195,34 @@
     "2160 x 3240: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -53,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.478,
+     "sharp": 497,
+     "quality": null,
+     "lum": 113,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 91
+    },
+    "face": {
+     "x": 0.3987051844596863,
+     "y": 0.08990725129842758,
+     "w": 0.18109232187271118,
+     "h": 0.12075305730104446,
+     "conf": 0.8122743964195251
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -212,9 +266,57 @@
     "2160 x 3240: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -9,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.081,
+     "sharp": 913,
+     "quality": null,
+     "lum": 132,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 89
+    },
+    "face": {
+     "x": 0.4448281526565552,
+     "y": 0.0924915298819542,
+     "w": 0.17870783805847168,
+     "h": 0.11912763863801956,
+     "conf": 0.9314212799072266
+    },
+    "crop": {
+     "x": 0.3349,
+     "y": 0,
+     "s": 0.4255,
+     "side": 919,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 70,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-03T18:21:23.992Z"
+ "at": "2026-12-03T18:21:23.992Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:25:01.883Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2790.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

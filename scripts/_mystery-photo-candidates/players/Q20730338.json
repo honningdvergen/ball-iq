@@ -87,9 +87,59 @@
     "952 x 1097: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.006,
+     "sharp": 2361,
+     "quality": null,
+     "lum": 63,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 120
+    },
+    "face": {
+     "x": 0.452727347612381,
+     "y": 0.1357097029685974,
+     "w": 0.23994621634483337,
+     "h": 0.20827382802963257,
+     "conf": 0.8972886204719543
+    },
+    "crop": {
+     "x": 0.2868,
+     "y": 0,
+     "s": 0.5713,
+     "side": 544,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 56,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-03T18:20:44.081Z"
+ "at": "2026-12-03T18:20:44.081Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:24:03.681Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Ola Aina 2016.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
