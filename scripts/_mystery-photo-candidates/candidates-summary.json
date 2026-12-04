@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T02:43:29.555Z",
+ "generated": "2026-12-04T02:53:29.711Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -1931,8 +1931,8 @@
   }
  ],
  "requests": {
-  "lines": 15172,
-  "ok": 14905,
+  "lines": 15276,
+  "ok": 15009,
   "s429": 2,
   "s503": 35,
   "noAnswer": 0
@@ -1964,9 +1964,9 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 380,
-  "withCleanFrame": 121,
-  "withPassingFrame": 189,
+  "measuredPlayers": 395,
+  "withCleanFrame": 129,
+  "withPassingFrame": 198,
   "noPassingFrame": [
    {
     "id": "Q133903",
@@ -2072,6 +2072,36 @@
     "id": "Q310625",
     "name": "Marc Bartra",
     "candidates": 4
+   },
+   {
+    "id": "Q673691",
+    "name": "Fabian Schär",
+    "candidates": 3
+   },
+   {
+    "id": "Q20039495",
+    "name": "Daichi Kamada",
+    "candidates": 2
+   },
+   {
+    "id": "Q21621029",
+    "name": "Ben Chilwell",
+    "candidates": 3
+   },
+   {
+    "id": "Q56332606",
+    "name": "Ronald Araújo",
+    "candidates": 1
+   },
+   {
+    "id": "Q6752290",
+    "name": "Manu Trigueros",
+    "candidates": 0
+   },
+   {
+    "id": "Q19882816",
+    "name": "Denzel Dumfries",
+    "candidates": 0
    },
    {
     "id": "Q35831063",
@@ -3583,7 +3613,9 @@
    "category": "Fabian Schär",
    "listed": 19,
    "candidates": 3,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q2301910",
@@ -3593,7 +3625,9 @@
    "category": "Michy Batshuayi",
    "listed": 62,
    "candidates": 14,
-   "measuredOnMac": 14
+   "measuredOnMac": 14,
+   "cloudPass": 3,
+   "cloudClean": 3
   },
   {
    "id": "Q13634114",
@@ -3603,7 +3637,9 @@
    "category": "José María Giménez",
    "listed": 70,
    "candidates": 4,
-   "measuredOnMac": 4
+   "measuredOnMac": 4,
+   "cloudPass": 2,
+   "cloudClean": 1
   },
   {
    "id": "Q20039495",
@@ -3613,7 +3649,9 @@
    "category": "Daichi Kamada",
    "listed": 38,
    "candidates": 2,
-   "measuredOnMac": 2
+   "measuredOnMac": 2,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q21091691",
@@ -3623,7 +3661,9 @@
    "category": "Alex Iwobi",
    "listed": 133,
    "candidates": 16,
-   "measuredOnMac": 16
+   "measuredOnMac": 16,
+   "cloudPass": 2,
+   "cloudClean": 1
   },
   {
    "id": "Q21621029",
@@ -3633,7 +3673,9 @@
    "category": "Ben Chilwell",
    "listed": 37,
    "candidates": 3,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q21621168",
@@ -3643,7 +3685,9 @@
    "category": "Rúben Dias",
    "listed": 321,
    "candidates": 6,
-   "measuredOnMac": 6
+   "measuredOnMac": 6,
+   "cloudPass": 3,
+   "cloudClean": 2
   },
   {
    "id": "Q56332606",
@@ -3653,7 +3697,9 @@
    "category": "Ronald Araújo",
    "listed": 28,
    "candidates": 1,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q118473161",
@@ -3663,7 +3709,9 @@
    "category": "Pau Cubarsí",
    "listed": 49,
    "candidates": 15,
-   "measuredOnMac": 15
+   "measuredOnMac": 15,
+   "cloudPass": 6,
+   "cloudClean": 4
   },
   {
    "id": "Q4125587",
@@ -3673,7 +3721,9 @@
    "category": "Victor Lindelöf",
    "listed": 194,
    "candidates": 6,
-   "measuredOnMac": 6
+   "measuredOnMac": 6,
+   "cloudPass": 2,
+   "cloudClean": 1
   },
   {
    "id": "Q6752290",
@@ -3683,7 +3733,9 @@
    "category": "Manu Trigueros",
    "listed": 16,
    "candidates": 0,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q14640027",
@@ -3693,7 +3745,9 @@
    "category": "Jonathan Tah",
    "listed": 39,
    "candidates": 9,
-   "measuredOnMac": 9
+   "measuredOnMac": 9,
+   "cloudPass": 5,
+   "cloudClean": 3
   },
   {
    "id": "Q16910257",
@@ -3703,7 +3757,9 @@
    "category": "Patrik Schick",
    "listed": 23,
    "candidates": 13,
-   "measuredOnMac": 13
+   "measuredOnMac": 13,
+   "cloudPass": 4,
+   "cloudClean": 4
   },
   {
    "id": "Q16972254",
@@ -3713,7 +3769,9 @@
    "category": "Dani Ceballos",
    "listed": 51,
    "candidates": 4,
-   "measuredOnMac": 4
+   "measuredOnMac": 4,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q19882816",
@@ -3723,7 +3781,9 @@
    "category": "Denzel Dumfries",
    "listed": 14,
    "candidates": 0,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q20723878",
