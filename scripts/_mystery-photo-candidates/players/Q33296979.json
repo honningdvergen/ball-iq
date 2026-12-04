@@ -363,5 +363,18 @@
   "clean": 3,
   "best": "Santiago Giménez - 2023 (AI-generated version).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"santiago gimenez\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "file name: another player's whole name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:56:33.734Z"
  }
 }
