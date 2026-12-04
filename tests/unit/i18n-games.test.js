@@ -359,6 +359,11 @@ const { formatAsOf } = await import('../../src/lib/top10.js');
 // the title's "Top 10" is joined by a no-break space (U+00A0) so it never breaks as "Top / 10" at 320.
 // 71 of 72 entries were byte-identical; ball-iq-audit/2026-12-03/errors-build-r2/golden-games-r2.py
 // rewrote the old entry by that one substitution and asserted it equals the new render byte for byte.
+// INTENDED CHANGE, 2026-12-04 (round 11, extra X2: Footle's archive board names its day; Alex said
+// yes on the round 10 page). Two entries, "footle: archive, fresh" and "footle: archive, won". The
+// rule, exact: '>From the archive<' becomes '>Mon 19 Oct, from the archive<' (the board's day, 19 Oct
+// 2026 under this file's clock, in the app's short day style). The golden re-serialises byte for byte,
+// and each old entry rewritten by the rule equals its new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-games.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 const html2 = (node) => renderToStaticMarkup(React.createElement(React.Fragment, null, node));
@@ -547,7 +552,7 @@ describe('Spanish (biq_lang=es)', () => {
     expect(unq(now['footle: lost'])).toContain('>Compartir mi resultado<');
     // Not "today": the same card shows an old day from the archive.
     expect(unq(now['footle: lost'])).toContain('>Sin intentos<');
-    expect(unq(now['footle: archive, fresh'])).toContain('>Del archivo<');
+    expect(unq(now['footle: archive, fresh'])).toContain('>lun 19 oct, del archivo<');
     expect(unq(now['footle: hard mode, one guess in'])).toContain('>Difícil: solo nombres reales<');
   });
   it('the quiz engine and the Quiz screen', () => {

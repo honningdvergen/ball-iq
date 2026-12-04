@@ -198,7 +198,7 @@ export default registerEnglish({
   'footle.grey': 'not in the name',
   'footle.hardUnknown': 'Hard mode: not a footballer we know',
   'footle.hardLoading': 'Hard mode is still loading its names',
-  'footle.archive': 'From the archive',
+  'footle.archive': '{d}, from the archive',
   'footle.today': 'Today’s puzzle',
   'footle.todayHard': 'Today’s puzzle · Hard',
   'footle.hardSub': 'Hard: real names only',

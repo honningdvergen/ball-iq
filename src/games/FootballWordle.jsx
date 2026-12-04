@@ -27,7 +27,7 @@ import { getFootleXP } from '../lib/footleXp.js';
 import ResultFoot, { ReportLink } from '../components/ResultFoot.jsx';
 import { DailyDone } from '../components/DailyDone.jsx';
 import { StreakChip } from '../components/StreakChip.jsx';
-import { t, useT, fmtLocaleEnglish } from '../i18n/index.js';
+import { t, useT, fmtLocaleEnglish, fmtLocale, getLang } from '../i18n/index.js';
 import '../i18n/en.js'; // the full English table: not on Home's eager path
 import { rich } from '../i18n/rich.jsx';
 import BackArrow from '../components/BackArrow.jsx';
@@ -121,6 +121,10 @@ function FootleReportButton({ answer, status, onReport }) {
 // every win, a sixth-guess scrape included (play-test, 14 Oct 2026).
 // The six words are footle.win1..6 in src/i18n/en.js.
 export function footleWinWord(n) { return t(`footle.win${Math.min(Math.max(n, 1), 6)}`); }
+// An archive board names its day, "Sun 29 Nov, from the archive" ("dom 29 nov,
+// del archivo"): the app's short day, as Top 10's list days are written (round
+// 11, 4 Dec 2026). Footle's `date` is the phone's own day, so no time zone here.
+const archiveDay = (d) => d.toLocaleDateString(getLang() === "en" ? "en-GB" : fmtLocale(), { weekday: "short", day: "numeric", month: "short" }).replace(",", "").replace(/\./g, "");
 
 export const FootballWordle = React.memo(function FootballWordle({ onBack, userId, onHowToPlay, onReport, date: dateProp, services }) {
   const t = useT();
@@ -664,7 +668,7 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
               lines at 360-390px and three at 320 (measured 2026-10-04, header
               44px -> 54/69px). The puzzle number is what a finished player
               shares and compares, and it fits on one line at every width. */}
-          <div className="wd-sub"><ChallengeBanner game="footle" edition={isArchive ? -1 : getFootleNumber(date)} finished={state.status !== "playing"}>{isArchive ? t("footle.archive") : state.status !== "playing" ? t(state.hard ? "footle.todayHard" : "footle.today") : hardNow && state.guesses.length > 0 ? t("footle.hardSub") : t("mode.footle.short")}</ChallengeBanner></div>
+          <div className="wd-sub"><ChallengeBanner game="footle" edition={isArchive ? -1 : getFootleNumber(date)} finished={state.status !== "playing"}>{isArchive ? t("footle.archive", { d: archiveDay(date) }) : state.status !== "playing" ? t(state.hard ? "footle.todayHard" : "footle.today") : hardNow && state.guesses.length > 0 ? t("footle.hardSub") : t("mode.footle.short")}</ChallengeBanner></div>
         </div>
         {/* ONCE THE RESULT IS UP THE STREAK HAS THIS CORNER (round two of the
             finish, 24 Nov 2026): a small filled chip, as on Home, where "?"

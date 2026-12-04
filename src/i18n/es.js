@@ -184,7 +184,7 @@ export default {
   'footle.grey': 'no está en el nombre',
   'footle.hardUnknown': 'Modo difícil: no conocemos a ese futbolista',
   'footle.hardLoading': 'El modo difícil aún está cargando los nombres',
-  'footle.archive': 'Del archivo',
+  'footle.archive': '{d}, del archivo', // the day in front (round 11, 4 Dec 2026). Not yet read by a native reviewer.
   'footle.today': 'El reto de hoy',
   'footle.todayHard': 'El reto de hoy · Difícil',
   'footle.hardSub': 'Difícil: solo nombres reales',
