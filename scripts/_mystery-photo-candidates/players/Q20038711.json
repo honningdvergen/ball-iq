@@ -108,7 +108,45 @@
     "794 x 1106: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -17,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.12,
+     "sharp": 1075,
+     "quality": null,
+     "lum": 155,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 133
+    },
+    "face": {
+     "x": 0.3654238283634186,
+     "y": 0.16475336253643036,
+     "w": 0.2666524350643158,
+     "h": 0.19153837859630585,
+     "conf": 0.8621532320976257
+    },
+    "crop": {
+     "x": 0.2212,
+     "y": 0.0087,
+     "s": 0.6349,
+     "side": 504,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 51,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -155,7 +193,47 @@
     "1373 x 1882: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -20,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.131,
+     "sharp": 986,
+     "quality": null,
+     "lum": 69,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 91
+    },
+    "face": {
+     "x": 0.3544154167175293,
+     "y": 0.1303165704011917,
+     "w": 0.18283051252365112,
+     "h": 0.13345785439014435,
+     "conf": 0.7901135087013245
+    },
+    "crop": {
+     "x": 0.2592,
+     "y": 0.0216,
+     "s": 0.4353,
+     "side": 598,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 34,
+    "rank": 2
+   }
   },
   {
    "order": 3,
@@ -200,9 +278,46 @@
     "5333 x 4000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -21,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.165,
+     "sharp": 48,
+     "quality": null,
+     "lum": 94,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 25
+    },
+    "face": {
+     "x": 0.5655648708343506,
+     "y": 0.3024504780769348,
+     "w": 0.049033284187316895,
+     "h": 0.06538766622543335,
+     "conf": 0.7242502570152283
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-03T17:49:47.088Z"
+ "at": "2026-12-03T17:49:47.088Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T02:56:40.188Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 1,
+  "best": "Kō Itakura - 板倉堰.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

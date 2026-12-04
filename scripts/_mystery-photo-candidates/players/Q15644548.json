@@ -70,7 +70,34 @@
     "1437 x 2156: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.006,
+     "sharp": 1350,
+     "quality": null,
+     "lum": 104,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 433
+    },
+    "face": {
+     "x": 0.06333455443382263,
+     "y": 0.27677223086357117,
+     "w": 0.8666609525680542,
+     "h": 0.5780009031295776,
+     "conf": 0.7426978945732117
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -113,9 +140,46 @@
     "1657 x 2209: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.012,
+     "sharp": 1408,
+     "quality": null,
+     "lum": 99,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 378
+    },
+    "face": {
+     "x": 0.15336914360523224,
+     "y": 0.28202223777770996,
+     "w": 0.7563315629959106,
+     "h": 0.5669819116592407,
+     "conf": 0.6983774900436401
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-03T17:50:37.037Z"
+ "at": "2026-12-03T17:50:37.037Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T02:57:48.190Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

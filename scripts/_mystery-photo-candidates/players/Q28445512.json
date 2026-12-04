@@ -87,7 +87,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 6,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.061,
+     "sharp": 1937,
+     "quality": null,
+     "lum": 156,
+     "faceShare": 0.42,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 152
+    },
+    "face": {
+     "x": 0.33988118171691895,
+     "y": 0.17395731806755066,
+     "w": 0.30387812852859497,
+     "h": 0.20262464880943298,
+     "conf": 0.9200613498687744
+    },
+    "crop": {
+     "x": 0.1139,
+     "y": 0.0088,
+     "s": 0.7235,
+     "side": 2411,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 88,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -132,7 +170,45 @@
     "5476 x 7252: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 11,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.097,
+     "sharp": 1254,
+     "quality": null,
+     "lum": 176,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 79
+    },
+    "face": {
+     "x": 0.47971969842910767,
+     "y": 0.11065393686294556,
+     "w": 0.15805834531784058,
+     "h": 0.11935335397720337,
+     "conf": 0.9368882775306702
+    },
+    "crop": {
+     "x": 0.356,
+     "y": 0.0133,
+     "s": 0.3763,
+     "side": 2061,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 81,
+    "rank": 2
+   }
   },
   {
    "order": 3,
@@ -176,7 +252,19 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -220,9 +308,46 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -38,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.341,
+     "sharp": 342,
+     "quality": null,
+     "lum": 129,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.22651144862174988,
+     "y": 0.18951435387134552,
+     "w": 0.12767502665519714,
+     "h": 0.08507512509822845,
+     "conf": 0.6269727945327759
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-03T17:52:23.386Z"
+ "at": "2026-12-03T17:52:23.386Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T02:59:36.288Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 2,
+  "best": "Eberechi Eze England v Ghana 23 June 2026-039.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

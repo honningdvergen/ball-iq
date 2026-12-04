@@ -80,7 +80,34 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -24,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.235,
+     "sharp": 1243,
+     "quality": null,
+     "lum": 159,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 138
+    },
+    "face": {
+     "x": 0.30399203300476074,
+     "y": 0.128183513879776,
+     "w": 0.27629631757736206,
+     "h": 0.18420255184173584,
+     "conf": 0.8574737906455994
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -123,9 +150,60 @@
     "2824 x 3408: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 12,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.08,
+     "sharp": 678,
+     "quality": null,
+     "lum": 85,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 203
+    },
+    "face": {
+     "x": 0.3814327120780945,
+     "y": 0.15049441158771515,
+     "w": 0.40679311752319336,
+     "h": 0.33730894327163696,
+     "conf": 0.9553125500679016
+    },
+    "crop": {
+     "x": 0.0314,
+     "y": 0,
+     "s": 0.9686,
+     "side": 2735,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-03T17:52:15.284Z"
+ "at": "2026-12-03T17:52:15.284Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T02:59:14.209Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Exequiel Palacios, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
