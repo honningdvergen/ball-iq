@@ -4199,6 +4199,14 @@ body.biq-web .toast { left: 50% !important; transform: translateX(-50%); max-wid
 @media (max-width: 340px) {
   .fd-appbar-tab:not([aria-current="page"]) span { display: none; }
 }
+/* THE GEAR STAYS ON THE ROW WITH THE PHONE'S LARGER TEXT (4 Dec 2026). The widths above cannot
+   see Larger Text: at 393 and 120% the labels grew and the Settings gear went off the right edge,
+   out of reach in a row with a hidden scrollbar. Signed in, with the bell, it was already 6 past
+   the edge at 375 and 100%. From 341 to 400 the tabs take 3 each side and 3 between icon and
+   label, about 28 back across the row; the 320 floor above is unchanged. */
+@media (min-width: 341px) and (max-width: 400px) {
+  .fd-appbar-tab { padding: 0 3px; gap: 3px; }
+}
 /* Less chrome, more game. In a browser a Footle screen carried THREE rows
    before the board — site header, app bar, the game's own back/title/help
    row — about 180px of an 844px phone, with the board shrunk underneath
