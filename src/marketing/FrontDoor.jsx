@@ -30,7 +30,7 @@ import '../design/report.css';
 import '../design/front.css';
 import React, { useState, useEffect, useMemo } from 'react';
 import { SiteHeader } from './SiteHeader.jsx';
-import { DISCOVER, MORE } from './siteNav.js';
+import { DISCOVER, MORE, FOOT_QUIZ_LINKS } from './siteNav.js';
 import { CLUB_INDEX } from './clubIndex.js';
 import { LISTS_INDEX } from './listsIndex.js';
 import { getFootleNumber } from '../lib/footleNumber.js';
@@ -424,7 +424,7 @@ export default function FrontDoor() {
           </div>
           <div className="fd-foot-col">
             <h3>Discover</h3>
-            {DISCOVER.filter(([, h]) => h !== '/lists/').map(([n, h]) => <a key={h} href={h}>{n}</a>)}
+            {DISCOVER.filter(([, h]) => !FOOT_QUIZ_LINKS.has(h)).map(([n, h]) => <a key={h} href={h}>{n}</a>)}
             {LISTS_INDEX.slice(0, 4).map((l) => <a key={l.s} href={`/lists/${l.s}/`}>{l.h.replace(/^Every /, '')}</a>)}
             <a href="/lists/">All lists</a>
           </div>

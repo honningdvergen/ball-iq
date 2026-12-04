@@ -22,6 +22,10 @@ export const DISCOVER = [
   ['Every list', '/lists/'],
 ];
 
+// Discover links the footer leaves out: the Quizzes column already carries
+// the first two, and "All lists" closes Discover (4 Dec 2026).
+export const FOOT_QUIZ_LINKS = new Set(['/quiz/', '/quiz/clubs/', '/lists/']);
+
 export const MORE = [
   ['Football facts', '/fun-facts/'],
   ['Football quotes', '/football-quotes/'],
