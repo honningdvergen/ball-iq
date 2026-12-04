@@ -63,6 +63,22 @@ const isCalm = () => {
   try { return window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch { return false; }
 };
 
+// Where every tile, the lines under the board and each tile's number and
+// words sit. Tiles and lines are measured from the board's top, so a scroll in
+// between cannot read as movement; a tile's number and words from the tile's
+// own top.
+function boardPlaces(board) {
+  if (!board || !board.parentElement) return null;
+  const places = [];
+  const add = (el, ref) => places.push({ el, ref, y: el.getBoundingClientRect().top - ref.getBoundingClientRect().top });
+  for (const cell of board.children) {
+    add(cell, board);
+    for (const part of cell.children) add(part, cell);
+  }
+  for (let el = board.nextElementSibling; el; el = el.nextElementSibling) add(el, board);
+  return places;
+}
+
 // The lists: the build's own copy, or a newer one fetched from the site and
 // kept (lib/top10Remote.js), whichever is good. An installed app that holds no
 // list for the day asked for goes and fetches before saying there is none: the
@@ -293,6 +309,8 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
   const boardRef = useRef(null);
   const [fit, setFit] = useState({ row: T10_ROW_MAX, tight: false, size: "l" });
   const beat = useRef(0);
+  // The tiles' places just before a hit fills its rank (see the slide below).
+  const slideFrom = useRef(null);
   // A pick still in the air when the screen closes is dropped: the player never
   // saw its answer, so it must not be recorded.
   useEffect(() => () => clearTimeout(beat.current), []);
@@ -403,6 +421,28 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
   const entryRef = useRef(null);
   const dropMax = useDropdownMaxHeight(entryRef, { kbInset });
   useEffect(() => (g.done ? undefined : keepInputVisible()), [g.score, g.wrong.length, g.close.length, g.done, keepInputVisible]);
+  // A found name can need two lines where the open tile had one, and then its
+  // row grows. With a keyboard up the rows are fixed (.is-fit) and nothing
+  // moves; with none (Android's back gesture leaves the box focused and the
+  // list open) the tiles under the row and the lines under the board fell 5px
+  // at 390pt and 11px at 320pt in one frame, and the tile beside the new one
+  // re-centred its number and words (measured 4 Dec 2026, WebKit and
+  // Chromium). They slide there instead. The new tile is left alone: it has
+  // its own flip. The neighbour's lower edge still grows in one frame: a
+  // clip-path that opened it cost WebKit a 50 to 60ms frame at the flip.
+  useLayoutEffect(() => {
+    const from = slideFrom.current;
+    slideFrom.current = null;
+    if (!from || !boardRef.current || isCalm()) return;
+    // Even, not front-loaded: 11px over 280ms is under 2px a frame.
+    const ease = { duration: 280, easing: "cubic-bezier(0.4, 0, 0.2, 1)" };
+    for (const { el, ref, y } of from) {
+      if (!el.isConnected || !ref.isConnected || typeof el.animate !== "function") continue;
+      if (el.classList.contains("is-new") || ref.classList.contains("is-new")) continue;
+      const d = y - (el.getBoundingClientRect().top - ref.getBoundingClientRect().top);
+      if (Math.abs(d) >= 0.5) el.animate([{ transform: `translateY(${d}px)` }, { transform: "none" }], ease);
+    }
+  }, [day.picks.length]);
 
   const pick = useCallback((s) => {
     if (g.done || !s || judging) return;
@@ -422,6 +462,7 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
       // Blur BEFORE the state update that unmounts a focused input, or iOS
       // leaves the keyboard up and the page scroll-locked (see TransferTrail.jsx).
       if (willEnd) { try { document.activeElement?.blur?.(); } catch {} }
+      if (hit) slideFrom.current = boardPlaces(boardRef.current);
       setJudging(null);
       setDay((d) => ({ ...d, picks: [...d.picks, { k: s.key, n: s.name }] }));
       if (hit) {
