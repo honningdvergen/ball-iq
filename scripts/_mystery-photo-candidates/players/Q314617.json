@@ -497,18 +497,138 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 8,
+   "file": "SD Sarriana - CD Lugo, Copa Federación 2024 - 69.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SD_Sarriana_-_CD_Lugo,_Copa_Federaci%C3%B3n_2024_-_69.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/SD_Sarriana_-_CD_Lugo%2C_Copa_Federaci%C3%B3n_2024_-_69.jpg/500px-SD_Sarriana_-_CD_Lugo%2C_Copa_Federaci%C3%B3n_2024_-_69.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 517,
+    "original": false
+   },
+   "original": {
+    "w": 2973,
+    "h": 3072,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/SD_Sarriana_-_CD_Lugo%2C_Copa_Federaci%C3%B3n_2024_-_69.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2024-08-13 19:54:46",
+   "object": "SD Sarriana - CD Lugo, Copa Federación 2024 - 69",
+   "desc": "SD Sarriana - CD Lugo, Copa Federación 2024",
+   "cats": [
+    "Diego López",
+    "SD Sarriana - CD Lugo, 2024-08-13"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "sdsarrianacdlugocopafederacion202469",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2973 x 3072: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Real Madrid v Sevilla 10 February 2013 2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Madrid_v_Sevilla_10_February_2013_2.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Real_Madrid_v_Sevilla_10_February_2013_2.JPG/500px-Real_Madrid_v_Sevilla_10_February_2013_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Real_Madrid_v_Sevilla_10_February_2013_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "LauraHale",
+   "date": "2013-02-10 07:59:44",
+   "object": "Real Madrid v Sevilla 10 February 2013 2",
+   "desc": "Real Madrid v Sevilla 10 February 2013 in a La Liga game at Real Madrid's home grounds.",
+   "cats": [
+    "Diego López",
+    "Real Madrid v Sevilla FC, 10 February 2013"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realmadridvsevilla10february20132",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Real Madrid v Sevilla 10 February 2013 6.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Madrid_v_Sevilla_10_February_2013_6.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Real_Madrid_v_Sevilla_10_February_2013_6.JPG/500px-Real_Madrid_v_Sevilla_10_February_2013_6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Real_Madrid_v_Sevilla_10_February_2013_6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "LauraHale",
+   "date": "2013-02-10 07:59:44",
+   "object": "Real Madrid v Sevilla 10 February 2013 6",
+   "desc": "Real Madrid v Sevilla 10 February 2013 in a La Liga game at Real Madrid's home grounds.",
+   "cats": [
+    "Diego López",
+    "Real Madrid v Sevilla FC, 10 February 2013"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realmadridvsevilla10february20136",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 7,
  "at": "2026-12-04T16:40:56.852Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:32:54.937Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 7,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q314617 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 3,
+  "at": "2026-12-04T22:37:02.013Z"
  }
 }

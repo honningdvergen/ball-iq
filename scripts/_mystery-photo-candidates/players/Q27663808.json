@@ -1102,18 +1102,66 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 16,
+   "file": "Arsenal players training before 2019 UEFA Europa League final 13.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arsenal_players_training_before_2019_UEFA_Europa_League_final_13.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Arsenal_players_training_before_2019_UEFA_Europa_League_final_13.jpg/500px-Arsenal_players_training_before_2019_UEFA_Europa_League_final_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1050,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Arsenal_players_training_before_2019_UEFA_Europa_League_final_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Amir Hosseini",
+   "date": "2019-05-28",
+   "object": "Arsenal players training before 2019 UEFA Europa League final 13",
+   "desc": "تمرین تیم فوتبال آرسنال پیش از فینال لیگ قهرمانان اروپا ۲۰۱۹",
+   "cats": [
+    "2019-05-28 Arsenal F.C. training",
+    "Mattéo Guendouzi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "arsenalplayerstrainingbefore2019uefaeuropaleaguefinal13",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1050 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 15,
  "at": "2026-12-04T16:44:54.945Z",
- "faces": {
+ "doubts": [
+  [
+   "Arsenal players training before 2019 UEFA Europa League final 08.jpg",
+   "depicts: also in a category of another player (\"Petr Čech in 2019\")",
+   ""
+  ]
+ ],
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:42:16.057Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 15,
-  "pass": 4,
-  "clean": 4,
-  "best": "Mattéo Guendouzi 6 Fenerbahçe 20260805 (8) (cropped).JPG",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q27663808 filetype:bitmap filew:>499",
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "also in another person's category": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:41:36.013Z"
  }
 }

@@ -1407,18 +1407,59 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 19,
+   "file": "Deulofeu Spain U-19 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Deulofeu_Spain_U-19_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Deulofeu_Spain_U-19_%281%29.jpg/500px-Deulofeu_Spain_U-19_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 1852,
+    "h": 2780,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Deulofeu_Spain_U-19_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:03",
+   "object": "Deulofeu Spain U-19 (1)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Gerard Deulofeu",
+    "Number 17 on association football kits",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "deulofeuspainu191",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1852 x 2780: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 18,
  "at": "2026-12-04T16:42:20.860Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:35:38.573Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 18,
-  "pass": 5,
-  "clean": 1,
-  "best": "Gerard Deulofeu (1).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q356126 filetype:bitmap filew:>499",
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 13
+  },
+  "added": 1,
+  "at": "2026-12-04T22:38:35.994Z"
  }
 }

@@ -259,5 +259,28 @@
   "clean": 0,
   "best": "Oddo Perugia.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "2013 friendly match, Persepolis Legends v AC Milan Glorie (50).jpg",
+   "depicts: also in a category of another player (\"Zvonimir Boban\")",
+   ""
+  ],
+  [
+   "2013 friendly match, Persepolis Legends v AC Milan Glorie (45).jpg",
+   "depicts: also in a category of another player (\"Franco Baresi\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q125438 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:37:28.005Z"
  }
 }

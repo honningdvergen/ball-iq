@@ -394,18 +394,58 @@
     "score": 64,
     "rank": 2
    }
+  },
+  {
+   "order": 6,
+   "file": "Morientes (Marseille).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morientes_(Marseille).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Morientes_%28Marseille%29.jpg/500px-Morientes_%28Marseille%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 602,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Morientes_%28Marseille%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alejandro Ramos",
+   "date": "2009-09-30 21:22:43",
+   "object": "Morientes (Marseille)",
+   "desc": "Champions League Real Madrid 3 - O.Marsella 0 30/09/09",
+   "cats": [
+    "Fernando Morientes",
+    "Real Madrid v Olympique de Marseille, 30 September 2009"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "morientesmarseille",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "900 x 602: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 5,
  "at": "2026-12-04T16:37:50.839Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:26:21.643Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 4,
-  "pass": 2,
-  "clean": 2,
-  "best": "Fernando Morientes - 53822470816.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q45567 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 1,
+  "at": "2026-12-04T22:33:49.986Z"
  }
 }

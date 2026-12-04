@@ -343,6 +343,11 @@
    "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC IMG 6150.jpg",
    "its text names another player",
    "\"jack grealish\""
+  ],
+  [
+   "Forsberg 2018.jpg",
+   "depicts: also in a category of another player (\"Michael Lang (Swiss footballer)\")",
+   ""
   ]
  ],
  "candidates": [
@@ -2191,18 +2196,1026 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 27,
+   "file": "Red Bulls Revolution-088.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Bulls_Revolution-088.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Red_Bulls_Revolution-088.jpg/500px-Red_Bulls_Revolution-088.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3750,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Red_Bulls_Revolution-088.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-02-28 16:35:33",
+   "object": "Red Bulls Revolution-088",
+   "desc": "Red Bulls during the New York Red Bulls vs New England Revolution on Feb 28, 2026 at Sports Illustrated Stadium",
+   "cats": [
+    "Cade Cowell",
+    "Emil Forsberg",
+    "Julian Hall",
+    "Matthew Dos Santos",
+    "Mike Sorber",
+    "New York Red Bulls v New England Revolution, 28 February 2026",
+    "Tanner Rosborough",
+    "WikiPortraits at 2026 Major League Soccer season (New York Red Bulls v New England Revolution, 28 February 2026)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "redbullsrevolution088",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3750: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 28,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 19-23-28 (7341).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_19-23-28_(7341).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_19-23-28_%287341%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_19-23-28_%287341%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2175,
+    "h": 3262,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_19-23-28_%287341%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 19:23:28",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 19-23-28 (7341)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Emil Forsberg",
+    "Erik Berg (footballer, born 1988)",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06",
+    "Matias Concha"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061923287341",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2175 x 3262: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 29,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 56.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_56.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Sweden-Slovenia_Nations_League_2022-09-27_56.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_56.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 545,
+    "original": false
+   },
+   "original": {
+    "w": 6350,
+    "h": 6926,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Sweden-Slovenia_Nations_League_2022-09-27_56.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 21:01:10",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 56",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "Emil Forsberg",
+    "Sweden-Slovenia Nations League 2022-09-27"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "swedenslovenianationsleague2022092756",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "6350 x 6926: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 30,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 57.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_57.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Sweden-Slovenia_Nations_League_2022-09-27_57.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 578,
+    "original": false
+   },
+   "original": {
+    "w": 6192,
+    "h": 7156,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Sweden-Slovenia_Nations_League_2022-09-27_57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 21:01:10",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 57",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "Emil Forsberg",
+    "Sweden-Slovenia Nations League 2022-09-27"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "swedenslovenianationsleague2022092757",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "6192 x 7156: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 31,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 17-35-13 (6719).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-35-13_(6719).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-35-13_%286719%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-35-13_%286719%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3747,
+    "h": 2498,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-35-13_%286719%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 17:35:13",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 17-35-13 (6719)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Emil Forsberg",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06",
+    "Tim Björkström"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061735136719",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3747 x 2498: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 32,
+   "file": "Testspiel Rasenballsport Leipzig gegen FC Liefering (9.August 2016) 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Testspiel_Rasenballsport_Leipzig_gegen_FC_Liefering_(9.August_2016)_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Testspiel_Rasenballsport_Leipzig_gegen_FC_Liefering_%289.August_2016%29_01.jpg/500px-Testspiel_Rasenballsport_Leipzig_gegen_FC_Liefering_%289.August_2016%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 382,
+    "original": false
+   },
+   "original": {
+    "w": 3480,
+    "h": 2656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Testspiel_Rasenballsport_Leipzig_gegen_FC_Liefering_%289.August_2016%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2016-08-09 11:10:19",
+   "object": "Testspiel Rasenballsport Leipzig gegen FC Liefering (9.August 2016) 01",
+   "desc": "friendly match",
+   "cats": [
+    "Emil Forsberg",
+    "RB Leipzig gegen FC Liefering (Testspiel 9. August 2016)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "testspielrasenballsportleipziggegenfcliefering9august201601",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3480 x 2656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 33,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 17-39-51 (7271).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-39-51_(7271).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-39-51_%287271%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-39-51_%287271%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5689,
+    "h": 3793,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-39-51_%287271%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 17:39:51",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 17-39-51 (7271)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Emil Forsberg",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06",
+    "Nicklas Bärkroth",
+    "Tim Björkström"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061739517271",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "5689 x 3793: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 34,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Sweden-Slovenia_Nations_League_2022-09-27_1.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 437,
+    "original": false
+   },
+   "original": {
+    "w": 3571,
+    "h": 3119,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Sweden-Slovenia_Nations_League_2022-09-27_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 21:24:29",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 1",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "Emil Forsberg",
+    "Sweden-Slovenia Nations League 2022-09-27"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "swedenslovenianationsleague202209271",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3571 x 3119: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 35,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 17-45-01 (7312).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-45-01_(7312).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-45-01_%287312%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-45-01_%287312%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4149,
+    "h": 2766,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-45-01_%287312%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 17:45:01",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 17-45-01 (7312)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Emil Forsberg",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06",
+    "Matias Concha",
+    "Nicklas Bärkroth",
+    "Victor Söderström (footballer)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061745017312",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4149 x 2766: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 36,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 46.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_46.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Sweden-Slovenia_Nations_League_2022-09-27_46.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4692,
+    "h": 3128,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Sweden-Slovenia_Nations_League_2022-09-27_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 21:14:35",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 46",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "Emil Forsberg",
+    "Sweden-Slovenia Nations League 2022-09-27"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "swedenslovenianationsleague2022092746",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4692 x 3128: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 37,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 17-45-18 (7323).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-45-18_(7323).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-45-18_%287323%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-45-18_%287323%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4099,
+    "h": 2733,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-45-18_%287323%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 17:45:18",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 17-45-18 (7323)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Emil Forsberg",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06",
+    "Nicklas Bärkroth"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061745187323",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4099 x 2733: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 38,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 17-45-24 (7326).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-45-24_(7326).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-45-24_%287326%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-45-24_%287326%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3969,
+    "h": 2646,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-45-24_%287326%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 17:45:24",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 17-45-24 (7326)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Emil Forsberg",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06",
+    "Ricardo Ferreira da Silva"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061745247326",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3969 x 2646: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 39,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 17-49-58 (7382).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-49-58_(7382).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-49-58_%287382%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-49-58_%287382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4475,
+    "h": 2983,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-49-58_%287382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 17:49:58",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 17-49-58 (7382)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Dardan Rexhepi",
+    "Davor Blažević",
+    "Emil Forsberg",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06",
+    "Pontus Segerström",
+    "Tim Björkström"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061749587382",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4475 x 2983: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 40,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 17-53-05 (7448).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-53-05_(7448).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-53-05_%287448%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-53-05_%287448%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4897,
+    "h": 3265,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_17-53-05_%287448%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 17:53:05",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 17-53-05 (7448)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Emil Forsberg",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06",
+    "Tim Björkström"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061753057448",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4897 x 3265: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 41,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 18-13-49 (6851).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-13-49_(6851).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-13-49_%286851%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-13-49_%286851%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4841,
+    "h": 3227,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-13-49_%286851%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 18:13:49",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 18-13-49 (6851)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Emil Forsberg",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06",
+    "Magnus Eriksson",
+    "Nicklas Bärkroth"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061813496851",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4841 x 3227: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 42,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 18-40-18 (7805).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-18_(7805).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-18_%287805%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-18_%287805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4551,
+    "h": 3034,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-18_%287805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 18:40:18",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 18-40-18 (7805)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Emil Forsberg",
+    "Gustav Sandberg Magnusson",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06",
+    "Kristinn Jónsson",
+    "Markus Halsti"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061840187805",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4551 x 3034: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 43,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 18-40-19 (7807).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-19_(7807).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-19_%287807%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-19_%287807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4497,
+    "h": 2998,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-19_%287807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 18:40:19",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 18-40-19 (7807)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Emil Forsberg",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06",
+    "Kristinn Jónsson",
+    "Markus Halsti"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061840197807",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4497 x 2998: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 44,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 18-40-36 (7824).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-36_(7824).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-36_%287824%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-36_%287824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4177,
+    "h": 2785,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-36_%287824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 18:40:36",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 18-40-36 (7824)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Emil Forsberg",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061840367824",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4177 x 2785: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 45,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 18-40-37 (7829).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-37_(7829).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-37_%287829%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-37_%287829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5731,
+    "h": 3821,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-37_%287829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 18:40:37",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 18-40-37 (7829)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Emil Forsberg",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06",
+    "Kristinn Jónsson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061840377829",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "5731 x 3821: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 46,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 18-40-38 (7830).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-38_(7830).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-38_%287830%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-38_%287830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4554,
+    "h": 3036,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-38_%287830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 18:40:38",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 18-40-38 (7830)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Emil Forsberg",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06",
+    "Jacob Une Larsson",
+    "Kristinn Jónsson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061840387830",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4554 x 3036: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 47,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 18-40-38 (7831).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-38_(7831).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-38_%287831%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-38_%287831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4783,
+    "h": 3189,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-40-38_%287831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 18:40:38",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 18-40-38 (7831)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Emil Forsberg",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06",
+    "Jacob Une Larsson",
+    "Kristinn Jónsson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061840387831",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4783 x 3189: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 48,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 18-49-43 (7028).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-49-43_(7028).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-49-43_%287028%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-49-43_%287028%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3957,
+    "h": 2638,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_18-49-43_%287028%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 18:49:43",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 18-49-43 (7028)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Association football referees from Sweden",
+    "Emil Forsberg",
+    "Gustav Sandberg Magnusson",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06",
+    "Jacob Une Larsson",
+    "Paweł Cibicki",
+    "Victor Söderström (footballer)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061849437028",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3957 x 2638: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 49,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 19-07-43 (7259).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_19-07-43_(7259).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_19-07-43_%287259%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_19-07-43_%287259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4042,
+    "h": 2694,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_19-07-43_%287259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 19:07:43",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 19-07-43 (7259)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Emil Forsberg",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06",
+    "Serge-Junior Martinsson Ngouali",
+    "Seth Hellberg",
+    "Simon Kroon"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061907437259",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4042 x 2694: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 50,
+   "file": "IF Brommapojkarna-Malmö FF - 2014-07-06 19-23-14 (7338).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_19-23-14_(7338).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_19-23-14_%287338%29.jpg/500px-IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_19-23-14_%287338%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4340,
+    "h": 2893,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/IF_Brommapojkarna-Malm%C3%B6_FF_-_2014-07-06_19-23-14_%287338%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Holger Motzkau",
+   "date": "2014-07-06 19:23:14",
+   "object": "IF Brommapojkarna-Malmö FF - 2014-07-06 19-23-14 (7338)",
+   "desc": "Allsvenskan IF Brommapojkarna-Malmö FF at Grimsta IP",
+   "cats": [
+    "Emil Forsberg",
+    "Erik Berg (footballer, born 1988)",
+    "IF Brommapojkarna-Malmö FF - 2014-07-06",
+    "Magnus Eriksson",
+    "Matias Concha"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ifbrommapojkarnamalmoff201407061923147338",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4340 x 2893: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 26,
  "at": "2026-12-04T16:37:19.217Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:25:17.713Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 26,
-  "pass": 8,
-  "clean": 5,
-  "best": "Emil Forsberg Red Bull Atlanta 5.31.25-35.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q5371234 filetype:bitmap filew:>499",
+  "found": 128,
+  "removed": {
+   "it depicts another player too": 27,
+   "already in his list, or already set aside there": 74,
+   "a scene, by its name": 1,
+   "also in another person's category": 1,
+   "the same photograph twice": 1
+  },
+  "added": 24,
+  "at": "2026-12-04T22:32:56.056Z"
  }
 }

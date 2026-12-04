@@ -342,6 +342,41 @@
    "Voorronde van Wereldkampioenschap voetbal te Rotterdam, Nederland tegen Luxembur, Bestanddeelnr 922-2389.jpg",
    "its text names another player",
    "\"wim suurbier\""
+  ],
+  [
+   "Ajax selectie seizoen 1981 1982 nr. 10a W.M.A. Jansen , speler, kop, nr. 11a, Bestanddeelnr 253-8567.jpg",
+   "depicts: description: another player's last name",
+   "kieft"
+  ],
+  [
+   "Wereldkampioenschap voetbal 1974 Nederland tegen Uruguay 2-0 nr. 5 Rep (niet z, Bestanddeelnr 927-2579.jpg",
+   "depicts: also in a category of another player (\"Ladislao Mazurkiewicz\")",
+   ""
+  ],
+  [
+   "Selectie Nederlands elftal voor WK voetbal 1974 bijeen in Zeist vlnr Vos, M, Bestanddeelnr 927-2270.jpg",
+   "depicts: also in a category of another player (\"Rinus Michels in 1974\")",
+   ""
+  ],
+  [
+   "Nederland tegen Belgie 1-2. Nederlands elftal, Bestanddeelnr 921-2361.jpg",
+   "depicts: description: another player's last name",
+   "muller"
+  ],
+  [
+   "Wereldkampioenschap voetbal 1974 Nederland tegen Uruguay 2-0 spelmomenten, Bestanddeelnr 927-2603.jpg",
+   "depicts: also in a category of another player (\"Pedro Rocha\")",
+   ""
+  ],
+  [
+   "Feyenoord tegen Tottenham Hotspur 2-0, finale UEFA Cup trainer Coerver met Ralmj, Bestanddeelnr 927-2227.jpg",
+   "depicts: description: another player's last name",
+   "wiel"
+  ],
+  [
+   "Ajax selectie seizoen 1981 1982 nr. 10a W.M.A. Jansen , speler, kop, nr. 11a, Bestanddeelnr 253-8567 (headshot).jpg",
+   "depicts: description: another player's last name",
+   "kieft"
   ]
  ],
  "candidates": [
@@ -1145,18 +1180,65 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 13,
+   "file": "DWS tegen Feyenoord 1-2. Waayenberg, Burgers, Israel in gevecht om de bal, Bestanddeelnr 921-2685.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DWS_tegen_Feyenoord_1-2._Waayenberg,_Burgers,_Israel_in_gevecht_om_de_bal,_Bestanddeelnr_921-2685.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/DWS_tegen_Feyenoord_1-2._Waayenberg%2C_Burgers%2C_Israel_in_gevecht_om_de_bal%2C_Bestanddeelnr_921-2685.jpg/500px-DWS_tegen_Feyenoord_1-2._Waayenberg%2C_Burgers%2C_Israel_in_gevecht_om_de_bal%2C_Bestanddeelnr_921-2685.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 328,
+    "original": false
+   },
+   "original": {
+    "w": 3687,
+    "h": 2416,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/DWS_tegen_Feyenoord_1-2._Waayenberg%2C_Burgers%2C_Israel_in_gevecht_om_de_bal%2C_Bestanddeelnr_921-2685.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Ron Kroon / Anefo",
+   "date": "1968-04-21",
+   "object": "DWS tegen Feyenoord 1-2. Waayenberg, Burgers, Israel in gevecht om de bal, Bestanddeelnr 921-2685",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : DWS tegen Feyenoord 1-2. Waayenberg, Burgers, Israel in gevecht om de bal Datum : 21 april 1968 Trefwoorden : sport, voetbal Persoonsnaam : Burgers, Joop, Israel, Rinus Instellingsnaam : Feyenoord Fotograaf : Kroon, Ron / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 921-2685",
+   "cats": [
+    "DWS v Feyenoord, 21 April 1968",
+    "Football photography by Ron Kroon",
+    "Joop Burgers",
+    "Rinus Israël",
+    "Wim Jansen (footballer)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "dwstegenfeyenoord12waayenbergburgersisraelingevechtomdebalbestanddeelnr9212685",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1968, after he was 15",
+    "3687 x 2416: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 12,
  "at": "2026-12-04T16:44:06.932Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:40:38.054Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 12,
-  "pass": 3,
-  "clean": 2,
-  "best": "Wim Jansen 2013.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q503281 filetype:bitmap filew:>499",
+  "found": 83,
+  "removed": {
+   "it depicts another player too": 21,
+   "already in his list, or already set aside there": 53,
+   "description: another player's last name": 4,
+   "also in another person's category": 3,
+   "art, by its text or categories": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:40:28.050Z"
  }
 }

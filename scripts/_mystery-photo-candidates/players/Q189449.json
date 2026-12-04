@@ -481,18 +481,100 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 7,
+   "file": "Benayoun Haifa (2).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Benayoun_Haifa_(2).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Benayoun_Haifa_%282%29.JPG/500px-Benayoun_Haifa_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 4608,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Benayoun_Haifa_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Botend",
+   "date": "2015-10-03 19:16:53",
+   "object": "Benayoun Haifa (2)",
+   "desc": "Hapoel Ra'anana vs. Maccabi Haifa F.C., 3 October, 2015",
+   "cats": [
+    "Hapoel Ra'anana vs. Maccabi Haifa F.C., 3 October, 2015",
+    "Yossi Benayoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "benayounhaifa2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3456 x 4608: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Benayoun Haifa.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Benayoun_Haifa.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Benayoun_Haifa.JPG/500px-Benayoun_Haifa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 661,
+    "original": false
+   },
+   "original": {
+    "w": 1820,
+    "h": 2405,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Benayoun_Haifa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Botend",
+   "date": "2015-10-03 18:12:58",
+   "object": "Benayoun Haifa",
+   "desc": "Hapoel Ra'anana vs. Maccabi Haifa F.C., 3 October, 2015",
+   "cats": [
+    "Hapoel Ra'anana vs. Maccabi Haifa F.C., 3 October, 2015",
+    "Yossi Benayoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "benayounhaifa",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1820 x 2405: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 6,
  "at": "2026-12-04T16:38:38.876Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:30:49.014Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 6,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q189449 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "a scene, by its name": 1,
+   "already in his list, or already set aside there": 13,
+   "a scene, by its text": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T22:34:34.004Z"
  }
 }

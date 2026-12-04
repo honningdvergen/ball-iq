@@ -59,6 +59,31 @@
    "Angel Correa U20 World Cup.jpg",
    "description: another player's last name",
    "under"
+  ],
+  [
+   "Argentina x Honduras - Futebol masculino - Olimpíadas Rio 2016 (28611940950) (cropped).jpg",
+   "depicts: description: another player's last name",
+   "mane"
+  ],
+  [
+   "Argentina x Honduras - Futebol masculino - Olimpíadas Rio 2016 (28611940950).jpg",
+   "depicts: description: another player's last name",
+   "mane"
+  ],
+  [
+   "Argentina x Honduras - Futebol masculino - Olimpíadas Rio 2016 (28279214254).jpg",
+   "depicts: description: another player's last name",
+   "mane"
+  ],
+  [
+   "Argentina x Honduras - Futebol masculino - Olimpíadas Rio 2016 (28279214634).jpg",
+   "depicts: description: another player's last name",
+   "mane"
+  ],
+  [
+   "Argentina x Honduras - Futebol masculino - Olimpíadas Rio 2016 (28279215254).jpg",
+   "depicts: description: another player's last name",
+   "mane"
   ]
  ],
  "candidates": [
@@ -232,5 +257,17 @@
   "clean": 0,
   "best": "Loko-AM2018 tren (7).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q10855654 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 1,
+   "description: another player's last name": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T22:41:10.053Z"
  }
 }

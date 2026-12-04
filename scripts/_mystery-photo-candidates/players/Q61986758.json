@@ -693,6 +693,11 @@
    "Mason Greenwood Fenerbahçe 20260717 (9).jpg",
    "also in another person's category",
    "also in a category of another player (\"Mason Greenwood- Nathan Aké - Vedat Muriqi Fenerbahçe signing ceremony 20260717\")"
+  ],
+  [
+   "Manchester United v Brentford, 28 July 2021 (32).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
   ]
  ],
  "candidates": [
@@ -1718,5 +1723,17 @@
   "clean": 4,
   "best": "Mason Greenwood.jpeg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q61986758 filetype:bitmap filew:>499",
+  "found": 34,
+  "removed": {
+   "already in his list, or already set aside there": 31,
+   "it depicts another player too": 2,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:34:19.989Z"
  }
 }

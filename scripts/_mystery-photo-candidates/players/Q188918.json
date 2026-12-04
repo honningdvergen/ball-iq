@@ -1325,18 +1325,295 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 19,
+   "file": "Anyukov 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anyukov_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Anyukov_2021.jpg/500px-Anyukov_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 622,
+    "original": false
+   },
+   "original": {
+    "w": 844,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Anyukov_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Vyacheslav Yevdokimov",
+   "date": "2021-02-05 10:36:09",
+   "object": "Anyukov 2021",
+   "desc": "Anyukov during the Gazprom Training Center at Dubai, 5 February 2021",
+   "cats": [
+    "Alexandr Anyukov"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "anyukov2021",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "844 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Anyukov 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anyukov_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Anyukov_2018.jpg/500px-Anyukov_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 658,
+    "original": false
+   },
+   "original": {
+    "w": 798,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Anyukov_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2018-06-17",
+   "object": "Anyukov 2018",
+   "desc": "Анюков Александр. «Газпром» — тренировочные сборы в Австрии: 17 июня, вечерняя тренировка",
+   "cats": [
+    "Alexandr Anyukov"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "anyukov2018",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "798 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "523852 sPICT.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:523852_sPICT.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/523852_sPICT.jpg/500px-523852_sPICT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/523852_sPICT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Vyacheslav Yevdokimov",
+   "date": "2018-07-10 18:46:34",
+   "object": "523852 sPICT",
+   "desc": "10.07.2018. Австрия, Кицбюэль. Вторые «Газпром» — тренировочные сборы: вечерняя тренировка. На снимке:",
+   "cats": [
+    "Alexandr Anyukov"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "523852spict",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "700 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "Sevillia-Zenit (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sevillia-Zenit_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Sevillia-Zenit_%284%29.jpg/500px-Sevillia-Zenit_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 692,
+    "original": false
+   },
+   "original": {
+    "w": 795,
+    "h": 1100,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Sevillia-Zenit_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-04-16 23:26:37",
+   "object": "Sevillia-Zenit (4)",
+   "desc": "16.04.2015. Испания, Севилья, стадион «Эстадио Рамон Санчес Писхуан». Лига Европы УЕФА 2014/2015, 1/4 финала, «Севилья» — «Зенит». На снимке в синей форме: Александр Анюков, защитник ФК «Зенит».",
+   "cats": [
+    "Alexandr Anyukov"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "sevilliazenit4",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "795 x 1100: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "Zen-Molde (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-Molde_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Zen-Molde_%288%29.jpg/500px-Zen-Molde_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 654,
+    "original": false
+   },
+   "original": {
+    "w": 803,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Zen-Molde_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Viacheslav Evdokimov",
+   "date": "2018-08-23 19:06:15",
+   "object": "Zen-Molde (8)",
+   "desc": "23.08.2018. Россия, Санкт-Петербург, стадион «Санкт-Петербург». Лига Европы УЕФА 2018/19, «Зенит» — «Мольде».",
+   "cats": [
+    "Alexandr Anyukov",
+    "Zenit vs. Molde, 23 august 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "zenmolde8",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "803 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "Zen-Bney (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-Bney_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Zen-Bney_%282%29.jpg/500px-Zen-Bney_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 712,
+    "original": false
+   },
+   "original": {
+    "w": 737,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Zen-Bney_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2017-08-03 19:55:22",
+   "object": "Zen-Bney (2)",
+   "desc": "03.08.2017. Россия, Санкт-Петербург, стадион «Санкт-Петербург». Лига Европы УЕФА 2017/2018, 3-й квалификационный раунд, 2-й тур, «Зенит» — «Бней-Иегуда».",
+   "cats": [
+    "Alexandr Anyukov"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "zenbney2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "737 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "Molde-Zenit (16).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Molde-Zenit_(16).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Molde-Zenit_%2816%29.jpg/500px-Molde-Zenit_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 329,
+    "original": false
+   },
+   "original": {
+    "w": 1597,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Molde-Zenit_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2018-08-30 20:05:03",
+   "object": "Molde-Zenit (16)",
+   "desc": "30.08.2018. Норвегия, Мольде, «Мольде». Лига Европы УЕФА 2018/19, раунд плей-офф, «Мольде» — «Зенит».",
+   "cats": [
+    "Alexandr Anyukov",
+    "Eirik Hestad",
+    "Molde vs. Zenit, 30 august 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "moldezenit16",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1597 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 18,
  "at": "2026-12-04T16:38:34.975Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:30:36.842Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 14,
-  "pass": 9,
-  "clean": 2,
-  "best": "Zenit-Slavia Pr (8).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q188918 filetype:bitmap filew:>499",
+  "found": 24,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "it depicts another player too": 2
+  },
+  "added": 7,
+  "at": "2026-12-04T22:34:27.996Z"
  }
 }

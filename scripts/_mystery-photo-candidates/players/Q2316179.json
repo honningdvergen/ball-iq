@@ -79,19 +79,773 @@
    "Fabio-Santos-Corinthians-Juventude-jun-22.jpg",
    "description: another player's last name",
    "arena"
+  ],
+  [
+   "Sulamericana CUP 2023 Semifinal - Corinthians x Fortaleza-CE (53554835408).jpg",
+   "depicts: also in a category of another player (\"Renato Augusto\")",
+   ""
   ]
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sulamericana CUP 2023 Semifinal - Corinthians x Fortaleza-CE (53554835408) (cropped) 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sulamericana_CUP_2023_Semifinal_-_Corinthians_x_Fortaleza-CE_(53554835408)_(cropped)_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Sulamericana_CUP_2023_Semifinal_-_Corinthians_x_Fortaleza-CE_%2853554835408%29_%28cropped%29_2.jpg/500px-Sulamericana_CUP_2023_Semifinal_-_Corinthians_x_Fortaleza-CE_%2853554835408%29_%28cropped%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1291,
+    "h": 1723,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Sulamericana_CUP_2023_Semifinal_-_Corinthians_x_Fortaleza-CE_%2853554835408%29_%28cropped%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "PDM-owner",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-09-26 22:42",
+   "object": "Sulamericana CUP 2023 Semifinal - Corinthians x Fortaleza-CE (53554835408) (cropped) 2",
+   "desc": "Photos: Fabio Giannelli",
+   "cats": [
+    "Corinthians v Fortaleza, 26 September 2023",
+    "Fábio Santos Romeu"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "sulamericanacup2023semifinalcorinthiansxfortalezace535548354082",
+   "photoNumber": "53554835408",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1291 x 1723: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "SÉRIE A - CORINTHIANS 0 X 0 SANTOS FC - 52173492044.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%89RIE_A_-_CORINTHIANS_0_X_0_SANTOS_FC_-_52173492044.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/S%C3%89RIE_A_-_CORINTHIANS_0_X_0_SANTOS_FC_-_52173492044.jpg/500px-S%C3%89RIE_A_-_CORINTHIANS_0_X_0_SANTOS_FC_-_52173492044.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 628,
+    "original": false
+   },
+   "original": {
+    "w": 2140,
+    "h": 2688,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/S%C3%89RIE_A_-_CORINTHIANS_0_X_0_SANTOS_FC_-_52173492044.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2022-06-25 19:14:46",
+   "object": "SÉRIE A - CORINTHIANS 0 X 0 SANTOS FC - 52173492044",
+   "desc": "SÉRIE A - CORINTHIANS 0 X 0 SANTOS FC Crédito: Fabio Giannelli / Soccer Digital",
+   "cats": [
+    "Fábio Santos Romeu",
+    "Ângelo Gabriel"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "serieacorinthians0x0santosfc52173492044",
+   "photoNumber": "52173492044",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2140 x 2688: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "SÉRIE A - CORINTHIANS 0 X 0 SANTOS FC - 52173726175.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%89RIE_A_-_CORINTHIANS_0_X_0_SANTOS_FC_-_52173726175.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/S%C3%89RIE_A_-_CORINTHIANS_0_X_0_SANTOS_FC_-_52173726175.jpg/500px-S%C3%89RIE_A_-_CORINTHIANS_0_X_0_SANTOS_FC_-_52173726175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 731,
+    "original": false
+   },
+   "original": {
+    "w": 1836,
+    "h": 2684,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/S%C3%89RIE_A_-_CORINTHIANS_0_X_0_SANTOS_FC_-_52173726175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2022-06-25 19:26:00",
+   "object": "SÉRIE A - CORINTHIANS 0 X 0 SANTOS FC - 52173726175",
+   "desc": "SÉRIE A - CORINTHIANS 0 X 0 SANTOS FC Crédito: Fabio Giannelli / Soccer Digital",
+   "cats": [
+    "Auro Jr",
+    "Fábio Santos Romeu",
+    "Ângelo Gabriel"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "serieacorinthians0x0santosfc52173726175",
+   "photoNumber": "52173726175",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1836 x 2684: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Série A1 Bragantino 1x0 Corinthians (52632858389).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9rie_A1_Bragantino_1x0_Corinthians_(52632858389).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852632858389%29.jpg/500px-S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852632858389%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 821,
+    "original": false
+   },
+   "original": {
+    "w": 1276,
+    "h": 2096,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852632858389%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-01-15 16:03",
+   "object": "Série A1 Bragantino 1x0 Corinthians (52632858389)",
+   "desc": "Crédito: Fabio Giannelli / Soccer Digital",
+   "cats": [
+    "Artur Victor Guimarães",
+    "Fernando Lázaro",
+    "Fábio Santos Romeu",
+    "Red Bull Bragantino v Corinthians, 15 January 2023"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "seriea1bragantino1x0corinthians52632858389",
+   "photoNumber": "52632858389",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1276 x 2096: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Série A1 Bragantino 1x0 Corinthians (52633043595).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9rie_A1_Bragantino_1x0_Corinthians_(52633043595).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852633043595%29.jpg/500px-S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852633043595%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 689,
+    "original": false
+   },
+   "original": {
+    "w": 1312,
+    "h": 1808,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852633043595%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-01-15 17:30",
+   "object": "Série A1 Bragantino 1x0 Corinthians (52633043595)",
+   "desc": "Crédito: Fabio Giannelli / Soccer Digital",
+   "cats": [
+    "Artur Victor Guimarães",
+    "Bruno Praxedes",
+    "Fábio Santos Romeu",
+    "Natan Bernardo de Souza",
+    "Red Bull Bragantino v Corinthians, 15 January 2023"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "seriea1bragantino1x0corinthians52633043595",
+   "photoNumber": "52633043595",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1312 x 1808: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Paulistão A1 - São Bernardo 2x0 Corinthians (52680281817).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_(52680281817).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_%2852680281817%29.jpg/500px-Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_%2852680281817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 656,
+    "original": false
+   },
+   "original": {
+    "w": 2219,
+    "h": 2913,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_%2852680281817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-02-09 23:20",
+   "object": "Paulistão A1 - São Bernardo 2x0 Corinthians (52680281817)",
+   "desc": "Crédito: Fabio Giannelli / Agência Soccer Digital",
+   "cats": [
+    "Fábio Santos Romeu",
+    "São Bernardo v Corinthians, 9 February 2023",
+    "Victor Hugo Machado Maia Mesquita"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "paulistaoa1saobernardo2x0corinthians52680281817",
+   "photoNumber": "52680281817",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2219 x 2913: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Brasileirão A- Corinthians 2 x 0 Juventude - 52139561363.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brasileir%C3%A3o_A-_Corinthians_2_x_0_Juventude_-_52139561363.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Brasileir%C3%A3o_A-_Corinthians_2_x_0_Juventude_-_52139561363.jpg/500px-Brasileir%C3%A3o_A-_Corinthians_2_x_0_Juventude_-_52139561363.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 346,
+    "original": false
+   },
+   "original": {
+    "w": 3564,
+    "h": 2468,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Brasileir%C3%A3o_A-_Corinthians_2_x_0_Juventude_-_52139561363.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2022-06-11 16:41:47",
+   "object": "Brasileirão A- Corinthians 2 x 0 Juventude - 52139561363",
+   "desc": "Crédito: Fabio Giannelli / Soccer Digital",
+   "cats": [
+    "Corinthians v Juventude, 11 June 2022",
+    "Fábio Santos Romeu",
+    "Isidro Pitta"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "brasileiraoacorinthians2x0juventude52139561363",
+   "photoNumber": "52139561363",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3564 x 2468: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Paulistão A1 - São Bernardo 2x0 Corinthians (52680798971).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_(52680798971).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_%2852680798971%29.jpg/500px-Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_%2852680798971%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 362,
+    "original": false
+   },
+   "original": {
+    "w": 4265,
+    "h": 3092,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_%2852680798971%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-02-09 23:20",
+   "object": "Paulistão A1 - São Bernardo 2x0 Corinthians (52680798971)",
+   "desc": "Crédito: Fabio Giannelli / Agência Soccer Digital",
+   "cats": [
+    "Fábio Santos Romeu",
+    "São Bernardo v Corinthians, 9 February 2023",
+    "Victor Hugo Machado Maia Mesquita"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "paulistaoa1saobernardo2x0corinthians52680798971",
+   "photoNumber": "52680798971",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4265 x 3092: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Sulamericana CUP 2023 Semifinal - Corinthians x Fortaleza-CE (53553782842).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sulamericana_CUP_2023_Semifinal_-_Corinthians_x_Fortaleza-CE_(53553782842).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Sulamericana_CUP_2023_Semifinal_-_Corinthians_x_Fortaleza-CE_%2853553782842%29.jpg/500px-Sulamericana_CUP_2023_Semifinal_-_Corinthians_x_Fortaleza-CE_%2853553782842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5199,
+    "h": 3466,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Sulamericana_CUP_2023_Semifinal_-_Corinthians_x_Fortaleza-CE_%2853553782842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-09-26 21:47",
+   "object": "Sulamericana CUP 2023 Semifinal - Corinthians x Fortaleza-CE (53553782842)",
+   "desc": "Photos: Fabio Giannelli",
+   "cats": [
+    "Caio Alexandre Souza e Silva",
+    "Corinthians v Fortaleza, 26 September 2023",
+    "Fábio Santos Romeu",
+    "Juan Pablo Vojvoda"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "sulamericanacup2023semifinalcorinthiansxfortalezace53553782842",
+   "photoNumber": "53553782842",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "5199 x 3466: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "SÉRIE A - CORINTHIANS 0 X 0 SANTOS FC - 52173726475.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%89RIE_A_-_CORINTHIANS_0_X_0_SANTOS_FC_-_52173726475.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/S%C3%89RIE_A_-_CORINTHIANS_0_X_0_SANTOS_FC_-_52173726475.jpg/500px-S%C3%89RIE_A_-_CORINTHIANS_0_X_0_SANTOS_FC_-_52173726475.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 665,
+    "original": false
+   },
+   "original": {
+    "w": 1976,
+    "h": 2628,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/S%C3%89RIE_A_-_CORINTHIANS_0_X_0_SANTOS_FC_-_52173726475.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2022-06-25 19:12:32",
+   "object": "SÉRIE A - CORINTHIANS 0 X 0 SANTOS FC - 52173726475",
+   "desc": "SÉRIE A - CORINTHIANS 0 X 0 SANTOS FC Crédito: Fabio Giannelli / Soccer Digital",
+   "cats": [
+    "Fábio Santos Romeu",
+    "Ângelo Gabriel"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "serieacorinthians0x0santosfc52173726475",
+   "photoNumber": "52173726475",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1976 x 2628: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Série A1 Bragantino 1x0 Corinthians (52633091103).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9rie_A1_Bragantino_1x0_Corinthians_(52633091103).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852633091103%29.jpg/500px-S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852633091103%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 816,
+    "original": false
+   },
+   "original": {
+    "w": 1040,
+    "h": 1698,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852633091103%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-01-15 16:03",
+   "object": "Série A1 Bragantino 1x0 Corinthians (52633091103)",
+   "desc": "Crédito: Fabio Giannelli / Soccer Digital",
+   "cats": [
+    "Fernando Lázaro",
+    "Fábio Santos Romeu",
+    "Red Bull Bragantino v Corinthians, 15 January 2023"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "seriea1bragantino1x0corinthians52633091103",
+   "photoNumber": "52633091103",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1040 x 1698: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Paulistão A1 - São Bernardo 2x0 Corinthians (52680799251).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_(52680799251).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_%2852680799251%29.jpg/500px-Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_%2852680799251%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 358,
+    "original": false
+   },
+   "original": {
+    "w": 1797,
+    "h": 1288,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_%2852680799251%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-02-09 23:10",
+   "object": "Paulistão A1 - São Bernardo 2x0 Corinthians (52680799251)",
+   "desc": "Crédito: Fabio Giannelli / Agência Soccer Digital",
+   "cats": [
+    "Chrystian Amaral Barletta de Almeida",
+    "Fábio Santos Romeu",
+    "São Bernardo v Corinthians, 9 February 2023"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "paulistaoa1saobernardo2x0corinthians52680799251",
+   "photoNumber": "52680799251",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1797 x 1288: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Série A1 Bragantino 1x0 Corinthians (52632859764).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9rie_A1_Bragantino_1x0_Corinthians_(52632859764).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852632859764%29.jpg/500px-S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852632859764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 328,
+    "original": false
+   },
+   "original": {
+    "w": 4270,
+    "h": 2803,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852632859764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-01-15 17:23",
+   "object": "Série A1 Bragantino 1x0 Corinthians (52632859764)",
+   "desc": "Crédito: Fabio Giannelli / Soccer Digital",
+   "cats": [
+    "Fábio Santos Romeu",
+    "Natan Bernardo de Souza",
+    "Red Bull Bragantino v Corinthians, 15 January 2023"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "seriea1bragantino1x0corinthians52632859764",
+   "photoNumber": "52632859764",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4270 x 2803: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Paulistão A1 - São Bernardo 2x0 Corinthians (52681232760).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_(52681232760).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_%2852681232760%29.jpg/500px-Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_%2852681232760%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 348,
+    "original": false
+   },
+   "original": {
+    "w": 4018,
+    "h": 2794,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_%2852681232760%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-02-09 23:20",
+   "object": "Paulistão A1 - São Bernardo 2x0 Corinthians (52681232760)",
+   "desc": "Crédito: Fabio Giannelli / Agência Soccer Digital",
+   "cats": [
+    "Fausto Vera",
+    "Fábio Santos Romeu",
+    "São Bernardo v Corinthians, 9 February 2023",
+    "Victor Hugo Machado Maia Mesquita"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "paulistaoa1saobernardo2x0corinthians52681232760",
+   "photoNumber": "52681232760",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4018 x 2794: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Série A1 Bragantino 1x0 Corinthians (52632861679).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9rie_A1_Bragantino_1x0_Corinthians_(52632861679).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852632861679%29.jpg/500px-S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852632861679%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 345,
+    "original": false
+   },
+   "original": {
+    "w": 2012,
+    "h": 1388,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852632861679%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-01-15 16:06",
+   "object": "Série A1 Bragantino 1x0 Corinthians (52632861679)",
+   "desc": "Crédito: Fabio Giannelli / Soccer Digital",
+   "cats": [
+    "Artur Victor Guimarães",
+    "Bruno Praxedes",
+    "Fábio Santos Romeu",
+    "Maycon de Andrade Barberan",
+    "Red Bull Bragantino v Corinthians, 15 January 2023"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "seriea1bragantino1x0corinthians52632861679",
+   "photoNumber": "52632861679",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2012 x 1388: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Paulistão A1 - São Bernardo 2x0 Corinthians (52681298118).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_(52681298118).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_%2852681298118%29.jpg/500px-Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_%2852681298118%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 384,
+    "original": false
+   },
+   "original": {
+    "w": 3825,
+    "h": 2936,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_%2852681298118%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-02-09 23:20",
+   "object": "Paulistão A1 - São Bernardo 2x0 Corinthians (52681298118)",
+   "desc": "Crédito: Fabio Giannelli / Agência Soccer Digital",
+   "cats": [
+    "Fábio Santos Romeu",
+    "São Bernardo v Corinthians, 9 February 2023",
+    "Victor Hugo Machado Maia Mesquita"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "paulistaoa1saobernardo2x0corinthians52681298118",
+   "photoNumber": "52681298118",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3825 x 2936: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Série A1 Bragantino 1x0 Corinthians (52633045715).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9rie_A1_Bragantino_1x0_Corinthians_(52633045715).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852633045715%29.jpg/500px-S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852633045715%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 350,
+    "original": false
+   },
+   "original": {
+    "w": 3321,
+    "h": 2325,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852633045715%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-01-15 16:13",
+   "object": "Série A1 Bragantino 1x0 Corinthians (52633045715)",
+   "desc": "Crédito: Fabio Giannelli / Soccer Digital",
+   "cats": [
+    "Fábio Santos Romeu",
+    "Kevin Lomónaco",
+    "Red Bull Bragantino v Corinthians, 15 January 2023",
+    "Roger Guedes"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "seriea1bragantino1x0corinthians52633045715",
+   "photoNumber": "52633045715",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3321 x 2325: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Série A1 Bragantino 1x0 Corinthians (52633090818).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9rie_A1_Bragantino_1x0_Corinthians_(52633090818).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852633090818%29.jpg/500px-S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852633090818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 358,
+    "original": false
+   },
+   "original": {
+    "w": 3285,
+    "h": 2355,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/S%C3%A9rie_A1_Bragantino_1x0_Corinthians_%2852633090818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-01-15 16:13",
+   "object": "Série A1 Bragantino 1x0 Corinthians (52633090818)",
+   "desc": "Crédito: Fabio Giannelli / Soccer Digital",
+   "cats": [
+    "Fábio Santos Romeu",
+    "Kevin Lomónaco",
+    "Red Bull Bragantino v Corinthians, 15 January 2023",
+    "Roger Guedes"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "seriea1bragantino1x0corinthians52633090818",
+   "photoNumber": "52633090818",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3285 x 2355: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
  "measuredOnMac": 0,
  "at": "2026-12-04T16:43:53.114Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:37:44.984Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q2316179 filetype:bitmap filew:>499",
+  "found": 35,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "it depicts another player too": 6,
+   "file name: another player's last name": 1,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 2
+  },
+  "added": 18,
+  "at": "2026-12-04T22:40:04.100Z"
  }
 }

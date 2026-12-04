@@ -83,6 +83,26 @@
    "Arsenal 1 Chelsea 0 (20071401648).jpg",
    "its text names another player",
    "\"nemanja matic\""
+  ],
+  [
+   "Chelsea 1 Schalke 1 (15085874758).jpg",
+   "depicts: also in a category of another player (\"Diego Costa in 2014\")",
+   ""
+  ],
+  [
+   "Chelsea 1 Schalke 1 (15085731740).jpg",
+   "depicts: also in a category of another player (\"Diego Costa in 2014\")",
+   ""
+  ],
+  [
+   "Chelsea 2 Newcastle 0 (16066924450).jpg",
+   "depicts: also in a category of another player (\"Mike Williamson\")",
+   ""
+  ],
+  [
+   "Chelsea 1 Man City 1 (16227922459).jpg",
+   "depicts: also in a category of another player (\"Bacary Sagna in 2015\")",
+   ""
   ]
  ],
  "candidates": [
@@ -375,18 +395,61 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 6,
+   "file": "Chelsea 2 Spurs 0 Capital One Cup winners 2015 (16693907211).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Spurs_0_Capital_One_Cup_winners_2015_(16693907211).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Chelsea_2_Spurs_0_Capital_One_Cup_winners_2015_%2816693907211%29.jpg/500px-Chelsea_2_Spurs_0_Capital_One_Cup_winners_2015_%2816693907211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4380,
+    "h": 2920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Chelsea_2_Spurs_0_Capital_One_Cup_winners_2015_%2816693907211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2015-03-01 18:13",
+   "object": "Chelsea 2 Spurs 0 Capital One Cup winners 2015 (16693907211)",
+   "desc": "Chelsea 2 Spurs 0 Capital One Cup winners 2015",
+   "cats": [
+    "2015 Football League Cup Final",
+    "Loïc Rémy",
+    "Photographs by Chelsea Debs in March 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2spurs0capitalonecupwinners201516693907211",
+   "photoNumber": "16693907211",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4380 x 2920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 5,
  "at": "2026-12-04T16:41:08.916Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:33:04.972Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q114859 filetype:bitmap filew:>499",
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "it depicts another player too": 6,
+   "also in another person's category": 4
+  },
+  "added": 1,
+  "at": "2026-12-04T22:37:22.031Z"
  }
 }

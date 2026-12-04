@@ -79,6 +79,16 @@
    "Davinson Sanchez header (45272402092).jpg",
    "description: another player's last name",
    "james"
+  ],
+  [
+   "Argentina - Colombia 2022 (32).jpg",
+   "depicts: description: another player's last name",
+   "mario"
+  ],
+  [
+   "FWC 2018 - Round of 16 - COL v ENG - Photo 139.jpg",
+   "depicts: also in a category of another player (\"Néstor Lorenzo\")",
+   ""
   ]
  ],
  "candidates": [
@@ -832,18 +842,144 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 12,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - D Sánchez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_D_S%C3%A1nchez.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_D_S%C3%A1nchez.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_D_S%C3%A1nchez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 745,
+    "original": false
+   },
+   "original": {
+    "w": 967,
+    "h": 1441,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_D_S%C3%A1nchez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-04 00:04:44",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - D Sánchez",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Dávinson Sánchez"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018roundof16colvengdsanchez",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "967 x 1441: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 140.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_140.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_140.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_140.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_140.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-04 00:04:45",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 140",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Dávinson Sánchez"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018roundof16colvengphoto140",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "USA-Columbia, FIFA U20 World Cup (18496446328).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:USA-Columbia,_FIFA_U20_World_Cup_(18496446328).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/USA-Columbia%2C_FIFA_U20_World_Cup_%2818496446328%29.jpg/500px-USA-Columbia%2C_FIFA_U20_World_Cup_%2818496446328%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3200,
+    "h": 2128,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/USA-Columbia%2C_FIFA_U20_World_Cup_%2818496446328%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "US Embassy from New Zealand",
+   "date": "2015-06-10 20:16",
+   "object": "USA-Columbia, FIFA U20 World Cup (18496446328)",
+   "desc": "USA-Columbia, FIFA U20 World Cup",
+   "cats": [
+    "Alexis Zapata",
+    "Desevio Payne",
+    "Dávinson Sánchez",
+    "FIFA U-20 World Cup 2015",
+    "Jordan Allen"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "usacolumbiafifau20worldcup18496446328",
+   "photoNumber": "18496446328",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3200 x 2128: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 11,
  "at": "2026-12-04T16:37:34.903Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:25:59.594Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 11,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q20737387 filetype:bitmap filew:>499",
+  "found": 31,
+  "removed": {
+   "it depicts another player too": 11,
+   "already in his list, or already set aside there": 15,
+   "description: another player's last name": 1,
+   "also in another person's category": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T22:33:17.975Z"
  }
 }

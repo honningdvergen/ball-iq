@@ -99,6 +99,11 @@
    "Russia-Spain 2017 (2).jpg",
    "description: another player's last name",
    "moreno"
+  ],
+  [
+   "Audi- quattro-Cup 06.JPG",
+   "depicts: description: another player's last name",
+   "valencia"
   ]
  ],
  "candidates": [
@@ -256,5 +261,17 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q376394 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 1,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:38:47.994Z"
  }
 }

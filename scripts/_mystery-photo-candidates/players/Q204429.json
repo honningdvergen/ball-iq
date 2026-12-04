@@ -430,18 +430,60 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 7,
+   "file": "Galatasaray-Harry Kewell2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Galatasaray-Harry_Kewell2.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Galatasaray-Harry_Kewell2.JPG/500px-Galatasaray-Harry_Kewell2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Galatasaray-Harry_Kewell2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Qwl",
+   "date": "2009-07-23",
+   "object": "Galatasaray-Harry Kewell2",
+   "desc": "Galatasaray-Tobol European Cup 23.07.2009",
+   "cats": [
+    "Galatasaray-Tobol European Cup 23.07.2009",
+    "Harry Kewell",
+    "People of Australia in 2009"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "galatasarayharrykewell2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "800 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 6,
  "at": "2026-12-04T16:38:50.800Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:31:09.000Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 6,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q204429 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "a scene, by its name": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:34:49.969Z"
  }
 }

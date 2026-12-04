@@ -2448,18 +2448,137 @@
     "score": 30,
     "rank": 10
    }
+  },
+  {
+   "order": 35,
+   "file": "Fedor Smolov 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fedor_Smolov_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Fedor_Smolov_2020.jpg/500px-Fedor_Smolov_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 662,
+    "original": false
+   },
+   "original": {
+    "w": 860,
+    "h": 1139,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Fedor_Smolov_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2020-09-21 00:54:42",
+   "object": "Fedor Smolov 2020",
+   "desc": "Душ из бутылки, фейспалм Смолова и чудесная левитация. «Локо» победил «Тамбов»",
+   "cats": [
+    "Fyodor Smolov"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fedorsmolov2020",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "860 x 1139: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 36,
+   "file": "Fedor Smolov.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fedor_Smolov.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Fedor_Smolov.jpg/500px-Fedor_Smolov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 583,
+    "original": false
+   },
+   "original": {
+    "w": 598,
+    "h": 697,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Fedor_Smolov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Степиньш Ольга",
+   "date": "2011-07-31",
+   "object": "Fedor Smolov",
+   "desc": "Fedor Smolov",
+   "cats": [
+    "Fyodor Smolov"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fedorsmolov",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "598 x 697: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 37,
+   "file": "Fedor Smolov in Dynamo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fedor_Smolov_in_Dynamo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Fedor_Smolov_in_Dynamo.jpg/500px-Fedor_Smolov_in_Dynamo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 640,
+    "original": false
+   },
+   "original": {
+    "w": 553,
+    "h": 708,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Fedor_Smolov_in_Dynamo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2022-05-29",
+   "object": "Fedor Smolov in Dynamo",
+   "desc": "Николсон открывал шампанское, Жиго кричал в микрофон, Ваноли поднимал кубок. «Спартак» добыл трофей в «Лужниках»",
+   "cats": [
+    "FC Spartak Moscow vs. FC Dynamo Moscow, 29 May 2022",
+    "Fyodor Smolov in 2022"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fedorsmolovindynamo",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "553 x 708: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 34,
  "at": "2026-12-04T16:43:39.120Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:37:32.542Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 27,
-  "pass": 10,
-  "clean": 6,
-  "best": "Russia-Spain 2017 (8).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q1883203 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 7
+  },
+  "added": 3,
+  "at": "2026-12-04T22:39:40.033Z"
  }
 }
