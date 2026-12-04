@@ -124,6 +124,38 @@ export function fitTenRows(section, slots) {
 }
 
 /**
+ * A field's prompt (its placeholder) at the largest of `steps` (px, the
+ * field's own size first) that fits on its line, set as --ph-fs on the input
+ * for its ::placeholder (mysteryRace.css). The prompt cannot be measured
+ * itself, so a hidden copy is, at each step's size as written: the phone's
+ * Larger Text grows the copy as it grows the field, so the copy's width is the
+ * prompt's. None fitting leaves the smallest. What is typed keeps the field's size.
+ */
+export function fitPlaceholder(input, steps) {
+  if (!input || !steps?.length) return;
+  input.style.removeProperty("--ph-fs");
+  const text = input.placeholder;
+  if (!text) return;
+  const cs = getComputedStyle(input);
+  const room = input.clientWidth - parseFloat(cs.paddingLeft || 0) - parseFloat(cs.paddingRight || 0);
+  const probe = document.createElement("span");
+  probe.setAttribute("aria-hidden", "true");
+  probe.style.cssText = "position:absolute;left:0;top:0;visibility:hidden;pointer-events:none;white-space:pre;";
+  probe.style.fontFamily = cs.fontFamily;
+  probe.style.fontWeight = cs.fontWeight;
+  probe.style.letterSpacing = cs.letterSpacing;
+  probe.textContent = text;
+  (input.parentElement || document.body).appendChild(probe);
+  let pick = steps[steps.length - 1];
+  for (const px of steps) {
+    probe.style.fontSize = `${px}px`;
+    if (probe.getBoundingClientRect().width <= room + 0.02) { pick = px; break; }
+  }
+  probe.remove();
+  if (pick !== steps[0]) input.style.setProperty("--ph-fs", `${pick}px`);
+}
+
+/**
  * Runs `fit(el)` before the first paint, again when `deps` change, when the
  * element's width changes and once the font is in. Only a change of WIDTH
  * refits: the fit can change the element's height.
