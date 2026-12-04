@@ -1,5 +1,7 @@
 // lib/reviewNext.js: the score-only Daily 7 review's green pill (round 11, 4 Dec 2026).
 import { describe, it, expect } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { reviewNextStep } from '../../src/lib/reviewNext.js';
 
 const tap = () => {};
@@ -33,5 +35,15 @@ describe('reviewNextStep', () => {
     expect(reviewNextStep(undefined, FIVE)).toEqual({ kind: 'week' });
     expect(reviewNextStep([item('footle', 'Footle')], undefined)).toEqual({ kind: 'week' });
     expect(reviewNextStep([{ key: 'footle', short: 'Footle' }], FIVE)).toEqual({ kind: 'week' });
+  });
+
+  // 4 Dec 2026 review: a half-played Footle came into nextUp without `short`, so the pill read
+  // "Continue today's footle" (the key, lower case). Every entry App.jsx pushes must carry its name.
+  it('the half-played Footle entry App.jsx builds carries its printed name', () => {
+    const app = readFileSync(fileURLToPath(new URL('../../src/App.jsx', import.meta.url)), 'utf8');
+    const line = app.split('\n').find((l) => l.includes('ws.kind === "in-progress" ? { key: "footle"'));
+    expect(line, 'the in-progress Footle entry').toBeTruthy();
+    expect(line).toContain('short: "Footle"');
+    expect(reviewNextStep([{ key: 'footle', short: 'Footle', open: true, onTap: tap }], FIVE).game).toBe('Footle');
   });
 });

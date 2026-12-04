@@ -5838,7 +5838,7 @@ function AppInner() {
     try {
       const ws = readWordleTodayStatus();
       if (ws.kind === "ready" || ws.kind === "in-progress") {
-        nextUp.push({ ...(ws.kind === "in-progress" ? { key: "footle", name: tl("dd.contToday", { g: "Footle" }), open: true } : today("footle", "Footle")),
+        nextUp.push({ ...(ws.kind === "in-progress" ? { key: "footle", name: tl("dd.contToday", { g: "Footle" }), short: "Footle", open: true } : today("footle", "Footle")),
           icon: <span className="fh-tile fh-tile-green" style={{ "--fh-tile": "22px", borderRadius: 6 }} aria-hidden="true">F</span>,
           onTap: () => setScreen("wordle") });
       }
