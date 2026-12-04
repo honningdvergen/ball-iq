@@ -195,7 +195,6 @@
     "ok": true,
     "strike": null,
     "flags": [
-     "dark",
      "smallFace",
      "wide",
      "lookingDown"
@@ -208,7 +207,7 @@
      "noseOffset": 0.048,
      "sharp": 179,
      "quality": null,
-     "lum": 55,
+     "lum": 113,
      "faceShare": 0.419,
      "pitch": 18,
      "faces": 1,
@@ -231,7 +230,7 @@
       "list": true
      }
     },
-    "score": 8,
+    "score": 28,
     "rank": 1
    }
   },
@@ -327,7 +326,19 @@
     "1172 x 2261: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 5,
@@ -368,7 +379,19 @@
     "4180 x 3344: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
@@ -384,5 +407,15 @@
   },
   "added": 2,
   "at": "2026-12-04T21:35:13.530Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:54:03.349Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Javier Pastore.png",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

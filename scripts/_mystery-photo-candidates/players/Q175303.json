@@ -317,7 +317,45 @@
     "981 x 1269: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 22,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.191,
+     "sharp": 876,
+     "quality": null,
+     "lum": 155,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 111
+    },
+    "face": {
+     "x": 0.44785743951797485,
+     "y": 0.13240675628185272,
+     "w": 0.22246158123016357,
+     "h": 0.1719047874212265,
+     "conf": 0.9174546599388123
+    },
+    "crop": {
+     "x": 0.2533,
+     "y": 0,
+     "s": 0.5297,
+     "side": 520,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 2
+   }
   }
  ],
  "measuredOnMac": 3,
@@ -332,5 +370,15 @@
   },
   "added": 1,
   "at": "2026-12-04T21:33:45.467Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:53:33.542Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 2,
+  "best": "Aaron Lennon Brighton v Spurs Amex Opening 30711 2 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
