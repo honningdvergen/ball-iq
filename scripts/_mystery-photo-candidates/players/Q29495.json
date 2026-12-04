@@ -498,7 +498,19 @@
     "1123 x 1684: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 7,
@@ -537,7 +549,34 @@
     "557 x 743: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": 27,
+     "eyes": 2,
+     "noseOffset": 0.203,
+     "sharp": 751,
+     "quality": null,
+     "lum": 127,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 296
+    },
+    "face": {
+     "x": 0.18748416006565094,
+     "y": 0.23387296497821808,
+     "w": 0.5929034352302551,
+     "h": 0.44443750381469727,
+     "conf": 0.8196821808815002
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 5,
@@ -553,5 +592,15 @@
   },
   "added": 2,
   "at": "2026-12-04T21:39:01.540Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:55:17.705Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 2,
+  "clean": 1,
+  "best": "Jonny Evans, CZE-NIR 2019-10-14 (3).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
