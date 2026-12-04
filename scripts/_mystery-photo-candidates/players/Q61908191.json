@@ -170,5 +170,22 @@
   },
   "added": 0,
   "at": "2026-12-04T07:37:49.856Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 24,
+  "removed": {
+   "already in his lists": 2,
+   "dated outside his playing years ±1": 11,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 8,
+   "its text names another player": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:56:54.702Z",
+  "sharpFloor": 300
  }
 }

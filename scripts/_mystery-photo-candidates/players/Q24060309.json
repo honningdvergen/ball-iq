@@ -1234,5 +1234,193 @@
   },
   "added": 0,
   "at": "2026-12-04T07:37:38.392Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 112,
+  "removed": {
+   "not a picture": 1,
+   "already in his lists": 31,
+   "also in another person's category": 57,
+   "under 400 px, or very wide": 8,
+   "its text names another player": 2,
+   "the same photograph twice": 1,
+   "face: soft or blurred face": 3,
+   "face: no face": 7
+  },
+  "measured": 12,
+  "kept": 2,
+  "list": [
+   {
+    "order": 3,
+    "file": "Eng Women 0 Czech Rep 0 11 10 2022-93 (52427087208) (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eng_Women_0_Czech_Rep_0_11_10_2022-93_(52427087208)_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Eng_Women_0_Czech_Rep_0_11_10_2022-93_%2852427087208%29_%28cropped%29.jpg/500px-Eng_Women_0_Czech_Rep_0_11_10_2022-93_%2852427087208%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 726,
+     "original": false
+    },
+    "original": {
+     "w": 1147,
+     "h": 1665,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Eng_Women_0_Czech_Rep_0_11_10_2022-93_%2852427087208%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 2.0",
+    "author": "James Boyes from UK",
+    "date": "2022-10-11 19:24",
+    "object": "Eng Women 0 Czech Rep 0 11 10 2022-93 (52427087208) (cropped)",
+    "desc": "Eng Women 0 Czech Rep 0 11 10 2022-93.jpg",
+    "cats": [
+     "England vs Czech Republic, 11 October 2022",
+     "Keira Walsh in 2022"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Keira Walsh",
+      "Keira Walsh by year",
+      "Keira Walsh in 2022"
+     ]
+    ],
+    "photoKey": "engwomen0czechrep0111020229352427087208",
+    "photoNumber": "52427087208",
+    "passed": [
+     "in his own year folder \"Keira Walsh in 2022\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2022, after he was 15",
+     "1147 x 1665: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -9,
+      "roll": 3,
+      "eyes": 2,
+      "noseOffset": 0.067,
+      "sharp": 1832,
+      "quality": null,
+      "lum": 140,
+      "faceShare": 0.445,
+      "pitch": 4,
+      "faces": 1,
+      "facePx": 222
+     },
+     "face": {
+      "x": 0.25597721338272095,
+      "y": 0.25584033131599426,
+      "w": 0.44484198093414307,
+      "h": 0.3063589036464691,
+      "conf": 0.8702009320259094
+     },
+     "crop": {
+      "x": 0,
+      "y": 0.0263,
+      "s": 1,
+      "side": 1147,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 78,
+     "rank": 1
+    }
+   },
+   {
+    "order": 2,
+    "file": "Eng Women 0 Czech Rep 0 11 10 2022-1013 (52427104313) (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eng_Women_0_Czech_Rep_0_11_10_2022-1013_(52427104313)_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Eng_Women_0_Czech_Rep_0_11_10_2022-1013_%2852427104313%29_%28cropped%29.jpg/500px-Eng_Women_0_Czech_Rep_0_11_10_2022-1013_%2852427104313%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 908,
+     "original": false
+    },
+    "original": {
+     "w": 1086,
+     "h": 1973,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Eng_Women_0_Czech_Rep_0_11_10_2022-1013_%2852427104313%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 2.0",
+    "author": "James Boyes from UK",
+    "date": "2022-10-11 21:26",
+    "object": "Eng Women 0 Czech Rep 0 11 10 2022-1013 (52427104313) (cropped)",
+    "desc": "Eng Women 0 Czech Rep 0 11 10 2022-1013.jpg",
+    "cats": [
+     "England vs Czech Republic, 11 October 2022",
+     "Keira Walsh in 2022",
+     "Number 4 on association football kits"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Keira Walsh",
+      "Keira Walsh by year",
+      "Keira Walsh in 2022"
+     ]
+    ],
+    "photoKey": "engwomen0czechrep011102022101352427104313",
+    "photoNumber": "52427104313",
+    "passed": [
+     "in his own year folder \"Keira Walsh in 2022\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2022, after he was 15",
+     "1086 x 1973: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 0,
+      "roll": -1,
+      "eyes": 2,
+      "noseOffset": 0.005,
+      "sharp": 1681,
+      "quality": null,
+      "lum": 132,
+      "faceShare": 0.42,
+      "pitch": 4,
+      "faces": 1,
+      "facePx": 96
+     },
+     "face": {
+      "x": 0.2813117206096649,
+      "y": 0.10620461404323578,
+      "w": 0.1928059458732605,
+      "h": 0.10618835687637329,
+      "conf": 0.7826753258705139
+     },
+     "crop": {
+      "x": 0.1476,
+      "y": 0.0197,
+      "s": 0.4591,
+      "side": 499,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 77,
+     "rank": 2
+    }
+   }
+  ],
+  "at": "2026-12-04T10:56:19.556Z",
+  "sharpFloor": 600
  }
 }

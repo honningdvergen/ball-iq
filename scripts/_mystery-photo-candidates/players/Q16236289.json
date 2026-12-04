@@ -249,5 +249,100 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:38:00.305Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 14,
+  "removed": {
+   "already in his lists": 2,
+   "also in another person's category": 11
+  },
+  "measured": 1,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Lawrence at Yeovil 2014-05-04 17-44.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lawrence_at_Yeovil_2014-05-04_17-44.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Lawrence_at_Yeovil_2014-05-04_17-44.jpg/500px-Lawrence_at_Yeovil_2014-05-04_17-44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 763,
+     "original": false
+    },
+    "original": {
+     "w": 1074,
+     "h": 1638,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Lawrence_at_Yeovil_2014-05-04_17-44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 3.0",
+    "author": "User:TheWelshKopite",
+    "date": null,
+    "object": "Lawrence at Yeovil 2014-05-04 17-44",
+    "desc": "Lawrence at Yeovil",
+    "cats": [
+     "Tom Lawrence"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Tom Lawrence"
+     ]
+    ],
+    "photoKey": "lawrenceatyeovil201405041744",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Tom Lawrence\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "undated",
+     "1074 x 1638: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 2,
+      "roll": -3,
+      "eyes": 2,
+      "noseOffset": 0.013,
+      "sharp": 742,
+      "quality": null,
+      "lum": 171,
+      "faceShare": 0.42,
+      "pitch": 3,
+      "faces": 1,
+      "facePx": 162
+     },
+     "face": {
+      "x": 0.35404157638549805,
+      "y": 0.1578475385904312,
+      "w": 0.32447749376296997,
+      "h": 0.2126256376504898,
+      "conf": 0.8851519227027893
+     },
+     "crop": {
+      "x": 0.1246,
+      "y": 0,
+      "s": 0.7726,
+      "side": 830,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 67,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T11:01:25.005Z",
+  "sharpFloor": 600
  }
 }

@@ -1455,5 +1455,20 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:37:56.443Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 260,
+  "removed": {
+   "already in his lists": 257,
+   "art, by its text or categories": 2,
+   "face: low face confidence": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:58:00.965Z",
+  "sharpFloor": 600
  }
 }
