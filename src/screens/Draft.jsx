@@ -279,7 +279,14 @@ function DraftGame({ D, day, isPractice, onBack, services, onAnother }) {
                 build 145: "the season font is a bit small"). It wraps under a
                 long club name as one piece. */}
             <SpinTitle club={sq.club} season={sq.season} onLand={() => { haptic("soft"); setLandedAt(`${at}:${sq.k}`); }} />
-            <div className={`dr-spin-meta${spinLanded ? " dr-in" : " dr-wait"}`}>
+            {/* ⚠️ A NEW NODE WHEN THE SPIN LANDS (4 Dec 2026, crash hunter on
+                Android 77): the rows wait as visibility:hidden and only flip a
+                class on landing, and Android's WebView accessibility bridge never
+                picked that change up, so TalkBack had no player rows. Keying on
+                the landing re-inserts them, which the bridge does see (proved by
+                re-inserting them over DevTools). The look is the same: dr-in's
+                rise plays on insert either way. */}
+            <div key={spinLanded ? "in" : "wait"} className={`dr-spin-meta${spinLanded ? " dr-in" : " dr-wait"}`}>
               {t("dr.meta", { pos: ord(sq.pos), pts: sq.pts, gf: sq.gf, ga: sq.ga })}
             </div>
           </div>
@@ -289,7 +296,7 @@ function DraftGame({ D, day, isPractice, onBack, services, onAnother }) {
             let rows = sq.players.filter((p) => p.p === pos);
             if (g.hard) rows = [...rows].sort((a, b) => a.n.localeCompare(b.n));
             return (
-              <section key={pos} className={`dr-line${free > 0 ? "" : " is-full"}${spinLanded ? " dr-in" : " dr-wait"}`}>
+              <section key={`${pos}${spinLanded ? ":in" : ":wait"}`} className={`dr-line${free > 0 ? "" : " is-full"}${spinLanded ? " dr-in" : " dr-wait"}`}>
                 <h3>{t(`dr.pos.${pos}`)}<span>{free > 0 ? t("dr.open", { count: free, n: free }) : t("dr.full")}</span></h3>
                 {/* ONE CARD PER LINE (12 Nov 2026). Every player was his own
                     bordered box, fifteen and more down the screen, with his
