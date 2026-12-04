@@ -68,3 +68,24 @@ export function mpOutcome(players, myUserId, mode) {
     metric,
   };
 }
+
+/**
+ * Which share sentence a player posts after a game: 'draw', 'won' or 'lost'
+ * (the screen names the keys, so this file needs no English) (round 13 bug hunt, 4 Dec
+ * 2026). `level` is a fact about the ROOM (two or more at the top), not about
+ * me: in a room of three where two tie at the top, the third player lost. That
+ * player used to share "Dead level against <the leader>", which was false.
+ * The draw sentence is now only for a player who is one of the level leaders.
+ *
+ *   played    the game was played (the screen's gamePlayed)
+ *   isWinner  the screen's own win flag (it already excludes a draw and alone)
+ */
+export function mpShareOutcome(players, myUserId, mode, { played = true, isWinner = false } = {}) {
+  const o = mpOutcome(players, myUserId, mode);
+  const list = players || [];
+  const mine = list.find((p) => p.user_id === myUserId) || null;
+  const top = list.length ? Math.max(...list.map(o.metric)) : 0;
+  if (played && o.level && mine && o.metric(mine) === top) return 'draw';
+  if (isWinner || o.alone) return 'won';
+  return 'lost';
+}
