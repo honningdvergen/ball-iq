@@ -1893,5 +1893,20 @@
   "clean": 3,
   "best": "Joachim Andersen 17102026 (1).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"joachim andersen\" filetype:bitmap filew:>499"
+  ],
+  "found": 109,
+  "removed": {
+   "already in his list, or already set aside there": 42,
+   "outside his category: his whole name not in its file name or title": 60,
+   "a scene, by its text": 1,
+   "under 400 px, or very wide": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T06:06:22.970Z"
  }
 }

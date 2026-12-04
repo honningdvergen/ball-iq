@@ -201,5 +201,17 @@
   "clean": 2,
   "best": "2012 2013 - Sergi Samper - Flickr - Castroquini-FCB (cropped).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sergi samper\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:06:00.105Z"
  }
 }
