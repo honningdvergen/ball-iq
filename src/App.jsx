@@ -7923,9 +7923,10 @@ function AppInner() {
               {rateView === "ask" ? (
                 <>
                   <div style={{marginBottom:12}}><img src="/icon-192.png" alt="" width="56" height="56" style={{borderRadius:14,display:"inline-block"}} /></div>
-                  <div style={{fontSize:20,fontWeight:900,marginBottom:8,color:"var(--t1)"}}>{t("rt.enjoying", { app: APP_NAME })}</div>
+                  <div style={{fontSize:20,fontWeight:800,marginBottom:8,color:"var(--t1)"}}>{t("rt.enjoying", { app: APP_NAME })}</div>
                   <div style={{fontSize:14,color:"var(--t2)",lineHeight:1.7,marginBottom:24}}>{t("rt.sub")}</div>
-                  <button className="btn btn-p" style={{marginBottom:10}} onClick={() => { loopEvent("rate-prompt-loving"); setRateView("store"); }}>{t("rt.loving")}</button>
+                  {/* The flat green pill every other green pill is (4 Dec 2026): no gradient, no glow. */}
+                  <button className="modal-btn modal-cancel" style={{marginBottom:10}} onClick={() => { loopEvent("rate-prompt-loving"); setRateView("store"); }}>{t("rt.loving")}</button>
                   <button className="btn btn-s" onClick={() => {
                     loopEvent("rate-prompt-not-really");
                     setShowRatePrompt(false);
@@ -7936,9 +7937,9 @@ function AppInner() {
               ) : (
                 <>
                   <div style={{width:56,height:56,margin:"0 auto 12px",borderRadius:16,background:"rgba(255,193,7,0.14)",border:"1px solid rgba(255,193,7,0.3)",display:"flex",alignItems:"center",justifyContent:"center",color:"var(--gold)"}}><Star size={26} strokeWidth={2.25} aria-hidden="true" /></div>
-                  <div style={{fontSize:20,fontWeight:900,marginBottom:8,color:"var(--t1)"}}>{t("rt.glad")}</div>
+                  <div style={{fontSize:20,fontWeight:800,marginBottom:8,color:"var(--t1)"}}>{t("rt.glad")}</div>
                   <div style={{fontSize:14,color:"var(--t2)",lineHeight:1.7,marginBottom:24}}>{t("rt.gladSub")}</div>
-                  <button className="btn btn-p" style={{marginBottom:10}} onClick={() => {
+                  <button className="modal-btn modal-cancel" style={{marginBottom:10}} onClick={() => {
                     setShowRatePrompt(false);
                     // ⚠️ ONE store detector, not a fourth hand-rolled UA regex. The
                     // old test counted every Mac desktop as an Apple tap because

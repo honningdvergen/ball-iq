@@ -2103,7 +2103,7 @@ export default registerEnglish({
   'rt.aria': 'Rate {app}',
   'rt.enjoying': 'Enjoying {app}?',
   'rt.sub': 'We\'d love to know how it\'s going for you.',
-  'rt.loving': 'Loving it! 😄',
+  'rt.loving': 'Loving it',
   'rt.mailSubject': '{app} feedback',
   'rt.mailBody': 'What could be better?\n\n',
   'rt.thanks': 'Thanks. Tell us what we can fix',
@@ -2111,7 +2111,7 @@ export default registerEnglish({
   'rt.glad': 'Glad you\'re enjoying it!',
   'rt.gladSub': 'A quick rating helps other football fans find the app. It takes just 5 seconds!',
   'rt.search': 'Search \'{app}\' on the App Store or Google Play',
-  'rt.rate': 'Rate {app} ⭐',
+  'rt.rate': 'Rate {app}',
   'rt.later': 'Maybe later',
   // Leaving a room (App.jsx).
   'lr.aria': 'Leave room confirmation',
