@@ -434,5 +434,20 @@
   },
   "added": 0,
   "at": "2026-12-04T07:35:49.770Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 9,
+  "removed": {
+   "already in his lists": 5,
+   "also in another person's category": 2,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:51:57.915Z",
+  "sharpFloor": 600
  }
 }

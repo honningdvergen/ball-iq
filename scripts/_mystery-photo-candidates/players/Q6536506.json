@@ -136,5 +136,27 @@
   },
   "added": 0,
   "at": "2026-12-04T07:35:56.996Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 54,
+  "removed": {
+   "already in his lists": 7,
+   "a scene, by its name": 1,
+   "also in another person's category": 25,
+   "under 400 px, or very wide": 13,
+   "a scene, by its text": 2,
+   "its text names another player": 1,
+   "face: profile: not facing the camera": 2,
+   "face: lookingDown": 1,
+   "face: more than one face": 1,
+   "face: soft or blurred face": 1
+  },
+  "measured": 5,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:52:50.239Z",
+  "sharpFloor": 600
  }
 }
