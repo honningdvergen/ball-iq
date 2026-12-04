@@ -3457,7 +3457,10 @@ function buildEmbedQuizPage(hints) {
     ld: '',
   }).replace('</head>', '<meta name="robots" content="noindex,follow" />\n</head>')}
 <main style="padding:12px 12px 16px;max-width:760px;margin:0 auto">
-${renderQuizSet(rows, { name: 'this week', tiers: DEFAULT_TIERS, more: 0, badge: '', kind: 'club' })}
+${/* 'football', not 'this week' (4 Dec 2026): the name fills "Your {name} IQ"
+     and "Share your {name} IQ" on the result card. Kind 'hub', not 'club':
+     this is a sample, not a club's whole pool (see allDone in the engine). */''}
+${renderQuizSet(rows, { name: 'football', tiers: DEFAULT_TIERS, more: 0, badge: '', kind: 'hub' })}
 <p style="margin:14px 2px 0;font-size:12px;color:var(--tx3);text-align:center">
 Quiz by <a href="${SITE.base}/?utm_source=embed" target="_blank" rel="noopener" style="color:var(--grn);font-weight:700">Ball IQ</a>
 </p>
@@ -3599,7 +3602,7 @@ ${NAV}
 <section class="sec">
 <h2>Try this week's sample</h2>
 <p style="margin:0 0 14px;color:var(--tx2)">This is the real format, playable right here — exactly what your readers would get.</p>
-${renderQuizSet(sample, { name: 'this week', tiers: DEFAULT_TIERS, more: 0, badge: '', kind: 'hub' })}
+${renderQuizSet(sample, { name: 'football', tiers: DEFAULT_TIERS, more: 0, badge: '', kind: 'hub' })}
 </section>
 <section class="sec">
 <h2>We can do daily games too</h2>
@@ -3924,7 +3927,7 @@ ${heroSection({
     playHref: hasTaster ? '#quiz' : `${SITE.base}/football-quiz/`,
     playLabel: hasTaster ? 'Play five questions now →' : 'Find a quiz →',
   })}
-${hasTaster ? renderQuizSet(tasterRows, { name: 'this list', tiers: DEFAULT_TIERS, more: 0, badge: '' }) : ''}
+${hasTaster ? renderQuizSet(tasterRows, { name: 'football', tiers: DEFAULT_TIERS, more: 0, badge: '' }) : ''}
 ${appCtaBand('football')}
 <section class="sec">
 <h2>More quizzes to try</h2>
