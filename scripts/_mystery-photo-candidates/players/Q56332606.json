@@ -176,20 +176,90 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 45.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_CF_Barcelona_(Testspiel_4._August_2021)_45.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45.jpg/500px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 979,
+    "original": false
+   },
+   "original": {
+    "w": 1783,
+    "h": 3492,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-04 17:32:01",
+   "object": "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 45",
+   "desc": "Testspiel gegen den spanischen Spitzenklub CF Barcelona",
+   "cats": [
+    "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021)",
+    "Ronald Araújo"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegencfbarcelonatestspiel4august202145",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1783 x 3492: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 46.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_CF_Barcelona_(Testspiel_4._August_2021)_46.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_46.jpg/500px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 760,
+    "original": false
+   },
+   "original": {
+    "w": 2586,
+    "h": 3932,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-04 17:32:01",
+   "object": "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 46",
+   "desc": "Testspiel gegen den spanischen Spitzenklub CF Barcelona",
+   "cats": [
+    "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021)",
+    "Ronald Araújo"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegencfbarcelonatestspiel4august202146",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2586 x 3932: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-03T17:45:55.010Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T02:45:14.064Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -271,5 +341,15 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:23:33.118Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q56332606 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "it depicts another player too": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T20:12:51.358Z"
  }
 }

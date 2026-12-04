@@ -296,5 +296,16 @@
   "list": [],
   "at": "2026-12-04T07:45:15.089Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q20039495 filetype:bitmap filew:>499",
+  "found": 26,
+  "removed": {
+   "it depicts another player too": 12,
+   "already in his list, or already set aside there": 14
+  },
+  "added": 0,
+  "at": "2026-12-04T20:12:26.671Z"
  }
 }

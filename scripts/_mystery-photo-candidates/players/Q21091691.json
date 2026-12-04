@@ -350,6 +350,26 @@
    "Fulham Players 21032026 (1).jpg",
    "its text names another player",
    "\"bernd leno\""
+  ],
+  [
+   "Fulham Celebration 01112025 (2).jpg",
+   "depicts: also in a category of another player (\"Harry Wilson (footballer, born 1997)\")",
+   ""
+  ],
+  [
+   "Fulham Celebration 01112025 (3).jpg",
+   "depicts: also in a category of another player (\"Harry Wilson (footballer, born 1997)\")",
+   ""
+  ],
+  [
+   "Manchester United v Everton, 7 August 2021 (51).jpg",
+   "depicts: also in a category of another player (\"David de Gea in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Everton, 7 August 2021 (40).jpg",
+   "depicts: also in a category of another player (\"Scott McTominay in 2021\")",
+   ""
   ]
  ],
  "candidates": [
@@ -1471,20 +1491,171 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 17,
+   "file": "0K8A7955 (53451306896) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:0K8A7955_(53451306896)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/0K8A7955_%2853451306896%29_%28cropped%29.jpg/500px-0K8A7955_%2853451306896%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 863,
+    "original": false
+   },
+   "original": {
+    "w": 1372,
+    "h": 2369,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/0K8A7955_%2853451306896%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Fédération Guinéenne Football",
+   "date": "2024-01-08 14:02",
+   "object": "0K8A7955 (53451306896) (cropped)",
+   "desc": "0K8A7955",
+   "cats": [
+    "Alex Iwobi in 2024",
+    "Guinea v Nigeria, 8 January 2024"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "0k8a795553451306896",
+   "photoNumber": "53451306896",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1372 x 2369: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "18 Merci Arsène - Celebrating Iwobi's goal (41955274491).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:18_Merci_Ars%C3%A8ne_-_Celebrating_Iwobi%27s_goal_(41955274491).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/18_Merci_Ars%C3%A8ne_-_Celebrating_Iwobi%27s_goal_%2841955274491%29.jpg/500px-18_Merci_Ars%C3%A8ne_-_Celebrating_Iwobi%27s_goal_%2841955274491%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 1782,
+    "h": 2675,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/18_Merci_Ars%C3%A8ne_-_Celebrating_Iwobi%27s_goal_%2841955274491%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford and Largs, United Kingdom",
+   "date": "2018-05-06 17:54",
+   "object": "18 Merci Arsène - Celebrating Iwobi's goal (41955274491)",
+   "desc": "18 Merci Arsène - Celebrating Iwobi's goal",
+   "cats": [
+    "Alex Iwobi in 2018",
+    "Arsenal v Burnley, 6 May 2018",
+    "Henrikh Mkhitaryan in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "18merciarsenecelebratingiwobisgoal41955274491",
+   "photoNumber": "41955274491",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1782 x 2675: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "19 Merci Arsène - Celebrating Iwobi's goal (41910930412).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:19_Merci_Ars%C3%A8ne_-_Celebrating_Iwobi%27s_goal_(41910930412).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/19_Merci_Ars%C3%A8ne_-_Celebrating_Iwobi%27s_goal_%2841910930412%29.jpg/500px-19_Merci_Ars%C3%A8ne_-_Celebrating_Iwobi%27s_goal_%2841910930412%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4810,
+    "h": 3204,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/19_Merci_Ars%C3%A8ne_-_Celebrating_Iwobi%27s_goal_%2841910930412%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford and Largs, United Kingdom",
+   "date": "2018-05-06 17:54",
+   "object": "19 Merci Arsène - Celebrating Iwobi's goal (41910930412)",
+   "desc": "19 Merci Arsène - Celebrating Iwobi's goal",
+   "cats": [
+    "Alex Iwobi in 2018",
+    "Arsenal v Burnley, 6 May 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "19merciarsenecelebratingiwobisgoal41910930412",
+   "photoNumber": "41910930412",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4810 x 3204: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "21 Merci Arsène - Celebrating Iwobi's goal (41236832804).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:21_Merci_Ars%C3%A8ne_-_Celebrating_Iwobi%27s_goal_(41236832804).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/21_Merci_Ars%C3%A8ne_-_Celebrating_Iwobi%27s_goal_%2841236832804%29.jpg/500px-21_Merci_Ars%C3%A8ne_-_Celebrating_Iwobi%27s_goal_%2841236832804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4537,
+    "h": 3022,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/21_Merci_Ars%C3%A8ne_-_Celebrating_Iwobi%27s_goal_%2841236832804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford and Largs, United Kingdom",
+   "date": "2018-05-06 17:54",
+   "object": "21 Merci Arsène - Celebrating Iwobi's goal (41236832804)",
+   "desc": "21 Merci Arsène - Celebrating Iwobi's goal",
+   "cats": [
+    "Alex Iwobi in 2018",
+    "Arsenal v Burnley, 6 May 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "21merciarsenecelebratingiwobisgoal41236832804",
+   "photoNumber": "41236832804",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4537 x 3022: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 16,
  "at": "2026-12-03T17:45:39.037Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T02:44:54.126Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 16,
-  "pass": 2,
-  "clean": 1,
-  "best": "Alex Iwobi (cropped).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "photographers": {
   "version": 1,
   "uploaders": [
@@ -1515,5 +1686,20 @@
   },
   "added": 0,
   "at": "2026-12-04T07:28:40.102Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q21091691 filetype:bitmap filew:>499",
+  "found": 103,
+  "removed": {
+   "already in his list, or already set aside there": 38,
+   "it depicts another player too": 54,
+   "file name: another player's whole name": 1,
+   "art, by its name": 1,
+   "also in another person's category": 4,
+   "the same photograph twice": 1
+  },
+  "added": 4,
+  "at": "2026-12-04T20:12:41.395Z"
  }
 }

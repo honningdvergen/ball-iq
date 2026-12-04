@@ -91,6 +91,16 @@
    "England U19 squad v Greece U19.jpg",
    "its text names another player",
    "\"sam johnstone\""
+  ],
+  [
+   "Chelsea 4 Cardiff 1 (44781382731).jpg",
+   "depicts: also in a category of another player (\"Danny Ward (footballer born 1990)\")",
+   ""
+  ],
+  [
+   "Dynamo Kyiv - Everton (16663284497).jpg",
+   "depicts: its text names another player",
+   "miguel veloso"
   ]
  ],
  "candidates": [
@@ -1095,20 +1105,333 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 16,
+   "file": "Chelsea 2 Sheffield Utd 2 (48655615037).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Sheffield_Utd_2_(48655615037).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Chelsea_2_Sheffield_Utd_2_%2848655615037%29.jpg/500px-Chelsea_2_Sheffield_Utd_2_%2848655615037%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 2955,
+    "h": 3694,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Chelsea_2_Sheffield_Utd_2_%2848655615037%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-31 14:32",
+   "object": "Chelsea 2 Sheffield Utd 2 (48655615037)",
+   "desc": "31.8.19",
+   "cats": [
+    "Chelsea vs. Sheffield United - 31 August 2019",
+    "Photographs by Chelsea Debs in August 2019",
+    "Ross Barkley"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2sheffieldutd248655615037",
+   "photoNumber": "48655615037",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2955 x 3694: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Chelsea 0 Arsenal 0 (25783716758).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_0_Arsenal_0_(25783716758).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Chelsea_0_Arsenal_0_%2825783716758%29.jpg/500px-Chelsea_0_Arsenal_0_%2825783716758%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3415,
+    "h": 2277,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Chelsea_0_Arsenal_0_%2825783716758%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2018-01-10 21:22",
+   "object": "Chelsea 0 Arsenal 0 (25783716758)",
+   "desc": "10.1.18 League Cup SF 1st leg",
+   "cats": [
+    "Photographs by Chelsea Debs in January 2018",
+    "Ross Barkley"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea0arsenal025783716758",
+   "photoNumber": "25783716758",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3415 x 2277: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "FC RB Salzburg gegen Chelsea FC (Testspiel 31. Juli 2019) 30.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_Chelsea_FC_(Testspiel_31._Juli_2019)_30.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/FC_RB_Salzburg_gegen_Chelsea_FC_%28Testspiel_31._Juli_2019%29_30.jpg/500px-FC_RB_Salzburg_gegen_Chelsea_FC_%28Testspiel_31._Juli_2019%29_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 624,
+    "original": false
+   },
+   "original": {
+    "w": 1762,
+    "h": 2198,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/FC_RB_Salzburg_gegen_Chelsea_FC_%28Testspiel_31._Juli_2019%29_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-07-31 18:33:21",
+   "object": "FC RB Salzburg gegen Chelsea FC (Testspiel 31. Juli 2019) 30",
+   "desc": "preseason match of RB Salzburg",
+   "cats": [
+    "Chris Jones (coach)",
+    "FC RB Salzburg gegen Chelsea FC (Testspiel 31. Juli 2019)",
+    "Ross Barkley"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenchelseafctestspiel31juli201930",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1762 x 2198: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_007.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_007.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:10:41",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 007",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Ross Barkley",
+    "Serdar Gözübüyük"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto007",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_025.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:14:41",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 025",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Ross Barkley"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto025",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "FC RB Salzburg gegen Chelsea FC (Testspiel 31. Juli 2019) 23.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_Chelsea_FC_(Testspiel_31._Juli_2019)_23.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/FC_RB_Salzburg_gegen_Chelsea_FC_%28Testspiel_31._Juli_2019%29_23.jpg/500px-FC_RB_Salzburg_gegen_Chelsea_FC_%28Testspiel_31._Juli_2019%29_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 384,
+    "original": false
+   },
+   "original": {
+    "w": 1591,
+    "h": 1223,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/FC_RB_Salzburg_gegen_Chelsea_FC_%28Testspiel_31._Juli_2019%29_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-07-31 18:33:21",
+   "object": "FC RB Salzburg gegen Chelsea FC (Testspiel 31. Juli 2019) 23",
+   "desc": "preseason match of RB Salzburg",
+   "cats": [
+    "FC RB Salzburg gegen Chelsea FC (Testspiel 31. Juli 2019)",
+    "Ross Barkley"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenchelseafctestspiel31juli201923",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1591 x 1223: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 074.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_074.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_074.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_074.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_074.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:28:19",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 074",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Ross Barkley"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto074",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 138.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_138.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_138.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_138.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_138.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 22:04:43",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 138",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Ross Barkley"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto138",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 15,
  "at": "2026-12-02T20:17:01.083Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:39:51.503Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 15,
-  "pass": 1,
-  "clean": 1,
-  "best": "Ross Barkley6.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "photographers": {
   "version": 1,
   "uploaders": [
@@ -1196,5 +1519,21 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:23:20.699Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q326240 filetype:bitmap filew:>499",
+  "found": 80,
+  "removed": {
+   "already in his list, or already set aside there": 22,
+   "it depicts another player too": 41,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "under 400 px, or very wide": 5,
+   "also in another person's category": 1,
+   "a scene, by its text": 1,
+   "its text names another player": 1
+  },
+  "added": 8,
+  "at": "2026-12-04T20:11:37.380Z"
  }
 }

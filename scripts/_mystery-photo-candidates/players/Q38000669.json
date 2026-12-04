@@ -56,6 +56,11 @@
    "Mount's first Chelsea Goal.jpg",
    "also in another person's category",
    "also in a category of another player (\"Olivier Giroud in 2019\")"
+  ],
+  [
+   "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 218.jpg",
+   "depicts: also in a category of another player (\"Kai Havertz\")",
+   ""
   ]
  ],
  "candidates": [
@@ -340,20 +345,536 @@
     "score": 41,
     "rank": 1
    }
+  },
+  {
+   "order": 5,
+   "file": "Chelsea 2 Sheffield Utd 2 (48655608157) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Sheffield_Utd_2_(48655608157)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Chelsea_2_Sheffield_Utd_2_%2848655608157%29_%28cropped%29.jpg/500px-Chelsea_2_Sheffield_Utd_2_%2848655608157%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 801,
+    "original": false
+   },
+   "original": {
+    "w": 1272,
+    "h": 2037,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Chelsea_2_Sheffield_Utd_2_%2848655608157%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-31 15:39",
+   "object": "Chelsea 2 Sheffield Utd 2 (48655608157) (cropped)",
+   "desc": "31.8.19",
+   "cats": [
+    "Chelsea vs. Sheffield United - 31 August 2019",
+    "Mason Mount",
+    "Photographs by Chelsea Debs in August 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2sheffieldutd248655608157",
+   "photoNumber": "48655608157",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1272 x 2037: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Chelsea 2 Sheffield Utd 2 (48655608567).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Sheffield_Utd_2_(48655608567).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Chelsea_2_Sheffield_Utd_2_%2848655608567%29.jpg/500px-Chelsea_2_Sheffield_Utd_2_%2848655608567%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3495,
+    "h": 3495,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Chelsea_2_Sheffield_Utd_2_%2848655608567%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-31 15:26",
+   "object": "Chelsea 2 Sheffield Utd 2 (48655608567)",
+   "desc": "31.8.19",
+   "cats": [
+    "Chelsea vs. Sheffield United - 31 August 2019",
+    "Mason Mount",
+    "Photographs by Chelsea Debs in August 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2sheffieldutd248655608567",
+   "photoNumber": "48655608567",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3495 x 3495: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Norwich 2 Chelsea 3 (48616826183).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norwich_2_Chelsea_3_(48616826183).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Norwich_2_Chelsea_3_%2848616826183%29.jpg/500px-Norwich_2_Chelsea_3_%2848616826183%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4467,
+    "h": 2978,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Norwich_2_Chelsea_3_%2848616826183%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-24 13:23",
+   "object": "Norwich 2 Chelsea 3 (48616826183)",
+   "desc": "24.8.19",
+   "cats": [
+    "Mason Mount",
+    "Norwich vs. Chelsea - 24 August 2019",
+    "Photographs by Chelsea Debs in August 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "norwich2chelsea348616826183",
+   "photoNumber": "48616826183",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "4467 x 2978: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Norwich 2 Chelsea 3 (48617181666).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norwich_2_Chelsea_3_(48617181666).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Norwich_2_Chelsea_3_%2848617181666%29.jpg/500px-Norwich_2_Chelsea_3_%2848617181666%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 400,
+    "original": false
+   },
+   "original": {
+    "w": 3780,
+    "h": 3024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Norwich_2_Chelsea_3_%2848617181666%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-24 13:22",
+   "object": "Norwich 2 Chelsea 3 (48617181666)",
+   "desc": "24.8.19",
+   "cats": [
+    "Mason Mount",
+    "Norwich vs. Chelsea - 24 August 2019",
+    "Photographs by Chelsea Debs in August 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "norwich2chelsea348617181666",
+   "photoNumber": "48617181666",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3780 x 3024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "MMountFAYouthCuo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MMountFAYouthCuo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/MMountFAYouthCuo.jpg/500px-MMountFAYouthCuo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4682,
+    "h": 3512,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/MMountFAYouthCuo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "https://www.flickr.com/photos/cfcunofficial/",
+   "date": "2016-04-27 20:03:10",
+   "object": "MMountFAYouthCuo",
+   "desc": "Mount during the FA Youth Cup in 2016",
+   "cats": [
+    "Mason Mount"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "mmountfayouthcuo",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "4682 x 3512: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 039.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_039.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_039.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:17:25",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 039",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Mason Mount",
+    "Serdar Gözübüyük"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto039",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 053.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_053.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_053.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_053.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_053.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:22:31",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 053",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Mason Mount",
+    "Serdar Gözübüyük"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto053",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 103.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_103.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_103.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:50:42",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 103",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Mason Mount"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto103",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 104.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_104.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_104.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:50:43",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 104",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Mason Mount"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto104",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 109.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_109.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_109.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:53:20",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 109",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Mason Mount"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto109",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 175.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_175.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_175.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 22:22:38",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 175",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "Claudinho",
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Mason Mount"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto175",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 220.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_220.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_220.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 22:40:30",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 220",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Mason Mount"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto220",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 227.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_227.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_227.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_227.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_227.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 22:43:11",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 227",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Mason Mount"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto227",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 4,
  "at": "2026-12-02T20:16:03.022Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:38:28.641Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 4,
-  "pass": 1,
-  "clean": 0,
-  "best": "Mason Mount - FC Zenit Saint Petersburg v Chelsea F.C. - 2021-12-08.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -460,5 +981,19 @@
   "list": [],
   "single": false,
   "at": "2026-12-03T19:45:47.033Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q38000669 filetype:bitmap filew:>499",
+  "found": 55,
+  "removed": {
+   "it depicts another player too": 32,
+   "already in his list, or already set aside there": 6,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 1,
+   "the same photograph twice": 1
+  },
+  "added": 13,
+  "at": "2026-12-04T20:11:23.426Z"
  }
 }

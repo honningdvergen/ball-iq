@@ -160,6 +160,16 @@
    "Fulham Players 21032026 (1).jpg",
    "its text names another player",
    "\"alex iwobi\""
+  ],
+  [
+   "FC Red Bull Salzburg gegen Leverkusen 42.JPG",
+   "depicts: also in a category of another player (\"Kostas Stafylidis\")",
+   ""
+  ],
+  [
+   "FC Red Bull Salzburg gegen Leverkusen 15.JPG",
+   "depicts: also in a category of another player (\"Martin Hinteregger in 2015\")",
+   ""
   ]
  ],
  "candidates": [
@@ -2546,20 +2556,172 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 33,
+   "file": "FC Red Bull Salzburg gegen Bayer Leverkusen 08.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayer_Leverkusen_08.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/FC_Red_Bull_Salzburg_gegen_Bayer_Leverkusen_08.JPG/500px-FC_Red_Bull_Salzburg_gegen_Bayer_Leverkusen_08.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 530,
+    "original": false
+   },
+   "original": {
+    "w": 1391,
+    "h": 1475,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/FC_Red_Bull_Salzburg_gegen_Bayer_Leverkusen_08.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2015-07-21 18:37:34",
+   "object": "FC Red Bull Salzburg gegen Bayer Leverkusen 08",
+   "desc": "friendly match preseason 2015/16",
+   "cats": [
+    "Bernd Leno",
+    "David Yelldell",
+    "FC Red Bull Salzburg gegen Bayer 04 Leverkusen (21. Juli 2015)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegenbayerleverkusen08",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1391 x 1475: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 34,
+   "file": "FC Red Bull Salzburg gegen Leverkusen 12.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Leverkusen_12.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/FC_Red_Bull_Salzburg_gegen_Leverkusen_12.JPG/500px-FC_Red_Bull_Salzburg_gegen_Leverkusen_12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 590,
+    "original": false
+   },
+   "original": {
+    "w": 1523,
+    "h": 1797,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/FC_Red_Bull_Salzburg_gegen_Leverkusen_12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2015-07-21 19:12:57",
+   "object": "FC Red Bull Salzburg gegen Leverkusen 12",
+   "desc": "friendly match preseason 2015/16",
+   "cats": [
+    "Bernd Leno",
+    "FC Red Bull Salzburg gegen Bayer 04 Leverkusen (21. Juli 2015)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegenleverkusen12",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1523 x 1797: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 35,
+   "file": "FC Red Bull Salzburg gegen Leverkusen 10.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Leverkusen_10.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/FC_Red_Bull_Salzburg_gegen_Leverkusen_10.JPG/500px-FC_Red_Bull_Salzburg_gegen_Leverkusen_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1188,
+    "original": false
+   },
+   "original": {
+    "w": 842,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/FC_Red_Bull_Salzburg_gegen_Leverkusen_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2015-07-21 19:12:57",
+   "object": "FC Red Bull Salzburg gegen Leverkusen 10",
+   "desc": "friendly match preseason 2015/16",
+   "cats": [
+    "Bernd Leno",
+    "FC Red Bull Salzburg gegen Bayer 04 Leverkusen (21. Juli 2015)",
+    "Number 1 on association football goalkeeper kits"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegenleverkusen10",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "842 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 36,
+   "file": "FC Red Bull Salzburg gegen Bayer Leverkusen 03.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayer_Leverkusen_03.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/FC_Red_Bull_Salzburg_gegen_Bayer_Leverkusen_03.JPG/500px-FC_Red_Bull_Salzburg_gegen_Bayer_Leverkusen_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 869,
+    "original": false
+   },
+   "original": {
+    "w": 879,
+    "h": 1527,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/FC_Red_Bull_Salzburg_gegen_Bayer_Leverkusen_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2015-07-21 18:37:34",
+   "object": "FC Red Bull Salzburg gegen Bayer Leverkusen 03",
+   "desc": "friendly match preseason 2015/16",
+   "cats": [
+    "Bernd Leno",
+    "FC Red Bull Salzburg gegen Bayer 04 Leverkusen (21. Juli 2015)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegenbayerleverkusen03",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "879 x 1527: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 32,
  "at": "2026-12-03T17:41:11.331Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-03T18:56:05.097Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 32,
-  "pass": 12,
-  "clean": 8,
-  "best": "Bernd-Leno.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -2645,5 +2807,18 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:28:31.256Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q309966 filetype:bitmap filew:>499",
+  "found": 19,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "it depicts another player too": 2,
+   "a scene, by its text": 2,
+   "also in another person's category": 2
+  },
+  "added": 4,
+  "at": "2026-12-04T20:11:49.414Z"
  }
 }

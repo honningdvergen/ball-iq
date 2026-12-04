@@ -35,6 +35,11 @@
    "Manu Trigueros.JPG",
    "description: another player's last name",
    "vila"
+  ],
+  [
+   "UEFA Euro League FC Salzburg gegen Villarreal 32.JPG",
+   "depicts: also in a category of another player (\"Marcel Sabitzer in 2015\")",
+   ""
   ]
  ],
  "candidates": [],
@@ -126,5 +131,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:23:36.723Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q6752290 filetype:bitmap filew:>499",
+  "found": 15,
+  "removed": {
+   "it depicts another player too": 13,
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:13:03.367Z"
  }
 }
