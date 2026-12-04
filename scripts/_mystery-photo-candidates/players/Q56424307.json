@@ -425,5 +425,24 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:29:06.356Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 491,
+  "removed": {
+   "already in his lists": 43,
+   "passes every rule by its name and date (the main list removes it only for a reason checked later, or has it already)": 241,
+   "under 400 px, or very wide": 70,
+   "also in another person's category": 134,
+   "its date and its subcategory's year disagree": 1,
+   "no standard-width thumbnail": 1,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:02:39.865Z",
+  "sharpFloor": 600
  }
 }
