@@ -79,7 +79,34 @@
     "2879 x 3837: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 39,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.38,
+     "sharp": 1075,
+     "quality": null,
+     "lum": 114,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 223
+    },
+    "face": {
+     "x": 0.364704430103302,
+     "y": 0.16617588698863983,
+     "w": 0.4456772804260254,
+     "h": 0.3346015214920044,
+     "conf": 0.7341920733451843
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -123,7 +150,45 @@
     "3750 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 5,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.046,
+     "sharp": 1425,
+     "quality": null,
+     "lum": 177,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 196
+    },
+    "face": {
+     "x": 0.3133862614631653,
+     "y": 0.20158405601978302,
+     "w": 0.39166098833084106,
+     "h": 0.2935836911201477,
+     "conf": 0.8647900819778442
+    },
+    "crop": {
+     "x": 0.0254,
+     "y": 0,
+     "s": 0.9325,
+     "side": 3497,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 81,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -167,9 +232,46 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 41,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.402,
+     "sharp": 1234,
+     "quality": null,
+     "lum": 199,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 184
+    },
+    "face": {
+     "x": 0.4180600643157959,
+     "y": 0.1537194550037384,
+     "w": 0.36776864528656006,
+     "h": 0.24516618251800537,
+     "conf": 0.9080442190170288
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T02:32:32.709Z"
+ "at": "2026-12-04T02:32:32.709Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:29:57.583Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "Nathan Patterson Scotland v Bolivia 6 June 2026-1.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

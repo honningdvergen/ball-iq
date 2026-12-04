@@ -68,7 +68,48 @@
     "1572 x 989: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.191,
+     "sharp": 2446,
+     "quality": null,
+     "lum": 66,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 119
+    },
+    "face": {
+     "x": 0.22237250208854675,
+     "y": 0.38434457778930664,
+     "w": 0.23725318908691406,
+     "h": 0.3765028119087219,
+     "conf": 0.8992336392402649
+    },
+    "crop": {
+     "x": 0.0174,
+     "y": 0.0766,
+     "s": 0.5649,
+     "side": 888,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 39,
+    "rank": 2
+   }
   },
   {
    "order": 2,
@@ -112,7 +153,34 @@
     "2392 x 3584: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -12,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.094,
+     "sharp": 130,
+     "quality": null,
+     "lum": 101,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.4861990809440613,
+     "y": 0.12056030333042145,
+     "w": 0.09191709756851196,
+     "h": 0.06133487820625305,
+     "conf": 0.7910910248756409
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -156,9 +224,57 @@
     "894 x 1340: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -14,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.12,
+     "sharp": 1173,
+     "quality": null,
+     "lum": 98,
+     "faceShare": 0.42,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 117
+    },
+    "face": {
+     "x": 0.3882710337638855,
+     "y": 0.15486404299736023,
+     "w": 0.23416727781295776,
+     "h": 0.1563369631767273,
+     "conf": 0.9162384271621704
+    },
+    "crop": {
+     "x": 0.2554,
+     "y": 0.0275,
+     "s": 0.5575,
+     "side": 498,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T02:39:41.998Z"
+ "at": "2026-12-04T02:39:41.998Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:31:47.762Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 1,
+  "best": "20150616 - Portugal - Italie - Genève - Daniele Padelli 1.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

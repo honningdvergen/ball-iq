@@ -130,7 +130,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 13,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.124,
+     "sharp": 1300,
+     "quality": null,
+     "lum": 129,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 210
+    },
+    "face": {
+     "x": 0.3017600178718567,
+     "y": 0.18683451414108276,
+     "w": 0.41910308599472046,
+     "h": 0.2794143855571747,
+     "conf": 0.887933611869812
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.9979,
+     "side": 3326,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 75,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -174,7 +212,34 @@
     "1875 x 3036: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 30,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.233,
+     "sharp": 1004,
+     "quality": null,
+     "lum": 133,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 156
+    },
+    "face": {
+     "x": 0.5473431944847107,
+     "y": 0.09302718192338943,
+     "w": 0.31281542778015137,
+     "h": 0.19316986203193665,
+     "conf": 0.8505042195320129
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -219,9 +284,46 @@
     "5000 x 3333: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.228,
+     "sharp": 253,
+     "quality": null,
+     "lum": 150,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 52
+    },
+    "face": {
+     "x": 0.465054452419281,
+     "y": 0.1121836006641388,
+     "w": 0.10300236940383911,
+     "h": 0.1546010971069336,
+     "conf": 0.8992131352424622
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T02:41:26.159Z"
+ "at": "2026-12-04T02:41:26.159Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:33:18.435Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "Anass Salah-Eddine France v Morocco 9 July 2026-002.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

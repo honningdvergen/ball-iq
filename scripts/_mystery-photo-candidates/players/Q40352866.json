@@ -84,9 +84,57 @@
     "1496 x 1984: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -14,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.152,
+     "sharp": 1003,
+     "quality": null,
+     "lum": 114,
+     "faceShare": 0.628,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 314
+    },
+    "face": {
+     "x": 0.10480807721614838,
+     "y": 0.2962144911289215,
+     "w": 0.6277807950973511,
+     "h": 0.47343841195106506,
+     "conf": 0.8772676587104797
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0967,
+     "s": 1,
+     "side": 1496,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-04T02:32:24.477Z"
+ "at": "2026-12-04T02:32:24.477Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:29:51.433Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Cuisance 20250416.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

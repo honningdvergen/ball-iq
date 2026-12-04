@@ -80,9 +80,57 @@
     "1706 x 2576: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 7,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.05,
+     "sharp": 1033,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 195
+    },
+    "face": {
+     "x": 0.32682308554649353,
+     "y": 0.20682556927204132,
+     "w": 0.38914015889167786,
+     "h": 0.2576811909675598,
+     "conf": 0.7443544864654541
+    },
+    "crop": {
+     "x": 0.0343,
+     "y": 0,
+     "s": 0.9265,
+     "side": 1581,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 86,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-04T02:33:28.814Z"
+ "at": "2026-12-04T02:33:28.814Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:30:37.522Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Algérie - Arménie - 20140531 - Essaid Belkalem.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

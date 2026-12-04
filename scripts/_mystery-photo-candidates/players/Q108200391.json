@@ -93,7 +93,34 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.27,
+     "sharp": 941,
+     "quality": null,
+     "lum": 121,
+     "pitch": -10,
+     "faces": 1,
+     "facePx": 148
+    },
+    "face": {
+     "x": 0.39244264364242554,
+     "y": 0.1554011106491089,
+     "w": 0.2954069972038269,
+     "h": 0.19693231582641602,
+     "conf": 0.894547164440155
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -138,9 +165,60 @@
     "5000 x 3333: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -18,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.129,
+     "sharp": 780,
+     "quality": null,
+     "lum": 66,
+     "faceShare": 0.42,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 83
+    },
+    "face": {
+     "x": 0.41191357374191284,
+     "y": 0.16429346799850464,
+     "w": 0.16508352756500244,
+     "h": 0.24788686633110046,
+     "conf": 0.9135857224464417
+    },
+    "crop": {
+     "x": 0.3232,
+     "y": 0,
+     "s": 0.3931,
+     "side": 1965,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 49,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-04T02:40:06.033Z"
+ "at": "2026-12-04T02:40:06.033Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:32:11.527Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Koni De Winter Belgium v USA 6 July 2026-040.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

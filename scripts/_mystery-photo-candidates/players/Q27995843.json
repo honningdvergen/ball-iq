@@ -133,7 +133,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 11,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.099,
+     "sharp": 1743,
+     "quality": null,
+     "lum": 147,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 145
+    },
+    "face": {
+     "x": 0.3472314476966858,
+     "y": 0.14114025235176086,
+     "w": 0.2904229164123535,
+     "h": 0.1935947835445404,
+     "conf": 0.8657213449478149
+    },
+    "crop": {
+     "x": 0.1193,
+     "y": 0,
+     "s": 0.6915,
+     "side": 2305,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 82,
+    "rank": 2
+   }
   },
   {
    "order": 2,
@@ -178,7 +216,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 3,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.034,
+     "sharp": 1700,
+     "quality": null,
+     "lum": 127,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 148
+    },
+    "face": {
+     "x": 0.35867899656295776,
+     "y": 0.12745700776576996,
+     "w": 0.2954738140106201,
+     "h": 0.19702781736850739,
+     "conf": 0.9040313363075256
+    },
+    "crop": {
+     "x": 0.1475,
+     "y": 0,
+     "s": 0.7035,
+     "side": 2345,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 91,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -222,7 +298,34 @@
     "1295 x 1943: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.28,
+     "sharp": 216,
+     "quality": null,
+     "lum": 93,
+     "pitch": -8,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.504435658454895,
+     "y": 0.0856957882642746,
+     "w": 0.1259492039680481,
+     "h": 0.08388106524944305,
+     "conf": 0.9397978186607361
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -266,9 +369,46 @@
     "4004 x 2669: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.231,
+     "sharp": 31,
+     "quality": null,
+     "lum": 89,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 24
+    },
+    "face": {
+     "x": 0.5388301014900208,
+     "y": 0.19954177737236023,
+     "w": 0.04788404703140259,
+     "h": 0.07190883159637451,
+     "conf": 0.7824022173881531
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-04T02:33:16.591Z"
+ "at": "2026-12-04T02:33:16.591Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:30:35.684Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 2,
+  "best": "Mark McKenzie Belgium v USA 6 July 2026-280.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

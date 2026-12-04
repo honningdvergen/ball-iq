@@ -103,7 +103,34 @@
     "2020 x 3108: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.275,
+     "sharp": 240,
+     "quality": null,
+     "lum": 149,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.40029028058052063,
+     "y": 0.09169626981019974,
+     "w": 0.13320717215538025,
+     "h": 0.08660068362951279,
+     "conf": 0.8863840103149414
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -146,7 +173,34 @@
     "1202 x 1471: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.263,
+     "sharp": 805,
+     "quality": null,
+     "lum": 142,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 121
+    },
+    "face": {
+     "x": 0.31645315885543823,
+     "y": 0.18748739361763,
+     "w": 0.24138575792312622,
+     "h": 0.19720134139060974,
+     "conf": 0.8038658499717712
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -189,9 +243,59 @@
     "803 x 1456: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.148,
+     "sharp": 389,
+     "quality": null,
+     "lum": 125,
+     "faceShare": 0.42,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 82
+    },
+    "face": {
+     "x": 0.41742897033691406,
+     "y": 0.07678204774856567,
+     "w": 0.1648542881011963,
+     "h": 0.09085921943187714,
+     "conf": 0.8436862826347351
+    },
+    "crop": {
+     "x": 0.275,
+     "y": 0.0026,
+     "s": 0.3925,
+     "side": 315,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 23,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T02:32:36.515Z"
+ "at": "2026-12-04T02:32:36.515Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:30:03.492Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Marcos Lopes (LOSC Lille).JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
