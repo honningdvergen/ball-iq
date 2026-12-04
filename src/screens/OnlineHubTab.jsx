@@ -7,10 +7,18 @@ import { LeagueStartRow } from "../components/LeagueStartRow.jsx";
 import { useProfilePhotos } from "../lib/profilePhotos.js";
 import { useAcceptedFriends } from "../lib/acceptedFriends.js";
 import { rowLine } from "../lib/rowLine.jsx";
+import { FitName } from "../components/FitName.jsx";
 import { readMpHistory } from "../App.jsx";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { useT } from "../i18n/index.js";
 import "./onlineHub.css";
+
+// A PERSON'S NAME IS NEVER CUT HERE (4 Dec 2026, the Larger Text rules): in the
+// vs card and in the people rows a name steps down, then takes two lines at most,
+// 11 at the least (components/FitName.jsx). It was cut with "..." at every size
+// once it ran past its box ("Kristoffer H..." in the vs card at 393).
+const VS_STEPS = [13.5];
+const WHO_STEPS = [13.5];
 
 // The league row is Home's own (a table, a league of one, or the way in), so
 // the two tabs cannot drift. Lazy for the reason Home gives: it carries a fetch.
@@ -213,7 +221,7 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, displ
               {avatarUrl
                 ? <img className="oh-vs-face" src={avatarUrl} crossOrigin="anonymous" alt="" onError={(e) => { e.currentTarget.style.display = "none"; }} />
                 : <span className="oh-vs-face"><ProfilePic value={avatarId} name={displayName} /></span>}
-              <span className="oh-vs-name">{displayName}</span>
+              <span className="oh-vs-name"><FitName steps={VS_STEPS} small={13.5} lines={2} minPx={11}>{displayName}</FitName></span>
             </div>
             <span className="oh-vs-mark" aria-hidden="true">VS</span>
             <div className="oh-vs-side">
@@ -221,7 +229,7 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, displ
               {stats.rival
                 ? <span className="oh-vs-face"><ProfilePic value={stats.rival.avatar} url={oppPhotos[stats.rival.id]} name={stats.rival.name} /></span>
                 : <span className="oh-vs-face is-empty" />}
-              <span className={`oh-vs-name${stats.rival ? "" : " is-empty"}`}>{stats.rival ? stats.rival.name : t("oh.rival")}</span>
+              <span className={`oh-vs-name${stats.rival ? "" : " is-empty"}`}><FitName steps={VS_STEPS} small={13.5} lines={2} minPx={11}>{stats.rival ? stats.rival.name : t("oh.rival")}</FitName></span>
             </div>
           </div>
           {/* Before a first match this row read "0 · 0 · —" in 24px — an empty
@@ -267,8 +275,8 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, displ
             {stats.recent.map((o) => (
               <div key={o.name} className="todays-seven-secondary mp-row">
                 <span className="oh-face" aria-hidden="true"><ProfilePic value={o.avatar} url={oppPhotos[o.id]} name={o.name} /></span>
-                <span className="t7s-body">
-                  <span className="t7s-title"><span className="t7s-name">{o.name}</span></span>
+                <span className="t7s-body oh-who">
+                  <span className="t7s-title oh-who-t"><FitName className="t7s-name" steps={WHO_STEPS} lines={2} minPx={11}>{o.name}</FitName></span>
                   <span className="t7s-sub">{rowLine(t(o.won ? "oh.won" : "oh.lost", { line: o.line }))}</span>
                 </span>
                 <button type="button" className="t7s-cta oh-pill" onClick={() => (o.id && onChallenge) ? onChallenge({ id: o.id, username: o.name }) : createRoom()}>{t("oh.rematch")}</button>
@@ -312,7 +320,7 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, displ
                   {/* A round face on the row itself: it sat inside a square green well. */}
                   <span className="oh-face" aria-hidden="true"><ProfilePic value={f.avatar} url={friendPhotos[f.id]} name={f.username} /></span>
                   <span className="t7s-body">
-                    <span className="t7s-title"><span className="t7s-name">{f.username}</span></span>
+                    <span className="t7s-title oh-who-t"><FitName className="t7s-name" steps={WHO_STEPS} lines={2} minPx={11}>{f.username}</FitName></span>
                   </span>
                 </button>
                 <button type="button" className="t7s-cta oh-pill" onClick={() => onChallenge?.({ id: f.id, username: f.username })}>{t("oh.challengeBtn")}</button>
