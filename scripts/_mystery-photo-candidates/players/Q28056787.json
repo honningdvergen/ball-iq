@@ -1303,5 +1303,17 @@
   "clean": 0,
   "best": "Facundo Médina ASSE RCL 2425.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"facundo medina\" filetype:bitmap filew:>499"
+  ],
+  "found": 167,
+  "removed": {
+   "already in his list, or already set aside there": 167
+  },
+  "added": 0,
+  "at": "2026-12-04T06:13:12.076Z"
  }
 }
